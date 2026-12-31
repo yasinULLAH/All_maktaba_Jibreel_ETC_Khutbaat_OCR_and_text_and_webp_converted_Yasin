@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "repository": "yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin",
-  "updated_at": "2026-12-31T08:29:38.292480+00:00",
+  "updated_at": "2026-12-31T09:30:42.334268+00:00",
   "policy": {
     "archive_format": "ZIP_STORED",
     "internal_path_template": "books/<slug>/pages/page-XXXX.webp",
@@ -154,8 +154,8 @@
     },
     "maktaba-webps-wave03": {
       "title": "Maktaba v2.0 WebPs — Wave 03 (Complete Accounts 1 & 2)",
-      "status": "pending",
-      "url": "",
+      "status": "partial_held_batches",
+      "url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/tag/maktaba-webps-wave03",
       "batches_included": [
         "wave03_account_1",
         "wave03_account_2"
@@ -164,7 +164,28 @@
         "wave03_account_3": "9 books missing some WebPs (29 zeroed ZIPs in REMAIN_ACC1 + 2 corrupt chunks in Part 2)",
         "wave03_account_4": "10 books missing WebPs (corrupt REMAIN_ACC4 parts 03/04/06/08)"
       },
-      "assets": {}
+      "assets": {
+        "wave03_account_1_webps.zip": {
+          "batch_id": "wave03_account_1",
+          "books": 24,
+          "webps": 10514,
+          "bytes": 1419926452,
+          "sha256": "600fe239d1a8c4afe9bd596db3e3ac685f9054d4b6a5ec67c5a208199923f202",
+          "uploaded_at": "2026-12-31T08:52:14Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/maktaba-webps-wave03/wave03_account_1_webps.zip",
+          "status": "uploaded"
+        },
+        "wave03_account_2_webps.zip": {
+          "batch_id": "wave03_account_2",
+          "books": 27,
+          "webps": 11678,
+          "bytes": 1671278324,
+          "sha256": "9635b8adfaad47d0ea96cba2f48af2120f6e507f514b4cd6a6e63a28ae0ad73b",
+          "uploaded_at": "2026-12-31T09:30:35Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/maktaba-webps-wave03/wave03_account_2_webps.zip",
+          "status": "uploaded"
+        }
+      }
     },
     "maktaba-webps-wave04": {
       "title": "Maktaba v2.0 WebPs — Wave 04 (All 4 Complete Accounts)",
