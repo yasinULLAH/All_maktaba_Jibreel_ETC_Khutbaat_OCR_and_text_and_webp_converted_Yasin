@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "repository": "yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin",
-  "updated_at": "2026-12-31T05:53:55.507452+00:00",
+  "updated_at": "2026-12-31T06:43:31.184799+00:00",
   "policy": {
     "archive_format": "ZIP_STORED",
     "internal_path_template": "books/<slug>/pages/page-XXXX.webp",
@@ -56,7 +56,7 @@
     "maktaba-webps-wave01": {
       "title": "Maktaba v2.0 WebPs — Wave 01 (Complete Accounts 1 & 3)",
       "status": "pending",
-      "url": "",
+      "url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/tag/maktaba-webps-wave01",
       "batches_included": [
         "wave01_account_1",
         "wave01_account_3"
@@ -65,7 +65,28 @@
         "wave01_account_2": "missing malfoozat-e-hakeem-ul-ummat-vol-30 WebPs (corrupt REMAIN_ACC4 part01)",
         "wave01_account_4": "missing 4 kaleed-e-masnavi vols WebPs (corrupt REMAIN_ACC4 parts 01/02)"
       },
-      "assets": {}
+      "assets": {
+        "wave01_account_1_webps_part1_of_2.zip": {
+          "batch_id": "wave01_account_1",
+          "books": 21,
+          "webps": 7194,
+          "bytes": 1178923872,
+          "sha256": "c91f2eacd5aac8f0815487f035257958d00cb9d3b3c25d1f50ee736999f68ada",
+          "uploaded_at": "2026-12-31T06:23:57Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/maktaba-webps-wave01/wave01_account_1_webps_part1_of_2.zip",
+          "status": "uploaded"
+        },
+        "wave01_account_1_webps_part2_of_2.zip": {
+          "batch_id": "wave01_account_1",
+          "books": 17,
+          "webps": 7463,
+          "bytes": 1218662314,
+          "sha256": "3c1a16330f6d2729bcd7f370015d3c9c7eaaa850f22bb1311e505bd0710993b5",
+          "uploaded_at": "2026-12-31T06:43:28Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/maktaba-webps-wave01/wave01_account_1_webps_part2_of_2.zip",
+          "status": "uploaded"
+        }
+      }
     },
     "maktaba-webps-wave02": {
       "title": "Maktaba v2.0 WebPs — Wave 02 (All 4 Complete Accounts)",
