@@ -97,7 +97,7 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
    python -u scripts\build_sqlite.py
    ```
 4. Verify `reports\audit_report.json` and `db\maktaba.sqlite` row counts.
-5. Delete the extracted ZIPs from `results/` only after confirming `audit_library.py` shows the new books extracted cleanly.
+5. **Automatically delete** every verified-clean, fully extracted ZIP from `results/` once `audit_library.py` / `audit_category.py` confirms clean extraction (never touch active `*.crdownload` / `*.part` / `*.tmp`, newly arrived unprocessed ZIPs, or partially corrupt ZIPs awaiting re-download without confirming).
 6. Update the status table in this `GEMINI.md` and regenerate `MISSING_AND_ISSUES_GEMINI_PROMPT.txt` if gaps remain.
 
 ## 5. SQLite Database (`db/maktaba.sqlite`)
