@@ -1,0 +1,425 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "WAVE04_ACCOUNT_1",
+  "slug": "aasar-e-muhabbat-e-ilahiyya",
+  "title_ur": "آثار محبت الہیہ",
+  "title_en": "Aasar-e-Muhabbat-e-Ilahiyya",
+  "author_ur": "مولانا شاہ حکیم محمد اختر رحمۃ اللہ علیہ",
+  "language": "ur",
+  "direction": "rtl",
+  "total_pages": 34,
+  "text_pages": 17,
+  "blank_pages": [],
+  "char_count": 23936,
+  "page_offset": 1,
+  "toc": [
+    {
+      "title_ur": "کام رونے ہی سے بنتا ہے",
+      "title_en": "Success Comes Through Weeping",
+      "title_ar": "النجاح بالبكاء",
+      "title_roman": "Kaam Rone Hi Se Banta Hai",
+      "printed_page": 5,
+      "page": 6,
+      "level": 1
+    },
+    {
+      "title_ur": "علاماتِ قبولیتِ توبہ",
+      "title_en": "Signs of Acceptance of Repentance",
+      "title_ar": "علامات قبول التوبة",
+      "title_roman": "Alamat-e-Qabooliyat-e-Tawba",
+      "printed_page": 7,
+      "page": 8,
+      "level": 1
+    },
+    {
+      "title_ur": "حدیثِ پاک میں اہلِ اللہ کے پاس قبولیتِ توبہ کا واقعہ",
+      "title_en": "Hadith Incident of Accepted Repentance in the Company of the Righteous",
+      "title_ar": "قصة قبول التوبة عند أهل الله في الحديث",
+      "title_roman": "Hadith-e-Pak Mein Ahl-e-Allah Ke Paas Qabooliyat-e-Tawba Ka Waqia",
+      "printed_page": 10,
+      "page": 11,
+      "level": 1
+    },
+    {
+      "title_ur": "نیک اعمال کا صدور توفیق الٰہی سے ہوتا ہے",
+      "title_en": "Good Deeds Occur by Divine Enablement",
+      "title_ar": "صدور الأعمال الصالحة بتوفيق الله",
+      "title_roman": "Nek Amaal Ka Sudoor Tawfeeq-e-Ilahi Se Hota Hai",
+      "printed_page": 11,
+      "page": 12,
+      "level": 1
+    },
+    {
+      "title_ur": "شیخ سے نفع کا دارومدار روحانی مناسبت پر ہے",
+      "title_en": "Benefit from a Shaykh Depends on Spiritual Affinity",
+      "title_ar": "الانتفاع بالشيخ منوط بالمناسبة الروحية",
+      "title_roman": "Shaykh Se Nafa Ka Daromadar Roohani Munasabat Par Hai",
+      "printed_page": 11,
+      "page": 12,
+      "level": 1
+    },
+    {
+      "title_ur": "اہلِ اللہ کے تذکرہ سے اللہ کی رحمت نازل ہوتی ہے",
+      "title_en": "Divine Mercy Descends at the Mention of the Righteous",
+      "title_ar": "نزول الرحمة عند ذكر الصالحين",
+      "title_roman": "Ahl-e-Allah Ke Tazkirah Se Allah Ki Rahmat Nazil Hoti Hai",
+      "printed_page": 12,
+      "page": 13,
+      "level": 1
+    },
+    {
+      "title_ur": "اللہ تعالیٰ سے ناامیدی حرام ہے",
+      "title_en": "Despairing of Allah Is Forbidden",
+      "title_ar": "اليأس من الله حرام",
+      "title_roman": "Allah Ta'ala Se Na-Umeedi Haram Hai",
+      "printed_page": 13,
+      "page": 14,
+      "level": 1
+    },
+    {
+      "title_ur": "کسی کو حقیر سمجھنا حرام ہے",
+      "title_en": "Despising Anyone Is Forbidden",
+      "title_ar": "تحقير أي شخص حرام",
+      "title_roman": "Kisi Ko Haqeer Samajhna Haram Hai",
+      "printed_page": 14,
+      "page": 15,
+      "level": 1
+    },
+    {
+      "title_ur": "خواجہ صاحب کے نعتیہ کلام کی اثر آفرینی",
+      "title_en": "Impact of Khwaja Sahib's Devotional Poetry",
+      "title_ar": "تأثير شعر الخواجة في المدح النبوي",
+      "title_roman": "Khwaja Sahib Ke Naatiya Kalam Ki Asar-Afreeni",
+      "printed_page": 15,
+      "page": 16,
+      "level": 1
+    },
+    {
+      "title_ur": "روضۂ مبارک پر حاضری کا ایک ادب",
+      "title_en": "An Etiquette of Visiting the Blessed Chamber",
+      "title_ar": "أدب زيارة الروضة المباركة",
+      "title_roman": "Rawza-e-Mubarak Par Haziri Ka Aik Adab",
+      "printed_page": 17,
+      "page": 18,
+      "level": 1
+    },
+    {
+      "title_ur": "صحبتِ اولیاء روحانی حیات کا ذریعہ ہے",
+      "title_en": "Company of the Saints Is a Source of Spiritual Life",
+      "title_ar": "صحبة الأولياء سبب الحياة الروحية",
+      "title_roman": "Sohbat-e-Awliya Roohani Hayat Ka Zariya Hai",
+      "printed_page": 17,
+      "page": 18,
+      "level": 1
+    },
+    {
+      "title_ur": "جگر صاحب کی حضرت تھانوی سے چار دعاؤں کی درخواست",
+      "title_en": "Jigar Sahib's Request for Four Prayers from Hazrat Thanvi",
+      "title_ar": "طلب جگر صاحب أربع دعوات من الشيخ التهانوي",
+      "title_roman": "Jigar Sahib Ki Hazrat Thanvi Se Char Duaon Ki Darkhwast",
+      "printed_page": 18,
+      "page": 19,
+      "level": 1
+    },
+    {
+      "title_ur": "جگر صاحب کی سردار عبد الرب نشتر سے ملاقات",
+      "title_en": "Jigar Sahib's Meeting with Sardar Abdur Rab Nishtar",
+      "title_ar": "لقاء جگر صاحب مع سردار عبد الرب نشتر",
+      "title_roman": "Jigar Sahib Ki Sardar Abdur Rab Nishtar Se Mulaqat",
+      "printed_page": 19,
+      "page": 20,
+      "level": 1
+    },
+    {
+      "title_ur": "اللہ تعالیٰ کی اپنے اولیاء پر نوازش و عنایات",
+      "title_en": "Allah's Favors and Kindnesses upon His Friends",
+      "title_ar": "ألطاف الله وعنايته بأوليائه",
+      "title_roman": "Allah Ta'ala Ki Apne Awliya Par Nawazish-o-Inayat",
+      "printed_page": 20,
+      "page": 21,
+      "level": 1
+    },
+    {
+      "title_ur": "اللہ تک پہنچنے کا مختصر راستہ",
+      "title_en": "The Short Path to Reaching Allah",
+      "title_ar": "الطريق المختصر إلى الله",
+      "title_roman": "Allah Tak Pahunchnay Ka Mukhtasar Rasta",
+      "printed_page": 21,
+      "page": 22,
+      "level": 1
+    },
+    {
+      "title_ur": "دین میں ہر ایک کی اتباع نہیں",
+      "title_en": "Not Everyone Is to Be Followed in Religion",
+      "title_ar": "لا يُتبع كل أحد في الدين",
+      "title_roman": "Deen Mein Har Aik Ki Ittiba Nahin",
+      "printed_page": 22,
+      "page": 23,
+      "level": 1
+    },
+    {
+      "title_ur": "جگر صاحب کی قبولیتِ دعا کے آثار",
+      "title_en": "Signs of Acceptance of Prayers for Jigar Sahib",
+      "title_ar": "آثار قبول الدعاء لجگر صاحب",
+      "title_roman": "Jigar Sahib Ki Qabooliyat-e-Dua Ke Aasar",
+      "printed_page": 22,
+      "page": 23,
+      "level": 1
+    },
+    {
+      "title_ur": "اطاعتِ خدا میں موت کی حیاتِ معصیت پر فضیلت",
+      "title_en": "Virtue of Death in Obedience to Allah over a Life of Sin",
+      "title_ar": "فضل الموت في طاعة الله على الحياة في المعصية",
+      "title_roman": "Ita'at-e-Khuda Mein Maut Ki Hayat-e-Ma'siyat Par Fazeelat",
+      "printed_page": 23,
+      "page": 24,
+      "level": 1
+    },
+    {
+      "title_ur": "مسلمانوں کے زوال کا اہم سبب حُبِّ دنیا ہے",
+      "title_en": "Love of the World Is the Main Cause of Muslims' Decline",
+      "title_ar": "حب الدنيا السبب الرئيسي لتدهور المسلمين",
+      "title_roman": "Musalmanon Ke Zawal Ka Aham Sabab Hubb-e-Dunya Hai",
+      "printed_page": 25,
+      "page": 26,
+      "level": 1
+    },
+    {
+      "title_ur": "دنیا سے دل نہ لگانے کا طریقہ",
+      "title_en": "How Not to Attach One's Heart to the World",
+      "title_ar": "طريقة عدم التعلق بالدنيا",
+      "title_roman": "Dunya Se Dil Na Lagane Ka Tareeqa",
+      "printed_page": 25,
+      "page": 26,
+      "level": 1
+    },
+    {
+      "title_ur": "اللہ کی اطاعت میں مخلوق کے طعنوں سے نہ گھبرائیں",
+      "title_en": "Do Not Fear People's Taunts in Obeying Allah",
+      "title_ar": "لا تخشَ لوم اللائمين في طاعة الله",
+      "title_roman": "Allah Ki Ita'at Mein Makhlooq Ke Ta'non Se Na Ghabrayein",
+      "printed_page": 26,
+      "page": 27,
+      "level": 1
+    },
+    {
+      "title_ur": "آثارِ محبتِ الٰہیہ",
+      "title_en": "Signs of Divine Love",
+      "title_ar": "آثار المحبة الإلهية",
+      "title_roman": "Aasar-e-Muhabbat-e-Ilahiyya",
+      "printed_page": 27,
+      "page": 28,
+      "level": 1
+    },
+    {
+      "title_ur": "خدا کو ہر حال میں یاد رکھیں",
+      "title_en": "Remember Allah in Every Condition",
+      "title_ar": "اذكر الله في كل حال",
+      "title_roman": "Khuda Ko Har Haal Mein Yaad Rakhein",
+      "printed_page": 28,
+      "page": 29,
+      "level": 1
+    },
+    {
+      "title_ur": "اشاعتِ دین کا ایک سہل طریقہ",
+      "title_en": "An Easy Way to Spread Religion",
+      "title_ar": "طريقة سهلة لنشر الدين",
+      "title_roman": "Isha'at-e-Deen Ka Aik Sahl Tareeqa",
+      "printed_page": 29,
+      "page": 30,
+      "level": 1
+    }
+  ],
+  "cover_thumb_b64": "data:image/webp;base64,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",
+  "pages": [
+    {
+      "page": 1,
+      "printed_page": null,
+      "text": "سلسلہ مواعظ حسنہ نمبر ۱۱۹\nآثارِ محبتِ الٰہیہ\nشیخ العرب والعجم عارف باللہ مجددِ زمانہ حضرت اقدس مولانا شاہ حکیم محمد اختر صاحب رحمۃ اللہ علیہ\nخانقاہ امدادیہ اشرفیہ، گلشن اقبال، کراچی"
+    },
+    {
+      "page": 2,
+      "printed_page": 1,
+      "text": "علاماتِ ولایت | ۱\n\nسلسلہ مواعظ حسنہ نمبر ۱۱۹\nآثارِ محبتِ الٰہیہ\n\nشیخ العرب والعجم عارف باللہ مجددِ زمانہ حضرت اقدس مولانا شاہ حکیم محمد اختر صاحب رحمۃ اللہ علیہ\n\nحسبِ ہدایت و ارشاد\nحکیم الامت حضرت اقدس مولانا شاہ حکیم محمد مظہر صاحب دامت برکاتہم"
+    },
+    {
+      "page": 3,
+      "printed_page": 2,
+      "text": "علاماتِ ولایت | ۲\n\nبفیضِ صحبتِ ابرار یہ دردِ محبت ہے | محبت تیرا صدقہ ہے ثمر ہیں تیرے نازوں کے\nبہ امیدِ نصیحت دوستو اس کی اشاعت ہے | جو میں یہ نشر کرتا ہوں خزانے تیرے رازوں کے\n\nانتساب\nشیخ العرب والعجم عارف باللہ مجددِ زمانہ حضرت اقدس مولانا شاہ حکیم محمد اختر صاحب رحمۃ اللہ علیہ\nکے ارشاد کے مطابق حضرت والا رحمۃ اللہ علیہ کی جملہ تصانیف و تالیفات\n\nمحی السنۃ حضرت مولانا شاہ ابرار الحق صاحب رحمۃ اللہ علیہ\nاور\nحضرت اقدس مولانا شاہ عبد الغنی صاحب پھولپوری رحمۃ اللہ علیہ\nاور\nحضرت مولانا شاہ محمد احمد صاحب رحمۃ اللہ علیہ\nکی\nصحبتوں کے فیوض و برکات کا مجموعہ ہیں"
+    },
+    {
+      "page": 4,
+      "printed_page": 3,
+      "text": "علاماتِ ولایت | ۳\n\nضروری تفصیل\nوعظ: آثارِ محبتِ الٰہیہ\nواعظ: عارف باللہ مجددِ زمانہ حضرت اقدس مولانا شاہ حکیم محمد اختر صاحب رحمۃ اللہ علیہ\nتاریخ وعظ: ۱۵؍ ربیع الاول ۱۴۰۹ھ مطابق ۲۸؍ اکتوبر ۱۹۸۸ء\nترتیب و تصحیح: جناب سید عمران فیصل صاحب (خلیفہ مجازِ بیعت حضرت والا رحمۃ اللہ علیہ)\nتاریخ اشاعت: ۲۹؍ رجب ۱۴۳۶ھ مطابق ۱۹؍ مئی ۲۰۱۵ء\nزیر اہتمام: شعبہ نشر و اشاعت، خانقاہ امدادیہ اشرفیہ، گلشن اقبال، بلاک ۲، کراچی\nپوسٹ بکس: 11182 رابطہ: +92.21.34972080 اور +92.316.7771051\nای میل: khanqah.ashrafia@gmail.com\nناشر: کتب خانہ مظہری، گلشن اقبال، بلاک ۲، کراچی، پاکستان\n\nقارئین و محبین سے گزارش\nخانقاہ امدادیہ اشرفیہ کراچی اپنی زیر نگرانی شیخ العرب والعجم عارف باللہ حضرت اقدس مولانا شاہ حکیم محمد اختر صاحب نور اللہ مرقدہ کی شائع کردہ تمام کتابوں کی ان کی طرف منسوب ہونے کی ضمانت دیتا ہے۔ خانقاہ امدادیہ اشرفیہ کی تحریری اجازت کے بغیر شائع ہونے والی کسی بھی تحریر کے مستند اور حضرت والا رحمۃ اللہ علیہ کی طرف منسوب ہونے کی ذمہ داری خانقاہ امدادیہ اشرفیہ کی نہیں۔\n\nاس بات کی حتی الوسع کوشش کی جاتی ہے کہ شیخ العرب والعجم عارف باللہ مجددِ زمانہ حضرت اقدس مولانا شاہ حکیم محمد اختر صاحب نور اللہ مرقدہ کی کتابوں کی طباعت اور پروف ریڈنگ معیاری ہو۔ الحمد للہ! اس کام کی نگرانی کے لیے خانقاہ امدادیہ اشرفیہ کے شعبہ نشر و اشاعت میں مختلف علماء اور ماہرین دینی جذبے اور لگن کے ساتھ اپنی خدمات سرانجام دے رہے ہیں۔ اس کے باوجود کوئی غلطی نظر آئے تو ازراہِ کرم مطلع فرمائیں تاکہ آئندہ اشاعت میں درست ہو کر آپ کے لیے صدقہ جاریہ ہو سکے۔\n\n(مولانا) محمد اسماعیل\nنبیرہ و خلیفہ مجازِ بیعت حضرت والا رحمۃ اللہ علیہ\nناظم شعبہ نشر و اشاعت، خانقاہ امدادیہ اشرفیہ"
+    },
+    {
+      "page": 5,
+      "printed_page": 4,
+      "text": "علاماتِ ولایت | ۴\n\nعنوانات\nکام رونے ہی سے بنتا ہے ..... ۵\nعلاماتِ قبولیتِ توبہ ..... ۷\nحدیثِ پاک میں اہلِ اللہ کے پاس قبولیتِ توبہ کا واقعہ ..... ۱۰\nنیک اعمال کا صدور توفیق الٰہی سے ہوتا ہے ..... ۱۱\nشیخ سے نفع کا دارومدار روحانی مناسبت پر ہے ..... ۱۱\nاہلِ اللہ کے تذکرہ سے اللہ کی رحمت نازل ہوتی ہے ..... ۱۲\nاللہ تعالیٰ سے ناامیدی حرام ہے ..... ۱۳\nکسی کو حقیر سمجھنا حرام ہے ..... ۱۴\nخواجہ صاحب کے نعتیہ کلام کی اثر آفرینی ..... ۱۵\nروضۂ مبارک پر حاضری کا ایک ادب ..... ۱۷\nصحبتِ اولیاء روحانی حیات کا ذریعہ ہے ..... ۱۷\nجگر صاحب کی حضرت تھانوی سے چار دعاؤں کی درخواست ..... ۱۸\nجگر صاحب کی سردار عبد الرب نشتر سے ملاقات ..... ۱۹\nاللہ تعالیٰ کی اپنے اولیاء پر نوازش و عنایات ..... ۲۰\nاللہ تک پہنچنے کا مختصر راستہ ..... ۲۱\nدین میں ہر ایک کی اتباع نہیں ..... ۲۲\nجگر صاحب کی قبولیتِ دعا کے آثار ..... ۲۲\nاطاعتِ خدا میں موت کی حیاتِ معصیت پر فضیلت ..... ۲۳\nمسلمانوں کے زوال کا اہم سبب حُبِّ دنیا ہے ..... ۲۵\nدنیا سے دل نہ لگانے کا طریقہ ..... ۲۵\nاللہ کی اطاعت میں مخلوق کے طعنوں سے نہ گھبرائیں ..... ۲۶\nآثارِ محبتِ الٰہیہ ..... ۲۷\nخدا کو ہر حال میں یاد رکھیں ..... ۲۸\nاشاعتِ دین کا ایک سہل طریقہ ..... ۲۹"
+    },
+    {
+      "page": 6,
+      "printed_page": 5,
+      "text": "علاماتِ ولایت | ۵\n\nآثارِ محبتِ الٰہیہ\nاَلْحَمْدُ لِلّٰهِ وَكَفٰى وَسَلَامٌ عَلٰى عِبَادِهِ الَّذِيْنَ اصْطَفٰى اَمَّا بَعْدُ\n\nکام رونے ہی سے بنتا ہے\nبیان شروع کرنے سے پہلے ایک گزارش کرتا ہوں کہ جو خواتین اپنے ساتھ چھوٹے بچوں کو لاتی ہیں، جب وہ روتے ہیں تو سننے والوں کے مضمون سننے میں خلل پڑتا ہے۔ اس لیے اپنے ساتھ ان کے لیے کوئی بسکٹ ٹافی بھی لائیں کیوں کہ بچوں کا لانا بھی ضروری ہے اور مضمون سننا بھی ضروری ہے، اس لیے ایک بسکٹ ان کو دے دیا تو وہ خوش ہو جائیں گے، ایک بسکٹ یا ایک ٹافی بچوں کے آنسو سے زیادہ قیمتی نہیں ہوتے، بسکٹ ٹافی سے بچے بہل جاتے ہیں۔\n\nبچوں کے رونے پر ایک بات یاد آئی۔ مفتی اعظم پاکستان مفتی محمد شفیع صاحب رحمۃ اللہ علیہ نے فرمایا کہ میں اپنی پڑھائی کے زمانے میں اپنے استاد مولانا اصغر میاں صاحب دیوبندی رحمۃ اللہ علیہ کے پاس بیٹھا ہوا تھا تو ایک خاتون اپنے بچہ کو لے کر آئیں اور کہا کہ حضرت جی! یہ بہت روتا ہے، اس کو نہ رونے کا تعویذ دے دیجیے، تو حضرت نے ہنس کر فرمایا کہ رونا تو ہم بڑوں کو چاہیے لیکن جب ہم بڑے نہیں رو رہے ہیں تو اگر یہ بچے بھی نہیں روئیں گے تو اللہ تعالیٰ کی رحمت کیسے نازل ہوگی۔\n\nایک بزرگ تھے جو اپنے نیک دوستوں سے مہمانوں کے لیے کچھ قرض لے لیا کرتے تھے۔ مولانا رومی رحمۃ اللہ علیہ نے مثنوی مولانا روم میں اس قصے کو بیان فرمایا ہے کہ جب ان کا آخری وقت آیا تو لوگوں نے محسوس کر لیا کہ شاید بڑے میاں اب بچیں گے نہیں لہٰذا سب جمع ہوگئے کہ ہمارا قرضہ واپس کرو کیوں کہ ایسے آثار نظر آ رہے ہیں کہ آپ قبرستان میں لیٹنے جا رہے ہیں لہٰذا ہمارا قرضہ واپس کیجیے جو آپ نے مہمانوں کے لیے، خانقاہ کے"
+    },
+    {
+      "page": 7,
+      "printed_page": 6,
+      "text": "علاماتِ ولایت | ۶\n\nلیے لیا تھا۔ حضرت سب کی باتیں سن کر خاموش ہوگئے کہ میرے چل چلاؤ کا وقت آیا تو ان کو میری محبت سے زیادہ اپنا پیسہ محبوب معلوم ہو رہا ہے۔ بعض لوگوں کو اپنا پیسہ زیادہ محبوب ہوتا ہے اور اس کے مقابلے میں کسی سے لاکھ محبت ہو چاہے وہ کتنا ہی بڑا ولی اللہ ہو مگر جب پیسے کا معاملہ آتا ہے تب وہ کہتے ہیں، سب سے بڑا روپیہ۔\n\nایک شخص کا کتا مر رہا تھا تو وہ رونے لگا، کسی نے پوچھا کہ کیوں رو رہے ہو؟ کہا کہ اس لیے رو رہا ہوں کہ میرا دس برس کا پالتو کتا بھوک سے مر رہا ہے۔ اس نے کہا کہ آپ کے سر پر جو ٹوکرا روٹیوں سے بھرا ہوا رکھا ہے اس ٹوکرے سے ایک روٹی نکال کر کتے کو دے دو۔ اس نے کہا کہ آنسو مفت کے ہیں، آنسو میں پیسے نہیں لگتے لیکن روٹیاں ہم نے پیسوں سے خریدی ہیں۔ بعض لوگوں میں اشکباری کا مادہ زیادہ ہوتا ہے مگر پیسے سے یاری بھی غضب کی ہوتی ہے۔\n\nتو ان بزرگ کے پاس قرض کا تقاضا کرنے والے بیٹھے ہوئے تھے، اتنے میں ایک حلوہ فروش کا بچہ آیا، اس کے ابا نے حلوہ بنا کر اس کو کہا کہ حلوہ بیچ کر کچھ پیسے کما لاؤ، اب ہم بوڑھے ہوگئے ہیں لہٰذا تم بھی کچھ کماؤ۔ جب اس نے آواز لگائی کہ حلوہ لے لو! تو بڑے میاں نے منہ سے چادر ہٹائی، پہلے چادر اوڑھے ہوئے تھے تاکہ کوئی شخص ہم سے کچھ مانگے نہیں، یہ لوگ اتنا تو خیال کریں گے کہ شیخ جب چادر سے منہ چھپائے ہوئے اللہ تعالیٰ کے ساتھ مشغول ہیں تو ان کو اپنی طرف مشغول نہ کریں، یہ تو گستاخی ہو جائے گی چناں چہ وہ باادب بیٹھے انتظار کریں گے کہ شیخ چادر ہٹائے تو ہم ان سے تقاضا کریں۔ جب حلوہ بیچنے والے بچہ کی آواز آئی تو شیخ نے اپنے منہ سے چادر ہٹائی اور بچے سے کہا کہ سب مہمانوں کو حلوہ کھلاؤ۔ بچے نے سوچا سبحان اللہ! ایسا ہول سیل ریٹ، تھوک کے بھاؤ سے ہمارا حلوہ اور کہاں بکے گا، ہم تو دو چار آنے کا بیچ دیتے، گھنٹوں الگ پریشان ہوتے، یہاں تو اتنا سارا مجمع کھائے گا تو سب پیسے ابھی مل جائیں گے۔ جب سب حلوہ کھا چکے تو وہ بزرگ پھر چادر اوڑھ کے لیٹ گئے، اب اور لوگوں نے تو صبر کیا مگر اس لڑکے نے چلانا شروع کر دیا کہ میرا بابا مجھے مارے گا، بڑے میاں میرے پیسے دو، اور پھر رونا شروع کر دیا کہ ہائے میں مر گیا۔ جب بچہ بہت رویا، تو بڑے میاں نے اللہ میاں سے دعا کی کہ اے خدا! اب تک کوئی رونے والا نہیں تھا، اب رونے والا بھی آگیا، اب تو رحمت نازل کر دیجیے، اتنا کہنا تھا کہ ایک شخص آیا اور جتنا قرضہ تھا اسی حساب سے گن کے لایا اور حلوہ"
+    },
+    {
+      "page": 8,
+      "printed_page": 7,
+      "text": "علاماتِ ولایت | ۷\n\nوالے کے پیسہ الگ لایا، اللہ تعالیٰ نے اس کو خواب میں بتا دیا تھا کہ میرا ایک بندہ مقروض ہے اور چلتے چلتے بوقت نزع بھی حلوہ والے کا قرض الگ چڑھا لیا لہٰذا اس کا سب قرض ادا کر دو، جب وہ صاحب آئے اور کہا کہ حضرت! آپ کا کتنا قرضہ ہے؟ تو فرمایا کہ بھئی انہیں لوگوں سے پوچھ لو۔ تو جس کا جتنا قرضہ تھا اس نے بتا دیا، اس آدمی نے سب کو اسی حساب سے رقم دے دی، اب حلوہ والے نے کہا کہ میرا پیسہ؟ انہوں نے کہا یہ تمہارا الگ رکھا ہے۔ تب بڑے میاں نے اللہ تعالیٰ سے پوچھا کہ میں اتنی دیر سے دعا کر رہا تھا مگر آپ نے حلوہ والے بچہ کے رونے بعد رحمت نازل کی؟ تو آسمان سے آواز آئی۔ اس الہامی آواز کو مولانا رومی رحمۃ اللہ علیہ نے اپنے شعر میں پیش کر دیا۔\nچوں نہ گرید طفل کے جوشد لبن\nجب تک بچہ نہیں روتا ماں کی چھاتی میں دودھ نہیں اُترتا، بچے کا رونا اس کی حیات کی علامت ہے، کسی کے گھر میں بچہ پیدا ہو جائے اور رونے کی آواز نہ آئے تو سب گھر والے کہتے ہیں خدا خیر کرے کہیں بچہ مردہ تو پیدا نہیں ہوا۔\n\nعلاماتِ قبولیتِ توبہ\nآج بھی جو لوگ اللہ تعالیٰ کے سامنے نہیں روتے وہ روحانی حیات سے محروم ہیں، ان کو حیاتِ ایمانی حاصل نہیں، جس دن اپنے گناہوں کو یاد کر کے اللہ تعالیٰ سے رونا شروع کر دیں سمجھ لیجیے کہ اب آپ زندہ ہوگئے۔ مشکوٰۃ شریف کی روایت ہے إِنَّ اللَّهَ يُحِبُّ الْعَبْدَ الْمُؤْمِنَ الْمُفَتَّنَ التَّوَّابَ اللہ تعالیٰ اس مؤمن بندے کو محبوب رکھتے ہیں جو آزمائش میں ہو اور توبہ کرے۔ یعنی جب اس کی توبہ ٹوٹ جاتی ہے پھر سے کمر کس کے باندھتا ہے اور روتا ہے کہ اب کوئی خطا نہیں کروں گا لیکن بشریت کی بنا پر اگر پھر اس سے خطا ہو جاتی ہے، کسی فتنہ میں مبتلا ہو جاتا ہے تو پھر اللہ سے روتا ہے، التَّوَّاب ہے یعنی بہت روتا ہے، بہت توبہ کرتا ہے، لہٰذا مایوس نہیں ہونا چاہیے۔ اس حدیث میں تین صفات بیان ہوئی ہیں کہ مؤمن\n\nحاشیہ:\n1 مشکوٰۃ المصابیح: ۲۰۶/۱، باب الاستغفار والتوبۃ، المکتبۃ القدیمیۃ"
+    },
+    {
+      "page": 9,
+      "printed_page": 8,
+      "text": "علاماتِ ولایت | ۸\n\nہو، متقی ہو اور التَّوَّاب ہو، ایسے بندے کو اللہ تعالیٰ محبوب رکھتے ہیں۔\n\nایک مرتبہ میں ہر دوئی حاضر ہوا تو میرے شیخِ ثانی مولانا شاہ ابرار الحق صاحب دامت برکاتہم کے والد کے دوستوں میں سے ایک بڑے میاں تھے، انہوں نے حضرت سے کہا کہ مولانا! میں تو بالکل ناکام اور نامراد مر رہا ہوں، میرا کیا حال ہوگا؟ حضرت نے فرمایا کہ:\nجو ناکام ہوتا رہے عمر بھر بھی\nبہر حال کوشش تو عاشق نہ چھوڑے\nیہ رشتہ محبت کا قائم ہی رکھے\nجو سو بار ٹوٹے تو سو بار جوڑے\n\nاس کو یوں سمجھیے کہ جب کوئی بادشاہ آپ کو بلائے پھر دوبارہ بلائے تو سمجھ لیجیے کہ اس کا پہلا جانا قبول ہے ورنہ اگر ناراض ہو جاتا تو پھر دوبارہ اپنے گھر میں گھسنے نہیں دیتا۔ جس کی نماز قبول ہو جاتی ہے اسی کو اللہ دوسرے وقت میں نماز پڑھنے کی توفیق دیتا ہے، اگر ہم نے فجر پڑھ لی اور ظہر بھی پڑھ لی تو ظہر پڑھنا فجر کی قبولیت کی علامت ہے۔ ایسے ہی جس شخص نے اللہ سے رو رو کر توبہ کر لی اس کے بعد اس سے پھر وہی خطا ہوگئی جس سے اس نے توبہ کی لیکن وہ پھر دو رکعات پڑھ کر اللہ سے زار و قطار رو رہا ہے، گریہ وزاری کر رہا ہے تو یہ پہلی توبہ کی قبولیت کی علامت ہے، اگر اس کی پہلی توبہ قبول نہ ہوئی ہوتی تو دوسری دفعہ اس کو توبہ کی توفیق نہ ہوتی۔ انسان تو کہہ دیتا ہے کہ خبردار! اب کبھی معافی نہیں ہوگی، اب میرے پاس آنا بھی نہیں، لیکن جب بندہ اللہ تعالیٰ کی بارگاہ میں توبہ کرتا ہے تو یہ علامت ہے کہ اس کی پہلی توبہ قبول ہے ورنہ دوسری توبہ کی توفیق نہ ہوتی، یہ قرآن پاک کا نصِ قطعی ہے، اللہ پاک نے فرمایا إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ يُحِبُّ فعل مضارع ہے اور مضارع میں دو زمانے ہیں، ایک حال اور ایک استقبال یعنی حال کا زمانہ بھی ہوتا ہے اور مستقبل کا زمانہ بھی ہوتا ہے۔ اللہ تعالیٰ فرماتے ہیں کہ اللہ توبہ کرنے والوں سے محبت فرماتے ہیں اور فرماتے رہیں\n\nحاشیہ:\n2 البقرۃ: ۲۲۲"
+    },
+    {
+      "page": 10,
+      "printed_page": 9,
+      "text": "علاماتِ ولایت | ۹\n\nگے۔ یہاں مستقبل کے زمانہ کا ترجمہ ضروری ہے کیوں کہ مضارع میں دونوں زمانے ہوتے ہیں۔ اللہ تعالیٰ نے أَحَبَّ نہیں فرمایا يُحِبُّ فرمایا، أَحَبَّ فعل ماضی ہے جس کا مطلب ہے کہ اللہ تعالیٰ صرف ایک دفعہ توبہ قبول کر کے محبوب بنا لیتا ہے، مگر اللہ تعالیٰ نے صیغۂ مضارع استعمال فرمایا جس کے معنی یہ ہیں کہ بندہ مرتے دم تک ہزار بار بھی توبہ کرے گا تو اللہ تعالیٰ اس کی ہر توبہ قبول فرمائیں گے۔\n\nباز آ باز آ ہر آنچہ ہستی باز آ\nگر کافر و گبر و بت پرستی باز آ\nایں درگہِ ما درگہِ نومیدی نیست\nصد بار اگر توبہ شکستی باز آ\n\nباز آؤ، باز آؤ، اگر سو دفعہ توبہ ٹوٹ گئی تب بھی جس حالت میں ہو باز آؤ۔ کافر ہو، آتش پرست ہو، بت پرست ہو، سب کی توبہ قبول کرنے کے لیے اللہ کا دربار کھلا ہوا ہے۔ جب بندہ توبہ کرتا ہے تو اللہ تعالیٰ بہت خوش ہوتے ہیں۔ مشکوٰۃ شریف کی حدیث ہے، سرورِ عالم صلی اللہ علیہ وسلم فرماتے ہیں کہ ایک شخص اونٹ پر جا رہا تھا، اس کا کھانا پینا اس کے اونٹ پر لدا ہوا تھا، راستہ میں ایک جگہ وہ آرام کے لیے رُکا تو اس کی آنکھ لگ گئی، جب آنکھ کھلی تو دیکھا کہ اونٹ غائب ہے، اس نے سوچا کہ اب جنگل میں نہ تو کھانا ملے گا نہ پانی ملے گا، سارا سامان بھی اونٹ پر تھا، اس کا سارا زادِ راہ اور توشہ غائب ہوگیا، سواری بھی غائب ہوگئی، اس نے سوچا کہ اب تو مرنا ہی ہے لہٰذا کسی درخت کے سائے کے نیچے لیٹ جاؤ، کئی دن کا فاقہ ہوگا اور آخر میں روح نکل جائے گی، اب بھوک میں لیٹا سو رہا ہے، جب آنکھ کھلتی ہے تو دیکھتا ہے کہ میرا اونٹ واپس آگیا اور اس پر جو کچھ کھانا اور پانی تھا سب آگیا تو اس کو اتنی خوشی ہوئی کہ مارے خوشی کے اس نے کہا کہ اے اللہ! میں تیرا رب ہوں اور تو میرا بندہ ہے۔ اتنا خوش ہوا کہ دماغی توازن معتدل نہیں رہا، کہنا یہ چاہ رہا تھا کہ میں آپ کا بندہ ہوں اور آپ میرے رب ہیں، آپ نے ہم پر بڑی مہربانی فرمائی مگر مارے خوشی کے عقل میں اعتدال نہ رہا، خوشی کے غلبہ سے اس کے منہ سے یہ نکل گیا کہ اے اللہ! میں آپ کا رب آپ میرے بندے، لیکن اللہ نے اس پر اس کی گرفت نہیں کی کیوں کہ اس وقت مارے"
+    },
+    {
+      "page": 11,
+      "printed_page": 10,
+      "text": "۱۰\nعلاماتِ ولایت\n\nخوشی کے عقل ٹھکانے ہی نہیں ہے، اللہ تو دل کی کیفیت جانتا ہے کہ دل سے تو یہ کہنا چاہتا ہے کہ میں آپ کا بندہ ہوں لیکن منہ سے کچھ اور نکل رہا ہے۔ یہ انتہائی خوشی کی تعبیر ہے۔\n\nحدیثِ پاک میں اہلِ اللہ کے پاس قبولیتِ توبہ کا واقعہ\n\nسرورِ عالم صلی اللہ علیہ وسلم فرماتے ہیں کہ جب کوئی بندہ اپنی گناہ گار زندگی سے توبہ کرنے اہل اللہ کے پاس آتا ہے اور توبہ کرتا ہے کیوں کہ نیک بستی میں جا کر یا نیک بندوں کے پاس جا کر توبہ جلد قبول ہوتی ہے۔ اب اس کی دلیل بھی سن لیجیے۔ بخاری شریف کی روایت ہے کہ گناہ گاروں کی ایک بستی کا نام کفرہ تھا، (۳) وہاں ایک آدمی نے سو قتل کر دیئے، ایک عالم ربانی نے اس سے کہا کہ اس بستی میں جاؤ جہاں صالحین رہتے ہیں، جس کا نام نصرہ ہے، وہاں تمہاری توبہ قبول ہو گی، ابھی یہ اس بستی میں پہنچا بھی نہیں تھا، آدھے راستہ میں تھا کہ اس کی روح نکل گئی، انتقال ہو گیا، لیکن مرتے مرتے بھی اس نے اپنے سینے کو گھسیٹ کر اس بستی کے قریب کر دیا، تو اللہ تعالیٰ نے اسی ادا پر اس پر فضل کر دیا۔\n\nجب یہ مر گیا تو نیک اور بد دونوں قسم کے انسانوں کی روح نکالنے والے فرشتے آ گئے اور آپس میں جھگڑنے لگے کہ اس کی روح ہم لے کر جائیں گے، اللہ تعالیٰ نے فرشتوں سے کہا کہ زمین کو ناپ لو، اگر یہ گناہوں والی زمین یعنی کفرہ کے قریب ہے تو برے آدمی کی روح لے جانے والے فرشتے اس کی روح لائیں گے اور اگر یہ صالحین کی بستی یعنی نصرہ کے قریب ہے تو نیک آدمیوں کی روح لانے والے فرشتے اس کی روح لائیں گے، اب اِدھر فرشتے زمین ناپنے لگے اُدھر اللہ نے زمین کو حکم دیا کہ اے نیکوں والی بستی کی زمین تَقَرَّبِیْ قریب ہو جا اور جو گناہوں والی بستی کی زمین تھی اس کو اللہ نے حکم دیا تَبَاعَدِیْ دور ہو جا۔ جب فرشتوں نے زمین ناپی تو بروں کی بستی کفرہ سے اس کا فاصلہ زیادہ نکلا اور صالحین کی بستی نصرہ سے اس کا فاصلہ کم تھا چناں چہ نیک لوگوں کی روح لے جانے والے فرشتوں نے اس کی روح کو ہاتھوں ہاتھ لیا اور آسمان پر لے گئے۔ (۴)\n\n(۳) فتح الباری: ۶/۵۱۷، باب قولہ ام حسبت ان اصحب الکہف، دار المعرفۃ، بیروت\n(۴) صحیح البخاری: ۱/۴۹۳، باب حدیث الغار، المکتبۃ القدیمیۃ"
+    },
+    {
+      "page": 12,
+      "printed_page": 11,
+      "text": "۱۱\nعلاماتِ ولایت\n\nاس حدیث کی شرح میں محدثین فرماتے ہیں کہ کام تو اللہ پاک نے کر دیا پھر پیمائش کا کیا فائدہ ہوا؟ تو اس کا جواب یہ ہے کہ ہٰذَا فَضْلٌ فِیْ صُوْرَۃِ عَدْلٍ عدل کی صورت میں فضل پوشیدہ تھا، (۵) یعنی فرشتوں کے ذریعہ زمین کی پیمائش کرانا عدل ہے اور اپنے حکم سے زمین کو قریب کرنا فضل ہے۔ تو اللہ تعالیٰ کی یہ شان ہے:\n\nحسن کا انتظام ہوتا ہے\nعشق کا یوں ہی نام ہوتا ہے\n\nنیک اعمال کا صدور توفیقِ الٰہی سے ہوتا ہے\n\nہمارا آپ کا صرف نام ہے کہ ہم نماز پڑھتے ہیں حالاں کہ اللہ ہی مسجد میں بلاتا ہے، خدائے تعالیٰ ہی گناہوں سے نفرت و کراہت نصیب کرتے ہیں۔ جن پر فضل نہیں ہے وہ گٹر کی گندی نالیوں میں پڑے ہوئے ہیں، انہیں گناہ کی نحوست کا احساس بھی نہیں ہوتا۔ بس سارا کام اللہ تعالیٰ سے گڑگڑانے ہی سے بنتا ہے، ان ہی کے فضل سے تزکیہ نصیب ہوتا ہے لیکن اسباب کو اختیار کرنا چاہیے، اور اسباب میں سے یہ بھی ہے کہ نیک لوگوں کی بستی میں جاؤ، اہل اللہ کے پاس جاؤ، اگر اہل اللہ نہیں ملتے تو ان کے غلاموں کے پاس جاؤ، ان کے صحبت یافتہ لوگوں کے پاس جاؤ۔\n\nشیخ سے نفع کا دارومدار روحانی مناسبت پر ہے\n\nیہ بات اس لیے کہتا ہوں کہ بعض نادان لوگ حسد کی وجہ سے یا نادانی سے یہ کہتے ہیں کہ اختر لوگوں کو اپنی طرف بلاتا ہے، خود کو اللہ والا کہتا ہے۔ میں کہتا ہوں کہ اس نادانی اور حسد کا کیا ٹھکانہ ہے۔ میں جو بار بار کہتا ہوں کہ اللہ والوں کے پاس جاؤ یا ان کے غلاموں کے پاس جاؤ، تو غلام کا اشارہ اختر کی طرف ہوتا ہے، جس نے اللہ والوں کی صحبت اٹھائی ہے، میں اپنے کو اللہ والا نہیں کہتا، اللہ والوں کا غلام کہتا ہوں اور یہ کہتا ہوں کہ جس کو مجھ سے مناسبت\n\n(۵) فتح الباری: ۶/۵۱۷، باب قولہ ام حسبت ان اصحب الکہف، دار المعرفۃ، بیروت"
+    },
+    {
+      "page": 13,
+      "printed_page": 12,
+      "text": "۱۲\nعلاماتِ ولایت\n\nہے وہ میرے پاس آئے، یہ مطلب تھوڑی ہے کہ جو مرید اپنے شیخ کے پاس ہیں ان کو اپنی طرف کھینچ رہا ہوں۔ مجھے اس سے غرض نہیں ہے، مگر افسوس ہے کہ لوگ نادانی کی وجہ سے سمجھتے نہیں ہیں۔ حالاں کہ میں بارہا کہہ چکا ہوں کہ جس کو جہاں مناسبت ہو وہاں جائے۔\n\nجیسے حکیم کے مطب میں کچھ لوگ آتے ہیں، ان میں سے کچھ تو مریض ہوتے ہیں اور کچھ اس کے دوست ہوتے ہیں، اگر مریضوں کی ہدایت کے لیے کچھ کہا جاتا ہے اس کا یہ مطلب نہیں کہ حکیم سب کو کہہ رہا ہے، وہ تو صرف اپنے مریضوں کے لیے کہتا ہے۔ لہٰذا جو میرے دوست ہیں ان کو یہ نہیں سوچنا چاہیے کہ مجھے بھی مرید بنانے کی کوشش کی جا رہی ہے۔ میں پہلے بھی کہہ چکا ہوں کہ خانقاہ میں ہم نے کوئی فیکٹری نہیں لگائی ہے کہ خانقاہ میں آتے ہی آٹومیٹک مشین آپ کو مرید بنا دے گی، میں تو بعض لوگوں کو چھ چھ مہینے تک مرید نہیں کرتا۔\n\nحکیم الامت حضرت تھانوی رحمۃ اللہ علیہ فرماتے ہیں کہ میرے پاس بعض آدمی بالکل جنٹل مین داڑھی منڈائے ہوئے آئے مگر میرا دل ان کی طرف کھنچ گیا، روحانی مناسبت ہو گئی اور دل چاہتا تھا کہ کاش یہ بیعت کی درخواست کرے تو میں اسے مرید کر لوں اور بعض داڑھی والے اور بڑے ثقہ آئے مگر ان کے مزاج میں تکبر محسوس ہوا لہٰذا ان کی طرف دل نہیں کھنچا، ساری بات دل کی ہے، روحانی مناسبت کی ہے۔\n\nاہل اللہ کے تذکرہ سے اللہ کی رحمت نازل ہوتی ہے\n\nخیر تو میں عرض کر رہا تھا کہ نیک لوگوں میں، صالحین کی صحبتوں میں توبہ جلد قبول ہوتی ہے۔ اب میں مشکوٰۃ کی شرح سے حوالہ دیتا ہوں، یہ شرح گیارہ جلدوں میں ہے۔ ملا علی قاری رحمۃ اللہ علیہ فرماتے ہیں، اِنَّ الرَّحْمَۃَ تَنْزِلُ عِنْدَ ذِکْرِ الصّٰلِحِیْنَ اللہ کے نیک اور پیارے بندوں پر رحمت نازل ہوتی ہے، یہ بات کون کہہ رہا ہے؟ مشکوٰۃ کی شرح لکھنے والا، جنت المعلی حرم مکہ میں مدفون، مشکوٰۃ کی گیارہ جلدوں میں شرح لکھنے والا کہہ رہا ہے اِنَّ الرَّحْمَۃَ تَنْزِلُ عِنْدَ ذِکْرِ الصّٰلِحِیْنَ، صالحین بندوں کے تذکرہ سے اللہ کی رحمت نازل ہوتی ہے، فَضْلًا عِنْدَ وُجُوْدِہِمْ (۶) چہ جائیکہ جہاں وہ خود رہتے ہوں، جہاں صالحین خود\n\n(۶) مرقاۃ المفاتیح: ۵/۱۹۵، باب الدعوات، المکتبۃ الامدادیۃ، ملتان"
+    },
+    {
+      "page": 14,
+      "printed_page": 13,
+      "text": "۱۳\nعلاماتِ ولایت\n\nرہتے ہوں وہاں کتنی رحمت نازل ہو گی، جن کے تذکرے سے رحمت برستی ہے جہاں وہ خود موجود ہوں اس جگہ رحمتوں کے نزول کا کیا عالم ہو گا۔ اسی لیے وہاں توبہ اور استغفار جلد قبول ہوتی ہے، وہاں اللہ سے اپنی حاجت کہی جائے یعنی دعا مانگنے کا اہتمام کیا جائے، ہر ایک کو دوسرے سے یہی حسن ظن رکھنا چاہیے کہ یہ اللہ والا ہے۔\n\nحاجی امداد اللہ صاحب رحمۃ اللہ علیہ فرماتے ہیں کہ جو لوگ میرے پاس اللہ کی محبت سیکھنے آتے ہیں میں ان کے قدموں کی زیارت کو اپنی نجات کا ذریعہ سمجھتا ہوں۔ میں بھی اپنے گھر والوں سے، اپنے بیٹے سے، اپنی بہو سے، اپنی بیٹی سے، اپنی بیوی سے کہتا ہوں کہ جو مرد اور خواتین اللہ کی محبت میں ہمارے یہاں آتے ہیں ان کے قدموں کی زیارت کو اپنی نجات کا ذریعہ سمجھو، اپنی بڑائی محسوس نہ کرو کہ میرے دروازہ پر اتنے لوگ آتے ہیں۔ حاجی صاحب ہمارے سلسلہ کے اکابر میں سے ہیں، انہوں نے ہمیں یہ تواضع سکھا دی کہ یہ خیال کرو کہ ان آنے والوں کی برکت سے اللہ تعالیٰ ہماری مغفرت فرمادے، اللہ کی ذات سے امید رکھو اور ان مسلمانوں کا اکرام کرو۔\n\nاللہ تعالیٰ سے نا امیدی حرام ہے\n\nتو میں یہ عرض کر رہا تھا کہ توبہ میں اللہ تعالیٰ نے خاص بات رکھی ہے کہ کبھی توبہ سے مایوس نہ ہونا، اگر توبہ کرنے بعد پھر کبھی گناہوں کا صدور ہو جائے تو توبہ کی قبولیت سے نا امید ہو کر گناہوں میں مت پڑے رہنا بلکہ دوبارہ رو رو کر توبہ و استغفار اور آہ و زاری میں مشغول ہو جانا۔ مولانا رومی رحمۃ اللہ علیہ فرماتے ہیں:\n\nکوئے نومیدی مرو امید ہاست\nسوئے تاریکی مرو خورشید ہاست\n\nنا امیدی کی گلی میں جانا بھی مت، اللہ کے یہاں ایک امید نہیں غیر محدود امیدیں ہیں اور اندھیری گلیوں کا رُخ بھی مت کرنا کیوں کہ اللہ کی رحمت کے بے شمار سورج ہیں، آسمان کا تو ایک ہی سورج ہے لیکن اللہ کی رحمت کے بے شمار سورج ہیں۔ بعض وقت ایک آہ میں بندہ کا کام بن جاتا ہے۔ حکیم الامت حضرت تھانوی رحمۃ اللہ علیہ فرماتے ہیں:"
+    },
+    {
+      "page": 15,
+      "printed_page": 14,
+      "text": "۱۴\nعلاماتِ ولایت\n\nنومید ہم مباش کہ رندانِ بادہ نوش\nناگہ بیک خروش بمنزل رسیدہ اند\n\nنا امید مت ہو، بڑے بڑے رند اور شراب پینے والوں کو، بالکل خراب زندگی گزارنے والوں کو جب ندامت ہوئی تو ایک آہ کھینچی اور ایک چیخ ماری، ایک دفعہ اللہ کہا اور رونا شروع کر دیا تو اسی دن منزل تک پہنچ گئے، جو پچاس سال سے عبادت کر رہے تھے ان سے آگے بڑھ گئے۔\n\nناگہ بیک خروش بمنزل رسیدہ اند\n\nاور:\n\nکھینچی جو اک آہ تو زنداں نہیں رہا\nمارا جو اک ہاتھ گریباں نہیں رہا\n\nکسی کو حقیر سمجھنا حرام ہے\n\nمولانا رومی رحمۃ اللہ علیہ فرماتے ہیں کہ ایک شخص کی جماعت کی نماز چھوٹ گئی، اس کی زندگی میں پہلی دفعہ ایسا ہوا تھا، ورنہ ہمیشہ تکبیرِ اولیٰ سے نماز پڑھتے تھے۔ مردوں پر فرض نماز جماعت سے واجب ہے، سستی اور کاہلی سے جماعت چھوڑنے والوں کے بارے میں حضور صلی اللہ علیہ وسلم فرماتے ہیں کہ یہ شخص منافق ہے۔ خیر القرون میں ہر شخص مسجد میں نماز کا اہتمام کرتا تھا لَا یَتَخَلَّفُ مِنْہَا اِلَّا الْمُنَافِقِیْنَ جماعت نہیں چھوڑتے مگر منافق لوگ لیکن جو معذور ہیں، بیمار ہیں، یا کوئی اور مجبوری ہے وہ مستثنیٰ ہیں۔ تو ان کی جماعت چھوٹ گئی، جیسے ہی انہوں نے مسجد کے دروازے پر قدم رکھا اور امام نے کہا: السلام علیکم ورحمۃ اللہ بس اتنا سننا تھا کہ بے ہوش ہو گئے کہ ہائے جماعت چھوٹ گئی، بس ایک آہ کھینچی، ان کی آہ کی روشنی مسجد میں آئی، اس مسجد میں ایک ولی اللہ بیٹھے تھے جو صاحبِ کشف تھے۔ انہوں نے دیکھا کہ مسجد کے دروازے پر ایک زبردست روشنی نظر آئی جو آسمان تک چلی گئی، انہوں نے سوچا کہ یہ تو کوئی بڑا شخص ہے جا کر دیکھا تو ایک بڑے میاں بے ہوش پڑے ہیں، منہ پر پانی کا چھینٹا مارا، ہوش میں آئے تو پوچھا کہ آپ نے ایسا کیا عمل کیا جس کی روشنی مسجد میں نظر آئی۔"
+    },
+    {
+      "page": 16,
+      "printed_page": 15,
+      "text": "۱۵\nعلاماتِ ولایت\n\nمولانا جلال الدین رومی رحمۃ اللہ علیہ مثنوی مولانا روم میں فرماتے ہیں کہ اس نے کہا کہ میرا عمل کیا پوچھتے ہو، جیسے کسی کا جوان بیٹا مر جائے تو اس کے صدمے اور غم کی کوئی انتہا نہیں ہوتی، اسی طرح اس وقت میرے صدمے کی کوئی انتہا نہیں ہے، میری زندگی میں کبھی جماعت نہیں چھوٹی تھی، آج جماعت چھوٹ گئی، اس لیے میرے دل سے آہ نکل گئی۔ اس پر وہ اللہ والے کہنے لگے کہ میری جماعت کی نماز کا ثواب تم لے لو اور اپنی آہ مجھے دے دو، تبادلہ کر لو، وہ بے چارہ سیدھا سادہ تھا، اس نے سوچا کہ کہاں جماعت کی نماز اور کہاں میری آہ، اس نے جلدی سے سودا طے کر لیا کہ میں اپنی آہ تمہیں دیتا ہوں جو جماعت چھوٹنے کے غم میں نکلی تھی اور تم قیامت کے دن اپنی جماعت کی نماز کا ثواب مجھ کو دے دینا، معاملہ طے ہو گیا۔ اب جس اللہ والے نے اس شخص کی آہ خریدی تھی، انہوں نے خواب میں دیکھا کہ اللہ تعالیٰ فرما رہے ہیں کہ اے شخص! تو نے اپنی جماعت کی نماز کا ثواب اس کو دے دیا اور اس کی آہ خود لے لی، میں نے اس کی آہ کو اس طرح قبول کیا ہے کہ اس کی آہ کی برکت سے مسجد کے سارے نمازیوں کی نماز قبول کر لی۔\n\nاس لیے کبھی کسی کو حقیر مت سمجھو، گناہ گاروں کو بھی حقیر مت سمجھو، ایک آہ کھینچے گا اور عمرے کرنے والوں اور تسبیح پڑھنے والوں سے آگے بڑھ جائے گا، ان کو برائی سے روکنا اور سمجھانا تو ضروری ہے، نکیر واجب ہے لیکن تحقیر حرام ہے، کسی کو حقیر سمجھنا کسی کے لیے جائز نہیں۔\n\nخواجہ صاحب کے نعتیہ کلام کی اثر آفرینی\n\nجگر مراد آبادی آل انڈیا شاعر تھے، کانپور کے ایک مشاعرہ میں جگر صاحب اور حضرت تھانوی رحمۃ اللہ علیہ کے بہت محبوب خلیفہ خواجہ عزیز الحسن مجذوب صاحب رحمۃ اللہ علیہ ایک ساتھ جمع ہو گئے۔ اس مشاعرہ میں جگر صاحب کو بھی اپنا کلام پڑھنا تھا اور حکیم الامت رحمۃ اللہ علیہ کے خلیفہ خواجہ عزیز الحسن مجذوب رحمۃ اللہ علیہ کو بھی اپنی نعتیہ غزل پڑھنی تھی۔ خواجہ صاحب نے جگر صاحب سے کہا کہ پہلے آپ پڑھیے، انہوں نے کہا کہ نہیں پہلے آپ پڑھیے۔ خواجہ صاحب نے اپنی نعتیہ غزل پڑھی، ابھی ایک ہی شعر پڑھا تھا کہ جگر صاحب"
+    },
+    {
+      "page": 17,
+      "printed_page": 16,
+      "text": "۱۶\nعلاماتِ ولایت\n\nنے اپنی غزل جیب میں ڈال لی اور کہا کہ اب میں نہیں پڑھوں گا، آفتاب کے سامنے میں اپنا چراغ کیا پیش کروں، اللہ والوں کی شاعری کا کیا کہنا۔ میں آپ کو وہ شعر بھی سنا دیتا ہوں جو خواجہ صاحب نے پڑھا تھا جس پر جگر مراد آبادی نے جو شاہِ غزل یعنی غزل کا بادشاہ کہلاتا تھا اپنی غزل جیب میں ڈال لی اور کہا کہ اب میں کچھ نہیں پڑھوں گا۔\n\nخواجہ عزیز الحسن مجذوب رحمۃ اللہ علیہ روزانہ چوبیس ہزار دفعہ اللہ اللہ کا ذکر کرنے والے، حکیم الامت رحمۃ اللہ علیہ کے خلیفہ، اپنے زمانہ کے ڈپٹی کلکٹر، انگریزی داں، کار اور چپراسی والے لیکن حکیم الامت رحمۃ اللہ علیہ کی خدمت میں اپنے کو کیسا مٹایا کہ اللہ تعالیٰ نے حضرت تھانوی رحمۃ اللہ علیہ کے ذریعہ ان کو خلافت دی۔ اب ان کا وہ شعر سناتا ہوں جسے سن کر جگر صاحب نے اپنی غزل جیب میں رکھ لی اور پڑھی ہی نہیں۔ وہ شعر تھا:\n\nگھٹا اٹھی ہے تو بھی کھول زلفِ عنبریں ساقی\nترے ہوتے فلک سے کیوں ہو شرمندہ زمیں ساقی\n\nآسمان پر کالی گھٹائیں چھائی ہوئی ہیں، اے ساقی! یعنی اے مدینہ والے سرورِ عالم صلی اللہ علیہ وسلم! آپ بھی زمین پر اپنی زلفِ عنبریں کھول دیں تا کہ آپ کے ہوتے ہوئے زمین آسمان سے شرمندہ نہ ہو، آسمان کی کالی گھٹائیں آپ کی زلفِ عنبریں کے آگے کیا بیچتی ہیں۔ حضرت مولانا قاسم نانوتوی رحمۃ اللہ علیہ روضۂ مبارک کے سامنے کھڑے ہو کر عرض کرتے ہیں:\n\nبحقِّ آں کہ او جانِ جہان است\nفدائے روضہ اش ہفت آسمان است\n\nاے خدا! اس ذاتِ گرامی یعنی حضور صلی اللہ علیہ وسلم کے صدقہ جو پوری کائنات کی جان ہیں، پورے عالم کی روح ہیں، جانِ جہاں ہے، جہاں کی روح ہیں، اگر یہ پیدا نہ ہوتے تو خدا زمین و آسمان کو پیدا نہ کرتا، اس مبارک ہستی کے صدقے میں جو روضۂ مبارک کے اندر آرام فرما ہیں اور جس کے روضہ پر ساتوں آسمان فدا ہو رہے ہیں۔ (۷)\n\n(۷) مناجاتِ مقبول، ص: ۲۲۶"
+    },
+    {
+      "page": 18,
+      "text": "",
+      "missing": true
+    },
+    {
+      "page": 19,
+      "text": "",
+      "missing": true
+    },
+    {
+      "page": 20,
+      "text": "",
+      "missing": true
+    },
+    {
+      "page": 21,
+      "text": "",
+      "missing": true
+    },
+    {
+      "page": 22,
+      "text": "",
+      "missing": true
+    },
+    {
+      "page": 23,
+      "text": "",
+      "missing": true
+    },
+    {
+      "page": 24,
+      "text": "",
+      "missing": true
+    },
+    {
+      "page": 25,
+      "text": "",
+      "missing": true
+    },
+    {
+      "page": 26,
+      "text": "علاماتِ ولایت\n۲۵\n\nمسلمانوں کے زوال کا اہم سبب حُبّ دنیا ہے\n\nاگر آج ہماری فوج میں اور ہمارے ملک میں صحیح ایمان آجائے تو واللہ کہتا ہوں کہ جس طرح تین سو تیرہ صحابہ نے جنگ فتح کی تھی، اگر آج بھی اللہ کی مدد ساتھ ہو تو ہمارے لیے کوئی چیز مشکل نہیں ہے لیکن افسوس یہی ہے کہ ہمارے دلوں میں اللہ کی محبت بہت کمزور ہوگئی ہے، دنیا کی محبت اور موت سے نفرت ان دو چیزوں نے آج امت کو دنیا میں گھاس پھوس کی طرح حقیر بنا کر رکھ دیا ہے۔ یہ پیش گوئی سرورِ عالم صلی اللہ علیہ وسلم نے فرمائی تھی، آپ صلی اللہ علیہ وسلم نے فرمایا تھا کہ ایک زمانہ ایسا آئے گا کہ مسلمانوں کو ہضم کرنے کے لیے ان پر کافر دوڑیں گے۔ صحابہ نے عرض کیا کہ اس وقت ہم تعداد میں کم ہوں گے؟ فرمایا نہیں، تمہاری تعداد بہت زیادہ ہوگی لیکن تم سمندر کی گھاس اور کوڑے کی طرح ہوگے۔ پوچھا ایسا کیوں ہوگا؟ فرمایا کہ دو وجہ سے حُبُّ الدُّنْیَا وَکَرَاهِیَةُ الْمَوْتِ؎ دنیا سے محبت کریں گے اور موت سے ڈرنے لگیں گے۔\n\nدنیا سے دل نہ لگانے کا طریقہ\n\nاس لیے بزرگوں نے زیادہ ٹپ ٹاپ کو پسند نہیں کیا، گھر کو زیادہ مزین مت بناؤ، میں اس بات سے متفق نہیں ہوں، خوب سمجھ لو کہ میرا مسلک کیا ہے، گھر اتنا سادہ ہو کہ روح نکلتے وقت تکلیف نہ ہو، گھر پر زیادہ خرچ کروگے تو مرتے وقت روح اسی میں چپکی رہے گی۔ بابا فرید الدین عطار شربت اور خمیرہ وغیرہ بیچتے تھے، ایک دن ایک فقیر کمبل پوش آیا، اس نے کہا کہ بابا! یہ شربت، یہ چٹنی، یہ لعوق اور خمیرہ سب چپکنے والی چیزیں ہیں ان سب سے تو تیری روح چپک جائے گی، آخر تیری روح کیسے نکلے گی؟ انہوں نے کہا جیسے تیری نکلے گی ویسے میری نکل جائے گی۔ بس فقیر اسی وقت کمبل اوڑھ کر لیٹ گیا اور کہا کہ میری تو ایسے نکلے گی، تھوڑی دیر میں دیکھا کہ اس کی روح نکل گئی۔ بس بابا فرید الدین دوکان پر تالا لگا کر اللہ کے راستہ میں چل دیے اور اس مقام پر پہنچے کہ مولانا رومی رحمۃ اللہ علیہ فرماتے ہیں۔\n\n؎ سنن ابی داؤد: ۲/۲۳۲، باب فی تداعی الامم علی الاسلام، ایچ ایم سعید",
+      "missing": true,
+      "is_blank": false,
+      "text_source": "vision_unicode"
+    },
+    {
+      "page": 27,
+      "text": "۲۶\nعلاماتِ ولایت\n\nہفت شہرِ عشق را عطار گشت\nما هنوز اندر خمِ یک کوچہ ایم\n\nبابا فرید الدین عطار رحمۃ اللہ علیہ نے اللہ تعالیٰ کی محبت کے سات شہروں کو طے کر لیا اور میں ابھی ایک گلی کے موڑ پر ہی پڑا ہوا ہوں۔\n\nاسی لیے کہتا ہوں کہ اللہ کی محبت سیکھو، دنیا کی چیزوں میں زیادہ مت لگو، دل کو ان میں مت پھنساؤ، دنیا بالکل چھوٹنے والی ہے، جتنا زیادہ دنیا کا گوند لگاؤ گے روح کو نکلنے میں اتنی ہی تکلیف ہوگی، دنیا میں ایسے رہو کہ جس وقت اللہ چاہے بلا لے، ہر وقت تیار بیٹھے رہو۔ دیکھو بھی نہیں کہ بچہ کدھر ہے اور بیوی کدھر ہے، اللہ سے بڑھ کر ہمارا کون ہے، ہماری قبر میں کون جائے گا۔ میدانِ محشر میں ہمیں کون عذاب سے بچا سکتا ہے۔ یہ سب رشتے ناطے دنیا ہی میں رہ جائیں گے، جب گاڑھا وقت آئے گا تو ماں باپ ایک نیکی بھی نہیں دیں گے۔ حدیث پاک سن چکے ہو کہ آدمی ایک نیکی مانگے گا، اماں نہیں دے گی، ابا نہیں دے گا، شوہر نہیں دے گا، بیوی نہیں دے گی، اس وقت کوئی کام نہیں آئے گا۔\n\nاللہ کی اطاعت میں مخلوق کے طعنوں سے نہ گھبرائیں\n\nتو دوستو! یہ عرض کر رہا تھا کہ جگر صاحب نے شراب چھوڑ دی اور داڑھی رکھ لی، جب داڑھی رکھ لی تو بڑا مذاق اڑا، اس وقت جگر صاحب نے بزبانِ حال ایک شعر پڑھا۔\n\nاے دیکھنے والو! مجھے ہنس ہنس کے نہ دیکھو\nتم کو بھی محبت کہیں مجھ سا نہ بنا دے\n\nارے ظالمو! تمہیں اللہ کے نبی کی محبت کہیں میری طرح داڑھی والا نہ بنا دے، کب تک صفا چٹ رہو گے، تم خود بھی داڑھی نہیں رکھتے اور دوسروں کو بھی رکھنے نہیں دیتے۔\n\nمولانا تھانوی رحمۃ اللہ علیہ فرماتے ہیں کہ ایک صاحب شہادت گاہ میں پڑے ہوئے تھے، جنگ میں بے چارے کی دونوں ٹانگیں کٹ گئی تھیں، اکیلے لیٹے ہوئے گھبرا رہے تھے، اتنے میں ایک ہندو بنیا وہاں سے گزرا تو اس نے بنیے کو بلایا کہ او لالہ جی! یہاں آؤ، بنیا اس کے",
+      "missing": true,
+      "is_blank": false,
+      "text_source": "vision_unicode"
+    },
+    {
+      "page": 28,
+      "text": "علاماتِ ولایت\n۲۷\n\nپاس چلا گیا، اس نے کہا کہ بھئی! دیکھو میری کمر میں کچھ اشرفی بندھی ہوئی ہیں چوں کہ میں تو اب مر رہا ہوں لہٰذا یہ اشرفیاں تم لے لو، ہندو تو لالچی ہوتا ہے، وہ لالچ میں آگیا، جب اس کے قریب پہنچا تو اس نے تلوار مار کر ہندو کی دونوں ٹانگیں کاٹ دیں، اب وہ بھی وہیں لیٹ گیا، تو اس نے کہا کہ اکیلے پڑے پڑے دل گھبرا رہا تھا اب ہم دونوں مل کر ذرا باتیں تو کر لیں گے۔\n\nحضرت تھانوی رحمۃ اللہ علیہ فرماتے ہیں کہ آج کل یہی حال ہے کہ دین پر نہ خود چلتے ہیں نہ دوسروں کو چلنے دیتے ہیں، جو چلتا ہے اس کو بھی طعنے دیتے ہیں کہ تم نے داڑھی کیوں رکھ لی؟ کوئی بے چارہ خاندان میں تبلیغی جماعت کی برکت سے یا بزرگوں کی دعاؤں سے داڑھی رکھتا ہے تو سارا خاندان اس کے پیچھے پڑ جاتا ہے، بیوی بھی کہتی ہے کہ ارے یہ کیا تم نے کانٹے اُگا رکھے ہیں، مجھے چبھ رہے ہیں۔ ارے! دوزخ کی آگ اور قبر کے عذاب سے ڈرو، نبی کی صورت سے یہ بیزاری! ایسے لوگ اپنے ایمان کی خیر منائیں، حضور صلی اللہ علیہ وسلم کی صورتِ مبارکہ سے یہ بیزاری کیوں ہے؟ اس بیزاری پر آہ و زاری کرو، توبہ کرو تا کہ خاتمہ ایمان پر ہو، یہ تو بہت خطرناک چیز ہے کہ امت کو پیغمبروں کی شکلوں سے اتنی بیزاری ہوجائے۔\n\nآثارِ محبتِ الٰہیہ\n\nخیر تو جگر صاحب نے شراب چھوڑ دی، پھر حج کرنے چلے گئے اور وہاں پر داڑھی بھی رکھ لی۔ اس کے بعد جگر صاحب میرٹھ میں ایک تانگے پر جا رہے تھے کہ تانگے والے نے ان کا بیس سال پرانا ایک شعر پڑھا جو انہوں نے بمبئی میں کہا تھا۔ وہ شعر یہ تھا۔\n\nچلو دیکھ آئیں تماشا جگر کا\nسنا ہے وہ کافر مسلمان ہوگا\n\nجگر صاحب نے بیس سال پہلے خود ہی یہ شعر کہا تھا یعنی دل میں یہ بات پہلے ہی سے تھی کہ مجھے داڑھی رکھنی ہے، اللہ والا بننا ہے اور شراب چھوڑنی ہے کیوں کہ اللہ کے پاس جانا ہے۔ دیکھو آفتاب بعد میں نکلتا ہے مگر افق پر سرخی پہلے بکھیر دیتا ہے۔ جو ولی اللہ ہونے والا ہوتا ہے اس کے دل میں اللہ کی محبت کے آثار اور سورج کی شعاعیں موجود ہوتی ہیں۔ جگر صاحب کا یہ پرانا",
+      "missing": true,
+      "is_blank": false,
+      "text_source": "vision_unicode"
+    },
+    {
+      "page": 29,
+      "text": "۲۸\nعلاماتِ ولایت\n\nشعر تانگے والا پڑھ رہا ہے اور جگر پیچھے بیٹھے ہیں، اس ظالم تانگے والے کو خبر نہیں کہ جگر میرے تانگے میں تشریف فرما ہیں۔\n\nجگر صاحب کے حق میں حضرت تھانوی رحمۃ اللہ علیہ کی تین دعائیں قبول ہوگئیں، شراب بھی چھوٹ گئی، حج بھی نصیب ہوگیا، داڑھی بھی رکھ لی اور چوتھی دعا کے لیے فرمایا کہ جب تین دعائیں قبول ہوگئیں تو میں اللہ سے چوتھی دعا کی قبولیت کی بھی امید رکھتا ہوں۔\n\nخدا کو ہر حال میں یاد رکھیں\n\nمیں ان شاء اللہ تعالیٰ اگلے جمعہ کو قرآنِ پاک کی آیت أَذِلَّةٍ عَلَى الْمُؤْمِنِينَ أَعِزَّةٍ عَلَى الْكَافِرِينَ؎ کی روشنی میں اللہ تعالیٰ کی محبت کی علامات بیان کروں گا کہ اللہ تعالیٰ کس سے محبت فرماتے ہیں اور کون بندے خدائے پاک سے محبت کرتے ہیں، ان میں کیا چار علامات نمایاں ہوتی ہیں، تو اللہ تعالیٰ کی توفیق سے اگلے جمعہ کو قرآن پاک سے استدلال بیان کروں گا ان شاء اللہ تعالیٰ۔ ان شاء اللہ کہنا ضرور یاد رکھا کریں۔\n\nاس پر ایک قصہ سن لیں۔ ایک شخص نے کہا میں گھوڑا خریدنے جا رہا ہوں۔ کسی نے کہا ان شاء اللہ کہہ لو کیوں کہ کل کے لیے کہہ رہے ہو کہ کل منڈی جاؤں گا۔ تو اس نے کہا ان شاء اللہ کہنے کی کیا ضرورت ہے، جیب میں پیسے ہیں، منڈی میں گھوڑے ہیں، میں بازار جاؤں گا اور گھوڑا خرید لوں گا، تم بھی ملاؤں والی باتیں کرتے ہو۔ دوسرے دن وہ گھوڑوں کی منڈی میں پیسہ لے کر گیا اور ایک گھوڑا پسند کر لیا، جب رقم ادا کرنے کے لیے جیب میں ہاتھ ڈالا تو رقم غائب تھی، کسی جیب کترے نے جیب کاٹ لی تھی، اب تو بہت ہی پریشان ہوا اور گھر واپس آگیا۔ دوستوں نے پوچھا کہ گھوڑا لے آئے؟ اس نے کہا کہ ان شاء اللہ میں بازار پہنچ گیا تھا، ان شاء اللہ میں نے گھوڑا پسند کر لیا تھا، ان شاء اللہ میں نے اس کو چلا کر بھی دیکھ لیا تھا، ان شاء اللہ بڑا عمدہ گھوڑا تھا، ان شاء اللہ جب میں نے جیب میں ہاتھ ڈالا تو ان شاء اللہ رقم غائب تھی۔ اب تو کسی بات میں ان شاء اللہ کہنا نہیں بھولتا تھا، جب چپت پڑتی ہے تب سبق یاد ہوتا ہے،\n\n؎ المائدة: ۵۴",
+      "missing": true,
+      "is_blank": false,
+      "text_source": "vision_unicode"
+    },
+    {
+      "page": 30,
+      "text": "علاماتِ ولایت\n۲۹\n\nانسان کا مزاج یہی ہے، جب اس کی کھوپڑی پر مصیبت کے کچھ جوتے پڑتے ہیں تب خدا یاد آتا ہے لیکن ہونا تو یہ چاہیے جو سرورِ عالم صلی اللہ علیہ وسلم فرماتے ہیں کہ اُذْکُرُوا اللہَ فِی الرَّخَاءِ آرام میں خدا کو یاد کرو تا کہ دُکھ میں خدا تمہیں یاد کرے اُذْکُرُوا اللہَ فِی الرَّخَاءِ یَذْکُرْکُمْ فِی الشِّدَّةِ؎ جو لوگ آرام میں اللہ کو یاد کرتے ہیں اللہ ان کو دُکھ میں یاد رکھتا ہے، لیکن آرام میں خدا کب یاد آئے گا؟ جو آرام میں خدا کو یاد کرنے والے ہیں ان کی صحبت میں آنا جانا رکھو۔\n\nاشاعتِ دین کا ایک سہل طریقہ\n\nبعض لوگ یہاں نہیں آتے اور جو آتے ہیں ان کے دوست اور رشتہ دار نہیں آتے۔ تو میرے کچھ وعظ ہیں جن میں سے ایک وعظ تو مدینہ شریف کا ہے، اس کا نام ”استغفار کے ثمرات“ ہے، احد پہاڑ جہاں ستر شہید آرام فرما ہیں اس کے دامن میں، شہیدوں کے بالکل قریب میرا یہ بیان ہوا تھا، جس میں مولانا عاشق الٰہی صاحب بلند شہری جیسے بڑے بڑے علماء بیٹھے تھے اور مولانا عاشق الٰہی صاحب تو زار و قطار رو رہے تھے۔ میں نے اللہ کا شکر ادا کیا کیوں کہ یہ بہت بڑے عالم، محدث اور جامعہ دارالعلوم کورنگی میں مفتی تھے۔ یہ وعظ چھپ گیا ہے۔ ایسے ہی ایک وعظ ”فضائل توبہ“ ہے، یہ میرا میدانِ عرفات کا بیان ہے۔ ایک بیان ”تعلق مع اللہ“ ہے جو مکہ شریف میں مدرسہ صولتیہ میں ہوا۔ ایک وعظ ”علاج الغضب“ غصہ کے علاج کے بارے میں ہے۔\n\nیہ میں اس لیے عرض کر رہا ہوں کہ جو لوگ یہاں نہیں آتے میرے یہ رسالے اور وعظ ان کو مانوس کرنے کے لیے، ان کی خدمت میں پیش کیے جائیں۔ اپنے عزیزوں پر، رشتہ داروں پر، بھائیوں پر بھی محنت کی جائے تا کہ وہ بھی دیندار بنیں، ان کو یہ رسالے پیش کیجیے کہ ان کو بھی پڑھ کے دیکھو، اگر وہ کہیں کہ بڑا مزہ آیا تو ان سے کہو کہ اب ایک دفعہ مرکز کی طرف چل کے دیکھو، اگر مزہ نہ آئے تو دوبارہ نہ جانا۔ لیکن اللہ کے نام میں وہ کشش ہے کہ ایک دفعہ آنے کے بعد ان شاء اللہ وہ کچھ نہ کچھ ضرور پائے گا۔ اختر کچھ نہیں ہے، اختر\n\n؎ مصنف ابن ابی شیبہ: ۳۵۷/۱۳، باب کلام الضحاک بن قیس، مؤسسۃ علوم القرآن",
+      "missing": true,
+      "is_blank": false,
+      "text_source": "vision_unicode"
+    },
+    {
+      "page": 31,
+      "text": "۳۰\nعلاماتِ ولایت\n\nمٹی کا ڈھیلا ہے لیکن جس مٹی پر سورج کی شعاعیں پڑتی ہیں اس پر چمک ضرور آجاتی ہے، لہٰذا اللہ تعالیٰ کی رحمت سے یہ جو بیان ہوئے ہیں ان سے لوگوں کو بہت مناسبت ہوئی ہے۔ تو یہ چار وعظ ہیں، خود بھی پڑھیے اور اپنے دوستوں اور عزیزوں کو بھی پڑھنے کے لیے دیجیے۔ آپ کا یہ خرچ اشاعتِ دین پر ہوگا، ایک کے بجائے تین تین وعظ لیجیے، تین رشتہ داروں کو ایک ہی دفعہ دے دیا اور ان سے کہہ دیا کہ پڑھ کے واپس کر دینا، پھر ان سے واپس لے کر دوسرے دوستوں کو دے دو، اس طرح سے اشاعتِ دین کے اندر آپ کا حصہ لگ جائے گا اور ان شاء اللہ تعالیٰ قیامت کے دن آپ دین کی اشاعت کرنے والوں میں شمار کیے جائیں گے اور امید ہے کہ اس سے آپ پر اللہ کی خصوصی رحمت بھی نازل ہوگی۔\n\nیہ اجتماع اللہ تعالیٰ کے نام پر ہے، نہ زبان پر ہے، نہ وطن پر ہے، نہ تجارت پر ہے، یہ مختلف زبانوں کے، مختلف خاندانوں کے، مختلف قبائل کے، مختلف شہروں کے، مختلف وطن کے لوگوں کا اجتماع ہے۔ اے خدا! تو اس بات پر گواہ ہے، تو ہمارے دلوں کی نیت سے باخبر ہے کہ ہم صرف تیرے نام پر جمع ہیں، کلمہ کی بنیاد پر جمع ہیں، آپ اپنی رحمت سے اس اجتماع کو قبول فرمائیے، میری ماؤں بہنوں کو بھی قبول فرمائیے اور میرے دوستوں کو بھی قبول فرمائیے اور دوستوں کے گھر والوں کو بھی قبول فرمائیے، ہم سب کو اللہ والی حیات نصیب فرمائیے، تقویٰ والی زندگی نصیب فرمائیے، ہمارے دست و بازو سے آپ ہم کو چھین لیجیے کیوں کہ ہمارے ہاتھ خود ہمارے پاؤں کو کھا رہے ہیں۔\n\nدست ما چو پائے ما را می خورد\nبے امانِ تو کسے جاں کے برد\n\nعلامہ جلال الدین رومی رحمۃ اللہ علیہ فرماتے ہیں کہ جب ہمارا ہاتھ خود ہمارے پیر کو کھا رہا ہو تو بغیر آپ کے امن اور بغیر آپ کی پناہ کے اے خدا! ہم میں سے کوئی گناہ سے نہیں بچ سکتا۔ اس لیے ہم درخواست پیش کرتے ہیں کہ آپ ہمیں ہمارے ہاتھوں سے خرید لیں، ہماری طرف اپنی رحمت کا دستِ کرم بڑھا کر ہماری جانوں کو خرید لیجیے اور ہمارے قلب و جاں کو اپنی ذاتِ پاک سے اس طرح چپکا لیجیے کہ دنیا کی کوئی طاقت، کوئی نفسانی خواہش ہمیں آپ سے جدا نہ کر سکے۔",
+      "missing": true,
+      "is_blank": false,
+      "text_source": "vision_unicode"
+    },
+    {
+      "page": 32,
+      "text": "علاماتِ ولایت\n۳۱\n\nاے اللہ! کشاں کشاں ہم سب کو اور ہماری ماں بہنوں کو اولیائے صدیقین کے مقام پر پہنچا دیجیے۔ اور ہماری جو بیٹیاں بہنیں آئی ہیں ان کی ہر جائز حاجت کو پورا فرمائیے، کسی کو رشتہ کی پریشانی ہے، کوئی قرض سے پریشان ہے، کوئی بیماری سے پریشان ہے، اے خدا! جن کو رشتے نہیں ملتے ان کو اچھا رشتہ عطا فرما، جن کے خاوند ظالم ہوں ان کو مہربان کر دے، جن کی بیویاں ظالم ہیں ان کو نیک اور فرماں بردار بنا دے، جن کے لڑکے نالائق ہیں ان کو لائق بنا دے، جن کے باپ کچھ سختی کر رہے ہیں ان کو مہربان کر دے۔ یا اللہ! جو مقروض ہیں ان کو قرض سے نجات عطا فرما، جو بیمار ہیں کوئی دوا فائدہ نہیں کرتی ان کے لیے شفاءِ کامل کا فیصلہ فرما لے۔\n\nاے اللہ! ہمارے ملک میں جہاں جہاں قتل و خون ہو رہے ہیں اور ڈاکے ڈالے جا رہے ہیں وہاں امن و امان قائم فرما اور ان ظالموں کو توبہ کی توفیق نصیب فرما، اگر آپ کے علم میں ان کی ہدایت منظور نہیں تو ان سب کو نیست و نابود کر دے۔ اللہ! پورے ملک کو سلامتی اور بقا عطا فرما، پاکستان پر جن کی غلط نظریں ہیں خواہ وہ کوئی بھی ہو، اللہ! ایسے دشمنانِ پاکستان کو غیب کے ڈنڈوں سے پیٹ پیٹ کر ان کو ریزہ ریزہ اور پاش پاش کر دے۔ اے خدا! ہندوستان کے مسلمانوں کو عافیت نصیب فرما، فلسطین کے مسلمانوں کو عافیت نصیب فرما، سارے عالم کے مسلمانوں کو عافیت نصیب فرما اور سارے عالم کے کافروں کو ایمان کی توفیق دے دے۔ اے اللہ! مچھلیوں کو پانی میں امن دے دے، چیونٹیوں کو ان کے بلوں میں امن وعافیت دے دے، سارے عالم پر رحمت اور عافیت کی بارش کر دے، آمین۔\n\nوَآخِرُ دَعْوٰنَا أَنِ الْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِينَ\nاللّٰهُمَّ إِنِّی أَسْأَلُكَ بِأَنَّ لَكَ الْحَمْدُ لَا إِلٰهَ إِلَّا أَنْتَ الْمَنَّانُ بَدِیعُ\nالسَّمٰوٰتِ وَالْأَرْضِ ذُو الْجَلَالِ وَالْإِكْرَامِ يَا حَيُّ يَا قَيُّومُ ؎\nوَصَلَّى اللہُ تَعَالٰى عَلٰى خَيْرِ خَلْقِهِ مُحَمَّدٍ وَّآلِهِ وَصَحْبِهِ أَجْمَعِينَ\nبِرَحْمَتِكَ يَا أَرْحَمَ الرَّاحِمِينَ\n\n؎ اخرجہ ابو داؤد: برقم ۱۴۹۵، مطبوعہ بیت الافکار الدولیہ",
+      "missing": true,
+      "is_blank": false,
+      "text_source": "vision_unicode"
+    },
+    {
+      "page": 33,
+      "text": "۳۲\nعلاماتِ ولایت\n\nاصلاح کا آسان نسخہ\nحکیم الامت مجدد الملت حضرت مولانا شاہ محمد اشرف علی صاحب تھانوی رحمۃ اللہ علیہ\n\nدو رکعت نفل نماز توبہ کی نیت سے پڑھ کر یہ دعا مانگو کہ\n\nاے اللہ! میں آپ کا سخت نافرمان بندہ ہوں۔ میں فرماں برداری کا ارادہ کرتا ہوں مگر میرے ارادے سے کچھ نہیں ہوتا اور آپ کے ارادے سے سب کچھ ہو سکتا ہے۔ میں چاہتا ہوں کہ میری اصلاح ہو مگر ہمت نہیں ہوتی۔ آپ ہی کے اختیار میں ہے میری اصلاح۔ اے اللہ! میں سخت نالائق ہوں، سخت خبیث ہوں، سخت گناہ گار ہوں، میں تو عاجز ہو رہا ہوں، آپ ہی میری مدد فرمائیے۔ میرا قلب ضعیف ہے۔ گناہوں سے بچنے کی قوت نہیں ہے، آپ ہی قوت دیجیے۔ میرے پاس کوئی سامانِ نجات نہیں، آپ ہی غیب سے میری نجات کا سامان پیدا کر دیجیے۔ اے اللہ! جو گناہ میں نے اب تک کیے ہیں، انہیں آپ اپنی رحمت سے معاف فرمائیے۔ گو میں یہ نہیں کہتا کہ آئندہ ان گناہوں کو نہ کروں گا، میں جانتا ہوں کہ آئندہ پھر کروں گا، لیکن پھر معاف کرا لوں گا۔\n\nغرض اسی طرح سے روزانہ اپنے گناہوں کی معافی اور عجز کا اقرار، اپنی اصلاح کی دعا اور اپنی نالائقی کو خوب اپنی زبان سے کہہ لیا کرو۔ صرف دس منٹ روزانہ یہ کام کر لیا کرو۔ لو بھائی دوا بھی مت پیو۔ بد پرہیزی بھی مت چھوڑو۔ صرف اس تھوڑے سے نمک کا استعمال سوتے وقت کر لیا کرو۔ آپ دیکھیں گے کہ کچھ دن بعد غیب سے ایسا ہو جائے گا کہ ہمت بھی قوی ہو جائے گی، شان میں بٹہ بھی نہ لگے گا اور دشواریاں بھی پیش نہ آئیں گی۔ غرض غیب سے ایسا سامان ہو جائے گا کہ جو آپ کے ذہن میں بھی نہیں ہے۔",
+      "missing": true,
+      "is_blank": false,
+      "text_source": "vision_unicode"
+    },
+    {
+      "page": 34,
+      "text": "",
+      "missing": true
+    }
+  ],
+  "generated_at": "2026-12-30T05:00:23.405813+00:00",
+  "text_pages_count": 25,
+  "text_char_count": 37255
+}
