@@ -27,6 +27,7 @@
 15. [Known Limitations & Pending Work](#15-known-limitations--pending-work)
 16. [FAQ](#16-faq)
 17. [Credits](#17-credits)
+18. [Copyright, License & Disclaimer](#18-copyright-license--disclaimer)
 
 **اردو**
 
@@ -47,6 +48,7 @@
 15. [حدود اور باقی کام](#اردو-15--حدود-اور-باقی-کام)
 16. [عام سوالات](#اردو-16--عام-سوالات)
 17. [تخلیق کار](#اردو-17--تخلیق-کار)
+18. [کاپی رائٹ، لائسنس اور ڈس کلیمر](#اردو-18--کاپی-رائٹ-لائسنس-اور-ڈس-کلیمر)
 
 ---
 
@@ -202,6 +204,9 @@ python app.py
 ```text
 All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 ├── app.py                                  # Local reader web app (Python stdlib only)
+├── LICENSE                                 # Proprietary license, copyright notice & Durood condition
+├── COPYRIGHT.md                            # Layered rights, attribution & takedown policy
+├── DISCLAIMER.md                           # Legal, scholarly & OCR accuracy disclaimer
 ├── GEMINI.md                               # Project guide & operations handbook
 ├── 00_MASTER_EXECUTION_SCHEDULE.md         # 4-wave × 4-account schedule (663 volumes)
 ├── 00_VERIFIED_SOURCES_AND_CATALOG.json    # Master catalog of assigned volumes
@@ -547,6 +552,44 @@ Edit `PORT` in `app.py` (default `8765`).
 *Building digital Islamic library technology for Pakistan and beyond.*
 
 ---
+
+## 18. Copyright, License & Disclaimer
+
+> **© 2026 Yasin Ullah — Bannu Software Solutions, Pakistan. All Rights Reserved.**
+> Full legal terms: [`LICENSE`](LICENSE) · [`COPYRIGHT.md`](COPYRIGHT.md) · [`DISCLAIMER.md`](DISCLAIMER.md)
+
+### 🤲 Durood / Salawat Condition of Use
+
+As a condition of using this project and as a humble request, every user is requested to recite **Durood (Salawat) upon the Prophet Muhammad ﷺ** at least once, sincerely and with love, and to remember the author, the Muslim Ummah and the needy in their Du'ā.
+
+> **اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ**
+>
+> *Allahumma salli 'ala Muhammadin wa 'ala ali Muhammadin kama sallaita 'ala Ibrahima wa 'ala ali Ibrahima innaka Hamidun Majeed.*
+>
+> "O Allah, send blessings upon Muhammad and upon the family of Muhammad, as You sent blessings upon Ibrahim and the family of Ibrahim. Indeed, You are Praiseworthy and Glorious."
+
+### License Summary
+
+- **Software, app code, scripts, database schema, search indexes and original compilation:** © 2026 Yasin Ullah — Bannu Software Solutions. All Rights Reserved under [`LICENSE`](LICENSE).
+- **Permitted:** personal, family, educational, scholarly and non-commercial use; use in mosques, madrasas, schools, libraries and charitable organisations provided no fee is charged for the project itself.
+- **Not permitted without prior written permission:** selling, renting, commercial exploitation, redistribution as a competing product, removal of copyright or attribution notices, or presenting the project as your own.
+- **Attribution:** "Yasin Ullah — Bannu Software Solutions, Pakistan".
+
+### Third-Party Books & Takedown Policy
+
+Books, page scans, OCR text, translations, tables of contents and scholarly content remain the property of their respective authors, translators, editors, publishers and source collections (including **Maktaba Jibreel** and **Khutbaat** sources). They are included solely for non-commercial educational, archival, research and personal study purposes. This project is independent and is **not affiliated with or endorsed by** any source collection, publisher, scholar or institution. Rights holders may request removal, correction or re-attribution through GitHub Issues or WhatsApp; verified requests will be handled promptly in good faith. See [`COPYRIGHT.md`](COPYRIGHT.md).
+
+### Disclaimer
+
+This app, its data and OCR text are provided **"AS IS"** without warranty of any kind. OCR text may contain errors, omissions or missing diacritics. Nothing in this project is a religious ruling (*fatwa*), legal opinion or professional advice — always verify important references against printed editions and qualified scholars. See [`DISCLAIMER.md`](DISCLAIMER.md) for the complete legal, scholarly and limitation-of-liability notice.
+
+### Contact
+
+**Yasin Ullah** — Bannu Software Solutions, Pakistan  
+📱 WhatsApp: **0336-1593533**  
+🌐 GitHub: <https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin>
+
+---
 ---
 
 # اردو
@@ -701,6 +744,9 @@ python app.py
 ```text
 All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 ├── app.py                          # لوکل ریڈر ویب ایپ (صرف پائتھن بنیادی حصہ)
+├── LICENSE                         # ملکیتی لائسنس، کاپی رائٹ نوٹس اور درود کی شرط
+├── COPYRIGHT.md                    # طبقاتی حقوق، حوالہ اور ٹیک ڈاؤن پالیسی
+├── DISCLAIMER.md                   # قانونی، علمی اور OCR درستگی کا ڈس کلیمر
 ├── GEMINI.md                       # منصوبے کی رہنما کتاب
 ├── 00_MASTER_EXECUTION_SCHEDULE.md # 4 ویو × 4 اکاؤنٹ شیڈول (663 جلدیں)
 ├── 00_VERIFIED_SOURCES_AND_CATALOG.json  # تفویض شدہ جلدوں کی فہرست
@@ -1017,3 +1063,39 @@ PDF نہ ملا، کاپی رائٹ فلٹر، بغیر PDF یونیکوڈ، س�
 **یاسین اللہ** — بنوں سافٹ ویئر سلوشنز
 📱 واٹس ایپ: 0336-1593533
 *پاکستان اور اس سے آگے کے لیے ڈیجیٹل اسلامی کتب خانہ ٹیکنالوجی۔*
+
+---
+
+## اردو 18 — کاپی رائٹ، لائسنس اور ڈس کلیمر
+
+> **© 2026 یاسین اللہ — بنوں سافٹ ویئر سلوشنز، پاکستان۔ جملہ حقوق محفوظ ہیں۔**
+> مکمل قانونی شرائط: [`LICENSE`](LICENSE) · [`COPYRIGHT.md`](COPYRIGHT.md) · [`DISCLAIMER.md`](DISCLAIMER.md)
+
+### 🤲 درود شریف کی شرطِ استعمال
+
+اس منصوبے کو استعمال کرنے کی شرط اور عاجزانہ گزارش یہ ہے کہ ہر صارف **حضور نبی کریم ﷺ پر کم از کم ایک مرتبہ درود شریف** نہایت محبت اور اخلاص سے پڑھے، اور اپنی دعاؤں میں مصنف، امتِ مسلمہ اور ضرورت مندوں کو یاد رکھے۔
+
+> **اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ**
+>
+> *اے اللہ! محمد ﷺ اور آلِ محمد پر رحمت نازل فرما، جیسے تو نے ابراہیم اور آلِ ابراہیم پر رحمت نازل فرمائی۔ بے شک تو تعریف والا اور بزرگی والا ہے۔*
+
+### لائسنس کا خلاصہ
+
+- **سافٹ ویئر، ایپ کوڈ، اسکرپٹس، ڈیٹابیس اسکیما، سرچ انڈیکس اور اصل ترتیب و تدوین:** © 2026 یاسین اللہ — بنوں سافٹ ویئر سلوشنز۔ تمام حقوق [`LICENSE`](LICENSE) کے تحت محفوظ ہیں۔
+- **جائز استعمال:** ذاتی، خاندانی، تعلیمی، علمی اور غیر تجارتی استعمال؛ مساجد، مدارس، اسکولوں، لائبریریوں اور خیراتی اداروں میں استعمال، بشرطیکہ خود اس منصوبے کی کوئی فیس نہ لی جائے۔
+- **پیشگی تحریری اجازت کے بغیر ممنوع:** فروخت، کرایہ، تجارتی استعمال، حریفوں کی طرح دوبارہ تقسیم، کاپی رائٹ یا حوالہ جاتی نوٹس ہٹانا، یا اس منصوبے کو اپنا نام دینا۔
+- **حوالہ:** "یاسین اللہ — بنوں سافٹ ویئر سلوشنز، پاکستان"۔
+
+### فریقِ ثالث کی کتابیں اور ٹیک ڈاؤن پالیسی
+
+کتابیں، صفحوں کے اسکین، OCR متن، تراجم، فہرستِ مضامین اور علمی مواد ان کے متعلقہ مصنفین، مترجمین، مرتبین، ناشران اور ماخذ مجموعوں (بشمول **مکتبہ جبرئیل** اور **خطبات** کے ذرائع) کی ملکیت ہیں۔ یہ مواد صرف غیر تجارتی تعلیمی، علمی، تحقیقی اور ذاتی مطالعے کے لیے شامل کیا گیا ہے۔ یہ منصوبہ آزادانہ ہے اور کسی ماخذ مجموعے، ناشر، عالم یا ادارے سے **وابستہ یا منظور شدہ نہیں**۔ حقوق کے حامل افراد GitHub Issues یا واٹس ایپ کے ذریعے مواد ہٹانے، درستگی یا حوالہ جات کی اصلاح کی درخواست کر سکتے ہیں؛ تصدیق شدہ درخواستوں پر خیر سگالی کے ساتھ فوری کارروائی کی جائے گی۔ تفصیل کے لیے [`COPYRIGHT.md`](COPYRIGHT.md) دیکھیں۔
+
+### ڈس کلیمر
+
+یہ ایپ، اس کا ڈیٹا اور OCR متن **"جیسا ہے"** کی بنیاد پر بغیر کسی ضمانت کے فراہم کیے گئے ہیں۔ OCR متن میں غلطیاں، کمی بیشی یا اعراب کی غلطیاں ہو سکتی ہیں۔ اس منصوبے میں کوئی چیز شرعی فتویٰ، قانونی رائے یا پیشہ ورانہ مشورہ نہیں ہے — اہم حوالہ جات کی تصدیق مستند مطبوعہ کتب اور اہلِ علم سے ضرور کرائیں۔ مکمل قانونی، علمی اور ذمہ داری سے متعلق ڈس کلیمر کے لیے [`DISCLAIMER.md`](DISCLAIMER.md) دیکھیں۔
+
+### رابطہ
+
+**یاسین اللہ** — بنوں سافٹ ویئر سلوشنز، پاکستان  
+📱 واٹس ایپ: **0336-1593533**  
+🌐 گٹ ہب: <https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin>

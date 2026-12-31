@@ -105,6 +105,19 @@ button:disabled{opacity:.45;cursor:not-allowed}
 .reader-top{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-block-end:1rem}
 .muted{color:var(--muted);font-size:.88rem}
 .empty{background:var(--card);border:1px dashed var(--border);border-radius:12px;padding:2rem;text-align:center;color:var(--muted)}
+.site-footer{margin-block-start:2rem;border-block-start:1px solid var(--border);background:var(--card);padding:1rem}
+.foot-in{max-inline-size:1380px;margin-inline:auto;display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;font-size:.85rem;color:var(--muted)}
+.foot-note{display:flex;flex-direction:column;gap:.2rem}
+.site-footer button{font-size:.82rem;padding:.4rem .7rem}
+.about-dlg{inline-size:min(760px,calc(100% - 1.5rem));max-block-size:calc(100dvb - 2rem);border:1px solid var(--border);border-radius:14px;background:var(--card);color:var(--text);padding:0;box-shadow:0 24px 70px rgba(0,0,0,.35)}
+.about-dlg::backdrop{background:rgba(0,0,0,.55)}
+.about-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 1rem;border-block-end:1px solid var(--border);position:sticky;top:0;background:var(--card);border-radius:14px 14px 0 0}
+.about-head strong{font-size:1rem}
+.about-body{padding:1rem;overflow:auto;max-block-size:calc(100dvb - 8rem);line-height:1.65;font-size:.92rem}
+.about-body h3{margin:1rem 0 .4rem;font-size:.98rem}
+.about-body p{margin:.5rem 0}
+.about-body .durood{background:var(--accent-soft);border:1px solid var(--border);border-radius:10px;padding:.75rem .9rem;font-size:1.15rem;line-height:2;text-align:center}
+.about-body a{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -115,6 +128,35 @@ button:disabled{opacity:.45;cursor:not-allowed}
   </div>
 </header>
 <main id="app"></main>
+<footer class="site-footer">
+  <div class="foot-in">
+    <div class="foot-note">
+      <span>© 2026 Yasin Ullah — Bannu Software Solutions. All Rights Reserved.</span>
+      <span>Using this library? Please recite Durood Shareef once for the Prophet ﷺ.</span>
+    </div>
+    <button type="button" id="aboutBtn">About, License &amp; Disclaimer</button>
+  </div>
+</footer>
+<dialog id="aboutDlg" class="about-dlg">
+  <div class="about-head">
+    <strong>About Maktaba v2.0 — Copyright, License &amp; Disclaimer</strong>
+    <button type="button" id="aboutClose" aria-label="Close">Close</button>
+  </div>
+  <div class="about-body">
+    <p><strong>Copyright © 2026 Yasin Ullah — Bannu Software Solutions, Pakistan. All Rights Reserved.</strong></p>
+    <p>Maktaba v2.0 is a local offline Islamic digital library, reader app and digitization pipeline for Urdu and Arabic books. It is owned and maintained by Yasin Ullah — Bannu Software Solutions.</p>
+    <h3>🤲 Durood / Salawat Condition of Use</h3>
+    <p>As a condition of using this app and a humble request, every user is requested to recite <strong>Durood (Salawat) upon the Prophet Muhammad ﷺ</strong> at least once, sincerely and with love, and to remember the author, the Muslim Ummah and the needy in their Du'ā.</p>
+    <p class="durood ur">اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ</p>
+    <h3>License &amp; Permitted Use</h3>
+    <p>The reader app, scripts, database structure, search indexes and original compilation are the property of Yasin Ullah. They are permitted for personal, educational, research and non-commercial use, including mosques, madrasas, schools, libraries and charitable organisations provided no fee is charged for the project itself. Selling, renting, commercial exploitation, redistribution as a competing product, removing attribution or presenting the project as your own requires prior written permission. See <code>LICENSE</code> in the project root.</p>
+    <h3>Third-Party Books &amp; Copyright</h3>
+    <p>Books, scanned pages, OCR text, translations and scholarly content remain the property of their respective authors, translators, publishers and source collections (including Maktaba Jibreel and Khutbaat sources). They are included solely for non-commercial educational, archival, research and personal study purposes. This project is independent and is not affiliated with or endorsed by any source collection, publisher, scholar or institution. Verified takedown or correction requests are handled in good faith. See <code>COPYRIGHT.md</code>.</p>
+    <h3>Disclaimer</h3>
+    <p>This app, its data and OCR text are provided "AS IS" without warranty of any kind. OCR text may contain errors, omissions or missing diacritics. Nothing here is a religious ruling (fatwa), legal opinion or professional advice; always verify important references against printed editions and qualified scholars. See <code>DISCLAIMER.md</code>.</p>
+    <p>Contact: Yasin Ullah — Bannu Software Solutions, Pakistan · WhatsApp: <strong>0336-1593533</strong> · <a href="https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin" target="_blank" rel="noopener">GitHub Repository</a></p>
+  </div>
+</dialog>
 <script>
 const app = document.getElementById("app");
 const statsBar = document.getElementById("statsBar");
@@ -324,7 +366,7 @@ async function renderReader(){
   if(stBtn) stBtn.onclick = () => { state.showScan = !state.showScan; render(); };
   document.querySelectorAll(".toc-item").forEach(el => el.onclick = () => { state.page = Number(el.dataset.p) || 1; render(); });
   window.onkeydown = e => {
-    if(state.view !== "reader" || ["INPUT","SELECT","TEXTAREA"].includes(document.activeElement.tagName)) return;
+    if(aboutDlg.open || state.view !== "reader" || ["INPUT","SELECT","TEXTAREA"].includes(document.activeElement.tagName)) return;
     if(e.key === "ArrowRight" && state.page < b.page_count){ state.page++; render(); }
     if(e.key === "ArrowLeft" && state.page > 1){ state.page--; render(); }
   };
@@ -341,6 +383,10 @@ async function render(){
 }
 
 document.getElementById("homeBtn").onclick = () => { state.view = "browse"; state.q = ""; state.offset = 0; render(); };
+const aboutDlg = document.getElementById("aboutDlg");
+document.getElementById("aboutBtn").onclick = () => { if(!aboutDlg.open) aboutDlg.showModal(); };
+document.getElementById("aboutClose").onclick = () => aboutDlg.close();
+aboutDlg.addEventListener("click", e => { if(e.target === aboutDlg) aboutDlg.close(); });
 loadMeta().then(render);
 </script>
 </body>
