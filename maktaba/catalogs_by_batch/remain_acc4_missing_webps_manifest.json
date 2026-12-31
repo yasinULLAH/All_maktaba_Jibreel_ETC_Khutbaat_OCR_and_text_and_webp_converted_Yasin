@@ -1,0 +1,178 @@
+{
+  "batch_id": "REMAIN_ACC4_MISSING_WEBPS",
+  "total_books": 20,
+  "total_expected_pages": 9888,
+  "total_rendered_pages": 9888,
+  "all_editions_matched": true,
+  "total_zip_parts": 9,
+  "render_spec": {
+    "format": "webp",
+    "target_width_px": 1200,
+    "quality": 80,
+    "method": 4,
+    "zip_compression": "ZIP_STORED",
+    "internal_path_template": "books/<slug>/pages/page-XXXX.webp"
+  },
+  "books": [
+    {
+      "slug": "malfoozat-e-hakeem-ul-ummat-vol-30",
+      "expected_pages": 305,
+      "rendered_pages": 305,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/Maktaba-Hakeem-ul-Ummat-Maulana-Ashraf-Ali-Thanvi-ra/Malfoozat-i-Hakeem-ul-Ummat-Vol-30.pdf",
+      "zip_part": "remain_acc4_missing_webps_part01.zip"
+    },
+    {
+      "slug": "kaleed-e-masnavi-vol-01",
+      "expected_pages": 481,
+      "rendered_pages": 481,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/besturdubooks8/KALEED%20E%20MASNAVI%2001.pdf",
+      "zip_part": "remain_acc4_missing_webps_part01.zip"
+    },
+    {
+      "slug": "kaleed-e-masnavi-vol-02",
+      "expected_pages": 433,
+      "rendered_pages": 433,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/besturdubooks8/KALEED%20E%20MASNAVI%2002.pdf",
+      "zip_part": "remain_acc4_missing_webps_part01.zip"
+    },
+    {
+      "slug": "kaleed-e-masnavi-3-4",
+      "expected_pages": 714,
+      "rendered_pages": 714,
+      "matched_edition": true,
+      "source_pdf_url": "https://deobandi-books.aislam.org/pdf/KALEED_E_MASNAVI_VOL_03_04.pdf",
+      "zip_part": "remain_acc4_missing_webps_part02.zip"
+    },
+    {
+      "slug": "kaleed-e-masnavi-5-6",
+      "expected_pages": 545,
+      "rendered_pages": 545,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/besturdubooks8/KALEED%20E%20MASNAVI%2005%2006.pdf",
+      "zip_part": "remain_acc4_missing_webps_part02.zip"
+    },
+    {
+      "slug": "101-sabaq-amooz-waqiat",
+      "expected_pages": 417,
+      "rendered_pages": 417,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/101SabaqAmozWaqiat/101%20Sabaq%20Amoz%20Waqiat%20By%20Maulana%20Haroon%20Muavia.pdf",
+      "zip_part": "remain_acc4_missing_webps_part03.zip"
+    },
+    {
+      "slug": "faghan-e-roomi",
+      "expected_pages": 438,
+      "rendered_pages": 438,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/UrduBooksCollection/1%20Fughaan-e-Roomee%20%28R%27A%29.pdf",
+      "zip_part": "remain_acc4_missing_webps_part03.zip"
+    },
+    {
+      "slug": "fazail-e-sadaqaat",
+      "expected_pages": 596,
+      "rendered_pages": 596,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/20230421_20230421_0407/%D9%81%D8%B6%D8%A7%D8%A6%D9%84%20%D8%B5%D8%AF%D9%82%D8%A7%D8%AA%20%D8%A7%D8%B2%20%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B2%DA%A9%D8%B1%DB%8C%D8%A7.pdf",
+      "zip_part": "remain_acc4_missing_webps_part04.zip"
+    },
+    {
+      "slug": "hayat-ul-muslimeen",
+      "expected_pages": 190,
+      "rendered_pages": 190,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/hayat-ul-muslimeen_202107/Hayat-ul-Muslimeen.pdf",
+      "zip_part": "remain_acc4_missing_webps_part03.zip"
+    },
+    {
+      "slug": "islah-e-inqilab-e-ummat-vol-01",
+      "expected_pages": 309,
+      "rendered_pages": 309,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/Islah-e-inqilab-e-UmmatByShaykhAshrafAliThanvir.a/Islah-e-inqilab-e-Ummat-Volume1-ByShaykhAshrafAliThanvir.a.pdf",
+      "zip_part": "remain_acc4_missing_webps_part04.zip"
+    },
+    {
+      "slug": "islah-e-inqilab-e-ummat-vol-02",
+      "expected_pages": 232,
+      "rendered_pages": 232,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/Islah-e-inqilab-e-UmmatByShaykhAshrafAliThanvir.a/Islah-e-inqilab-e-Ummat-Volume2-ByShaykhAshrafAliThanvir.a.pdf",
+      "zip_part": "remain_acc4_missing_webps_part04.zip"
+    },
+    {
+      "slug": "islah-un-nisa",
+      "expected_pages": 310,
+      "rendered_pages": 310,
+      "matched_edition": true,
+      "source_pdf_url": "https://deobandi-books.aislam.org/pdf/ISLAHUN_NISA_BUSHRA.pdf",
+      "zip_part": "remain_acc4_missing_webps_part08.zip"
+    },
+    {
+      "slug": "kashkol-e-maarifat",
+      "expected_pages": 538,
+      "rendered_pages": 538,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/UrduBooksCollection/Kashkool-e-Ma%27arifat.pdf",
+      "zip_part": "remain_acc4_missing_webps_part05.zip"
+    },
+    {
+      "slug": "khazain-e-maarifat-o-muhabbat",
+      "expected_pages": 456,
+      "rendered_pages": 456,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/UrduBooksCollection/Khazain-e-Ma%27arifat%20o%20Muhabbat.pdf",
+      "zip_part": "remain_acc4_missing_webps_part05.zip"
+    },
+    {
+      "slug": "maarif-e-masnavi",
+      "expected_pages": 771,
+      "rendered_pages": 771,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/UrduBooksCollection/3%20Ma%27arif-e-Mathnawee-i-Maanawee.pdf",
+      "zip_part": "remain_acc4_missing_webps_part06.zip"
+    },
+    {
+      "slug": "maarif-e-shams-tabraiz",
+      "expected_pages": 426,
+      "rendered_pages": 426,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/UrduBooksCollection/4Maarif-e-shamsTabbreezeera.pdf",
+      "zip_part": "remain_acc4_missing_webps_part06.zip"
+    },
+    {
+      "slug": "maarifat-e-ilahiya",
+      "expected_pages": 522,
+      "rendered_pages": 522,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/UrduBooksCollection/Maarifat-e-Ilaahiyah.pdf",
+      "zip_part": "remain_acc4_missing_webps_part07.zip"
+    },
+    {
+      "slug": "majalis-e-abrar",
+      "expected_pages": 562,
+      "rendered_pages": 562,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/UrduBooksCollection/Majalis-e-Abbrawr.pdf",
+      "zip_part": "remain_acc4_missing_webps_part07.zip"
+    },
+    {
+      "slug": "maktoobat-imam-rabbani-vol-2",
+      "expected_pages": 674,
+      "rendered_pages": 674,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/maktoobateimamerabbanijild1/Maktobaat%20imam%20e%20Rabbani%20Jild%202.pdf",
+      "zip_part": "remain_acc4_missing_webps_part08.zip"
+    },
+    {
+      "slug": "tohfa-e-khawateen",
+      "expected_pages": 969,
+      "rendered_pages": 969,
+      "matched_edition": true,
+      "source_pdf_url": "https://archive.org/download/TohfaEKhawateenByShaykhAshiqIlahiMadnira/Tohfa%20e%20Khawateen%20By%20Shaykh%20Ashiq%20Ilahi%20Madni%20%28ra%29.pdf",
+      "zip_part": "remain_acc4_missing_webps_part09.zip"
+    }
+  ]
+}

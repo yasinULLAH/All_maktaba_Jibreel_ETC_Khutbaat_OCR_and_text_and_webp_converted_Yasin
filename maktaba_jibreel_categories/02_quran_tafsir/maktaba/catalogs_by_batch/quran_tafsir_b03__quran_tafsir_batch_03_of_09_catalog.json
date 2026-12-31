@@ -1,0 +1,690 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "QURAN_TAFSIR_BATCH_03_OF_09",
+  "category": "02_quran_tafsir",
+  "generated_at": "2026-12-30T13:15:48.049310+00:00",
+  "totals": {
+    "total_volumes": 11,
+    "complete_volumes": 10,
+    "partial_recovered_volumes": 1,
+    "excluded_volumes": 0,
+    "deferred_disk_limit_volumes": 0,
+    "total_pages": 7261,
+    "text_pages": 7247,
+    "blank_pages": 8,
+    "blocked_pages": 6,
+    "text_char_count": 17327307,
+    "toc_entries": 299
+  },
+  "audit": {
+    "missing_pages": 0,
+    "invalid_json": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "fences": 0,
+    "watermarks": 0,
+    "duplicate_slugs": 0
+  },
+  "books": [
+    {
+      "slug": "mj-1186-tafseer-e-haqqani-3",
+      "mjbz_id": "1186",
+      "series": "Tafseer-e-Haqqani",
+      "vol_num": 3,
+      "title_urdu": "تفسیر فتح المنان المشہور بہ تفسیر حقانی جلد 3",
+      "title_english": "Tafseer Fath-ul-Mannan (Tafseer-e-Haqqani) Volume 3",
+      "title_arabic": "تفسير فتح المنان المشهور بتفسير حقاني المجلد الثالث",
+      "title_roman_urdu": "Tafseer Fath-ul-Mannan (Tafseer-e-Haqqani) Jild 3",
+      "author_urdu": "حضرت مولانا ابو محمد عبد الحق حقانی محدث دہلوی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Abu Muhammad Abdul Haq Haqqani Muhaddith Dehlavi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "میر محمد کتب خانہ، مرکز علم و ادب، آرام باغ کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 616,
+      "text_pages_count": 611,
+      "blank_pages_count": 5,
+      "blank_pages": [
+        46,
+        214,
+        342,
+        369,
+        470
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1640448,
+      "toc_count": 30,
+      "page_offset": 0,
+      "source_url": "https://drive.google.com/file/d/1690-tj2r2s75ryQ-ZPwbruxKVB-QzZ1E/view",
+      "webp_zip_part": "books_quran_tafsir_batch_03_of_09_webps_part1.zip",
+      "total_webp_bytes": 66109430,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": 1,
+          "excerpt": "جلد سوم\nتَبَارَکَ الَّذِیْ نَزَّلَ الْفُرْقَانَ عَلٰی عَبْدِہٖ لِيَکُوْنَ لِلْعٰلَمِيْنَ نَذِيْرًا\nمصنفہ فخر المفسرین قدوۃ المحدثین عمدۃ المتکلمین فاضل اجل حضرت مولانا ابو محمد عبدالحق الحقانی الدہلوی رحمۃ اللہ تعالیٰ\nتفسیر فتح المنان\nالمشہور بہ\nتفسیر حقانی\nاس بے نظیر تفسیر میں جن علوم و بے شمار دری"
+        },
+        {
+          "page_number": 154,
+          "printed_page": 154,
+          "excerpt": "تفسیر حقانی | پارہ ۱۵ | ۱۵۴ | سورۃ بنی اسرائیل | سبحن الذی\nیہ رستہ ہے اور اس کی کوشش اصلی یہ ہے۔ سب سے اول بات دار آخرت کے لیے یہ ہے کہ منعم کا شکر کرے اور اپنے محسن کے ساتھ ادب اور سلوک سے پیش آوے اور منعم حقیقی اللہ تعالیٰ ہے اسی نے ہم کو پیدا کیا ہے اسی نے بے شمار نعمتیں عطا کی ہیں اور پھر اس جہا"
+        },
+        {
+          "page_number": 308,
+          "printed_page": 308,
+          "excerpt": "تفسیر حقانی | پارہ ۱۷ | ۳۰۸ | سورۃ انبیاء | اقترب\n\n[تفسیر:]\nیوں آیا ہے کہ آن حضرت صلی اللہ علیہ وسلم پیشین گوئی کے طور سے فرماتے ہیں کہ میری امت میں تہتر فرقے ہو جائیں گے بجز ایک فرقہ کے سب ہلاک ہوں گے یعنی آخرت میں اپنے عقائد فاسدہ کی سزا پاویں گے۔ لوگوں نے پوچھا کہ وہ ایک فرقہ کون سا ہے فرمایا کہ "
+        },
+        {
+          "page_number": 462,
+          "printed_page": 462,
+          "excerpt": "تفسیر حقانی | پ ۱۹ | ۴۶۲ | سورۂ نمل | وَقَالَ الَّذِيْنَ\n\nپاس جاؤں یا نہ جاؤں؟\n\nقَالَتْ يٰۤاَيُّهَا الْمَلَاُ اَفْتُوْنِيْ فِيْۤ\nبلقیس کہنے لگی کہ اے سردارو! میرے معاملہ میں\n\nاَمْرِيْ مَا كُنْتُ قَاطِعَۃً اَمْرًا\nرائے دو میں کوئی بات تمہارے حاضر ہوئے بغیر\n\nحَتّٰى تَشْهَدُوْنِ ۝ قَالُوْا نَحْنُ\nطے نہ"
+        },
+        {
+          "page_number": 616,
+          "printed_page": 616,
+          "excerpt": "احادیثِ نبوی کا سب سے قدیم و بیش بہا مجموعہ\nموطا امام مالک مترجم\n\nجس کو امام مالکؒ (متوفی ۱۷۹ھ) نے سالہا سال تک کسوٹی پر پرکھ کر اپنی جمع کردہ دس ہزار احادیث سے منتخب کیا تھا\n\nاصل عربی مع مقابل اردو ترجمہ و ضروری فوائد ... از حضرت علامہ وحیدالزمانؒ جو صحت و طباعت میں بے نظیر ہے\n\nمیر محمد کتب خانہ مر"
+        }
+      ],
+      "archive_prefix": "books/mj-1186-tafseer-e-haqqani-3",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1187-tafseer-e-haqqani-4",
+      "mjbz_id": "1187",
+      "series": "Tafseer-e-Haqqani",
+      "vol_num": 4,
+      "title_urdu": "تفسیر فتح المنان المشہور بہ تفسیر حقانی جلد 4",
+      "title_english": "Tafseer Fath-ul-Mannan (Tafseer-e-Haqqani) Volume 4",
+      "title_arabic": "تفسير فتح المنان المشهور بتفسير حقاني المجلد الرابع",
+      "title_roman_urdu": "Tafseer Fath-ul-Mannan (Tafseer-e-Haqqani) Jild 4",
+      "author_urdu": "حضرت مولانا ابو محمد عبد الحق حقانی محدث دہلوی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Abu Muhammad Abdul Haq Haqqani Muhaddith Dehlavi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "میر محمد کتب خانہ، مرکز علم و ادب، آرام باغ کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 624,
+      "text_pages_count": 624,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1610660,
+      "toc_count": 41,
+      "page_offset": 3,
+      "source_url": "https://drive.google.com/file/d/17o6g_fi7gWYRtoKRD6BacVqiWKR5zWJQ/view",
+      "webp_zip_part": "books_quran_tafsir_batch_03_of_09_webps_part1.zip",
+      "total_webp_bytes": 99581174,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "جلد چہارم\nتَبٰرَكَ الَّذِيْ نَزَّلَ الْفُرْقَانَ عَلٰى عَبْدِهٖ لِيَكُوْنَ لِلْعٰلَمِيْنَ نَذِيْرًا\nمصنّفہ فخر المفسّرین زبدۃ المحدّثین عمدۃ المتکلّمین فاضل اجل حضرت مولانا ابو محمد عبد الحق الحقانی الدہلوی رحمۃ اللہ تعالیٰ،\nتفسیر فتح المنّان\nالمشہور بہ\nتفسیر حقّانی\nاس بے نظیر تفسیر میں جس طرح بے شم"
+        },
+        {
+          "page_number": 156,
+          "printed_page": 153,
+          "excerpt": "تفسیر حقانی | پارہ ۲۳ | ۶۷ | سورۃ زمر | ومالی | ص ۱۵۳\n\nآگ سے بھڑک اٹھنے کے لیے تیار ہے برخلاف گیلی لکڑیوں کے۔ پس جن میں یہ استعداد ہے انہیں کو نور الٰہی نصیب ہے اور صحتِ روحانیہ کے لیے ذکر الٰہی سے بڑھ کر اور کوئی دوا نہیں۔ پس جس کو اس سے بھی شفا نہیں تو اب اس کے علاج کی کوئی توقع نہیں اس لیے اللہ ت"
+        },
+        {
+          "page_number": 312,
+          "printed_page": 309,
+          "excerpt": "تفسیر حقانی | پارہ ۲۶ | ۲۲ | سورۂ محمد | حم | ۳۰۹\n\nامثالہا کفار کے لیے خواہ عاد و ثمود ہوں یا قریش مکہ ہوں ایسے ہی انجام ہوتے ہیں۔ امثالہا ای امثال العاقبۃ اور یہ کیوں ہے ذلک بان اللہ مولی الذین آمنوا الخ اس لیے کہ اللہ ایمان داروں کا حامی ہے اور کافروں کا کوئی بھی حامی نہیں۔ پھر ان کو ایسے مصائب سے"
+        },
+        {
+          "page_number": 468,
+          "printed_page": 465,
+          "excerpt": "تفسیر حقانی | پارہ ۲۸ قد سمع اللہ | سورہ مجادلہ | ۵ | ۴۶۵\n\nوہی حکم ہوگا جو مسلمانوں کا ہے۔ ابو حنیفہؓ و شافعیؓ و مالکؓ کے نزدیک عورت ظہار نہیں کر سکتی اس کے اس کہنے سے کہ تو میرے پر ایسا ہے جیسے میری ماں کی پشت کچھ نہیں ہوتا۔ اوزاعی فرماتے ہیں یہ یمین ہے عورت کو کفارہ دینا پڑے گا۔\nمسئلہ اگر مرد نے ظ"
+        },
+        {
+          "page_number": 624,
+          "printed_page": 621,
+          "excerpt": "قرآنی علوم و معارف کا بے بہا خزینہ\nالاتقان فی علوم القرآن (اردو)\nدو جلدوں میں مکمل\nقرآن فہمی کے لیے بنیادی کتاب\nجس کو علامہ جلال الدین سیوطیؒ نے صدہا کتب کے علمی جواہرات اور مفید نادر معلومات سے مزین کیا، اس میں قرآن مجید کے اسی انواع علوم کا تذکرہ ہے، یہ کتاب اپنی افادیت اور جامعیت کی وجہ سے ہر دور"
+        }
+      ],
+      "archive_prefix": "books/mj-1187-tafseer-e-haqqani-4",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1188-tafseer-e-haqqani-5",
+      "mjbz_id": "1188",
+      "series": "Tafseer-e-Haqqani",
+      "vol_num": 5,
+      "title_urdu": "تفسیر فتح المنان المشہور بہ تفسیر حقانی جلد 5",
+      "title_english": "Tafseer Fath-ul-Mannan (Tafseer-e-Haqqani) Volume 5",
+      "title_arabic": "تفسير فتح المنان المشهور بتفسير حقاني المجلد الخامس",
+      "title_roman_urdu": "Tafseer Fath-ul-Mannan (Tafseer-e-Haqqani) Jild 5",
+      "author_urdu": "حضرت مولانا ابو محمد عبد الحق حقانی محدث دہلوی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Abu Muhammad Abdul Haq Haqqani Muhaddith Dehlavi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "میر محمد کتب خانہ، مرکز علم و ادب، آرام باغ کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 576,
+      "text_pages_count": 576,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1513292,
+      "toc_count": 52,
+      "page_offset": 4,
+      "source_url": "https://drive.google.com/file/d/1DfbwEQ58VPDUMg02wPEQFLrZ0RFEvHnh/view",
+      "webp_zip_part": "books_quran_tafsir_batch_03_of_09_webps_part2.zip",
+      "total_webp_bytes": 78790882,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "جلد پنجم\n\nتَبٰرَكَ الَّذِیْ نَزَّلَ الْفُرْقَانَ عَلٰی عَبْدِہٖ لِیَکُوْنَ لِلْعٰلَمِیْنَ نَذِیْرًا\nمُصَنَّفَہ فَخرالمفسرین زبدۃ المحدثین عمدۃ المتکلمین فاضل اجل حضرت\nمولانا ابو محمد عبدالحق الحقانی الدہلوی رحمۃ اللہ تعالیٰ،\n\nتفسیر فتح المنان\nالمشہور بہ\nتفسیر حقانی\n\nاس بے نظیر تفسیر میں جس طرح بے شم"
+        },
+        {
+          "page_number": 144,
+          "printed_page": 140,
+          "excerpt": "تفسیر حقانی | پارہ ۲۹ تبرک الذی | سورہ مدثر | ۱۴۰ | ۱۴۰\n\nيَتَسَاءَلُونَ ۝٤٠ عَنِ الْمُجْرِمِينَ ۝٤١\nگناہ گاروں سے پوچھیں گے\n\nمَا سَلَكَكُمْ فِي سَقَرَ ۝٤٢ قَالُوا\nکہ تم کو کیا چیز دوزخ میں لائی وہ کہیں گے\n\nلَمْ نَكُ مِنَ الْمُصَلِّينَ ۝٤٣ وَلَمْ\nہم نمازی نہ تھے اور نہ\n\nنَكُ نُطْعِمُ الْمِسْكِينَ ۝٤٤"
+        },
+        {
+          "page_number": 288,
+          "printed_page": 284,
+          "excerpt": "وہمی بات ہے جو مدتوں سے کانوں میں پڑتی چلی آئی ہے۔\nیہ ملحد آج کل فرنگستان میں بہت ہیں محسوسات کے چند علوم نے جن کی غلطیاں روز بروز نکلتی جاتی ہیں ان کو تاریک گڑھے میں ڈال رکھا ہے۔ پھر ان میں کچھ طبعی ہیں جن کو نیچری کہنا چاہیے اور کچھ دہری اور کچھ مادی ہیں اور کچھ خیالی ہیں کہ سب باتوں کو توہمات و خ"
+        },
+        {
+          "page_number": 431,
+          "printed_page": 427,
+          "excerpt": "قضا و قدر کے ہاتھوں نے باندھی ہے۔\n\nازاں جملہ یہ ہے کہ اقرأ اول سے علوم باطنیہ کے پڑھنے کی طرف اشارہ ہے اور اقرأ ثانیہ سے علوم ظاہرہ کی طرف یا برعکس۔\n\nازاں جملہ یہ کہ اقرأ اول کی اقرأ دوم تاکید ہے جیسا کہ کہتے ہیں پڑھ پڑھ، اور یہ اس لیے کہ آپ نے بھی کئی بار انکار ما انا بقاری کہہ کر کیا تھا۔\n\nیہ پڑھا"
+        },
+        {
+          "page_number": 576,
+          "printed_page": 572,
+          "excerpt": "قابلِ قدر دینی و علمی کتابیں\n\nتحفۃ الخطاطین\nتفسیرِ ابنِ کثیر اردو کامل در ۵ جلد\nلغات الحدیث (عربی اردو) کامل در ۶ جلد\nصحیح بخاری شریف اردو کامل در ۳ جلد\nالاتقان فی علوم القرآن (اردو)\nمشارق الانوار مترجم عربی مع اردو\nمشکوٰۃ شریف (اردو) کامل در ۲ جلد\nتلبیسِ ابلیس (اردو)\nشمائلِ ترمذی عربی مع اردو شرح خ"
+        }
+      ],
+      "archive_prefix": "books/mj-1188-tafseer-e-haqqani-5",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1241-tafseer-e-fahm-e-quran-vol-1",
+      "mjbz_id": "1241",
+      "series": "Tafseer-e-Fahm-e-Quran",
+      "vol_num": 1,
+      "title_urdu": "تفسیر فہم قرآن بیان و اختصار تفسیر بیان القرآن جلد 1",
+      "title_english": "Tafseer-e-Fahm-e-Quran (Simplification & Abridgement of Bayan-ul-Quran) Volume 1",
+      "title_arabic": "تفسير فهم القرآن (تسهيل واختصار تفسير بيان القرآن) المجلد الأول",
+      "title_roman_urdu": "Tafseer-e-Fahm-e-Quran Bayan o Ikhtisar Tafseer Bayan-ul-Quran Jild 1",
+      "author_urdu": "ڈاکٹر مفتی عبد الواحد رحمۃ اللہ علیہ",
+      "author_english": "Dr. Mufti Abdul Wahid Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مجلس نشریات قرآن، کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 469,
+      "text_pages_count": 469,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 951612,
+      "toc_count": 10,
+      "page_offset": 2,
+      "source_url": "https://drive.google.com/file/d/1Z66p5QqpRveLkDd9L0_UV5nFljijyI7-/view",
+      "webp_zip_part": "books_quran_tafsir_batch_03_of_09_webps_part1.zip",
+      "total_webp_bytes": 43445426,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ\n\nحکیم الامّت\nحضرت مولانا اشرف علی تھانویؒ\nکی مشہور\nتَفْسِیْرِ بَیَانُ الْقُرْآن\nکی تسہیل اور اختصار بنام\nتَفْسِیْرِ فَهْمِ قُرْآن\n(حصہ اوّل)\nسُوْرَةُ الْفَاتِحَةْ تَا سُوْرَةُ النِّسَاء\nتالیف\nڈاکٹر مفتی عبد الواحد رحمۃ اللہ علیہ\nمفتی جامعہ مدنیہ لاہور\nمجلس نشریات"
+        },
+        {
+          "page_number": 118,
+          "printed_page": 116,
+          "excerpt": "پارہ ۲ | ۱۱۶ | سورة البقره\nکے یہاں اس غرض سے مت لے جاؤ کہ) اس کے ذریعہ سے (لوگوں کے مالوں کا ایک حصہ گناہ) یعنی ظلم (کے طریقے سے کھا جاؤ، جب کہ تم کو) اپنے جھوٹ اور ظلم کا (علم بھی ہو)\nساتواں حکم: حج وغیرہ میں چاند کے حساب کا اعتبار\nیَسْـَٔلُوْنَكَ عَنِ الْاَهِلَّةِؕ قُلْ هِیَ مَوَاقِیْتُ لِلنَّاسِ "
+        },
+        {
+          "page_number": 235,
+          "printed_page": 233,
+          "excerpt": "پارہ ۳ | ۲۳۳ | سورۃ آل عمران\nواسطے اس لئے کافی نہیں کہ وہ ایک دوسرے ضروری جزء میں اتباع نہیں کرتے یعنی حضرت عیسیٰ علیہ السلام جناب رسول اللہ صلی اللہ علیہ وسلم پر ایمان لانے کے لئے بھی فرما گئے تھے یہ اس کو نہیں مانتے۔ لیکن یہاں اتباع کامل مراد ہی نہیں۔ اور منکرین سے مراد یہود ہیں جو حضرت عیسیٰ علیہ"
+        },
+        {
+          "page_number": 352,
+          "printed_page": 350,
+          "excerpt": "پارہ ۵ | ۳۵۰ | سورۃ النساء\n\nاولاد اور اولاد کی اولاد سب داخل ہیں اور بھانجی میں تینوں قسم کی بہنوں کی اولاد اور اولاد کی اولاد داخل ہیں۔\n\nتیسری قسم: رضاعت سے حرام عورتیں\n\n(اور ) یہ دو ہیں یعنی (تمہاری وہ مائیں جنہوں نے تم کو دودھ پلایا ہے ) یعنی انا (اور تمہاری وہ بہنیں جو دودھ پینے کی وجہ سے بہن ہی"
+        },
+        {
+          "page_number": 469,
+          "printed_page": 467,
+          "excerpt": "ii\nنے فائدہ دیکھتے ہوئے ایسے ترجمہ کا اضافہ کیا ہے جس میں الفاظ اور ان کی ترکیب کی رعایت رکھی گئی ہو۔ ترجمہ اگرچہ بنیادی طور پر شیخ الہند رحمۃ اللہ علیہ کا ہے لیکن مولانا تھانوی رحمۃ اللہ علیہ کی تفسیر سے موافقت حاصل کرنے کے لئے اور علیحدہ علیحدہ الفاظ کے ترجمہ کی رعایت کی خاطر اس میں بہت کچھ تصرف ک"
+        }
+      ],
+      "archive_prefix": "books/mj-1241-tafseer-e-fahm-e-quran-vol-1",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1243-tafseer-e-fahm-e-quran-vol-3",
+      "mjbz_id": "1243",
+      "series": "Tafseer-e-Fahm-e-Quran",
+      "vol_num": 3,
+      "title_urdu": "تفسیر فہم قرآن بیان و اختصار تفسیر بیان القرآن جلد 3",
+      "title_english": "Tafseer-e-Fahm-e-Quran (Simplification & Abridgement of Bayan-ul-Quran) Volume 3",
+      "title_arabic": "تفسير فهم القرآن (تسهيل واختصار تفسير بيان القرآن) المجلد الثالث",
+      "title_roman_urdu": "Tafseer-e-Fahm-e-Quran Bayan o Ikhtisar Tafseer Bayan-ul-Quran Jild 3",
+      "author_urdu": "ڈاکٹر مفتی عبد الواحد رحمۃ اللہ علیہ",
+      "author_english": "Dr. Mufti Abdul Wahid Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مجلس نشریات قرآن، کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 362,
+      "text_pages_count": 362,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 716497,
+      "toc_count": 10,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1_GhuTuCtR7STX7V3hh94XENkpXJi_4EN/view",
+      "webp_zip_part": "books_quran_tafsir_batch_03_of_09_webps_part1.zip",
+      "total_webp_bytes": 36072896,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "نَحْمَدُهُ وَنُصَلِّي عَلَى رَسُولِهِ الْكَرِيمِ\nحکیم الامت\nحضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ\nکی مشہور\nتَفْسِیْرُ بَیَانُ الْقُرْآن\nکی تسہیل اور اختصار بنام\nتَفْسِیْرِ فَهْمِ قُرْآن\n(حصہ سوم)\nسُورَةُ هُوْدٍ تا سُوْرَةُ طَهٰ\nڈاکٹر مفتی عبدالواحد حفظہ اللہ\nمفتی جامعہ مدنیہ کریم پارک، لاہور\nمج"
+        },
+        {
+          "page_number": 91,
+          "printed_page": 90,
+          "excerpt": "پارہ ۱۳ | 90 | سورہ یوسف\n\nبھی لیا ہوگا۔ غرض حیرت و تعجب سے (پوچھ بیٹھے کہ کیا آپ ہی یوسف ہیں)۔ جواب میں (فرمایا ہاں میں ہی یوسف ہوں اور یہ میرے) حقیقی (بھائی) بنیامین (ہیں۔ ہم پر اللہ تعالیٰ نے) بڑا (احسان کیا) کہ ہم دونوں کو پہلے صبر اور تقویٰ کی توفیق عطا فرمائی پھر اس کی برکت سے ہماری تکلیف کو را"
+        },
+        {
+          "page_number": 181,
+          "printed_page": 180,
+          "excerpt": "پارہ ۱۴ | 180 | سورہ نحل\nصرف (اس) اللہ (کی طرف چلاتے ہو) اور فریاد کرتے ہو۔ اس طرح سے خود تمہاری فطرت شہادت دیتی ہے کہ مصیبتوں اور تکلیفوں سے بچانا صرف خدا ہی کا کام ہے۔ لیکن (پھر جب) تمہاری فریاد پر تمہارا رب (تم سے تکلیف کو دور کر دیتا ہے تو اسی وقت ہی تم میں سے) بڑی اکثریت اور (بڑی جماعت اپنے رب "
+        },
+        {
+          "page_number": 271,
+          "printed_page": 270,
+          "excerpt": "خطرہ ہے مناسب ہوگا کہ شہر کے قریب کسی پہاڑ میں روپوش ہو جائیں اور واپسی کے لئے کسی مناسب موقع کا انتظار کریں۔\nتو آپ وہ وقت یاد کیجئے (جب چند نوجوانوں نے) پہاڑ کے (غار میں پناہ لی اور دعا کی کہ اے ہمارے رب آپ ہم کو اپنے پاس سے رحمت) کا سامان (عطا فرمائیے اور ہمارے لئے ہمارے کام میں درستی) کا سامان (م"
+        },
+        {
+          "page_number": 362,
+          "printed_page": 361,
+          "excerpt": "وَقَالُوا لَوْلَا يَأْتِينَا بِآيَةٍ مِّن رَّبِّهِ ۚ\nأَوَلَمْ تَأْتِهِم بَيِّنَةُ مَا فِي الصُّحُفِ الْأُولَىٰ ﴿١٣٣﴾ وَلَوْ أَنَّا أَهْلَكْنَاهُم\nبِعَذَابٍ مِّن قَبْلِهِ لَقَالُوا رَبَّنَا لَوْلَا أَرْسَلْتَ إِلَيْنَا رَسُولًا فَنَتَّبِعَ\nآيَاتِكَ مِن قَبْلِ أَن نَّذِلَّ وَنَخْزَىٰ ﴿١٣٤﴾ قُلْ كُلٌّ "
+        }
+      ],
+      "archive_prefix": "books/mj-1243-tafseer-e-fahm-e-quran-vol-3",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1244-tafseer-e-madarik-lin-nasafi-vol-1",
+      "mjbz_id": 1244,
+      "series": "Tafseer-e-Madarik lin-Nasafi",
+      "vol_num": 1,
+      "title_urdu": "تفسیر مدارک للنسفی اُردو جلد اول (از پارہ 1 تا 10)",
+      "title_english": "Tafseer-e-Madarik lin-Nasafi (Urdu) Volume 1 (Paras 1-10)",
+      "title_arabic": "مدارك التنزيل وحقائق التأويل - المجلد الأول",
+      "title_roman_urdu": "Tafseer-e-Madarik lin-Nasafi Urdu Jild 1",
+      "author_urdu": "الشیخ ابو البرکات عبداللہ بن احمد بن محمود النسفی رحمۃ اللہ علیہ (مترجم: مولانا شمس الدین مدظلہ)",
+      "author_english": "Imam Abul Barakat Abdullah ibn Ahmad al-Nasafi Rahmatullahi Alayh (trans. Maulana Shamsuddin)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبۃ العلم، ۱۸- اردو بازار، لاہور، پاکستان",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 1149,
+      "text_pages_count": 1149,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2472878,
+      "toc_count": 11,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1ziFohQ3pvem2IL8JhkrX3MWWJqZ2qjQQ/view",
+      "webp_zip_part": "books_quran_tafsir_batch_03_of_09_webps_part2.zip",
+      "total_webp_bytes": 119755514,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "تفسیر مدارک (اُردو)\nمَدَارِكُ التَّنْزِيْلِ وَحَقَائِقُ التَّأْوِيْلِ\nجلد اول\n\nمؤلف: الشیخ ابو البرکات عبداللہ بن احمد بن محمود النسفی رحمہ اللہ علیہ\nمترجم: استاذ التفسیر والحدیث مولانا شمس الدین مدظلہ\n\nناشر: مکتبۃ العلم\n۱۸- اردو بازار، لاہور، پاکستان\nفون: 37211788, 37231788"
+        },
+        {
+          "page_number": 288,
+          "printed_page": 287,
+          "excerpt": "تفسیر مدارک : جلد ۱ | ۲۸۷ | سُوْرَةُ الْبَقَرَةِ ۲\n\nفَاذْكُرُوا اللَّهَ كَذِكْرِكُمْ آبَاءَكُمْ: (تو اللہ تعالیٰ کو یاد کرو جس طرح تم اپنے آباء کو یاد کرتے تھے) یعنی کثرت سے اللہ تعالیٰ کا ذکر کرو۔ اور اس میں مبالغہ کرو۔ جس طرح اپنے آباء کے تذکرہ میں مبالغہ کرتے تھے اور ان کے مفاخر اور ان کے واقعات "
+        },
+        {
+          "page_number": 575,
+          "printed_page": 574,
+          "excerpt": "تفسیر مدارک : جلد ۱ | ۵۷۴ | سورۃ النساء ۴ | پ ۴ | منزل ۱\n\nوَاِنْ كَانَ رَجُلٌ یُّوْرَثُ كَلٰلَةً اَوِ امْرَاَةٌ وَّلَهٗۤ اَخٌ اَوْ اُخْتٌ فَلِكُلِّ وَاحِدٍ مِّنْهُمَا السُّدُسُ ۚ فَاِنْ كَانُوْۤا اَكْثَرَ مِنْ ذٰلِكَ فَهُمْ شُرَكَآءُ فِی الثُّلُثِ مِنْۢ بَعْدِ وَصِیَّةٍ یُّوْصٰی بِهَاۤ اَوْ دَیْنٍ "
+        },
+        {
+          "page_number": 862,
+          "printed_page": 861,
+          "excerpt": "تفسیر مدارک : جلد ۱ | ۸۶۱ | سُوْرَۃُ الْاَنْعَامِ ٦ | پ ۷ | منزل ۲\n\nوالد کا نام تارخ ہے۔ یہ آزر، ابیہ کا عطف بیان ہے۔ اور اس کا وزن فاعل ہے۔ اَتَتَّخِذُ اَصْنَامًا اٰلِهَۃً یہ استفہام توبیخی ہے۔ کیا تو ان کو معبود بناتا ہے۔ حالانکہ یہ الوہیت کے مستحق نہیں۔ اِنِّیْٓ اَرٰکَ وَقَوْمَکَ فِیْ ضَلٰلٍ مُّب"
+        },
+        {
+          "page_number": 1149,
+          "printed_page": 1148,
+          "excerpt": "وَلَا عَلَی الَّذِیْنَ اِذَا مَا اَتَوْکَ لِتَحْمِلَہُمْ قُلْتَ لَا اَجِدُ مَا اَحْمِلُکُمْ عَلَیْہِ صلے\nلوگوں پر بھی کوئی گناہ نہیں جو آپ کے پاس اس لئے حاضر ہوئے کہ آپ ان کو سواری دے دیں۔ آپ نے کہہ دیا کہ میں ایسی کوئی چیز نہیں پاتا جس پر تمہیں سوار کر دوں\nتَوَلَّوْا وَّاَعْیُنُہُمْ تَفِیْضُ مِنَ ا"
+        }
+      ],
+      "archive_prefix": "books/mj-1244-tafseer-e-madarik-lin-nasafi-vol-1",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1245-tafseer-e-madarik-lin-nasafi-vol-2",
+      "mjbz_id": 1245,
+      "series": "Tafseer-e-Madarik lin-Nasafi",
+      "vol_num": 2,
+      "title_urdu": "تفسیر مدارک للنسفی اُردو جلد دوم (از پارہ 11 تا 20)",
+      "title_english": "Tafseer-e-Madarik lin-Nasafi (Urdu) Volume 2 (Paras 11-20)",
+      "title_arabic": "مدارك التنزيل وحقائق التأويل - المجلد الثاني",
+      "title_roman_urdu": "Tafseer-e-Madarik lin-Nasafi Urdu Jild 2",
+      "author_urdu": "الشیخ ابو البرکات عبداللہ بن احمد بن محمود النسفی رحمۃ اللہ علیہ (مترجم: مولانا شمس الدین مدظلہ)",
+      "author_english": "Imam Abul Barakat Abdullah ibn Ahmad al-Nasafi Rahmatullahi Alayh (trans. Maulana Shamsuddin)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبۃ العلم، ۱۸- اردو بازار، لاہور، پاکستان",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 1025,
+      "text_pages_count": 1025,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2417565,
+      "toc_count": 22,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1sSbgTUClfmoX3mRA2HXndGmygGsHAtBG/view",
+      "webp_zip_part": "books_quran_tafsir_batch_03_of_09_webps_part2.zip",
+      "total_webp_bytes": 117456226,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "تفسیر مدارک (اُردو)\nمَدَارِكُ التَّنْزِيْلِ وَحَقَائِقُ التَّأْوِيْلِ\nجلد دوم\nمؤلف: الشیخ ابو البرکات عبداللہ بن احمد بن محمود النسفی رحمۃ اللہ علیہ\nمترجم: استاذ التفسیر والحدیث مولانا شمس الدین مدظلہ\nناشر: مکتبۃ العلم، ۱۸- اردو بازار لاہور، پاکستان\nفون: 37211788، 37231788"
+        },
+        {
+          "page_number": 257,
+          "printed_page": 256,
+          "excerpt": "تفسیر مدارک : جلد ۲ | ۲۵۶ | سُوْرَةُ الرَّعْدِ ۱۳\n۱۹: اَفَمَنْ يَّعْلَمُ (جو شخص یہ جانتا ہے) ہمزہ انکار کیلئے ہے اور اسکو فا پر اس لئے داخل کیا گیا تا کہ مثال بیان کرنے کے بعد اس شبہ میں مبتلا ہونے سے بچایا جائے۔ کہ اس علم والے کا حال جو یہ جانتا ہے اَنَّمَآ اُنْزِلَ اِلَيْكَ مِنْ رَّبِّكَ الْحَقّ"
+        },
+        {
+          "page_number": 513,
+          "printed_page": 512,
+          "excerpt": "تفسیر مدارک : جلد ۲ | ۵۱۲ | سورۃ مریم ۱۹ | پ ۱۶ | منزل ۴\n[حاشیہ دائیں: ع ۱ / ۱۵]\nيَرِثُنِيْ وَيَرِثُ مِنْ اٰلِ يَعْقُوْبَ وَاجْعَلْهُ رَبِّ رَضِيًّا (۶) يٰزَكَرِيَّا اِنَّا نُبَشِّرُكَ بِغُلٰمِ\nجو میرا وارث بنے اور یعقوب کی اولاد کا بھی، اور اے رب آپ اسے پسندیدہ بنا دیجئے اے زکریا بے شک ہم تمہیں ایک"
+        },
+        {
+          "page_number": 769,
+          "printed_page": 768,
+          "excerpt": "تفسیر مدارک : جلد ۲ | ۷۶۸ | سُوْرَۃُ النُّوْرِ ۲۴\nآتا تھا۔ اور عورتیں اوڑھنیاں پچھلی جانب کو لٹکا دیتی تھیں جس سے سینہ کھلا رہ جاتا تھا اسلام نے آ کر ان کو حکم دیا کہ وہ اپنی اوڑھنیاں اگلی جانب لٹکائیں تاکہ سینہ ڈھانپ جائے۔\nوَلَا یُبْدِیْنَ زِیْنَتَھُنَّ (وہ اپنی زینت کو ظاہر نہ کریں)۔ یعنی مقامات ز"
+        },
+        {
+          "page_number": 1025,
+          "printed_page": 1024,
+          "excerpt": "اللہ تعالیٰ کے اسماء و صفات کو سمجھ والے سمجھتے ہیں۔ مطلب یہ ہے۔ ان کی صحت و خوبی کو جانتے اور اس کے فوائد سے سمجھ بوجھ والے واقف ہیں۔ کیونکہ امثال اور تشبیہات وہ تو مخفی معانی کی طرف جانے والے راستے ہیں۔ تا کہ وہ ظاہر ہو جائیں اور ان کا تصور فہموں میں آ جائے جس طرح یہ مثال مشرک و موحد کی حالت کو جد"
+        }
+      ],
+      "archive_prefix": "books/mj-1245-tafseer-e-madarik-lin-nasafi-vol-2",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1246-tafseer-e-madarik-lin-nasafi-vol-3",
+      "mjbz_id": 1246,
+      "series": "Tafseer-e-Madarik lin-Nasafi",
+      "vol_num": 3,
+      "title_urdu": "تفسیر مدارک للنسفی اُردو جلد سوم (از پارہ 21 تا 30)",
+      "title_english": "Tafseer-e-Madarik lin-Nasafi (Urdu) Volume 3 (Paras 21-30)",
+      "title_arabic": "مدارك التنزيل وحقائق التأويل - المجلد الثالث",
+      "title_roman_urdu": "Tafseer-e-Madarik lin-Nasafi Urdu Jild 3",
+      "author_urdu": "الشیخ ابو البرکات عبداللہ بن احمد بن محمود النسفی رحمۃ اللہ علیہ (مترجم: مولانا شمس الدین مدظلہ)",
+      "author_english": "Imam Abul Barakat Abdullah ibn Ahmad al-Nasafi Rahmatullahi Alayh (trans. Maulana Shamsuddin)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبۃ العلم، ۱۸- اردو بازار، لاہور، پاکستان",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 1185,
+      "text_pages_count": 1185,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2480653,
+      "toc_count": 87,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1yx98Lfwujbe9nG-R2bvnzyS1ZHBGHvZl/view",
+      "webp_zip_part": "books_quran_tafsir_batch_03_of_09_webps_part3.zip",
+      "total_webp_bytes": 122215716,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "تفسیر مدارک (اُردو)\nمَدَارِكُ التَّنْزِيْلِ وَحَقَائِقُ التَّأْوِيْلِ\nجلد سوم\nمؤلف\nالشیخ ابو البرکات عبداللہ بن احمد بن محمود النسفی رحمہ اللہ\nمترجم\nاستاذ التفسیر والحدیث مولانا شمس الدین مدظلہ\nناشر\nمکتبۃ العلم\n۱۸ - اردو بازار لاہور، پاکستان\nفون: 37211788 , 37231788"
+        },
+        {
+          "page_number": 297,
+          "printed_page": 296,
+          "excerpt": "تفسیر مدارک : جلد ۳ | ۲۹۶ | سُوْرَةُ الصّٰفّٰتِ ۳۷\n\nوَلَقَدْ نَادٰنَا نُوْحٌ فَلَنِعْمَ الْمُجِيْبُوْنَ (۷۵) وَنَجَّيْنٰهُ وَاَهْلَهٗ مِنَ الْكَرْبِ الْعَظِيْمِ (۷۶) وَجَعَلْنَا ذُرِّيَّتَهٗ هُمُ الْبَاقِيْنَ (۷۷) وَتَرَكْنَا عَلَيْهِ فِي الْاٰخِرِيْنَ (۷۸) سَلٰمٌ عَلٰى نُوْحٍ فِي الْعٰلَمِيْنَ (۷۹)"
+        },
+        {
+          "page_number": 593,
+          "printed_page": 592,
+          "excerpt": "تفسیر مدارک : جلد ۳ | ۵۹۲ | سُوْرَۃُ الْاَحْقَافِ ۴۶ | پ ۲۶ | منزل ۶\nطرح پڑھا۔ مطلب یہ ہے ہم نے اس کو حکم دیا کہ اپنے والدین کے ساتھ احسان کرے احسان کرنا۔ دیگر قراء نے حُسناً پڑھا یعنی ہم نے اس کو والدین کے ساتھ حسن والی بات کا حکم دیا۔ یا بامر ذی حسن۔ یہ بوالدیہ سے بدل کی جگہ میں ہے اور وہ بدل اشتم"
+        },
+        {
+          "page_number": 889,
+          "printed_page": 888,
+          "excerpt": "تفسیر مدارک : جلد ۳ | ۸۸۸ | سُوْرَۃُ الطَّلَاقِ ۶۵\nوَّيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ ۭ وَمَنْ يَّتَوَكَّلْ عَلَى اللّٰهِ فَهُوَ حَسْبُهٗ ۭ اِنَّ اللّٰهَ بَالِغُ اَمْرِهٖ ۭ قَدْ\nاور اسے وہاں سے رزق دیتا ہے جہاں سے اسے ملنے کا گمان بھی نہ ہو اور جو شخص اللہ پر بھروسہ کرلے سو وہ اس کے لئے کافی ہ"
+        },
+        {
+          "page_number": 1185,
+          "printed_page": 1184,
+          "excerpt": "قاری محمد اشرف خوشابی\nرجسٹرڈ پروف ریڈر محکمہ اوقاف۔ حکومت پنجاب\nتاریخ: ________\nحوالہ نمبر: ________\n\nالحمد للہ۔ میں نے مکتبۃ العلم کی شائع کردہ اس تفسیر مدارک کے عربی متن کو حرفاً حرفاً بغور پڑھا ہے اور میں تصدیق کرتا ہوں کہ اب اسکے متن میں کوئی کمی بیشی نہیں ہے اور لفظی و اعرابی غلطی کا امکان نہیں"
+        }
+      ],
+      "archive_prefix": "books/mj-1246-tafseer-e-madarik-lin-nasafi-vol-3",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1247-tafseer-e-mazhari-01",
+      "mjbz_id": "1247",
+      "series": "Tafseer-e-Mazhari",
+      "vol_num": 1,
+      "title_urdu": "تفسیر مظہری جلد 1",
+      "title_english": "Tafseer-e-Mazhari Volume 1",
+      "title_arabic": "التفسير المظهري المجلد الأول",
+      "title_roman_urdu": "Tafseer-e-Mazhari Jild 1",
+      "author_urdu": "حضرت علامہ قاضی محمد ثناء اللہ عثمانی مجددی پانی پتی رحمۃ اللہ علیہ",
+      "author_english": "Qazi Muhammad Sanaullah Usmani Mujaddidi Panipati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت، اردو بازار کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 398,
+      "text_pages_count": 397,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        4
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1422425,
+      "toc_count": 8,
+      "page_offset": 0,
+      "source_url": "https://drive.google.com/file/d/1g2ThH0V9SD1vz1v0lMg893y3C-9uGGXN/view",
+      "webp_zip_part": "books_quran_tafsir_batch_03_of_09_webps_part1.zip",
+      "total_webp_bytes": 66324712,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": 1,
+          "excerpt": "تفسیر مظہری\nجلد اوّل\nسورہ بقرہ\nپارہ ۱ و پارہ ۲\nتالیف\nحضرت علامہ قاضی محمد ثناء اللہ عثمانی مجددی پانی پتی\nتشریحی ترجمہ مع ضروری اضافات\nمولانا سید عبد الدائم الجلالی\nرفیق ندوة المصنفین\nناشر\nدار الاشاعت\nاردو بازار کراچی ۱ — فون ۲۱۳۷۶۸"
+        },
+        {
+          "page_number": 101,
+          "printed_page": 101,
+          "excerpt": "تفسیر مظہری اردو جلد ۱ | ۱۰۱ | الم (البقرۃ)\nاور ابو عمرو الفاظ سابقہ میں سے جس میں راء بعد یا کے ہو اس میں امالہ کرتے ہیں اور جس سورۃ کی آیتیں یاء یا ھاء یا الف پر ختم ہوں یا جس سورۃ کے آخر کے الفاظ فعلی یا فعلی یا فعلی کے وزن پر ہوں ان سب کو ابو عمرو بین بین پڑھتے ہیں۔ اور ان کے سوا اور الفاظ کو فت"
+        },
+        {
+          "page_number": 200,
+          "printed_page": 200,
+          "excerpt": "تفسیر مظہری اردو جلد ۱ | ۲۰۰ | سیقول البقرۃ ۲\n\nہوتے نہیں کہ وہ مرتبہ اس کو ملے تو اللہ تعالیٰ اس کے بدن یا مال یا اولاد میں کچھ مصیبت پہنچا دیتا ہے وہ اس پر صبر کرتا ہے اور اس صبر کی بدولت اس مرتبہ پر پہنچ جاتا ہے۔ اس حدیث کو احمد اور ابو داؤد نے روایت کیا ہے اور سعدؓ سے روایت ہے کہ رسول اللہ صلی ال"
+        },
+        {
+          "page_number": 299,
+          "printed_page": 299,
+          "excerpt": "تفسیر مظہری اردو جلد ۱ | ۲۹۹ | سیقول البقرة ۲\n\nاصلی صورت میں آتے تھے اور کبھی دحیہ کلبی رضی اللہ عنہ کی صورت میں۔ حالانکہ حضرت جبرئیل علیہ السلام دحیہ کلبی رضی اللہ عنہ کی صورت سے بزرگ و برتر ہیں۔ سیوطی کا کلام تمام ہوا۔\n\nمیں کہتا ہوں کہ ہم نے جو تاویل ذکر کی ہے اس کو خلف کے اقوال سے مساس بھی نہیں ہ"
+        },
+        {
+          "page_number": 398,
+          "printed_page": 398,
+          "excerpt": "سیرت اور سوانح پر دارالاشاعت کراچی کی مطبوعہ مستند کتب\nسیرۃ حلبیہ اُردو اعلیٰ ۶ جلد (کمپیوٹر) | سیرۃ النبی پر نہایت مفصل و مستند تصنیف | امام برہان الدین حلبیؒ\nسیرۃ النبی صلی اللہ علیہ وسلم ۶ حصص در ۴ جلد | اپنے موضوع پر ایک شاندار علمی تصنیف مستشرقین کے جوابات کے ہمراہ | علامہ شبلی نعمانیؒ / سید سل"
+        }
+      ],
+      "archive_prefix": "books/mj-1247-tafseer-e-mazhari-01",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1256-tafseer-e-mazhari-10",
+      "mjbz_id": "1256",
+      "series": "Tafseer-e-Mazhari",
+      "vol_num": 10,
+      "title_urdu": "تفسیر مظہری جلد 10",
+      "title_english": "Tafseer-e-Mazhari Volume 10",
+      "title_arabic": "التفسير المظهري المجلد العاشر",
+      "title_roman_urdu": "Tafseer-e-Mazhari Jild 10",
+      "author_urdu": "حضرت علامہ قاضی محمد ثناء اللہ عثمانی مجددی پانی پتی رحمۃ اللہ علیہ",
+      "author_english": "Qazi Muhammad Sanaullah Usmani Mujaddidi Panipati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت، اردو بازار کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 380,
+      "text_pages_count": 378,
+      "blank_pages_count": 2,
+      "blank_pages": [
+        4,
+        10
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1164475,
+      "toc_count": 17,
+      "page_offset": 0,
+      "source_url": "https://drive.google.com/file/d/1Xxs1B0sMSh0KTlLCgcQMM-QrlNol4Whj/view",
+      "webp_zip_part": "books_quran_tafsir_batch_03_of_09_webps_part1.zip",
+      "total_webp_bytes": 39961690,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": 1,
+          "excerpt": "تفسیر مظہری\nجلد دہم\nسورۃ الصّفّت سے سورۃ الفتح تک\nپارہ ۲۳ رکوع ۵ تا پارہ ۲۶ رکوع ۱۲\n\nتالیف\nحضرت علامہ قاضی محمد ثناء اللہ عثمانی مجدّدی پانی پتیؒ\nتشریحی ترجمہ مع ضروری اضافات\nمولانا سیّد عبد الدائم الجلالی\nرفیق ندوۃ المصنّفین\n\nناشر\nدَارُ الْاِشَاعَتْ\nاردو بازار کراچی ۱ — فون ۲۱۳۷۶۸"
+        },
+        {
+          "page_number": 97,
+          "printed_page": 97,
+          "excerpt": "تفسیر مظہری (اردو) جلد دہم | ۹۷ | پارہ ۲۳ سورۃ الزمر\nہو سکتے۔ اس صورت میں یہ آیت نفی ارادہ ولد کی دلیل ہو جائے گی۔\nسبحانہ یعنی اللہ اس بات سے پاک ہے کہ کوئی اس کی اولاد ہو۔\nهو الله الواحد یعنی الوہیت تو وجوب پر مبنی ہے (جب کوئی دوسرا واجب نہیں، ہر موجود مخلوق ہے اور ہر مخلوق ممکن ہے) تو الہ ہونے کے "
+        },
+        {
+          "page_number": 191,
+          "printed_page": 191,
+          "excerpt": "تفسیر مظہری (اردو) جلد دہم | 191 | پارہ ۲۴ فمن اظلم (حم السجدہ)\n\nوَمَا كُنْتُمْ تَسْتَتِرُوْنَ اَنْ یَّشْهَدَ عَلَیْكُمْ سَمْعُكُمْ وَلَا اَبْصَارُكُمْ وَلَا جُلُوْدُكُمْ وَلٰكِنْ ظَنَنْتُمْ اَنَّ اللّٰهَ لَا یَعْلَمُ كَثِیْرًا مِّمَّا تَعْمَلُوْنَ ۝\nاور تم (دنیا میں) اس بات سے چھپا ہی نہیں سکتے تھے"
+        },
+        {
+          "page_number": 285,
+          "printed_page": 285,
+          "excerpt": "تفسیر مظہری (اردو) جلد دہم | ۲۸۵ | پارہ الیہ یرد ۲۵ (الجاثیہ)\n\nکرے گا۔ ہم نے سورہ حج کی آیت هٰذَانِ خَصْمَانِ اخْتَصَمُوْا فِیْ رَبِّهِمْ کی تفسیر میں اس کی وضاحت کر دی ہے۔\nحضرت سلمان فارسی نے فرمایا قیامت کے دن ایک ساعت ایسی ہو گی جو دس سال کی ہو گی سب لوگ اس مدت کے دوران دوزانو پڑے ہوں گے۔ یہاں تک"
+        },
+        {
+          "page_number": 380,
+          "printed_page": 380,
+          "excerpt": "تفاسیر و علوم قرآنی اور حدیث نبوی صلی اللہ علیہ وسلم\nدارالاشاعت کی مطبوعہ مستند کتب\nتفاسیر و علوم قرآنی\nتفہیم عثمانی جز تفصیلی عنوانات و آیات ۲ جلد — مولانا شبیر احمد عثمانی، فاضل دیوبند جناب محمد تقی عثمانی\nتفسیر مظہری اردو — ۱۲ جلدیں — قاضی محمد ثناء اللہ پانی پتیؒ\nقصص القرآن — ۳ جلد اور ۱ جلد کام"
+        }
+      ],
+      "archive_prefix": "books/mj-1256-tafseer-e-mazhari-10",
+      "status": "complete"
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-1242-tafseer-e-fahm-e-quran-vol-2",
+      "mjbz_id": "1242",
+      "series": "Tafseer-e-Fahm-e-Quran",
+      "vol_num": 2,
+      "title_urdu": "تفسیر فہم قرآن بیان و اختصار تفسیر بیان القرآن جلد 2",
+      "title_english": "Tafseer-e-Fahm-e-Quran (Simplification & Abridgement of Bayan-ul-Quran) Volume 2",
+      "title_arabic": "تفسير فهم القرآن (تسهيل واختصار تفسير بيان القرآن) المجلد الثاني",
+      "title_roman_urdu": "Tafseer-e-Fahm-e-Quran Bayan o Ikhtisar Tafseer Bayan-ul-Quran Jild 2",
+      "author_urdu": "ڈاکٹر مفتی عبد الواحد رحمۃ اللہ علیہ",
+      "author_english": "Dr. Mufti Abdul Wahid Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مجلس نشریات قرآن، کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 477,
+      "text_pages_count": 471,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 6,
+      "blocked_pages": [
+        17,
+        18,
+        19,
+        46,
+        47,
+        48
+      ],
+      "text_char_count": 936802,
+      "toc_count": 11,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1hu1tJclBwWKZFIsjtrjwW8OEPjgQiyGT/view",
+      "webp_zip_part": "books_quran_tafsir_batch_03_of_09_webps_part1.zip",
+      "total_webp_bytes": 44062228,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "بسم الله الرحمن الرحيم\nحکیم الامت\nحضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ\nکی مشہور\nتفسیر بیان القرآن\nکی تسہیل اور اختصار بنام\nتفسیر فہم قرآن\n(حصہ دوم)\nسُورَۃُ الْمَائِدَۃِ تَا سُورَۃُ يُوْنُسَ\nتالیف\nڈاکٹر مفتی عبدالواحد (ایم بی بی ایس)\nمفتی جامعہ مدنیہ لاہور\nمجلس نشریات قرآن\n۱- کے - ۳ - ناظم آباد"
+        },
+        {
+          "page_number": 124,
+          "printed_page": 123,
+          "excerpt": "پارہ ۷ | ۱۲۳ | سورۃ انعام\n\nربط: آگے بعث بعد الموت کی تاکید کے لئے جانوروں اور پرندوں کا محشور ہونا یعنی حشر میں اٹھایا جانا ذکر کرتے ہیں جس کا بیان یہ ہے کہ تم تو مکلف ہو اور جزا و سزا کا محل ہو پھر تم کیوں محشور نہ ہو گے جب کہ حشر کا معاملہ ایسا عام ہے کہ اللہ تعالیٰ کی بعض حکمتوں کے تحت غیر مکلف ب"
+        },
+        {
+          "page_number": 242,
+          "printed_page": 241,
+          "excerpt": "بوجہ ایمان نہ لانے کے (ان ہی لوگوں میں رہی جو پیچھے) عذاب میں (رہ گئے تھے اور) وہ عذاب جو ان پر نازل ہوا یہ تھا کہ (ہم نے ان پر ایک نئی طرح کا مینہ برسایا) کہ وہ پتھروں کی بارش تھی (سو) اے دیکھنے والے (دیکھ تو سہی ان مجرموں کا انجام کیسا ہوا) اگر تو غور سے دیکھے گا تو تعجب کرے گا اور سمجھے گا کہ ناف"
+        },
+        {
+          "page_number": 359,
+          "printed_page": 358,
+          "excerpt": "پارہ ۱۰ | ۳۵۸ | سورۃ توبہ\n\nمنتظر رہو یہاں تک کہ اللہ تعالیٰ) ہجرت و جہاد ترک کرنے پر سزا کا (اپنا حکم بھیج دیں اور اللہ تعالیٰ نافرمانی کرنے والے لوگوں کو) اصل (مقصود) یعنی حقیقی کامیابی (تک نہیں پہنچاتا)۔\n\nربط: پچھلی آیت میں تنبیہ تھی کہ اللہ کی راہ میں جہاد کے وقت مسلمانوں کو کنبہ، برادری اور اموا"
+        },
+        {
+          "page_number": 477,
+          "printed_page": 476,
+          "excerpt": "عرض مؤلف\nبسم الله حامدا و مصليا. اللہ تعالیٰ کا شکر ہے کہ ان کی دی ہوئی توفیق سے ہمارے ترتیب دیئے ہوئے فہم دین کورس کے درجہ اعلیٰ (A'Level) کی تفسیر فہم قرآن کی دوسری جلد مکمل ہوئی۔ یہ جلد سورہ مائدہ سے سورہ یونس تک ہے۔ اس طرح سے گیارہ پارے مکمل ہوئے۔ اس مرتبہ ہم نے ربط پر مزید توجہ دی ہے اور بیان ا"
+        }
+      ],
+      "archive_prefix": "partial_recovered/mj-1242-tafseer-e-fahm-e-quran-vol-2",
+      "status": "partial_recovered_copyright_filter"
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

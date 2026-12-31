@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-12-31T04:58:30.677130+00:00",
+  "category_slug": "02_quran_tafsir",
+  "totals": {
+    "books": 51,
+    "pages": 28464,
+    "text_pages": 28362,
+    "blank_pages": 65,
+    "blocked_pages": 37,
+    "chars": 61373002,
+    "toc_entries": 4735,
+    "webp_files": 22419,
+    "webp_bytes": 2567539394
+  },
+  "issues": {
+    "missing_all_webps": 11,
+    "missing_book_json": 9,
+    "books_missing_toc": 2
+  },
+  "issue_samples": [
+    {
+      "slug": "mj-1179-tafseer-e-ibn-e-kaseer-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1181-tafseer-e-ibn-e-kaseer-vol-3",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1182-tafseer-e-ibn-e-kaseer-vol-4",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1204-malim-ul-irfan-13",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1235-tafseer-e-ibn-e-abbas-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1236-tafseer-e-ibn-e-abbas-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1237-tafseer-e-ibn-e-abbas-vol-3",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1242-tafseer-e-fahm-e-quran-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1255-tafseer-e-mazhari-09",
+      "issue": "missing_book_json"
+    }
+  ]
+}

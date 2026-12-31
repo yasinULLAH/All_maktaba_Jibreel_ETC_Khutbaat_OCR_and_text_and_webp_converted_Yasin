@@ -52,7 +52,7 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 └── app.py                                 # Zero-dependency local reader & FTS5 search app (python app.py)
 ```
 
-## 3. Current Batch Status (Snapshot: 2026-12-30, post-remediation)
+## 3. Current Batch Status (Snapshot: 2026-12-31, post-extraction)
 
 | Batch ID | Assigned | Extracted | Status | Notes |
 | :--- | ---: | ---: | :--- | :--- |
@@ -67,21 +67,23 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 | `wave02_account_4` | 23 | 23 | Partial (OCR) | 3 excluded (vol 6 absent, ifadat 1/3 out-of-scope); Section B patched available pages |
 | `wave03_account_1` | 24 | 24 | Mostly Complete | All WebPs present; Section B restored `aik-hazar-anmol-moti` & remaining empty pages |
 | `wave03_account_2` | 27 | 27 | Complete | All WebPs + text + 7,284 TOC; 3 logged exclusions omitted per target list (qasmi 3/4, wasia 2) |
-| `wave03_account_3` | 47 | 0 | Pending | Not yet received (2-vol & 3-vol series, 20 sets) |
-| `wave03_account_4` | 18 | 15 | Partial (No WebPs) | 4 excluded; 15 extracted books have text+TOC+covers only (WebPs deferred due to Gemini disk limit) |
+| `wave03_account_3` | 47 | 45 | Partial (WebPs) | 2 unhosted excluded (`majalis-e-habib-ul-ummat-vol-01/02`); 45 extracted (`P1` 18, `P2` 15, `P3` 12); 9 books missing some WebPs due to corrupt download chunks in `P1` (29 nested ZIPs) and `P2` (2 chunks) |
+| `wave03_account_4` | 18 | 15 | Partial (WebPs) | 4 excluded; 5/15 got full WebPs (`kashkol`, `khazain`, `maarifat`, `majalis-e-abrar`, `tohfa-e-khawateen`, `3,047` WebPs); 10/15 await re-download of corrupt `REMAIN_ACC4` parts `03/04/06/08` |
 | `wave04_account_1` | 77 | 48 | Partial | 29 excluded (PDF not found); `aasar-e-muhabbat-e-ilahiyya` patched |
 | `wave04_account_2` | 76 | 72 | Partial | 4 excluded; Section B patched |
 | `wave04_account_3` | 76 | 59 | Partial | All WebPs present (`pdf_page`/`total_pages` schema); 17 excluded; 6 unmarked empty pages; Devanagari typo fixed locally |
 | `wave04_account_4` | 76 | 70 | Partial | All WebPs + text + 4,400 TOC (0 audit errors/warnings); 6 excluded |
+| `remain_acc5c` | 23 | 22 | Almost Complete | 22/22 have full WebPs (`3,284/3,284`), `4.68M` chars, `2,625` TOC; 3 books missing TOC |
 
-**Totals currently extracted:** **637 books**, **153,501 pages** (`151,722` text + `593` marked blank), **143,613 WebP files (18.64 GB)**, **230.35M Unicode chars**, **67,265 core 4-language TOC entries**, **76 logged exclusions**.
+**Totals currently extracted:** **704 books**, **176,305 pages** (`174,007` text + `713` marked blank + `1,585` unmarked empty), **167,867 WebP files (21.98 GB)**, **267.36M Unicode chars**, **75,182 core 4-language TOC entries**, **78 logged exclusions**.
 
 **Remediation archive:** Recovered partial patches (`section_a_recovered/`), mismatched-edition WebPs (`webps_edition_mismatch/`), and manifests are stored in `maktaba/remediation_archive/`. Supplemental issues from `wave03_account_2`/`wave04_account_3`/`wave04_account_4` are tracked in `reports/new_batches_issues_2026-12-30.txt`.
 
-**Queued incoming ZIPs in `results/` (snapshot: 2026-12-31, NOT yet extracted):**
-- **Khutbat / remaining 5 accounts (5 ZIPs):** `REMAIN_ACC1_W03A3_P1` (18 vols, 8,456p), `Wave 03 Account 3 Part 2` / `REMAIN_ACC2` (15 vols, 7,692p), `REMAIN_ACC3_W03A3_P3` (12 books, 3,372p), `REMAIN_ACC4_Missing_WebPs_20_Books`, and `REMAIN_ACC5C_23_FOUND_PDFS` (22 books, 3,284p).
-- **Maktaba Jibreel `02_quran_tafsir` (4 ZIPs downloaded so far):** Batch 01 of 09 (14 vols, 7,441p), Batch 03 of 09 (11 vols, 7,261p), Batch 04 of 09 (16 vols), and Batch 05 of 09 (`Tafsir Maalim ul Irfan`, 12 vols). Move these to `maktaba_jibreel_categories/02_quran_tafsir/results/` before running `extract_and_organize_cat.py`.
-- Leave any active `*.crdownload` untouched until finished downloading.
+**Maktaba Jibreel `02_quran_tafsir` progress (2026-12-31):** Batches **01–05 of 09** extracted into `maktaba_jibreel_categories/02_quran_tafsir/maktaba/` — **51 books** (`28,464` pages, `61.37M` chars, `4,735` TOC, `22,419` WebPs / `2.39 GB`, `0` text/encoding errors) + **16 `partial_recovered`** volumes (`9` have WebPs in `books/`, `7` in `partial_recovered/`). Only **2 corrupt chunks** in Batch 05 (`mj-1210` `429/488` WebPs, `mj-1211` `525/593` WebPs) and **11 Batch 01 volumes** without WebPs on disk remain.
+
+**Downloads in `results/` awaiting re-download / cleanup (2026-12-31):**
+- **Clean & extracted (safe to delete after review):** `REMAIN_ACC3_W03A3_P3`, `REMAIN_ACC5C_23_FOUND_PDFS`, `02_quran_tafsir` Batches `01`, `02`, `03`, `04` of `09`.
+- **Partially corrupt downloads (re-download needed to fill remaining WebP gaps):** `REMAIN_ACC1_W03A3_P1` (29 zeroed nested ZIPs), `Wave 03 Account 3 Part 2` (2 corrupt chunks), `REMAIN_ACC4_Missing_WebPs_20_Books` (parts `01/02/03/04/06/08` zeroed; 15 books), and `02_quran_tafsir` Batch `05` of `09` (2 corrupt chunks).
 
 ## 4. Workflow When New Waves or Remediation ZIPs Arrive
 1. Drop the new ZIP files into `results/`.

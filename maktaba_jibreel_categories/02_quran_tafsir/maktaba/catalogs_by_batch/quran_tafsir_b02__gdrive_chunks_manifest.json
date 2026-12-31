@@ -1,0 +1,50 @@
+{
+  "batch": "QURAN_TAFSIR_BATCH_02_OF_09",
+  "category": "02_quran_tafsir",
+  "schema_version": "2.0",
+  "pipeline": "Maktaba v2.1 Multimodal Vision OCR",
+  "status": "100% COMPLETE",
+  "totals": {
+    "books": 14,
+    "complete_books_in_books_dir": 5,
+    "partial_recovered_books": 9,
+    "total_pages": 7557,
+    "text_pages": 7409,
+    "blank_or_decorative_pages": 13,
+    "blocked_copyright_filter_pages": 135,
+    "total_characters": 24174422,
+    "toc_entries": 1170,
+    "hard_audit_errors": 0,
+    "total_zip_chunks_uploaded": 180
+  },
+  "folders": {
+    "root": {
+      "name": "Maktaba v2.1 — QURAN_TAFSIR_BATCH_02_OF_09 (14 Urdu Tafsir Volumes, 7,557 Pages, 24.17M Chars)",
+      "id": "1s-p0-IT08qm_KIP600ry9tNgQ58nuKj9",
+      "url": "https://drive.google.com/drive/folders/1s-p0-IT08qm_KIP600ry9tNgQ58nuKj9"
+    },
+    "text_json_and_covers": {
+      "name": "01_Text_JSON_and_Covers_Chunks (4 Standalone ZIPs, 22.93 MB)",
+      "id": "143h_8px3_r-1sDYdCqdy0KUREO8cN9n4",
+      "url": "https://drive.google.com/drive/folders/143h_8px3_r-1sDYdCqdy0KUREO8cN9n4",
+      "chunks": 4,
+      "pattern": "quran_tafsir_b02_text_json_chunk_001.zip .. 004.zip"
+    },
+    "webp_page_scans": {
+      "name": "02_WebP_Page_Scans_Chunks (14 Books, 7,557 WebP Pages)",
+      "id": "1SWGT-o05Ztp1u7fg9RvgEwD3mMIa7nZT",
+      "url": "https://drive.google.com/drive/folders/1SWGT-o05Ztp1u7fg9RvgEwD3mMIa7nZT",
+      "chunks": 176,
+      "groups": [
+        {"group": "Books 1-2", "prefix": "quran_tafsir_b02_webps_b01_02_chunk_", "chunks": 18},
+        {"group": "Books 3-4", "prefix": "quran_tafsir_b02_webps_b03_04_chunk_", "chunks": 17},
+        {"group": "Books 5-6", "prefix": "quran_tafsir_b02_webps_b05_06_chunk_", "chunks": 30},
+        {"group": "Books 7-8", "prefix": "quran_tafsir_b02_webps_b07_08_chunk_", "chunks": 24},
+        {"group": "Books 9-10", "prefix": "quran_tafsir_b02_webps_b09_10_chunk_", "chunks": 29},
+        {"group": "Books 11-12", "prefix": "quran_tafsir_b02_webps_b11_12_chunk_", "chunks": 29},
+        {"group": "Books 13-14", "prefix": "quran_tafsir_b02_webps_p4_chunk_", "chunks": 29}
+      ]
+    }
+  },
+  "extraction_note": "Every chunk is a standalone verified ZIP archive (<= 6.7 MB) with testzip() == None. Extract all 4 text/JSON chunks and all 176 WebP chunks into the same target directory to reassemble the complete batch."
+}

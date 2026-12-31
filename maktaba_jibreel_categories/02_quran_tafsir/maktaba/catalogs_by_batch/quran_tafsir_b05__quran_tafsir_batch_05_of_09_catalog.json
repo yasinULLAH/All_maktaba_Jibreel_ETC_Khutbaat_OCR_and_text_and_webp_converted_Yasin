@@ -1,0 +1,728 @@
+{
+  "batch_id": "QURAN_TAFSIR_BATCH_05_OF_09",
+  "category": "02_quran_tafsir",
+  "schema_version": "2.0",
+  "generated_at": "2026-12-30T12:37:56.002876+00:00",
+  "total_assigned": 12,
+  "complete_books_count": 8,
+  "partial_recovered_count": 4,
+  "excluded_count": 4,
+  "audit_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "books": [
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1206-malim-ul-irfan-15",
+      "mjbz_id": "1206",
+      "series": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran",
+      "vol_num": 15,
+      "title_urdu": "تفسیر معالم العرفان فی دروس القرآن جلد 15 (سورۃ لقمان تا سورۃ الصافات)",
+      "title_english": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran Vol. 15 (Surah Luqman to Surah As-Saffat)",
+      "title_arabic": "معالم العرفان في دروس القرآن المجلد ١٥ (سورة لقمان إلى سورة الصافات)",
+      "title_roman_urdu": "Tafseer Ma'alim-ul-Irfan fi Duroos-ul-Quran Jild 15",
+      "author_urdu": "حضرت مولانا صوفی عبد الحمید سواتی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Sufi Abdul Hameed Swati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دروس القرآن، محلہ فاروق گنج، گوجرانوالہ",
+      "category": "تفسیر/تفاسیر - عکسی - موافق للمطبوع",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 808,
+      "text_pages_count": 808,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "text_char_count": 1145108,
+      "toc_count": 94,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_15.pdf",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 53406728,
+      "generated_at": "2026-12-30T12:37:53.404772+00:00",
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درس قرآن کریم\nتفسیر\nسورۃ لقمان ــــــــــــــ (مکمل)\nسورۃ السجدۃ ـــــــــــــ (مکمل)\nسورۃ الاحزاب ــــــــــــ (مکمل)\nسورۃ سبا ــــــــــــــــ (مکمل)\nسورۃ فاطر ـــــــــــــــ (مکمل)\nسورۃ يٰس"
+        },
+        {
+          "page": 164,
+          "snippet": "۱۶۴\nپیش کریں گے کہ آپ کی قوم نے اس عظیم کتاب سے اعراض کیا۔ سورۃ الفرقان میں ہے۔\nوَقَالَ الرَّسُولُ يٰرَبِّ إِنَّ قَوْمِي اتَّخَذُوا هٰذَا الْقُرْاٰنَ مَهْجُورًا\n(آیت - ۳۰) اللہ کا رسول کہے گا ، پروردگ"
+        },
+        {
+          "page": 325,
+          "snippet": "۳۲۵\nمنشاء یہ ہے کہ جتنی قسم کی عورتوں سے حضور علیہ السلام کو نکاح کی اجازت اللہ نے دی تھی ، اس کے علاوہ کسی اور قسم کی عورت سے نکاح نہیں کر سکتے ۔ مثلاً آپ کو عام مومن عورتوں سے نکاح کی اجازت تھی ، جن"
+        },
+        {
+          "page": 486,
+          "snippet": "۴۸۶\nلازم ہے وَہُمْ فِی الْغُرُفٰتِ اٰمِنُوْنَ اور ایسے نیکوکار لوگ جنت کے بالاخانوں میں نہایت امن و سکون کے ساتھ گزر اوقات کریں گے ، ان کے عالیشان مکان ہوں گے جن کی دیواریں اتنی شفاف ہوں گی کہ باہر کا"
+        },
+        {
+          "page": 648,
+          "snippet": "۶۴۸\nسے منزہ ہے، وہ ذات ان تمام چیزوں سے بلند و برتر ہے۔\n[حاشیہ: رات دن کا تغیر و تبدل]\nآگے اللہ نے اپنی قدرت کی ایک اور نشانی بیان فرمائی ہے وَاٰيَةٌ لَّهُمُ الَّيْلُ رات بھی ان لوگوں کے لیے بطور ایک "
+        }
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": []
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1207-malim-ul-irfan-16",
+      "mjbz_id": "1207",
+      "series": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran",
+      "vol_num": 16,
+      "title_urdu": "تفسیر معالم العرفان فی دروس القرآن جلد 16 (سورۃ ص تا سورۃ الاحقاف)",
+      "title_english": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran Vol. 16 (Surah Sad to Surah Al-Ahqaf)",
+      "title_arabic": "معالم العرفان في دروس القرآن المجلد ١٦ (سورة ص إلى سورة الأحقاف)",
+      "title_roman_urdu": "Tafseer Ma'alim-ul-Irfan fi Duroos-ul-Quran Jild 16",
+      "author_urdu": "حضرت مولانا صوفی عبد الحمید سواتی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Sufi Abdul Hameed Swati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دروس القرآن، محلہ فاروق گنج، گوجرانوالہ",
+      "category": "تفسیر/تفاسیر - عکسی - موافق للمطبوع",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 864,
+      "text_pages_count": 861,
+      "blank_pages_count": 3,
+      "blank_pages": [
+        143,
+        145,
+        672
+      ],
+      "text_char_count": 1273704,
+      "toc_count": 100,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_16.pdf",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 51266822,
+      "generated_at": "2026-12-30T12:37:53.690705+00:00",
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درس قرآن\nتفسیر\nسُورة ص — (مکمل)\nسُورة الزّمر — (مکمل)\nسُورة المؤمن — (مکمل)\nسُورة حٰم السّجدة — (مکمل)\nسُورة الشّورىٰ — (مکمل)\nسُورة الزّخرف — (مکمل)\nسُورة الدّخان — (مکمل)\nسُورة الجاثية — (مکم"
+        },
+        {
+          "page": 175,
+          "snippet": "۱۷۵\nکو (اور فرماتا ہے) اے میرے بندو! مجھ سے ڈرو ﴿١٦﴾ اور وہ لوگ جنہوں نے کنارہ کشی اختیار کی طاغوت کی پرستش سے، اور رجوع کیا انہوں نے اللہ کی طرف اُن کے لیے بشارت ہے، پس بشارت دیں میرے بندوں کو ﴿١٧﴾ ج"
+        },
+        {
+          "page": 347,
+          "snippet": "۳۴۷\nلیل و نہار کی افادیت\nارشاد ہوتا ہے اَللهُ الَّذِیْ جَعَلَ لَکُمُ الَّیْلَ لِتَسْکُنُوْا فِیْهِ\nاللہ تعالیٰ کی ذات وہ ہے جس نے تمہارے لیے رات کو بنایا ہے تاکہ تم اس میں\nسکون پکڑ سکو ۔ اللہ تعالیٰ ن"
+        },
+        {
+          "page": 519,
+          "snippet": "۵۱۹\nاَصَابَكُمْ مِّنْ مُّصِيْبَةٍ فَبِمَا كَسَبَتْ اَيْدِيْكُمْ تمہیں جو بھی کوئی تکلیف\nپہنچتی ہے وہ تمھارے اپنے ہاتھوں کی کمائی کا نتیجہ ہوتا ہے مطلب یہ ہے کہ اللہ تعالیٰ\nکسی پر زیادتی نہیں کرتا کہ و"
+        },
+        {
+          "page": 693,
+          "snippet": "۶۹۳\nکی خاص طریقے سے تربیت فرمائی تھی اور آپ کو مرتبہ عالیہ پر فائز کیا تھا مگر فرعون نے آپ کو تسلیم نہ کیا بلکہ اپنے غرور و تکبر کی بنا پر آپ کو مہین کہا۔ اپنے حواریوں سے کہنے لگا۔ بھلا بتلاؤ اَمْ اَن"
+        }
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": []
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1208-malim-ul-irfan-17",
+      "mjbz_id": "1208",
+      "series": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran",
+      "vol_num": 17,
+      "title_urdu": "تفسیر معالم العرفان فی دروس القرآن جلد 17 (سورۃ محمد تا سورۃ الرحمن)",
+      "title_english": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran Vol. 17 (Surah Muhammad to Surah Ar-Rahman)",
+      "title_arabic": "معالم العرفان في دروس القرآن المجلد ١٧ (سورة محمد إلى سورة الرحمن)",
+      "title_roman_urdu": "Tafseer Ma'alim-ul-Irfan fi Duroos-ul-Quran Jild 17",
+      "author_urdu": "حضرت مولانا صوفی عبد الحمید سواتی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Sufi Abdul Hameed Swati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دروس القرآن، محلہ فاروق گنج، گوجرانوالہ",
+      "category": "تفسیر/تفاسیر - عکسی - موافق للمطبوع",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 528,
+      "text_pages_count": 528,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "text_char_count": 783691,
+      "toc_count": 70,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_17.pdf",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 49097222,
+      "generated_at": "2026-12-30T12:37:53.853228+00:00",
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درس قرآن\nتفسیر\nسورۃ محمّد (مکمّل)\nسورۃ الفتح (مکمّل)\nسورۃ الحجرات (مکمّل)\nسورۃ ق (مکمّل)\nسورۃ الذّٰریٰت (مکمّل)\nسورۃ الطّور (مکمّل)\nسورۃ النّجم (مکمّل)\nسورۃ القمر (مکمّل)\nسورۃ الرّحمٰن (مکمّل)\n"
+        },
+        {
+          "page": 105,
+          "snippet": "۱۰۵\nبھی فرماتے ہیں کہ ہر شریف آدمی کا طبعی تقاضا ہے کہ وہ خدا تعالیٰ کی رضا حاصل کرے اور\nبنی نوع انسان کی خدمت بجا لائے۔ خدمتِ خلق تو غیر مسلم بھی کرتے ہیں اور اس\nکے لیے بلند بانگ دعوے بھی کرتے ہیں بل"
+        },
+        {
+          "page": 209,
+          "snippet": "۲۰۹\nلوگوں پر ہوا جن کے ناخن تانبے کے تھے اور وہ لوگ اِن ناخنوں کے ساتھ اپنے چہروں کو نوچ رہے تھے۔ میں نے حیران ہو کر جبریل علیہ السلام سے پوچھا کہ یہ کون لوگ ہیں، تو انہوں نے بتایا هٰٓؤُلَآءِ الَّذِیْ"
+        },
+        {
+          "page": 315,
+          "snippet": "۳۱۵\nقال فما خطبکم ۲۷ | درس پنجم ۵ | الذّٰریٰت ۵۱ | آیت ۳۸ تا ۴۶\nوَفِیْ مُوْسٰی اِذْ اَرْسَلْنٰہُ اِلٰی فِرْعَوْنَ بِسُلْطٰنٍ مُّبِیْنٍ ﴿۳۸﴾ فَتَوَلّٰی بِرُکْنِہٖ وَقَالَ سٰحِرٌ اَوْ مَجْنُوْنٌ ﴿۳۹﴾ فَ"
+        },
+        {
+          "page": 420,
+          "snippet": "۴۲۰\nقال فما خطبکم ۲۷          النّجم ۵۳\nدرس ششم ۶                 آیت ۳۳ تا ۴۲\n\nاَفَرَءَيْتَ الَّذِيْ تَوَلّٰى ۝٣٣ وَاَعْطٰى قَلِيْلًا وَّاَكْدٰى ۝٣٤ اَعِنْدَهٗ\nعِلْمُ الْغَيْبِ فَهُوَ يَرٰى ۝٣٥ اَمْ "
+        }
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": []
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1209-malim-ul-irfan-18",
+      "mjbz_id": "1209",
+      "series": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran",
+      "vol_num": 18,
+      "title_urdu": "تفسیر معالم العرفان فی دروس القرآن جلد 18 (سورۃ الواقعۃ تا سورۃ التحریم)",
+      "title_english": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran Vol. 18 (Surah Al-Waqiah to Surah At-Tahrim)",
+      "title_arabic": "معالم العرفان في دروس القرآن المجلد ١٨ (سورة الواقعة إلى سورة التحريم)",
+      "title_roman_urdu": "Tafseer Ma'alim-ul-Irfan fi Duroos-ul-Quran Jild 18",
+      "author_urdu": "حضرت مولانا صوفی عبد الحمید سواتی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Sufi Abdul Hameed Swati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دروس القرآن، محلہ فاروق گنج، گوجرانوالہ",
+      "category": "تفسیر/تفاسیر - عکسی - موافق للمطبوع",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 584,
+      "text_pages_count": 580,
+      "blank_pages_count": 4,
+      "blank_pages": [
+        16,
+        168,
+        332,
+        530
+      ],
+      "text_char_count": 857347,
+      "toc_count": 80,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_18.pdf",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 46900340,
+      "generated_at": "2026-12-30T12:37:54.066103+00:00",
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درس قرآن\nتفسیر\nسورۃ الواقعۃ — (مکمل)\nسورۃ الحدید — (مکمل)\nسورۃ المجادلۃ — (مکمل)\nسورۃ الحشر — (مکمل)\nسورۃ الممتحنۃ — (مکمل)\nسورۃ الصّف — (مکمل)\nسورۃ الجمعۃ — (مکمل)\nسورۃ المنفقون — (مکمل)\nسورۃ "
+        },
+        {
+          "page": 117,
+          "snippet": "۱۱۷\nلیے یکساں ہے کیونکہ دونوں اصناف مکلف اور اللہ کے ہاں جوابدہ ہیں۔ اسی لیے اللہ تعالیٰ نے سورۃ الاحزاب میں جہاں مغفرت اور اجرِ عظیم کا وعدہ کیا ہے وہاں وَالْخٰشِعِیْنَ وَالْخٰشِعٰتِ (آیت۔۳۵) عاجزی ک"
+        },
+        {
+          "page": 233,
+          "snippet": "۲۳۳\nوغیرہ باقی رہ گئے جن پر مسلمانوں نے قبضہ کر لیا ۔ اب اگلی آیات میں اللہ تعالیٰ اُس مقبوضہ جائیداد کی حیثیت کا تعین کیا ہے اور پھر اُس کی تقسیم کا قانون بھی بیان کیا ہے\n[مالِ فے کی تعریف]\nارشاد ہوت"
+        },
+        {
+          "page": 348,
+          "snippet": "۳۴۸\nکی وجہ سے ہمیشہ باپردہ نہاتے تھے۔ تاہم فَبَرَّاَہُ اللہُ مِمَّا قَالُوْا (الاحزاب ۶۹) اللہ نے آپ کو اس الزام سے بھی بری کیا۔ اس کے علاوہ آپ کے برادر زادے قارون نے آپ پر بدکاری کا الزام لگایا (العی"
+        },
+        {
+          "page": 466,
+          "snippet": "۴۶۶\nاور پھر قیامت کا۔ جس طرح اللہ تعالیٰ کی وحدانیت پر ایمان لانا ضروری ہے، اسی طرح تمام انبیاء کی نبوت و رسالت پر ایمان لانا بھی ضروری ہے اور پھر سب سے آخر میں حضور خاتم النبیین علیہ السلام کی نبوت پ"
+        }
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": []
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1193-malim-ul-irfan-02",
+      "mjbz_id": "1193",
+      "series": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran",
+      "vol_num": 2,
+      "title_urdu": "تفسیر معالم العرفان فی دروس القرآن جلد 2 (سورۃ البقرۃ آیت 1 تا 141)",
+      "title_english": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran Vol. 2 (Surah Al-Baqarah Verses 1–141)",
+      "title_arabic": "معالم العرفان في دروس القرآن المجلد ٢ (سورة البقرة الآيات ١–١٤١)",
+      "title_roman_urdu": "Tafseer Ma'alim-ul-Irfan fi Duroos-ul-Quran Jild 2",
+      "author_urdu": "حضرت مولانا صوفی عبد الحمید سواتی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Sufi Abdul Hameed Swati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دروس القرآن، محلہ فاروق گنج، گوجرانوالہ",
+      "category": "تفسیر/تفاسیر - عکسی - موافق للمطبوع",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 496,
+      "text_pages_count": 496,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "text_char_count": 868548,
+      "toc_count": 57,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_02.pdf",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 35591728,
+      "generated_at": "2026-12-30T12:37:54.422808+00:00",
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درس قرآن پاک\nتفسیر\nسُوْرَةُ الْبَقَرَة\nجلد ۲\nافادات\nحضرت مولانا صوفی عبد الحمید صاحب سواتی\nخطیب جامع مسجد نور گوجرانوالہ"
+        },
+        {
+          "page": 101,
+          "snippet": "۱۰۱\n\nالٓمّٓ ١ | درس دہم | البقرة ٢ (آیت ۲۱ تا ۲۲)\n\nيَا أَيُّهَا النَّاسُ اعْبُدُوا رَبَّكُمُ الَّذِي خَلَقَكُمْ وَالَّذِينَ مِن قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُونَ ﴿٢١﴾ الَّذِي جَعَلَ لَكُمُ الْأَرْضَ ف"
+        },
+        {
+          "page": 200,
+          "snippet": "۲۰۰\nالٓمّٓ ۱\nدرس بیست و یک ۲۱\nالبقرۃ ۲\n(آیت ۴۷ تا ۵۰)\n\nیٰبَنِیْٓ اِسْرَآئِیْلَ اذْکُرُوْا نِعْمَتِیَ الَّتِیْٓ اَنْعَمْتُ عَلَیْکُمْ وَاَنِّیْ فَضَّلْتُکُمْ عَلَی الْعٰلَمِیْنَ ﴿۴۷﴾ وَاتَّقُوْا یَوْمً"
+        },
+        {
+          "page": 299,
+          "snippet": "۲۹۹\nکی طرح سخت ہو گئے بلکہ ان سے بھی زیادہ سخت ہو گئے۔\nاور یہ أَوْ تنویع کے لیے بھی ہو سکتا ہے۔ یعنی تمہارے دل پتھروں کی طرح سخت ہو گئے۔ یا دیکھیے۔ لوہا پتھروں سے بھی زیادہ سخت ہوتا ہے۔ سورۃ بنی اسرائ"
+        },
+        {
+          "page": 398,
+          "snippet": "۳۹۸\nچھوڑ دو، حضرت ابراہیم علیہ السلام نے ایسے ہی کیا، گویا انہوں نے اَسْلَمْتُ لِرَبِّ الْعٰلَمِیْنَ میں جو اقرار کیا تھا اُسے حرف بحرف پورا کر دکھایا۔\nنیک نیتی\nفرمایا جنت میں جانے کا معیار یہ ہے، مَن"
+        }
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": []
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1196-malim-ul-irfan-05",
+      "mjbz_id": "1196",
+      "series": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran",
+      "vol_num": 5,
+      "title_urdu": "تفسیر معالم العرفان فی دروس القرآن جلد 5 (سورۃ النساء مکمل)",
+      "title_english": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran Vol. 5 (Surah An-Nisa Complete)",
+      "title_arabic": "معالم العرفان في دروس القرآن المجلد ٥ (سورة النساء كاملة)",
+      "title_roman_urdu": "Tafseer Ma'alim-ul-Irfan fi Duroos-ul-Quran Jild 5",
+      "author_urdu": "حضرت مولانا صوفی عبد الحمید سواتی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Sufi Abdul Hameed Swati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دروس القرآن، محلہ فاروق گنج، گوجرانوالہ",
+      "category": "تفسیر/تفاسیر - عکسی - موافق للمطبوع",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 696,
+      "text_pages_count": 695,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        28
+      ],
+      "text_char_count": 1030402,
+      "toc_count": 81,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_05.pdf",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 78402322,
+      "generated_at": "2026-12-30T12:37:55.687000+00:00",
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درسِ قرآن پاک\n\nتفسیر\n\nسُوْرَةُ النِّسَاءِ (مکمل)\n\nجلد ۵\n\nافادات\nحضرت مولانا صوفی عبدالحمید سواتی رحمۃ اللہ علیہ\nخطیب جامع مسجد نور گوجرانوالہ"
+        },
+        {
+          "page": 142,
+          "snippet": "۱۴۲\nوہ مائیں تم پر حرام قرار دی گئی ہیں جنہوں نے تمہیں دودھ پلایا ہے وَأَخَوَاتُكُمْ\nمِّنَ الرَّضَاعَةِ اور تمہاری دودھ شریک بہنیں بھی تم پر حرام ہیں۔ آیت کریمہ\nمیں رضاعت کے اعتبار سے صرف دو رشتوں یعن"
+        },
+        {
+          "page": 280,
+          "snippet": "۲۸۰\nلعنت درست نہیں جب تک کہ اُس کا خاتمہ علی الکفر نہ ہو جائے۔ اسی لیے امام ابو حنیفہؒ یزید پر لعنت بھیجنے کو جائز قرار نہیں دیتے کیونکہ اس کا کفر پر مرنا ثابت نہیں۔ البتہ بعض افعال پر لعنت بھیجی جا س"
+        },
+        {
+          "page": 418,
+          "snippet": "۴۱۸\nبھی پاؤ مارو۔ وَلَا تَتَّخِذُوْا مِنْھُمْ وَلِیًّا وَّلَا نَصِیْرًا اور نہ بناؤ اُن میں سے\nکسی کو اپنا دوست اور مددگار۔ حضرت شاہ ولی اللہؒ فرماتے ہیں کہ آیت کے اس حصہ سے واضح\nہے کہ اِن لوگوں سے مر"
+        },
+        {
+          "page": 556,
+          "snippet": "۵۵۶\nحضرت ابراہیم علیہ السلام کی طرح حضور خاتم النبیین صلی اللہ علیہ وسلم بھی اللہ\nکے خلیل ہیں۔ آپ نے فرمایا کہ اگر میں کسی انسان کو اپنا خلیل بناتا تو حضرت ابوبکر صدیق رض\nکو بناتا، مگر تمہارے صاحب کو "
+        }
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": []
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1197-malim-ul-irfan-06",
+      "mjbz_id": "1197",
+      "series": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran",
+      "vol_num": 6,
+      "title_urdu": "تفسیر معالم العرفان فی دروس القرآن جلد 6 (سورۃ المائدۃ مکمل)",
+      "title_english": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran Vol. 6 (Surah Al-Maidah Complete)",
+      "title_arabic": "معالم العرفان في دروس القرآن المجلد ٦ (سورة المائدة كاملة)",
+      "title_roman_urdu": "Tafseer Ma'alim-ul-Irfan fi Duroos-ul-Quran Jild 6",
+      "author_urdu": "حضرت مولانا صوفی عبد الحمید سواتی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Sufi Abdul Hameed Swati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دروس القرآن، محلہ فاروق گنج، گوجرانوالہ",
+      "category": "تفسیر/تفاسیر - عکسی - موافق للمطبوع",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 520,
+      "text_pages_count": 518,
+      "blank_pages_count": 2,
+      "blank_pages": [
+        22,
+        24
+      ],
+      "text_char_count": 747759,
+      "toc_count": 56,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_06.pdf",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 32655488,
+      "generated_at": "2026-12-30T12:37:55.832344+00:00",
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درسِ قرآن پاک\nتفسیر\nسُوْرَةُ الْمَائِدَة\nمکمل\nجلد : ۶\nإِفَادَات\nحضرت مولانا صوفی عبدالحمید سواتی رحمۃ اللہ علیہ\nخطیب جامع مسجد نور گوجرانوالہ"
+        },
+        {
+          "page": 107,
+          "snippet": "۱۰۷\n\nمقرر کیے تھے ۔ ہجرت مدینہ سے پہلے مدینہ کے دو عظیم خاندانوں اوس اور خزرج نے اسلام قبول کر لیا تھا ۔ جب وہ لوگ اسلام قبول کرنے کے لیے مکہ مکرمہ حضور علیہ السلام کی خدمت میں آئے تو آپ نے اُن کے معا"
+        },
+        {
+          "page": 210,
+          "snippet": "۲۱۰\nکیے ہیں، بڑی بڑی تفسیریں لکھی ہیں، حدیث کی کتابیں مرتب کی ہیں، انہوں نے اپنے قلم سے جہاد کیا ہے۔ قرآنِ پاک میں جگہ جگہ موجود ہے جَاهِدُوا بِأَمْوَالِكُمْ وَأَنْفُسِكُمْ یعنی مال اور جان کے ذریعے ج"
+        },
+        {
+          "page": 313,
+          "snippet": "۳۱۳\n[ربطِ آیات]\nگذشتہ آیات میں اہلِ کتاب کی مذمت بیان ہوئی تھی ان کی سرکشی ، کفر اور\nفساد فی الارض کا ذکر تھا ۔ وہ لڑائی کی آگ بھڑکانا چاہتے تھے مگر اللہ نے انہیں\nناکام بنا دیا اور بطور نصیحت فرمایا ک"
+        },
+        {
+          "page": 416,
+          "snippet": "۴۱۶\n\nوَاِذَا سَمِعُوا ۷\nدرس چہل و چہار ۴۴\nالمائدۃ ۵\nآیت ۹۷ تا ۱۰۰\n\nجَعَلَ اللَّهُ الْكَعْبَةَ الْبَيْتَ الْحَرَامَ قِيَامًا لِلنَّاسِ وَالشَّهْرَ الْحَرَامَ وَالْهَدْيَ وَالْقَلَائِدَ ذَلِكَ لِتَعْلَم"
+        }
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": []
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1198-malim-ul-irfan-07",
+      "mjbz_id": "1198",
+      "series": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran",
+      "vol_num": 7,
+      "title_urdu": "تفسیر معالم العرفان فی دروس القرآن جلد 7 (سورۃ الانعام مکمل)",
+      "title_english": "Tafsir Ma'alim ul Irfan fi Duroos al-Quran Vol. 7 (Surah Al-An'am Complete)",
+      "title_arabic": "معالم العرفان في دروس القرآن المجلد ٧ (سورة الأنعام كاملة)",
+      "title_roman_urdu": "Tafseer Ma'alim-ul-Irfan fi Duroos-ul-Quran Jild 7",
+      "author_urdu": "حضرت مولانا صوفی عبد الحمید سواتی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Sufi Abdul Hameed Swati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دروس القرآن، محلہ فاروق گنج، گوجرانوالہ",
+      "category": "تفسیر/تفاسیر - عکسی - موافق للمطبوع",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 536,
+      "text_pages_count": 535,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        22
+      ],
+      "text_char_count": 781191,
+      "toc_count": 55,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_07.pdf",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 61163900,
+      "generated_at": "2026-12-30T12:37:55.980780+00:00",
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درسِ قرآنِ پاک\n○\nتفسیر\nسُورَةُ الانعام\n(مکمّل)\nجلد ۷\nإفادات\nحضرت مولانا صوفی عبدالحمید سواتی رحمۃ اللہ علیہ\n○\nخطیب جامع مسجد نور، گوجرانوالہ"
+        },
+        {
+          "page": 109,
+          "snippet": "۱۰۹\nرکھ کر پھر اُس کو اختیار دیا گیا ہے مَنْ شَآءَ فَلْیُؤْمِنْ وَمَنْ شَآءَ فَلْیَکْفُرْ (سورۃ کہف) جو چاہے ایمان لے آئے اور جو چاہے انکار کر دے، کسی پر زبردستی نہیں ہے۔ البتہ اللہ نے بتا دیا اِنَّ"
+        },
+        {
+          "page": 215,
+          "snippet": "۲۱۵\nکر گمراہی کی طرف کیسے جاسکتا ہے ۔\nندعوا کا معنی پکارنا بھی ہے اور عبادت کرنا بھی ۔ کسی کو مافوق الاسباب\nپکارنا ، اُس سے مشکل کشائی اور حاجت روائی کی اُمید وابستہ کرنا ہی تو شرک ہے\nیہ تصور رکھنا کہ"
+        },
+        {
+          "page": 321,
+          "snippet": "۳۲۱\nسے مبرا اور منزہ ہے اس کی طرف اولاد کی نسبت کیسے کی جا سکتی ہے اُسے بیوی اور اولاد کی آخر ضرورت بھی کیا ہے۔ وَخَلَقَ كُلَّ شَيْءٍ وہ تو خود ہر چیز کا خالق ہے۔ کائنات اور اللہ کے درمیان خالق اور مخ"
+        },
+        {
+          "page": 427,
+          "snippet": "۴۲۷\nعِنْدَكُمْ مِّنْ عِلْمٍ فَتُخْرِجُوْهُ“ کہنا، کیا تمہارے پاس کوئی ایسا علم ہے جسکی بناء پر شریعت نکالتے ہو۔ علم کا قطعی ذریعہ تو وحی الٰہی ہے جو انبیاء کی معرفت حاصل ہوتی ہے۔ کیا تمہارے پاس کوئی ا"
+        }
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": []
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-1210-malim-ul-irfan-19",
+      "mjbz_id": "1210",
+      "reason_code": "blocked_copyright_filter",
+      "url_tried": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_19.pdf",
+      "pages_rendered": 488,
+      "pages_transcribed": 476,
+      "blank_pages_count": 2,
+      "blocked_pages_count": 10,
+      "missing_range": [
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260
+      ],
+      "text_char_count": 850377,
+      "toc_count": 66,
+      "page_offset": 0,
+      "total_webp_bytes": 55136510,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درسِ قرآنِ پاک\nتفسیر\nسُوْرَةُ مُلْكٍ\nتا\nسُوْرَةُ مُرْسَلٰتٍ\nجلد ۱۹\nافادات\nحضرت مولانا صوفی عبدالحمید سواتی\nخطیب جامع مسجد نور، گوجرانوالہ"
+        },
+        {
+          "page": 95,
+          "snippet": "۹۵\nہیں اور یہ مہلک ہیں۔ سخت خطرناک بیماریاں ہیں۔ اِن روحانی بیماریوں سے بچنا نہایت ضروری ہے\nاس کے بعد گناہ کبائر و صغائر آتے ہیں۔ شاہ ولی اللہؒ اپنی کتاب ”الطاف القدس“ میں فرماتے ہیں\n”تقویٰ محافظت بہ "
+        },
+        {
+          "page": 193,
+          "snippet": "۱۹۳\nجو اُن کو نہ پہنچی ہو۔ قولی، فعلی، عملی، مار پیٹ ہر طرح سے ان کو تکلیف دی گئی، مگر انہوں نے ہر مصیبت کو صبر و تحمل سے برداشت کیا۔\nاس زمانے میں صرف حضرت نوح علیہ السلام کی عمر ہی لمبی نہ تھی بلکہ ح"
+        },
+        {
+          "page": 298,
+          "snippet": "۲۹۸\nامام غزالیؒ فرماتے ہیں کہ تیسرا مادہ اپنے نفس کو برائی اور معصیت سے روکنا ہے۔ نفس ہمیشہ آزادی چاہتا ہے اور برائی کی طرف مائل ہوتا ہے اِنَّ النَّفْسَ لَاَمَّارَةٌ بِالسُّوْءِ لہٰذا نفس کو نفسانی خو"
+        },
+        {
+          "page": 393,
+          "snippet": "۳۹۳\n[کوائف اور مضامین] اس سورۃ کا نام سورۃ القیمۃ ہے۔ اس کی پہلی آیت میں قیامت کا ذکر ہے۔ اس سورۃ کی چالیس ۴۰ چھوٹی چھوٹی آیتیں اور ۲ دو رکوع ہیں۔ یہ سورۃ ننانویں ۹۹ الفاظ اور چھ سو باون ۶۵۲ حروف پر م"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1211-malim-ul-irfan-20",
+      "mjbz_id": "1211",
+      "reason_code": "blocked_copyright_filter",
+      "url_tried": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_20.pdf",
+      "pages_rendered": 593,
+      "pages_transcribed": 564,
+      "blank_pages_count": 19,
+      "blocked_pages_count": 10,
+      "missing_range": [
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ],
+      "text_char_count": 889296,
+      "toc_count": 101,
+      "page_offset": 0,
+      "total_webp_bytes": 65913148,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درس قرآن پاک\nتفسیر\nسُوْرَۃُ النَّبَا\nتا\nسُوْرَۃُ النَّاسِ\n(جلد : ۲۰)\nافادات\nحضرت مولانا صوفی عبدالحمید صاحب سواتی\nخطیب جامع مسجد نور گوجرانوالہ"
+        },
+        {
+          "page": 111,
+          "snippet": "۱۱۱\nدن ایک دوسرے کے دشمن بن جائیں گے۔ ہاں البتہ وہ متقی جن کا دوستانہ محض اللہ کی خاطر تھا۔ وہ اس دن بھی قائم رہے گا۔ باقی سب اپنی اپنی فکر میں ہوں گے۔ کوئی کسی کا پرسانِ حال نہیں ہوگا۔\nجیسا کہ پہلی س"
+        },
+        {
+          "page": 235,
+          "snippet": "۲۳۵\n[حاشیہ: نام اور کوائف] اس سورۃ کا نام سورۃ الغاشیہ ہے۔ اس کی پہلی آیت میں غاشیہ کا لفظ مذکور ہے۔ اسی سے سورۃ کا نام ماخوذ ہے۔ یہ سورۃ بھی مکی زندگی میں نازل ہوئی۔ اس کی چھبیس ۲۶ آیات ہیں۔ یہ سورۃ "
+        },
+        {
+          "page": 349,
+          "snippet": "۳۴۹\nبھی دیے ہیں۔ آپ کی یتیمی کا تذکرہ کیا۔ تو اس کے ساتھ پہلا حکم یہ ہو رہا ہے۔ فَاَمَّا الْيَتِيْمَ فَلَا تَقْهَرْ یتیم پر قہر نہ کریں۔ آپ نے خود بحیثیت یتیم جان لیا، کہ وہ کس قسم کے سلوک کا مستحق ہو"
+        },
+        {
+          "page": 470,
+          "snippet": "۴۷۰\nایسے بھی ہیں۔ جو اس نقصان سے بچ جائیں گے۔ وہ کون لوگ ہیں۔ پہلے نمبر پر فرمایا ”اِلَّا الَّذِيْنَ اٰمَنُوْا“ یہ وہ لوگ ہیں، جنہوں نے ایمان کی دولت حاصل کی۔ دوسرے نمبر پر فرمایا ”وَعَمِلُوا الصّٰلِح"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1194-malim-ul-irfan-03",
+      "mjbz_id": "1194",
+      "reason_code": "blocked_copyright_filter",
+      "url_tried": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_03.pdf",
+      "pages_rendered": 648,
+      "pages_transcribed": 646,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 1,
+      "missing_range": [
+        612
+      ],
+      "text_char_count": 1026002,
+      "toc_count": 77,
+      "page_offset": 0,
+      "total_webp_bytes": 77011998,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درس قرآن پاک\nتفسیر\nسُوْرَةُ الْبَقَرَة\nجلد (۳)\nافادات\nحضرت مولانا صوفی عبدالحمید صاحب سواتی رحمۃ اللہ علیہ\nخطیب جامع مسجد نور گوجرانوالہ"
+        },
+        {
+          "page": 132,
+          "snippet": "۱۳۲\nکہ دِل میں یہ اعتقاد رکھے کہ مستحقِ تعظیم صرف خدا تعالیٰ کی ذات ہے۔ اس کے ساتھ اُس کا کوئی شریک نہیں ہے ایک حدیث قدسی میں اللہ تعالیٰ کا ارشاد ہے کہ جنوں اور انسانوں کی ایک حالت یہ بھی ہے کہ اَخْل"
+        },
+        {
+          "page": 261,
+          "snippet": "۲۶۱\nنہیں ہوتا۔ حالانکہ حدیث شریف میں صریح الفاظ آئے ہیں۔ کسی نے ام المومنین حضرت عائشہ صدیقہؓ سے حضور علیہ السلام کے اخلاق کے متعلق سوال کیا۔ تو انہوں نے کہا كَانَ رَسُوْلُ اللّٰهِ بَشَرًا مِّنَ الْبَ"
+        },
+        {
+          "page": 390,
+          "snippet": "۳۹۰\nیہ بھی گذشتہ درس میں بیان ہو چکا ہے۔ کہ مرد کو عورت پر ایک درجہ فضیلت حاصل ہے وہ اُن کے نگران اور کفیل ہیں۔ باقی حقوق میں مساوات ہے۔ کچھ حقوق مرد کے ہیں اور کچھ عورت کے، اپنے اپنے دائرہ کار میں زو"
+        },
+        {
+          "page": 519,
+          "snippet": "۵۱۹\nنمرود تھا ۔ اُس کے باپ کا نام کنعان بن کوش تھا ۔ لہٰذا وہ نمرود ابن کنعان کہلاتا تھا ۔ بعض اوقات اسے اپنے دادا کی طرف منسوب کر کے نمرود بن کوش بھی کہا جاتا ہے ۔ بہر حال یہ شخص حضرت نوح علیہ السلام"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1195-malim-ul-irfan-04",
+      "mjbz_id": "1195",
+      "reason_code": "blocked_copyright_filter",
+      "url_tried": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_04.pdf",
+      "pages_rendered": 648,
+      "pages_transcribed": 638,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 10,
+      "missing_range": [
+        611,
+        612,
+        613,
+        614,
+        615,
+        616,
+        617,
+        618,
+        619,
+        620
+      ],
+      "text_char_count": 975505,
+      "toc_count": 77,
+      "page_offset": 0,
+      "total_webp_bytes": 76866896,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "روزانہ درس قرآن پاک\nتفسیر\nسُورَۃُ اٰلِ عِمْرَان (مکمل)\nجلد: ۴\nإفادات\nحضرت مولانا صوفی عبدالحمید سواتی رحمۃ اللہ علیہ\nخطیب جامع مسجد نور، گوجرانوالہ"
+        },
+        {
+          "page": 129,
+          "snippet": "۱۲۹\nتو ایسی نذر ماننا بالکل درست ہے۔ اور اُس کا پورا کرنا واجب ہو جاتا ہے۔ البتہ اگر کوئی معصیت کی نذر مانے، کسی ناجائز کام کے لیے منت مانے، تو اس پر عمل کرنا جائز نہیں ہوتا۔ بلکہ ایسی نذر کو توڑ دینا"
+        },
+        {
+          "page": 256,
+          "snippet": "۲۵۶\nقسم تو سچی بھی نہیں کھانی چاہیے۔ سوائے اِس کے کہ برأت کے لیے ہو۔ محض دنیا کا حقیر مال حاصل کرنے کے لیے قسم اُٹھانا باعثِ وبال ہے۔\n[تحریف لفظی]\nاگلی آیت میں یہودیوں کی ایک اور بُری خصلت کا تذکرہ ہے"
+        },
+        {
+          "page": 383,
+          "snippet": "یہ آیت اوس اور خزرج والوں کے حق میں نازل ہوئی ۔\nمفسرین کرام نے اس آیت کی شانِ نزول میں ایک اور واقعہ بھی بیان کیا ہے حضرت عبادہ بن صامتؓ انصارِ مدینہ میں سے عظیم المرتبت صحابی ہیں ، مصر کی فتح کے دورا"
+        },
+        {
+          "page": 510,
+          "snippet": "۵۱۰\nوہ لوگوں کو اللہ کی آیتیں پڑھ کر سناتا ہے۔ وہ لوگوں کو اللہ کے کلام اور اُس کے احکام سے آگاہ کرتا ہے۔ یہ تلاوت پاک ہے اور اس لحاظ سے حضور علیہ السلام اولین مبلغ اسلام ہیں۔ تلاوتِ قرآن عموماً دو مق"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "slug": "mj-1210-malim-ul-irfan-19",
+      "mjbz_id": "1210",
+      "reason_code": "blocked_copyright_filter",
+      "url_tried": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_19.pdf",
+      "pages_rendered": 488,
+      "pages_transcribed": 476,
+      "missing_range": [
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260
+      ]
+    },
+    {
+      "slug": "mj-1211-malim-ul-irfan-20",
+      "mjbz_id": "1211",
+      "reason_code": "blocked_copyright_filter",
+      "url_tried": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_20.pdf",
+      "pages_rendered": 593,
+      "pages_transcribed": 564,
+      "missing_range": [
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ]
+    },
+    {
+      "slug": "mj-1194-malim-ul-irfan-03",
+      "mjbz_id": "1194",
+      "reason_code": "blocked_copyright_filter",
+      "url_tried": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_03.pdf",
+      "pages_rendered": 648,
+      "pages_transcribed": 646,
+      "missing_range": [
+        612
+      ]
+    },
+    {
+      "slug": "mj-1195-malim-ul-irfan-04",
+      "mjbz_id": "1195",
+      "reason_code": "blocked_copyright_filter",
+      "url_tried": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_04.pdf",
+      "pages_rendered": 648,
+      "pages_transcribed": 638,
+      "missing_range": [
+        611,
+        612,
+        613,
+        614,
+        615,
+        616,
+        617,
+        618,
+        619,
+        620
+      ]
+    }
+  ],
+  "deferred_disk_limit": []
+}

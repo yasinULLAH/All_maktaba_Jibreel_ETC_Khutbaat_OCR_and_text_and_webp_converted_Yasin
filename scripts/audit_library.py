@@ -31,12 +31,13 @@ BATCH_META = {
     "wave02_account_4": {"wave": 2, "account": 4, "scope": "dard-e-mohabbat-naseem-and-farooqi", "assigned": 23, "status": "complete"},
     "wave03_account_1": {"wave": 3, "account": 1, "scope": "anmol-moti-safdar-ehtisham-and-shuab", "assigned": 24, "status": "complete"},
     "wave03_account_2": {"wave": 3, "account": 2, "scope": "hakeem-ul-islam-qasmi-marifat-jawahirat-wasia-behlvi", "assigned": 27, "status": "complete"},
-    "wave03_account_3": {"wave": 3, "account": 3, "scope": "all-2vol-and-3vol-series-20-sets", "assigned": 47, "status": "pending"},
+    "wave03_account_3": {"wave": 3, "account": 3, "scope": "all-2vol-and-3vol-series-20-sets", "assigned": 47, "status": "partial"},
     "wave03_account_4": {"wave": 3, "account": 4, "scope": "heavy-standalone-classics-18-books", "assigned": 18, "status": "partial_no_webps"},
     "wave04_account_1": {"wave": 4, "account": 1, "scope": "standalone-books-and-booklets-part-1", "assigned": 77, "status": "partial"},
     "wave04_account_2": {"wave": 4, "account": 2, "scope": "standalone-books-and-booklets-part-2", "assigned": 76, "status": "partial"},
     "wave04_account_3": {"wave": 4, "account": 3, "scope": "standalone-books-and-booklets-part-3", "assigned": 76, "status": "partial"},
     "wave04_account_4": {"wave": 4, "account": 4, "scope": "standalone-books-and-booklets-part-4", "assigned": 76, "status": "partial"},
+    "remain_acc5c": {"wave": 5, "account": 3, "scope": "23-recovered-missing-pdfs", "assigned": 23, "status": "almost_complete"},
 }
 
 def extract_text_pair(obj, ur_keys, en_keys, fallback_obj=None):

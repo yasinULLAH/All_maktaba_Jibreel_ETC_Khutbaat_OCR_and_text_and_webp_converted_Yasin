@@ -1,25 +1,27 @@
 {
-  "generated_at": "2026-12-30T09:57:44.546619+00:00",
-  "elapsed_sec": 35.3,
+  "generated_at": "2026-12-31T04:58:51.945142+00:00",
+  "elapsed_sec": 62.0,
   "totals": {
-    "books": 637,
-    "pages": 153501,
-    "text_pages": 151722,
-    "blank_pages": 614,
-    "webp_files": 143613,
-    "chars": 230349064,
-    "toc": 67265,
-    "webp_bytes": 20012482946,
+    "books": 704,
+    "pages": 176305,
+    "text_pages": 174007,
+    "blank_pages": 713,
+    "webp_files": 167867,
+    "chars": 267364845,
+    "toc": 75182,
+    "webp_bytes": 23596243910,
     "ufffd": 0,
     "devanagari_pages": 0,
     "fence_pages": 0,
     "watermark_pages": 0,
-    "unmarked_empty_pages": 1165
+    "unmarked_empty_pages": 1585
   },
-  "total_excluded_logged": 76,
+  "total_excluded_logged": 78,
   "issue_counts": {
-    "error:missing_all_webps": 20,
-    "warning:empty_unmarked_pages": 37
+    "error:missing_all_webps": 15,
+    "error:missing_some_webps": 9,
+    "info:no_toc": 3,
+    "warning:empty_unmarked_pages": 48
   },
   "batch_stats": {
     "peerzulfiqar_90": {
@@ -31,6 +33,17 @@
       "chars": 26082651,
       "toc": 17184,
       "webp_bytes": 1590053608,
+      "books_missing_webps": 0
+    },
+    "remain_acc5c": {
+      "books": 22,
+      "pages": 3284,
+      "text_pages": 3235,
+      "blank_pages": 9,
+      "webp_files": 3284,
+      "chars": 4676097,
+      "toc": 2625,
+      "webp_bytes": 301091402,
       "books_missing_webps": 0
     },
     "wave01_account_1": {
@@ -143,16 +156,27 @@
       "webp_bytes": 1671734724,
       "books_missing_webps": 0
     },
+    "wave03_account_3": {
+      "books": 45,
+      "pages": 19520,
+      "text_pages": 19050,
+      "blank_pages": 90,
+      "webp_files": 17923,
+      "chars": 32339684,
+      "toc": 5292,
+      "webp_bytes": 2733178224,
+      "books_missing_webps": 9
+    },
     "wave03_account_4": {
       "books": 15,
       "pages": 7410,
       "text_pages": 7385,
       "blank_pages": 25,
-      "webp_files": 0,
+      "webp_files": 3047,
       "chars": 11129161,
       "toc": 3274,
-      "webp_bytes": 2816888,
-      "books_missing_webps": 15
+      "webp_bytes": 552308226,
+      "books_missing_webps": 10
     },
     "wave04_account_1": {
       "books": 48,
@@ -208,6 +232,13 @@
       "details": "0/417 page WebPs present"
     },
     {
+      "slug": "aakhri-nabi-k-darbar-mein",
+      "batch_id": "remain_acc5c",
+      "severity": "info",
+      "issue_type": "no_toc",
+      "details": "0 TOC entries"
+    },
+    {
       "slug": "aasar-e-muhabbat-e-ilahiyya",
       "batch_id": "wave04_account_1",
       "severity": "warning",
@@ -227,6 +258,20 @@
       "severity": "warning",
       "issue_type": "empty_unmarked_pages",
       "details": "8 empty pages without is_blank flag"
+    },
+    {
+      "slug": "al-waqt-waqt-ke-huqooq",
+      "batch_id": "remain_acc5c",
+      "severity": "info",
+      "issue_type": "no_toc",
+      "details": "0 TOC entries"
+    },
+    {
+      "slug": "anwaar-ul-salaat",
+      "batch_id": "remain_acc5c",
+      "severity": "info",
+      "issue_type": "no_toc",
+      "details": "0 TOC entries"
     },
     {
       "slug": "b16_60_dilchasp_waqiat",
@@ -264,6 +309,20 @@
       "details": "1 empty pages without is_blank flag"
     },
     {
+      "slug": "bible-se-quran-tak-vol-02",
+      "batch_id": "wave03_account_3",
+      "severity": "error",
+      "issue_type": "missing_some_webps",
+      "details": "309/465 page WebPs present"
+    },
+    {
+      "slug": "bible-se-quran-tak-vol-03",
+      "batch_id": "wave03_account_3",
+      "severity": "error",
+      "issue_type": "missing_some_webps",
+      "details": "212/673 page WebPs present"
+    },
+    {
       "slug": "faghan-e-roomi",
       "batch_id": "wave03_account_4",
       "severity": "error",
@@ -285,6 +344,41 @@
       "details": "0/190 page WebPs present"
     },
     {
+      "slug": "irfan-e-mohabbat-sharh-faizan-e-mohabbat-vol-01",
+      "batch_id": "wave03_account_3",
+      "severity": "error",
+      "issue_type": "missing_some_webps",
+      "details": "175/481 page WebPs present"
+    },
+    {
+      "slug": "irfan-e-mohabbat-sharh-faizan-e-mohabbat-vol-02",
+      "batch_id": "wave03_account_3",
+      "severity": "error",
+      "issue_type": "missing_some_webps",
+      "details": "177/480 page WebPs present"
+    },
+    {
+      "slug": "irfan-e-mohabbat-sharh-faizan-e-mohabbat-vol-02",
+      "batch_id": "wave03_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "5 empty pages without is_blank flag"
+    },
+    {
+      "slug": "irfan-e-mohabbat-sharh-faizan-e-mohabbat-vol-03",
+      "batch_id": "wave03_account_3",
+      "severity": "error",
+      "issue_type": "missing_some_webps",
+      "details": "432/497 page WebPs present"
+    },
+    {
+      "slug": "irfan-e-mohabbat-sharh-faizan-e-mohabbat-vol-03",
+      "batch_id": "wave03_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "4 empty pages without is_blank flag"
+    },
+    {
       "slug": "islah-e-inqilab-e-ummat-vol-01",
       "batch_id": "wave03_account_4",
       "severity": "error",
@@ -297,6 +391,13 @@
       "severity": "error",
       "issue_type": "missing_all_webps",
       "details": "0/232 page WebPs present"
+    },
+    {
+      "slug": "islah-e-muasharah-surah-hujuraat-ki-roshni-mein",
+      "batch_id": "remain_acc5c",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "7 empty pages without is_blank flag"
     },
     {
       "slug": "islah-un-nisa",
@@ -376,6 +477,34 @@
       "details": "1 empty pages without is_blank flag"
     },
     {
+      "slug": "islam-aur-tarbiyat-e-aulad-vol-01",
+      "batch_id": "wave03_account_3",
+      "severity": "error",
+      "issue_type": "missing_some_webps",
+      "details": "556/597 page WebPs present"
+    },
+    {
+      "slug": "jawahir-e-shariat-vol-01",
+      "batch_id": "wave03_account_3",
+      "severity": "error",
+      "issue_type": "missing_some_webps",
+      "details": "162/217 page WebPs present"
+    },
+    {
+      "slug": "jawahir-e-shariat-vol-02",
+      "batch_id": "wave03_account_3",
+      "severity": "error",
+      "issue_type": "missing_some_webps",
+      "details": "366/543 page WebPs present"
+    },
+    {
+      "slug": "jawahir-e-shariat-vol-03",
+      "batch_id": "wave03_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "52 empty pages without is_blank flag"
+    },
+    {
       "slug": "kaleed-e-masnavi-3-4",
       "batch_id": "wave01_account_4",
       "severity": "error",
@@ -404,20 +533,6 @@
       "details": "0/433 page WebPs present"
     },
     {
-      "slug": "kashkol-e-maarifat",
-      "batch_id": "wave03_account_4",
-      "severity": "error",
-      "issue_type": "missing_all_webps",
-      "details": "0/538 page WebPs present"
-    },
-    {
-      "slug": "khazain-e-maarifat-o-muhabbat",
-      "batch_id": "wave03_account_4",
-      "severity": "error",
-      "issue_type": "missing_all_webps",
-      "details": "0/456 page WebPs present"
-    },
-    {
       "slug": "khazain-ul-quran",
       "batch_id": "wave04_account_2",
       "severity": "warning",
@@ -437,6 +552,20 @@
       "severity": "warning",
       "issue_type": "empty_unmarked_pages",
       "details": "26 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-e-jumuah-vol-01",
+      "batch_id": "wave03_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "6 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-e-jumuah-vol-02",
+      "batch_id": "wave03_account_3",
+      "severity": "error",
+      "issue_type": "missing_some_webps",
+      "details": "496/529 page WebPs present"
     },
     {
       "slug": "khutbat-e-mufakkir-e-islam-vol-01",
@@ -516,20 +645,6 @@
       "details": "0/426 page WebPs present"
     },
     {
-      "slug": "maarifat-e-ilahiya",
-      "batch_id": "wave03_account_4",
-      "severity": "error",
-      "issue_type": "missing_all_webps",
-      "details": "0/522 page WebPs present"
-    },
-    {
-      "slug": "majalis-e-abrar",
-      "batch_id": "wave03_account_4",
-      "severity": "error",
-      "issue_type": "missing_all_webps",
-      "details": "0/562 page WebPs present"
-    },
-    {
       "slug": "maktoobat-imam-rabbani-vol-2",
       "batch_id": "wave03_account_4",
       "severity": "error",
@@ -549,6 +664,13 @@
       "severity": "error",
       "issue_type": "missing_all_webps",
       "details": "0/305 page WebPs present"
+    },
+    {
+      "slug": "maqalat-e-habib-vol-03",
+      "batch_id": "wave03_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "3 empty pages without is_blank flag"
     },
     {
       "slug": "naseem-e-hidayat-ke-jhonke-vol-01",
@@ -593,11 +715,39 @@
       "details": "1 empty pages without is_blank flag"
     },
     {
-      "slug": "tohfa-e-khawateen",
-      "batch_id": "wave03_account_4",
-      "severity": "error",
-      "issue_type": "missing_all_webps",
-      "details": "0/969 page WebPs present"
+      "slug": "rah-e-amal-vol-01",
+      "batch_id": "wave03_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "10 empty pages without is_blank flag"
+    },
+    {
+      "slug": "taliban-e-uloom-e-nubuwwat-1st-ed-vol-02",
+      "batch_id": "wave03_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "148 empty pages without is_blank flag"
+    },
+    {
+      "slug": "taliban-e-uloom-e-nubuwwat-jadeed-vol-02",
+      "batch_id": "wave03_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "142 empty pages without is_blank flag"
+    },
+    {
+      "slug": "tareek-fitnay-aur-qiamat-ki-alamaat",
+      "batch_id": "remain_acc5c",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "33 empty pages without is_blank flag"
+    },
+    {
+      "slug": "tohfat-ul-madaris-vol-02",
+      "batch_id": "wave03_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "10 empty pages without is_blank flag"
     }
   ]
 }

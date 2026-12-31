@@ -1,0 +1,129 @@
+{
+  "batch_id": "QURAN_TAFSIR_BATCH_05_OF_09",
+  "generated_at": "2026-12-30T11:54:52.856516+00:00",
+  "total_volumes": 12,
+  "total_pages": 7409,
+  "total_webp_bytes": 683413102,
+  "volumes": [
+    {
+      "slug": "mj-1206-malim-ul-irfan-15",
+      "mjbz_id": "1206",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_15.pdf",
+      "expected_pages": 809,
+      "actual_pages": 808,
+      "edition_mismatch": false,
+      "total_webp_bytes": 53406728,
+      "status": "verified_and_rendered"
+    },
+    {
+      "slug": "mj-1207-malim-ul-irfan-16",
+      "mjbz_id": "1207",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_16.pdf",
+      "expected_pages": 865,
+      "actual_pages": 864,
+      "edition_mismatch": false,
+      "total_webp_bytes": 51266822,
+      "status": "verified_and_rendered"
+    },
+    {
+      "slug": "mj-1208-malim-ul-irfan-17",
+      "mjbz_id": "1208",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_17.pdf",
+      "expected_pages": 529,
+      "actual_pages": 528,
+      "edition_mismatch": false,
+      "total_webp_bytes": 49097222,
+      "status": "verified_and_rendered"
+    },
+    {
+      "slug": "mj-1209-malim-ul-irfan-18",
+      "mjbz_id": "1209",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_18.pdf",
+      "expected_pages": 585,
+      "actual_pages": 584,
+      "edition_mismatch": false,
+      "total_webp_bytes": 46900340,
+      "status": "verified_and_rendered"
+    },
+    {
+      "slug": "mj-1210-malim-ul-irfan-19",
+      "mjbz_id": "1210",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_19.pdf",
+      "expected_pages": 489,
+      "actual_pages": 488,
+      "edition_mismatch": false,
+      "total_webp_bytes": 55136510,
+      "status": "verified_and_rendered"
+    },
+    {
+      "slug": "mj-1193-malim-ul-irfan-02",
+      "mjbz_id": "1193",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_02.pdf",
+      "expected_pages": 497,
+      "actual_pages": 496,
+      "edition_mismatch": false,
+      "total_webp_bytes": 35591728,
+      "status": "verified_and_rendered"
+    },
+    {
+      "slug": "mj-1211-malim-ul-irfan-20",
+      "mjbz_id": "1211",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_20.pdf",
+      "expected_pages": 594,
+      "actual_pages": 593,
+      "edition_mismatch": false,
+      "total_webp_bytes": 65913148,
+      "status": "verified_and_rendered"
+    },
+    {
+      "slug": "mj-1194-malim-ul-irfan-03",
+      "mjbz_id": "1194",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_03.pdf",
+      "expected_pages": 649,
+      "actual_pages": 648,
+      "edition_mismatch": false,
+      "total_webp_bytes": 77011998,
+      "status": "verified_and_rendered"
+    },
+    {
+      "slug": "mj-1195-malim-ul-irfan-04",
+      "mjbz_id": "1195",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_04.pdf",
+      "expected_pages": 649,
+      "actual_pages": 648,
+      "edition_mismatch": false,
+      "total_webp_bytes": 76866896,
+      "status": "verified_and_rendered"
+    },
+    {
+      "slug": "mj-1196-malim-ul-irfan-05",
+      "mjbz_id": "1196",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_05.pdf",
+      "expected_pages": 697,
+      "actual_pages": 696,
+      "edition_mismatch": false,
+      "total_webp_bytes": 78402322,
+      "status": "verified_and_rendered"
+    },
+    {
+      "slug": "mj-1197-malim-ul-irfan-06",
+      "mjbz_id": "1197",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_06.pdf",
+      "expected_pages": 521,
+      "actual_pages": 520,
+      "edition_mismatch": false,
+      "total_webp_bytes": 32655488,
+      "status": "verified_and_rendered"
+    },
+    {
+      "slug": "mj-1198-malim-ul-irfan-07",
+      "mjbz_id": "1198",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MALIM_UL_IRFAN_07.pdf",
+      "expected_pages": 537,
+      "actual_pages": 536,
+      "edition_mismatch": false,
+      "total_webp_bytes": 61163900,
+      "status": "verified_and_rendered"
+    }
+  ]
+}

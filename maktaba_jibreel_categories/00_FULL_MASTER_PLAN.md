@@ -49,7 +49,7 @@ Execute **P1 → P2 → P3** for Track 3 Gemini prompts (Track 1 local Unicode e
 
 | Wave | Category Folder | Urdu / Arabic Title | Total | Track 1 Unicode (`PDF` / `No PDF`) | Track 1 Pages | Track 3 OCR (`PDF`) | Track 3 Pages | Prompt Files | Track 1 Text Done | Track 1 WebPs Done | Track 3 OCR Done |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| **P1** | `02_quran_tafsir` | قرآن کریم | 208 | 81 (38 / 43) | 272,323 | 127 (127) | 67,577 | **9** | [ ] | [ ] | [ ] 0/9 |
+| **P1** | `02_quran_tafsir` | قرآن کریم | 208 | 81 (38 / 43) | 272,323 | 127 (127) | 67,577 | **9** | [ ] | [ ] | [~] 5/9 |
 | **P1** | `07_hadith` | حدیث شریف | 96 | 28 (26 / 2) | 9,604 | 68 (68) | 29,028 | **4** | [ ] | [ ] | [ ] 0/4 |
 | **P1** | `05_seerah` | سیرت | 231 | 129 (115 / 14) | 31,441 | 102 (102) | 49,844 | **7** | [ ] | [ ] | [ ] 0/7 |
 | **P1** | `04_fatawa` | فتاوی | 409 | 283 (121 / 162) | 135,446 | 126 (126) | 70,783 | **10** | [ ] | [ ] | [ ] 0/10 |
