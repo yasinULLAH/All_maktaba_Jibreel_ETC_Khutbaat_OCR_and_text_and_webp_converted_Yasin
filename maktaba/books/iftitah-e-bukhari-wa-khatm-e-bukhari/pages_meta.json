@@ -1,0 +1,1106 @@
+{
+  "slug": "iftitah-e-bukhari-wa-khatm-e-bukhari",
+  "idx": 11,
+  "page_count": 121,
+  "blank_pages": [],
+  "total_webp_bytes": 10680934,
+  "cover": {
+    "cover_width": 452,
+    "cover_height": 700,
+    "cover_size_bytes": 18336,
+    "thumb_width": 116,
+    "thumb_height": 180,
+    "thumb_size_bytes": 2240
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "image": "pages/page-0001.webp",
+      "width": 775,
+      "height": 1280,
+      "size_bytes": 39308,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 2,
+      "image": "pages/page-0002.webp",
+      "width": 726,
+      "height": 1280,
+      "size_bytes": 37576,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 3,
+      "image": "pages/page-0003.webp",
+      "width": 739,
+      "height": 1280,
+      "size_bytes": 64350,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 4,
+      "image": "pages/page-0004.webp",
+      "width": 729,
+      "height": 1280,
+      "size_bytes": 72478,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 5,
+      "image": "pages/page-0005.webp",
+      "width": 732,
+      "height": 1280,
+      "size_bytes": 74018,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 6,
+      "image": "pages/page-0006.webp",
+      "width": 729,
+      "height": 1280,
+      "size_bytes": 68192,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 7,
+      "image": "pages/page-0007.webp",
+      "width": 735,
+      "height": 1280,
+      "size_bytes": 67580,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 8,
+      "image": "pages/page-0008.webp",
+      "width": 732,
+      "height": 1280,
+      "size_bytes": 78894,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 9,
+      "image": "pages/page-0009.webp",
+      "width": 836,
+      "height": 807,
+      "size_bytes": 50628,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 10,
+      "image": "pages/page-0010.webp",
+      "width": 767,
+      "height": 1280,
+      "size_bytes": 73752,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 11,
+      "image": "pages/page-0011.webp",
+      "width": 773,
+      "height": 1280,
+      "size_bytes": 97318,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 12,
+      "image": "pages/page-0012.webp",
+      "width": 823,
+      "height": 1280,
+      "size_bytes": 52092,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 13,
+      "image": "pages/page-0013.webp",
+      "width": 760,
+      "height": 1280,
+      "size_bytes": 110130,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 14,
+      "image": "pages/page-0014.webp",
+      "width": 756,
+      "height": 1280,
+      "size_bytes": 117694,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 15,
+      "image": "pages/page-0015.webp",
+      "width": 752,
+      "height": 913,
+      "size_bytes": 12120,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 16,
+      "image": "pages/page-0016.webp",
+      "width": 757,
+      "height": 1280,
+      "size_bytes": 64786,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 17,
+      "image": "pages/page-0017.webp",
+      "width": 767,
+      "height": 1280,
+      "size_bytes": 79126,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 18,
+      "image": "pages/page-0018.webp",
+      "width": 763,
+      "height": 1280,
+      "size_bytes": 86700,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 19,
+      "image": "pages/page-0019.webp",
+      "width": 759,
+      "height": 1280,
+      "size_bytes": 84620,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 20,
+      "image": "pages/page-0020.webp",
+      "width": 758,
+      "height": 1280,
+      "size_bytes": 98998,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 21,
+      "image": "pages/page-0021.webp",
+      "width": 759,
+      "height": 1280,
+      "size_bytes": 72290,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 22,
+      "image": "pages/page-0022.webp",
+      "width": 760,
+      "height": 1280,
+      "size_bytes": 89020,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 23,
+      "image": "pages/page-0023.webp",
+      "width": 760,
+      "height": 1280,
+      "size_bytes": 86944,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 24,
+      "image": "pages/page-0024.webp",
+      "width": 757,
+      "height": 1280,
+      "size_bytes": 88796,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 25,
+      "image": "pages/page-0025.webp",
+      "width": 765,
+      "height": 1280,
+      "size_bytes": 88346,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 26,
+      "image": "pages/page-0026.webp",
+      "width": 765,
+      "height": 1280,
+      "size_bytes": 96072,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 27,
+      "image": "pages/page-0027.webp",
+      "width": 770,
+      "height": 1280,
+      "size_bytes": 93298,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 28,
+      "image": "pages/page-0028.webp",
+      "width": 764,
+      "height": 1280,
+      "size_bytes": 99888,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 29,
+      "image": "pages/page-0029.webp",
+      "width": 865,
+      "height": 634,
+      "size_bytes": 44682,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 30,
+      "image": "pages/page-0030.webp",
+      "width": 761,
+      "height": 1280,
+      "size_bytes": 79584,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 31,
+      "image": "pages/page-0031.webp",
+      "width": 762,
+      "height": 1280,
+      "size_bytes": 91788,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 32,
+      "image": "pages/page-0032.webp",
+      "width": 763,
+      "height": 1280,
+      "size_bytes": 97068,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 33,
+      "image": "pages/page-0033.webp",
+      "width": 762,
+      "height": 1280,
+      "size_bytes": 99828,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 34,
+      "image": "pages/page-0034.webp",
+      "width": 761,
+      "height": 1280,
+      "size_bytes": 88372,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 35,
+      "image": "pages/page-0035.webp",
+      "width": 761,
+      "height": 1280,
+      "size_bytes": 114310,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 36,
+      "image": "pages/page-0036.webp",
+      "width": 766,
+      "height": 1280,
+      "size_bytes": 98806,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 37,
+      "image": "pages/page-0037.webp",
+      "width": 760,
+      "height": 1280,
+      "size_bytes": 86376,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 38,
+      "image": "pages/page-0038.webp",
+      "width": 756,
+      "height": 1280,
+      "size_bytes": 97158,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 39,
+      "image": "pages/page-0039.webp",
+      "width": 753,
+      "height": 1280,
+      "size_bytes": 97368,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 40,
+      "image": "pages/page-0040.webp",
+      "width": 762,
+      "height": 1280,
+      "size_bytes": 103586,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 41,
+      "image": "pages/page-0041.webp",
+      "width": 760,
+      "height": 1280,
+      "size_bytes": 88962,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 42,
+      "image": "pages/page-0042.webp",
+      "width": 782,
+      "height": 1280,
+      "size_bytes": 91908,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 43,
+      "image": "pages/page-0043.webp",
+      "width": 817,
+      "height": 1280,
+      "size_bytes": 91696,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 44,
+      "image": "pages/page-0044.webp",
+      "width": 762,
+      "height": 1280,
+      "size_bytes": 95468,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 45,
+      "image": "pages/page-0045.webp",
+      "width": 754,
+      "height": 1280,
+      "size_bytes": 95376,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 46,
+      "image": "pages/page-0046.webp",
+      "width": 755,
+      "height": 1280,
+      "size_bytes": 107734,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 47,
+      "image": "pages/page-0047.webp",
+      "width": 756,
+      "height": 1280,
+      "size_bytes": 107004,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 48,
+      "image": "pages/page-0048.webp",
+      "width": 756,
+      "height": 1280,
+      "size_bytes": 100084,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 49,
+      "image": "pages/page-0049.webp",
+      "width": 797,
+      "height": 1280,
+      "size_bytes": 96640,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 50,
+      "image": "pages/page-0050.webp",
+      "width": 765,
+      "height": 1280,
+      "size_bytes": 79850,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 51,
+      "image": "pages/page-0051.webp",
+      "width": 760,
+      "height": 1280,
+      "size_bytes": 97584,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 52,
+      "image": "pages/page-0052.webp",
+      "width": 763,
+      "height": 1280,
+      "size_bytes": 74710,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 53,
+      "image": "pages/page-0053.webp",
+      "width": 758,
+      "height": 1280,
+      "size_bytes": 94746,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 54,
+      "image": "pages/page-0054.webp",
+      "width": 760,
+      "height": 1280,
+      "size_bytes": 94768,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 55,
+      "image": "pages/page-0055.webp",
+      "width": 763,
+      "height": 1280,
+      "size_bytes": 87584,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 56,
+      "image": "pages/page-0056.webp",
+      "width": 761,
+      "height": 1280,
+      "size_bytes": 92994,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 57,
+      "image": "pages/page-0057.webp",
+      "width": 758,
+      "height": 1280,
+      "size_bytes": 109942,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 58,
+      "image": "pages/page-0058.webp",
+      "width": 762,
+      "height": 1280,
+      "size_bytes": 96592,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 59,
+      "image": "pages/page-0059.webp",
+      "width": 865,
+      "height": 829,
+      "size_bytes": 59398,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 60,
+      "image": "pages/page-0060.webp",
+      "width": 761,
+      "height": 1280,
+      "size_bytes": 78232,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 61,
+      "image": "pages/page-0061.webp",
+      "width": 756,
+      "height": 1280,
+      "size_bytes": 104376,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 62,
+      "image": "pages/page-0062.webp",
+      "width": 757,
+      "height": 1280,
+      "size_bytes": 79390,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 63,
+      "image": "pages/page-0063.webp",
+      "width": 762,
+      "height": 1280,
+      "size_bytes": 94728,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 64,
+      "image": "pages/page-0064.webp",
+      "width": 760,
+      "height": 1280,
+      "size_bytes": 96996,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 65,
+      "image": "pages/page-0065.webp",
+      "width": 755,
+      "height": 1280,
+      "size_bytes": 93726,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 66,
+      "image": "pages/page-0066.webp",
+      "width": 793,
+      "height": 1280,
+      "size_bytes": 99476,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 67,
+      "image": "pages/page-0067.webp",
+      "width": 763,
+      "height": 1280,
+      "size_bytes": 99318,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 68,
+      "image": "pages/page-0068.webp",
+      "width": 866,
+      "height": 1089,
+      "size_bytes": 92102,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 69,
+      "image": "pages/page-0069.webp",
+      "width": 821,
+      "height": 1003,
+      "size_bytes": 19322,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 70,
+      "image": "pages/page-0070.webp",
+      "width": 785,
+      "height": 1280,
+      "size_bytes": 88302,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 71,
+      "image": "pages/page-0071.webp",
+      "width": 768,
+      "height": 1280,
+      "size_bytes": 74788,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 72,
+      "image": "pages/page-0072.webp",
+      "width": 764,
+      "height": 1280,
+      "size_bytes": 83490,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 73,
+      "image": "pages/page-0073.webp",
+      "width": 764,
+      "height": 1280,
+      "size_bytes": 92408,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 74,
+      "image": "pages/page-0074.webp",
+      "width": 763,
+      "height": 1280,
+      "size_bytes": 104836,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 75,
+      "image": "pages/page-0075.webp",
+      "width": 761,
+      "height": 1280,
+      "size_bytes": 94636,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 76,
+      "image": "pages/page-0076.webp",
+      "width": 759,
+      "height": 1280,
+      "size_bytes": 91762,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 77,
+      "image": "pages/page-0077.webp",
+      "width": 763,
+      "height": 1280,
+      "size_bytes": 86982,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 78,
+      "image": "pages/page-0078.webp",
+      "width": 766,
+      "height": 1280,
+      "size_bytes": 103564,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 79,
+      "image": "pages/page-0079.webp",
+      "width": 761,
+      "height": 1280,
+      "size_bytes": 99762,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 80,
+      "image": "pages/page-0080.webp",
+      "width": 764,
+      "height": 1280,
+      "size_bytes": 95838,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 81,
+      "image": "pages/page-0081.webp",
+      "width": 761,
+      "height": 1280,
+      "size_bytes": 79492,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 82,
+      "image": "pages/page-0082.webp",
+      "width": 778,
+      "height": 1280,
+      "size_bytes": 88328,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 83,
+      "image": "pages/page-0083.webp",
+      "width": 760,
+      "height": 1280,
+      "size_bytes": 84158,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 84,
+      "image": "pages/page-0084.webp",
+      "width": 758,
+      "height": 1280,
+      "size_bytes": 103922,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 85,
+      "image": "pages/page-0085.webp",
+      "width": 762,
+      "height": 1280,
+      "size_bytes": 79792,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 86,
+      "image": "pages/page-0086.webp",
+      "width": 767,
+      "height": 1280,
+      "size_bytes": 81256,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 87,
+      "image": "pages/page-0087.webp",
+      "width": 765,
+      "height": 1280,
+      "size_bytes": 99172,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 88,
+      "image": "pages/page-0088.webp",
+      "width": 761,
+      "height": 1280,
+      "size_bytes": 79350,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 89,
+      "image": "pages/page-0089.webp",
+      "width": 766,
+      "height": 1280,
+      "size_bytes": 93078,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 90,
+      "image": "pages/page-0090.webp",
+      "width": 764,
+      "height": 1280,
+      "size_bytes": 91052,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 91,
+      "image": "pages/page-0091.webp",
+      "width": 773,
+      "height": 1280,
+      "size_bytes": 99046,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 92,
+      "image": "pages/page-0092.webp",
+      "width": 870,
+      "height": 1108,
+      "size_bytes": 86906,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 93,
+      "image": "pages/page-0093.webp",
+      "width": 765,
+      "height": 1280,
+      "size_bytes": 86638,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 94,
+      "image": "pages/page-0094.webp",
+      "width": 766,
+      "height": 1280,
+      "size_bytes": 106542,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 95,
+      "image": "pages/page-0095.webp",
+      "width": 759,
+      "height": 1280,
+      "size_bytes": 99064,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 96,
+      "image": "pages/page-0096.webp",
+      "width": 772,
+      "height": 1280,
+      "size_bytes": 93010,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 97,
+      "image": "pages/page-0097.webp",
+      "width": 767,
+      "height": 1280,
+      "size_bytes": 84816,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 98,
+      "image": "pages/page-0098.webp",
+      "width": 767,
+      "height": 1280,
+      "size_bytes": 97272,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 99,
+      "image": "pages/page-0099.webp",
+      "width": 789,
+      "height": 1280,
+      "size_bytes": 92608,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 100,
+      "image": "pages/page-0100.webp",
+      "width": 754,
+      "height": 1280,
+      "size_bytes": 101492,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 101,
+      "image": "pages/page-0101.webp",
+      "width": 765,
+      "height": 1280,
+      "size_bytes": 103688,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 102,
+      "image": "pages/page-0102.webp",
+      "width": 768,
+      "height": 1280,
+      "size_bytes": 94624,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 103,
+      "image": "pages/page-0103.webp",
+      "width": 769,
+      "height": 1280,
+      "size_bytes": 94454,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 104,
+      "image": "pages/page-0104.webp",
+      "width": 768,
+      "height": 1280,
+      "size_bytes": 103026,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 105,
+      "image": "pages/page-0105.webp",
+      "width": 767,
+      "height": 1280,
+      "size_bytes": 100648,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 106,
+      "image": "pages/page-0106.webp",
+      "width": 770,
+      "height": 1280,
+      "size_bytes": 81384,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 107,
+      "image": "pages/page-0107.webp",
+      "width": 765,
+      "height": 1280,
+      "size_bytes": 98482,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 108,
+      "image": "pages/page-0108.webp",
+      "width": 757,
+      "height": 1280,
+      "size_bytes": 100752,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 109,
+      "image": "pages/page-0109.webp",
+      "width": 765,
+      "height": 1280,
+      "size_bytes": 103604,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 110,
+      "image": "pages/page-0110.webp",
+      "width": 768,
+      "height": 1280,
+      "size_bytes": 98562,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 111,
+      "image": "pages/page-0111.webp",
+      "width": 760,
+      "height": 1280,
+      "size_bytes": 104720,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 112,
+      "image": "pages/page-0112.webp",
+      "width": 768,
+      "height": 1280,
+      "size_bytes": 98950,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 113,
+      "image": "pages/page-0113.webp",
+      "width": 768,
+      "height": 1280,
+      "size_bytes": 100852,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 114,
+      "image": "pages/page-0114.webp",
+      "width": 768,
+      "height": 1280,
+      "size_bytes": 63226,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 115,
+      "image": "pages/page-0115.webp",
+      "width": 764,
+      "height": 1280,
+      "size_bytes": 78346,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 116,
+      "image": "pages/page-0116.webp",
+      "width": 764,
+      "height": 1280,
+      "size_bytes": 87302,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 117,
+      "image": "pages/page-0117.webp",
+      "width": 769,
+      "height": 1280,
+      "size_bytes": 102388,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 118,
+      "image": "pages/page-0118.webp",
+      "width": 764,
+      "height": 1280,
+      "size_bytes": 103068,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 119,
+      "image": "pages/page-0119.webp",
+      "width": 754,
+      "height": 1280,
+      "size_bytes": 76620,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 120,
+      "image": "pages/page-0120.webp",
+      "width": 863,
+      "height": 1242,
+      "size_bytes": 88684,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 121,
+      "image": "pages/page-0121.webp",
+      "width": 836,
+      "height": 1280,
+      "size_bytes": 89546,
+      "cropped": true,
+      "is_blank": false
+    }
+  ]
+}

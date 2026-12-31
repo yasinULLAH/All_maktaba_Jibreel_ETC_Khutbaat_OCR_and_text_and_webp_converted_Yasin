@@ -1,0 +1,161 @@
+{
+  "slug": "aakhri-nabi-k-darbar-mein",
+  "idx": 2,
+  "page_count": 16,
+  "blank_pages": [],
+  "total_webp_bytes": 1359374,
+  "cover": {
+    "cover_width": 457,
+    "cover_height": 700,
+    "cover_size_bytes": 35590,
+    "thumb_width": 118,
+    "thumb_height": 180,
+    "thumb_size_bytes": 3690
+  },
+  "pages": [
+    {
+      "page_number": 1,
+      "image": "pages/page-0001.webp",
+      "width": 808,
+      "height": 1245,
+      "size_bytes": 65950,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 2,
+      "image": "pages/page-0002.webp",
+      "width": 898,
+      "height": 1280,
+      "size_bytes": 91294,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 3,
+      "image": "pages/page-0003.webp",
+      "width": 954,
+      "height": 1280,
+      "size_bytes": 90864,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 4,
+      "image": "pages/page-0004.webp",
+      "width": 862,
+      "height": 1280,
+      "size_bytes": 90388,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 5,
+      "image": "pages/page-0005.webp",
+      "width": 809,
+      "height": 1255,
+      "size_bytes": 85904,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 6,
+      "image": "pages/page-0006.webp",
+      "width": 811,
+      "height": 1277,
+      "size_bytes": 91156,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 7,
+      "image": "pages/page-0007.webp",
+      "width": 824,
+      "height": 1280,
+      "size_bytes": 81778,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 8,
+      "image": "pages/page-0008.webp",
+      "width": 806,
+      "height": 1277,
+      "size_bytes": 87096,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 9,
+      "image": "pages/page-0009.webp",
+      "width": 849,
+      "height": 1280,
+      "size_bytes": 86344,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 10,
+      "image": "pages/page-0010.webp",
+      "width": 813,
+      "height": 1276,
+      "size_bytes": 93608,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 11,
+      "image": "pages/page-0011.webp",
+      "width": 807,
+      "height": 1270,
+      "size_bytes": 75128,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 12,
+      "image": "pages/page-0012.webp",
+      "width": 798,
+      "height": 1280,
+      "size_bytes": 87418,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 13,
+      "image": "pages/page-0013.webp",
+      "width": 804,
+      "height": 1280,
+      "size_bytes": 90054,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 14,
+      "image": "pages/page-0014.webp",
+      "width": 824,
+      "height": 1199,
+      "size_bytes": 84876,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 15,
+      "image": "pages/page-0015.webp",
+      "width": 914,
+      "height": 1280,
+      "size_bytes": 89004,
+      "cropped": true,
+      "is_blank": false
+    },
+    {
+      "page_number": 16,
+      "image": "pages/page-0016.webp",
+      "width": 810,
+      "height": 1055,
+      "size_bytes": 68512,
+      "cropped": true,
+      "is_blank": false
+    }
+  ]
+}
