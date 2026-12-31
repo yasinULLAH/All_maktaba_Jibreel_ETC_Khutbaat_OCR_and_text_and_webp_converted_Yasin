@@ -1,0 +1,1108 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "WAVE04_ACCOUNT_2",
+  "slug": "tameer-e-watan-e-akhirat",
+  "target_index": 20,
+  "title_urdu": "تعمیر وطن آخرت",
+  "title_english": "Building the Homeland of the Hereafter",
+  "title_arabic": "تعمير وطن الآخرة",
+  "title_roman_urdu": "Tameer-e-Watan-e-Akhirat",
+  "author_urdu": "مولانا شاہ حکیم محمد اختر رحمۃ اللہ علیہ",
+  "author_english": "Maulana Shah Hakeem Muhammad Akhtar (Rahmatullahi Alayh)",
+  "category": "Tasawwuf & Akhirah",
+  "language": "ur",
+  "page_count": 57,
+  "page_offset": 3,
+  "cover": "cover.webp",
+  "toc_count": 57,
+  "toc": [
+    {
+      "title_urdu": "تعارف تعمیرِ وطنِ آخرت از حضرت مولانا ایوب سورتی صاحب",
+      "title_english": "Introduction to Tameer-e-Watan-e-Akhirat by Maulana Ayyub Surti",
+      "title_arabic": "التعريف بكتاب تعمير وطن الآخرة لمولانا أيوب سورتي",
+      "title_roman_urdu": "Taaruf Tameer-e-Watan-e-Akhirat az Hazrat Maulana Ayyub Surti Sahab",
+      "level": 1,
+      "type": "front_matter",
+      "printed_page": 4,
+      "pdf_page": 7,
+      "image": "pages/page-0007.webp"
+    },
+    {
+      "title_urdu": "عرضِ ناشر",
+      "title_english": "Publisher's Note",
+      "title_arabic": "كلمة الناشر",
+      "title_roman_urdu": "Arz-e-Nashir",
+      "level": 1,
+      "type": "front_matter",
+      "printed_page": 5,
+      "pdf_page": 8,
+      "image": "pages/page-0008.webp"
+    },
+    {
+      "title_urdu": "اللہ والوں کی باطنی سلطنت",
+      "title_english": "The Inner Kingdom of the People of Allah",
+      "title_arabic": "السلطنة الباطنية لأولياء الله",
+      "title_roman_urdu": "Allah Walon Ki Batini Saltanat",
+      "level": 1,
+      "type": "section",
+      "printed_page": 7,
+      "pdf_page": 10,
+      "image": "pages/page-0010.webp"
+    },
+    {
+      "title_urdu": "اثباتِ قیامت کی عجیب دلیل",
+      "title_english": "A Remarkable Argument for the Resurrection",
+      "title_arabic": "دليل عجيب على إثبات القيامة",
+      "title_roman_urdu": "Isbat-e-Qayamat Ki Ajeeb Daleel",
+      "level": 1,
+      "type": "section",
+      "printed_page": 8,
+      "pdf_page": 11,
+      "image": "pages/page-0011.webp"
+    },
+    {
+      "title_urdu": "قیامت کی دوسری دلیل / خوشیاں حاصل کرنے کا طریقہ",
+      "title_english": "Second Argument for Resurrection / Way to Attain Happiness",
+      "title_arabic": "الدليل الثاني على القيامة وطريقة تحصيل السعادة",
+      "title_roman_urdu": "Qayamat Ki Doosri Daleel / Khushiyan Hasil Karne Ka Tareeqa",
+      "level": 1,
+      "type": "section",
+      "printed_page": 10,
+      "pdf_page": 13,
+      "image": "pages/page-0013.webp"
+    },
+    {
+      "title_urdu": "غم پروف دل",
+      "title_english": "A Grief-Proof Heart",
+      "title_arabic": "القلب المحصن من الغم",
+      "title_roman_urdu": "Gham-Proof Dil",
+      "level": 1,
+      "type": "section",
+      "printed_page": 11,
+      "pdf_page": 14,
+      "image": "pages/page-0014.webp"
+    },
+    {
+      "title_urdu": "دُنیا کی محبت اور اللہ کی محبت کا امتزاج",
+      "title_english": "Combining Love of the World and Love of Allah",
+      "title_arabic": "الجمع بين محبة الدنيا ومحبة الله",
+      "title_roman_urdu": "Dunya Ki Mohabbat Aur Allah Ki Mohabbat Ka Imtizaj",
+      "level": 1,
+      "type": "section",
+      "printed_page": 12,
+      "pdf_page": 15,
+      "image": "pages/page-0015.webp"
+    },
+    {
+      "title_urdu": "امتحانِ محبت",
+      "title_english": "The Test of Love",
+      "title_arabic": "امتحان المحبة",
+      "title_roman_urdu": "Imtihan-e-Mohabbat",
+      "level": 1,
+      "type": "section",
+      "printed_page": 13,
+      "pdf_page": 16,
+      "image": "pages/page-0016.webp"
+    },
+    {
+      "title_urdu": "محبت کی مقدارِ مطلوبہ",
+      "title_english": "The Required Measure of Love",
+      "title_arabic": "المقدار المطلوب من المحبة",
+      "title_roman_urdu": "Mohabbat Ki Miqdar-e-Matlooba",
+      "level": 1,
+      "type": "section",
+      "printed_page": 13,
+      "pdf_page": 16,
+      "image": "pages/page-0016.webp"
+    },
+    {
+      "title_urdu": "اہل اللہ کے غم کی مثال",
+      "title_english": "An Example of the Grief of the People of Allah",
+      "title_arabic": "مثال حزن أهل الله",
+      "title_roman_urdu": "Ahl-e-Allah Ke Gham Ki Misal",
+      "level": 1,
+      "type": "section",
+      "printed_page": 14,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "title_urdu": "اللہ تعالیٰ سے محبتِ اشد کی عقلی دلیل",
+      "title_english": "Rational Proof for Intense Love of Allah",
+      "title_arabic": "الدليل العقلي على شدة محبة الله تعالى",
+      "title_roman_urdu": "Allah Ta'ala Se Mohabbat-e-Ashad Ki Aqli Daleel",
+      "level": 1,
+      "type": "section",
+      "printed_page": 14,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "title_urdu": "آیت فاذکرونی اذکرکم کی تفسیر",
+      "title_english": "Commentary on 'Remember Me, I Will Remember You'",
+      "title_arabic": "تفسير آية فاذكروني أذكركم",
+      "title_roman_urdu": "Ayat Fazkuruni Azkurkum Ki Tafseer",
+      "level": 1,
+      "type": "section",
+      "printed_page": 15,
+      "pdf_page": 18,
+      "image": "pages/page-0018.webp"
+    },
+    {
+      "title_urdu": "حرام خوشیوں کا انجام تلخ زندگی",
+      "title_english": "Bitter Life as the Outcome of Forbidden Pleasures",
+      "title_arabic": "عاقبة اللذات المحرمة حياة ضنك",
+      "title_roman_urdu": "Haram Khushiyon Ka Anjam Talkh Zindagi",
+      "level": 1,
+      "type": "section",
+      "printed_page": 15,
+      "pdf_page": 18,
+      "image": "pages/page-0018.webp"
+    },
+    {
+      "title_urdu": "دو جنت اور دو دوزخ",
+      "title_english": "Two Paradises and Two Hells",
+      "title_arabic": "جنتان وناران",
+      "title_roman_urdu": "Do Jannat Aur Do Dozakh",
+      "level": 1,
+      "type": "section",
+      "printed_page": 16,
+      "pdf_page": 19,
+      "image": "pages/page-0019.webp"
+    },
+    {
+      "title_urdu": "کیا دنیا اور آخرت جمع ہو سکتی ہے؟",
+      "title_english": "Can the World and the Hereafter Be Combined?",
+      "title_arabic": "هل يمكن الجمع بين الدنيا والآخرة؟",
+      "title_roman_urdu": "Kya Dunya Aur Akhirat Jama Ho Sakti Hai?",
+      "level": 1,
+      "type": "section",
+      "printed_page": 17,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "title_urdu": "دُنیا بہترین پونجی کیسے بنتی ہے؟",
+      "title_english": "How Does the World Become the Best Capital?",
+      "title_arabic": "كيف تصبح الدنيا خير رأس مال؟",
+      "title_roman_urdu": "Dunya Behtareen Poonji Kaise Banti Hai?",
+      "level": 1,
+      "type": "section",
+      "printed_page": 17,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "title_urdu": "تجلی سے شکستگیِ طور کی مثنوی میں عاشقانہ توجیہ",
+      "title_english": "A Loving Explanation in the Mathnawi of Mount Tur Breaking",
+      "title_arabic": "توجيه عشقي في المثنوي لتدكك الطور من التجلي",
+      "title_roman_urdu": "Tajalli Se Shikastagi-e-Tur Ki Mathnawi Mein Ashiqana Taujeeh",
+      "level": 1,
+      "type": "section",
+      "printed_page": 19,
+      "pdf_page": 22,
+      "image": "pages/page-0022.webp"
+    },
+    {
+      "title_urdu": "دلِ شکستہ کی قیمت",
+      "title_english": "The Value of a Broken Heart",
+      "title_arabic": "قيمة القلب المنكسر",
+      "title_roman_urdu": "Dil-e-Shikasta Ki Qeemat",
+      "level": 1,
+      "type": "section",
+      "printed_page": 19,
+      "pdf_page": 22,
+      "image": "pages/page-0022.webp"
+    },
+    {
+      "title_urdu": "دین سراسر محبت ہے",
+      "title_english": "Religion Is Entirely Love",
+      "title_arabic": "الدين كله محبة",
+      "title_roman_urdu": "Deen Sarasar Mohabbat Hai",
+      "level": 1,
+      "type": "section",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "image": "pages/page-0023.webp"
+    },
+    {
+      "title_urdu": "نماز محبوبِ حقیقی سے گفتگو ہے",
+      "title_english": "Prayer Is Conversation with the True Beloved",
+      "title_arabic": "الصلاة مناجاة مع المحبوب الحقيقي",
+      "title_roman_urdu": "Namaz Mehboob-e-Haqeeqi Se Guftagu Hai",
+      "level": 1,
+      "type": "section",
+      "printed_page": 20,
+      "pdf_page": 23,
+      "image": "pages/page-0023.webp"
+    },
+    {
+      "title_urdu": "روزہ بندگی کی ادائے عاشقانہ ہے / زکوٰۃ حقِ محبت ہے",
+      "title_english": "Fasting as Loving Servitude / Zakat as the Right of Love",
+      "title_arabic": "الصوم أداء عشقي للعبودية والزكاة حق المحبة",
+      "title_roman_urdu": "Roza Bandagi Ki Ada-e-Ashiqana Hai / Zakat Haq-e-Mohabbat Hai",
+      "level": 1,
+      "type": "section",
+      "printed_page": 22,
+      "pdf_page": 25,
+      "image": "pages/page-0025.webp"
+    },
+    {
+      "title_urdu": "حج بندگی کی عاشقانہ شان ہے",
+      "title_english": "Hajj Is the Loving Majesty of Servitude",
+      "title_arabic": "الحج شان عشقي للعبودية",
+      "title_roman_urdu": "Hajj Bandagi Ki Ashiqana Shan Hai",
+      "level": 1,
+      "type": "section",
+      "printed_page": 23,
+      "pdf_page": 26,
+      "image": "pages/page-0026.webp"
+    },
+    {
+      "title_urdu": "جہاد - محبت کی انتہا",
+      "title_english": "Jihad - The Pinnacle of Love",
+      "title_arabic": "الجهاد غاية المحبة",
+      "title_roman_urdu": "Jihad - Mohabbat Ki Intiha",
+      "level": 1,
+      "type": "section",
+      "printed_page": 25,
+      "pdf_page": 28,
+      "image": "pages/page-0028.webp"
+    },
+    {
+      "title_urdu": "میدانِ جہاد میں سید احمد شہید کی عاشقانہ شان",
+      "title_english": "The Devoted Spirit of Sayyid Ahmad Shaheed on the Battlefield",
+      "title_arabic": "شان السيد أحمد الشهيد رحمه الله العشقي في ساحة الجهاد",
+      "title_roman_urdu": "Maidan-e-Jihad Mein Sayyid Ahmad Shaheed Ki Ashiqana Shan",
+      "level": 1,
+      "type": "section",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "image": "pages/page-0029.webp"
+    },
+    {
+      "title_urdu": "جنگِ اُحد میں صحابہ کی شہادت کا راز",
+      "title_english": "The Secret of the Companions' Martyrdom at Uhud",
+      "title_arabic": "سر استشهاد الصحابة رضي الله عنهم في غزوة أحد",
+      "title_roman_urdu": "Jang-e-Uhud Mein Sahaba Ki Shahadat Ka Raaz",
+      "level": 1,
+      "type": "section",
+      "printed_page": 26,
+      "pdf_page": 29,
+      "image": "pages/page-0029.webp"
+    },
+    {
+      "title_urdu": "اللہ کی محبت کیسے پیدا ہو؟",
+      "title_english": "How Is the Love of Allah Cultivated?",
+      "title_arabic": "كيف تنشأ محبة الله تعالى؟",
+      "title_roman_urdu": "Allah Ki Mohabbat Kaise Paida Ho?",
+      "level": 1,
+      "type": "section",
+      "printed_page": 28,
+      "pdf_page": 31,
+      "image": "pages/page-0031.webp"
+    },
+    {
+      "title_urdu": "اللہ سے ہماری غفلت کا اصل سبب",
+      "title_english": "The Real Cause of Our Heedlessness Toward Allah",
+      "title_arabic": "السبب الحقيقي لغفلتنا عن الله",
+      "title_roman_urdu": "Allah Se Hamari Ghaflat Ka Asal Sabab",
+      "level": 1,
+      "type": "section",
+      "printed_page": 29,
+      "pdf_page": 32,
+      "image": "pages/page-0032.webp"
+    },
+    {
+      "title_urdu": "بیویوں کے لیے اللہ تعالیٰ کی سفارش",
+      "title_english": "Allah's Recommendation Regarding Wives",
+      "title_arabic": "وصية الله تعالى بالزوجات",
+      "title_roman_urdu": "Biwiyon Ke Liye Allah Ta'ala Ki Sifarish",
+      "level": 1,
+      "type": "section",
+      "printed_page": 29,
+      "pdf_page": 32,
+      "image": "pages/page-0032.webp"
+    },
+    {
+      "title_urdu": "ایک بھولی ہوئی سنت کو ادا کیجیے",
+      "title_english": "Revive a Forgotten Sunnah",
+      "title_arabic": "أحيوا سنة منسية",
+      "title_roman_urdu": "Ek Bhooli Hui Sunnat Ko Ada Keejiye",
+      "level": 1,
+      "type": "section",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "image": "pages/page-0033.webp"
+    },
+    {
+      "title_urdu": "ماں باپ کا ادب اور ان کا حق",
+      "title_english": "Respect for Parents and Their Rights",
+      "title_arabic": "بر الوالدين وحقهما",
+      "title_roman_urdu": "Maan Baap Ka Adab Aur Un Ka Haq",
+      "level": 1,
+      "type": "section",
+      "printed_page": 30,
+      "pdf_page": 33,
+      "image": "pages/page-0033.webp"
+    },
+    {
+      "title_urdu": "باپ کو ستانے کا ایک عبرتناک واقعہ",
+      "title_english": "A Cautionary Incident of Hurting One's Father",
+      "title_arabic": "قصة عبرة في إيذاء الأب",
+      "title_roman_urdu": "Baap Ko Satane Ka Ek Ibratnak Waqia",
+      "level": 1,
+      "type": "section",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "image": "pages/page-0034.webp"
+    },
+    {
+      "title_urdu": "معاشرہ کی اکثریت سے نہیں، اللہ سے ڈریں",
+      "title_english": "Fear Allah, Not the Majority of Society",
+      "title_arabic": "خافوا الله لا أكثرية المجتمع",
+      "title_roman_urdu": "Muashare Ki Aksariyat Se Nahin, Allah Se Darein",
+      "level": 1,
+      "type": "section",
+      "printed_page": 31,
+      "pdf_page": 34,
+      "image": "pages/page-0034.webp"
+    },
+    {
+      "title_urdu": "خواجہ صاحب کے حالاتِ رفیعہ",
+      "title_english": "Noble States of Khwaja Sahib",
+      "title_arabic": "الأحوال الرفيعة للخواجة صاحب رحمه الله",
+      "title_roman_urdu": "Khwaja Sahab Ke Halat-e-Rafia",
+      "level": 1,
+      "type": "section",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "image": "pages/page-0036.webp"
+    },
+    {
+      "title_urdu": "صحبتِ اہل اللہ کا کرشمہ",
+      "title_english": "The Miracle of Keeping Company with the People of Allah",
+      "title_arabic": "أثر صحبة أهل الله",
+      "title_roman_urdu": "Sohbat-e-Ahl-e-Allah Ka Karishma",
+      "level": 1,
+      "type": "section",
+      "printed_page": 33,
+      "pdf_page": 36,
+      "image": "pages/page-0036.webp"
+    },
+    {
+      "title_urdu": "دُنیا کا عارضی قیام",
+      "title_english": "The Temporary Stay in This World",
+      "title_arabic": "الإقامة المؤقتة في الدنيا",
+      "title_roman_urdu": "Dunya Ka Arzi Qayam",
+      "level": 1,
+      "type": "section",
+      "printed_page": 34,
+      "pdf_page": 37,
+      "image": "pages/page-0037.webp"
+    },
+    {
+      "title_urdu": "حُسنِ فانی دل لگانے کے قابل نہیں",
+      "title_english": "Perishing Beauty Is Not Worth Attaching the Heart To",
+      "title_arabic": "الجمال الفاني لا يستحق تعلق القلب",
+      "title_roman_urdu": "Husn-e-Fani Dil Lagane Ke Qabil Nahin",
+      "level": 1,
+      "type": "section",
+      "printed_page": 35,
+      "pdf_page": 38,
+      "image": "pages/page-0038.webp"
+    },
+    {
+      "title_urdu": "گنہگاروں کی گریہ وزاری کی محبوبیت",
+      "title_english": "How Beloved the Weeping of Sinners Is to Allah",
+      "title_arabic": "محبوبية بكاء المذنبين وتضرعهم",
+      "title_roman_urdu": "Gunahgaron Ki Girya-o-Zari Ki Mehboobiyat",
+      "level": 1,
+      "type": "section",
+      "printed_page": 37,
+      "pdf_page": 40,
+      "image": "pages/page-0040.webp"
+    },
+    {
+      "title_urdu": "بستیِ صالحین اور مغفرت",
+      "title_english": "The Town of the Righteous and Forgiveness",
+      "title_arabic": "قرية الصالحين والمغفرة",
+      "title_roman_urdu": "Basti-e-Saliheen Aur Maghfirat",
+      "level": 1,
+      "type": "section",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "image": "pages/page-0041.webp"
+    },
+    {
+      "title_urdu": "فضل بہ صورتِ عدل",
+      "title_english": "Grace in the Form of Justice",
+      "title_arabic": "الفضل في صورة العدل",
+      "title_roman_urdu": "Fazl Ba-Soorat-e-Adl",
+      "level": 1,
+      "type": "section",
+      "printed_page": 38,
+      "pdf_page": 41,
+      "image": "pages/page-0041.webp"
+    },
+    {
+      "title_urdu": "ایک اشکال اور اس کا جواب",
+      "title_english": "An Objection and Its Answer",
+      "title_arabic": "إشكال وجوابه",
+      "title_roman_urdu": "Ek Ishkal Aur Us Ka Jawab",
+      "level": 1,
+      "type": "section",
+      "printed_page": 39,
+      "pdf_page": 42,
+      "image": "pages/page-0042.webp"
+    },
+    {
+      "title_urdu": "تفسیرِ آیت تبارک الذی بیدہ الملک",
+      "title_english": "Commentary on 'Blessed Is He in Whose Hand Is Dominion'",
+      "title_arabic": "تفسير آية تبارك الذي بيده الملك",
+      "title_roman_urdu": "Tafseer-e-Ayat Tabarakallazi Biyadihil Mulk",
+      "level": 1,
+      "type": "section",
+      "printed_page": 40,
+      "pdf_page": 43,
+      "image": "pages/page-0043.webp"
+    },
+    {
+      "title_urdu": "ایک بھک منگے کا واقعہ",
+      "title_english": "An Incident of a Beggar",
+      "title_arabic": "قصة سائل",
+      "title_roman_urdu": "Ek Bhikmange Ka Waqia",
+      "level": 1,
+      "type": "section",
+      "printed_page": 41,
+      "pdf_page": 44,
+      "image": "pages/page-0044.webp"
+    },
+    {
+      "title_urdu": "موت کو حیات پر مقدم فرمانے کا راز",
+      "title_english": "The Secret of Mentioning Death Before Life",
+      "title_arabic": "سر تقديم الموت على الحياة",
+      "title_roman_urdu": "Maut Ko Hayat Par Muqaddam Farmane Ka Raaz",
+      "level": 1,
+      "type": "section",
+      "printed_page": 42,
+      "pdf_page": 45,
+      "image": "pages/page-0045.webp"
+    },
+    {
+      "title_urdu": "آخرت کی کرنسی",
+      "title_english": "The Currency of the Hereafter",
+      "title_arabic": "عملة الآخرة",
+      "title_roman_urdu": "Akhirat Ki Currency",
+      "level": 1,
+      "type": "section",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "image": "pages/page-0046.webp"
+    },
+    {
+      "title_urdu": "دُنیا اور آخرت میں کیا نسبت ہونی چاہیے؟",
+      "title_english": "What Should Be the Ratio Between This World and the Hereafter?",
+      "title_arabic": "ما النسبة التي ينبغي أن تكون بين الدنيا والآخرة؟",
+      "title_roman_urdu": "Dunya Aur Akhirat Mein Kya Nisbat Honi Chahiye?",
+      "level": 1,
+      "type": "section",
+      "printed_page": 43,
+      "pdf_page": 46,
+      "image": "pages/page-0046.webp"
+    },
+    {
+      "title_urdu": "لذاتِ دنیویہ کی فانیت",
+      "title_english": "The Impermanence of Worldly Pleasures",
+      "title_arabic": "فناء اللذات الدنيوية",
+      "title_roman_urdu": "Lazzat-e-Dunyawiyya Ki Faniyat",
+      "level": 1,
+      "type": "section",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "image": "pages/page-0047.webp"
+    },
+    {
+      "title_urdu": "مقصدِ حیات کا تعین خالقِ حیات کی طرف سے",
+      "title_english": "The Purpose of Life Defined by the Creator of Life",
+      "title_arabic": "تحديد غاية الحياة من خالق الحياة",
+      "title_roman_urdu": "Maqsad-e-Hayat Ka Ta'ayyun Khaliq-e-Hayat Ki Taraf Se",
+      "level": 1,
+      "type": "section",
+      "printed_page": 44,
+      "pdf_page": 47,
+      "image": "pages/page-0047.webp"
+    },
+    {
+      "title_urdu": "تفسیرِ آیت لیبلوکم ایکم احسن عملاً",
+      "title_english": "Commentary on 'To Test Which of You Is Best in Deed'",
+      "title_arabic": "تفسير آية ليبلوكم أيكم أحسن عملا",
+      "title_roman_urdu": "Tafseer-e-Ayat Liyabluwakum Ayyukum Ahsanu Amala",
+      "level": 1,
+      "type": "section",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "image": "pages/page-0048.webp"
+    },
+    {
+      "title_urdu": "تفسیر (۱) عقل و فہم کی آزمائش",
+      "title_english": "Explanation (1): The Test of Intellect and Understanding",
+      "title_arabic": "التفسير الأول: اختبار العقل والفهم",
+      "title_roman_urdu": "Tafseer (1) Aql-o-Fahm Ki Azmaish",
+      "level": 2,
+      "type": "subsection",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "image": "pages/page-0048.webp"
+    },
+    {
+      "title_urdu": "تفسیر (۲) تقویٰ و ورع کی آزمائش",
+      "title_english": "Explanation (2): The Test of Piety and Scrupulousness",
+      "title_arabic": "التفسير الثاني: اختبار التقوى والورع",
+      "title_roman_urdu": "Tafseer (2) Taqwa-o-Wara Ki Azmaish",
+      "level": 2,
+      "type": "subsection",
+      "printed_page": 45,
+      "pdf_page": 48,
+      "image": "pages/page-0048.webp"
+    },
+    {
+      "title_urdu": "اہل اللہ کی امتیازی نعمت",
+      "title_english": "The Distinctive Blessing of the People of Allah",
+      "title_arabic": "النعمة المميزة لأهل الله",
+      "title_roman_urdu": "Ahl-e-Allah Ki Imtiyazi Ne'mat",
+      "level": 1,
+      "type": "section",
+      "printed_page": 46,
+      "pdf_page": 49,
+      "image": "pages/page-0049.webp"
+    },
+    {
+      "title_urdu": "کیفیتِ سجدۂ اہل اللہ",
+      "title_english": "The State of Prostration of the People of Allah",
+      "title_arabic": "كيفية سجود أهل الله",
+      "title_roman_urdu": "Kaifiyat-e-Sajda-e-Ahl-e-Allah",
+      "level": 1,
+      "type": "section",
+      "printed_page": 48,
+      "pdf_page": 51,
+      "image": "pages/page-0051.webp"
+    },
+    {
+      "title_urdu": "تفسیر (۳) اطاعت و فرماں برداری کی آزمائش",
+      "title_english": "Explanation (3): The Test of Obedience and Submission",
+      "title_arabic": "التفسير الثالث: اختبار الطاعة والامتثال",
+      "title_roman_urdu": "Tafseer (3) Ita'at-o-Farmanbardari Ki Azmaish",
+      "level": 2,
+      "type": "subsection",
+      "printed_page": 49,
+      "pdf_page": 52,
+      "image": "pages/page-0052.webp"
+    },
+    {
+      "title_urdu": "آیتِ شریفہ میں عزیز اور غفور کا ربط",
+      "title_english": "The Connection Between 'Al-Aziz' and 'Al-Ghafur' in the Verse",
+      "title_arabic": "الربط بين العزيز والغفور في الآية الكريمة",
+      "title_roman_urdu": "Ayat-e-Shareefa Mein Aziz Aur Ghafur Ka Rabt",
+      "level": 1,
+      "type": "section",
+      "printed_page": 50,
+      "pdf_page": 53,
+      "image": "pages/page-0053.webp"
+    },
+    {
+      "title_urdu": "دُنیا میں مسافر کی طرح رہو",
+      "title_english": "Live in the World Like a Traveler",
+      "title_arabic": "كن في الدنيا كعابر سبيل",
+      "title_roman_urdu": "Dunya Mein Musafir Ki Tarah Raho",
+      "level": 1,
+      "type": "section",
+      "printed_page": 52,
+      "pdf_page": 55,
+      "image": "pages/page-0055.webp"
+    },
+    {
+      "title_urdu": "سُکھ میں اللہ کو بھولنے کا انجام",
+      "title_english": "The Consequence of Forgetting Allah in Ease",
+      "title_arabic": "عاقبة نسيان الله في الرخاء",
+      "title_roman_urdu": "Sukh Mein Allah Ko Bhoolne Ka Anjam",
+      "level": 1,
+      "type": "section",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "image": "pages/page-0056.webp"
+    },
+    {
+      "title_urdu": "سُکھ میں اللہ کو یاد رکھنے کا انعام",
+      "title_english": "The Reward of Remembering Allah in Ease",
+      "title_arabic": "ثواب ذكر الله في الرخاء",
+      "title_roman_urdu": "Sukh Mein Allah Ko Yaad Rakhne Ka In'am",
+      "level": 1,
+      "type": "section",
+      "printed_page": 53,
+      "pdf_page": 56,
+      "image": "pages/page-0056.webp"
+    }
+  ],
+  "char_count": 65723,
+  "webp_bytes": 6136064,
+  "generated_at": "2026-12-30T05:50:21Z",
+  "pages": [
+    {
+      "page": 1,
+      "image": "pages/page-0001.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 81280,
+      "text": "بفیض صحبت ابرار یہ دردِ محبت ہے\nیہ ان کی صحبت و دستور اس کی اشاعت ہے\nسلسلہ مواعظِ حسنہ نمبر ۲۳\n\nدعوۃ الحق\nسلسلہ نشر و اشاعت نمبر ۲۳۶\n\nاللہ اکبر\nانجمن احیاء السنۃ\n\nتعمیر وطن آخرت\nعارف باللہ حضرت اقدس مولانا شاہ حکیم محمد اختر صاحب دامت برکاتہم\n\nزیر سرپرستی: یادگار خانقاہِ امدادیہ اشرفیہ پوسٹ بکس نمبر 2074 جامع مسجد قدسیہ\nبالمقابل چڑیا گھر شاہراہِ قائد اعظم لاہور - پوسٹ کوڈ نمبر 54000\nفون: 6370371 - 042 / 6373310 - 042\n\nناشر: انجمن احیاء السنۃ (رجسٹرڈ) نفیر آباد، باغبانپورہ، لاہور\nپوسٹ کوڈ نمبر: 54920 - فون: 6861584 - 042 / 6551774 - 042"
+    },
+    {
+      "page": 2,
+      "image": "pages/page-0002.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 70154,
+      "text": "تعمیر وطن آخرت\n\nعارف باللہ حضرت اقدس\nمولانا شاہ حکیم محمد اختر صاحب دامت برکاتہم\n\nناشر\nانجمن اِحیَاءُ السُّنَّۃِ (رجسٹرڈ)\nنفیر آباد، باغبانپورہ، لاہور"
+    },
+    {
+      "page": 3,
+      "image": "pages/page-0003.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 84494,
+      "text": "تعمیر وطن آخرت\n\nسلسلہ اشاعت دعوۃ الحق نمبر ۲۳۶\n\nنام وعظ ——————————————— تعمیر وطن آخرت\nواعظ —————— عارف باللہ حضرت اقدس مولانا شاہ حکیم محمد اختر صاحب دامت برکاتہم\nجامع و مرتب ———————————— سید عشرت جمیل میر\nکتابت ——————————————— محمد علی زاہد\nناشر ————————————— انجمن احیاء السنۃ (رجسٹرڈ)، لاہور\nاشاعتِ اوّل ———————————— رمضان المبارک، ۱۴۱۹ھ\n\nملنے کے پتے\nشعبۂ نشر و اشاعت خانقاہِ امدادیہ اشرفیہ، اشرف المدارس\nگلشن اقبال بلاک نمبر ۲، پوسٹ بکس نمبر: ۱۱۱۸۲، کراچی ۴۷ - فون: ۴۶۱۹۵۸\n\nڈاک کے ذریعہ مواعظ کی ترسیل صرف ان پتوں سے ہوتی ہے:\nیادگار خانقاہِ امدادیہ اشرفیہ ———— پوسٹ بکس نمبر: ۲۰۷۴\nجامع مسجد قدسیہ بالمقابل چڑیا گھر لاہور ———— فون: ۶۳۷۰۳۷۱ / ۶۳۷۳۳۱۰\n\nانجمن احیاء السنۃ (رجسٹرڈ) نفیر آباد، باغبانپورہ، لاہور - پوسٹ کوڈ نمبر: ۵۴۹۲۰\nفون: ۶۵۵۱۷۷۴ / ۶۸۶۱۵۸۴\n\nنگرانِ اشاعت\nڈاکٹر عبد المقیت\nخلیفہ مجاز: عارف باللہ حضرت اقدس مولانا شاہ حکیم محمد اختر صاحب دامت برکاتہم"
+    },
+    {
+      "page": 4,
+      "image": "pages/page-0004.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 77540,
+      "text": "تعمیر وطن آخرت\n\nفہرست\n\nتعارف تعمیرِ وطنِ آخرت از حضرت مولانا ایوب سورتی صاحب ————— ۴\nعرضِ ناشر ————————————————————————— ۵\nاللہ والوں کی باطنی سلطنت —————————————————— ۷\nاثباتِ قیامت کی عجیب دلیل —————————————————— ۸\nقیامت کی دوسری دلیل / خوشیاں حاصل کرنے کا طریقہ —————— ۱۰\nغم پروف دل ———————————————————————— ۱۱\nدُنیا کی محبت اور اللہ کی محبت کا امتزاج ————————————— ۱۲\nامتحانِ محبت ——————————————————————— ۱۳\nمحبت کی مقدار مطلوبہ ———————————————————— ۱۳\nاہلِ اللہ کے غم کی مثال ———————————————————— ۱۴\nاللہ تعالیٰ سے محبتِ اشد کی عقلی دلیل —————————————— ۱۴\nآیت فاذکرونی اذکرکم کی تفسیر ———————————————— ۱۵\nحرام خوشیوں کا انجام تلخ زندگی ——————————————— ۱۵\nدو جنت اور دو دوزخ ———————————————————— ۱۶\nکیا دنیا اور آخرت جمع ہو سکتی ہے؟ ————————————— ۱۷\nدُنیا بہترین پونجی کیسے بنتی ہے؟ ——————————————— ۱۷"
+    },
+    {
+      "page": 5,
+      "image": "pages/page-0005.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 85982,
+      "text": "۱۹ ———————————— تجلی سے شکستگی طور کی مثنوی میں عاشقانہ توجیہ\n۱۹ —————————————————————— دلِ شکستہ کی قیمت\n۲۰ —————————————————————— دین سراسر محبت ہے\n۲۰ —————————————————— نماز محبوبِ حقیقی سے گفتگو ہے\n۲۲ ——————————— روزہ بندگی کی ادائے عاشقانہ ہے / زکوٰۃ حقِ محبت ہے\n۲۳ —————————————————— حج بندگی کی عاشقانہ شان ہے\n۲۵ —————————————————————— جہاد - محبت کی انتہا\n۲۶ ———————————— میدانِ جہاد میں سید احمد شہید کی عاشقانہ شان\n۲۶ ———————————————— جنگِ اُحد میں صحابہ کی شہادت کا راز\n۲۸ ——————————————————— اللہ کی محبت کیسے پیدا ہو؟\n۲۹ —————————————————— اللہ سے ہماری غفلت کا اصل سبب\n۲۹ —————————————————— بیویوں کے لیے اللہ تعالیٰ کی سفارش\n۳۰ —————————————————— ایک بھولی ہوئی سنت کو ادا کیجئے\n۳۰ ——————————————————— ماں باپ کا ادب اور ان کا حق\n۳۱ —————————————————— باپ کو ستانے کا ایک عبرتناک واقعہ\n۳۱ —————————————— معاشرہ کی اکثریت سے نہیں، اللہ سے ڈریں\n۳۳ —————————————————— خواجہ صاحب کے حالاتِ رفیعہ\n۳۳ ——————————————————— صحبتِ اہلِ اللہ کا کرشمہ\n۳۴ ————————————————————— دُنیا کا عارضی قیام\n۳۵ ————————————————— حُسنِ فانی دل لگانے کے قابل نہیں"
+    },
+    {
+      "page": 6,
+      "image": "pages/page-0006.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 89414,
+      "text": "تعمیر وطن آخرت\n\n۳۷ ————————————— گنہگاروں کی گریہ وزاری کی محبوبیت\n۳۸ —————————————————— بستی صالحین اور مغفرت\n۳۸ ———————————————————— فضل بہ صورتِ عدل\n۳۹ ————————————————— ایک اشکال اور اس کا جواب\n۴۰ ———————————— تفسیر آیت تبارک الذی بیدہ الملک\n۴۱ —————————————————— ایک بھیک منگے کا واقعہ\n۴۲ ———————————— موت کو حیات پر مقدم فرمانے کا راز\n۴۳ ——————————————————————— آخرت کی کرنسی\n۴۳ ——————————— دُنیا اور آخرت میں کیا نسبت ہونی چاہیے؟\n۴۴ ———————————————————— لذاتِ دنیویہ کی فنائیت\n۴۴ ———————————— مقصدِ حیات کا تعین خالقِ حیات کی طرف سے\n۴۵ ———————————— تفسیر آیت لیبلوکم ایکم احسن عملاً\n۴۵ ————————————————— تفسیر (۱) عقل و فہم کی آزمائش\n۴۵ ————————————————— تفسیر (۲) تقویٰ و ورع کی آزمائش\n۴۶ —————————————————— اہلِ اللہ کی امتیازی نعمت\n۴۸ ———————————————————— کیفیتِ سجدۂ اہلِ اللہ\n۴۹ ———————————— تفسیر (۳) اطاعت و فرماں برداری کی آزمائش\n۵۰ ————————————— آیتِ شریفہ میں عزیز اور غفور کا ربط\n۵۲ —————————————————— دُنیا میں مسافر کی طرح رہو\n۵۳ ————————————————— سُکھ میں اللہ کو بھولنے کا انجام\n۵۳ ———————————————— سُکھ میں اللہ کو یاد رکھنے کا انعام"
+    },
+    {
+      "page": 7,
+      "image": "pages/page-0007.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 99328,
+      "text": "تعمیر وطن آخرت\n۴\n\nتعمیرِ وطنِ آخرت\n\nحضرت اقدس مولانا شاہ حکیم محمد اختر صاحب دامت برکاتہم کا یہ وعظِ مبارک حضرت کے پُورے سفرِ امریکہ و کینیڈا اور برطانیہ کے محرک، داعی اور میزبان حاجی عبدالرزاق جمالی صاحب (اٹلانٹا، امریکہ) کے مکان پر ۸ جمادی الاول ۱۴۱۵ھ مطابق ۱۴ اکتوبر ۱۹۹۴ء کو بعد نمازِ مغرب ہوا۔\n\nحضرت والا کا یہ وعظ بہت ہی مفید، دلسوز اور پُر تاثیر تھا۔ تمام حاضرین بالخصوص حاجی عبدالرزاق صاحب کے گھر کے تمام افراد پر گہرا اثر تھا۔ ختمِ بیان کے بعد بہت سے احباب بالخصوص صاحبِ خانہ نے اس کی طباعت پر زور دیا تاکہ اس کا نفع دیرپا اور دُور پا ہو۔\n\nراقم الحروف نے اس وعظ کو قلم بند کرنا شروع کر دیا اور اب مجلسِ دعوۃ الحق (انگلینڈ) کے شعبۂ نشر و اشاعت کے زیرِ اہتمام شائع ہو رہا ہے۔ وَالْحَمْدُ لِلّٰہِ عَلٰی ذٰلِکَ۔ حاجی عبدالرزاق جمالی صاحب نے اس کی طباعت کے جملہ مصارف ادا فرما کر بڑی سہولت پیدا فرمادی۔ اللہ تعالیٰ اسے قبول فرمائے اور ان کو اور ان کے جملہ اہل و عیال کو سعادتِ دارین اور رزاقِ ظاہری و باطنی نصیب فرمائے۔\n\nوالسلام\nمحمد ایوب سورتی\nخادم مجلسِ دعوۃ الحق (انگلینڈ)"
+    },
+    {
+      "page": 8,
+      "image": "pages/page-0008.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 102508,
+      "text": "تعمیر وطن آخرت\n۵\n\nعرضِ ناشر\n\nعارف باللہ حضرت اقدس مولانا شاہ حکیم محمد اختر صاحب دامت برکاتہم کا یہ وعظ جو امریکہ کے شہر اٹلانٹا میں ۸ جمادی الاول ۱۴۱۵ھ مطابق ۱۴ اکتوبر ۱۹۹۴ء کو ہوا تھا۔ پہلی بار مجلسِ دعوۃ الحق انگلینڈ کے زیرِ اہتمام شائع ہوا۔ اب دوسری بار خانقاہِ امدادیہ اشرفیہ کراچی سے مورخہ ۲۵ ربیع الثانی ۱۴۱۷ھ مطابق ۱۰ ستمبر ۱۹۹۶ء کو طباعت کے لیے دیا جا رہا ہے۔\n\nاشاعتِ گذشتہ میں غالباً جلدی کی وجہ سے مختلف مضامین پر عنوانات قائم نہیں کیے گئے تھے۔ اب قارئین کی سہولت کے لیے مختلف مضامین پر جا بجا عنوانات قائم کر دیے گئے ہیں اور وعظ کے درمیان جو آیاتِ قرآن و احادیث وغیرہ حضرت والا نے بیان فرمائیں اہلِ علم کی رعایت سے اب اکثر و بیشتر کے حوالے بھی درج کر دیے گئے ہیں۔\n\nاللہ تعالیٰ شرفِ قبول عطا فرمائیں اور اس وعظ کو حضرت اقدس دامت برکاتہم اور جامع و مرتب اور جملہ معاونین کے لیے صدقہ جاریہ بنائیں۔ آمین!\n\nیا رب العالمین بحرمۃ سید المرسلین علیہ الصلوٰۃ والتسلیم\n\nاحقر سید عشرت جمیل میر عفا اللہ عنہ\nخادم\nعارف باللہ حضرت اقدس مولانا شاہ حکیم محمد اختر صاحب دامت برکاتہم\nخانقاہِ امدادیہ اشرفیہ گلشنِ اقبال ۲، کراچی"
+    },
+    {
+      "page": 9,
+      "image": "pages/page-0009.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 108724,
+      "text": "تعمیر وطن آخرت\n۶\n\nتعمیرِ وطنِ آخرت\n\nاَلْحَمْدُ لِلّٰہِ وَکَفٰی وَسَلَامٌ عَلٰی عِبَادِہِ الَّذِیْنَ اصْطَفٰی۔ اَمَّا بَعْدُ فَاَعُوْذُ بِاللّٰہِ مِنَ الشَّیْطٰنِ الرَّجِیْمِ۔ بِسْمِ اللّٰہِ الرَّحْمٰنِ الرَّحِیْمِ۔\nتَبٰرَکَ الَّذِیْ بِیَدِہِ الْمُلْکُ وَھُوَ عَلٰی کُلِّ شَیْءٍ قَدِیْرٌo الَّذِیْ خَلَقَ الْمَوْتَ وَالْحَیٰوۃَ لِیَبْلُوَکُمْ اَیُّکُمْ اَحْسَنُ عَمَلًاo وَھُوَ الْعَزِیْزُ الْغَفُوْرُo (پ ۲۹، سُوْرَۃُ الْمُلْک)\n\nحضراتِ سامعین! اللہ تعالیٰ کا شکر ہے کہ کئی برس سے امریکہ کے لیے ہمارے دوست عبدالرزاق جمالی کوشش کرتے رہے لیکن لمبی مسافت کی وجہ سے ہمت نہیں ہو رہی تھی۔ اس دفعہ یہ کراچی آئے اور میرے ساتھ آزاد کشمیر کا سفر بھی کیا اور کافی محبت کا دباؤ ڈالا۔ تو محبت ایسی چیز ہے کہ اپنی کرامت دکھا ہی دیتی ہے کہ اس عمرِ ضعف کے باوجود میں آگیا۔\n\nعلامہ سید محمود آلوسیؒ بغدادی فرماتے ہیں کہ محبت کا لفظ نکلتا ہی نہیں جب تک دونوں ہونٹوں کی ملاقات نہ ہو۔ کتنا ہی بڑا قاری بیٹھا ہو دونوں ہونٹ کو الگ کر کے لفظ محبت ادا کر دے ناممکن ہے۔\n\nعلامہ سید محمود آلوسیؒ بغدادی بڑے زبردست عالم گزرے ہیں۔ فرماتے ہیں کہ میں بچپن میں بہت غریب تھا میرے پاس پیسے نہیں تھے کہ چراغ کے لیے تیل کا انتظام کروں تو چاند کی روشنی میں کتابیں پڑھا کرتا تھا لیکن گدڑی میں لعل بھی"
+    },
+    {
+      "page": 10,
+      "image": "pages/page-0010.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 112932,
+      "text": "تعمیر وطن آخرت\n۷\n\nہوتا ہے اس لیے کسی گدڑی کو حقیر مت سمجھو۔ اللہ تعالیٰ نے ان کو اتنا بڑا مفسر بنایا کہ علامہ انور شاہ کشمیریؒ فرماتے تھے کہ عربی زبان میں تفسیر روح المعانی جیسی تفسیر نہیں۔ تفسیر بیان القرآن میں بھی حضرت حکیم الامت تھانوی رحمۃ اللہ علیہ نے بارہ آنے تفسیر اسی سے لی ہے۔ اللہ تعالیٰ نے وہ دن بھی دکھایا کہ کہاں تو اتنے غریب تھے اور کہاں امیروں نے ان کی جوتیاں اٹھانی شروع کر دیں۔ جب علم کی دولت آتی ہے اور انسان اللہ والا بنتا ہے اور اللہ پر فدا ہوتا ہے پھر سارا جہان اس پر فدا ہونے لگتا ہے۔\nہو تو میرا تو سب میرا، فلک میرا زمیں میری\nاگر اک تو نہیں مرا تو کوئی شے نہیں میری\n\nاللہ والوں کی باطنی سلطنت | اور اللہ والوں کو کیا نعمت ملتی ہے؟ آپ کہیں گے کہ صاحب ان کے پاس نہ تو فیکٹری ہے نہ خزانہ ہے نہ دولت ہے نہ سلطنت ہے لیکن خواجہ عزیز الحسن مجذوب رحمۃ اللہ علیہ فرماتے ہیں کہ میں بتاتا ہوں کہ ان کے پاس کیا سلطنت ہوتی ہے؎\nخدا کی یاد میں بیٹھے جو سب سے بے غرض ہو کر\nتو اپنا بوریا بھی پھر ہمیں تختِ سلیماں تھا\n\nاللہ تعالیٰ اپنے عاشقوں کے قلب کو اپنی محبت کی دولت عطا فرماتے ہیں اور جو اللہ سورج اور چاند میں روشنی پیدا کرتا ہے وہ اپنے عاشقوں کے دل میں کیسی روشنی پیدا کرتا ہوگا! جو اللہ وزیروں کو وزارت اور بادشاہوں کو تخت و تاج کی بھیک دے سکتا ہے وہ اللہ جس کے دل میں آئے گا تو اس کی سلطنت کے سلطنت کے عالم کا کیا عالم ہوگا! جو اللہ سمندروں میں موتی اور پہاڑوں میں"
+    },
+    {
+      "page": 11,
+      "image": "pages/page-0011.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 103902,
+      "text": "تعمیر وطن آخرت\n۸\n\nسونا چاندی پیدا کر سکتا ہے وہ خالقِ زر جب دل میں آتا ہے تو اس دل کی کیفیت کا کیا عالم ہوگا!\n\nایک بزرگ سے کسی نے کہا کہ لوگ آپ کو شاہ صاحب کہتے ہیں تو آپ کے پاس کتنا سونا ہے بزرگ نے جواب دیا؎\nبخانہ زر نمی دارم فقیرم\nولے دارم خدائے زر امیرم\nمیرے گھر میں سونا نہیں ہے فقیر آدمی ہوں ہاں میں سونے کا خالق رکھتا ہوں اس لیے امیر ہوں۔ آہ کیا درویش تھا کیا زبردست جواب دیا۔ مولانا رومی رحمۃ اللہ علیہ فرماتے ہیں؎\nاے مبدل کردہ خاکی را بہ زر\nخاک دیگر را نمودہ بوالبشر\n\nاثباتِ قیامت کی عجیب دلیل | مٹی سے انسان کیسے بنتا ہے؟ مٹی سے جو غلہ بنتا ہے اس میں مٹی کا جز بھی ہوتا ہے ورنہ زمین میں ایک دانہ ڈال کر سو دانے کیسے نکلتے؟ مٹی ہی سے تبدیل اور استحالہ ہوتے ہوتے پھر بہت سے گندم ہو جاتے ہیں۔ جس جس غذا سے جس انسان کو بننا ہے وہ اللہ تعالیٰ کے علم میں ہے لہٰذا ان غذاؤں کو اللہ تعالیٰ ماں باپ تک پہنچاتے ہیں، ماں باپ وہ غذا کھاتے ہیں کہیں بلوچستان کی بکری کا گوشت کھاتے ہیں، کبھی آسٹریلیا کا گندم کھاتے ہیں اور کبھی کہیں ملک کا سیب کھاتے ہیں، حج میں زمزم اور کھجور کھاتے ہیں سارے عالم میں جہاں جہاں غذا منتشر"
+    },
+    {
+      "page": 12,
+      "image": "pages/page-0012.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 119490,
+      "text": "تعمیر وطن آخرت\n۹\n\nہوتی ہے، جہاں جہاں مادۂ تخلیق پوشیدہ ہوتا ہے ان ساری غذاؤں کو اللہ تعالیٰ ماں باپ تک پہنچاتے ہیں، پورے عالم میں انسانیت کی جو مٹی بکھری پڑی تھی اللہ تعالیٰ غذاؤں کی صورت میں اس کو ماں باپ تک پہنچاتے ہیں۔ اب ماں باپ نے کھایا۔ اس سے خون بنا پھر خون سے ایک حصہ مادۂ تخلیق، مادۂ منویہ بنا پھر اس میں سے بھی صرف ایک قطرہ کو ماں کے رحم میں پہنچا کر انسان بناتے ہیں۔ لہٰذا جب ایک کافر نے کہا کہ اللہ تعالیٰ اس انسان کو دوبارہ کیسے پیدا کرے گا جب کہ انسان کی ہڈیاں بوسیدہ ہو جائیں گی اور اس کافر نے ایک بوسیدہ ہڈی کو چٹکی سے ریزے ریزے کر کے ہوا میں اڑا دیا اور حضور صلی اللہ علیہ وسلم سے گستاخانہ کہا۔ قَالَ مَنْ يُّحْيِ الْعِظَامَ وَهِيَ رَمِیْمٌ (پ ۲۳ سورۃ یٰس) اللہ ان بوسیدہ ہڈیوں کو کیسے زندہ کرے گا جب کہ وہ ہوا میں ریزہ ریزہ ہو گئیں؟ اللہ نے اس کا جواب دیا: اَوَلَمْ يَرَ الْاِنْسَانُ اَنَّا خَلَقْنٰهُ مِنْ نُّطْفَةٍ فَاِذَا هُوَ خَصِیْمٌ مُّبِیْنٌ o کیا انسان غور نہیں کرتا کہ ہم نے اس کو ایک حقیر نطفہ منی سے پیدا کیا۔ تو اللہ تعالیٰ نے اس آیت میں جواب دے دیا کہ اے ناشکرے اور نالائق انسان! تو پہلے سارے عالم میں منتشر تھا اور تیرے سارے اجزاء بکھرے ہوئے تھے۔ تو آسٹریلیا کے گندم میں تھا، تو بلوچستان کی بکریوں میں تھا، تو قندھار کے سیبوں میں اور بصرہ کے کھجوروں میں تھا۔ میں نے ان سب بکھرے ہوئے اجزاء کو خون بنا کر پھر فلٹر کرتے ہوئے منی بنا کر اس کے ایک خاص جزو سے تجھے بنا دیا تو اے انسانو! دوبارہ اگر تم منتشر ہو اور میں تمہارے بکھرے ہوئے اجزاء کو جمع کر کے تمہیں دوبارہ پیدا کر دوں تو اس میں کیا تعجب ہے؟ پہلی بار تمہیں پیدا"
+    },
+    {
+      "page": 13,
+      "image": "pages/page-0013.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 120056,
+      "text": "تعمیر وطن آخرت\n۱۰\n\nکرنا مشکل ہے یا دوسری بار؟ اور اللہ کے لیے کچھ مشکل نہیں، نہ عدم سے وجود میں لانا مشکل نہ وجود کو فنا کر کے اس کو دوبارہ پیدا کرنا مشکل۔ وہ صاحبِ قدرتِ عظیمہ ہے۔\n\nقیامت کی دوسری دلیل | مولانا رومی رحمۃ اللہ علیہ فرماتے ہیں کہ سخت گرمیوں میں گھاس جل جاتی ہے لیکن جب بارش ہوتی ہے تو دوبارہ اللہ تعالیٰ ان نباتات کو حیات عطا فرما دیتے ہیں تو جو نباتات کو دوسری مرتبہ بھی حیات دے سکتا ہے کیا وہ اس پر قدرت نہیں رکھتا کہ انسان کو موت کے بعد دوبارہ زندہ کر دے؟\n\nتو اللہ تعالیٰ اپنے عاشقوں کو کیا دیتا ہے؟ اللہ تعالیٰ بندوں کے دلوں میں محبت ڈال دیتا ہے۔ ایک صاحب نے کہا کہ کیا بات ہے کہ اللہ تعالیٰ مولویوں کے دسترخوان پر مُرغیاں خوب دیتا ہے؟ میں نے کہا بچپن میں مدرسوں میں ان کو مُرغا بنایا گیا تو اللہ تعالیٰ کو رحم آگیا کہ ہماری راہ میں تم مُرغے بنے اس لیے اب مُرغیاں تمہاری طرف دوڑ کر آئیں گی۔\n\nخوشیاں حاصل کرنے کا طریقہ | دوسری وجہ یہ کہ یہ اپنے نفس کو مُرغا بناتے ہیں۔ نفس چاہتا ہے کہ سینما، ٹیلی ویژن، وی سی آر دیکھیں۔ گندے کام کریں مگر یہ زمین پر رہتے ہوئے بھی اللہ تعالیٰ پر نظر رکھتے ہیں کہ جس نے ہمیں پیدا کیا ہے وہ کس بات سے خوش ہے؟ اپنی خوشیوں کو فدا کرتے ہیں پھر اللہ تعالیٰ ان کی خوشی کی ضمانت اور کفالت قبول کرتا ہے اور جو اللہ کو ناراض کر کے اپنی خوشی کا خود انتظام کرتا ہے تو شاعرِ بزرگ خواجہ عزیز الحسن مجذوب رحمۃ اللہ علیہ فرماتے ہیں؎"
+    },
+    {
+      "page": 14,
+      "image": "pages/page-0014.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 114068,
+      "text": "تعمیر وطن آخرت\n۱۱\n\nنگاہِ اقربا بدلی، مزاجِ دوستاں بدلا\nنظر اک ان کی کیا بدلی کہ کل سارا جہاں بدلا\n\nاس کو ہر طرف سے پریشانیاں گھیر لیتی ہیں۔ بہت کمایا تو کینسر پیدا ہو گیا۔ پڑے ہوئے مر رہے ہیں یا فالج ہو گیا۔ ہزاروں آفتوں میں انسان گھر جاتا ہے لیکن جو اللہ تعالیٰ کو خوش کر لیتا ہے تو اللہ تعالیٰ فرماتے ہیں مَنْ عَمِلَ صَالِحًا مِّنْ ذَکَرٍ اَوْ اُنْثٰی وَھُوَ مُؤْمِنٌ فَلَنُحْیِیَنَّہٗ حَیٰوۃً طَیِّبَۃً o (پ ۱۴، سورۃ النحل آیت ۹۷) لام تاکید با نون ثقیلہ ہے کہ ضرور بالضرور ہم تمہیں با لطف زندگی دیں گے۔\n\nوہ مالک جو سارے عالم کا مالک ہے وہ جس کی خوشی کی ذمہ داری قبول کرے وہ راستہ بہتر ہے یا ہم خود اپنی خوشیوں کا انتظام کریں یہ بہتر ہے؟ چھوٹا بچہ اگر اپنے ابا کو چھوڑ کر اپنی خود خوشی کا انتظام کرے تو ابا کیا کہے گا ارے تو ہم کو خوش رکھ ہماری جان و مال و جائیداد سب تجھ پر فدا ہے۔ اسی طرح اللہ تعالیٰ فرماتے ہیں کہ تم ہمیں خوش رکھو ہم تمہاری خوشیوں کا ذمہ لیتے ہیں۔\n\nغم پروف دل | اور اگر کبھی کسی مصلحت کے پیشِ نظر مثلاً تمہاری ترقی کے لیے یا تمہاری خطاؤں کو معاف کرنے کے لیے تم کو غم بھی دیں گے تو بھی ہم تمہارے دل میں غم نہیں گھسنے دیں گے۔ اگر سوئٹزرلینڈ اور مغربی ممالک واٹر پروف گھڑیاں بنا سکتے ہیں تو اللہ تعالیٰ بھی اپنے عاشقوں کے قلب کو غم پروف کر سکتے ہیں۔ چاروں طرف غم ہو گا لیکن ان کے دل میں نہیں گھسے گا۔ شاعرِ بزرگ فرماتے ہیں؎"
+    },
+    {
+      "page": 15,
+      "image": "pages/page-0015.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 112082,
+      "text": "تعمیر وطن آخرت\n۱۲\n\nدل گلستاں تھا تو ہر شے سے نکلتی تھی بہار\nدل بیاباں کیا ہوا عالم بیاباں ہو گیا\n\nاللہ والوں کو اللہ تعالیٰ دل میں خوشی دیتے ہیں جب دل میں خوشی ہوتی ہے تو سارے عالم میں خوشی معلوم ہوتی ہے اور جب دل غمگین ہوتا ہے تو سارے عالم میں غم ہی غم نظر آتا ہے۔ یہ آنکھیں دل کے تابع ہیں جیسا دل ہوتا ہے ویسا ہی آنکھوں سے نظر آتا ہے۔\n\nدُنیا کی محبت اور اللہ کی محبت کا امتزاج | ایک دفعہ میں کانپور ہوتے ہوئے باندہ مولانا صدیق صاحب کے یہاں جا رہا تھا تو ایک جگہ کانپور کے تاجر حضرات جمع ہو گئے۔ مجلس میں جامع العلوم کے مفتی منظور صاحب بھی تھے تو ان لوگوں نے مفتی صاحب کو وکیل بنایا کہ آپ مسئلہ پوچھیں یہ جو کہتے ہیں کہ دنیا کو لات مارو، دنیا سے محبت مت کرو تو بغیر محبت کے ہم کیسے کارخانے اور فیکٹریاں چلا سکتے ہیں؟ اگر محبت نہ ہو تو راتوں کو جاگنا لیٹرین سے نپٹنا مال منگوانا بڑا مشکل ہے۔ خاصی مشغولی ہوتی ہے تاجر کو۔ تو میں نے جواب دیا کہ اللہ تعالیٰ بیوی بچوں، ماں باپ، کارخانوں اور تجارت کی جائز محبت سے منع نہیں کرتے بلکہ ان کی شدید محبت بھی جائز ہے لیکن اللہ تعالیٰ بس یہ چاہتے ہیں کہ اس کی محبت دنیا کی تمام محبتوں پر غالب ہو جائے وَالَّذِیْنَ اٰمَنُوْا اَشَدُّ حُبًّا لِّلّٰہِ (پ ۲، سورۃ بقرۃ آیت ۱۶۵) اگر ماں، باپ، بیوی، بچوں، تجارت اور فیکٹریوں کی محبت ففٹی پرسنٹ (پچاس فیصد) ہے تو اللہ کی محبت ففٹی ون (اکیاون فیصد) کر لیں۔ ایک پرسنٹ اللہ کی محبت زیادہ کر لو بس کامل مومن ہو جاؤ گے قرآن کریم"
+    },
+    {
+      "page": 16,
+      "image": "pages/page-0016.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 114646,
+      "text": "تعمیر وطن آخرت\n۱۳\n\nنے اشد فرمایا اور اشد اور شدید کی نسبت علماء سے پوچھ لیجئے۔\n\nامتحانِ محبت | مگر اشد اور شدید کا امتحان ہو گا۔ کیسے معلوم ہو گا کہ اس پر اللہ کی محبت غالب ہے یا مال و دولت کی؟ امتحان کے موقع پر اس کا پتہ چلے گا۔ جیسے دو آدمی الیکشن کے لیے کھڑے ہوں اور دونوں آپ کے دوست ہوں تو دونوں آپ کے پاس آئیں گے اب کیسے پتہ چلے گا کہ کس کی محبت آپ کے دل میں زیادہ ہے تو جس کی محبت غالب ہوگی اسی کو آپ ووٹ دیں گے۔ اسی طرح جب اللہ کی خوشی اور ہماری خوشیوں کا مقابلہ ہو اس وقت امتحان ہوگا کہ اپنی خوشی پر چلتے ہو یا اللہ کی خوشی پر تب پتہ چلے گا کہ اللہ کی محبت زیادہ ہے یا اپنے نفس کی محبت۔\n\nمحبت کی مقدار مطلوبہ | اسی لیے سرورِ عالم صلی اللہ علیہ وسلم نے دُعا مانگی کہ اے اللہ مجھے آپ اپنی محبت اتنی دے دیجئے کہ آپ میری جان سے زیادہ محبوب ہو جائیں اور اہل و عیال سے زیادہ محبوب ہو جائیں اور شدید پیاس میں ٹھنڈے پانی کے پینے میں جو مزہ آتا ہے کہ ہر گھونٹ میں ایک نئی زندگی معلوم ہوتی ہے اے اللہ آپ اس ٹھنڈے پانی سے زیادہ مجھے محبوب ہو جائیں۔ رمضان کا مہینہ ہو اور جون جولائی ہو تو روزہ میں شام کو ہر گھونٹ میں نئی حیات معلوم ہوتی ہے۔ اسی طرح اللہ کے عاشقوں کو ہر اللہ کہنے میں نئی زندگی معلوم ہوتی ہے۔ تو جو زندگی خالقِ زندگی پر فدا ہوتی ہے وہ خالقِ حیات اس پر بے شمار حیات برسا دیتا ہے اور وہ ہر وقت مست رہتے ہیں۔"
+    },
+    {
+      "page": 17,
+      "image": "pages/page-0017.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 115618,
+      "text": "تعمیر وطن آخرت\n۱۴\n\nکوئی جیتا کوئی مرتا ہی رہا\nعشق اپنا کام کرتا ہی رہا\n\nاہلِ اللہ کے غم کی مثال | اللہ تعالیٰ کے عاشقوں کے دل کو کبھی پریشانی نہیں آتی۔ اگر کبھی وہ بظاہر غمگین بھی نظر آئیں مگر ان کا دل پریشان نہیں ہوتا۔ انکی پریشانی کی مثال ایک بزرگ فرماتے ہیں کہ جیسے کوئی شخص مرچ والا کباب کھا رہا ہو اور سُو سُو بھی کر رہا ہو، آنکھوں سے آنسو بھی جاری ہوں لیکن اگر کوئی اس سے پوچھے کہ آپجناب کسی مصیبت میں مبتلا معلوم ہوتے ہیں جو رو رہے ہیں، لائیے یہ غم میں اٹھا لوں تو وہ کیا کہے گا تم بیوقوف ہو۔ یہ خوشی کے آنسو ہیں غم کے نہیں۔\n\nاللہ تعالیٰ سے محبتِ اشد کی عقلی دلیل | اب اگر کوئی پوچھے کہ اللہ کی محبت زیادہ ہونی چاہیے اس کی کیا دلیل ہے؟ دلیل یہ ہے کہ یہ ساری نعمتیں کون دیتا ہے؟ اللہ! تو نعمت کی محبت زیادہ ہونی چاہیے یا نعمت دینے والے کی۔ آپ اپنی عقل سے فیصلہ کیجئے۔ بین الاقوامی عقل کا تقاضا یہ ہے کہ نعمت دینے والے کی محبت نعمت سے زیادہ ہونی چاہیے۔ اسی لیے اللہ تعالیٰ نے ذکر کو شکر پر مقدم فرمایا فَاذْکُرُوْنِیْ اَذْکُرْکُمْ وَاشْکُرُوْا لِیْ وَلَا تَکْفُرُوْنِ o (پ ۲، سورۃ بقرۃ آیت ۱۵۲) تم مجھ کو یاد کرو میں تمہیں یاد کروں گا۔ اس پر اشکال یہ ہوتا ہے کہ اللہ تعالیٰ تو سب کو یاد رکھتے ہی ہیں وہ کبھی بھول سکتے ہیں؟ بھولنے والا کبھی خدا نہیں ہو سکتا۔ اللہ تعالیٰ کی شان خطا و نسیان سے پاک ہے۔"
+    },
+    {
+      "page": 18,
+      "image": "pages/page-0018.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 114118,
+      "text": "تعمیر وطن آخرت\n۱۵\n\nآیت فاذکرونی اذکرکم کی تفسیر | چنانچہ مفسرِ عظیم حضرت حکیم الامت تھانوی رحمۃ اللہ علیہ فرماتے ہیں کہ اس کا مطلب یہ ہے کہ اللہ تعالیٰ فرماتے ہیں کہ تم مجھ کو یاد کرو اطاعت سے اُذْکُرُوْنِیْ بِالْاِطَاعَۃِ اَذْکُرْکُمْ بِالْعِنَایَۃِ ہم تمہیں یاد کریں گے عنایت سے۔ یاد تو ہم کافروں کو بھی رکھتے ہیں مگر کسی کو یاد رکھتے ہیں غضب سے اور کسی کو یاد رکھتے ہیں عنایت سے، جیسے عدالت میں جج پھانسی کا حکم دے رہا ہے اور پھانسی والا سامنے ہے، قریب بھی ہے۔ اسی طرح عدالت میں پیش کار اور خصوصی عملہ بھی سامنے ہے۔ جج کی نظر دونوں پر ہے لیکن پھانسی والے پر نظرِ غضب ہے اور دوسروں پر نظرِ عنایت ہے۔\n\nحرام خوشیوں کا انجام تلخ زندگی | اللہ تعالیٰ فرماتے ہیں کہ اگر تم نے میری ناخوشی کی راہ سے حرام خوشیوں کو امپورٹ کیا۔ راستہ چلتے اگر دوسروں کی بہو بیٹیوں کو دیکھا، سینما، وی سی آر، ننگی فلمیں، ویڈیو وغیرہ حرام چیزوں سے تم نے خوشی حاصل کی تو یاد رکھو میرا اعلان وَمَنْ اَعْرَضَ عَنْ ذِکْرِیْ فَاِنَّ لَہٗ مَعِیْشَۃً ضَنْکًا (پ ۱۶، سورۃ طٰہٰ آیت ۱۲۴) جو میری یاد سے اعراض کرے گا میں اس کی زندگی تلخ کر دوں گا۔ شیطان بعض بیوقوفوں کو بہکاتا ہے؎\nآج تو عیش سے گزرتی ہے\nعاقبت کی خبر خدا جانے\nنقد ترائن کر لو اور حسینوں کے ہر ڈیزائن کو دیکھ لو اور کسی کو ریزائن نہ کرو تو ایسا شخص پھر اللہ کے خزائن سے محروم رہتا ہے اور جو ان مختلف ڈیزائنوں کو اللہ کے لیے"
+    },
+    {
+      "page": 19,
+      "image": "pages/page-0019.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 108264,
+      "text": "تعمیر وطن آخرت\n۱۶\n\nریزائن دے دے تو اللہ کے خزائن اس پر برس جائیں گے اور اگر ان کے ڈیزائن کو ریزائن نہ کرو گے تو رام نرائن ہو جاؤ گے۔ وہ پتھر کے بتوں کو پوجتے ہیں ہم اگر زندہ بتوں کو پوجنے لگیں تو بتاؤ کیا فرق ہوا۔\n\nاللہ تعالیٰ نے فرمایا کہ جو میری ناراضگی کا اقدام کرتا ہے تو میری نافرمانی کا زیرو پوائنٹ (نقطۂ آغاز) میرے عذاب اور پریشانی کا نقطۂ آغاز ہے۔ وَمَنْ اَعْرَضَ عَنْ ذِکْرِیْ آہ جو مجھے ناراض کرتا ہے اور چوری چھپے حرام مزے لوٹتا ہے تو اے دنیا دار سمجھ لے کہ میں تجھے دیکھ رہا ہوں۔ میرا شعر ہے؎\nجو کرتا ہے تو چھپ کے اہلِ جہاں سے\nکوئی دیکھتا ہے تجھے آسماں سے\n\nمیرے دوستو دو چیزیں پیش کرتا ہوں۔ اللہ تعالیٰ فرماتے ہیں کہ اگر تم فرمانبردار بن جاؤ، نیک ہو جاؤ تو ہم دنیا ہی میں تم کو با لطف زندگی دیں گے لہٰذا جنت کو اُدھار مت کہو۔\n\nدو جنت اور دو دوزخ | محدثِ عظیم ملا علی قاری علیہ الرحمۃ فرماتے ہیں کہ اللہ تعالیٰ اپنے بندوں کو دو جنت دیتا ہے جَنَّۃٌ فِی الدُّنْیَا بِالْحُضُوْرِ مَعَ الْمَوْلٰی دنیا میں ہر وقت ان کو جنت کا مزہ ہے کہ مولیٰ ان کے ساتھ ہے، خالقِ جنت ان کے ساتھ ہے اور جَنَّۃٌ فِی الْعُقْبٰی بِلِقَاءِ الْمَوْلٰی مرنے کے بعد تو جنت ہے ہی جہاں اللہ تعالیٰ کی ملاقات ہوگی اور اگر اللہ کو ناراض کیا تو سمجھ لو کہ اللہ تعالیٰ خالقِ جہنم بھی ہے۔ ہر وقت دوزخی کی طرح پریشان رہو گے۔ لاکھوں ڈالر"
+    },
+    {
+      "page": 20,
+      "image": "pages/page-0020.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 112054,
+      "text": "تعمیر وطن آخرت\n۱۷\n\nاور لاکھوں پاؤنڈ میں کوئی سکون نہیں ملے گا۔ وَمَنْ اَعْرَضَ عَنْ ذِکْرِیْ فَاِنَّ لَہٗ مَعِیْشَۃً ضَنْکًا۔ مجھ کو ناراض کرنے کے بعد نقد جہنم تم کو یہ ملے گا کہ تمہاری زندگی کو تلخ کر دوں گا اور ادھار دوزخ تو آخرت میں ہے ہی۔\n\nاس لیے اللہ کی محبت اللہ والوں سے سیکھو، اللہ کے عاشقوں سے سیکھو پھر تمہاری یہ تجارت بھی جنت ہو جائے گی۔ نعمت ملنے کا یہ مطلب نہیں ہے کہ نعمت دینے والے کو بھول جاؤ۔\n\nکیا دُنیا اور آخرت جمع ہو سکتی ہے؟ | دُنیا اور آخرت کیسے جمع ہو سکتی ہے؟ دُنیا کو چھوڑنے کا حکم نہیں ہے نہ لات مارنے کا حکم ہے کیونکہ اگر تین دن کھانے کو نہ ملے تو لات بھی نہ اُٹھے گی دُنیا کو مارنے کے لیے۔ مولانا رومی رحمۃ اللہ علیہ فرماتے ہیں دنیا میں اس طرح رہو کہ جیسے دریا میں کشتی چلتی ہے۔ پانی کشتی کو چاہیے یا نہیں؟ پانی ضروری ہے لیکن وہی پانی کشتی میں گھسنے لگے تو کشتی ڈوب جائے گی اسی طرح دُنیا بہت ضروری ہے لیکن اگر دل کے اندر گھس گئی تو پھر خیریت نہیں ہے۔ آخرت کی کشتی کو ڈبو کر رکھ دے گی۔ دُنیا ہاتھ میں ہو، جیب میں ہو، اور اردگرد ہو بس دل میں نہ ہو جس کی علامت یہ ہے کہ اللہ تعالیٰ کا فرمانبردار ہو، نافرمانی میں مبتلا نہ ہو تو سمجھ لو کہ دنیا آخرت جمع ہو گئی۔\n\nدُنیا بہترین پونجی کیسے بنتی ہے؟ | یہی دُنیا سببِ آخرت بن جائے تو یہ دُنیا بہترین پونجی ہے اس طرح کہ کرنسی ٹرانسفر کرتے رہو، روزہ، نماز کرتے رہو۔ بھئی نمازِ فجر کے"
+    },
+    {
+      "page": 21,
+      "image": "pages/page-0021.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 107180,
+      "text": "تعمیر وطن آخرت\n۱۸\n\nبعد سے ظہر تک فیکٹری چلاؤ کون منع کرتا ہے؟ کتنا فاصلہ رکھا ہے؟ ہر وقت تو نمازی نہیں بنایا۔ ظہر کے بعد سے عصر تک کتنا فاصلہ رکھا؟ پھر سال میں ایک مہینہ کا روزہ رکھ لو۔ اگر فرض ہو جائے تو زندگی بھر میں ایک مرتبہ حج کر لو۔ سال میں ایک لاکھ کا نفع ہوا تو ڈھائی ہزار زکوٰۃ نکال دو ایک کروڑ کا نفع ہوا تو ڈھائی لاکھ نکال دو۔ اب حال یہ ہے کہ ڈھائی ہزار اور ڈھائی لاکھ کو للچاتی نظروں سے دیکھ رہے ہیں اور ساڑھے ستانوے ہزار اور ساڑھے ستانوے لاکھ پر نظر نہیں جاتی۔ اس پر ایک شعر یاد آیا ڈاکٹر عبدالحی رحمۃ اللہ علیہ کا؎\nقدم سوئے مرقد نظر سوئے دُنیا\nکدھر جا رہا ہے کدھر دیکھتا ہے\nہر قدم قبر کی طرف بڑھ رہا ہے اور نظر دنیا کی طرف ہے۔ جانا کدھر ہے اور دیکھ رہا ہے دوسری طرف۔ ساڑھے ستانوے ہزار ملے اس کا شکریہ ادا نہیں کر رہا ہے اور ڈھائی ہزار پر نظر جا رہی ہے اسی طرح ساڑھے ستانوے لاکھ اللہ تعالیٰ نے نفع دیا اس پر نظر نہیں ہے۔ ڈھائی لاکھ نکالنے پر نظر جا رہی ہے اور پھر اللہ تعالیٰ براہِ راست خود نہیں لیتے بلکہ اپنے ہی بندوں پر اسے تقسیم کروا دیتے ہیں۔ اللہ تعالیٰ کو حاجت نہیں۔ دنیا میں اللہ کے بن کر رہو اور دنیا کو اللہ کی مرضی کے مطابق خرچ کرو تو یہ دنیا بہترین پونجی ہے اور محبت کا تقاضا بھی یہی ہے کہ محبوب کی مرضی پر چلے۔\n\nمیں کہتا ہوں کہ یہ دین تو محبت کی بنیاد پر ہے۔ وہ ظالم ہے جو دین کو ڈنڈا اور سزا سمجھتا ہے۔ میرے شیخ شاہ عبدالغنی رحمۃ اللہ علیہ نے ثابت کیا کہ دین سراسر"
+    },
+    {
+      "page": 22,
+      "image": "pages/page-0022.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 112306,
+      "text": "تعمیر وطن آخرت\n۱۹\n\nمحبت ہے۔ میرے شیخ رحمۃ اللہ علیہ عالم بھی تھے عاشق بھی تھے، جب اللہ کہتے تو آنسو نکل کر رخسار پر ٹھہر جاتا۔ آٹھ آٹھ گھنٹے عبادت اور تلاوت کرتے تھے اور جنگل میں گھر بنایا تھا قصبہ سے باہر اور اختر نے ان کے ساتھ پندرہ برس گزارے ہیں۔ ایک مرتبہ جنگل کے سناٹے میں تلاوت کرتے کرتے یہ مصرع پڑھا اور اللہ سے عرض کیا؎\nآجا مری آنکھوں میں سما جا مرے دل میں\n\nتجلی سے شکستگی کوہِ طور کی مثنوی میں عاشقانہ توجیہ | کوہِ طور پر جو تجلی وارد ہوئی تھی تو تمام مفسرین نے تو یہ کہا کہ طور اللہ تعالیٰ کی تجلی کو برداشت نہیں کر سکا اس لیے ٹکڑے ٹکڑے ہو گیا لیکن مولانا رومی رحمۃ اللہ علیہ فرماتے ہیں کہ ایک راز میرے دل میں اللہ تعالیٰ نے ڈالا کہ کوہِ طور اس لیے ٹکڑے ٹکڑے ہوا کہ اگر وہ سالم رہتا تو اللہ تعالیٰ کی تجلی اوپر ہی اوپر رہتی اس لیے ٹکڑے ٹکڑے ہو گیا تاکہ اللہ تعالیٰ کی تجلی اندر بھی داخل ہو جائے، نور اندر پہنچ جائے، یہ تھا اس کے پارہ پارہ ہونے کا راز۔ وہ پہاڑ بھی عاشق مزاج تھا۔\n\nدلِ شکستہ کی قیمت | اسی سے دل کے ٹوٹنے کا راز بھی سمجھ میں آجانا چاہیے۔ کبھی کبھی اللہ تعالیٰ ناموافق حالات پیدا کر دیتے ہیں صدمہ و غم دیتے ہیں اور یہی کیا کم مجاہدہ ہے کہ نظر بچانے میں دل ٹوٹتا ہے اور اللہ تعالیٰ دل کیوں توڑتے ہیں؟ اس لیے کہ اللہ تعالیٰ کو ٹوٹا ہوا دل پسند ہے۔ حدیثِ قدسی میں ہے اَنَا عِنْدَ الْمُنْکَسِرَۃِ قُلُوْبُھُمْ (التشرف بمعرفۃ احادیث التصوف صفحہ ۱۶۴، مطبوعہ کتب خانہ مظہری کراچی) میں ٹوٹے ہوئے"
+    },
+    {
+      "page": 23,
+      "image": "pages/page-0023.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 108462,
+      "text": "تعمیر وطن آخرت\n۲۰\n\nدلوں میں اپنا گھر بناتا ہوں۔ ٹوٹا ہوا دل اللہ کے قابل ہوتا ہے۔ ڈاکٹر عبدالحی صاحب رحمۃ اللہ علیہ فرماتے تھے کہ؎\nآرزوئیں خون ہوں یا حسرتیں پامال ہوں\nاب تو اس دل کو ترے قابل بنانا ہے مجھے\n\nدین سراسر محبت ہے | تو ہمارے شیخ نے فرمایا کہ اسلام پُورا کا پُورا محبت ہے۔ وہ کس طرح؟ میں آپ سے سوال کرتا ہوں (جیسا کہ مجھ سے میرے شیخ نے سوال کیا تھا) کہ یہ بتاؤ کہ جس سے محبت ہوتی ہے اس سے بات کرنے میں مزہ آتا ہے یا نہیں؟ تو اللہ جو ہمارے رب ہیں پیدا کرنے والے اور پالنے والے ہیں ان سے بات کرنے میں کیوں لطف نہیں آئے گا؟\n\nنماز محبوبِ حقیقی سے گفتگو ہے | اللہ تعالیٰ نے فرمایا کہ اے میرے عاشقو! میں تم پر نماز فرض کرتا ہوں تاکہ تم وضو کر کے میرے پاس آجایا کرو اور مجھ سے بات کر لیا کرو اور نماز میں اللہ تعالیٰ سے بات ہوتی ہے یا نہیں؟ اِنَّ اَحَدَکُمْ اِذَا قَامَ یُصَلِّیْ اِنَّمَا یُنَاجِیْ رَبَّہٗ فَلْیَنْظُرْ کَیْفَ یُنَاجِیْہِ (جامع صغیر جلد ۱ صفحہ ۸۶) نمازی اپنے رب سے سرگوشی کرتا ہے۔ ذرا سورۂ فاتحہ کا ترجمہ دیکھ لو اِیَّاکَ نَعْبُدُ میں کیا ہے؟ اے اللہ ہم تیری ہی بندگی کرتے ہیں۔ وَاِیَّاکَ نَسْتَعِیْنُ اور ہم تو آپ ہی سے مدد چاہتے ہیں۔ آگے بندہ کہتا ہے اِھْدِنَا الصِّرَاطَ الْمُسْتَقِیْمَ ہمیں سیدھا راستہ دکھائیے، نیک بندوں کا راستہ دکھائیے۔ یہ کیا ہے؟ بندہ کی گفتگو ہے"
+    },
+    {
+      "page": 24,
+      "image": "pages/page-0024.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 111314,
+      "text": "تعمیر وطن آخرت\n۲۱\n\nرب العالمین سے۔ اس لیے حَیَّ عَلَی الصَّلٰوۃِ کے بھی دو ترجمے ہیں۔ ایک لغت کا ترجمہ ہے کہ آؤ نماز پر اور ایک ترجمہ عاشقانہ اور محبت کا ہے وہ یہ کہ مؤذن اللہ تعالیٰ کی طرف سے یہ کہہ رہا ہے کہ اے میرے غلامو! جلدی جلدی وضو کر کے تیاری کر لو مولائے کریم اپنے غلاموں کو یاد فرما رہے ہیں۔ آہ یہ ترجمہ عشق ہے۔\n\nمولانا رومی رحمۃ اللہ علیہ نے فرمایا کہ لاکھ عقل ہو اور وہ معرفت کی کتنی ہی شرح کرے مگر اللہ تعالیٰ کی محبت اور عشق کی بات ہی اور ہوتی ہے۔ تو ثابت ہو گیا کہ نماز عشق و محبت کی چیز ہے آخر ایک دن تو اپنے اللہ کے پاس جانا ہے تو اللہ میاں سے بات کرنے میں بندہ کو مزہ آنا چاہیے یا نہیں اور پھر نماز کے بعد دُعا میں جو مزہ آتا ہے۔ سلام پھیرنے کے بعد اپنے رب سے اپنی سب بگڑی کہہ دی اور مطمئن ہو گیا اور جو ظالم نماز نہیں پڑھتا وہ اپنے رب سے کیا کہے گا اس کو دعا میں بھی مزہ نہیں آئے گا جیسے یتیم بچہ ہے نمازی یتیم کی طرح ہے وہ کس سے کہے گا اور جس کا باپ ہو اس کو اگر محلہ میں کسی نے ستایا فوراً آ کر اپنے ابا سے کہہ دے گا کہ آج محلہ میں فلاں نے مجھے ستایا ہے مارا ہے۔ ابا کہے گا اچھا بیٹا گھبراؤ مت میں انتقام لوں گا۔ ایسے ہی نمازی نماز کے بعد اپنے رب سے سب کچھ کہہ دیتا ہے۔ اس پر مجھے اپنا ایک شعر یاد آیا؎\nکیا ہے رابطہ آہ و فغاں سے\nزمیں کو کام ہے کچھ آسماں سے\n\nتو نماز میں اللہ سے ملاقات ہوتی ہے اور نماز کے بعد لذتِ مناجات ہوتی ہے۔ جس کو اللہ تعالیٰ نے لذتِ مناجات عطا فرمائی اس کے ہاتھ جب اٹھ جاتے ہیں تو پھر اُٹھے ہی رہتے ہیں۔ وہ اللہ تعالیٰ سے باتیں ہی کرتا رہتا ہے۔ اسی لیے"
+    },
+    {
+      "page": 25,
+      "image": "pages/page-0025.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 107746,
+      "text": "تعمیر وطن آخرت\n۲۲\n\nآپ نے دیکھا کہ کسی ولی اللہ نے آج تک خودکشی نہیں کی لیکن کافروں نے خودکشی کی ہے۔ اللہ تعالیٰ فرماتے ہیں: ذٰلِکَ بِاَنَّ اللّٰہَ مَوْلَی الَّذِیْنَ اٰمَنُوْا وَاَنَّ الْکٰفِرِیْنَ لَا مَوْلٰی لَھُمْ o (پ ۲۶، سورۂ محمد آیت ۱۱) یعنی مسلمانوں کا مولیٰ اللہ ہے اور یہ کافر تو بے مولیٰ لوگ ہیں۔ ان کا کوئی سہارا نہیں ہے۔\n\nروزہ بندگی کی ادائے عاشقانہ ہے | اب آپ کہیں گے کہ خیر نماز میں تو مولیٰ سے ملاقات ہے مگر روزہ میں اللہ تعالیٰ کیوں صبح سے شام تک بھوکا رکھتے ہیں؟ تو میں عرض کرتا ہوں کہ آپ نے بھی کبھی اپنے دوست سے کہا ہو گا کہ یار آج تم سے مل کر اتنا مزہ آیا کہ میں کھانا پینا ہی بھول گیا، میری تو بھوک ہی ختم ہو گئی۔ ایسے واقعات بھی پیش آتے ہیں؎\nمحبت میں کبھی ایسا زمانہ بھی گزرتا ہے\nکہ آنسو خشک ہو جاتے ہیں طغیانی نہیں جاتی\n\nتو اللہ تعالیٰ نے سال بھر میں ایک مہینہ ایسا مقرر کر دیا ہے کہ تم اپنے عشق و محبت کی یہ ادائیں بھی پیش کر دو۔ صبح سحری خوب کھاؤ اور پھر افطاری بھی سیر ہو کر کھاؤ۔ دہی بڑا کھاؤ لیکن جب تک اللہ بڑا ہے کی آواز نہ آجائے یعنی جب تک اللہ اکبر کی آواز مؤذن سے نہ سن لینا دہی بڑا کھانا جائز نہیں۔ اگرچہ وہ دہی بڑا ہے مگر اللہ اکبر۔ اللہ دہی بڑا سے بڑے ہیں۔ مؤذن کا انتظار کرو جب اذان ہو پھر کھاؤ۔\n\nزکوٰۃ حقِ محبت ہے | تیسرا حکم ہے زکوٰۃ کا۔ یہ بھی محبت کی چیز ہے۔ اللہ تعالیٰ سے محبت کا دعویٰ ہے تو اس کے"
+    },
+    {
+      "page": 26,
+      "image": "pages/page-0026.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 107972,
+      "text": "تعمیر وطن آخرت\n۲۳\n\nغریب بندوں کو ڈھائی فیصد دے دو۔ مجنوں لیلیٰ کی گلی کے فقیروں کو روٹی دیا کرتا تھا۔ جس سے محبت ہوتی ہے اس سے ادنیٰ نسبت رکھنے والوں پر بھی عاشق خرچ کرتا ہے۔ محبوبِ حقیقی تو اللہ تعالیٰ ہیں لہٰذا ان سے نسبت رکھنے والے غریب مسلمانوں پر خرچ کرنا اللہ تعالیٰ کی محبت کا حق ہے۔ اللہ کا شکر ہے کہ جن لوگوں کو بزرگوں کی صحبت اور تعلق نصیب ہے وہ پابندی سے زکوٰۃ ادا کرتے ہیں اور ان کی تجارت میں اللہ اتنی برکت ڈالتا ہے کہ جس کی حد نہیں۔ پھر ہم جو دیتے ہیں وہ ہم سے جاتا نہیں بلکہ یہ کرنسی اللہ کے یہاں جمع ہو جاتی ہے جہاں انسان کو ہمیشہ رہنا ہے۔ مثلاً اگر ابھی امریکی صدارت سے اعلان ہو کہ جو غیر ملکی ہیں ان کو ہم یہاں نہیں رہنے دیں گے اور ادھر سعودی حکومت سے اعلان ہو کہ جو یہاں آنا چاہے اسے ہم مکہ اور مدینہ کے درمیان کی زمین میں سے کہیں دے دیں گے تو لوگ جلدی جلدی اپنے ڈالروں کو ریالوں سے تبدیل کر دیں گے۔ اس پر مجھے حضرت مولانا شاہ محمد احمد صاحب رحمۃ اللہ علیہ کا ایک شعر یاد آیا جس کو ذرا سی ترمیم کے ساتھ پڑھتا ہوں؎\nکسی کو آہ فریبِ کمال نے مارا\nمیں کیا کہوں مجھے فکرِ ریال نے مارا\n\nتو خلاصہ یہ کہ زکوٰۃ بھی کرنسی کو ٹرانسفر کرنا ہے۔ عقل کا تقاضا بھی یہی ہے کہ جہاں ہمیشہ رہنا ہے وہاں اپنی کرنسی ٹرانسفر کرے اور اس حکم کی بنیاد میں بھی محبت کار فرما ہے۔\n\nحج بندگی کی عاشقانہ شان | آگے حج کا حکم ہے یہ بھی محبت کی بنیاد پر ہے۔ جس سے محبت ہوتی ہے"
+    },
+    {
+      "page": 27,
+      "image": "pages/page-0027.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 107832,
+      "text": "تعمیر وطن آخرت\n۲۴\n\nاس کے گھر کا چکر لگانے کو دل چاہتا ہے یا نہیں؟ مجنوں کہتا ہے؎\nاَمُرُّ عَلَی الدِّیَارِ دِیَارِ لَیْلٰی\nاُقَبِّلُ ذَا الْجِدَارَ وَذَا الْجِدَارَا\nمیں لیلیٰ کے گھر کا چکر لگاتا ہوں اور لیلیٰ کے گھر کا بوسہ بھی لیتا ہوں۔ کیوں؟\nوَمَا حُبُّ الدِّیَارِ شَغَفْنَ قَلْبِیْ\nوَلٰکِنْ حُبُّ مَنْ سَکَنَ الدِّیَارَا\nگھر کی محبت نے مجھے پاگل نہیں کیا لیکن گھر میں رہنے والے کی محبت نے مجھے پاگل کیا ہے۔ تو بیت اللہ یعنی اللہ کے گھر کی محبت اللہ کے لیے ہے۔ اللہ ہی کی محبت کے لیے ہے ان کے گھر کے سات چکر لگانا۔ ملتزم سے چمٹنا، لپٹ کر دُعا مانگنا جس میں سارے نبیوں کے سینے لگے ہوئے ہیں اگر ہمارا سینہ بھی وہاں لگ جائے تو کیا یہ نعمت نہیں ہے؟ جس مطاف میں تمام نبیوں کے اور سید الانبیاء صلی اللہ علیہ وسلم کے قدم چلے ہیں اسی مطاف میں ہم جیسے گنہگاروں کے قدم ہوں یہ کتنی بڑی خوش قسمتی ہے۔ حجرِ اسود کو یمین اللہ فرمایا گیا جس پر تمام انبیاء اور ہمارے حضور صلی اللہ علیہ وسلم کے لبِ مبارک لگے اس حجرِ اسود کو ہم جیسے ناپاکوں کا بوسہ دینا کیا یہ اللہ تعالیٰ کا کرم نہیں ہے۔ صفا مروہ کی جن پہاڑیوں کے درمیان حضرت ہاجرہ علیہا السلام کے مبارک قدم دوڑے اور سرورِ عالم صلی اللہ علیہ وسلم کے مبارک قدم وہاں دوڑے ہیں اور تمام صحابہ کرام اور اولیاء امت ان مقاماتِ مقدسہ پر حاضر ہوتے ہیں آج ہم جیسے نالائقوں کے قدم بھی وہاں پہنچ جائیں کیا یہ اس کریم مالک کا احسان نہیں ہے؟ بلکہ میں تو ایک مراقبہ اور کرتا ہوں کہ"
+    },
+    {
+      "page": 28,
+      "image": "pages/page-0028.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 94584,
+      "text": "تعمیر وطن آخرت\n۲۵\n\nصحنِ حرم سے آسمان کے چاند کے جس حصہ پر حضور صلی اللہ علیہ وسلم کی نگاہِ مبارک کی شعاعیں پڑی تھیں ہم اپنی قسمت پر کتنا شکر کریں کہ آج ہماری نگاہیں بھی چاند کے اُس حصہ پر پڑ رہی ہیں۔\n\nجب پہلا حج مجھے نصیب ہوا تو طواف کرتے ہوئے میں نے ایک شعر پیش کیا جس میں اللہ تعالیٰ سے خطاب کیا ہے؎\nکہاں یہ میری قسمت یہ طواف تیرے گھر کا\nمیں جاگتا ہوں یا رب یا خواب دیکھتا ہوں\n\nجب انسان کوئی بڑی نعمت پا جاتا ہے جس کا وہ اپنے کو اہل نہیں سمجھتا تو وہ سوچتا ہے کہ کہیں خواب تو نہیں دیکھ رہا ہوں۔ جس جگہ سارے نبی، سارے صحابہ، سارے اولیاء کے قدم پڑے ہیں وہاں ہمارا قدم بھی پڑ جائے یہ کتنی بڑی خوش قسمتی ہے معلوم ہوا کہ حج بھی اللہ کی محبت و عشق کا ظہور ہے جس میں مسلمان کی وضع قطع، لباس و جملہ احکام تمام تر عاشقانہ ہیں۔\n\nجہاد - محبت کی انتہا | اب آخری بات اور رہ گئی کہ بعض وقت محبت اتنی تیز ہو جاتی ہے کہ آدمی کہتا ہے؎\nنکل جائے دم تیرے قدموں کے نیچے\nیہی دل کی حسرت یہی آرزو ہے\n\nاللہ تعالیٰ نے جہاد فرض کر دیا کہ جب تمہارا عشق اتنا تیز ہے تو جب فتویٰ جہاد کا آجائے تب جہاد کر لو اور مجھ پر جان کی بازی لگا دو۔"
+    },
+    {
+      "page": 29,
+      "image": "pages/page-0029.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 101326,
+      "text": "تعمیر وطن آخرت\n۲۶\n\nمیدانِ جہاد میں سید احمد شہید رحمۃ اللہ علیہ کی عاشقانہ شان | سید احمد شہید رحمۃ اللہ علیہ جب جہادِ بالاکوٹ میں مصروف تھے تو ایک مسلمان فوجی نے لاہور سے خط بھیجا کہ سکھوں کی بہت بڑی فوج آ رہی ہے میری درخواست ہے کہ آپ روپوش ہو جائیں۔ آپ ولی اللہ ہیں آپ کی زندگی مجھے پیاری ہے۔ جب یہ خط پہنچا اس وقت سید احمد شہید جہاد کا لباس پہن چکے تھے تلوار لٹکا چکے تھے اور دو رکعت اشراق کی پڑھ چکے تھے۔ اس خط کا جواب لکھا کہ مومن کی شان یہ ہے کہ میدان میں اترنے کے بعد وہ پھر نہ بھاگے۔ آج یا تو لاہور فتح ہوگا یا میں اپنے اللہ سے ملوں گا اور مولانا علی میاں صاحب نے ان کی شہادت کے حال پر یہ شعر لکھا ہے۔\nجو تجھ بن نہ جینے کو کہتے تھے ہم\nسو اس عہد کو ہم وفا کر چلے\n\nجنگِ اُحد میں صحابہ کی شہادت کا راز | جنگِ اُحد میں ستر صحابہ شہید ہوئے اور اللہ تعالیٰ فرماتے ہیں کہ یہ شکست نہیں بلکہ ہم نے قصداً شہادت کا درجہ ان کو دیا۔ وَیَتَّخِذَ مِنْکُمْ شُھَدَاءَ o (پ ۴، سورۃ آلِ عمران) ہم نے تمہیں شہید بنانے کا انتظام کیا ہے۔\nحُسن کا انتظام ہوتا ہے\nعشق کا یوں ہی نام ہوتا ہے\nورنہ اللہ تعالیٰ چاہتا تو ایک فرشتہ بھیج دیتا وہ ایک چیخ مارتا اور سارے"
+    },
+    {
+      "page": 30,
+      "image": "pages/page-0030.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 111794,
+      "text": "تعمیر وطن آخرت\n۲۷\n\nکافر مر جاتے۔ مگر اللہ نے چاہا کہ جہاں نبیین، صدیقین و صالحین ہیں وہاں شہداء بھی ہونے ورنہ کفار قرآن پر اعتراض کرتے کہ منعم علیہم نبیین، صدیقین، شہداء و صالحین کو بتایا گیا ہے لیکن شہداء کے طبقہ کا وجود نہیں۔ پس اللہ تعالیٰ کی محبت و عظمت کی گواہی شہداء کے خون دیتے ہیں۔ اللہ تعالیٰ کی عظمت کا کون احاطہ کر سکتا ہے۔ ارشاد فرماتے ہیں وَلَوْ اَنَّ مَا فِی الْاَرْضِ مِنْ شَجَرَۃٍ اَقْلَامٌ وَالْبَحْرُ یَمُدُّہٗ مِنْ بَعْدِہٖ سَبْعَۃُ اَبْحُرٍ مَّا نَفِدَتْ کَلِمٰتُ اللّٰہِ o (پ ۲۱، سورۂ لقمان) اگر دنیا بھر کے درخت قلم بن جائیں اور یہ جو سمندر ہے اس کے علاوہ سات سمندر اس میں اور شامل ہو جائیں تو اللہ تعالیٰ کے کمالات کی حکایت ختم نہیں ہو سکتی۔ پس جب سارے کائنات کے درختوں کے قلم اور سات سمندروں کی روشنائی اللہ تعالیٰ کی تاریخِ عظمت لکھنے کے لیے ناکافی ہو گئی تو اللہ تعالیٰ نے انبیاء علیہم السلام کے خونِ مبارک سے اپنی عظمت کی تاریخ لکھوا دی۔ اللہ تعالیٰ بہت بڑے ہیں۔ ان کی تاریخِ محبت انبیاء و صحابہ کے خونِ مبارک سے لکھی جاتی ہے جب ستر شہداء کے جنازے رکھے گئے تو ہر شہید کی زبانِ حال سے یہ شعر نشر ہوا؎\nان کے کوچہ سے لے چل جنازہ مرا\nجان دی میں نے جن کی خوشی کے لیے\nبے خودی چاہیے بندگی کے لیے\n\nآج ہم سے نماز نہیں پڑھی جاتی اللہ والوں نے جامِ شہادت نوش کر کے جانیں دے دیں۔ سرورِ عالم صلی اللہ علیہ وسلم کے دندانِ مبارک شہید ہوئے، سرِ مبارک سے خون بہہ کر نعلین مبارک تر ہو گئے۔ جس اللہ کی محبت پر نبیوں کا یہ"
+    },
+    {
+      "page": 31,
+      "image": "pages/page-0031.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 104816,
+      "text": "تعمیر وطن آخرت\n۲۸\n\nحال ہوا آج وہی اسلام چونکہ آسانی سے ہمیں مل گیا، باپ دادا سے مل گیا اس لیے ہمیں اس کی کوئی قدر نہیں۔ جیسے تاجروں کے لڑکے جو مفت میں مال پا جاتے ہیں وراثت میں پھر اس کو صحیح طریقہ سے خرچ کرنے والے کم ہوتے ہیں لیکن اپنی کمائی اور پسینہ سے جو چیز ملتی ہے قدر اسی کی ہوتی ہے۔ آج بھی جن کو اسلام خون پسینہ سے ملا جیسے بعض نو مسلم ہوتے ہیں وہ عجیب و غریب اپنی داستانیں سناتے ہیں انہیں اسلام کی قدر ہوتی ہے۔\n\nاللہ کی محبت کیسے پیدا ہو؟ | تو دوستو! یہ پانچوں حکم محبت ہی محبت ہے۔ سب کی بنیاد محبت ہے۔ مگر یہ محبت آئے کیسے؟ دین کتابوں سے لٹریچروں سے نہیں آتا۔ اکبر الٰہ آبادی حج ہو کر کیا شعر کہتا ہے؎\nنہ کتابوں سے نہ وعظوں سے نہ زر سے پیدا\nدین ہوتا ہے بزرگوں کی نظر سے پیدا\n\nجن رئیسوں اور مالداروں نے بھی اللہ والوں کی صحبت اٹھائی ان کا دین دیکھ لو۔ مال و دولت بے شمار ہے لیکن اللہ کی محبت غالب ہے۔ اسی کو جگر شعر میں کہتا ہے؎\nمیرا کمالِ عشق بس اتنا ہے اے جگر\nوہ مجھ پہ چھا گئے میں زمانہ پہ چھا گیا\n\nاللہ کی محبت سیکھو پھر دیکھو کیا ہوتا ہے۔ یہ اللہ والے آپ کی دُنیا نہیں چھینیں گے بلکہ اور زیادہ پُرسکون رہو گے۔ اچانک اپنا ایک شعر یاد آگیا۔ آہ! عجیب درد بھرا شعر ہے؎"
+    },
+    {
+      "page": 32,
+      "image": "pages/page-0032.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 106884,
+      "text": "تعمیر وطن آخرت\n۲۹\n\nجان دے دی میں نے ان کے نام پر\nعشق نے سوچا نہ کچھ انجام پر\nاللہ تعالیٰ جان مانگیں تو جان فدا کر دو نماز کیا چیز ہے۔\n\nاللہ سے ہماری غفلت کا اصل سبب | لیکن چونکہ ہمیں اللہ والوں کی صحبت نہیں ملی۔ ہم کرگسوں میں رہے اور کرگس (گدھ) کیا کام کرتا ہے؟ مری ہوئی بھینس تلاش کرتا ہے کوئی مُردہ ہو اس کو کھاتا ہے۔ ہم چونکہ دُنیائے مُردار میں پھنسے ہوئے ہیں۔ ہم کو نفس کی فطرت نے یہی گندگی دکھائی اس لیے اس سے چمٹے رہے۔ ذرا شاہی بازوں کے ساتھ رہو اللہ والوں کے ساتھ رہو تو آپ کی دُنیا بھی برکت والی ہوگی اور سکون بھی ملے گا۔ اللہ تعالیٰ کا وعدہ ہے نماز پڑھو، روزہ رکھو، بیوی کے حقوق ادا کرو۔\n\nبیویوں کے لیے اللہ تعالیٰ کی سفارش | بیویوں کے حقوق حسنِ سلوک سے ادا کرنے کے لیے اللہ تعالیٰ کی سفارش ہے وَعَاشِرُوْھُنَّ بِالْمَعْرُوْفِ اپنی بیویوں کو محبت سے رکھو۔ بھلائی سے رکھو، ذرا ذرا سی بات میں ان پر سختی نہ کرو۔ مٹھائی کھلاؤ، کھٹائی مت کھلاؤ۔ مرنڈا پلاؤ، انڈا کھلاؤ، ڈنڈا مت کھلاؤ اسے معاف کر دو۔ ایک آدمی نے اپنی بیوی کے سالن میں نمک تیز کرنے پر اسے معاف کر دیا اللہ تعالیٰ نے اس عمل پر اس کے سارے گناہ معاف کر دیے۔ گھر میں آؤ تو غصہ کی شکل مت بناؤ۔ لوگ گھر میں داخل ہوتے ہیں دو شکلوں سے بہت دیندار ہیں تو آنکھ بند کر کے مراقبہ کر کے آئیں گے گویا عرشِ اعظم سے اُتر"
+    },
+    {
+      "page": 33,
+      "image": "pages/page-0033.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 106578,
+      "text": "تعمیر وطن آخرت\n۳۰\n\nرہے ہیں اور اگر دُنیادار ہے اور دفتر میں یا یونین سے لڑ کر آرہا ہے تو آنکھوں میں خون برس رہا ہے اور بیوی سے خفا ہو رہا ہے کہ دیکھ مجھ سے بات مت کرنا آج موڈ خراب ہے۔\n\nایک بھولی ہوئی سُنت کو ادا کیجئے | حضرت عائشہ صدیقہ رضی اللہ عنہا فرماتی ہیں کہ جب بھی رسول اللہ صلی اللہ علیہ وسلم گھر میں عشاء کے بعد تشریف لاتے تو مسکراتے ہوئے تشریف لاتے۔ یہ سنت ہے اس وقت مسکرانے ہی سے اللہ خوش ہونگے اللہ کا بھی حق ادا کرو اور بندوں کا بھی حق ادا کرو۔ اسلام ایسا مذہب نہیں کہ بس عرش پر بٹھائے رکھے اور مخلوق کے حقوق سے بے پروا کر دے۔\n\nماں باپ کا ادب اور اُن کے حقوق | اسی طرح ماں باپ کا ادب ہے۔ حدیث میں ہے جس نے ماں باپ کو خوش کر دیا اس نے اپنے رب کو خوش کر دیا اور جس نے ماں باپ کو ناراض کیا اس نے اپنے رب کو ناراض کر دیا۔ رِضَی الرَّبِّ فِیْ رِضَی الْوَالِدِ وَسَخَطُ الرَّبِّ فِیْ سَخَطِ الْوَالِدِ (ترمذی جلد ۲ ابواب البر والصلۃ صفحہ ۱۲) اور حضور صلی اللہ علیہ وسلم فرماتے ہیں جس نے ماں باپ کو ناراض کیا تو اور گناہوں کی سزا تو آخرت میں ملے گی مگر ماں باپ کو ستانے کی سزا دُنیا میں بھی ملے گی اور جب تک وہ سزا نہیں پا جائے گا موت نہیں آئے گی۔ مشکوٰۃ شریف میں یہ روایت موجود ہے۔\n(مشکوٰۃ باب البر والصلۃ صفحہ ۴۲۱)"
+    },
+    {
+      "page": 34,
+      "image": "pages/page-0034.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 115146,
+      "text": "تعمیر وطن آخرت\n۳۱\n\nباپ کو ستانے کا ایک عبرتناک واقعہ | اور میرے شیخ فرماتے تھے کہ جس نے ماں باپ کو ستایا اس کی اولاد بھی اس کو ستائے گی اور اس پر ایک قصہ سنایا کہ ایک شخص نے اپنے باپ کی گردن میں رسی باندھ کر اسے بسواڑہ تک کھینچا۔ (بسواڑہ: گھر کے باہر کا صحن جہاں بانس کے درخت ہوتے ہیں) تو باپ نے کہا کہ دیکھو بس اس درخت تک کھینچنا اس سے آگے نہ کھینچنا ورنہ ظالم ہو جاؤ گے تو لڑکے نے کہا ابا یہاں تک جو کھینچا تو ظالم نہیں ہوا؟ باپ نے کہا یہاں تک تم ظالم نہیں ہو اس لیے کہ میں نے بھی اپنے باپ کو یہاں تک کھینچا تھا۔ اس لیے اللہ تعالیٰ کی نافرمانی سے بہت زیادہ ڈرو، مالک کو ناراض مت کرو۔ اکثریت اور میجورٹی مت دیکھو کہ دنیا میں لوگ اس طرح رہتے ہیں اس لیے ہم بھی اس طرح رہیں۔\n\nمعاشرہ کی اکثریت سے نہیں اللہ سے ڈریں | ساؤتھ افریقہ کے جنگل میں مجھے افریقی دوست و احباب لے گئے۔ تین سو کلومیٹر کا لمبا جنگل۔ شیروں کو کھلے دیکھا ہاتھی ایک دو نہیں پچاس پچاس ہاتھی دوڑے چلے جا رہے ہیں۔ ہزاروں کی تعداد میں بندر دیکھے معلوم ہوتا ہے کراچی کا بندر روڈ یہیں آگیا ہے۔ لومڑیاں، بے شمار ہرن۔ میں نے کہا کہ اگر یہاں شیر سیاح سے کہہ دے کہ تمہیں یہ کرنا ہے میرے مشورہ پر چلنا اس جنگل میں۔ میں جنگل کا بادشاہ ہوں مگر بندروں اور لومڑیوں نے مخالفت کی کہ شیر کی بات مت ماننا۔ شیر اقلیت میں ہے۔ اکثریت ہمارے ساتھ ہے۔ الیکشن کرا لو۔ ہمارے ووٹ زیادہ ہیں تو سیاح کیا"
+    },
+    {
+      "page": 35,
+      "image": "pages/page-0035.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 108040,
+      "text": "تعمیر وطن آخرت\n۳۲\n\nکہے گا، اے بندرو اور اے لومڑیو میں تمہاری اکثریت اور جمہوریت کو تسلیم کرتا ہوں لیکن شیر کا ایک ہی ووٹ کافی ہے۔ اگر شیر ایک چیخ مارے تو تم سب کی ہوا کھل جائے بلکہ تم میں سے بعض کے ابھی جنازے نکل جائیں گے۔\n\nتو سوچو زندگی اور موت کس کے قبضہ میں ہے؟ اللہ کے اور میدانِ قیامت کا فیصلہ کس کے قبضہ میں ہے؟ اللہ کے۔ اتنی بڑی طاقت والے کو ہم ناراض کیے ہوئے ہیں۔ روزہ نماز سب غائب اور ہائے دنیا ہائے دنیا، بتاؤ یہ عقل مندی ہے یا بے عقلی؟ اس لیے اکثریت کو مت دیکھو؎\nسارا جہاں خلاف ہو پرواہ نہ چاہتے\nپیشِ نظر تو مرضیِ جانانہ چاہتے\nپھر اس نظر سے جانچ کے تو کر یہ فیصلہ\nکیا کیا تو کرنا چاہتے کیا کیا نہ چاہتے\n\nاگر ابوبکر صدیق رضی اللہ عنہ یہ فرماتے کہ یا رسول اللہ میں آپ کی نبوت تو تسلیم کرتا ہوں مگر سارا مکہ تو کافر ہے اتنی بڑی اکثریت کے سامنے میں کیسے اسلام لاؤں تو آج ہم لوگ رام پرشاد اور رام نرائن ہوتے، اسلام ہم تک نہ پہنچتا۔ ایک صحابی سارے عالم کو چیلنج کرتا تھا۔ ایمان کا تقاضا ہی یہ ہے کہ سارے عالم کو چیلنج کرو۔ ساری دنیا میں کوئی مومن نہ ہو تو آپ تنہا اللہ پر جان دے دیں۔ ایک صاحب نے داڑھی رکھی تو بہت سے لوگوں نے مذاق اڑایا۔ انھوں نے حکیم الامت حضرت تھانوی رحمۃ اللہ علیہ کو لکھا کہ میری داڑھی رکھنے پر بہت لوگ ہنس رہے ہیں۔ حضرت نے لکھا لوگوں کو ہنسنے دو تم کو قیامت کے دن رونا نہیں پڑے گا۔ آہ کیا جملہ فرمایا ہے؎"
+    },
+    {
+      "page": 36,
+      "image": "pages/page-0036.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 104588,
+      "text": "تعمیر وطن آخرت\n۳۳\n\nجی اُٹھے مُردے تری آواز سے\nاللہ والوں کی گفتگو میں اللہ نور دیتا ہے اور پھر ایک جملہ اور لکھا کہ آپ لوگوں سے کیوں ڈرتے ہیں آپ بھی تو لوگ ہیں، لگائی (عورت) تو نہیں۔\n\nکراچی میں ایک نوجوان نے داڑھی رکھ کر مجھ سے کہا سب ہنس رہے ہیں میں نے کہا جو ہنسے اسے یہ شعر سنا دو؎\nاے دیکھنے والو مجھے ہنس ہنس کے نہ دیکھو\nتم کو بھی محبت کہیں مجھ سا نہ بنا دے\n\nخواجہ صاحب کے حالاتِ رفیعہ | خواجہ عزیز الحسن مجذوب رحمۃ اللہ علیہ ڈپٹی کلکٹر تھے لوگ ان کی داڑھی اور کرتا پائجامہ دیکھ کر ہنستے تھے کہ یہ ڈپٹی کلکٹر ہیں یا کسی مسجد کے مؤذن ہیں۔ نعوذ باللہ گویا مؤذنی کوئی خراب کام ہے۔ حالانکہ حضرت عمر رضی اللہ عنہ فرماتے ہیں کہ اگر مجھے سلطنت کا کام نہ ہوتا تو میں کسی مسجد میں مؤذنی کرتا۔ اللہ کا نام بلند کرنا یہ تو عزت کی بات ہے نعوذ باللہ یہ کوئی توہین کی بات ہے! بہرحال خواجہ صاحب کو جب ستایا تو انہوں نے آسمان کی طرف دیکھا اور یہ شعر اللہ سے عرض کیا؎\nساری دُنیا کی نگاہوں سے گرا ہے مجذوب\nتب کہیں جا کے ترے دِل میں جگہ پائی ہے\n\nتھے ڈپٹی کلکٹر مگر اتنے بڑے شیخ ہوئے کہ علماء ان سے بیعت ہوئے۔\n\nصحبتِ اہلِ اللہ کا کرشمہ | اللہ والوں کی صحبت سے بغیر عمل کی توفیق اور ہمت نہیں ہوتی۔ آدمی کمزور اور بزدل"
+    },
+    {
+      "page": 37,
+      "image": "pages/page-0037.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 103484,
+      "text": "تعمیر وطن آخرت\n۳۴\n\nرہتا ہے۔ خواجہ صاحب کے یہاں ایک مُرغا تھا جو آدمیوں کو کاٹ لیتا تھا۔ خود ڈپٹی کلکٹر تھے چپراسی کو بھیجا کہ مُرغا بیچ آؤ اور اس سے کہا اس میں عیب ہے وہ خریدار کو بتا دینا پھر یہ سوچا کہ پتہ نہیں چپراسی عیب بتائے یا نہیں، قیامت کے دن اللہ مجھ سے پوچھے گا کہ تم نے عیب بتایا تھا کہ نہیں؟ چپراسی سے نہیں پوچھے گا۔ اس لیے ہاتھ میں خود مرغا دبایا اور لکھنؤ کے نخاس بازار میں جہاں کبوتر چڑیاں اور پرندے فروخت ہوتے ہیں، پہنچ گئے؎\nنہ لو نام اُلفت کا جو خود داریاں ہیں،\nبڑی ذلتیں ہیں بڑی خواریاں ہیں\nمگر\nعشق کی ذلت بھی عزت ہو گئی\nلی فقیری بادشاہت ہو گئی\n\nڈپٹی کلکٹر ہو کر فٹ پاتھ پر بیٹھ گئے۔ یہ تھا صحبتِ اہلِ اللہ کا کرشمہ کہ ڈپٹی کلکٹر اللہ کے خوف سے فٹ پاتھ پر بیٹھا ہوا ہے۔ اب جو آتا ہے اس سے کہتے ہیں کہ بھائی اس مُرغے میں عیب ہے قیمت اس کی اتنی ہے مگر میں کم میں دے دوں گا۔ بیچ کر آگئے۔ آج ان کے تذکرے عزت سے ہو رہے ہیں کہ اللہ کے نام پر اپنے آپ کو فدا کر دیا عزت اللہ کے لیے ہے جب اس پر عزت فدا کر دو گے تو تمہیں بھی عزت مل جائے گی۔\n\nدُنیا کا عارضی قیام | میں آپ سے پوچھتا ہوں کہ ایک دن اس دُنیا سے جانا ہے یا نہیں؟ یا کہیں ایسا سوپ یا ایسا"
+    },
+    {
+      "page": 38,
+      "image": "pages/page-0038.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 109494,
+      "text": "تعمیر وطن آخرت\n۳۵\n\nکوئی وٹامن یا کوئی آبِ حیات تو نہیں پیا کہ جانا ہی نہ ہو۔ پھر جب جائیں گے تو ہم اپنے ساتھ کیا کیا لے جائیں گے؟ ٹیلی ویژن کے کون کون سے پروگرام لے جائیں گے اور وی سی آر کے کتنے سیٹ لے جائیں گے اور موبائل فون بھی لے جائیں گے؟ کچھ نہیں لے جاؤ گے، کچھ نہیں لے جاؤ گے۔ کتنے ہی فیکٹری کے بڑے مالک بن جاؤ کروڑ پتی بن جاؤ مگر جانا ہے تو صرف کفن لے جاؤ گے۔ موت آنے سے پہلے ہی جب موت کی بیہوشی آتی ہے اسی وقت سے فیکٹری مالکان اپنی فیکٹریوں سے بے خبر ہو جاتے ہیں۔ ان کا اکاؤنٹینٹ آکر بتاتا ہے کہ ابھی ابھی ایک کروڑ کا نفع ہوا مگر سیٹھ صاحب سنتے ہی نہیں کیونکہ موت کی بیہوشی طاری ہے، آکسیجن لگی ہوئی ہے۔ اکبر الٰہ آبادی حج ہونے کے باوجود کیا پیارا شعر کہتا ہے؎\nقضا کے سامنے بیکار ہوتے ہیں حواس اکبر\nکھلی ہوتی ہیں گو آنکھیں مگر بینا نہیں ہوتیں\n\nیعنی موت آتی ہے تو زندگی ہی میں حواس بیکار ہو جاتے ہیں۔ کان سے کچھ سنائی نہیں دیتا آنکھ موجود ہے مگر دکھائی نہیں دیتا، نوٹ کی گڈیاں گن نہیں سکتا شامی کباب اور پاپڑ نہیں کھا سکتا۔\n\nحُسنِ فانی دل لگانے کے قابل نہیں | اس لیے اللہ کی محبت سیکھنے کے لیے اللہ والوں کی صحبت اختیار کرو، اللہ والوں کے ناز اُٹھاؤ۔ آج کل یہ نوجوان بچے بے پردہ اور ان انگریز کرسچن لڑکیوں کے چکر میں آ کر ماں باپ کی محبت کم کر دیتے ہیں اور ان چکروں میں پڑ جاتے ہیں۔ میں ان سے پوچھتا ہوں کہ ان کے چہرہ کا جغرافیہ بدلے گا یا نہیں؟ آج اگر بیس سال"
+    },
+    {
+      "page": 39,
+      "image": "pages/page-0039.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 102576,
+      "text": "تعمیر وطن آخرت\n۳۶\n\nکی لڑکی ہے تو ساٹھ سال کی بڑھی ہوگی تب اپنا مصنوعی دانت نکال کر برش کر رہی ہوگی بال کی چٹیا سفید ہو گئی ہوگی اور گردن بھی ہل رہی ہوگی۔ کمر جھک رہی ہوگی تو آپ کو عالمِ شباب پر رونا آئے گا یا نہیں؟ اب میرا شعر سنئے؎\nکمر جھک کے مثلِ کمانی ہوئی\nکوئی نانا ہوا کوئی نانی ہوئی\nاور؎\nان کے بالوں پہ غالب سفیدی ہوئی\nکوئی دادا ہوا کوئی دادی ہوئی\nاور؎\nیُوں تو دُنیا دیکھنے میں کس قدر خوش رنگ تھی\nقبر میں جاتے ہی دُنیا کی حقیقت کُھل گئی\n\nاب آیتِ کریمہ کی تشریح عرض کرتا ہوں۔ اللہ تعالیٰ فرماتے ہیں:\nتَبٰرَکَ الَّذِیْ بِیَدِہِ الْمُلْکُ اللہ تعالیٰ بہت برکت والے ہیں۔\n\nشیخ الحدیث حضرت مولانا زکریا صاحب رحمۃ اللہ فرماتے ہیں کہ اللہ تعالیٰ کے نام کی برکت کا عالم یہ ہے کہ جو ان کا نام لیتا ہے اس کی زبان میں بھی برکت ڈال دیتے ہیں۔ ایک بے عمل آدمی پڑھ کر دم کرے اور ایک اللہ والا دم کرے دیکھو کتنا فرق ہو جاتا ہے۔ ان کے گھر میں بھی اور جانماز میں بھی برکت آجاتی ہے۔\n\nیہاں تک کہ بخاری شریف میں واقعہ ہے کہ ایک شخص سے سو قتل ہوئے پھر ایک عالمِ ربانی سے پوچھا اس نے کہا کہ ناامیدی کی کوئی بات نہیں ہے ہم گناہ"
+    },
+    {
+      "page": 40,
+      "image": "pages/page-0040.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 105792,
+      "text": "تعمیر وطن آخرت\n۳۷\n\nکرتے کرتے تھک سکتے ہیں اللہ معاف کرتے کرتے نہیں تھک سکتے۔ جب بھی ان کے در پر سر رکھو گے اللہ کو رحم آجائے گا۔ سبحان اللہ کہنے سے زیادہ وہ گناہگاروں کی آہ و زاری سے خوش ہوتے ہیں۔\n\nگنہگاروں کی گریہ وزاری کی محبوبیت | سورۂ انا انزلنا کی تفسیر میں ایک حدیثِ قدسی ہے اللہ تعالیٰ فرماتے ہیں کہ جب میرے بندے اپنے گناہوں کو یاد کر کے روتے ہیں تو ان کا رونا مجھے سبحان اللہ کی آوازوں سے زیادہ پیارا ہے؎\nاے جلیل اشکِ گناہگار کے اک قطرہ کو\nہے فضیلت تری تسبیح کے سو دانوں پر\n\nحدیث میں آتا ہے اللہ تعالیٰ گناہگار کے آنسو کے ایک قطرہ کو شہید کے خون کے برابر وزن کرتا ہے۔ جس نے ایک مرتبہ آہ کر لی اللہ اس کی ساری زندگی کے گناہوں کو معاف ہی نہیں کرتا اپنا محبوب بھی بنا لیتا ہے۔ گناہوں کی کثرت کو مت دیکھو ایک کروڑ گناہوں کو معاف کرنا ان کے لیے ایسا ہی ہے جیسے ایک معمولی خطا کو معاف کرنا۔ ڈاکٹر عبدالحی صاحب رحمۃ اللہ علیہ فرماتے ہیں کہ کراچی میں ایک کروڑ انسانوں کا پیشاب پاخانہ گٹر لائن سے سمندر میں گرتا ہے۔ سمندر کی ایک موج آتی ہے اور وہ سب ختم ہو جاتا ہے۔ پانی ویسا ہی پاک ہو جاتا ہے۔ جب یہ سمندر محدود کا اثر ہے تو اللہ تعالیٰ کی رحمت کا سمندر تو غیر محدود ہے۔\n\nبستی صالحین اور مغفرت | تو اس قتل کے مجرم سے اس عالمِ ربانی نے کہا کہ یہاں اللہ والوں کی ایک بستی ہے"
+    },
+    {
+      "page": 41,
+      "image": "pages/page-0041.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 114480,
+      "text": "تعمیر وطن آخرت\n۳۸\n\n(اس کا نام نصرہ ہے اور جہاں گناہ کیا تھا اس بستی کا نام کفرہ تھا۔ فتح الباری) اس بستی میں جا کر توبہ کرو اللہ تعالیٰ قبول کر لیں گے۔ معلوم ہوا کہ جس مٹی پر اللہ والوں کے آنسو گرتے ہیں جہاں وہ سر رکھتے ہیں سجدہ کرتے ہیں اس زمین کو اللہ نے یہ عزت دی کہ تم وہاں جاؤ ہم وہاں تمہاری خطا معاف کر دیں گے۔ راستہ میں اچانک اسے موت آگئی لیکن مرتے مرتے بھی اس نے اپنا سینہ ذرا سا نیک بندوں کی زمین کی طرف کھینچ دیا۔ اللہ تعالیٰ کو اس ادا پر پیار آگیا کہ جتنا ہو سکا اتنا اس نے کیا۔ جنت و جہنم کے فرشتے آگئے جنت کے فرشتوں نے کہا کہ اس کو ہم لے جائیں گے اس لیے کہ موت اس کے اختیار میں تو نہیں یہ نیکی کی طرف جا رہا تھا لیکن دوزخ کے فرشتوں نے کہا کہ وہاں گیا تو نہیں اس لیے ہم اسے دوزخ لے جائیں گے۔ اللہ تعالیٰ کا حکم ہوا کہ پیمائش کر لو اگر نیک بندوں کی بستی قریب ہے تو اس کو جنت والا فرشتہ لے جائے اور اگر گناہوں والی بستی قریب ہے تو دوزخ میں لے جاؤ۔ ادھر پیمائش کا حکم ہوا ادھر اللہ نے زمینِ صالحین کو حکم دیا تَقَرَّبِیْ تو قریب ہو جا اور گنہگاروں کی زمین کو فرمایا تَبَاعَدِیْ تو دُور ہو جا۔\n\nفضل بہ صورتِ عدل | اب اشکال یہ ہوا کہ جب پیمائش کا حکم دیا جس کا نام عدل ہے تو پھر زمین کو خاموشی سے قریب ہونے کا حکم کیوں دیا؟ تو محدثین نے اس کا جواب دیا کہ یہ عدل کی صورت میں فضل ہے یعنی صورتاً تو عدل معلوم ہو رہا ہے مگر در حقیقت اللہ تعالیٰ کا فضل کام کر رہا تھا۔\nحُسن کا انتظام ہوتا ہے\nعشق کا یوں ہی نام ہوتا ہے"
+    },
+    {
+      "page": 42,
+      "image": "pages/page-0042.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 121304,
+      "text": "تعمیر وطن آخرت\n۳۹\n\nایک اشکال اور اس کا جواب | دوسرا اشکال یہ ہے کہ بندوں کا حق تو اللہ تعالیٰ معاف نہیں کرتے اس نے سو قتل کیے نہ دیت دی، نہ وارثین سے معافی مانگی پھر اس کی مغفرت کیسے فرما دی؟ اس کا پیارا جواب ابنِ حجر رحمۃ اللہ علیہ نے دیا کہ اِنَّ اللّٰہَ اِذَا رَضِیَ عَنْ عَبْدٍ وَّقَبِلَ تَوْبَتَہٗ تَکَفَّلَ بِرِضَا خُصُوْمِہٖ وَاَرْضٰی عَنْہُ خُصُوْمَہٗ اللہ تعالیٰ جب کسی بندہ سے خوش ہو جاتے ہیں اور اس کی توبہ قبول فرما لیتے ہیں تو اس کے تمام فریقوں کو جن جن کا حق ہو گا قیامت کے دن خود ادا فرمائیں گے اور دُنیا میں بھی ایسا ہوتا ہے کہ اگر کسی کا بیٹا نالائق ہو اور اس کی فیکٹری فیل ہو گئی اور مقروض ہو گیا مگر وہ ابا کو جا کر راضی کر لے معافی مانگ لے اب قرضے والے اس کو پریشان کر رہے ہیں تو ابا جان کہے گا کہ خبردار میرے بیٹے کو کچھ نہ کہو اس نے مجھے خوش کر لیا معافی مانگ لی بتاؤ کتنا قرضہ ہے؟ چیک بک اٹھا لائے گا اور سب کا قرض ادا کر دے گا۔ تو جب ابا کی رحمت میں یہ جوش ہے جو اللہ کی رحمت کا ایک بٹا سو ہے اور ننانوے رحمت اللہ نے قیامت کے دن کے لیے رکھی ہوئی ہے۔ مولانا رومی رحمۃ اللہ علیہ فرماتے ہیں؎\nمادراں را مہر من آموختم\nچوں بود شمعے کہ من افروختم\nاے دنیا والو اور ماؤں کی محبت پر ناز کرنے والو ماؤں میں محبت تو میں نے پیدا کی ہے، یہ میری ادنیٰ بھیک ہے۔ ماؤں کی محبت تو میری محبت کا سوواں حصہ ہے اور وہ بھی آدم علیہ السلام سے قیامت تک تقسیم ہو رہی ہے۔ پھر میری"
+    },
+    {
+      "page": 43,
+      "image": "pages/page-0043.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 107688,
+      "text": "تعمیر وطن آخرت\n۴۰\n\nرحمت پر کیوں ناز نہیں کرتے؟ میری رحمت کا سُورج جب نکلے گا تب دیکھنا مایوس مت ہو۔\n\nتو بتایا گیا کہ جب اللہ تعالیٰ اپنے بندے سے خوش ہوتے ہیں تو اس کے حقوق العباد خود ادا کرتے ہیں لیکن اپنی طرف سے پُوری کوشش کرے ادا کرنے کی۔ مجبوری ہو جائے اور ادا کرنے کی کوئی صورت امکان میں نہ رہے تو یہ دعا کرے اَللّٰھُمَّ اغْفِرْ لَنَا ذُنُوْبَنَا وَتَکَفَّلْ بِرِضَا خُصُوْمِنَا۔ اے اللہ ہم نے بہت کوشش کی قرضہ ادا کرنے کی مگر قرضہ ادا نہیں ہوا اب آپ مجھے بخش دیجئے اور مجھ پر جس جس کا حق ہے قیامت کے دن اس کے کفیل ہو جائیے۔ اللہ تعالیٰ کے یہاں ناامیدی نہیں ہے سینکڑوں سُورج اُمید کے چمک رہے ہیں۔\n\nتفسیر آیت تَبٰرَکَ الَّذِیْ بِیَدِہِ الْمُلْکُ | تمام مملکت کا مالک اللہ ہے جس کو چاہتا ہے بادشاہ بناتا ہے اور جب چاہتا ہے اس کی سلطنت ختم ہو جاتی ہے۔ علامہ آلوسی فرماتے ہیں کہ اللہ تعالیٰ ایسے شان والے ہیں کہ انسان کو منی سے پیدا کر کے آدابِ سلطنت سکھا دیتے ہیں۔ ایک انسان آج بادشاہ بنا اب اس کو آدابِ سلطانی بھی سکھا دیتے ہیں۔ ایسے ہی جب اللہ چاہتا ہے آدمی کو اپنا ولی بنا دیتا ہے، اسی دن اس کے خیالات بدل جاتے ہیں۔ ادھر فیصلہ ہوا کہ آج سے میرا بندہ ولی ہے ادھر اللہ تعالیٰ کی محبت اسے محسوس ہونے لگتی ہے۔\nنہ میں دیوانہ ہوں اصغر نہ مجھ کو ذوقِ عریانی\nکوئی کھینچے لیے جاتا ہے خود جیبِ گریباں کو"
+    },
+    {
+      "page": 44,
+      "image": "pages/page-0044.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 117876,
+      "text": "تعمیر وطن آخرت\n۴۱\n\nایک بھیک منگے کا واقعہ | حکیم الامت تھانوی رحمۃ اللہ علیہ کے وعظ میں ہے کہ ایک بھیک منگے کو اللہ تعالیٰ نے سلطنت دی اس طرح کہ رات کو بادشاہ مر گیا اور اس کے کوئی جانشین اولاد نہیں تھی تو پارلیمنٹ میں یہ طے ہوا کہ صبح صبح شاہی محل کے دروازہ پر جو سب سے پہلا انسان آئے گا اسی کو بادشاہ بنا دیں گے۔ بس صبح ہی صبح ایک بھیک منگا پہنچ گیا جو سات پشت سے بھیک منگا چلا آرہا تھا۔ کہا اللہ کے نام پر روٹی دو۔ بس کیا کہنا تھا سب سپاہیوں نے پکڑ لیا۔ یہ پہلے تو بہت گھبرایا کہ کون سا جرم کیا مگر جب نہلا دھلا کر اس کو شاہی لباس پہنایا تب وہ سمجھا کہ ارے اللہ تعالیٰ نے مجھ بھیک منگے کو بادشاہ بنا دیا بس فوراً مزاج بدل گیا۔ اللہ تعالیٰ نے آدابِ سلطنت سکھا دیتے اور سارے فیصلے صحیح کر دیتے۔ فرامینِ شاہی جاری کر دیے اس کے بعد دو وزیروں سے کہا ارے وزیر و میری بغل میں ہاتھ لگا کر مجھے اُٹھاؤ اور جیسے اپنے بادشاہ کو لے چلتے تھے مجھے لے چلو۔\n\nایک وزیر نے کہا حضور اب تو آپ بادشاہ ہیں اگر جان بخش دیں تو ایک سوال کروں؟ کہا معاف ہے۔ وزیر نے کہا آپ تو سات پشت سے بھیک منگے تھے یہ شاہی فیصلے آپ نے کیسے کیے اور یہ آدابِ سلطانی آپ کو کیسے معلوم ہو گئے آپ نے تو بادشاہوں کو کبھی دیکھا بھی نہیں۔ اس نے کہا کہ جو خدا ایک بھیک منگے کو سلطنت عطا کر سکتا ہے وہ آدابِ سلطنت بھی سکھا سکتا ہے۔ اسی طرح جو اللہ کسی کو ولی بناتا ہے تو آدابِ ولایت بھی اس کو سکھا دیتا ہے۔\nمحبت تجھ کو آدابِ محبت خود سکھا دے گی"
+    },
+    {
+      "page": 45,
+      "image": "pages/page-0045.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 111414,
+      "text": "تعمیر وطن آخرت\n۴۲\n\nاللہ تعالیٰ جب اپنا بناتا ہے تو اپنے دوستوں کو اخلاق و ایمان و یقین خود دے دیتا ہے۔ پہلے ڈپٹی کمشنر کا سلیکشن ہوتا ہے۔ بنگلہ بعد میں ملتا ہے، سرکاری موٹر، سرکاری جھنڈا، سیکورٹی پولیس بعد میں ملتی ہے۔ اسی طرح اللہ کے یہاں فیصلہ پہلے ہوتا ہے کہ مجھے اس کو اپنا ولی بنانا ہے اسی لیے کہتا ہوں اللہ کے یہاں فیصلہ کرالو۔ دُعا مانگ لو کہ اے اللہ مجھے اپنا ولی بنانے کا فیصلہ کر دیجئے جب فیصلہ ہو جائے گا باقی نعمتیں ولایت کے بعد میں خود مل جائیں گی۔ وَھُوَ عَلٰی کُلِّ شَیْءٍ قَدِیْرٌ اللہ ہر چیز پر قادر ہے۔\n\nموت کو حیات پر مقدم فرمانے کا راز | اَلَّذِیْ خَلَقَ الْمَوْتَ وَالْحَیٰوۃَ جس نے موت و حیات پیدا کی۔\n\nجب میرے شیخ نے مجھے اس کی تفسیر پڑھائی تو مجھ سے ایک سوال کیا کہ پہلے موت آتی ہے یا زندگی؟ میں نے عرض کیا کہ حضرت موت تو بعد میں آتی ہے پہلے زندگی ملتی ہے۔ حضرت نے فرمایا کہ پھر اللہ تعالیٰ نے پہلے موت کا ذکر کیوں کیا؟ میں نے عرض کیا آپ ہی فرمائیں۔ فرمایا اس میں راز ہے کہ جو انسان اپنی زندگی کے سامنے موت کو رکھے گا وہ دنیا کی مشغولیوں کے ساتھ ساتھ وطنِ آخرت کی تعمیر میں بھی لگا رہے گا ورنہ پردیس کی رنگینیوں میں پھنس کر دائمی وطن کو ہمیشہ تباہ کر لے گا۔ اس لیے اللہ تعالیٰ نے موت کو پہلے بیان فرمایا تاکہ دھیان رہے کہ تم یہاں کے نیشنل نہیں ہو۔ پچاس سال، ساٹھ سال، ستر سال ایک دن تم کو آنا ہے ہمارے پاس۔ تمہاری زندگی کا جہاز میری ہی طرف ڈیپارچر کرے گا۔ کتنا ہی تم رن وے سے چپکے رہو مگر آخر ایک دن اُڑنا ہے۔\nرہ کے دُنیا میں بشر کو نہیں زیبا غفلت"
+    },
+    {
+      "page": 46,
+      "image": "pages/page-0046.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 107472,
+      "text": "تعمیر وطن آخرت\n۴۳\n\nیہ وہ شعر ہے جس کو حکیم الامت نے اپنے کمرہ میں لگا رکھا تھا۔ اتنے بڑے ولی اللہ بلکہ اولیاء کے شیخ ہو کر؎\nرہ کے دُنیا میں بشر کو نہیں زیبا غفلت\nموت کا دھیان بھی لازم ہے کہ ہر آن رہے\nجو بشر آتا ہے دُنیا میں یہ کہتی ہے قضا\nمیں بھی پیچھے چلی آتی ہوں ذرا دھیان رہے\n\nآخرت کی کرنسی | باپ دادا کو دفن کرنے والے دوستو سوچ لو ایک دن ہماری بھی باری آنے والی ہے اور وہاں یہ ڈالر کی کرنسی کام نہیں دے گی۔ وہاں نماز، روزہ عبادت کام دے گی۔ ماں باپ کی محبت کام دے گی۔ اپنی بیویوں کو آرام سے رکھنا کام دے گا، سچ بولنا کام دے گا۔ مالک کو یاد رکھنا کام دے گا۔ نیک کاموں میں مال خرچ کرنا کام دے گا یہ آخرت کی کرنسی ہے جو زندگی میں اس دنیا سے ٹرانسفر کی جاتی ہے۔ ہر ملک کے بدلنے سے کرنسی بدل جاتی ہے پاکستانی نوٹ کی یہاں امریکہ میں قدر ہے؟ نہیں۔ جب دنیا کے ملک بدلنے سے کرنسی بدلتی ہے تو آخرت کی کرنسی کیوں نہیں بدلے گی۔ آخرت میں دُنیا کے کسی ملک کی کوئی کرنسی کام نہیں آئے گی۔\n\nدُنیا اور آخرت کے کاموں میں کیا نسبت ہونی چاہئے؟ | اس لیے ایک بزرگ سے کسی نے عرض کیا کہ مجھے کوئی مختصر نصیحت کر دیجئے فرمایا دو نصیحت کرتا ہوں ایک یہ کہ اِعْمَلْ فِی الدُّنْیَا بِقَدْرِ مَقَامِکَ فِیْھَا دُنیا میں اتنی محنت کرو جتنا"
+    },
+    {
+      "page": 47,
+      "image": "pages/page-0047.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 109946,
+      "text": "تعمیر وطن آخرت\n۴۴\n\nدنیا میں رہنا ہے۔ دوسرا یہ وَاَعْمَلْ لِلْاٰخِرَۃِ بِقَدْرِ مَقَامِکَ فِیْھَا۔ آخرت کے لیے اتنی محنت کرو جتنا آخرت میں تمہیں رہنا ہے۔ دونوں زندگیوں کا بیلنس نکالو اور اگر بیلنس نہ نکالا اور آخرت کی زندگی کا خیال نہیں کیا تو بیلنس میں لفظ بیل بھی ہے۔ بیل ہو جاؤ گے۔ اگر وہاں کے لیے کچھ نہ بھیجا تو دُنیا سے بالکل خالی ہاتھ اور قلاش جائیں گے۔\nرنگ رلیوں پہ زمانہ کی نہ جانا اے دل\nیہ خزاں ہے جو باندازِ بہار آئی ہے\n\nلذاتِ دُنیویہ کی فنائیت | کالے بالوں سے سکون لینے والو یہ بال سفید ہوں گے یا نہیں؟ چمکدار دانتوں سے سکون لینے والو یہ منہ سے باہر آئیں گے یا نہیں؟ اور سیدھی کمر سے سکون لینے والو یہ کمر ٹیڑھی ہوگی یا نہیں؟ بڑھاپا آنے والا ہے بس سمجھ لو دنیا کی کسی چیز کا کوئی بھروسہ نہیں۔ بھروسہ ہے تو صرف اللہ کا۔ اللہ ہی ہے جو زمین کے اوپر کام آتا ہے اور ہماری غریبی ہر حالت میں کام آتا ہے اور زمین کے نیچے بھی کام آئے گا اور میدانِ قیامت میں بھی۔\n\nمقصدِ حیات کا تعین خالقِ حیات کی طرف سے | اللہ تعالیٰ آگے فرماتے ہیں کہ ہم نے تم کو زندگی کس لیے دی ہے۔ آپ بتائیے کہ امریکہ، روس، جرمنی، جاپان اور ساری دُنیا فیصلہ کر دے کہ ہماری زندگی کا فلاں مقصد ہے تو یہ صحیح ہو گا یا جس نے ہمیں زندگی دی ہے جس نے ہمیں پیدا کیا ہے وہ ہمارا مقصدِ زندگی قرآن میں بیان کرے وہ صحیح ہو گا؟ اللہ تعالیٰ فرماتے ہیں میں نے تم کو کس لیے پیدا کیا"
+    },
+    {
+      "page": 48,
+      "image": "pages/page-0048.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 114908,
+      "text": "تعمیر وطن آخرت\n۴۵\n\nلِیَبْلُوَکُمْ اَیُّکُمْ اَحْسَنُ عَمَلًا تمہیں دیکھیں کہ تم میں سے کون اچھا عمل کرتا ہے اور کون دُنیا کی حرام لذتوں میں پھنس کر ہمیں بھولتا ہے یہ امتحان روم ہے۔ پرچہ کچھ نہ کچھ تو مشکل ہوتا ہے۔ بالکل آسانی سے تو حل نہیں ہوتا۔\n\nتفسیر آیت لِیَبْلُوَکُمْ اَیُّکُمْ اَحْسَنُ عَمَلًا | حضور اکرم صلی اللہ علیہ وسلم نے اس آیت کی تین تفسیر فرمائی جس کو علامہ آلوسی نے روح المعانی میں نقل کیا ہے جس پر یہ آیت نازل ہوئی ان کی زبان مبارک سے اس آیت کی تفسیر سنئے:\n\nتفسیر (۱) عقل و فہم کی آزمائش | لِیَبْلُوَکُمْ اَیُّکُمْ اَتَمُّ عَقْلًا وَّفَھْمًا۔ اللہ تعالیٰ دیکھنا چاہتے ہیں کون عقلمند ہے جو پردیس میں رہ کر اپنا ضروری کام بھی کر لیتا ہے اور دیس اور وطن کی تعمیر میں بھی لگا ہوا ہے۔ وقت آیا نماز پڑھ لی۔ وقت آیا روزہ رکھ لیا۔ زکوٰۃ کے وقت میں زکوٰۃ دے دی۔ خلاصہ یہ کہ اپنی تعمیرِ آخرت سے غافل نہیں ہوا۔\n\nتفسیر (۲) تقویٰ و ورع کی آزمائش | لِیَبْلُوَکُمْ اَیُّکُمْ اَوْرَعُ عَنْ مَّحَارِمِ اللّٰہِ اللہ تعالیٰ آزمانا چاہتا ہے کہ تم میں سے کون ہے جو اللہ کی حرام کی ہوئی اور غضب والی چیزوں سے بچتا ہے۔ میری حرام کی ہوئی خوشیوں سے تو اپنی خوشی درآمد نہیں کرتا۔ جان دے دیتا ہے مگر اللہ کو ناخوش کر کے اپنا دل خوش نہیں کرتا۔ لہٰذا نظر بچانے میں جان بھی چلی جائے تو جان دے دے۔ جان دینے کے لیے ہی اللہ نے پیدا کی ہے جن خوشیوں کو انسان اللہ تعالیٰ پر فدا کرتا ہے اللہ تعالیٰ اس کی خوشی کا ذمہ دار"
+    },
+    {
+      "page": 49,
+      "image": "pages/page-0049.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 109566,
+      "text": "تعمیر وطن آخرت\n۴۶\n\nہوتا ہے اور ایسی خوشی دیتا ہے کہ بادشاہوں کو بھی نصیب نہیں، دنیاداروں کو بھی نصیب نہیں، رومانٹک دنیا میں پھنسنے والوں کو نصیب نہیں۔\n\nحکیم الامت رحمۃ اللہ علیہ فرماتے ہیں اگر اس آیت اَلَا بِذِکْرِ اللّٰہِ تَطْمَئِنُّ الْقُلُوْبُ اللہ کی یاد ہی سے دلوں کو چین ملتا ہے پر یقین نہ آئے تو دس بادشاہوں کے پاس رہ لو، دس دن رومانٹک دنیا والوں کے پاس رہ لو جو ہر وقت حسینوں اور ٹیڈیوں اور فلمی گانوں کے چکر میں رہتے ہیں اور دس دن تاجروں کے پاس بھی رہ لو ان کو ڈالروں کی گڈیاں گنتے ہوئے دیکھ لو اور دس دن کسی اللہ والے کے پاس بھی رہ لو تمہارا دل خود فیصلہ کرلے گا کہ سکون اور چین تو اللہ والوں کے پاس ہے۔\n\nاہلِ اللہ کی امتیازی نعمت | اب کوئی کہے کہ صاحب تہجد پڑھنے والوں اور اللہ اللہ کرنے والوں کو تو اتنی دولت نہیں ملی جتنی اسرائیل والوں کو اللہ نے دی ہے، امریکہ کے کافروں کو دی ہے، یہودیوں کو دی ہے۔ اس کا جواب میں نے دو شعروں میں پیش کیا ہے۔\nدشمنوں کو عیشِ آب و گل دیا\nاللہ نے کافروں کو پانی اور مٹی کے کھلونے دے دیے مٹی کی عورتیں، مٹی کا مکان، مٹی کے کباب، مٹی کی بریانیاں سب مٹی ہے۔ یقین نہ آئے تو دفن کر کے دیکھ لو بریانی اور کباب کو۔ اپنے پیاروں کو آدمی مٹی میں قبرستان میں دفن کرتا ہے یا نہیں، کچھ دن کے بعد کھود کر دیکھ لو سب مٹی ہو جاتی ہے تو؎\nدشمنوں کو عیشِ آب و گل دیا\nدوستوں کو اپنا دردِ دل دیا"
+    },
+    {
+      "page": 50,
+      "image": "pages/page-0050.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 95162,
+      "text": "تعمیر وطن آخرت\n۴۷\n\nاب آپ کہیں گے کہ یہ دردِ دل لے کر ہارٹ اٹیک ہو کر ہسپتال جائیں گے؟ یہ دردِ دل وہ دردِ دل نہیں جس میں ڈاکٹروں کے پاس جانا پڑتا ہے۔ یہ وہ دردِ دل ہے جو نبیوں نے اور ولیوں نے اللہ سے مانگا ہے یعنی اللہ کی محبت کا ایک ذرہ۔ اگر اللہ کی محبت کا ایک ذرہ ایک پلڑہ میں رکھ دیا جائے اور دوسرے پلڑہ میں ساری دُنیا کے خزانے رکھ دو، بادشاہوں کے تخت و تاج رکھ دو، واللہ اس ذرۂ محبت کی قیمت ساری کائنات ادا نہیں کر سکتی اس لیے علامہ سلیمان ندوی رحمۃ اللہ علیہ فرماتے ہیں؎\nترے غم کی جو مجھ کو دولت ملے\nغمِ دو جہاں سے فراغت ملے\nمیرا شعر پھر سن لیجئے؎\nدشمنوں کو عیشِ آب و گل دیا\nدوستوں کو اپنا دردِ دل دیا\nاب دردِ دل لے کر اولیاء اللہ کیا کریں گے اس کا جواب دوسرے شعر میں دیا؎\nان کو ساحل پر بھی طغیانی ملی\nہم کو طوفانوں میں بھی ساحل دیا\nوہ ایئر کنڈیشنوں میں بھی خودکشی کر رہے ہیں اور اللہ والے طوفانوں میں بھی ساحل پر ہیں۔ کس طرح؎\nزندگی پُرکیف پائی گرچہ دل پُرغم رہا\nان کے غم کے فیض سے میں غم میں بھی بے غم رہا\nکیا وجہ ہے کہ یورپ کی گھڑیاں واٹر پروف ہوں اور اللہ والوں کے دل غم"
+    },
+    {
+      "page": 51,
+      "image": "pages/page-0051.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 107054,
+      "text": "تعمیر وطن آخرت\n۴۸\n\nپروف نہ ہوں۔ مجھے اپنا ایک اور شعر یاد آیا؎\nہر لمحۂ حیات گزارا ہم نے\nآپ کے نام کی لذت کا سہارا لے کر\n\nکوئی غم آیا دو رکعت پڑھی اور اللہ سے عرض کر دیا اسی وقت نقد سکون مل جاتا ہے۔ کام چاہے دیر سے ہو لیکن دل کو سکون اسی وقت مل جاتا ہے لیکن جن کا تعلق نماز سے نہیں ہے، اللہ سے نہیں ہے وہ کیسے مناجات کریں گے مصیبت ہی میں رہیں گے۔ اسی لیے عرض کرتا ہوں کہ نماز بہت بڑا سہارا ہے پانچوں وقت کی نماز پڑھیے۔ سر کا حق یہ ہے کہ اللہ کے سامنے جھکے۔\n\nایک حاجی اگر آپ کو ٹوپی دیتا ہے تو آپ اس کا شکریہ ادا کرتے ہیں کہ اللہ تعالیٰ آپ کو جزائے دے آپ نے مجھے مکہ کی ٹوپی پہنا دی۔ مولانا رومی رحمۃ اللہ علیہ فرماتے ہیں کہ ٹوپی پہنانے والے کا شکریہ تو ادا کیا لیکن جس سر پر تم نے ٹوپی رکھی ہے اس سر بنانے والے کا شکریہ کیوں نہیں ادا کرتے؟ اگر یہ سر نہ ہوتا تو کیا ٹوپی گردن پر رکھتے۔ لہٰذا سر کا شکریہ یہ ہے کہ سجدہ کرو۔\n\nکیفیتِ سجدۂ اہلِ اللہ | حضرت مولانا فضل رحمان گنج مُراد آبادی رحمۃ اللہ علیہ فرماتے تھے کہ میں جب سجدہ کرتا ہوں تو ایسا معلوم ہوتا ہے کہ اللہ نے ہمارا پیار لے لیا۔ ایسے ہی مولانا رومی رحمۃ اللہ علیہ فرماتے ہیں کہ اے ایمان والو ہمارے سجدہ کی کیفیت سُن لو۔\nیک ذوق سجدہ پیشِ خدا\nخوشتر آید از دو صد مملکت ترا"
+    },
+    {
+      "page": 52,
+      "image": "pages/page-0052.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 105938,
+      "text": "تعمیر وطن آخرت\n۴۹\n\nخدائے تعالیٰ کے حضور میں ایک سجدہ اتنا مزہ دار ہے کہ دو سو سلطنت سے زیادہ مزہ دار نظر آئے گا مگر کس کو؟ اللہ تعالیٰ کی معرفت رکھنے والوں کو لہٰذا اللہ تعالیٰ کی معرفت اور محبت تو سیکھو۔ اللہ والوں کی صحبت سے معرفت ملتی ہے اللہ تعالیٰ فرماتے ہیں: اَلرَّحْمٰنُ فَاسْئَلْ بِہٖ خَبِیْرًا (پ ۱۹ سورۂ فرقان آیت ۵۹) میری معرفت تم کو انہی سے ملے گی جنہوں نے مجھ کو پہچانا ہوا ہے۔ نابینا اگر نابینا کے ساتھ رہے گا تو دونوں اندھے رہیں گے چاہے ایک دوسرے کی لاٹھی پکڑیں مگر گریں گے دونوں کھڈے میں۔ بینا سے تعلق قائم کریں تب ٹھیک چلیں گے۔\n\nتفسیر (۳) اطاعت و فرماں برداری کی آزمائش | تیسری تفسیر\nلِیَبْلُوَکُمْ اَیُّکُمْ اَسْرَعُ اِلٰی طَاعَۃِ اللّٰہِ اللہ تعالیٰ آزمانا چاہتے ہیں کہ تم میں کون اللہ تعالیٰ کی اطاعت کی طرف آگے بڑھتا ہے؟\n\nدوستو! جوانی کو اللہ کے لیے دو، یہ نہ سوچو کہ جوانی میں تو مزہ کر لو جب بڈھے ہو جائیں گے تو مولویوں کی بات بھی مان لیں گے پھر ایک دم مسجد میں بیٹھ کر دے تسبیح اور دے نوافل اور یہ حال ہو گا کہ؎\nرند کے رند رہے ہاتھ سے تسبیح نہ گئی\nایسا نہیں۔ سوچئے جب آپ گوشت منگاتے ہیں تو بڈھے بکرے کا گوشت منگاتے ہیں یا جوان بکرے کا؟ جب جوان بکرے کا گوشت اپنے لیے پسند ہے تو اللہ کو بھی اپنی جوانی دیجئے ایسا نہ ہو کہ؎"
+    },
+    {
+      "page": 53,
+      "image": "pages/page-0053.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 100530,
+      "text": "تعمیر وطن آخرت\n۵۰\n\nپاس جو کچھ تھا وہ صرف مے ہوا\nاب نہ کیوں مسجد سنبھالی جائے گی۔\n\nبخاری شریف کی حدیث ہے جو اپنی جوانی اللہ پر فدا کر دے اللہ قیامت کے دن اس کو عرش کا سایہ نصیب فرمائیں گے۔ اب بھی موقع کو غنیمت جانئے، حضرت مفتی شفیع صاحب رحمۃ اللہ علیہ کا شعر ہے؎\nظالم ابھی ہے فرصتِ توبہ نہ دیر کر\nوہ بھی گرا نہیں جو گرا پھر سنبھل گیا\n\nاور زمانہ سے مت ڈرو فرماتے ہیں؎\nہم کو مٹا سکے یہ زمانہ میں دم نہیں\nہم سے زمانہ خود ہے زمانے سے ہم نہیں\n\nآیتِ شریفہ میں عزیز اور غفور کا ربط | آخر میں اللہ تعالیٰ فرماتے ہیں: وَھُوَ الْعَزِیْزُ الْغَفُوْرُ اللہ تعالیٰ عزیز یعنی زبردست طاقت والے ہیں۔ عزیز کے معنی ہیں اَلْقَادِرُ عَلٰی کُلِّ شَیْءٍ وَلَا یُعْجِزُہٗ شَیْءٌ فِی اسْتِعْمَالِ قُدْرَتِہٖ ایسا قادر مطلق جس کو اپنے استعمالِ قدرت میں پوری کائنات مانع نہیں بن سکتی اللہ جس کو جو دینا چاہتا ہے اور ساری دنیا حسد سے جل کر خاک ہو جاتی ہے مگر اللہ اس کو دے کر رہتا ہے یا نہیں۔\n\nاس آیت میں اللہ فرماتے ہیں کہ جب تم کو کسی بڑی طاقت کی طرف سے معافی ملے تو اس کی قدر کرو۔ میری مغفرت کی بے قدری مت کرنا۔ میں اتنا بڑا"
+    },
+    {
+      "page": 54,
+      "image": "pages/page-0054.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 111696,
+      "text": "تعمیر وطن آخرت\n۵۱\n\nطاقت والا ہوں کہ جس کو بخش دوں گا اپنی قدرت سے بخش دوں گا اس میں کوئی مانع نہیں بن سکتا۔ اس لیے اللہ تعالیٰ نے عزیز کو پہلے نازل کیا۔\n\nعلامہ آلوسی رحمۃ اللہ علیہ فرماتے ہیں کہ اللہ تعالیٰ نے اپنے دو ناموں میں عزیز کو پہلے اور غفور کو بعد میں اس لیے نازل کیا تاکہ بندے میری مغفرت کی قدر کریں کہ میں بہت بڑی قدرت و طاقت والا ہوں اور اس کی مثال یہ ہے کہ اگر جنگل میں شیر ناراض ہو جائے اور پھر وہ معاف کر دے اور کہہ دے (OK) جائیے کوئی بات نہیں معاف کر دیا تو آپ اس کا کتنا شکریہ ادا کریں گے کہ جان بچی لاکھوں پائے ورنہ کم بخت ابھی پھاڑ کھاتا اور ایک آدمی مریض ہے لیٹا ہوا ہے اور وہ یہ کہے کہ جاؤ معاف کر دیا۔ آپ اس کی کیا قدر کریں گے کہ سانس تو خود پھولا ہوا ہے معاف نہ بھی کرتا تو کیا بگاڑ سکتا تھا؟ آپ میں طاقت کیا ہے اور محمد علی کلے معاف کر دے تو بڑی بات ہے ورنہ کلمے پر ایک باکسنگ مارتا دانت توڑ ڈالتا۔\n\nبس آخر میں ایک نصیحت کرتا ہوں جس دُنیا سے ہمیشہ کے لیے جانا اور لوٹ کر پھر کبھی نہ آنا ایسی دُنیا سے دل کیا لگانا، مگر کاروبار کو منع نہیں کرتا۔ کار بھی ہو کاروبار بھی ہو مگر دل میں اللہ یار ہو اور اس کی مشق اللہ والوں کے ساتھ رہنے سے ہوگی۔ صحبتِ صالحین میں رہنے سے ہوگی۔\n\nامریکہ والوں کے لیے پاکستان ہندوستان جانا مشکل ہے تو مشورہ دیتا ہوں کہ یہاں بفیلو میں قریب ہی میں ڈاکٹر اسماعیل صاحب ہیں جو شیخ الحدیث صاحب رحمۃ اللہ علیہ کے خلیفہ ہیں۔ ایم بی بی ایس ڈاکٹر ہو کر اللہ کی محبت سکھا رہے ہیں۔ یہ گویا بہت قریبی ہسپتال (مستشفیٰ) ہے۔"
+    },
+    {
+      "page": 55,
+      "image": "pages/page-0055.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 118606,
+      "text": "تعمیر وطن آخرت\n۵۲\n\nدُنیا میں مسافر کی طرح رہو | میں نصیحت کرتا ہوں کہ اللہ سے محبت کرو، ماں باپ سے محبت کرو، بیوی سے محبت کرو، اللہ والوں سے محبت کرو، اپنی حلال روزی سے محبت کرو لیکن حرام چیزوں کی طرف نظر بھی مت کرو ان کو دیکھنے سے کچھ بھی نہیں پاؤ گے۔ اپنے گھر میں اللہ نے جو بیوی دی ہے اس پر راضی رہو۔ اگرچہ حُسن میں وہ تم سے کچھ کمتر بھی ہے۔ ماں کو اماں سے انتخاب کرنے میں غلطی ہوئی تو یہاں کے دن گزار لو انہیں پیار کر لو۔ ماں باپ کی عزت رکھو طلاق مت دو۔ اگر تمہاری بیٹی کے ساتھ ایسا ہو جائے کہ داماد زیادہ حسین ہو تو تم کیا چاہو گے کیا تمہاری بیٹی کو وہ طلاق دے دے، پس اگر تم اپنی بیوی کو پیار دو گے تو اس کی جزا اللہ تمہیں دے گا اور قیامت کے دن ہماری مسلمان بیویوں کو اللہ تعالیٰ حوروں سے زیادہ حسین کر دیں گے۔ یہ حضور صلی اللہ علیہ وسلم کا ارشاد ہے روح المعانی میں موجود ہے۔\n\nہم لوگ پردیس میں ہیں اسٹیشن پر اعلیٰ درجہ کی چائے مت تلاش کرو۔ چائے والا ریلوے اسٹیشن پر اعلان کرتا ہے چائے والا، چائے والا، لیکن وہی گرم پانی دے گا۔ اس طرح پان، بیڑی، سگریٹ۔ آپ ہندوستان یا پاکستان کی ریلوے میں سفر کریں تو ایسی آوازیں ملیں گی مگر وہ پان نہیں ملے گا جو آپ کے گھر میں ملے گا۔ دنیا بھی پلیٹ فارم ہے۔ جیسی مل جائے اس پر راضی رہو کسی کو اذیت مت پہنچاؤ۔ خاص کر ماں باپ کی عزت کرو دُنیا میں بھی خوش رہو گے اور کبھی کبھی اپنی فیکٹری اور کارخانوں سے وقت نکال کر خانقاہوں میں اللہ والوں کے پاس جاؤ درد بھرے دل سے کہتا ہوں یہی چاہتا ہوں کہ اللہ تعالیٰ میری آہ و فغاں کو میری محبت کے درد کو جو اللہ نے بغیر استحقاق"
+    },
+    {
+      "page": 56,
+      "image": "pages/page-0056.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 100286,
+      "text": "تعمیر وطن آخرت\n۵۳\n\nاختر کو بخشا ہے سارے عالم میں اس کے نشر کا انتظام فرمائے اور یہ دولت کہاں سے ملی، نصیحت کرتا ہوں؎\nمری زندگی کا حاصل مری زیست کا سہارا\nترے عاشقوں میں جینا ترے عاشقوں میں مرنا\nزندگی کا مزہ اگر لینا چاہتے ہو تو اللہ کے عاشقوں میں کچھ دن جینا سیکھ لو؎\nمجھے کچھ خبر نہیں تھی تیرا درد کیا ہے یا رب\nترے عاشقوں سے سیکھا ترے سنگِ در پہ مرنا\nاللہ کے عاشقوں سے سیکھا ہے۔ ورنہ اختر بھی آج طبیہ کالج سے پڑھ کر آپ کو گل بنفشہ دیتا اور صبح ہی صبح کسی کا قارورہ (پیشاب) دیکھتا۔ اللہ کا شکر ہے قارورہ دیکھنے کے بجائے اللہ کی محبت کا درد سارے عالم میں پیش کر رہا ہوں کہ؎\nشاہوں کے سروں میں تاجِ گراں سے دردِ سر اکثر رہتا ہے\nاور اہلِ صفا کے سینوں میں ایک نور کا دریا بہتا ہے\nیہی اللہ زمین کے اوپر بھی کام آئے گا زمین کے اندر بھی۔\n\nسُکھ میں اللہ کو بھولنے کا انجام | کلفٹن کراچی کے ایک بڑے رئیس نے کہا ہم روزہ، نماز نہیں جانتے ہمارے پاس اتنی دولت ہے کہ سات پشت تک کھائے گی۔ بس اس کے بعد ہی اللہ کا غضب آیا اس کے پیٹ میں کینسر پیدا کر دیا اور ایک تولہ جو کا پانی نلکی کے ذریعہ دیا جاتا تھا۔ گلے میں بھی کینسر کا اثر ہوا کوئی چیز کھا نہیں سکتا تھا اور سوکھ کر ختم ہو گیا۔"
+    },
+    {
+      "page": 57,
+      "image": "pages/page-0057.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 108086,
+      "text": "تعمیر وطن آخرت\n۵۴\n\nسُکھ میں اللہ کو یاد رکھنے کا انعام | میرے دوستو! اللہ سے ڈر کر رہو، حضور صلی اللہ علیہ وسلم فرماتے ہیں: اُذْکُرُوا اللّٰہَ فِی الرَّخَاءِ یَذْکُرْکُمْ فِی الشِّدَّۃِ اللہ کو سکھ میں یاد کرو تاکہ دُکھ میں اللہ تعالیٰ تم کو یاد رکھے اور اگر سکھ میں عیش و عیاشی اور بد معاشی اور اوباشی میں لگے رہے تو پھر سمجھ لو زندگی ضائع ہو رہی ہے۔\n\nبتاؤ زندگی کی کیا قیمت ہے؟ اگر تم نے زندگی کو مٹی کی عورتوں، مٹی کے سموسے، مٹی کے کباب پر فدا کیا تو زندگی کی قیمت مٹی ہی رہے گی اور اگر اس مٹی کو اللہ پر فدا کیا تو پھر اس کی قیمت ہوگی، پھر یہ مٹی قیمتی ہو جائے گی۔\n\nعلامہ سید سلیمان ندوی رحمۃ اللہ علیہ فرماتے ہیں کہ اے فیکٹری والو اور پہلوانو! اور اے وزارت کی کرسیوں پر بیٹھنے والو تمہاری کوئی قیمت نہیں۔ قیامت کے دن غلاموں کی قیمت اللہ لگائے گا پھر یہ شعر پڑھا؎\nہم ایسے رہے یا کہ ویسے رہے\nوہاں دیکھنا ہے کہ کیسے رہے\nحُسن کی شکلیں بگڑتی رہتی ہیں ان سے دل نہ لگاؤ۔ علی گڑھ کے ایک بزرگ کا شعر سنئے؎\nگیا حُسن خوباں دل خواہ کا\nہمیشہ رہے نام اللہ کا\n\nدُعا کیجئے کہ اللہ تعالیٰ میرے اس درسِ تفسیر کو اور درد بھرے دل سے جو بیان کرایا اسے قبول فرمائیں۔ میری زبان کو اور دوستوں کے کان کو قبول فرما کر ہم سب کو پورا مقبول و محبوب بنائیں۔ وَاٰخِرُ دَعْوَانَا اَنِ الْحَمْدُ لِلّٰہِ رَبِّ الْعٰلَمِیْنَ o"
+    }
+  ]
+}
