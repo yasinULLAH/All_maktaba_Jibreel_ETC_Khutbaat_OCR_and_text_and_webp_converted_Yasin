@@ -75,6 +75,7 @@ def fingerprint_items(items):
     return h.hexdigest(), total_bytes
 
 def build_bundle_zip(items, zip_path):
+    zip_path.parent.mkdir(parents=True, exist_ok=True)
     t0 = time.time()
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=6, allowZip64=True) as zf:
         for rel, full in items:
@@ -102,7 +103,7 @@ def fetch_existing_state(dataset_id, tmpdir):
         try:
             return json.loads(sf.read_text(encoding="utf-8")), True
         except Exception:
-            return {"schema_version": "1.0", "bundles": {}, "release_assets": {}}, True
+            return {"schema_version": "2.0", "items": {}, "release_assets": {}}, True
     status = subprocess.run(
         ["kaggle", "datasets", "status", dataset_id],
         stdout=subprocess.PIPE,
@@ -111,7 +112,7 @@ def fetch_existing_state(dataset_id, tmpdir):
         encoding="utf-8",
         errors="replace",
     )
-    return {"schema_version": "1.0", "bundles": {}, "release_assets": {}}, status.returncode == 0
+    return {"schema_version": "2.0", "items": {}, "release_assets": {}}, status.returncode == 0
 
 def list_github_releases(repo, token):
     url = f"https://api.github.com/repos/{repo}/releases?per_page=100"
@@ -159,27 +160,215 @@ def download_url_with_progress(url, dest_path, token):
     if proc.returncode != 0:
         raise RuntimeError(f"curl download failed (rc={proc.returncode}) for {url}")
 
-def build_data_bundles():
-    specs = []
-    meta_items = collect_files([
-        "maktaba/catalog.json",
-        "maktaba/toc_index.json",
-        "maktaba/excluded_log.json",
-        "maktaba/batch_registry.json",
-        "maktaba/extra_sources",
-        "maktaba/catalogs_by_batch",
-    ])
-    if meta_items:
-        specs.append(("maktaba_core_meta.zip", meta_items))
+def get_live_stats():
+    main_stats = {
+        "books": 0, "pages": 0, "text_pages": 0, "blank_pages": 0,
+        "chars": 0, "toc_entries": 0, "webp_files": 0, "webp_gb": 0.0,
+        "excluded_logged": 0, "ufffd": 0, "devanagari_pages": 0,
+        "fence_pages": 0, "watermark_pages": 0,
+    }
+    audit_path = BASE / "reports" / "audit_report.json"
+    if audit_path.exists():
+        ar = json.loads(audit_path.read_text(encoding="utf-8"))
+        t = ar.get("totals", {})
+        main_stats.update({
+            "books": int(t.get("books", 0)),
+            "pages": int(t.get("pages", 0)),
+            "text_pages": int(t.get("text_pages", 0)),
+            "blank_pages": int(t.get("blank_pages", 0)),
+            "chars": int(t.get("chars", 0)),
+            "toc_entries": int(t.get("toc_entries", 0)),
+            "webp_files": int(t.get("webp_files", 0)),
+            "webp_gb": round(float(t.get("webp_bytes", 0)) / (1024 ** 3), 2),
+            "excluded_logged": int(ar.get("total_excluded_logged", 0)),
+            "ufffd": int(t.get("ufffd", 0)),
+            "devanagari_pages": int(t.get("devanagari_pages", 0)),
+            "fence_pages": int(t.get("fence_pages", 0)),
+            "watermark_pages": int(t.get("watermark_pages", 0)),
+        })
+    mj_cats = {}
+    mj_root = BASE / "maktaba_jibreel_categories"
+    if mj_root.exists():
+        for d in sorted(mj_root.iterdir()):
+            if not d.is_dir() or not re.match(r"^\d{2}_", d.name) or d.name == "00_SHARED_SCRIPTS":
+                continue
+            ar_p = d / "reports" / "audit_report.json"
+            cat_p = d / "maktaba" / "catalog.json"
+            if ar_p.exists():
+                t = json.loads(ar_p.read_text(encoding="utf-8")).get("totals", {})
+                if t.get("books", 0):
+                    mj_cats[d.name] = {
+                        "books": int(t.get("books", 0)),
+                        "pages": int(t.get("pages", 0)),
+                        "chars": int(t.get("chars", 0)),
+                        "toc_entries": int(t.get("toc_entries", 0)),
+                    }
+            elif cat_p.exists():
+                c = json.loads(cat_p.read_text(encoding="utf-8"))
+                nb = int(c.get("total_books", len(c.get("books", []))))
+                if nb:
+                    mj_cats[d.name] = {"books": nb, "pages": 0, "chars": 0, "toc_entries": 0}
+    return main_stats, mj_cats
 
-    rep_items = collect_files([
-        "reports/audit_report.json",
-        "reports/github_releases_progress.json",
-        "reports/empty_pages_ranges.json",
-        "reports/remain_acc5a_sources.json",
-    ])
-    if rep_items:
-        specs.append(("reports_metadata.zip", rep_items))
+def build_readme(dataset_slug, main_stats, mj_cats, rel_count, rel_gib, repo_url):
+    mj_rows = "\n".join(
+        f"| `{k}` | {v['books']:,} | {v['pages']:,} | {v['chars']/1e6:.2f}M | {v['toc_entries']:,} |"
+        for k, v in sorted(mj_cats.items())
+    ) or "| *(expansion in progress)* | 0 | 0 | 0.00M | 0 |"
+
+    return f"""# Maktaba v2.0 — Urdu & Arabic Islamic Digital Library (OCR Corpus)
+
+A curated, schema-normalized **Urdu & Arabic Islamic digital library** digitized via multimodal vision OCR and verified local Unicode extraction, featuring page-level text, hierarchical **4-language Tables of Contents** (Urdu, English, Arabic, Roman Urdu), cover images, quality audit logs, and optional page-scan WebP archives.
+
+- **Source Repository:** {repo_url}
+- **Dataset ID:** `{dataset_slug}`
+- **Last Synced:** `{now_iso()}`
+- **Schema Version:** `2.0`
+
+---
+
+## Corpus Summary
+
+| Metric | Main Maktaba (`maktaba/`) |
+| :--- | ---: |
+| **Volumes (Books)** | **{main_stats['books']:,}** |
+| **Total Pages** | **{main_stats['pages']:,}** |
+| **Text Pages** | **{main_stats['text_pages']:,}** |
+| **Marked Blank Pages** | **{main_stats['blank_pages']:,}** |
+| **Unicode Characters** | **{main_stats['chars']/1e6:.2f}M** ({main_stats['chars']:,}) |
+| **Core 4-Language TOC Entries** | **{main_stats['toc_entries']:,}** |
+| **Page WebPs (in GitHub Releases)** | **{main_stats['webp_files']:,}** ({main_stats['webp_gb']:.2f} GiB) |
+| **Logged Exclusions** | **{main_stats['excluded_logged']:,}** |
+| **Bundled Release Assets in This Version** | **{rel_count}** ({rel_gib:.2f} GiB) |
+
+### Maktaba Jibreel Expansion Categories Included
+
+| Category | Volumes | Pages | Characters | TOC Entries |
+| :--- | ---: | ---: | ---: | ---: |
+{mj_rows}
+
+---
+
+## Quality Guarantees
+
+Automated auditing enforces strict text cleanliness across every volume:
+
+| Check | Violations |
+| :--- | ---: |
+| Replacement characters (`U+FFFD`) | **{main_stats['ufffd']}** |
+| Devanagari script leakage (`U+0900–U+097F`) | **{main_stats['devanagari_pages']}** |
+| Markdown code fences (`` ``` ``) | **{main_stats['fence_pages']}** |
+| Scan website watermarks | **{main_stats['watermark_pages']}** |
+
+---
+
+## Directory Structure
+
+```text
+├── README.md                              # This dataset card
+├── manifest.json                          # Complete file inventory with byte sizes & SHA-256 checksums
+├── kaggle_sync_state.json                 # Incremental sync state tracker
+├── catalog/                               # Directly loadable (no unzip required)
+│   ├── catalog.json                       # Unified master catalog of all extracted volumes
+│   ├── toc_index.json                     # Unified 4-language hierarchical TOC index
+│   ├── batch_registry.json                # Book slug -> source batch_id mapping
+│   ├── excluded_log.json                  # Categorized exclusions & provenance notes
+│   ├── audit_report.json                  # Latest integrity/quality audit report
+│   ├── github_releases_progress.json      # Live WebP Release asset tracker & SHA-256 sums
+│   ├── empty_pages_ranges.json            # Exact PDF page ranges of unmarked empty pages
+│   ├── remain_acc5a_sources.json          # Bibliographic lookup metadata
+│   └── extra_sources/
+│       ├── extra_toc_index.json           # Supplemental headings
+│       └── search_synonyms.json           # Urdu query expansion synonyms
+├── books_by_batch/                        # Per-batch ZIPs (book.json, full_text.txt, pages_meta.json, cover.webp)
+│   └── maktaba_books_<batch_id>.zip
+├── maktaba_jibreel/                       # Expansion category ZIPs (catalog, TOC, book.json, full_text.txt, partials)
+│   └── <category>_data.zip
+└── releases/                              # Optional WebP page-scan ZIP archives synced from GitHub Releases
+    └── <release_tag>/
+```
+
+---
+
+## Book JSON Schema (`v2.0`)
+
+Each volume inside `books_by_batch/*.zip` lives at `maktaba/books/<slug>/` with:
+- `book.json` — metadata (`slug`, 4-language titles & authors, `honorific_status`, `page_count`, `toc`, and `pages[]` with `page_number`, `printed_page`, `is_blank`, and clean Unicode `text`)
+- `full_text.txt` — plain UTF-8 page-marked text
+- `pages_meta.json` — per-page image dimensions and byte sizes (when supplied)
+- `cover.webp` — volume cover image
+
+---
+
+## Quickstart (Python)
+
+```python
+import json, zipfile
+from pathlib import Path
+import pandas as pd
+
+root = Path("/kaggle/input/maktaba-islamic-library-urdu-arabic")
+
+catalog = json.loads((root / "catalog" / "catalog.json").read_text(encoding="utf-8"))
+books_df = pd.DataFrame(catalog["books"])
+print(books_df[["slug", "title_urdu", "title_english", "page_count", "text_char_count"]].head())
+
+toc = json.loads((root / "catalog" / "toc_index.json").read_text(encoding="utf-8"))
+toc_df = pd.DataFrame(toc)
+print("Total TOC rows:", len(toc_df))
+
+with zipfile.ZipFile(root / "books_by_batch" / "maktaba_books_remain_acc5c.zip") as zf:
+    book_files = [n for n in zf.namelist() if n.endswith("/book.json")]
+    sample = json.loads(zf.read(book_files[0]).decode("utf-8"))
+    print(sample["title_english"], "->", len(sample["pages"]), "pages")
+```
+
+---
+
+## Scholarly & Domain Conventions
+
+- **Honorific accuracy:** Traditional honorifics are preserved faithfully — `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` for deceased scholars and `حفظہ اللہ` / `Hafizahullah` for living scholars.
+- **Unicode integrity:** Arabic/Urdu diacritics (harakaat) and authentic orthography are retained in `book.json` and `full_text.txt`.
+- **Source attribution & licensing:** Shared for non-commercial scholarly research, digital humanities, and Urdu/Arabic NLP (`CC-BY-NC-4.0`). Original book copyrights remain with their respective authors and publishers.
+
+---
+
+## Citation
+
+```bibtex
+@dataset{{ullah_maktaba_v2,
+  author    = {{Yasin Ullah}},
+  title     = {{Maktaba v2.0: Urdu and Arabic Islamic Digital Library OCR Corpus}},
+  year      = {{2026}},
+  publisher = {{Kaggle}},
+  url       = {{https://www.kaggle.com/datasets/{dataset_slug}}}
+}}
+```
+"""
+
+def build_raw_catalog_copies():
+    copies = [
+        ("catalog/catalog.json", BASE / "maktaba" / "catalog.json"),
+        ("catalog/toc_index.json", BASE / "maktaba" / "toc_index.json"),
+        ("catalog/batch_registry.json", BASE / "maktaba" / "batch_registry.json"),
+        ("catalog/excluded_log.json", BASE / "maktaba" / "excluded_log.json"),
+        ("catalog/audit_report.json", BASE / "reports" / "audit_report.json"),
+        ("catalog/github_releases_progress.json", BASE / "reports" / "github_releases_progress.json"),
+        ("catalog/empty_pages_ranges.json", BASE / "reports" / "empty_pages_ranges.json"),
+        ("catalog/remain_acc5a_sources.json", BASE / "reports" / "remain_acc5a_sources.json"),
+    ]
+    extra_dir = BASE / "maktaba" / "extra_sources"
+    if extra_dir.exists():
+        for f in sorted(extra_dir.iterdir()):
+            if f.is_file():
+                copies.append((f"catalog/extra_sources/{f.name}", f))
+    return [(rel, src) for rel, src in copies if src.exists()]
+
+def build_bundle_specs():
+    specs = []
+    cb = collect_files(["maktaba/catalogs_by_batch"])
+    if cb:
+        specs.append(("catalog/catalogs_by_batch.zip", cb))
 
     reg_path = BASE / "maktaba" / "batch_registry.json"
     books_dir = BASE / "maktaba" / "books"
@@ -193,39 +382,21 @@ def build_data_bundles():
         for bid in sorted(by_batch):
             items = collect_files(by_batch[bid])
             if items:
-                specs.append((f"maktaba_books_{bid}.zip", items))
+                specs.append((f"books_by_batch/maktaba_books_{bid}.zip", items))
 
     mj_root = BASE / "maktaba_jibreel_categories"
     if mj_root.exists():
         for cat_dir in sorted(mj_root.iterdir()):
-            if cat_dir.is_dir() and re.match(r"^\d{2}_", cat_dir.name):
+            if cat_dir.is_dir() and re.match(r"^\d{2}_", cat_dir.name) and cat_dir.name != "00_SHARED_SCRIPTS":
                 mk = cat_dir / "maktaba"
                 if mk.exists():
-                    items = collect_files([f"maktaba_jibreel_categories/{cat_dir.name}/maktaba", f"maktaba_jibreel_categories/{cat_dir.name}/reports"])
+                    items = collect_files([
+                        f"maktaba_jibreel_categories/{cat_dir.name}/maktaba",
+                        f"maktaba_jibreel_categories/{cat_dir.name}/reports",
+                    ])
                     if items:
-                        specs.append((f"mj_{cat_dir.name}_data.zip", items))
+                        specs.append((f"maktaba_jibreel/{cat_dir.name}_data.zip", items))
     return specs
-
-def build_summary_stats():
-    stats = {"generated_at": now_iso(), "libraries": {}}
-    mc = BASE / "maktaba" / "catalog.json"
-    if mc.exists():
-        d = json.loads(mc.read_text(encoding="utf-8"))
-        stats["libraries"]["main_maktaba"] = {
-            "total_books": d.get("total_books", len(d.get("books", []))),
-            "totals": d.get("totals", {}),
-        }
-    mj_root = BASE / "maktaba_jibreel_categories"
-    if mj_root.exists():
-        mj_stats = {}
-        for cat_dir in sorted(mj_root.iterdir()):
-            cat_json = cat_dir / "maktaba" / "catalog.json"
-            if cat_json.exists():
-                d = json.loads(cat_json.read_text(encoding="utf-8"))
-                mj_stats[cat_dir.name] = {"total_books": d.get("total_books", len(d.get("books", [])))}
-        if mj_stats:
-            stats["libraries"]["maktaba_jibreel"] = mj_stats
-    return stats
 
 def run_kaggle_with_progress(cmd):
     proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, bufsize=0)
@@ -263,31 +434,44 @@ def main():
     args = parser.parse_args()
 
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
+    repo_url = f"https://github.com/{args.repo}"
     print(f"=== Kaggle Sync | dataset={args.dataset_slug} | mode={args.mode} | include_releases={args.include_releases} | dry_run={args.dry_run} ===", flush=True)
 
     with tempfile.TemporaryDirectory() as td:
         tmpdir = Path(td)
-        state, exists = ({"schema_version": "1.0", "bundles": {}, "release_assets": {}}, False)
+        state, exists = ({"schema_version": "2.0", "items": {}, "release_assets": {}}, False)
         if not args.dry_run:
             prev_state, exists = fetch_existing_state(args.dataset_slug, tmpdir)
             if args.mode == "incremental":
                 state = prev_state
-        state.setdefault("bundles", {})
+        state.setdefault("items", {})
         state.setdefault("release_assets", {})
 
-        specs = build_data_bundles()
-        new_bundles = {}
+        raw_copies = build_raw_catalog_copies()
+        specs = build_bundle_specs()
+        new_items_state = {}
         changed_count = 0
-        for name, items in specs:
-            fp, raw_bytes = fingerprint_items(items)
-            prev = state["bundles"].get(name, {})
-            is_changed = args.mode == "full" or prev.get("fingerprint") != fp
-            if is_changed:
+
+        for rel, src in raw_copies:
+            fp = sha256_file(src)
+            sz = src.stat().st_size
+            prev = state["items"].get(rel, {})
+            if args.mode == "full" or prev.get("fingerprint") != fp:
                 changed_count += 1
-                print(f"  CHANGED {name} ({len(items):,} files, {raw_bytes/1024/1024:.1f} MiB raw)", flush=True)
+                print(f"  CHANGED {rel} ({sz/1024/1024:.2f} MiB)", flush=True)
             else:
-                print(f"  UNCHANGED {name} ({len(items):,} files)", flush=True)
-            new_bundles[name] = {"fingerprint": fp, "files": len(items), "raw_bytes": raw_bytes}
+                print(f"  UNCHANGED {rel}", flush=True)
+            new_items_state[rel] = {"fingerprint": fp, "bytes": sz}
+
+        for rel, items in specs:
+            fp, raw_bytes = fingerprint_items(items)
+            prev = state["items"].get(rel, {})
+            if args.mode == "full" or prev.get("fingerprint") != fp:
+                changed_count += 1
+                print(f"  CHANGED {rel} ({len(items):,} files, {raw_bytes/1024/1024:.1f} MiB raw)", flush=True)
+            else:
+                print(f"  UNCHANGED {rel} ({len(items):,} files)", flush=True)
+            new_items_state[rel] = {"fingerprint": fp, "files": len(items), "raw_bytes": raw_bytes}
 
         rel_assets = []
         rel_changed = 0
@@ -301,7 +485,7 @@ def main():
                 tag = rel.get("tag_name", "")
                 for a in sorted(rel.get("assets", []), key=lambda x: x.get("name", "")):
                     if total_rel_bytes + a["size"] > runner_cap:
-                        print(f"  DISK/CAP SKIP {tag}/{a['name']} ({a['size']/1024/1024:.1f} MiB exceeds budget — keep large WebPs on GitHub Releases/Drive)", flush=True)
+                        print(f"  DISK/CAP SKIP {tag}/{a['name']} ({a['size']/1024/1024:.1f} MiB exceeds budget)", flush=True)
                         continue
                     total_rel_bytes += a["size"]
                     key = f"{tag}/{a['name']}"
@@ -316,46 +500,69 @@ def main():
             return
 
         if args.dry_run:
-            print(f"Dry-run summary: {changed_count}/{len(specs)} data bundles changed, {rel_changed}/{len(rel_assets)} release assets changed, dataset_exists={exists}", flush=True)
+            print(f"Dry-run summary: {changed_count}/{len(raw_copies)+len(specs)} data items changed, {rel_changed}/{len(rel_assets)} release assets changed, dataset_exists={exists}", flush=True)
             return
 
         ds_dir = tmpdir / "dataset"
         ds_dir.mkdir(parents=True, exist_ok=True)
+        main_stats, mj_cats = get_live_stats()
+        rel_gib = total_rel_bytes / (1024 ** 3)
+        readme_text = build_readme(args.dataset_slug, main_stats, mj_cats, len(rel_assets), rel_gib, repo_url)
+        (ds_dir / "README.md").write_text(readme_text, encoding="utf-8")
 
-        owner_part = args.dataset_slug.split("/", 1)[0]
-        title = "Maktaba Urdu & Arabic Islamic Digital Library"
+        subtitle = f"{main_stats['books']} Urdu/Arabic Books, {main_stats['pages']//1000}K Pages, {main_stats['chars']/1e6:.0f}M Chars"[:80]
         meta = {
-            "title": title,
+            "title": "Maktaba Urdu & Arabic Islamic Digital Library",
             "id": args.dataset_slug,
+            "subtitle": subtitle,
+            "description": readme_text,
             "licenses": [{"name": "CC-BY-NC-4.0"}],
-            "keywords": ["urdu", "arabic", "islamic", "ocr", "nlp", "books", "tafseer"],
-            "description": "Normalized Urdu/Arabic Islamic digital library OCR corpus (schema v2.0 metadata, catalogs, 4-language TOCs, full Unicode text, covers, and optional WebP scan archives).",
+            "keywords": ["urdu", "arabic", "nlp", "ocr", "books", "text", "corpus", "multilingual"],
         }
         (ds_dir / "dataset-metadata.json").write_text(json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")
-        (ds_dir / "README_STATS.json").write_text(json.dumps(build_summary_stats(), indent=2, ensure_ascii=False), encoding="utf-8")
 
-        for name, items in specs:
-            build_bundle_zip(items, ds_dir / name)
+        manifest_files = []
+        for rel, src in raw_copies:
+            dst = ds_dir / rel
+            dst.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(src, dst)
+            manifest_files.append({"path": rel, "bytes": dst.stat().st_size, "sha256": new_items_state[rel]["fingerprint"]})
+
+        for rel, items in specs:
+            dst = ds_dir / rel
+            sz = build_bundle_zip(items, dst)
+            manifest_files.append({"path": rel, "bytes": sz, "sha256": sha256_file(dst), "source_files": len(items)})
 
         new_rel_state = {}
         for idx, (tag, a, key) in enumerate(rel_assets, 1):
             out_dir = ds_dir / "releases" / tag
             out_dir.mkdir(parents=True, exist_ok=True)
+            dst = out_dir / a["name"]
             print(f"\n[Download Release {idx}/{len(rel_assets)}] {key} ({a['size']/1024/1024:.1f} MiB)", flush=True)
-            download_url_with_progress(a["browser_download_url"], out_dir / a["name"], token)
+            download_url_with_progress(a["browser_download_url"], dst, token)
+            manifest_files.append({"path": f"releases/{key}", "bytes": dst.stat().st_size, "sha256": sha256_file(dst)})
             new_rel_state[key] = {"id": a.get("id"), "size": a["size"], "updated_at": a.get("updated_at"), "synced_at": now_iso()}
 
+        manifest = {
+            "schema_version": "2.0",
+            "generated_at": now_iso(),
+            "dataset_id": args.dataset_slug,
+            "source_repository": repo_url,
+            "stats": {"main_maktaba": main_stats, "maktaba_jibreel": mj_cats},
+            "files": manifest_files,
+        }
+        (ds_dir / "manifest.json").write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
+
         new_state = {
-            "schema_version": "1.0",
+            "schema_version": "2.0",
             "updated_at": now_iso(),
             "dataset_id": args.dataset_slug,
-            "owner": owner_part,
-            "bundles": new_bundles,
+            "items": new_items_state,
             "release_assets": new_rel_state,
         }
         (ds_dir / "kaggle_sync_state.json").write_text(json.dumps(new_state, indent=2, ensure_ascii=False), encoding="utf-8")
 
-        notes = args.version_notes.strip() or f"Automated sync ({args.mode}): {changed_count} changed bundles, {rel_changed} changed release assets"
+        notes = args.version_notes.strip() or f"Maktaba v2.0 update: {main_stats['books']} books, {main_stats['pages']:,} pages, {changed_count} changed data items, {len(rel_assets)} release assets"
         if exists:
             print(f"\nUploading new version of {args.dataset_slug}...", flush=True)
             run_kaggle_with_progress(["kaggle", "datasets", "version", "-p", str(ds_dir), "-m", notes, "-r", "zip"])

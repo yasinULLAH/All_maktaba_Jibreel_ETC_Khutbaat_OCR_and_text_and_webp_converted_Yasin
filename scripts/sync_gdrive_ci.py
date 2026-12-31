@@ -228,7 +228,7 @@ def build_bundle_specs():
         if top_mj:
             specs.append(("bundles/mj_00_master_and_scripts.zip", collect_files(top_mj)))
         for cat_dir in sorted(mj_root.iterdir()):
-            if cat_dir.is_dir() and re.match(r"^\d{2}_", cat_dir.name):
+            if cat_dir.is_dir() and re.match(r"^\d{2}_", cat_dir.name) and cat_dir.name != "00_SHARED_SCRIPTS":
                 items = collect_files([f"maktaba_jibreel_categories/{cat_dir.name}"])
                 if items:
                     specs.append((f"bundles/mj_{cat_dir.name}.zip", items))
