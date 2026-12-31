@@ -161,13 +161,26 @@ def build_zip(items, zip_path):
     print(f"  PACKED {zip_path.name}: {len(items)} books, {count:,} webps, {sz/1024/1024:.1f} MiB in {time.time()-t0:.1f}s")
     return sz, sha, count
 
+def format_curl_progress(line):
+    parts = line.split()
+    if len(parts) < 12 or not parts[0].isdigit():
+        return None
+    pct = int(parts[0])
+    total = parts[1]
+    xferd = parts[5]
+    avg_spd = parts[7]
+    spent = parts[9]
+    left = parts[10]
+    cur_spd = parts[11]
+    return pct, f"  [{pct:3d}%]  {xferd:>7s} / {total:<7s} | avg {avg_spd:>6s}/s  cur {cur_spd:>6s}/s | spent {spent} | ETA {left}"
+
 def upload_asset_curl(rid, asset_path, token):
     name = asset_path.name
     url = f"https://uploads.github.com/repos/{OWNER}/{REPO}/releases/{rid}/assets?name={name}"
     for attempt in range(1, 4):
         t0 = time.time()
         print(f"  UPLOAD {name} (attempt {attempt}/3)...", flush=True)
-        proc = subprocess.run([
+        proc = subprocess.Popen([
             "curl.exe", "-o", "NUL",
             "-w", "%{http_code}",
             "-X", "POST",
@@ -175,8 +188,31 @@ def upload_asset_curl(rid, asset_path, token):
             "-H", "Content-Type: application/octet-stream",
             "--data-binary", f"@{asset_path}",
             url,
-        ], stdout=subprocess.PIPE, stderr=None, text=True, encoding="utf-8", errors="replace")
-        code = proc.stdout.strip()
+        ], stdout=subprocess.PIPE, stderr=subprocess.PIPE, bufsize=0)
+        buf = bytearray()
+        last_print = 0.0
+        last_pct = -1
+        while True:
+            ch = proc.stderr.read(1)
+            if not ch:
+                break
+            if ch in (b"\r", b"\n"):
+                line = buf.decode("utf-8", errors="replace").strip()
+                if line:
+                    parsed = format_curl_progress(line)
+                    if parsed:
+                        pct, msg = parsed
+                        now = time.time()
+                        if now - last_print >= 10.0 or pct == 100 or (pct - last_pct >= 5):
+                            print(msg, flush=True)
+                            last_print = now
+                            last_pct = pct
+                buf.clear()
+            else:
+                buf.extend(ch)
+        stdout_out = proc.stdout.read().decode("utf-8", errors="replace")
+        proc.wait()
+        code = stdout_out.strip()
         if proc.returncode == 0 and code == "201":
             mb = asset_path.stat().st_size / 1024 / 1024
             el = max(time.time() - t0, 0.1)

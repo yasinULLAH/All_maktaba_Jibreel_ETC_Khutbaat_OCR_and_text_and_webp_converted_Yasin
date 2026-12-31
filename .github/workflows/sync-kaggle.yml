@@ -1,0 +1,104 @@
+name: Sync to Kaggle Dataset (Manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      dataset_slug:
+        description: Kaggle dataset ID (owner/slug)
+        type: string
+        required: true
+        default: yasinullah/maktaba-islamic-library-urdu-arabic
+      mode:
+        description: Sync mode (incremental skips upload if unchanged)
+        type: choice
+        required: true
+        default: incremental
+        options:
+          - incremental
+          - full
+      include_releases:
+        description: Also include GitHub Release WebP archives (up to 90 GiB safety cap)
+        type: boolean
+        required: true
+        default: true
+      dry_run:
+        description: List what would be synced without uploading
+        type: boolean
+        required: true
+        default: false
+      version_notes:
+        description: Optional Kaggle dataset version notes
+        type: string
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-kaggle
+  cancel-in-progress: false
+
+jobs:
+  sync-kaggle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Kaggle CLI
+        run: pip install --quiet --upgrade kaggle
+
+      - name: Configure Kaggle credentials securely
+        env:
+          KAGGLE_CREDENTIALS_JSON: ${{ secrets.KAGGLE_CREDENTIALS_JSON }}
+          KAGGLE_ACCESS_TOKEN: ${{ secrets.KAGGLE_ACCESS_TOKEN }}
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+        run: |
+          mkdir -p "$HOME/.kaggle"
+          if [ -n "$KAGGLE_CREDENTIALS_JSON" ]; then
+            printf '%s\n' "$KAGGLE_CREDENTIALS_JSON" > "$HOME/.kaggle/credentials.json"
+            chmod 600 "$HOME/.kaggle/credentials.json"
+          fi
+          if [ -n "$KAGGLE_ACCESS_TOKEN" ]; then
+            printf '%s' "$KAGGLE_ACCESS_TOKEN" > "$HOME/.kaggle/access_token"
+            chmod 600 "$HOME/.kaggle/access_token"
+          fi
+          if [ -z "$KAGGLE_CREDENTIALS_JSON" ] && [ -z "$KAGGLE_ACCESS_TOKEN" ]; then
+            if [ -n "$KAGGLE_USERNAME" ] && [ -n "$KAGGLE_KEY" ]; then
+              python -c 'import json,os; json.dump({"username":os.environ["KAGGLE_USERNAME"],"key":os.environ["KAGGLE_KEY"]}, open(os.path.expanduser("~/.kaggle/kaggle.json"),"w"))'
+              chmod 600 "$HOME/.kaggle/kaggle.json"
+            else
+              echo "ERROR: Set KAGGLE_CREDENTIALS_JSON/KAGGLE_ACCESS_TOKEN or KAGGLE_USERNAME/KAGGLE_KEY secrets"
+              exit 1
+            fi
+          fi
+
+      - name: Run intelligent Kaggle sync
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.include_releases }}" = "true" ]; then
+            EXTRA="$EXTRA --include-releases"
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            EXTRA="$EXTRA --dry-run"
+          fi
+          python -u scripts/sync_kaggle_ci.py \
+            --dataset-slug "${{ inputs.dataset_slug }}" \
+            --repo "${{ github.repository }}" \
+            --mode "${{ inputs.mode }}" \
+            --version-notes "${{ inputs.version_notes }}" \
+            $EXTRA
+
+      - name: Cleanup credentials
+        if: always()
+        run: rm -rf "$HOME/.kaggle"

@@ -1,0 +1,90 @@
+name: Sync to Google Drive (Manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Sync mode (incremental skips unchanged bundles & release assets)
+        type: choice
+        required: true
+        default: incremental
+        options:
+          - incremental
+          - full
+      include_releases:
+        description: Also sync GitHub Release assets (WebPs, manifests, checksums)
+        type: boolean
+        required: true
+        default: true
+      dry_run:
+        description: List what would be synced without uploading
+        type: boolean
+        required: true
+        default: false
+      remote_dir:
+        description: Target folder name inside Google Drive
+        type: string
+        required: true
+        default: All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin
+
+permissions:
+  contents: read
+
+concurrency:
+  group: sync-gdrive
+  cancel-in-progress: false
+
+jobs:
+  sync-gdrive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install rclone
+        run: |
+          curl -fsSL https://downloads.rclone.org/rclone-current-linux-amd64.zip -o /tmp/rclone.zip
+          unzip -q /tmp/rclone.zip -d /tmp/rclone_extract
+          sudo install -m 755 /tmp/rclone_extract/rclone-*-linux-amd64/rclone /usr/local/bin/rclone
+          rm -rf /tmp/rclone.zip /tmp/rclone_extract
+          rclone version | head -n 1
+
+      - name: Configure rclone securely
+        env:
+          RCLONE_CONFIG_SECRET: ${{ secrets.RCLONE_CONFIG }}
+        run: |
+          if [ -z "$RCLONE_CONFIG_SECRET" ]; then
+            echo "ERROR: Missing repository secret RCLONE_CONFIG"
+            exit 1
+          fi
+          mkdir -p "$HOME/.config/rclone"
+          printf '%s\n' "$RCLONE_CONFIG_SECRET" > "$HOME/.config/rclone/rclone.conf"
+          chmod 600 "$HOME/.config/rclone/rclone.conf"
+
+      - name: Run intelligent Google Drive sync
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.include_releases }}" = "true" ]; then
+            EXTRA="$EXTRA --include-releases"
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            EXTRA="$EXTRA --dry-run"
+          fi
+          python -u scripts/sync_gdrive_ci.py \
+            --remote gdrive \
+            --remote-dir "${{ inputs.remote_dir }}" \
+            --repo "${{ github.repository }}" \
+            --mode "${{ inputs.mode }}" \
+            $EXTRA
+
+      - name: Cleanup credentials
+        if: always()
+        run: rm -f "$HOME/.config/rclone/rclone.conf"
