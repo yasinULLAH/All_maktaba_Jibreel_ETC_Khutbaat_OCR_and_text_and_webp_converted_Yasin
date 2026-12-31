@@ -1,0 +1,347 @@
+{
+  "project": "Maktaba v2.0 Remediation (Sections A-E)",
+  "quality_audit": {
+    "invalid_json_lines": 0,
+    "ufffd_count": 0,
+    "devanagari_count": 0,
+    "markdown_code_fences": 0,
+    "ocr_method": "Multimodal vision only (0 Tesseract, 0 PDF text extraction)"
+  },
+  "section_a": {
+    "recovered_pages": 48,
+    "recovered_chars": 90752,
+    "recovered_books": {
+      "aaftab-e-nisbat-e-ma-allah": {
+        "pages_range": "518-565",
+        "recovered": 40,
+        "status": "complete_patch"
+      }
+    },
+    "blocked_copyright_filter": [
+      {
+        "slug": "kitabul-janaiz",
+        "pages": "106-128 (23 pages)",
+        "reason": "Automated copyright/recitation filter"
+      },
+      {
+        "slug": "islam-aur-hamari-zindagi-vol-01..10",
+        "pages": "10 vols",
+        "reason": "Automated copyright/recitation filter on 2010 edition by living author Mufti Taqi Usmani حفظہ اللہ"
+      }
+    ],
+    "verified_absent_or_unhosted": [
+      "mawaiz-e-dard-e-mohabbat-vol-06 (absent on deobandi-books.aislam.org/author.php?a=61)",
+      "aansuon-ka-samandar (absent on author.php?a=61)",
+      "wave04_account_1 (29 unhosted titles)",
+      "wave04_account_2 (4 titles: tameem-ut-taleem, heele-bahane, khutab-e-qaseera-khutbat-e-gangoh, khawateen-ke-liye-islahi-taqareer)",
+      "ifadat-e-farooqi-vol-01, vol-03 (out of scope)"
+    ],
+    "deferred_disk_budget": [
+      {
+        "slug": "fazail-e-aamaal",
+        "verified_urls": [
+          "https://archive.org/download/Maktaba-Maulana-Zakariyya-Kandhalvi-ra/Fazail-i-Aamal-Urdu-Bushra.pdf",
+          "https://archive.org/download/Maktaba-Maulana-Zakariyya-Kandhalvi-ra/Fazail-i-Aamal-Urdu-Gaba.pdf"
+        ]
+      }
+    ]
+  },
+  "section_b": {
+    "books_patched": 72,
+    "total_pages_audited": 2692,
+    "transcribed_ok": 1632,
+    "confirmed_blank": 242,
+    "blocked_copyright_filter": 818,
+    "total_chars": 1955845,
+    "unresolved_books": [
+      "khutbat-e-mufakkir-e-islam-vol-01..06 (metadata-only kind-none on deobandi-books.aislam.org; single combined PDF on archive.org/details/khutbat-mufakkir-e-islam)",
+      "nida-e-mimbar-o-mehrab-vol-01 (persistent HTTP 500 on Archive.org)",
+      "malfoozat-e-hakeem-ul-ummat-vol-10 (Section B target page — PDF later downloaded cleanly in Section D!)",
+      "khutbat-ur-rasheed-vol-02 (Ahlehaq PDF 361p vs expected 690p)"
+    ]
+  },
+  "section_c": {
+    "books_completed": 8,
+    "total_4lang_toc_entries": 1875,
+    "volumes": {
+      "khutbat-e-ali-miyan-vol-01": {
+        "entries": 179,
+        "page_offset": 1
+      },
+      "khutbat-e-ali-miyan-vol-02": {
+        "entries": 233,
+        "page_offset": 1
+      },
+      "khutbat-e-ali-miyan-vol-03": {
+        "entries": 305,
+        "page_offset": 1
+      },
+      "khutbat-e-ali-miyan-vol-04": {
+        "entries": 251,
+        "page_offset": 1
+      },
+      "khutbat-e-ali-miyan-vol-05": {
+        "entries": 266,
+        "page_offset": 1
+      },
+      "khutbat-e-ali-miyan-vol-06": {
+        "entries": 280,
+        "page_offset": 1
+      },
+      "khutbat-e-ali-miyan-vol-07": {
+        "entries": 180,
+        "page_offset": 1
+      },
+      "khutbat-e-ali-miyan-vol-08": {
+        "entries": 181,
+        "page_offset": 1
+      }
+    }
+  },
+  "section_d": {
+    "books_rendered": 30,
+    "total_webp_pages": 10634,
+    "zip_parts": 5,
+    "archives": [
+      {
+        "filename": "remediation_webps_part1.zip",
+        "size_mb": 431.86,
+        "entries": 2610,
+        "books_count": 7,
+        "books": [
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-01",
+            "pages": 377,
+            "zip_part": 1
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-02",
+            "pages": 383,
+            "zip_part": 1
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-03",
+            "pages": 321,
+            "zip_part": 1
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-04",
+            "pages": 353,
+            "zip_part": 1
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-05",
+            "pages": 377,
+            "zip_part": 1
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-06",
+            "pages": 432,
+            "zip_part": 1
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-07",
+            "pages": 353,
+            "zip_part": 1
+          }
+        ],
+        "valid": true
+      },
+      {
+        "filename": "remediation_webps_part2.zip",
+        "size_mb": 438.06,
+        "entries": 2757,
+        "books_count": 9,
+        "books": [
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-08",
+            "pages": 361,
+            "zip_part": 2
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-09",
+            "pages": 321,
+            "zip_part": 2
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-10",
+            "pages": 368,
+            "zip_part": 2
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-11",
+            "pages": 289,
+            "zip_part": 2
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-12",
+            "pages": 232,
+            "zip_part": 2
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-13",
+            "pages": 305,
+            "zip_part": 2
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-14",
+            "pages": 269,
+            "zip_part": 2
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-15",
+            "pages": 313,
+            "zip_part": 2
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-16",
+            "pages": 281,
+            "zip_part": 2
+          }
+        ],
+        "valid": true
+      },
+      {
+        "filename": "remediation_webps_part3.zip",
+        "size_mb": 442.94,
+        "entries": 2970,
+        "books_count": 8,
+        "books": [
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-17",
+            "pages": 321,
+            "zip_part": 3
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-18",
+            "pages": 315,
+            "zip_part": 3
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-19",
+            "pages": 401,
+            "zip_part": 3
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-20",
+            "pages": 353,
+            "zip_part": 3
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-21",
+            "pages": 377,
+            "zip_part": 3
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-22",
+            "pages": 289,
+            "zip_part": 3
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-23",
+            "pages": 553,
+            "zip_part": 3
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-24",
+            "pages": 345,
+            "zip_part": 3
+          }
+        ],
+        "valid": true
+      },
+      {
+        "filename": "remediation_webps_part4.zip",
+        "size_mb": 279.15,
+        "entries": 1769,
+        "books_count": 4,
+        "books": [
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-25",
+            "pages": 281,
+            "zip_part": 4
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-26",
+            "pages": 489,
+            "zip_part": 4
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-27-28",
+            "pages": 558,
+            "zip_part": 4
+          },
+          {
+            "batch": "wave01_account_2",
+            "slug": "malfoozat-e-hakeem-ul-ummat-vol-29",
+            "pages": 433,
+            "zip_part": 4
+          }
+        ],
+        "valid": true
+      },
+      {
+        "filename": "remediation_webps_part5.zip",
+        "size_mb": 183.62,
+        "entries": 588,
+        "books_count": 2,
+        "books": [
+          {
+            "batch": "wave01_account_4",
+            "slug": "kaleed-e-masnavi-vol-01",
+            "pages": 330,
+            "zip_part": 5
+          },
+          {
+            "batch": "wave01_account_4",
+            "slug": "kaleed-e-masnavi-vol-04",
+            "pages": 254,
+            "zip_part": 5
+          }
+        ],
+        "valid": true
+      }
+    ],
+    "deferred_disk_limit": [
+      "wave01_account_4: kaleed-e-masnavi-vol-02, vol-03, vol-05, vol-06 (sandbox /working_dir 19 GB partition reached 106 MB free)",
+      "wave03_account_4: 15 volumes (sandbox /working_dir partition limit)"
+    ]
+  },
+  "section_e": {
+    "batch": "peerzulfiqar_90",
+    "slug": "khutbaat-e-faqeer-vol-09",
+    "pdf_page": 120,
+    "issue": "Single Devanagari word leaked into Urdu transcription",
+    "find": "डाला",
+    "replace": "ڈالا",
+    "corrected_sentence": "اس نے اس کو بھی توڑ ڈالا۔",
+    "status": "fixed"
+  }
+}

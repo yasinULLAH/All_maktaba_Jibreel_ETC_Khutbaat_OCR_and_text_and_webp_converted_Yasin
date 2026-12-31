@@ -1,0 +1,68 @@
+{
+  "category_slug": "02_quran_tafsir",
+  "category_prefix": "QURAN_TAFSIR",
+  "priority": "P1",
+  "title_english": "Quran, Translations & Tafsir",
+  "title_urdu": "قرآن کریم",
+  "generated_at": "2026-12-30T10:46:26.035676+00:00",
+  "totals": {
+    "total_books": 208,
+    "unicode_local_books": 81,
+    "unicode_local_pages": 272323,
+    "unicode_local_with_pdf": 38,
+    "unicode_local_no_pdf": 43,
+    "ocr_needed_books": 127,
+    "ocr_needed_pages": 67577,
+    "ocr_needed_with_pdf": 127,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 30,
+    "prompt_files_count": 9
+  },
+  "prompts": [
+    {
+      "file": "QURAN_TAFSIR_BATCH_01_OF_09.txt",
+      "books": 14,
+      "est_pages": 7226
+    },
+    {
+      "file": "QURAN_TAFSIR_BATCH_02_OF_09.txt",
+      "books": 14,
+      "est_pages": 7559
+    },
+    {
+      "file": "QURAN_TAFSIR_BATCH_03_OF_09.txt",
+      "books": 11,
+      "est_pages": 7254
+    },
+    {
+      "file": "QURAN_TAFSIR_BATCH_04_OF_09.txt",
+      "books": 16,
+      "est_pages": 7880
+    },
+    {
+      "file": "QURAN_TAFSIR_BATCH_05_OF_09.txt",
+      "books": 12,
+      "est_pages": 7421
+    },
+    {
+      "file": "QURAN_TAFSIR_BATCH_06_OF_09.txt",
+      "books": 12,
+      "est_pages": 7778
+    },
+    {
+      "file": "QURAN_TAFSIR_BATCH_07_OF_09.txt",
+      "books": 13,
+      "est_pages": 7621
+    },
+    {
+      "file": "QURAN_TAFSIR_BATCH_08_OF_09.txt",
+      "books": 18,
+      "est_pages": 7414
+    },
+    {
+      "file": "QURAN_TAFSIR_BATCH_09_OF_09.txt",
+      "books": 17,
+      "est_pages": 7424
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "category_slug": "03_fiqh_usul",
+  "category_prefix": "FIQH_USUL",
+  "priority": "P1",
+  "title_english": "Fiqh & Usul-ul-Fiqh",
+  "title_urdu": "فقہ اور اصول فقہ",
+  "generated_at": "2026-12-30T10:46:26.056156+00:00",
+  "totals": {
+    "total_books": 404,
+    "unicode_local_books": 189,
+    "unicode_local_pages": 31810,
+    "unicode_local_with_pdf": 158,
+    "unicode_local_no_pdf": 31,
+    "ocr_needed_books": 215,
+    "ocr_needed_pages": 76417,
+    "ocr_needed_with_pdf": 215,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 0,
+    "prompt_files_count": 11
+  },
+  "prompts": [
+    {
+      "file": "FIQH_USUL_BATCH_01_OF_11.txt",
+      "books": 23,
+      "est_pages": 7304
+    },
+    {
+      "file": "FIQH_USUL_BATCH_02_OF_11.txt",
+      "books": 22,
+      "est_pages": 7325
+    },
+    {
+      "file": "FIQH_USUL_BATCH_03_OF_11.txt",
+      "books": 35,
+      "est_pages": 7233
+    },
+    {
+      "file": "FIQH_USUL_BATCH_04_OF_11.txt",
+      "books": 16,
+      "est_pages": 7365
+    },
+    {
+      "file": "FIQH_USUL_BATCH_05_OF_11.txt",
+      "books": 18,
+      "est_pages": 7443
+    },
+    {
+      "file": "FIQH_USUL_BATCH_06_OF_11.txt",
+      "books": 19,
+      "est_pages": 7262
+    },
+    {
+      "file": "FIQH_USUL_BATCH_07_OF_11.txt",
+      "books": 18,
+      "est_pages": 7423
+    },
+    {
+      "file": "FIQH_USUL_BATCH_08_OF_11.txt",
+      "books": 21,
+      "est_pages": 7325
+    },
+    {
+      "file": "FIQH_USUL_BATCH_09_OF_11.txt",
+      "books": 18,
+      "est_pages": 7367
+    },
+    {
+      "file": "FIQH_USUL_BATCH_10_OF_11.txt",
+      "books": 18,
+      "est_pages": 7617
+    },
+    {
+      "file": "FIQH_USUL_BATCH_11_OF_11.txt",
+      "books": 7,
+      "est_pages": 2753
+    }
+  ]
+}

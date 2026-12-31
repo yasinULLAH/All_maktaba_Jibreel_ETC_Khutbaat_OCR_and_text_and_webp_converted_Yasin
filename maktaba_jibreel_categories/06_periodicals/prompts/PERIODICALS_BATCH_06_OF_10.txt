@@ -1,0 +1,164 @@
+================================================================================
+MAKTABA v2.1 — AUTONOMOUS MULTIMODAL PDF DIGITIZATION MEGA-TASK
+Category: 06_periodicals (رسائل جرائد مجلات اخبارات — Periodicals, Journals & Magazines)
+Batch ID: PERIODICALS_BATCH_06_OF_10 | Priority: P3
+Scope: 50 volumes (~3,131 pages) | PDF Hints Present: 50/50
+Subcategories: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان (27), ماہنامہ الفرقان لکھنؤ (23)
+Primary Language: ur | Direction: rtl (verify English titles individually)
+================================================================================
+
+### SECTION 1 — MANDATORY AUTONOMOUS EXECUTION DIRECTIVE
+1. START IMMEDIATELY IN TURN 1 AND RUN AUTONOMOUSLY UNTIL 100% COMPLETE.
+   Do NOT ask clarifying questions, do NOT stop after downloading or rendering, and do NOT stop early with partial summaries.
+2. USE ALL 10 PARALLEL MULTIMODAL VISION SUBAGENTS AT FULL CAPACITY:
+   Launch 10 workers via `invoke_subagent`, then continuously reuse completed workers via `send_message` across small rolling sub-waves (2–5 books at a time) until EVERY assigned volume is done.
+3. CHECKPOINT EVERY COMPLETED BOOK TO DISK immediately after each sub-wave:
+   `work_periodicals_batch_06_of_10/pdfs/`, `work_periodicals_batch_06_of_10/tocs/`, `clean_ocr_periodicals_batch_06_of_10/`, `maktaba_periodicals_batch_06_of_10/books/<slug>/book.json`.
+4. STRICT HONESTY & ZERO SHORTCUTS:
+   - NEVER use Tesseract or PDF text extraction (`pypdf`, `pdftotext`, `pdfminer`, `PyMuPDF` text layer).
+   - Transcribe strictly from rendered page images using multimodal vision.
+   - NEVER fabricate, paraphrase, summarize, or silently skip any page.
+   - If a book genuinely has no downloadable PDF, returns persistent server errors, is Hindi/Devanagari script, or encounters an automated copyright/content filter on a page/range: log it honestly under `excluded` (with `reason_code`, URL tried, `pages_rendered`, `pages_transcribed`, `missing_range`), emit `"status": "blocked_copyright_filter"` for blocked pages, preserve valid partial pages under `partial_recovered/`, and KEEP GOING.
+5. DISK-BUDGET SAFETY RULE (CRITICAL — SANDBOX ~19 GB LIMIT):
+   - NEVER accumulate all raw PDFs and all rendered WebPs on disk at once.
+   - Work in rolling sub-waves (2–4 books at a time): download -> verify -> render + auto-crop + optimize WebPs -> cover triage -> OCR -> audit -> pack WebPs into <=400 MB `ZIP_STORED` archive part -> verify `testzip() is None` -> DELETE raw PDFs (and packed WebP folders if free disk drops below 4 GB) before starting the next sub-wave!
+6. DELIVER COMPLETE, VERIFIED ARCHIVES:
+   Display ALL generated ZIPs and manifests via `google:show_file`.
+
+### SECTION 2 — VERIFIED SOURCES & HONORIFIC RULES
+Primary Source Repositories (check in order):
+  1. Maktaba Jibreel Google Drive PDF Archive (match exact `PDF Hint` filenames):
+     https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR
+  2. Deobandi Books Mirror: https://deobandi-books.aislam.org/
+  3. Archive.org (polite throttling, max 2 concurrent requests): https://archive.org/
+  4. BestUrduBooks / Marfat / Khanqah / Kitabosunnat:
+     https://besturdubooks.net/ | http://marfat.com/ | https://khanqah.org/ | https://kitabosunnat.com/
+
+Honorific Rule (strict — verify each scholar's living/deceased status on cover/preface):
+  - Deceased scholars: `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` (replace any `دامت برکاتہم` / `مدظلہ` / `(db)`).
+  - Living scholars (e.g., Mufti Taqi Usmani, Mufti Shuaibullah Khan Miftahi, Maulana Khalid Saifullah Rahmani, etc.): `حفظہ اللہ` / `Hafizahullah` (NEVER `رحمۃ اللہ علیہ`).
+
+Watermarks / Footers to Strip:
+  `besturdubooks.wordpress.com`, `islamicbookshub.wordpress.com`, `kitabosunnat.com`,
+  `www.kitabosunnat.com`, `elmedeen.com`, `deobandi-books.aislam.org`, `urdupdfbooks.com`
+
+### SECTION 3 — ASSIGNED VOLUMES (50 BOOKS | ~3,131 PAGES)
+  1. `mj-3566-mahnama-alhaq-vol-07-10-1971` | MJBZ ID: `3566` | Title: ماہنامہ الحق اکتوبر 1971ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 7 | PDF Hint: `MAHNAMA_ALHAQ_VOL_07_10_1971.pdf`
+  2. `mj-3575-mahnama-alhaq-vol-07-08-09-1972` | MJBZ ID: `3575` | Title: ماہنامہ الحق اگست ستمبر 1972ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 84 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 7 | PDF Hint: `MAHNAMA_ALHAQ_VOL_07_08_09_1972.pdf`
+  3. `mj-3569-mahnama-alhaq-vol-07-01-02-1972` | MJBZ ID: `3569` | Title: ماہنامہ الحق جنوری فروری 1972ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 63 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 7 | PDF Hint: `MAHNAMA_ALHAQ_VOL_07_01_02_1972.pdf`
+  4. `mj-3574-mahnama-alhaq-vol-07-07-1972` | MJBZ ID: `3574` | Title: ماہنامہ الحق جولائی 1972ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 7 | PDF Hint: `MAHNAMA_ALHAQ_VOL_07_07_1972.pdf`
+  5. `mj-3573-mahnama-alhaq-vol-07-06-1972` | MJBZ ID: `3573` | Title: ماہنامہ الحق جون 1972ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 62 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 7 | PDF Hint: `MAHNAMA_ALHAQ_VOL_07_06_1972.pdf`
+  6. `mj-3568-mahnama-alhaq-vol-07-12-1971` | MJBZ ID: `3568` | Title: ماہنامہ الحق دسمبر 1971ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 63 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 7 | PDF Hint: `MAHNAMA_ALHAQ_VOL_07_12_1971.pdf`
+  7. `mj-3572-mahnama-alhaq-vol-07-05-1972` | MJBZ ID: `3572` | Title: ماہنامہ الحق مئی 1972ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 7 | PDF Hint: `MAHNAMA_ALHAQ_VOL_07_05_1972.pdf`
+  8. `mj-3570-mahnama-alhaq-vol-07-03-1972` | MJBZ ID: `3570` | Title: ماہنامہ الحق مارچ 1972ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 7 | PDF Hint: `MAHNAMA_ALHAQ_VOL_07_03_1972.pdf`
+  9. `mj-3567-mahnama-alhaq-vol-07-11-1971` | MJBZ ID: `3567` | Title: ماہنامہ الحق نومبر 1971ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 61 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 7 | PDF Hint: `MAHNAMA_ALHAQ_VOL_07_11_1971.pdf`
+  10. `mj-3581-mahnama-alhaq-vol-08-04-05-1973` | MJBZ ID: `3581` | Title: ماہنامہ الحق اپریل مئی 1973ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 77 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 8 | PDF Hint: `MAHNAMA_ALHAQ_VOL_08_04_05_1973.pdf`
+  11. `mj-3576-mahnama-alhaq-vol-08-10-1972` | MJBZ ID: `3576` | Title: ماہنامہ الحق اکتوبر 1972ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 8 | PDF Hint: `MAHNAMA_ALHAQ_VOL_08_10_1972.pdf`
+  12. `mj-3584-mahnama-alhaq-vol-08-08-09-1973` | MJBZ ID: `3584` | Title: ماہنامہ الحق اگست ستمبر 1973ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 97 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 8 | PDF Hint: `MAHNAMA_ALHAQ_VOL_08_08_09_1973.pdf`
+  13. `mj-3578-mahnama-alhaq-vol-08-01-1973` | MJBZ ID: `3578` | Title: ماہنامہ الحق جنوری 1973ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 69 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 8 | PDF Hint: `MAHNAMA_ALHAQ_VOL_08_01_1973.pdf`
+  14. `mj-3583-mahnama-alhaq-vol-08-07-1973` | MJBZ ID: `3583` | Title: ماہنامہ الحق جولائی 1973ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 79 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 8 | PDF Hint: `MAHNAMA_ALHAQ_VOL_08_07_1973.pdf`
+  15. `mj-3582-mahnama-alhaq-vol-08-06-1973` | MJBZ ID: `3582` | Title: ماہنامہ الحق جون 1973ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 62 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 8 | PDF Hint: `MAHNAMA_ALHAQ_VOL_08_06_1973.pdf`
+  16. `mj-3579-mahnama-alhaq-vol-08-02-1973` | MJBZ ID: `3579` | Title: ماہنامہ الحق فروری 1973ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 63 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 8 | PDF Hint: `MAHNAMA_ALHAQ_VOL_08_02_1973.pdf`
+  17. `mj-3580-mahnama-alhaq-vol-08-03-1973` | MJBZ ID: `3580` | Title: ماہنامہ الحق مارچ 1973ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 63 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 8 | PDF Hint: `MAHNAMA_ALHAQ_VOL_08_03_1973.pdf`
+  18. `mj-3577-mahnama-alhaq-vol-08-11-12-1972` | MJBZ ID: `3577` | Title: ماہنامہ الحق نومبر دسمبر 1972ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 62 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 8 | PDF Hint: `MAHNAMA_ALHAQ_VOL_08_11_12_1972.pdf`
+  19. `mj-3589-mahnama-alhaq-vol-09-04-1974` | MJBZ ID: `3589` | Title: ماہنامہ الحق اپریل 1974ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 63 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 9 | PDF Hint: `MAHNAMA_ALHAQ_VOL_09_04_1974.pdf`
+  20. `mj-3585-mahnama-alhaq-vol-09-10-1973` | MJBZ ID: `3585` | Title: ماہنامہ الحق اکتوبر 1973ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 62 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 9 | PDF Hint: `MAHNAMA_ALHAQ_VOL_09_10_1973.pdf`
+  21. `mj-3587-mahnama-alhaq-vol-09-01-1974` | MJBZ ID: `3587` | Title: ماہنامہ الحق جنوری 1974ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 61 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 9 | PDF Hint: `MAHNAMA_ALHAQ_VOL_09_01_1974.pdf`
+  22. `mj-3592-mahnama-alhaq-vol-09-07-08-1974` | MJBZ ID: `3592` | Title: ماہنامہ الحق جولائی اگست 1974ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 71 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 9 | PDF Hint: `MAHNAMA_ALHAQ_VOL_09_07_08_1974.pdf`
+  23. `mj-3591-mahnama-alhaq-vol-09-06-1974` | MJBZ ID: `3591` | Title: ماہنامہ الحق جون 1974ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 9 | PDF Hint: `MAHNAMA_ALHAQ_VOL_09_06_1974.pdf`
+  24. `mj-3593-mahnama-alhaq-vol-09-09-1974` | MJBZ ID: `3593` | Title: ماہنامہ الحق ستمبر 1974ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 66 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 9 | PDF Hint: `MAHNAMA_ALHAQ_VOL_09_09_1974.pdf`
+  25. `mj-3588-mahnama-alhaq-vol-09-02-03-1974` | MJBZ ID: `3588` | Title: ماہنامہ الحق فروری مارچ 1974ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 63 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 9 | PDF Hint: `MAHNAMA_ALHAQ_VOL_09_02_03_1974.pdf`
+  26. `mj-3590-mahnama-alhaq-vol-09-05-1974` | MJBZ ID: `3590` | Title: ماہنامہ الحق مئی 1974ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 61 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 9 | PDF Hint: `MAHNAMA_ALHAQ_VOL_09_05_1974.pdf`
+  27. `mj-3586-mahnama-alhaq-vol-09-11-12-1973` | MJBZ ID: `3586` | Title: ماہنامہ الحق نومبر دسمبر 1973ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 60 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 9 | PDF Hint: `MAHNAMA_ALHAQ_VOL_09_11_12_1973.pdf`
+  28. `mj-5096-mahnama-al-furqaan-lakhno-dec-2011` | MJBZ ID: `5096` | Title: ماہنامہ الفرقان لکھنؤ دسمبر 2011ء مطابق محرم الحرام 1433ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 55 | Subcat: ماہنامہ الفرقان لکھنؤ/2011 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_DEC_2011.pdf`
+  29. `mj-5095-mahnama-al-furqaan-lakhno-nov-2011` | MJBZ ID: `5095` | Title: ماہنامہ الفرقان لکھنؤ نومبر 2011ء مطابق ذوالحجہ 1432ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 52 | Subcat: ماہنامہ الفرقان لکھنؤ/2011 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_NOV_2011.pdf`
+  30. `mj-5087-mahnama-al-furqaan-lakhno-april-2012` | MJBZ ID: `5087` | Title: ماہنامہ الفرقان لکھنؤ اپریل 2012ء مطابق جمادی الاولی 1433ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2012 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_APRIL_2012.pdf`
+  31. `mj-5092-mahnama-al-furqaan-lakhno-oct-2012` | MJBZ ID: `5092` | Title: ماہنامہ الفرقان لکھنؤ اکتوبر 2012ء مطابق ذوالقعدہ 1433ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2012 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_OCT_2012.pdf`
+  32. `mj-5091-mahnama-al-furqaan-lakhno-aug-and-sep-2012` | MJBZ ID: `5091` | Title: ماہنامہ الفرقان لکھنؤ اگست و ستمبر 2012ء مطابق رمضان المبارک و شوال 1433ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 110 | Subcat: ماہنامہ الفرقان لکھنؤ/2012 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_AUG_AND_SEP_2012.pdf`
+  33. `mj-5084-mahnama-al-furqaan-lakhno-jan-2012` | MJBZ ID: `5084` | Title: ماہنامہ الفرقان لکھنؤ جنوری 2012ء مطابق صفر المظفر 1433ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 52 | Subcat: ماہنامہ الفرقان لکھنؤ/2012 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JAN_2012.pdf`
+  34. `mj-5090-mahnama-al-furqaan-lakhno-july-2012` | MJBZ ID: `5090` | Title: ماہنامہ الفرقان لکھنؤ جولائی 2012ء مطابق شعبان المعظم 1433ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 52 | Subcat: ماہنامہ الفرقان لکھنؤ/2012 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JULY_2012.pdf`
+  35. `mj-5089-mahnama-al-furqaan-lakhno-june-2012` | MJBZ ID: `5089` | Title: ماہنامہ الفرقان لکھنؤ جون 2012ء مطابق رجب المرجب 1433ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2012 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JUNE_2012.pdf`
+  36. `mj-5094-mahnama-al-furqaan-lakhno-dec-2012` | MJBZ ID: `5094` | Title: ماہنامہ الفرقان لکھنؤ دسمبر 2012ء مطابق محرم الحرام 1434ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2012 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_DEC_2012.pdf`
+  37. `mj-5085-mahnama-al-furqaan-lakhno-feb-2012` | MJBZ ID: `5085` | Title: ماہنامہ الفرقان لکھنؤ فروری 2012ء مطابق ربیع الاول 1433ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2012 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_FEB_2012.pdf`
+  38. `mj-5088-mahnama-al-furqaan-lakhno-may-2012` | MJBZ ID: `5088` | Title: ماہنامہ الفرقان لکھنؤ مئی 2012ء مطابق جمادی الثانیہ 1433ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2012 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_MAY_2012.pdf`
+  39. `mj-5086-mahnama-al-furqaan-lakhno-march-2012` | MJBZ ID: `5086` | Title: ماہنامہ الفرقان لکھنؤ مارچ 2012ء مطابق ربیع الثانی 1433ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2012 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_MARCH_2012.pdf`
+  40. `mj-5093-mahnama-al-furqaan-lakhno-nov-2012` | MJBZ ID: `5093` | Title: ماہنامہ الفرقان لکھنؤ نومبر 2012ء مطابق ذوالحجہ 1433ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2012 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_NOV_2012.pdf`
+  41. `mj-5125-mahnama-al-furqaan-lakhno-april-2013` | MJBZ ID: `5125` | Title: ماہنامہ الفرقان لکھنؤ اپریل 2013ء مطابق جمادی الاول 1434ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 52 | Subcat: ماہنامہ الفرقان لکھنؤ/2013 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_APRIL_2013.pdf`
+  42. `mj-5130-mahnama-al-furqaan-lakhno-october-2013` | MJBZ ID: `5130` | Title: ماہنامہ الفرقان لکھنؤ اکتوبر 2013ء مطابق ذوالحجہ 1434ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2013 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_OCTOBER_2013.pdf`
+  43. `mj-5122-mahnama-al-furqaan-lakhno-jan-2013` | MJBZ ID: `5122` | Title: ماہنامہ الفرقان لکھنؤ جنوری 2013ء مطابق صفر المظفر 1434ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2013 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JAN_2013.pdf`
+  44. `mj-5128-mahnama-al-furqaan-lakhno-july-august-2013` | MJBZ ID: `5128` | Title: ماہنامہ الفرقان لکھنؤ جولائی و اگست 2013ء مطابق رمضان المبارک و شوال المکرم 1434ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 108 | Subcat: ماہنامہ الفرقان لکھنؤ/2013 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JULY_AUGUST_2013.pdf`
+  45. `mj-5127-mahnama-al-furqaan-lakhno-june-2013` | MJBZ ID: `5127` | Title: ماہنامہ الفرقان لکھنؤ جون 2013ء مطابق رجب المرجب 1434ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2013 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JUNE_2013.pdf`
+  46. `mj-5132-mahnama-al-furqaan-lakhno-december-2013` | MJBZ ID: `5132` | Title: ماہنامہ الفرقان لکھنؤ دسمبر 2013ء مطابق صفر المظفر 1435ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2013 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_DECEMBER_2013.pdf`
+  47. `mj-5129-mahnama-al-furqaan-lakhno-september-2013` | MJBZ ID: `5129` | Title: ماہنامہ الفرقان لکھنؤ ستمبر 2013ء مطابق ذوالقعدہ 1434ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 55 | Subcat: ماہنامہ الفرقان لکھنؤ/2013 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_SEPTEMBER_2013.pdf`
+  48. `mj-5123-mahnama-al-furqaan-lakhno-feb-2013` | MJBZ ID: `5123` | Title: ماہنامہ الفرقان لکھنؤ فروری 2013ء مطابق ربیع الاول 1434ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2013 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_FEB_2013.pdf`
+  49. `mj-5126-mahnama-al-furqaan-lakhno-may-2013` | MJBZ ID: `5126` | Title: ماہنامہ الفرقان لکھنؤ مئی 2013ء مطابق جمادی الثانی 1434ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2013 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_MAY_2013.pdf`
+  50. `mj-5124-mahnama-al-furqaan-lakhno-march-2013` | MJBZ ID: `5124` | Title: ماہنامہ الفرقان لکھنؤ مارچ 2013ء مطابق ربیع الثانی 1434ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2013 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_MARCH_2013.pdf`
+
+### SECTION 4 — COMPLETE 7-PHASE PIPELINE (FOLLOW EXACTLY)
+
+#### Phase 1 — Throttled, Reliable PDF Acquisition
+- Create isolated directories: `work_periodicals_batch_06_of_10/pdfs`, `work_periodicals_batch_06_of_10/tocs`, `clean_ocr_periodicals_batch_06_of_10`, `maktaba_periodicals_batch_06_of_10/books`.
+- Download using `curl -fsSL --retry 5 --retry-delay 2 -A 'Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)'`.
+- NEVER use Python `urllib` for large PDFs. NEVER burst Archive.org with >2 concurrent requests (space 0.5–1s).
+- Match exact title + author + volume + edition + expected page count. Verify every PDF opens via `pypdfium2.PdfDocument(path)` and log in `work_periodicals_batch_06_of_10/account_manifest.json`.
+- If a PDF's page count differs significantly from `Est. Pages`, look for the matching edition; otherwise set `edition_mismatch: true` explicitly.
+
+#### Phase 2 — Deterministic WebP Rendering, Safe Margin Auto-Crop & Utmost Web Optimization
+- Render every page via `pypdfium2` + Pillow (`scale = max(1.0, min(1200.0 / max(w_pt, 1.0), 3.0))`; resize with `Image.LANCZOS` if width `< 1150` or `> 1250`).
+- **Safe Margin Auto-Crop (`pages/*.webp` ONLY — never aggressively crop full-bleed `cover.webp`):**
+  Convert to grayscale, lightly despeckle (e.g., 5×5 median filter so scanner dust never blocks cropping), detect content bounds (`gray < 185`, ignoring thin outer scan bars/edge shadows), and trim ONLY excess white/empty margins on all 4 sides (left, right, top, bottom) while keeping safe padding (~1.5–2% / 14–20px) on every side so zero letters, harakaat, page numbers, headers, footnotes, or borders are clipped. Skip blank pages or any crop removing >68% of total area.
+- **Utmost Web-Ready WebP Optimization (visually lossless for web apps & websites):**
+  - `maktaba_periodicals_batch_06_of_10/books/<slug>/pages/page-XXXX.webp`: max edge `<=1280px`, `quality=70, method=6, smart_subsampling=True, use_sharp_yuv=True`, strip EXIF/ICC/XMP metadata.
+  - `maktaba_periodicals_batch_06_of_10/books/<slug>/cover.webp` (from page 1): max edge `<=700px`, `quality=78, method=6, smart_subsampling=True, use_sharp_yuv=True`.
+  - 180px base64 thumbnail in `cover_thumbs.json`: `quality=60, method=6`, prefixed `data:image/webp;base64,`.
+  - Keep grayscale scans clean without chroma bloat; preserve crisp diacritics and fine edges; replace existing files only when strictly smaller; record final `width`, `height`, and `size_bytes` in `pages_meta.json`.
+
+#### Phase 3 — Pre-Flight Cover, Language, Authorship & Edition Triage
+- Visually inspect pages 1–5 (and last 2 pages if TOC is at the back) via `view_file` before OCR:
+  - Exclude any unwanted-script PDF (e.g., Hindi/Devanagari `U+0900–U+097F`).
+  - Confirm exact title, author, compiler/translator, publisher, living/deceased honorific, and `page_offset = pdf_page - printed_page`.
+
+#### Phase 4 — 10-Worker Parallel Multimodal Vision Pool (Sub-Wave Loop)
+- Launch 10 workers once and reuse via `send_message`.
+- **TOC Extraction (Worker 01):** Write `work_periodicals_batch_06_of_10/tocs/<slug>_toc.json` with 4-language entries (`title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `level`, `type`, `printed_page`, `pdf_page`, `image` prefixed `"pages/page-XXXX.webp"`), plus verified `page_offset`.
+- **100% Verbatim Vision OCR (All 10 Workers):** 60–120 page chunks per worker, inspect 6–10 WebPs per turn via `view_file`, write to unique UTF-8 JSONL (`clean_ocr_periodicals_batch_06_of_10/wNN_<slug>_<start>_<end>.jsonl`, 1 object/line: `{"slug": "...", "page": <int>, "text": "..."}`).
+- Preserve exact Unicode script, Arabic harakaat/tashkeel, punctuation, poetry line breaks, tables, and footnotes. Strip scan watermarks. Zero Devanagari substitutions.
+- For blank pages emit `{"slug": "...", "page": <int>, "text": ""}`. For filter-blocked pages emit `{"slug": "...", "page": <int>, "text": "", "status": "blocked_copyright_filter"}`.
+
+#### Phase 5 — Automated Audit, Blank-Page Pixel Verification & Locked Schema v2.0 Build
+- Deduplicate JSONL by `(slug, page)` keeping longest clean text; normalize honorifics; strip residual watermarks via regex.
+- **LOCKED CANONICAL SCHEMA v2.0 (DO NOT DRIFT):**
+  - `books/<slug>/book.json`: `schema_version: "2.0"`, `slug`, `mjbz_id`, `series`, `vol_num`, `title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `author_urdu` (flat string), `author_english` (flat string), `honorific_status` (`living`|`deceased`|`unknown`), `publisher` (string), `category` (string), `language`, `direction`, `page_count` (int), `text_pages_count`, `blank_pages_count`, `blank_pages`, `text_char_count`, `toc_count`, `page_offset`, `source_url`, `cover_image: "cover.webp"`, `full_text_file: "full_text.txt"`, `total_webp_bytes`, `generated_at`, `toc: []`, `pages: []`.
+  - Each `pages[]` item: `page_number` (int 1..N), `printed_page`, `image` (`"pages/page-0001.webp"`), `width`, `height`, `size_bytes`, `text_source: "vision_unicode"`, `is_blank` (bool), `blank_reason`, `status` (`"ok"`|`"blank"`|`"blocked_copyright_filter"`), `text`.
+- **Blank-page pixel check (Pillow/NumPy, top 94% of image):** `non_white_pixels == 0` -> `is_blank: true, status: "blank"`; `non_white_pixels > 0` -> inspect and re-transcribe.
+- Build `full_text.txt`, `periodicals_batch_06_of_10_catalog.json` (incl. `excluded`, `deferred_disk_limit`, `partial_recovered`, 5 `samples`/book), and `periodicals_batch_06_of_10_toc.json`.
+- Assert hard metrics equal `0`: `missing_pages == 0`, `invalid_json_lines == 0`, `ufffd == 0`, `devanagari == 0`, `markdown_code_fences == 0`, `watermarks_remaining == 0`, `duplicate_slugs == 0`.
+
+#### Phase 6 — Dual-ZIP Packaging (Auto-Split WebPs <=400 MB Each)
+- Output to `/working_dir/<conversation_id>/artifacts/file_generation/ttl=63d/output/`:
+  1. `books_periodicals_batch_06_of_10_text_and_json.zip` (`ZIP_DEFLATED`): catalog JSON, TOC JSON, manifest, and per-book `book.json`, `full_text.txt`, `cover.webp`.
+  2. `books_periodicals_batch_06_of_10_webps_part1.zip`, `part2.zip`, ... (`ZIP_STORED` for WebPs, <=400 MB each, split cleanly by complete books).
+  3. Put any incomplete filter-blocked books under `partial_recovered/<slug>/` inside the text ZIP — never mix them silently into `books/`.
+  4. Verify every ZIP with `zipfile.ZipFile.testzip() is None`.
+
+#### Phase 7 — Final Delivery Report
+- Call `google:show_file` on EVERY generated ZIP archive.
+- Print verification table (`Slug | MJBZ ID | Lang | Pages | Text | Blank | Blocked | Chars | TOC | Offset | WebP Part`), audit metrics, and clear list of any `excluded`, `edition_mismatch`, `deferred_disk_limit`, or `partial_recovered` entries.
+
+================================================================================
+### MANDATORY 40-MINUTE PROGRESS & ETA + GOOGLE DRIVE DELIVERY RULE
+================================================================================
+1. **40-MINUTE PROGRESS & ETA UPDATES (DO NOT STOP WORK):**
+   - Every **40 minutes** while running, post a **short, clear, easy-to-understand** progress update covering:
+     * Books & pages completed / total (`%`), current phase/sub-wave, and any blocked/excluded items so far.
+     * Elapsed time, current pace (pages/min or books/hr), and realistic **ETA** to completion.
+   - Immediately continue working after posting the update — **never pause or ask permission**.
+2. **UNSTOPPABLE FINAL COMPLETION & GOOGLE DRIVE UPLOAD (CHAT FILE-SIZE LIMIT WORKAROUND):**
+   - Keep running autonomously until **100%** of assigned volumes are finished, audited, and packaged — **do not ask me again**.
+   - When all done, create a **properly named, detailed, professional folder** on **Google Drive** (format: `Maktaba v2.0 - <BATCH_ID> (<N> Books, <P> Pages) - <Scope>`).
+   - Push **ALL — each and every single generated file** (ZERO files skipped or left behind!) to that Google Drive folder:
+     every `*_text_and_json.zip`, every `*_webps_partN.zip`, every catalog/TOC JSON, `account_manifest.json`,
+     `cover_thumbs.json`, audit reports, and any `partial_recovered/` archive/files.
+   - Verify that the uploaded file count and filenames on Google Drive match the local output directory **100%**.
+   - If pushing any large file fails due to size or timeout limits, **split it into smaller parts (choose a reliable part size that uploads cleanly without timing out, split by complete books/files)** and upload **each and every part one by one** until **100%** of all files are safely uploaded and verified on Google Drive — **keep working without asking again** until every single file is done.
+   - Share the Google Drive folder link in the final message AND still call `google:show_file` on every smaller ZIP/manifest that fits inside Gemini's chat display limit.

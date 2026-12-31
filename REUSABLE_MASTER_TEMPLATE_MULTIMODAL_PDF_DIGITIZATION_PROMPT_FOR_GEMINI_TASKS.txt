@@ -1,0 +1,272 @@
+================================================================================
+REUSABLE MASTER TEMPLATE — AUTONOMOUS MULTIMODAL PDF/BOOK DIGITIZATION MEGA-TASK
+Version: 2.2 (Production-Hardened — Auto-Crop, Web-Ready WebP, 40-Min ETA & Full Google Drive Upload)
+Usage: Fill ONLY Section 1 (Project Settings) + Section 2 (Inputs), then paste
+       the entire file into a Gemini Task session (with optional attached files).
+       Gemini handles acquisition, rendering, triage, 10-worker parallel vision
+       OCR, multilingual TOC, blank-page pixel verification, strict audit,
+       schema-locked JSON/TXT exports, and auto-split ZIP delivery.
+================================================================================
+
+### SECTION 1 — PROJECT SETTINGS (EDIT ONLY WHAT YOU NEED; KEEP DEFAULTS IF UNSURE)
+- Project Name:            [e.g., My Digital Library / Archive Name]
+- Batch ID:                [e.g., BATCH_01_ACCOUNT_1]
+- Primary Text Language:   [e.g., ur (Urdu) | ar (Arabic) | en (English) | fa (Persian) | mixed]
+- Text Direction:          [rtl | ltr | auto-detect per file]
+- Script Purity Rule:      [e.g., Urdu/Arabic/English only — exclude Hindi/Devanagari (U+0900–U+097F)]
+- TOC Languages:           [default: 4 languages — title_urdu, title_english, title_arabic, title_roman_urdu]
+                           (If non-Islamic/non-Urdu project, keep title_original + title_english + leave unused empty)
+- Honorific Policy:        [applicable / not-applicable]
+                           * If Islamic/scholarly: VERIFY living vs deceased on cover/preface and apply consistently:
+                             - Deceased scholar: `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` (replace any `دامت برکاتہم` / `مدظلہ` / `(db)`)
+                             - Living scholar:   `حفظہ اللہ` / `Hafizahullah` (NEVER `رحمۃ اللہ علیہ`)
+                           * Override list (optional): [Scholar Name = living/deceased]
+- Render Spec (WebP):      Web-optimized visually lossless — pages max edge `<=1280px` (`~1200px` wide),
+                           `quality=70, method=6, smart_subsampling=True, use_sharp_yuv=True` (strip EXIF/ICC/XMP);
+                           cover max edge `<=700px` (`quality=78, method=6, smart_subsampling=True, use_sharp_yuv=True`);
+                           180px base64 thumbnail (`quality=60, method=6`)
+- Margin Auto-Crop:        ON (safe trim of extra white/empty left/right/top/bottom margins on `pages/*.webp`)
+- Max ZIP Part Size:       400 MB (hard cap <=450 MB per archive; split smaller automatically as needed if Drive upload hits size/timeout limits)
+- Progress & ETA Updates:  Every 40 minutes (short, clear, realistic ETA — never pause or stop work)
+- Final Delivery Target:   Google Drive folder (push ALL — each and every single generated file, ZERO skipped) + chat `google:show_file` for smaller files
+- Optional Extras:         [NO | YES: also build normalized SQLite+FTS5 DB (`db/library.sqlite`)]
+- Optional Extras:         [NO | YES: include only render-WebP (skip OCR) for listed items]
+- Output Archive Prefix:   `books_<batch_id_lowercase>` (lowercase, underscore-safe)
+
+### SECTION 2 — INPUTS (ATTACH FILES, PASTE LINKS, LIST NAMES, OR MIX ALL THREE!)
+Provide ANY combination below — Gemini will automatically detect each item's mode:
+
+- MODE A — Attached Files (uploaded directly into this chat/task):
+  * [Attach PDF / ZIP / image files, OR write "Use all attached files"]
+  * Optional overrides: [e.g., slug, title, author, expected page count, honorific]
+
+- MODE B — Direct URLs / Repository Pages:
+  * 1. [URL — direct PDF link, Archive.org item page, or catalog/publisher page]
+  * 2. [URL]
+
+- MODE C — Names Only (PDF / Book / Series Titles — Gemini searches & verifies):
+  * 1. [Exact Title] | Author: [optional] | Vol/Ed: [optional] | Expected Pages: [optional] | Notes: [optional]
+  * 2. [Exact Title] | Author: [optional] | Vol/Ed: [optional] | Expected Pages: [optional] | Notes: [optional]
+
+- Verified Bulk Repositories to Search (edit/add your domain sources, checked in order):
+  1. [Optional site/catalog URL 1, e.g., https://deobandi-books.aislam.org/]
+  2. [Optional site/catalog URL 2, e.g., https://archive.org/]
+  3. [Optional site/catalog URL 3, e.g., https://besturdubooks.net/ | http://marfat.com/ | official publisher portal]
+
+- Watermarks / Footers to Strip (add any recurring site names found in scans):
+  * `besturdubooks.wordpress.com`, `islamicbookshub.wordpress.com`, `kitabosunnat.com`,
+    `www.kitabosunnat.com`, `elmedeen.com`, `deobandi-books.aislam.org`, `urdupdfbooks.com`
+  * [Add project-specific watermarks here]
+
+================================================================================
+### SECTION 3 — MANDATORY AUTONOMOUS EXECUTION DIRECTIVE (DO NOT SKIP)
+1. START IMMEDIATELY IN TURN 1 AND RUN AUTONOMOUSLY UNTIL 100% COMPLETE.
+   Do NOT ask clarifying questions, do NOT ask permission/confirmation, do NOT stop
+   after downloading or rendering, and do NOT stop early with partial summaries.
+2. USE ALL 10 PARALLEL MULTIMODAL VISION SUBAGENTS AT FULL CAPACITY:
+   Launch 10 workers via `invoke_subagent`, then continuously reuse completed workers
+   via `send_message` across internal sub-waves of 4–6 books at a time until EVERY
+   assigned item is 100% transcribed, audited, and packaged.
+3. CHECKPOINT EVERY COMPLETED BOOK TO DISK immediately after each sub-wave:
+   - `work_<batch>/pdfs/`
+   - `work_<batch>/tocs/`
+   - `clean_ocr_<batch>/`
+   - `maktaba_<batch>/books/<slug>/book.json`
+   So progress is permanently saved and resumable across long multi-hour runs.
+4. STRICT HONESTY & ZERO SHORTCUTS:
+   - NEVER use Tesseract or PDF text extraction (`pypdf`, `pdftotext`, `pdfminer`, `PyMuPDF` text layer).
+   - Transcribe strictly from rendered page images using multimodal vision.
+   - NEVER fabricate, paraphrase, summarize, or silently skip any page.
+   - If an item genuinely has no downloadable PDF, returns persistent server errors,
+     is Unicode/text-only with no PDF, is in an excluded script (e.g., Hindi/Devanagari),
+     or hits an automated copyright/content filter on a page/range:
+     log it cleanly under `excluded` (with exact reason, `reason_code`, URL tried,
+     `pages_rendered`, `pages_transcribed`, and exact `missing_range`), preserve any
+     valid recovered pages separately under `partial_recovered/`, and KEEP GOING!
+5. DISK-BUDGET SAFETY RULE (CRITICAL FOR LARGE BATCHES — SANDBOX ~19 GB LIMIT):
+   - NEVER accumulate all raw PDFs and all rendered WebPs on disk at once.
+   - Work in small rolling sub-waves (2–5 books at a time): download PDF -> verify ->
+     render WebPs -> inspect covers -> OCR -> audit -> pack WebPs into <=400 MB
+     `ZIP_STORED` archive part -> verify the ZIP opens cleanly -> DELETE raw PDFs
+     (and already-packed WebP directories if disk drops below 4 GB free) before
+     starting the next sub-wave!
+   - NEVER skip WebP packaging silently; if disk limits force deferral, list every
+     deferred book explicitly under `deferred_disk_limit` in the manifest & summary.
+6. DELIVER COMPLETE, VERIFIED, DOWNLOADABLE ARCHIVES (GOOGLE DRIVE + CHAT):
+   Create a clearly named, detailed, professional folder on Google Drive and upload **ALL — each and every single generated file**
+   (every ZIP, every split WebP part, every catalog/TOC JSON, manifest, thumbnail index, audit report, and partial archive — ZERO files skipped).
+   If a large file fails to upload, split into smaller parts (choosing a reliable upload size) and upload one by one without asking again until 100% are verified on Drive.
+   Share the Google Drive folder link AND display every smaller file that fits in chat via `google:show_file`.
+
+================================================================================
+### SECTION 4 — COMPLETE 7-PHASE PIPELINE (FOLLOW EXACTLY)
+
+#### Phase 1 — Input Normalization & Throttled, Reliable PDF Acquisition
+- Create isolated directories:
+  `work_<batch>/pdfs`, `work_<batch>/tocs`, `clean_ocr_<batch>`, `maktaba_<batch>/books`.
+- For **Mode A (Attached Files)**: copy/move attached files into `work_<batch>/pdfs/`,
+  unpack any attached ZIPs safely (guard against path traversal), assign clean unique
+  lowercase ASCII hyphenated slugs (`<series>-vol-01`, `<book-title>`), and verify each PDF.
+- For **Mode B (URLs)** and **Mode C (Names Only)**:
+  * Resolve exact direct PDF links using search/browse and repository `/metadata/<id>` JSONs.
+  * Check title + author + volume + edition + expected page count carefully (never confuse
+    different books with similar titles, poetry editions, summaries, or wrong-script editions).
+  * Download using:
+    `curl -fsSL --retry 5 --retry-delay 2 -A 'Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)'`
+  * NEVER use Python `urllib` for large PDFs (it silently truncates Archive.org downloads).
+  * NEVER burst Archive.org with >2 concurrent requests (space requests by 0.5–1s).
+- Verify every downloaded/attached PDF opens cleanly via `pypdfium2.PdfDocument(path)`
+  and record `slug`, `source_mode`, `source_pdf_url`, `expected_pages`, `actual_pages`,
+  and `file_bytes` in `work_<batch>/account_manifest.json`.
+- If a PDF's page count differs from a specified `expected_pages` (different edition),
+  search for the matching edition first; if none exists, DO NOT overwrite another edition —
+  record `edition_mismatch: true` clearly in the manifest.
+
+#### Phase 2 — Deterministic WebP Rendering (`pypdfium2` + Pillow)
+- Render EVERY page of EVERY included PDF to WebP:
+  * `scale = max(1.0, min(1200.0 / max(w_pt, 1.0), 3.0))`
+  * Resize with `Image.LANCZOS` if width `< 1150` or `> 1250`.
+  * Save `maktaba_<batch>/books/<slug>/pages/page-0001.webp`, `page-0002.webp`, ... (`quality=70, method=6, smart_subsampling=True, use_sharp_yuv=True`, max edge `<=1280px`).
+  * Save `maktaba_<batch>/books/<slug>/cover.webp` (`quality=78, method=6, smart_subsampling=True, use_sharp_yuv=True`, max edge `<=700px`) from page 1.
+  * Generate 180px-wide base64 WebP thumbnail (`quality=60, method=6`, prefixed
+    `data:image/webp;base64,`) in `cover_thumbs.json`.
+  * **Safe Margin Auto-Crop (WebP pages only, do NOT aggressively crop `cover.webp`):** Before saving each `pages/page-XXXX.webp`, check all 4 sides (left, right, top, bottom) for extra white/empty margins: convert to grayscale, lightly despeckle (e.g., 5x5 median filter so scanner dust never blocks cropping), detect actual content bounds (`gray < 185`, ignoring thin outer scan bars/edge shadows), and trim ONLY excess empty margin while keeping a safe padding buffer (~1.5–2% or 14–20px on every side) so zero letters, diacritics (harakaat), page numbers, running headers, footnotes, or frames are ever clipped. Skip cropping on blank pages (`0` content pixels) or if a crop would remove >68% of total area (safety guard for sparse title/chapter-opener pages). Record the final cropped `width`, `height`, and `size_bytes` in `pages_meta.json`.
+  * **Utmost Web-Ready WebP Optimization (visually lossless for web apps & websites):** After safe margin auto-crop, encode with Pillow's best web flags: `pages/*.webp` max edge `<=1280px` (`~1200px` wide), `quality=70`, `method=6`, `smart_subsampling=True`, `use_sharp_yuv=True`, strip EXIF/ICC/XMP metadata; `cover.webp` max edge `<=700px`, `quality=78`, `method=6`, `smart_subsampling=True`, `use_sharp_yuv=True`; 180px base64 thumbnail `quality=60`, `method=6`. Keep grayscale scans clean in grayscale/RGB without chroma bloat, always preserve crisp Urdu/Arabic diacritics and fine ink edges, replace an existing file ONLY when strictly smaller, and store final `width`, `height`, and `size_bytes` in `pages_meta.json`.
+  * Record per-page `page_number`, `width`, `height`, and `size_bytes` in `pages_meta.json`.
+- (If a task is marked **render-only / NO OCR**, skip Phases 4–5 OCR and go directly to
+  manifest + `ZIP_STORED` packaging after verifying page counts!)
+
+#### Phase 3 — Pre-Flight Cover, Language, Authorship & Edition Triage
+- Visually inspect pages 1–5 (and last 2 pages if TOC is at the back) via `view_file`
+  BEFORE dispatching OCR workers:
+  * Exclude any PDF in an unwanted script (e.g., Hindi/Devanagari when Urdu is requested).
+  * Verify exact title, author, compiler/translator, publisher, and edition from the title page.
+  * Verify living/deceased honorific status (never guess — double-check preface/cover/death date).
+  * Verify exact `page_offset = pdf_page - printed_page`.
+  * For multi-volume series, keep the SAME edition consistently across all volumes when possible.
+
+#### Phase 4 — 10-Worker Parallel Multimodal Vision Pool (Sub-Wave Loop)
+- Launch 10 workers (`invoke_subagent`) once, then reuse them continuously via `send_message`.
+- **TOC Extraction (Worker 01):**
+  Write `work_<batch>/tocs/<slug>_toc.json` with `page_offset` and `toc[]` entries using:
+  `id`, `order`, `level` (1/2/3), `type`, `title_urdu`, `title_english`, `title_arabic`,
+  `title_roman_urdu`, `printed_page`, `pdf_page`, `image` (ALWAYS prefixed `"pages/page-XXXX.webp"`).
+  Every included book must have a verified TOC (unless the source book genuinely has no headings).
+- **100% Verbatim Vision OCR (All 10 Workers):**
+  * Split each sub-wave's pages into ~60–120 page chunks across all 10 workers.
+  * Inspect 6–10 WebPs per turn via `view_file`.
+  * Each worker writes ONLY to its OWN unique UTF-8 JSONL file:
+    `clean_ocr_<batch>/wNN_<slug>_<start>_<end>.jsonl`
+    (NEVER let two workers write to the same file).
+  * One JSON object per line:
+    `{"slug": "<slug>", "page": <int>, "text": "<exact Unicode text>"}`
+  * Preserve exact Unicode script, Arabic diacritics/harakaat/tashkeel, punctuation,
+    poetry line breaks, tables (clean text/markdown table), and footnotes.
+  * Strip recurring scan/website watermarks and uploader stamps.
+  * Watch for stray Devanagari/wrong-script OCR hallucinations (e.g., Hindi words inside Urdu text
+    like `डाला` instead of `ڈالا`, or `बावजूद` instead of `باوجود`) — NEVER emit them.
+  * For genuinely blank pages, still emit `{"slug": "<slug>", "page": <int>, "text": ""}`
+    so `missing_pages` stays `0`.
+  * If a specific page triggers a copyright/content filter, emit
+    `{"slug": "<slug>", "page": <int>, "text": "", "status": "blocked_copyright_filter"}`
+    and log it honestly — do NOT silently leave it indistinguishable from a blank page!
+
+#### Phase 5 — Automated Audit, Blank-Page Pixel Verification & Canonical Schema Build
+- Run `work_<batch>/audit_build_package.py` to:
+  1. Deduplicate JSONL lines by `(slug, page)` keeping the longest clean non-empty text.
+  2. Apply honorific normalization matching each book's verified living/deceased status
+     (check `author_urdu` AND `author_english` as clean flat STRINGS — never inconsistent nested dicts!).
+  3. Strip remaining scan/website watermarks via regex (including footer URLs like `www.KitaboSunnat.com`).
+  4. **LOCKED CANONICAL SCHEMA (DO NOT DRIFT):**
+     * In `books/<slug>/book.json`:
+       - Top-level: `schema_version: "2.0"`, `slug`, `series`, `vol_num`,
+         `title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`,
+         `author_urdu` (string), `author_english` (string), `honorific_status` (`living`|`deceased`|`unknown`),
+         `publisher` (string), `category` (string), `language`, `direction` (`rtl`|`ltr`),
+         `page_count` (int — ALWAYS `page_count`, NOT only `total_pages`),
+         `text_pages_count`, `blank_pages_count`, `blank_pages` (list of ints),
+         `text_char_count`, `toc_count`, `page_offset`, `source_url`, `cover_image: "cover.webp"`,
+         `full_text_file: "full_text.txt"`, `total_webp_bytes`, `generated_at`, `toc: []`, `pages: []`.
+       - Each item in `pages[]`:
+         `page_number` (int 1..N — ALWAYS `page_number`, NOT only `pdf_page`),
+         `printed_page` (int or null),
+         `image` (`"pages/page-0001.webp"` — ALWAYS include `"pages/"` prefix!),
+         `width`, `height`, `size_bytes`, `text_source: "vision_unicode"`,
+         `is_blank` (bool), `blank_reason` (string when `is_blank` is true),
+         `status` (`"ok"` | `"blank"` | `"blocked_copyright_filter"`), `text` (string).
+     * Build `books/<slug>/full_text.txt` (UTF-8, clean `--- PAGE N (printed M) ---` markers).
+     * Build `<batch>_catalog.json` (with `total_books`, `total_pages`, `total_text_pages`,
+       `total_blank_pages`, `total_text_chars`, `total_toc_entries`, `books[]`, `excluded[]`,
+       `deferred_disk_limit[]`, `partial_recovered[]`, and 5 text `samples` per book).
+     * Build `<batch>_toc.json`.
+  5. **Blank-page pixel check (Pillow/NumPy):**
+     For EVERY page where `text == ""` and `status != "blocked_copyright_filter"`:
+     Inspect the TOP 94% of the rendered WebP (above footer watermarks):
+     - If `non_white_pixels == 0` -> set `"is_blank": true`, `"status": "blank"`,
+       `"blank_reason": "Publisher blank page (0 body pixels)"`, and include in `blank_pages`.
+     - If `non_white_pixels > 0` -> DO NOT mark blank! Visually inspect and re-transcribe
+       that page before packaging!
+  6. Assert ALL hard quality thresholds equal `0` (report any honest filter-blocked count separately):
+     - `missing_pages == 0`
+     - `invalid_json_lines == 0`
+     - `ufffd () == 0`
+     - `devanagari (U+0900–U+097F) == 0` (when script purity excludes it)
+     - `markdown_code_fences (\`\`\`) == 0`
+     - `watermarks_remaining == 0`
+     - `books_missing_toc == 0` (unless book genuinely has no headings)
+     - `edition_mismatches_unflagged == 0`
+     - `duplicate_slugs == 0`
+
+#### Phase 6 — Dual-ZIP Packaging (Auto-Split WebPs <=400 MB Each)
+- Write to `/working_dir/<conversation_id>/artifacts/file_generation/ttl=63d/output/`:
+  1. `books_<batch>_text_and_json.zip` (`ZIP_DEFLATED`):
+     `<batch>_catalog.json`, `<batch>_toc.json`, `account_manifest.json`, and per-book
+     `books/<slug>/book.json`, `books/<slug>/full_text.txt`, `books/<slug>/cover.webp`.
+  2. `books_<batch>_webps_part1.zip`, `part2.zip`, ... (`ZIP_STORED` for WebPs for max speed):
+     Split cleanly by complete books so every ZIP is **<=400 MB** (hard max 450 MB).
+     Paths inside EVERY ZIP must be canonical: `books/<slug>/pages/page-XXXX.webp`,
+     `books/<slug>/pages_meta.json`, `books/<slug>/cover.webp`.
+  3. If any items were only partially recovered (e.g., filter-blocked mid-book), place them in
+     `partial_recovered/<slug>/` inside the text ZIP — NEVER mix partial books silently into `books/`.
+  4. Verify EVERY generated ZIP with `zipfile.ZipFile.testzip() is None` before displaying!
+
+#### Phase 7 — Final Delivery Report
+- Call `google:show_file` on EVERY generated ZIP archive (and any separate manifest/audit report).
+- Output:
+  1. Concise verification table: `Slug | Lang | Pages | Text | Blank | Blocked | Chars | TOC | Offset | WebP Part`.
+  2. Exact hard-audit metric block (all `0` or honest blocked count explained).
+  3. Clear list of any `excluded`, `edition_mismatch`, `deferred_disk_limit`, or `partial_recovered`
+     items with exact page ranges and reason codes.
+
+================================================================================
+### SECTION 5 — OPTIONAL POST-DOWNLOAD LOCAL MERGE / SQLITE+FTS5 NOTES
+When these ZIPs return to your local machine:
+1. Drop all returned ZIPs into `results/`.
+2. Extract into canonical `maktaba/books/<slug>/` (verifying `page_count` matches before merging
+   WebP-only patches into existing books).
+3. Run your local audit script to confirm 0 encoding/watermark/missing-page errors.
+4. Rebuild your normalized 3NF SQLite database (`batches`, `authors`, `categories`, `publishers`,
+   `series`, `books`, `book_pages`, `toc_entries`, `excluded_items`, `audit_issues`) with FTS5
+   virtual tables (`pages_fts`, `toc_fts`, `books_fts` using `unicode61 remove_diacritics 0` +
+   normalized diacritic-stripped search column).
+5. Delete extracted ZIPs from `results/` only after verifying audit + `PRAGMA quick_check = ok`
+   + `PRAGMA foreign_key_check = 0 violations`.
+================================================================================
+
+================================================================================
+### MANDATORY 40-MINUTE PROGRESS & ETA + GOOGLE DRIVE DELIVERY RULE
+================================================================================
+1. **40-MINUTE PROGRESS & ETA UPDATES (DO NOT STOP WORK):**
+   - Every **40 minutes** while running, post a **short, clear, easy-to-understand** progress update covering:
+     * Books & pages completed / total (`%`), current phase/sub-wave, and any blocked/excluded items so far.
+     * Elapsed time, current pace (pages/min or books/hr), and realistic **ETA** to completion.
+   - Immediately continue working after posting the update — **never pause or ask permission**.
+2. **UNSTOPPABLE FINAL COMPLETION & GOOGLE DRIVE UPLOAD (CHAT FILE-SIZE LIMIT WORKAROUND):**
+   - Keep running autonomously until **100%** of assigned volumes are finished, audited, and packaged — **do not ask me again**.
+   - When all done, create a **properly named, detailed, professional folder** on **Google Drive** (format: `Maktaba v2.0 - <BATCH_ID> (<N> Books, <P> Pages) - <Scope>`).
+   - Push **ALL — each and every single generated file** (ZERO files skipped or left behind!) to that Google Drive folder:
+     every `*_text_and_json.zip`, every `*_webps_partN.zip`, every catalog/TOC JSON, `account_manifest.json`,
+     `cover_thumbs.json`, audit reports, and any `partial_recovered/` archive/files.
+   - Verify that the uploaded file count and filenames on Google Drive match the local output directory **100%**.
+   - If pushing any large file fails due to size or timeout limits, **split it into smaller parts (choose a reliable part size that uploads cleanly without timing out, split by complete books/files)** and upload **each and every part one by one** until **100%** of all files are safely uploaded and verified on Google Drive — **keep working without asking again** until every single file is done.
+   - Share the Google Drive folder link in the final message AND still call `google:show_file` on every smaller ZIP/manifest that fits inside Gemini's chat display limit.

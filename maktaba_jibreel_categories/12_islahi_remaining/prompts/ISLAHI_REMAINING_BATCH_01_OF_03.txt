@@ -1,0 +1,164 @@
+================================================================================
+MAKTABA v2.1 — AUTONOMOUS MULTIMODAL PDF DIGITIZATION MEGA-TASK
+Category: 12_islahi_remaining (اصلاحی کتب — Remaining Islahi Literature (Non-Khutbat))
+Batch ID: ISLAHI_REMAINING_BATCH_01_OF_03 | Priority: P2
+Scope: 50 volumes (~7,040 pages) | PDF Hints Present: 50/50
+Subcategories: اخلاق و آداب (48), (root) (2)
+Primary Language: ur | Direction: rtl (verify English titles individually)
+================================================================================
+
+### SECTION 1 — MANDATORY AUTONOMOUS EXECUTION DIRECTIVE
+1. START IMMEDIATELY IN TURN 1 AND RUN AUTONOMOUSLY UNTIL 100% COMPLETE.
+   Do NOT ask clarifying questions, do NOT stop after downloading or rendering, and do NOT stop early with partial summaries.
+2. USE ALL 10 PARALLEL MULTIMODAL VISION SUBAGENTS AT FULL CAPACITY:
+   Launch 10 workers via `invoke_subagent`, then continuously reuse completed workers via `send_message` across small rolling sub-waves (2–5 books at a time) until EVERY assigned volume is done.
+3. CHECKPOINT EVERY COMPLETED BOOK TO DISK immediately after each sub-wave:
+   `work_islahi_remaining_batch_01_of_03/pdfs/`, `work_islahi_remaining_batch_01_of_03/tocs/`, `clean_ocr_islahi_remaining_batch_01_of_03/`, `maktaba_islahi_remaining_batch_01_of_03/books/<slug>/book.json`.
+4. STRICT HONESTY & ZERO SHORTCUTS:
+   - NEVER use Tesseract or PDF text extraction (`pypdf`, `pdftotext`, `pdfminer`, `PyMuPDF` text layer).
+   - Transcribe strictly from rendered page images using multimodal vision.
+   - NEVER fabricate, paraphrase, summarize, or silently skip any page.
+   - If a book genuinely has no downloadable PDF, returns persistent server errors, is Hindi/Devanagari script, or encounters an automated copyright/content filter on a page/range: log it honestly under `excluded` (with `reason_code`, URL tried, `pages_rendered`, `pages_transcribed`, `missing_range`), emit `"status": "blocked_copyright_filter"` for blocked pages, preserve valid partial pages under `partial_recovered/`, and KEEP GOING.
+5. DISK-BUDGET SAFETY RULE (CRITICAL — SANDBOX ~19 GB LIMIT):
+   - NEVER accumulate all raw PDFs and all rendered WebPs on disk at once.
+   - Work in rolling sub-waves (2–4 books at a time): download -> verify -> render + auto-crop + optimize WebPs -> cover triage -> OCR -> audit -> pack WebPs into <=400 MB `ZIP_STORED` archive part -> verify `testzip() is None` -> DELETE raw PDFs (and packed WebP folders if free disk drops below 4 GB) before starting the next sub-wave!
+6. DELIVER COMPLETE, VERIFIED ARCHIVES:
+   Display ALL generated ZIPs and manifests via `google:show_file`.
+
+### SECTION 2 — VERIFIED SOURCES & HONORIFIC RULES
+Primary Source Repositories (check in order):
+  1. Maktaba Jibreel Google Drive PDF Archive (match exact `PDF Hint` filenames):
+     https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR
+  2. Deobandi Books Mirror: https://deobandi-books.aislam.org/
+  3. Archive.org (polite throttling, max 2 concurrent requests): https://archive.org/
+  4. BestUrduBooks / Marfat / Khanqah / Kitabosunnat:
+     https://besturdubooks.net/ | http://marfat.com/ | https://khanqah.org/ | https://kitabosunnat.com/
+
+Honorific Rule (strict — verify each scholar's living/deceased status on cover/preface):
+  - Deceased scholars: `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` (replace any `دامت برکاتہم` / `مدظلہ` / `(db)`).
+  - Living scholars (e.g., Mufti Taqi Usmani, Mufti Shuaibullah Khan Miftahi, Maulana Khalid Saifullah Rahmani, etc.): `حفظہ اللہ` / `Hafizahullah` (NEVER `رحمۃ اللہ علیہ`).
+
+Watermarks / Footers to Strip:
+  `besturdubooks.wordpress.com`, `islamicbookshub.wordpress.com`, `kitabosunnat.com`,
+  `www.kitabosunnat.com`, `elmedeen.com`, `deobandi-books.aislam.org`, `urdupdfbooks.com`
+
+### SECTION 3 — ASSIGNED VOLUMES (50 BOOKS | ~7,040 PAGES)
+  1. `mj-1492-jannat-kay-haseen-manazir` | MJBZ ID: `1492` | Title: جنت کی معلومات سے لبریز مکمل مدلل جنت کے حسین مناظر | Author: حضرت مولانا امداد اللہ انور صاحب | Lang: ur | Est. Pages: 641 | Subcat: (root) | PDF Hint: `JANNAT_KAY_HASEEN_MANAZIR.pdf`
+  2. `mj-3-guldasta-e-maghfirat` | MJBZ ID: `3` | Title: مایوس کیوں کھڑا ہے گلدستہ مغفرت | Author: حضرت مولانا محمد یونس پالنپوری صاحب | Lang: ur | Est. Pages: 240 | Subcat: (root) | PDF Hint: `GULDASTA_E_MAGHFIRAT.pdf`
+  3. `mj-2912-aadaab-ul-masjid` | MJBZ ID: `2912` | Title: آداب المسجد | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 26 | Subcat: اخلاق و آداب | PDF Hint: `AADAAB_UL_MASJID.PDF`
+  4. `mj-2937-eid-meelaad` | MJBZ ID: `2937` | Title: ارشاد العباد فی عید المیلاد ۔ میلاد النبی پر خوشی منانے کا صحیح طریقہ | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 75 | Subcat: اخلاق و آداب | PDF Hint: `EID_MEELAAD.PDF`
+  5. `mj-5317-asatza-k-liye-tarbiyati-waqiat` | MJBZ ID: `5317` | Title: اساتذہ کے تربیتی واقعات | Author: حضرت مولانا محمد روح اللہ نقشبندی غفوری صاحب | Lang: ur | Est. Pages: 259 | Subcat: اخلاق و آداب | PDF Hint: `ASATZA_K_LIYE_TARBIYATI_WAQIAT.pdf`
+  6. `mj-3989-islam-aur-elm` | MJBZ ID: `3989` | Title: اسلام اور علم | Author: حضرت مولانا سید ابو الحسن علی ندوی رحمہ اللہ تعالی | Lang: ur | Est. Pages: 136 | Subcat: اخلاق و آداب | PDF Hint: `ISLAM_AUR_ELM.pdf`
+  7. `mj-266-islaami-tahzeeb` | MJBZ ID: `266` | Title: اسلامی تہذیب | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 177 | Subcat: اخلاق و آداب | PDF Hint: `ISLAAMI_TAHZEEB.pdf`
+  8. `mj-268-islah-il-ikhlaq` | MJBZ ID: `268` | Title: اصلاح الاخلاق | Author: حضرت مولانا شاہ حکیم محمد اختر صاحب | Lang: ur | Est. Pages: 64 | Subcat: اخلاق و آداب | PDF Hint: `ISLAH_IL_IKHLAQ.pdf`
+  9. `mj-267-islah-e-dil` | MJBZ ID: `267` | Title: اصلاح دل | Author: حضرت مولانا محمد شریف صاحب | Lang: ur | Est. Pages: 297 | Subcat: اخلاق و آداب | PDF Hint: `ISLAH_E_DIL.pdf`
+  10. `mj-2941-istiqamat` | MJBZ ID: `2941` | Title: الاستقامت | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 58 | Subcat: اخلاق و آداب | PDF Hint: `ISTIQAMAT.PDF`
+  11. `mj-2938-fasaad-door-karnay-ka-tareeqa` | MJBZ ID: `2938` | Title: الانسداد للفساد ۔ فساد دور کرنے کا طریقہ | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 49 | Subcat: اخلاق و آداب | PDF Hint: `FASAAD_DOOR_KARNAY_KA_TAREEQA.PDF`
+  12. `mj-2913-al-baab` | MJBZ ID: `2913` | Title: الباب لاولی الالباب ، عقلمندوں کے لیے ہدایت کا دروازہ | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 66 | Subcat: اخلاق و آداب | PDF Hint: `AL_BAAB.PDF`
+  13. `mj-2915-al-haj-al-mabroor` | MJBZ ID: `2915` | Title: الحج المبرور | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 47 | Subcat: اخلاق و آداب | PDF Hint: `AL_HAJ_AL_MABROOR.PDF`
+  14. `mj-2916-al-khalat` | MJBZ ID: `2916` | Title: الخلط ملے جلے اعمال | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 54 | Subcat: اخلاق و آداب | PDF Hint: `AL_KHALAT.PDF`
+  15. `mj-2914-al-dunya` | MJBZ ID: `2914` | Title: الدنیا | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 26 | Subcat: اخلاق و آداب | PDF Hint: `AL_DUNYA.PDF`
+  16. `mj-2919-al-shukr` | MJBZ ID: `2919` | Title: الشکر ترغیب صبر و شکر | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 40 | Subcat: اخلاق و آداب | PDF Hint: `AL_SHUKR.PDF`
+  17. `mj-2918-al-saum` | MJBZ ID: `2918` | Title: الصوم | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 36 | Subcat: اخلاق و آداب | PDF Hint: `AL_SAUM.PDF`
+  18. `mj-2928-allah-se-milnay-ki-tamanna` | MJBZ ID: `2928` | Title: اللہ سے ملنے کی تمنا | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 66 | Subcat: اخلاق و آداب | PDF Hint: `ALLAH_SE_MILNAY_KI_TAMANNA.PDF`
+  19. `mj-2917-al-maree-fi-al-rabee` | MJBZ ID: `2917` | Title: المعریع فی الربیع ، ذکر رسول ایک دائمی بہار | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 56 | Subcat: اخلاق و آداب | PDF Hint: `AL_MAREE_FI_AL_RABEE.PDF`
+  20. `mj-269-amsaal-e-ibrat` | MJBZ ID: `269` | Title: امثال عبرت | Author: حضرت صوفی محمد اقبال قریشی صاحب | Lang: ur | Est. Pages: 441 | Subcat: اخلاق و آداب | PDF Hint: `AMSAAL_E_IBRAT.pdf`
+  21. `mj-2936-eeman-k-shobay` | MJBZ ID: `2936` | Title: ایمان کے شعبے | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 41 | Subcat: اخلاق و آداب | PDF Hint: `EEMAN_K_SHOBAY.PDF`
+  22. `mj-2817-bismillah-ki-ehmiat` | MJBZ ID: `2817` | Title: بسم اللہ کی اہمیت | Author: حضرت مولانا مفتی محمد تقی عثمانی صاحب | Lang: ur | Est. Pages: 32 | Subcat: اخلاق و آداب | PDF Hint: `BISMILLAH_KI_EHMIAT.PDF`
+  23. `mj-2930-bunyad-e-islah` | MJBZ ID: `2930` | Title: بنیاد اصلاح | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 66 | Subcat: اخلاق و آداب | PDF Hint: `BUNYAD_E_ISLAH.PDF`
+  24. `mj-255-bachon-ko-iqdar-kesy-sikhaen` | MJBZ ID: `255` | Title: بچوں کو اقدار کیسے سکھائیں ؟ | Author: رچرڈ اورلنڈ | Lang: ur | Est. Pages: 225 | Subcat: اخلاق و آداب | PDF Hint: `BACHON_KO_IQDAR_KESY_SIKHAEN.pdf`
+  25. `mj-256-bachon-ko-zimmedari-kesy-sikhaen` | MJBZ ID: `256` | Title: بچوں کو ذمہ داری کیسے سکھائیں ؟ | Author: رچرڈ اورلنڈ | Lang: ur | Est. Pages: 241 | Subcat: اخلاق و آداب | PDF Hint: `BACHON_KO_ZIMMEDARI_KESY_SIKHAEN.pdf`
+  26. `mj-4-bikhry-moti-vol-1-to-8` | MJBZ ID: `4` | Title: بکھرے موتی جلد 1-8 | Author: حضرت مولانا محمد یونس صاحب | Lang: ur | Est. Pages: 945 | Subcat: اخلاق و آداب | PDF Hint: `BIKHRY_MOTI_VOL_1_TO_8.pdf`
+  27. `mj-2929-bhlai-ki-chabi` | MJBZ ID: `2929` | Title: بھلائی کی چابی | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 40 | Subcat: اخلاق و آداب | PDF Hint: `BHLAI_KI_CHABI.PDF`
+  28. `mj-2905-tarbiyat-e-aulaad` | MJBZ ID: `2905` | Title: تربیت اولاد | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 61 | Subcat: اخلاق و آداب | PDF Hint: `TARBIYAT_E_AULAAD.PDF`
+  29. `mj-2939-gunahon-ka-chorna` | MJBZ ID: `2939` | Title: ترک معاصی ۔ گناہوں کو چھوڑنا | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 32 | Subcat: اخلاق و آداب | PDF Hint: `GUNAHON_KA_CHORNA.PDF`
+  30. `mj-2906-khulasa-w-tasheel-qasd-us-sabeel` | MJBZ ID: `2906` | Title: تسہیل قصد السبیل | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 64 | Subcat: اخلاق و آداب | PDF Hint: `KHULASA_W_TASHEEL_QASD_US_SABEEL.PDF`
+  31. `mj-2958-tatheer-e-ramadhan` | MJBZ ID: `2958` | Title: تطہیر رمضان یعنی ماہ رمضان کے آداب و احکام | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 26 | Subcat: اخلاق و آداب | PDF Hint: `TATHEER_E_RAMADHAN.PDF`
+  32. `mj-2959-tazeem-ul-shaair` | MJBZ ID: `2959` | Title: تعظیم الشعائر | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 27 | Subcat: اخلاق و آداب | PDF Hint: `TAZEEM_UL_SHAAIR.PDF`
+  33. `mj-2940-islah-ka-aasan-tareeqa` | MJBZ ID: `2940` | Title: تیسیر الاصلاح ۔ اصلاح کا آسان طریقہ | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 39 | Subcat: اخلاق و آداب | PDF Hint: `ISLAH_KA_AASAN_TAREEQA.PDF`
+  34. `mj-263-hazrat-thanvi-ky-pasandida-waqiyat` | MJBZ ID: `263` | Title: حضرت تھانوی رحمہ اللہ کے پسندیدہ واقعات | Author: حضرت مولانا ابو الحسن اعظمی صاحب | Lang: ur | Est. Pages: 209 | Subcat: اخلاق و آداب | PDF Hint: `HAZRAT_THANVI_KY_PASANDIDA_WAQIYAT.pdf`
+  35. `mj-2909-hifz-ul-eemaan` | MJBZ ID: `2909` | Title: حفظ الایمان | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 131 | Subcat: اخلاق و آداب | PDF Hint: `HIFZ_UL_EEMAAN.PDF`
+  36. `mj-264-hikayaat-e-ilm-o-ulama` | MJBZ ID: `264` | Title: حکایات علم و علماء | Author: حضرت مولانا امداد اللہ انور صاحب | Lang: ur | Est. Pages: 257 | Subcat: اخلاق و آداب | PDF Hint: `HIKAYAAT_E_ILM_O_ULAMA.pdf`
+  37. `mj-262-hayaat-ul-muslimeen` | MJBZ ID: `262` | Title: حیاۃ المسلمین | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 352 | Subcat: اخلاق و آداب | PDF Hint: `HAYAAT_UL_MUSLIMEEN.pdf`
+  38. `mj-2931-darajaat-ul-islam` | MJBZ ID: `2931` | Title: درجات الاسلام | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 69 | Subcat: اخلاق و آداب | PDF Hint: `DARAJAAT_UL_ISLAM.PDF`
+  39. `mj-2932-dawat-ilallah` | MJBZ ID: `2932` | Title: دعوت الی اللہ | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 32 | Subcat: اخلاق و آداب | PDF Hint: `DAWAT_ILALLAH.PDF`
+  40. `mj-257-dilchasp-anokhy-waqiyaat` | MJBZ ID: `257` | Title: دلچسپ انوکھے واقعات | Author: حضرت مولانا ارسلان بن اختر صاحب | Lang: ur | Est. Pages: 201 | Subcat: اخلاق و آداب | PDF Hint: `DILCHASP_ANOKHY_WAQIYAAT.pdf`
+  41. `mj-258-dilchasp-emaan-afrooz-waqiyaat` | MJBZ ID: `258` | Title: دلچسپ ایمان افروز واقعات | Author: حضرت مولانا ارسلان بن اختر صاحب | Lang: ur | Est. Pages: 201 | Subcat: اخلاق و آداب | PDF Hint: `DILCHASP_EMAAN_AFROOZ_WAQIYAAT.pdf`
+  42. `mj-259-dilchasp-hairat-angaiz-waqiyaat` | MJBZ ID: `259` | Title: دلچسپ حیرت انگیز واقعات | Author: حضرت مولانا ارسلان بن اختر صاحب | Lang: ur | Est. Pages: 201 | Subcat: اخلاق و آداب | PDF Hint: `DILCHASP_HAIRAT_ANGAIZ_WAQIYAAT.pdf`
+  43. `mj-2935-dunya-se-dil-lagana` | MJBZ ID: `2935` | Title: دنیا سے دل لگانا | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 26 | Subcat: اخلاق و آداب | PDF Hint: `DUNYA_SE_DIL_LAGANA.PDF`
+  44. `mj-2933-deen-mein-tangi-nahein` | MJBZ ID: `2933` | Title: دین میں تنگی نہیں | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 58 | Subcat: اخلاق و آداب | PDF Hint: `DEEN_MEIN_TANGI_NAHEIN.PDF`
+  45. `mj-2952-ras-ul-rabieen` | MJBZ ID: `2952` | Title: راس الربیعین | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 66 | Subcat: اخلاق و آداب | PDF Hint: `RAS_UL_RABIEEN.PDF`
+  46. `mj-2954-sunnat-e-ibrahim-as` | MJBZ ID: `2954` | Title: سنت ابراھیم | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 74 | Subcat: اخلاق و آداب | PDF Hint: `SUNNAT_E_IBRAHIM_AS.PDF`
+  47. `mj-2953-sharaf-ul-mukalmah` | MJBZ ID: `2953` | Title: شرف المکالمہ | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 34 | Subcat: اخلاق و آداب | PDF Hint: `SHARAF_UL_MUKALMAH.PDF`
+  48. `mj-2955-talab-ul-ilm` | MJBZ ID: `2955` | Title: طلب العلم | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 33 | Subcat: اخلاق و آداب | PDF Hint: `TALAB_UL_ILM.PDF`
+  49. `mj-265-ishq-e-majazi-ki-tabah-kariyan` | MJBZ ID: `265` | Title: عشق مجازی کی تباہ کاریاں | Author: حضرت مولانا امداد اللہ انور صاحب | Lang: ur | Est. Pages: 353 | Subcat: اخلاق و آداب | PDF Hint: `ISHQ_E_MAJAZI_KI_TABAH_KARIYAN.pdf`
+  50. `mj-2950-ramadhan-ki-teen-ibadatain` | MJBZ ID: `2950` | Title: مثلث رمضان ۔ رمضان کی تین عبادتیں | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 50 | Subcat: اخلاق و آداب | PDF Hint: `RAMADHAN_KI_TEEN_IBADATAIN.PDF`
+
+### SECTION 4 — COMPLETE 7-PHASE PIPELINE (FOLLOW EXACTLY)
+
+#### Phase 1 — Throttled, Reliable PDF Acquisition
+- Create isolated directories: `work_islahi_remaining_batch_01_of_03/pdfs`, `work_islahi_remaining_batch_01_of_03/tocs`, `clean_ocr_islahi_remaining_batch_01_of_03`, `maktaba_islahi_remaining_batch_01_of_03/books`.
+- Download using `curl -fsSL --retry 5 --retry-delay 2 -A 'Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)'`.
+- NEVER use Python `urllib` for large PDFs. NEVER burst Archive.org with >2 concurrent requests (space 0.5–1s).
+- Match exact title + author + volume + edition + expected page count. Verify every PDF opens via `pypdfium2.PdfDocument(path)` and log in `work_islahi_remaining_batch_01_of_03/account_manifest.json`.
+- If a PDF's page count differs significantly from `Est. Pages`, look for the matching edition; otherwise set `edition_mismatch: true` explicitly.
+
+#### Phase 2 — Deterministic WebP Rendering, Safe Margin Auto-Crop & Utmost Web Optimization
+- Render every page via `pypdfium2` + Pillow (`scale = max(1.0, min(1200.0 / max(w_pt, 1.0), 3.0))`; resize with `Image.LANCZOS` if width `< 1150` or `> 1250`).
+- **Safe Margin Auto-Crop (`pages/*.webp` ONLY — never aggressively crop full-bleed `cover.webp`):**
+  Convert to grayscale, lightly despeckle (e.g., 5×5 median filter so scanner dust never blocks cropping), detect content bounds (`gray < 185`, ignoring thin outer scan bars/edge shadows), and trim ONLY excess white/empty margins on all 4 sides (left, right, top, bottom) while keeping safe padding (~1.5–2% / 14–20px) on every side so zero letters, harakaat, page numbers, headers, footnotes, or borders are clipped. Skip blank pages or any crop removing >68% of total area.
+- **Utmost Web-Ready WebP Optimization (visually lossless for web apps & websites):**
+  - `maktaba_islahi_remaining_batch_01_of_03/books/<slug>/pages/page-XXXX.webp`: max edge `<=1280px`, `quality=70, method=6, smart_subsampling=True, use_sharp_yuv=True`, strip EXIF/ICC/XMP metadata.
+  - `maktaba_islahi_remaining_batch_01_of_03/books/<slug>/cover.webp` (from page 1): max edge `<=700px`, `quality=78, method=6, smart_subsampling=True, use_sharp_yuv=True`.
+  - 180px base64 thumbnail in `cover_thumbs.json`: `quality=60, method=6`, prefixed `data:image/webp;base64,`.
+  - Keep grayscale scans clean without chroma bloat; preserve crisp diacritics and fine edges; replace existing files only when strictly smaller; record final `width`, `height`, and `size_bytes` in `pages_meta.json`.
+
+#### Phase 3 — Pre-Flight Cover, Language, Authorship & Edition Triage
+- Visually inspect pages 1–5 (and last 2 pages if TOC is at the back) via `view_file` before OCR:
+  - Exclude any unwanted-script PDF (e.g., Hindi/Devanagari `U+0900–U+097F`).
+  - Confirm exact title, author, compiler/translator, publisher, living/deceased honorific, and `page_offset = pdf_page - printed_page`.
+
+#### Phase 4 — 10-Worker Parallel Multimodal Vision Pool (Sub-Wave Loop)
+- Launch 10 workers once and reuse via `send_message`.
+- **TOC Extraction (Worker 01):** Write `work_islahi_remaining_batch_01_of_03/tocs/<slug>_toc.json` with 4-language entries (`title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `level`, `type`, `printed_page`, `pdf_page`, `image` prefixed `"pages/page-XXXX.webp"`), plus verified `page_offset`.
+- **100% Verbatim Vision OCR (All 10 Workers):** 60–120 page chunks per worker, inspect 6–10 WebPs per turn via `view_file`, write to unique UTF-8 JSONL (`clean_ocr_islahi_remaining_batch_01_of_03/wNN_<slug>_<start>_<end>.jsonl`, 1 object/line: `{"slug": "...", "page": <int>, "text": "..."}`).
+- Preserve exact Unicode script, Arabic harakaat/tashkeel, punctuation, poetry line breaks, tables, and footnotes. Strip scan watermarks. Zero Devanagari substitutions.
+- For blank pages emit `{"slug": "...", "page": <int>, "text": ""}`. For filter-blocked pages emit `{"slug": "...", "page": <int>, "text": "", "status": "blocked_copyright_filter"}`.
+
+#### Phase 5 — Automated Audit, Blank-Page Pixel Verification & Locked Schema v2.0 Build
+- Deduplicate JSONL by `(slug, page)` keeping longest clean text; normalize honorifics; strip residual watermarks via regex.
+- **LOCKED CANONICAL SCHEMA v2.0 (DO NOT DRIFT):**
+  - `books/<slug>/book.json`: `schema_version: "2.0"`, `slug`, `mjbz_id`, `series`, `vol_num`, `title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `author_urdu` (flat string), `author_english` (flat string), `honorific_status` (`living`|`deceased`|`unknown`), `publisher` (string), `category` (string), `language`, `direction`, `page_count` (int), `text_pages_count`, `blank_pages_count`, `blank_pages`, `text_char_count`, `toc_count`, `page_offset`, `source_url`, `cover_image: "cover.webp"`, `full_text_file: "full_text.txt"`, `total_webp_bytes`, `generated_at`, `toc: []`, `pages: []`.
+  - Each `pages[]` item: `page_number` (int 1..N), `printed_page`, `image` (`"pages/page-0001.webp"`), `width`, `height`, `size_bytes`, `text_source: "vision_unicode"`, `is_blank` (bool), `blank_reason`, `status` (`"ok"`|`"blank"`|`"blocked_copyright_filter"`), `text`.
+- **Blank-page pixel check (Pillow/NumPy, top 94% of image):** `non_white_pixels == 0` -> `is_blank: true, status: "blank"`; `non_white_pixels > 0` -> inspect and re-transcribe.
+- Build `full_text.txt`, `islahi_remaining_batch_01_of_03_catalog.json` (incl. `excluded`, `deferred_disk_limit`, `partial_recovered`, 5 `samples`/book), and `islahi_remaining_batch_01_of_03_toc.json`.
+- Assert hard metrics equal `0`: `missing_pages == 0`, `invalid_json_lines == 0`, `ufffd == 0`, `devanagari == 0`, `markdown_code_fences == 0`, `watermarks_remaining == 0`, `duplicate_slugs == 0`.
+
+#### Phase 6 — Dual-ZIP Packaging (Auto-Split WebPs <=400 MB Each)
+- Output to `/working_dir/<conversation_id>/artifacts/file_generation/ttl=63d/output/`:
+  1. `books_islahi_remaining_batch_01_of_03_text_and_json.zip` (`ZIP_DEFLATED`): catalog JSON, TOC JSON, manifest, and per-book `book.json`, `full_text.txt`, `cover.webp`.
+  2. `books_islahi_remaining_batch_01_of_03_webps_part1.zip`, `part2.zip`, ... (`ZIP_STORED` for WebPs, <=400 MB each, split cleanly by complete books).
+  3. Put any incomplete filter-blocked books under `partial_recovered/<slug>/` inside the text ZIP — never mix them silently into `books/`.
+  4. Verify every ZIP with `zipfile.ZipFile.testzip() is None`.
+
+#### Phase 7 — Final Delivery Report
+- Call `google:show_file` on EVERY generated ZIP archive.
+- Print verification table (`Slug | MJBZ ID | Lang | Pages | Text | Blank | Blocked | Chars | TOC | Offset | WebP Part`), audit metrics, and clear list of any `excluded`, `edition_mismatch`, `deferred_disk_limit`, or `partial_recovered` entries.
+
+================================================================================
+### MANDATORY 40-MINUTE PROGRESS & ETA + GOOGLE DRIVE DELIVERY RULE
+================================================================================
+1. **40-MINUTE PROGRESS & ETA UPDATES (DO NOT STOP WORK):**
+   - Every **40 minutes** while running, post a **short, clear, easy-to-understand** progress update covering:
+     * Books & pages completed / total (`%`), current phase/sub-wave, and any blocked/excluded items so far.
+     * Elapsed time, current pace (pages/min or books/hr), and realistic **ETA** to completion.
+   - Immediately continue working after posting the update — **never pause or ask permission**.
+2. **UNSTOPPABLE FINAL COMPLETION & GOOGLE DRIVE UPLOAD (CHAT FILE-SIZE LIMIT WORKAROUND):**
+   - Keep running autonomously until **100%** of assigned volumes are finished, audited, and packaged — **do not ask me again**.
+   - When all done, create a **properly named, detailed, professional folder** on **Google Drive** (format: `Maktaba v2.0 - <BATCH_ID> (<N> Books, <P> Pages) - <Scope>`).
+   - Push **ALL — each and every single generated file** (ZERO files skipped or left behind!) to that Google Drive folder:
+     every `*_text_and_json.zip`, every `*_webps_partN.zip`, every catalog/TOC JSON, `account_manifest.json`,
+     `cover_thumbs.json`, audit reports, and any `partial_recovered/` archive/files.
+   - Verify that the uploaded file count and filenames on Google Drive match the local output directory **100%**.
+   - If pushing any large file fails due to size or timeout limits, **split it into smaller parts (choose a reliable part size that uploads cleanly without timing out, split by complete books/files)** and upload **each and every part one by one** until **100%** of all files are safely uploaded and verified on Google Drive — **keep working without asking again** until every single file is done.
+   - Share the Google Drive folder link in the final message AND still call `google:show_file` on every smaller ZIP/manifest that fits inside Gemini's chat display limit.

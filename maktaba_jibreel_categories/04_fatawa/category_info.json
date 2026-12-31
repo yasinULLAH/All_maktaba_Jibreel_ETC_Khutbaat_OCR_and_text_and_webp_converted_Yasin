@@ -1,0 +1,73 @@
+{
+  "category_slug": "04_fatawa",
+  "category_prefix": "FATAWA",
+  "priority": "P1",
+  "title_english": "Fatawa Collections",
+  "title_urdu": "فتاوی",
+  "generated_at": "2026-12-30T10:46:26.079349+00:00",
+  "totals": {
+    "total_books": 409,
+    "unicode_local_books": 283,
+    "unicode_local_pages": 135446,
+    "unicode_local_with_pdf": 121,
+    "unicode_local_no_pdf": 162,
+    "ocr_needed_books": 126,
+    "ocr_needed_pages": 70783,
+    "ocr_needed_with_pdf": 126,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 7,
+    "prompt_files_count": 10
+  },
+  "prompts": [
+    {
+      "file": "FATAWA_BATCH_01_OF_10.txt",
+      "books": 13,
+      "est_pages": 7409
+    },
+    {
+      "file": "FATAWA_BATCH_02_OF_10.txt",
+      "books": 13,
+      "est_pages": 7387
+    },
+    {
+      "file": "FATAWA_BATCH_03_OF_10.txt",
+      "books": 16,
+      "est_pages": 7736
+    },
+    {
+      "file": "FATAWA_BATCH_04_OF_10.txt",
+      "books": 13,
+      "est_pages": 7510
+    },
+    {
+      "file": "FATAWA_BATCH_05_OF_10.txt",
+      "books": 14,
+      "est_pages": 7365
+    },
+    {
+      "file": "FATAWA_BATCH_06_OF_10.txt",
+      "books": 14,
+      "est_pages": 7475
+    },
+    {
+      "file": "FATAWA_BATCH_07_OF_10.txt",
+      "books": 12,
+      "est_pages": 7748
+    },
+    {
+      "file": "FATAWA_BATCH_08_OF_10.txt",
+      "books": 12,
+      "est_pages": 7461
+    },
+    {
+      "file": "FATAWA_BATCH_09_OF_10.txt",
+      "books": 12,
+      "est_pages": 7230
+    },
+    {
+      "file": "FATAWA_BATCH_10_OF_10.txt",
+      "books": 7,
+      "est_pages": 3462
+    }
+  ]
+}

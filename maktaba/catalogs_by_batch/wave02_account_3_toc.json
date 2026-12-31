@@ -1,0 +1,3793 @@
+{
+  "khutbat-e-ali-miyan-vol-01": {
+    "slug": "khutbat-e-ali-miyan-vol-01",
+    "page_offset": 0,
+    "entries": []
+  },
+  "khutbat-e-ali-miyan-vol-02": {
+    "slug": "khutbat-e-ali-miyan-vol-02",
+    "page_offset": 0,
+    "entries": []
+  },
+  "khutbat-e-ali-miyan-vol-03": {
+    "slug": "khutbat-e-ali-miyan-vol-03",
+    "page_offset": 0,
+    "entries": []
+  },
+  "khutbat-e-ali-miyan-vol-04": {
+    "slug": "khutbat-e-ali-miyan-vol-04",
+    "page_offset": 0,
+    "entries": []
+  },
+  "khutbat-e-ali-miyan-vol-05": {
+    "slug": "khutbat-e-ali-miyan-vol-05",
+    "page_offset": 0,
+    "entries": []
+  },
+  "khutbat-e-ali-miyan-vol-06": {
+    "slug": "khutbat-e-ali-miyan-vol-06",
+    "page_offset": 0,
+    "entries": []
+  },
+  "khutbat-e-ali-miyan-vol-07": {
+    "slug": "khutbat-e-ali-miyan-vol-07",
+    "page_offset": 0,
+    "entries": []
+  },
+  "khutbat-e-ali-miyan-vol-08": {
+    "slug": "khutbat-e-ali-miyan-vol-08",
+    "page_offset": 0,
+    "entries": []
+  },
+  "khutbat-e-mufakkir-e-islam-vol-01": {
+    "slug": "khutbat-e-mufakkir-e-islam-vol-01",
+    "page_offset": 0,
+    "toc_pages": [
+      3,
+      4
+    ],
+    "entries": [
+      {
+        "title_urdu": "عرض ناشر",
+        "title_english": "Publisher's Note",
+        "title_arabic": "كلمة الناشر",
+        "title_roman_urdu": "Arz-e-Nashir",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "عرض مؤلف",
+        "title_english": "Author's Note",
+        "title_arabic": "كلمة المؤلف",
+        "title_roman_urdu": "Arz-e-Muallif",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 9,
+        "pdf_page": 9,
+        "image": "pages/page-0009.webp"
+      },
+      {
+        "title_urdu": "پیغام (حضرت مولانا سید ابوالحسن علی ندوی)",
+        "title_english": "Message (Hazrat Maulana Syed Abul Hasan Ali Nadwi)",
+        "title_arabic": "رسالة (فضيلة مولانا السيد أبي الحسن علي الندوي)",
+        "title_roman_urdu": "Paigham (Hazrat Maulana Syed Abul Hasan Ali Nadwi)",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 11,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "پیش لفظ (حضرت مولانا محمد رابع ندوی)",
+        "title_english": "Foreword (Hazrat Maulana Muhammad Rabey Nadwi)",
+        "title_arabic": "تقديم (فضيلة مولانا محمد الرابع الحسني الندوي)",
+        "title_roman_urdu": "Pesh Lafz (Hazrat Maulana Muhammad Rabey Nadwi)",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 13,
+        "pdf_page": 13,
+        "image": "pages/page-0013.webp"
+      },
+      {
+        "title_urdu": "خطبات اور صاحب خطبات (مؤلف)",
+        "title_english": "The Speeches and the Speaker (Author)",
+        "title_arabic": "الخطب وصاحب الخطب (المؤلف)",
+        "title_roman_urdu": "Khutbat aur Sahib-e-Khutbat (Muallif)",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 17,
+        "pdf_page": 17,
+        "image": "pages/page-0017.webp"
+      },
+      {
+        "title_urdu": "قرآن کا مطالبہ، مکمل اطاعت و سپردگی",
+        "title_english": "The Demand of the Quran: Complete Obedience and Surrender",
+        "title_arabic": "مطلب القرآن: الطاعة والتسليم الكامل",
+        "title_roman_urdu": "Quran ka Mutalaba, Mukammal Itaat-o-Sipurdagi",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 37,
+        "pdf_page": 37,
+        "image": "pages/page-0037.webp"
+      },
+      {
+        "title_urdu": "محسن عالم",
+        "title_english": "Benefactor of the World",
+        "title_arabic": "محسن العالم",
+        "title_roman_urdu": "Mohsin-e-Alam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 59,
+        "pdf_page": 59,
+        "image": "pages/page-0059.webp"
+      },
+      {
+        "title_urdu": "مدرسے کا مقصد",
+        "title_english": "The Purpose of a Madrasah",
+        "title_arabic": "هدف المدرسة",
+        "title_roman_urdu": "Madrasay ka Maqsad",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 99,
+        "pdf_page": 99,
+        "image": "pages/page-0099.webp"
+      },
+      {
+        "title_urdu": "علوم اسلامیہ کے سوتے ایمانیات سے ملتے ہیں بلکہ اصل سرچشمہ وہی ہیں",
+        "title_english": "The Sources of Islamic Sciences Spring from Faith",
+        "title_arabic": "ينابيع العلوم الإسلامية تنبع من الإيمان بل هو مصدرها الأصيل",
+        "title_roman_urdu": "Uloom-e-Islamiya ke Sotay Imaniyat se Miltay Hain Balkay Asl Sarchashma Wahi Hain",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 107,
+        "pdf_page": 107,
+        "image": "pages/page-0107.webp"
+      },
+      {
+        "title_urdu": "لسانی و تہذیبی \"جاہلیت\" کا المیہ اور اس سے سبق",
+        "title_english": "The Tragedy of Linguistic and Cultural \"Jahiliyyah\" and Its Lesson",
+        "title_arabic": "مأساة الجاهلية اللغوية والحضارية والدرس المستفاد منها",
+        "title_roman_urdu": "Lisani-o-Tehzeebi \"Jahiliyat\" ka Almiya aur Us se Sabaq",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 123,
+        "pdf_page": 123,
+        "image": "pages/page-0123.webp"
+      },
+      {
+        "title_urdu": "ترکی کی مجاہد ملت اسلامی",
+        "title_english": "The Mujahid Islamic Nation of Turkey",
+        "title_arabic": "الأمة الإسلامية المجاهدة في تركيا",
+        "title_roman_urdu": "Turkey ki Mujahid Millat-e-Islami",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 139,
+        "pdf_page": 139,
+        "image": "pages/page-0139.webp"
+      },
+      {
+        "title_urdu": "کل مسلمان اور مکمل اسلام",
+        "title_english": "Complete Muslim and Complete Islam",
+        "title_arabic": "المسلم الكامل والإسلام الكامل",
+        "title_roman_urdu": "Kul Musalman aur Mukammal Islam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 167,
+        "pdf_page": 167,
+        "image": "pages/page-0167.webp"
+      },
+      {
+        "title_urdu": "غیر اسلامی تہذیب و اقتدار کے مرکزوں میں مقیم مسلمانوں کی ذمہ داریاں",
+        "title_english": "Responsibilities of Muslims Living in Centers of Non-Islamic Civilization and Power",
+        "title_arabic": "مسؤوليات المسلمين المقيمين في مراكز الحضارة والسلطة غير الإسلامية",
+        "title_roman_urdu": "Ghair-Islami Tehzeeb-o-Iqtidar ke Markazon mein Muqeem Musalmanon ki Zimmedariyan",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 189,
+        "pdf_page": 189,
+        "image": "pages/page-0189.webp"
+      },
+      {
+        "title_urdu": "امت مسلمہ کا فرض منصبی اور اس کے انقلابی اثرات",
+        "title_english": "The Official Duty of the Muslim Ummah and Its Revolutionary Effects",
+        "title_arabic": "الواجب المنصبي للأمة الإسلامية وآثاره الثورية",
+        "title_roman_urdu": "Ummat-e-Muslima ka Farz-e-Mansabi aur Uske Inqilabi Asarat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 199,
+        "pdf_page": 199,
+        "image": "pages/page-0199.webp"
+      },
+      {
+        "title_urdu": "سیرت نبوی اور عصر حاضر میں اس کی معنویت و افادیت",
+        "title_english": "The Prophetic Seerah and Its Relevance and Utility in the Modern Age",
+        "title_arabic": "السيرة النبوية وأهميتها وفائدتها في العصر الحاضر",
+        "title_roman_urdu": "Seerat-e-Nabawi aur Asr-e-Hazir mein Uski Ma'nawiyat-o-Ifadiyat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 209,
+        "pdf_page": 209,
+        "image": "pages/page-0209.webp"
+      },
+      {
+        "title_urdu": "فسادات اور ہندوستانی مسلمان",
+        "title_english": "Riots and Indian Muslims",
+        "title_arabic": "الفتن والمسلمون الهنود",
+        "title_roman_urdu": "Fasadat aur Hindustani Musalman",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 229,
+        "pdf_page": 229,
+        "image": "pages/page-0229.webp"
+      },
+      {
+        "title_urdu": "دین حق اور دعوت اسلام ایک فلک بوس اور سدا بہار درخت",
+        "title_english": "The True Religion and Call of Islam: A Towering Evergreen Tree",
+        "title_arabic": "الدين الحق ودعوة الإسلام شجرة باسقة دائمة الخضرة",
+        "title_roman_urdu": "Deen-e-Haq aur Dawat-e-Islam Aik Falak-Bos aur Sada Bahar Darakht",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 243,
+        "pdf_page": 243,
+        "image": "pages/page-0243.webp"
+      },
+      {
+        "title_urdu": "خرابی کی جڑ یہ ہے کہ بُرائی اور پاپ کی خواہش پیدا ہوگئی ہے",
+        "title_english": "The Root of Evil Is That the Desire for Wrong and Sin Has Arisen",
+        "title_arabic": "أصل الفساد أن رغبة الشر والخطيئة قد نشأت",
+        "title_roman_urdu": "Kharabi ki Jar Yeh Hai ke Burai aur Paap ki Khwahish Paida Ho Gai Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 261,
+        "pdf_page": 261,
+        "image": "pages/page-0261.webp"
+      },
+      {
+        "title_urdu": "اخلاص، جذبہ قربانی اور جوہر ذاتی",
+        "title_english": "Sincerity, Spirit of Sacrifice, and Personal Worth",
+        "title_arabic": "الإخلاص وروح التضحية والجوهر الذاتي",
+        "title_roman_urdu": "Ikhlas, Jazba-e-Qurbani aur Jauhar-e-Zati",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 281,
+        "pdf_page": 281,
+        "image": "pages/page-0281.webp"
+      },
+      {
+        "title_urdu": "انسان خود پرست بھی ہے، خود فراموش بھی",
+        "title_english": "Man Is Both Self-Worshipping and Self-Forgetting",
+        "title_arabic": "الإنسان أناني وناسٍ لنفسه أيضاً",
+        "title_roman_urdu": "Insan Khud-Parast Bhi Hai, Khud-Faramosh Bhi",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 289,
+        "pdf_page": 289,
+        "image": "pages/page-0289.webp"
+      },
+      {
+        "title_urdu": "آج دنیا پر خود غرضی اور بداخلاقی کا مانسون چھایا ہوا ہے، اسے چادروں سے روکا نہیں جا سکتا",
+        "title_english": "Today the Monsoon of Selfishness and Immorality Overshadows the World; It Cannot Be Stopped with Sheets",
+        "title_arabic": "اليوم يخيم على العالم موسم الأنانية وسوء الخلق ولا يمكن صده بالستائر",
+        "title_roman_urdu": "Aaj Duniya par Khud-Gharzi aur Bad-Akhlaqi ka Monsoon Chhaya Hua Hai, Isay Chadaron se Roka Nahi Ja Sakta",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 305,
+        "pdf_page": 305,
+        "image": "pages/page-0305.webp"
+      },
+      {
+        "title_urdu": "حرمین شریفین اور جزیرۃ العرب کے بیرونی مقیمین کی ذمہ داریاں اور اہل وطن کے حقوق",
+        "title_english": "Responsibilities of Foreign Residents in the Two Holy Mosques and Arabian Peninsula and Rights of Compatriots",
+        "title_arabic": "مسؤوليات المقيمين الأجانب في الحرمين الشريفين والجزيرة العربية وحقوق أهل الوطن",
+        "title_roman_urdu": "Haramain Sharifain aur Jazeerat-ul-Arab ke Bairuni Muqeemoon ki Zimmedariyan aur Ahl-e-Watan ke Huqooq",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 325,
+        "pdf_page": 325,
+        "image": "pages/page-0325.webp"
+      },
+      {
+        "title_urdu": "خواص، ملت میں ان کا مقام",
+        "title_english": "The Elite and Their Place in the Ummah",
+        "title_arabic": "الخواص ومكانتهم في الأمة",
+        "title_roman_urdu": "Khawas, Millat mein Unka Maqam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 347,
+        "pdf_page": 347,
+        "image": "pages/page-0347.webp"
+      }
+    ]
+  },
+  "khutbat-e-mufakkir-e-islam-vol-02": {
+    "slug": "khutbat-e-mufakkir-e-islam-vol-02",
+    "page_offset": 0,
+    "toc_pages": [
+      3,
+      4
+    ],
+    "entries": [
+      {
+        "title_urdu": "حمد (اے خدا، اے خدا!)",
+        "title_english": "Praise of Allah (O God, O God!)",
+        "title_arabic": "حمد (يا إلهي يا إلهي)",
+        "title_roman_urdu": "Hamd (Aye Khuda, Aye Khuda!)",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 5,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "نذرانۂ عقیدت",
+        "title_english": "Tribute of Devotion",
+        "title_arabic": "تحية ولاء",
+        "title_roman_urdu": "Nazrana-e-Aqeedat",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "آہ! استاذِ مکرم غنچۂ باغِ رسول",
+        "title_english": "Alas! Honored Teacher, Blossom of the Prophet's Garden",
+        "title_arabic": "آه يا أستاذي المكرم يا برعم حديقة الرسول",
+        "title_roman_urdu": "Aah! Ustad-e-Mukarram Ghuncha-e-Bagh-e-Rasool",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 8,
+        "pdf_page": 8,
+        "image": "pages/page-0008.webp"
+      },
+      {
+        "title_urdu": "عرض ناشر",
+        "title_english": "Publisher's Note",
+        "title_arabic": "كلمة الناشر",
+        "title_roman_urdu": "Arz-e-Nashir",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 11,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "عرض مؤلف",
+        "title_english": "Author's Note",
+        "title_arabic": "كلمة المؤلف",
+        "title_roman_urdu": "Arz-e-Muallif",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 13,
+        "pdf_page": 13,
+        "image": "pages/page-0013.webp"
+      },
+      {
+        "title_urdu": "صاحبِ خطبات پر ایک اجمالی نظر",
+        "title_english": "A Brief Overview of the Speaker",
+        "title_arabic": "نظرة إجمالية على صاحب الخطب",
+        "title_roman_urdu": "Sahib-e-Khutbat par Aik Ijmali Nazar",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "image": "pages/page-0025.webp"
+      },
+      {
+        "title_urdu": "نزولِ قرآن کا مقصد اور حاملینِ قرآن کی ذمہ داریاں",
+        "title_english": "The Purpose of Quranic Revelation and Responsibilities of Its Bearers",
+        "title_arabic": "مقصد نزول القرآن ومسؤوليات حملته",
+        "title_roman_urdu": "Nuzool-e-Quran ka Maqsad aur Hamileen-e-Quran ki Zimmedariyan",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 33,
+        "pdf_page": 33,
+        "image": "pages/page-0033.webp"
+      },
+      {
+        "title_urdu": "نبی خاتم و دینِ کامل ادیان و ملل کی تاریخ میں اس کی اہمیت و خصوصیت",
+        "title_english": "The Final Prophet and Perfect Religion: Its Importance in the History of Religions",
+        "title_arabic": "النبي الخاتم والدين الكامل وأهميته وخصائصه في تاريخ الأديان والملل",
+        "title_roman_urdu": "Nabi-e-Khatam-o-Deen-e-Kamil Adyan-o-Milal ki Tareekh mein Uski Ahmiyat-o-Khususiyat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 53,
+        "pdf_page": 53,
+        "image": "pages/page-0053.webp"
+      },
+      {
+        "title_urdu": "کاروانِ ملت کا جلیل القدر مسافر",
+        "title_english": "The Illustrious Traveler of the Ummah's Caravan",
+        "title_arabic": "المسافر الجليل في قافلة الأمة",
+        "title_roman_urdu": "Karwan-e-Millat ka Jaleel-ul-Qadr Musafir",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 87,
+        "pdf_page": 87,
+        "image": "pages/page-0087.webp"
+      },
+      {
+        "title_urdu": "اسلام ایک تغیر پذیر دنیا میں",
+        "title_english": "Islam in a Changing World",
+        "title_arabic": "الإسلام في عالم متغير",
+        "title_roman_urdu": "Islam Aik Taghayyur-Pazeer Duniya mein",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 103,
+        "pdf_page": 103,
+        "image": "pages/page-0103.webp"
+      },
+      {
+        "title_urdu": "دو انسانی چہرے، قرآنی مرقع میں",
+        "title_english": "Two Human Faces in the Quranic Mirror",
+        "title_arabic": "وجهان إنسانيان في المرآة القرآنية",
+        "title_roman_urdu": "Do Insani Chehray, Qurani Muraqqa mein",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 117,
+        "pdf_page": 117,
+        "image": "pages/page-0117.webp"
+      },
+      {
+        "title_urdu": "مسلم پرسنل لا کی صحیح نوعیت اور اہمیت",
+        "title_english": "The True Nature and Importance of Muslim Personal Law",
+        "title_arabic": "الطبيعة الحقيقية والأهمية لقانون الأحوال الشخصية للمسلمين",
+        "title_roman_urdu": "Muslim Personal Law ki Sahih Nauiyat aur Ahmiyat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 139,
+        "pdf_page": 139,
+        "image": "pages/page-0139.webp"
+      },
+      {
+        "title_urdu": "دنیا کی موجودہ کشمکش یہ نہیں کہ بُرائی دور ہو بلکہ یہ کہ بُرائی ہماری نگرانی اور انتظام میں ہو",
+        "title_english": "Today's World Conflict Is Not to Remove Evil but to Keep Evil Under Our Management",
+        "title_arabic": "الصراع العالمي الراهن ليس لإزالة الشر بل لجعل الشر تحت إشرافنا وإدارتنا",
+        "title_roman_urdu": "Duniya ki Maujooda Kashmakash Yeh Nahi ke Burai Door Ho Balkay Yeh ke Burai Hamari Nigrani aur Intizam mein Ho",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 157,
+        "pdf_page": 157,
+        "image": "pages/page-0157.webp"
+      },
+      {
+        "title_urdu": "آج نبوت محمدی پر الحاد اور دہریت کا حملہ ہے کوئی شاہین ہے جو اس کے مقابلہ کی سعادت حاصل کرے",
+        "title_english": "Today Atheism Attacks the Prophethood of Muhammad; Is There a Falcon to Confront It?",
+        "title_arabic": "اليوم تتعرض النبوة المحمدية لهجوم الإلحاد والدهرية فهل من صقر ينال شرف مواجهته",
+        "title_roman_urdu": "Aaj Nubuwwat-e-Muhammadi par Ilhad aur Dahriyat ka Hamla Hai Koi Shaheen Hai Jo Uske Muqablay ki Sa'adat Hasil Karay",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 171,
+        "pdf_page": 171,
+        "image": "pages/page-0171.webp"
+      },
+      {
+        "title_urdu": "دنیا میں آنے والے انسان، چمن کے کانٹے یا پھول",
+        "title_english": "Humans Coming into the World: Thorns or Flowers of the Garden",
+        "title_arabic": "البشر القادمون إلى الدنيا: أشواك الحديقة أم أزهارها",
+        "title_roman_urdu": "Duniya mein Aanay Walay Insan, Chaman ke Kantay ya Phool",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 185,
+        "pdf_page": 185,
+        "image": "pages/page-0185.webp"
+      },
+      {
+        "title_urdu": "ملی وحدت اور اس کے تقاضے",
+        "title_english": "Unity of the Ummah and Its Demands",
+        "title_arabic": "الوحدة الملية ومقتضياتها",
+        "title_roman_urdu": "Milli Wahdat aur Uske Taqazay",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 209,
+        "pdf_page": 209,
+        "image": "pages/page-0209.webp"
+      },
+      {
+        "title_urdu": "آئندہ نسلوں اور پسماندگان کے صحیح العقیدہ رہنے کی ضمانت",
+        "title_english": "Guarantee of Sound Faith for Future Generations and Those Left Behind",
+        "title_arabic": "ضمان بقاء الأجيال القادمة على العقيدة الصحيحة",
+        "title_roman_urdu": "Aainda Naslon aur Pasmandgan ke Sahih-ul-Aqeedah Rehnay ki Zamanat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 233,
+        "pdf_page": 233,
+        "image": "pages/page-0233.webp"
+      },
+      {
+        "title_urdu": "صحیح دینی تعلیم و تربیت کے انتظام کے سلسلہ میں والدین اور سرپرستوں کی ذمہ داریاں",
+        "title_english": "Responsibilities of Parents and Guardians in Arranging Sound Religious Education",
+        "title_arabic": "مسؤوليات الآباء والأولياء في تنظيم التعليم والتربية الدينية الصحيحة",
+        "title_roman_urdu": "Sahih Deeni Taleem-o-Tarbiyat ke Intizam ke Silsilay mein Walidain aur Sarparaston ki Zimmedariyan",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 239,
+        "pdf_page": 239,
+        "image": "pages/page-0239.webp"
+      },
+      {
+        "title_urdu": "ذاتی تعلق، ذاتی محنت اور جذبۂ خدا طلبی",
+        "title_english": "Personal Connection, Personal Effort, and Spirit of Seeking God",
+        "title_arabic": "العلاقة الشخصية والجهد الشخصي وروح طلب الله",
+        "title_roman_urdu": "Zati Ta'alluq, Zati Mehnat aur Jazba-e-Khuda Talabi",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 263,
+        "pdf_page": 263,
+        "image": "pages/page-0263.webp"
+      },
+      {
+        "title_urdu": "اصلاح و استفادہ سے کوئی مستغنی نہیں",
+        "title_english": "No One Is Independent of Reform and Benefiting from Others",
+        "title_arabic": "لا يستغني أحد عن الإصلاح والاستفادة",
+        "title_roman_urdu": "Islah-o-Istifada se Koi Mustaghni Nahi",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 273,
+        "pdf_page": 273,
+        "image": "pages/page-0273.webp"
+      },
+      {
+        "title_urdu": "اعلیٰ اخلاقی قدریں دل کے اندر کھوئی ہیں، ان کی باہر تلاش ہے",
+        "title_english": "High Moral Values Are Lost Inside the Heart, Yet Sought Outside",
+        "title_arabic": "القيم الأخلاقية العليا ضاعت داخل القلب والبحث عنها في الخارج",
+        "title_roman_urdu": "Aala Akhlaqi Qadrein Dil ke Andar Khoi Hain, Unki Bahar Talash Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 289,
+        "pdf_page": 289,
+        "image": "pages/page-0289.webp"
+      },
+      {
+        "title_urdu": "عالم اسلام کا عبوری دور",
+        "title_english": "The Transitional Period of the Muslim World",
+        "title_arabic": "المرحلة الانتقالية للعالم الإسلامي",
+        "title_roman_urdu": "Alam-e-Islam ka Uburi Daur",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 305,
+        "pdf_page": 305,
+        "image": "pages/page-0305.webp"
+      },
+      {
+        "title_urdu": "انسانیت کا پیغام مشرق و مغرب کے نام",
+        "title_english": "Message of Humanity to East and West",
+        "title_arabic": "رسالة الإنسانية إلى الشرق والغرب",
+        "title_roman_urdu": "Insaniyat ka Paigham Mashriq-o-Maghrib ke Naam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 329,
+        "pdf_page": 329,
+        "image": "pages/page-0329.webp"
+      },
+      {
+        "title_urdu": "جرمن قوم کے نام",
+        "title_english": "To the German Nation",
+        "title_arabic": "إلى الأمة الألمانية",
+        "title_roman_urdu": "German Qaum ke Naam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 351,
+        "pdf_page": 351,
+        "image": "pages/page-0351.webp"
+      }
+    ]
+  },
+  "khutbat-e-mufakkir-e-islam-vol-03": {
+    "slug": "khutbat-e-mufakkir-e-islam-vol-03",
+    "page_offset": 0,
+    "toc_pages": [
+      3,
+      4
+    ],
+    "entries": [
+      {
+        "title_urdu": "عرض ناشر",
+        "title_english": "Publisher's Note",
+        "title_arabic": "كلمة الناشر",
+        "title_roman_urdu": "Arz-e-Nashir",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 5,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "عرض مؤلف",
+        "title_english": "Author's Note",
+        "title_arabic": "كلمة المؤلف",
+        "title_roman_urdu": "Arz-e-Muallif",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "پاک تیری صفت پاک تیرا کلام (حمد)",
+        "title_english": "Pure Are Your Attributes, Pure Is Your Word (Hamd)",
+        "title_arabic": "طاهرة صفاتك طاهر كلامك (حمد)",
+        "title_roman_urdu": "Pak Teri Sifat Pak Tera Kalam (Hamd)",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 10,
+        "pdf_page": 10,
+        "image": "pages/page-0010.webp"
+      },
+      {
+        "title_urdu": "خبر تو خیر الانام لے لو (نعت)",
+        "title_english": "Take News of the Best of Creation (Naat)",
+        "title_arabic": "خذوا خبر خير الأنام (نعت)",
+        "title_roman_urdu": "Khabar to Khair-ul-Anam Le Lo (Naat)",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 12,
+        "pdf_page": 12,
+        "image": "pages/page-0012.webp"
+      },
+      {
+        "title_urdu": "قرآنی مطالعہ اور اس کے آداب",
+        "title_english": "Quranic Study and Its Etiquettes",
+        "title_arabic": "المطالعة القرآنية وآدابها",
+        "title_roman_urdu": "Qurani Mutala aur Uske Aadab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 13,
+        "pdf_page": 13,
+        "image": "pages/page-0013.webp"
+      },
+      {
+        "title_urdu": "نبوت کا عطیہ",
+        "title_english": "The Gift of Prophethood",
+        "title_arabic": "هبة النبوة",
+        "title_roman_urdu": "Nubuwwat ka Atiya",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 29,
+        "pdf_page": 29,
+        "image": "pages/page-0029.webp"
+      },
+      {
+        "title_urdu": "حضرت مجدد الف ثانی اور حضرت شاہ ولی اللہ دہلوی کے حفاظت دین اور قیادتِ مسلمین کے مراکز",
+        "title_english": "Centers of Religious Preservation and Muslim Leadership of Mujaddid Alf Thani and Shah Waliullah Dehlawi",
+        "title_arabic": "مراكز حفظ الدين وقيادة المسلمين عند المجدد ألف الثاني والشاه ولي الله الدهلوي",
+        "title_roman_urdu": "Hazrat Mujaddid Alf Sani aur Hazrat Shah Waliullah Dehlawi ke Hifazat-e-Deen aur Qiyadat-e-Muslimeen ke Marakiz",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 51,
+        "pdf_page": 51,
+        "image": "pages/page-0051.webp"
+      },
+      {
+        "title_urdu": "عصری تعلیم حاصل کرنے والے نوجوانوں سے خطاب",
+        "title_english": "Address to Youth Pursuing Modern Education",
+        "title_arabic": "خطاب إلى الشباب الدارسين للتعليم العصري",
+        "title_roman_urdu": "Asri Taleem Hasil Karnay Walay Naujawanon se Khitab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 71,
+        "pdf_page": 71,
+        "image": "pages/page-0071.webp"
+      },
+      {
+        "title_urdu": "موجودہ دور کے بے چین ذہنوں کو مطمئن کرنا علماء کی سب سے بڑی ذمہ داری",
+        "title_english": "Satisfying Restless Minds of the Modern Age Is the Greatest Duty of Scholars",
+        "title_arabic": "طمأنة العقول القلقة في العصر الحاضر أعظم مسؤولية العلماء",
+        "title_roman_urdu": "Maujooda Daur ke Bechain Zehnon ko Mutmain Karna Ulama ki Sab se Bari Zimmedari",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 83,
+        "pdf_page": 83,
+        "image": "pages/page-0083.webp"
+      },
+      {
+        "title_urdu": "خدا کی بستی دوکان نہیں ہے",
+        "title_english": "God's Creation Is Not a Shop",
+        "title_arabic": "كون الله ليس دكاناً",
+        "title_roman_urdu": "Khuda ki Basti Dukaan Nahi Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 97,
+        "pdf_page": 97,
+        "image": "pages/page-0097.webp"
+      },
+      {
+        "title_urdu": "توحید خالص اور اتباع سنت کی دعوت",
+        "title_english": "Call to Pure Monotheism and Following the Sunnah",
+        "title_arabic": "الدعوة إلى التوحيد الخالص واتباع السنة",
+        "title_roman_urdu": "Tauheed-e-Khalis aur Itteba-e-Sunnat ki Dawat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 113,
+        "pdf_page": 113,
+        "image": "pages/page-0113.webp"
+      },
+      {
+        "title_urdu": "مسلم دانشوروں کی ذمہ داری ذہنی و ادبی خود کفالتی",
+        "title_english": "Responsibility of Muslim Intellectuals: Intellectual and Literary Self-Reliance",
+        "title_arabic": "مسؤولية المفكرين المسلمين: الاكتفاء الذاتي الفكري والأدبي",
+        "title_roman_urdu": "Muslim Danishwaron ki Zimmedari Zehni-o-Adabi Khud-Kafalati",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 125,
+        "pdf_page": 125,
+        "image": "pages/page-0125.webp"
+      },
+      {
+        "title_urdu": "عالم اسلام میں اعلیٰ تعلیم کا مقصد و منہاج",
+        "title_english": "Purpose and Methodology of Higher Education in the Muslim World",
+        "title_arabic": "هدف ومنهج التعليم العالي في العالم الإسلامي",
+        "title_roman_urdu": "Alam-e-Islam mein Aala Taleem ka Maqsad-o-Minhaj",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 141,
+        "pdf_page": 141,
+        "image": "pages/page-0141.webp"
+      },
+      {
+        "title_urdu": "اس ملک کی قسمت اسلام سے وابستہ ہے",
+        "title_english": "The Destiny of This Country Is Linked to Islam",
+        "title_arabic": "مصير هذا البلد مرتبط بالإسلام",
+        "title_roman_urdu": "Is Mulk ki Qismat Islam se Wabasta Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 163,
+        "pdf_page": 163,
+        "image": "pages/page-0163.webp"
+      },
+      {
+        "title_urdu": "اے اپنے مقدر کے ستارے کو تو پہچان",
+        "title_english": "O You, Recognize the Star of Your Destiny",
+        "title_arabic": "أيها الإنسان اعرف نجم قدرك",
+        "title_roman_urdu": "Aye Apnay Muqaddar ke Sitaray ko Tu Pehchan",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 175,
+        "pdf_page": 175,
+        "image": "pages/page-0175.webp"
+      },
+      {
+        "title_urdu": "محبت اور سچی روحانیت کی فتح",
+        "title_english": "The Victory of Love and True Spirituality",
+        "title_arabic": "انتصار المحبة والروحانية الصادقة",
+        "title_roman_urdu": "Mohabbat aur Sachi Rohaniyat ki Fath",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 193,
+        "pdf_page": 193,
+        "image": "pages/page-0193.webp"
+      },
+      {
+        "title_urdu": "علماء اور تعلیم یافتہ طبقہ کی ذمہ داریاں",
+        "title_english": "Responsibilities of Scholars and the Educated Class",
+        "title_arabic": "مسؤوليات العلماء والطبقة المثقفة",
+        "title_roman_urdu": "Ulama aur Taleem-Yafta Tabqa ki Zimmedariyan",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 205,
+        "pdf_page": 205,
+        "image": "pages/page-0205.webp"
+      },
+      {
+        "title_urdu": "نسلِ نو کے ایمان و عقیدہ کی فکر کیجئے",
+        "title_english": "Be Concerned for the Faith and Creed of the New Generation",
+        "title_arabic": "اهتموا بإيمان وعقيدة الجيل الجديد",
+        "title_roman_urdu": "Nasl-e-Nau ke Iman-o-Aqeedah ki Fikr Kijiye",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 219,
+        "pdf_page": 219,
+        "image": "pages/page-0219.webp"
+      },
+      {
+        "title_urdu": "صورت اور حقیقت",
+        "title_english": "Form and Reality",
+        "title_arabic": "الصورة والحقيقة",
+        "title_roman_urdu": "Soorat aur Haqeeqat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 235,
+        "pdf_page": 235,
+        "image": "pages/page-0235.webp"
+      },
+      {
+        "title_urdu": "علوم دینیہ کے طلبہ و فضلاء کی کامیابی کی تین لازوال شرطیں",
+        "title_english": "Three Eternal Conditions for Success of Students and Graduates of Islamic Sciences",
+        "title_arabic": "الشروط الثلاثة الخالدة لنجاح طلاب وخريجي العلوم الدينية",
+        "title_roman_urdu": "Uloom-e-Deeniya ke Talaba-o-Fuzala ki Kamyabi ki Teen Lazawal Shartein",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 253,
+        "pdf_page": 253,
+        "image": "pages/page-0253.webp"
+      },
+      {
+        "title_urdu": "علی گڑھ مسلم یونیورسٹی کا کام اور پیغام",
+        "title_english": "The Mission and Message of Aligarh Muslim University",
+        "title_arabic": "دور ورسالة جامعة عليكرة الإسلامية",
+        "title_roman_urdu": "Aligarh Muslim University ka Kaam aur Paigham",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 267,
+        "pdf_page": 267,
+        "image": "pages/page-0267.webp"
+      },
+      {
+        "title_urdu": "بنگلہ دیش میں اہل علم و فکر کی ذمہ داری بنگلہ زبان میں مہارت و قیادت",
+        "title_english": "Duty of Scholars and Thinkers in Bangladesh: Mastery and Leadership in Bengali",
+        "title_arabic": "مسؤولية أهل العلم والفكر في بنغلاديش: إتقان اللغة البنغالية والقيادة فيها",
+        "title_roman_urdu": "Bangladesh mein Ahl-e-Ilm-o-Fikr ki Zimmedari Bangla Zaban mein Maharat-o-Qiyadat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 283,
+        "pdf_page": 283,
+        "image": "pages/page-0283.webp"
+      },
+      {
+        "title_urdu": "نفس پرستی یا خدا پرستی",
+        "title_english": "Self-Worship or God-Worship",
+        "title_arabic": "عبادة النفس أم عبادة الله",
+        "title_roman_urdu": "Nafs-Parasti ya Khuda-Parasti",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 293,
+        "pdf_page": 293,
+        "image": "pages/page-0293.webp"
+      },
+      {
+        "title_urdu": "یہ دین زندہ ہے اور زندوں سے قائم ہے",
+        "title_english": "This Religion Is Alive and Stands Through the Living",
+        "title_arabic": "هذا الدين حي وقائم بالأحياء",
+        "title_roman_urdu": "Yeh Deen Zinda Hai aur Zindon se Qaim Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 313,
+        "pdf_page": 313,
+        "image": "pages/page-0313.webp"
+      },
+      {
+        "title_urdu": "مدح صحابہ کے جلسوں کا پیغام اس کے تقاضے اور شریک ہونے والوں کی ذمہ داریاں",
+        "title_english": "Message of Sahaba Praise Gatherings, Its Demands and Attendees' Duties",
+        "title_arabic": "رسالة مجالس مدح الصحابة ومقتضياتها ومسؤوليات المشاركين فيها",
+        "title_roman_urdu": "Madh-e-Sahaba ke Jalson ka Paigham Uske Taqazay aur Shareek Honay Walon ki Zimmedariyan",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 327,
+        "pdf_page": 327,
+        "image": "pages/page-0327.webp"
+      },
+      {
+        "title_urdu": "علم کا رشتہ اپنے رب کے نام سے جوڑنا ضروری ہے",
+        "title_english": "Connecting Knowledge to the Name of Your Lord Is Essential",
+        "title_arabic": "ربط العلم باسم ربك أمر ضروري",
+        "title_roman_urdu": "Ilm ka Rishta Apnay Rabb ke Naam se Jorna Zaroori Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 339,
+        "pdf_page": 339,
+        "image": "pages/page-0339.webp"
+      },
+      {
+        "title_urdu": "نعمتِ اسلام کی قدر اور اس پر شکر",
+        "title_english": "Appreciation of the Blessing of Islam and Gratitude for It",
+        "title_arabic": "تقدير نعمة الإسلام والشكر عليها",
+        "title_roman_urdu": "Ne'mat-e-Islam ki Qadr aur Us par Shukr",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 357,
+        "pdf_page": 357,
+        "image": "pages/page-0357.webp"
+      }
+    ]
+  },
+  "khutbat-e-mufakkir-e-islam-vol-04": {
+    "slug": "khutbat-e-mufakkir-e-islam-vol-04",
+    "page_offset": 0,
+    "toc_pages": [
+      3,
+      4
+    ],
+    "entries": [
+      {
+        "title_urdu": "اپنی بات",
+        "title_english": "A Few Words",
+        "title_arabic": "كلمة خاصة",
+        "title_roman_urdu": "Apni Baat",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 5,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "عرض مؤلف",
+        "title_english": "Author's Note",
+        "title_arabic": "كلمة المؤلف",
+        "title_roman_urdu": "Arz-e-Muallif",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "مناجات۔ (ترا شیوہ کرم ہے اور مری عادت گدائی کی)",
+        "title_english": "Supplication (Generosity Is Your Way and Begging Is My Habit)",
+        "title_arabic": "مناجاة",
+        "title_roman_urdu": "Munajat (Tera Shewa Karam Hai aur Meri Aadat Gadai ki)",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 10,
+        "pdf_page": 10,
+        "image": "pages/page-0010.webp"
+      },
+      {
+        "title_urdu": "نعت (رسولِ پاک کی سنت اگر اپنا چلن ہوتا)",
+        "title_english": "Naat (If the Noble Prophet's Sunnah Were Our Way)",
+        "title_arabic": "نعت",
+        "title_roman_urdu": "Naat (Rasool-e-Pak ki Sunnat Agar Apna Chalan Hota)",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 11,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "محبت مجھے ان جوانوں سے ہے",
+        "title_english": "I Love Those Youth",
+        "title_arabic": "إني أحب أولئك الشباب",
+        "title_roman_urdu": "Mohabbat Mujhay Un Jawanon se Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 13,
+        "pdf_page": 13,
+        "image": "pages/page-0013.webp"
+      },
+      {
+        "title_urdu": "نیا ایمان",
+        "title_english": "New Faith",
+        "title_arabic": "إيمان جديد",
+        "title_roman_urdu": "Naya Iman",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 29,
+        "pdf_page": 29,
+        "image": "pages/page-0029.webp"
+      },
+      {
+        "title_urdu": "اسلامی ممالک میں ذہنی کشمکش اور اس کے اسباب",
+        "title_english": "Intellectual Conflict in Muslim Countries and Its Causes",
+        "title_arabic": "الصراع الفكري في البلدان الإسلامية وأسبابه",
+        "title_roman_urdu": "Islami Mumalik mein Zehni Kashmakash aur Uske Asbab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 43,
+        "pdf_page": 43,
+        "image": "pages/page-0043.webp"
+      },
+      {
+        "title_urdu": "زمانہ جس زبان کو سمجھتا ہے وہ نفع اور زندگی کے استحقاق کی زبان ہے",
+        "title_english": "The Language the Age Understands Is the Language of Benefit and Fitness for Life",
+        "title_arabic": "اللغة التي يفهمها العصر هي لغة النفع وأهلية الحياة",
+        "title_roman_urdu": "Zamana Jis Zaban ko Samajhta Hai Woh Nafa aur Zindagi ke Istihqaq ki Zaban Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 57,
+        "pdf_page": 57,
+        "image": "pages/page-0057.webp"
+      },
+      {
+        "title_urdu": "طالبانِ علومِ نبوت سے خطاب",
+        "title_english": "Address to Students of Prophetic Sciences",
+        "title_arabic": "خطاب إلى طلاب علوم النبوة",
+        "title_roman_urdu": "Taliban-e-Uloom-e-Nubuwwat se Khitab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 83,
+        "pdf_page": 83,
+        "image": "pages/page-0083.webp"
+      },
+      {
+        "title_urdu": "مدرسہ کیا ہے؟",
+        "title_english": "What Is a Madrasah?",
+        "title_arabic": "ما هي المدرسة؟",
+        "title_roman_urdu": "Madrasah Kya Hai?",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 101,
+        "pdf_page": 101,
+        "image": "pages/page-0101.webp"
+      },
+      {
+        "title_urdu": "یورپ، امریکہ اور اسرائیل",
+        "title_english": "Europe, America, and Israel",
+        "title_arabic": "أوروبا وأمريكا وإسرائيل",
+        "title_roman_urdu": "Europe, America aur Israel",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 127,
+        "pdf_page": 127,
+        "image": "pages/page-0127.webp"
+      },
+      {
+        "title_urdu": "امتِ مسلمہ کی دوہری ذمہ داری",
+        "title_english": "The Dual Responsibility of the Muslim Ummah",
+        "title_arabic": "المسؤولية المزدوجة للأمة الإسلامية",
+        "title_roman_urdu": "Ummat-e-Muslima ki Dohri Zimmedari",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 139,
+        "pdf_page": 139,
+        "image": "pages/page-0139.webp"
+      },
+      {
+        "title_urdu": "عصرِ جدید کا چیلنج اور اس کا جواب",
+        "title_english": "The Challenge of the Modern Age and Its Answer",
+        "title_arabic": "تحدي العصر الحديث وجوابه",
+        "title_roman_urdu": "Asr-e-Jadeed ka Challenge aur Uska Jawab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 165,
+        "pdf_page": 165,
+        "image": "pages/page-0165.webp"
+      },
+      {
+        "title_urdu": "اکوڑہ خٹک میں حضرت سید احمد شہید کے جہاد اور شہداء کا خون دارالعلوم حقانیہ کی شکل میں رنگ لایا",
+        "title_english": "The Blood of Syed Ahmad Shaheed's Jihad and Martyrs in Akora Khattak Bore Fruit as Darul Uloom Haqqania",
+        "title_arabic": "دم جهاد السيد أحمد الشهيد والشهداء في أكورة ختك أثمر في صورة دار العلوم حقانية",
+        "title_roman_urdu": "Akora Khattak mein Hazrat Syed Ahmad Shaheed ke Jihad aur Shuhada ka Khoon Darul Uloom Haqqania ki Shakl mein Rang Laya",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 195,
+        "pdf_page": 195,
+        "image": "pages/page-0195.webp"
+      },
+      {
+        "title_urdu": "خلفائے اربعہ کی ترتیبِ خلافت میں قدرت و حکمتِ الٰہی کی کارفرمائی",
+        "title_english": "Divine Power and Wisdom in the Order of the Four Caliphs' Caliphate",
+        "title_arabic": "تجلي القدرة والحكمة الإلهية في ترتيب خلافة الخلفاء الأربعة",
+        "title_roman_urdu": "Khulafa-e-Arbaa ki Tarteeb-e-Khilafat mein Qudrat-o-Hikmat-e-Ilahi ki Karfarmai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 209,
+        "pdf_page": 209,
+        "image": "pages/page-0209.webp"
+      },
+      {
+        "title_urdu": "اخلاص اور اختصاص",
+        "title_english": "Sincerity and Devotion",
+        "title_arabic": "الإخلاص والاختصاص",
+        "title_roman_urdu": "Ikhlas aur Ikhtisas",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 241,
+        "pdf_page": 241,
+        "image": "pages/page-0241.webp"
+      },
+      {
+        "title_urdu": "زرخیز زمین، مردم خیز خطہ",
+        "title_english": "Fertile Land, Region Rich in Men",
+        "title_arabic": "أرض خصبة وإقليم منجب للرجال",
+        "title_roman_urdu": "Zarkhez Zameen, Mardum-Khez Khitta",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 255,
+        "pdf_page": 255,
+        "image": "pages/page-0255.webp"
+      },
+      {
+        "title_urdu": "زمانہ کا دامن پھیلتا اور سمٹتا رہتا ہے",
+        "title_english": "The Hem of Time Expands and Contracts",
+        "title_arabic": "رقعة الزمن تتسع وتنقبض",
+        "title_roman_urdu": "Zamana ka Daman Phailta aur Simatta Rehta Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 267,
+        "pdf_page": 267,
+        "image": "pages/page-0267.webp"
+      },
+      {
+        "title_urdu": "پاکیزہ ذوق، علم و مطالعہ کی کنجی ہے",
+        "title_english": "Refined Taste Is the Key to Knowledge and Reading",
+        "title_arabic": "الذوق السليم مفتاح العلم والمطالعة",
+        "title_roman_urdu": "Pakeeza Zauq, Ilm-o-Mutala ki Kunji Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 283,
+        "pdf_page": 283,
+        "image": "pages/page-0283.webp"
+      },
+      {
+        "title_urdu": "ضرورتِ تبلیغ",
+        "title_english": "The Need for Tabligh",
+        "title_arabic": "ضرورة التبليغ",
+        "title_roman_urdu": "Zaroorat-e-Tabligh",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 291,
+        "pdf_page": 291,
+        "image": "pages/page-0291.webp"
+      },
+      {
+        "title_urdu": "امت کا وجود غزوۂ بدر کا صدقہ ہے",
+        "title_english": "The Existence of the Ummah Is a Gift of the Battle of Badr",
+        "title_arabic": "وجود الأمة صدقة غزوة بدر",
+        "title_roman_urdu": "Ummat ka Wujood Ghazwa-e-Badr ka Sadqa Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 317,
+        "pdf_page": 317,
+        "image": "pages/page-0317.webp"
+      },
+      {
+        "title_urdu": "مسلمان کی شانِ امتیازی",
+        "title_english": "The Distinctive Glory of a Muslim",
+        "title_arabic": "ميزة المسلم الفريدة",
+        "title_roman_urdu": "Musalman ki Shan-e-Imtiyazi",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 337,
+        "pdf_page": 337,
+        "image": "pages/page-0337.webp"
+      },
+      {
+        "title_urdu": "زمانہ کا حقیقی خلا",
+        "title_english": "The True Vacuum of the Age",
+        "title_arabic": "الفراغ الحقيقي للعصر",
+        "title_roman_urdu": "Zamana ka Haqeeqi Khala",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 351,
+        "pdf_page": 351,
+        "image": "pages/page-0351.webp"
+      }
+    ]
+  },
+  "khutbat-e-mufakkir-e-islam-vol-05": {
+    "slug": "khutbat-e-mufakkir-e-islam-vol-05",
+    "page_offset": 0,
+    "toc_pages": [
+      3,
+      4
+    ],
+    "entries": [
+      {
+        "title_urdu": "عرض ناشر",
+        "title_english": "Publisher's Note",
+        "title_arabic": "كلمة الناشر",
+        "title_roman_urdu": "Arz-e-Nashir",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 5,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "عرض مؤلف",
+        "title_english": "Author's Note",
+        "title_arabic": "كلمة المؤلف",
+        "title_roman_urdu": "Arz-e-Muallif",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "مسلمان کا مقام اور پیغام",
+        "title_english": "The Status and Message of a Muslim",
+        "title_arabic": "مكانة المسلم ورسالته",
+        "title_roman_urdu": "Musalman ka Maqam aur Paigham",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 9,
+        "pdf_page": 9,
+        "image": "pages/page-0009.webp"
+      },
+      {
+        "title_urdu": "حج کے چند مشاہدات و تاثرات",
+        "title_english": "Some Observations and Impressions of Hajj",
+        "title_arabic": "بعض مشاهدات وانطباعات الحج",
+        "title_roman_urdu": "Hajj ke Chand Mushahidat-o-Ta'assurat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 23,
+        "pdf_page": 23,
+        "image": "pages/page-0023.webp"
+      },
+      {
+        "title_urdu": "امریکہ کی کوششیں اور فیاضیاں ضائع ہو رہی ہیں",
+        "title_english": "America's Efforts and Generosity Are Being Wasted",
+        "title_arabic": "جهود أمريكا وعطاياها تضيع هدراً",
+        "title_roman_urdu": "America ki Koshishein aur Fayyaziyan Zaya Ho Rahi Hain",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 47,
+        "pdf_page": 47,
+        "image": "pages/page-0047.webp"
+      },
+      {
+        "title_urdu": "رحم کا کوئی شاکی، کوئی فریادی نہیں",
+        "title_english": "Mercy Has No Complainants, No Plaintiffs",
+        "title_arabic": "لا شاكٍ من الرحمة ولا متظلم",
+        "title_roman_urdu": "Rahm ka Koi Shaki, Koi Faryadi Nahi",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 61,
+        "pdf_page": 61,
+        "image": "pages/page-0061.webp"
+      },
+      {
+        "title_urdu": "امت مسلمہ کی دوہری ذمہ داری",
+        "title_english": "The Dual Responsibility of the Muslim Ummah",
+        "title_arabic": "المسؤولية المزدوجة للأمة الإسلامية",
+        "title_roman_urdu": "Ummat-e-Muslima ki Dohri Zimmedari",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 73,
+        "pdf_page": 73,
+        "image": "pages/page-0073.webp"
+      },
+      {
+        "title_urdu": "امت کی بقا اور عقیدۂ ختم نبوت",
+        "title_english": "Survival of the Ummah and the Belief in Finality of Prophethood",
+        "title_arabic": "بقاء الأمة وعقيدة ختم النبوة",
+        "title_roman_urdu": "Ummat ki Baqa aur Aqeedah-e-Khatm-e-Nubuwwat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 89,
+        "pdf_page": 89,
+        "image": "pages/page-0089.webp"
+      },
+      {
+        "title_urdu": "اس خطہ زمین کو دین فطرت کی نعمت ملتی تو دنیا کی تاریخ کچھ اور ہوتی",
+        "title_english": "Had This Region Received the Blessing of the Natural Religion, World History Would Be Different",
+        "title_arabic": "لو نال هذا الإقليم نعمة دين الفطرة لتغير تاريخ العالم",
+        "title_roman_urdu": "Is Khitta-e-Zameen ko Deen-e-Fitrat ki Ne'mat Milti to Duniya ki Tareekh Kuch Aur Hoti",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 111,
+        "pdf_page": 111,
+        "image": "pages/page-0111.webp"
+      },
+      {
+        "title_urdu": "خدمت دین و علم کے دائمی اور ابدی امکانات",
+        "title_english": "Perpetual and Eternal Possibilities of Serving Religion and Knowledge",
+        "title_arabic": "الإمكانات الدائمة والأبدية لخدمة الدين والعلم",
+        "title_roman_urdu": "Khidmat-e-Deen-o-Ilm ke Daimi aur Abadi Imkanat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 135,
+        "pdf_page": 135,
+        "image": "pages/page-0135.webp"
+      },
+      {
+        "title_urdu": "تحریک آزادی اور اصلاح عوام میں ادب اسلامی کا حصہ",
+        "title_english": "Role of Islamic Literature in the Freedom Movement and Public Reform",
+        "title_arabic": "دور الأدب الإسلامي في حركة التحرير وإصلاح المجتمع",
+        "title_roman_urdu": "Tehreek-e-Azadi aur Islah-e-Awam mein Adab-e-Islami ka Hissa",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 145,
+        "pdf_page": 145,
+        "image": "pages/page-0145.webp"
+      },
+      {
+        "title_urdu": "شرعی عائلی قوانین پر عمل کرنے کے بارے میں مسلمانوں کا غیر جانبدارانہ احتساب اور دعوت فکر و عمل",
+        "title_english": "Impartial Accountability of Muslims Regarding Shariah Family Laws and Call to Thought and Action",
+        "title_arabic": "محاسبة محايدة للمسلمين حول تطبيق القوانين الشرعية الأسرية ودعوة للفكر والعمل",
+        "title_roman_urdu": "Shari Aaili Qawaneen par Amal Karnay ke Baray mein Musalmanon ka Ghair-Janibdarana Ehtisab aur Dawat-e-Fikr-o-Amal",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 163,
+        "pdf_page": 163,
+        "image": "pages/page-0163.webp"
+      },
+      {
+        "title_urdu": "دین و ایمان کو جسم و جان پر ترجیح دینا ایمانی تقاضہ ہے",
+        "title_english": "Prioritizing Religion and Faith over Body and Life Is a Demand of Faith",
+        "title_arabic": "تقديم الدين والإيمان على النفس والجسد مقتضى الإيمان",
+        "title_roman_urdu": "Deen-o-Iman ko Jism-o-Jaan par Tarjeeh Dena Imani Taqaza Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 179,
+        "pdf_page": 179,
+        "image": "pages/page-0179.webp"
+      },
+      {
+        "title_urdu": "اللہ تعالیٰ کی ذات بہت غیور ہے",
+        "title_english": "Allah Almighty Is Exceedingly Jealous for His Honor",
+        "title_arabic": "ذات الله تعالى غيورة جداً",
+        "title_roman_urdu": "Allah Ta'ala ki Zaat Bahut Ghayoor Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 195,
+        "pdf_page": 195,
+        "image": "pages/page-0195.webp"
+      },
+      {
+        "title_urdu": "امریکہ اور کینیڈا میں مقیم مسلمانوں کی ذمہ داریاں",
+        "title_english": "Responsibilities of Muslims Living in America and Canada",
+        "title_arabic": "مسؤوليات المسلمين المقيمين في أمريكا وكندا",
+        "title_roman_urdu": "America aur Canada mein Muqeem Musalmanon ki Zimmedariyan",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 205,
+        "pdf_page": 205,
+        "image": "pages/page-0205.webp"
+      },
+      {
+        "title_urdu": "ایمان اور اس کی قیمت",
+        "title_english": "Faith and Its Price",
+        "title_arabic": "الإيمان وثمنه",
+        "title_roman_urdu": "Iman aur Uski Qeemat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 217,
+        "pdf_page": 217,
+        "image": "pages/page-0217.webp"
+      },
+      {
+        "title_urdu": "اس شاخ کی فکر کیجئے جس پر آشیانہ ہے",
+        "title_english": "Care for the Branch on Which the Nest Rests",
+        "title_arabic": "اعتنوا بالغصن الذي يقع عليه العش",
+        "title_roman_urdu": "Us Shakh ki Fikr Kijiye Jis par Ashiyana Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 229,
+        "pdf_page": 229,
+        "image": "pages/page-0229.webp"
+      },
+      {
+        "title_urdu": "ہے ساری مخلوق کنبہ خدا کا",
+        "title_english": "All Creation Is the Family of God",
+        "title_arabic": "الخلق كلهم عيال الله",
+        "title_roman_urdu": "Hai Sari Makhlooq Kunba Khuda ka",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 243,
+        "pdf_page": 243,
+        "image": "pages/page-0243.webp"
+      },
+      {
+        "title_urdu": "ایک دوسرے کو سمجھنے کی کوشش کریں",
+        "title_english": "Try to Understand One Another",
+        "title_arabic": "حاولوا أن تفهموا بعضكم بعضاً",
+        "title_roman_urdu": "Aik Doosray ko Samajhnay ki Koshish Karein",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 259,
+        "pdf_page": 259,
+        "image": "pages/page-0259.webp"
+      },
+      {
+        "title_urdu": "وادی کشمیر میں توحید خالص کا پہلا پیغام",
+        "title_english": "The First Message of Pure Monotheism in the Kashmir Valley",
+        "title_arabic": "الرسالة الأولى للتوحيد الخالص في وادي كشمير",
+        "title_roman_urdu": "Wadi-e-Kashmir mein Tauheed-e-Khalis ka Pehla Paigham",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 269,
+        "pdf_page": 269,
+        "image": "pages/page-0269.webp"
+      },
+      {
+        "title_urdu": "اسلام اللہ کے حکم کا نام ہے",
+        "title_english": "Islam Is the Name of God's Command",
+        "title_arabic": "الإسلام هو أمر الله",
+        "title_roman_urdu": "Islam Allah ke Hukm ka Naam Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 283,
+        "pdf_page": 283,
+        "image": "pages/page-0283.webp"
+      },
+      {
+        "title_urdu": "دعوت کا کام کرنے والوں کے درمیان خوشگوار تعلق",
+        "title_english": "Cordial Relations Among Those Engaged in Da'wah",
+        "title_arabic": "العلاقة الطيبة بين العاملين في حقل الدعوة",
+        "title_roman_urdu": "Dawat ka Kaam Karnay Walon ke Darmiyan Khushgawar Ta'alluq",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 297,
+        "pdf_page": 297,
+        "image": "pages/page-0297.webp"
+      },
+      {
+        "title_urdu": "اللہ کو اور اپنی حقیقت نہ بھولو!",
+        "title_english": "Do Not Forget Allah and Your Own Reality!",
+        "title_arabic": "لا تنسوا الله وحقيقتكم",
+        "title_roman_urdu": "Allah ko aur Apni Haqeeqat na Bhoolo!",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 315,
+        "pdf_page": 315,
+        "image": "pages/page-0315.webp"
+      },
+      {
+        "title_urdu": "خواتین اسلام کی خدمت میں",
+        "title_english": "In the Service of Muslim Women",
+        "title_arabic": "في خدمة نساء الإسلام",
+        "title_roman_urdu": "Khawateen-e-Islam ki Khidmat mein",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 325,
+        "pdf_page": 325,
+        "image": "pages/page-0325.webp"
+      },
+      {
+        "title_urdu": "مناور کو کس طرح منارۂ نور بنایا جا سکتا ہے؟",
+        "title_english": "How Can Manawar Be Made a Beacon of Light?",
+        "title_arabic": "كيف يمكن جعل مناور منارة نور؟",
+        "title_roman_urdu": "Manawar ko Kis Tarah Manara-e-Noor Banaya Ja Sakta Hai?",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 335,
+        "pdf_page": 335,
+        "image": "pages/page-0335.webp"
+      },
+      {
+        "title_urdu": "صحت مند معاشرہ کی زندگی کے تین ستون",
+        "title_english": "Three Pillars of Life for a Healthy Society",
+        "title_arabic": "الركائز الثلاث لحياة مجتمع سليم",
+        "title_roman_urdu": "Sehat-mand Muashira ki Zindagi ke Teen Sutoon",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 351,
+        "pdf_page": 351,
+        "image": "pages/page-0351.webp"
+      },
+      {
+        "title_urdu": "نکاح ایک عظیم وسیع، مکمل و مسلسل عبادت",
+        "title_english": "Marriage: A Great, Vast, Complete, and Continuous Act of Worship",
+        "title_arabic": "النكاح عبادة عظيمة واسعة شاملة ومستمرة",
+        "title_roman_urdu": "Nikah Aik Azeem Wasee, Mukammal-o-Musalsal Ibadat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 357,
+        "pdf_page": 357,
+        "image": "pages/page-0357.webp"
+      }
+    ]
+  },
+  "khutbat-e-mufakkir-e-islam-vol-06": {
+    "slug": "khutbat-e-mufakkir-e-islam-vol-06",
+    "page_offset": 0,
+    "toc_pages": [
+      3,
+      4
+    ],
+    "entries": [
+      {
+        "title_urdu": "عرض ناشر",
+        "title_english": "Publisher's Note",
+        "title_arabic": "كلمة الناشر",
+        "title_roman_urdu": "Arz-e-Nashir",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 5,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "عرض مؤلف",
+        "title_english": "Author's Note",
+        "title_arabic": "كلمة المؤلف",
+        "title_roman_urdu": "Arz-e-Muallif",
+        "level": 1,
+        "type": "frontmatter",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "نازاں ہے جن پر تاریخِ آدمؑ",
+        "title_english": "Those of Whom the History of Adam (AS) Is Proud",
+        "title_arabic": "الذين يفخر بهم تاريخ آدم عليه السلام",
+        "title_roman_urdu": "Nazan Hai Jin Par Tarikh-e-Adam (AS)",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 9,
+        "pdf_page": 9,
+        "image": "pages/page-0009.webp"
+      },
+      {
+        "title_urdu": "سیرت و کردار کی تبدیلی کی ضرورت",
+        "title_english": "The Need to Reform Character and Conduct",
+        "title_arabic": "ضرورة تغيير السيرة والسلوك",
+        "title_roman_urdu": "Seerat-o-Kirdar ki Tabdeeli ki Zaroorat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "image": "pages/page-0025.webp"
+      },
+      {
+        "title_urdu": "حیاتِ ملی میں خواصِ امت کا مقام",
+        "title_english": "The Role of the Elite of the Ummah in Collective Life",
+        "title_arabic": "مكانة خواص الأمة في الحياة الملية",
+        "title_roman_urdu": "Hayat-e-Milli mein Khawas-e-Ummat ka Maqam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 41,
+        "pdf_page": 41,
+        "image": "pages/page-0041.webp"
+      },
+      {
+        "title_urdu": "ہر ترقی پر ایمان کو ترجیح دیجئے",
+        "title_english": "Give Priority to Faith Over Every Material Progress",
+        "title_arabic": "قدّموا الإيمان على كل تقدم",
+        "title_roman_urdu": "Har Taraqqi Par Iman ko Tarjeeh Dijiye",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 57,
+        "pdf_page": 57,
+        "image": "pages/page-0057.webp"
+      },
+      {
+        "title_urdu": "دین اور علم کا دائمی رشتہ",
+        "title_english": "The Eternal Bond Between Religion and Knowledge",
+        "title_arabic": "الصلة الدائمة بين الدين والعلم",
+        "title_roman_urdu": "Deen aur Ilm ka Da'imi Rishta",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 75,
+        "pdf_page": 75,
+        "image": "pages/page-0075.webp"
+      },
+      {
+        "title_urdu": "اسلامی مزاج و ماحول کی حفاظت میں حدیث کا بنیادی کردار",
+        "title_english": "The Fundamental Role of Hadith in Preserving the Islamic Temperament and Environment",
+        "title_arabic": "الدور الأساسي للحديث في حفظ المزاج والبيئة الإسلامية",
+        "title_roman_urdu": "Islami Mizaj-o-Mahaul ki Hifazat mein Hadith ka Bunyadi Kirdar",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 87,
+        "pdf_page": 87,
+        "image": "pages/page-0087.webp"
+      },
+      {
+        "title_urdu": "ناشاد شادی آباد سے عبرت اور موعظت",
+        "title_english": "Lessons and Admonition from Nashad Shadiabad",
+        "title_arabic": "العبرة والموعظة من ناشد شادي آباد",
+        "title_roman_urdu": "Nashad Shadiabad se Ibrat aur Mau'izat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 129,
+        "pdf_page": 129,
+        "image": "pages/page-0129.webp"
+      },
+      {
+        "title_urdu": "دین کا نبوی مزاج اور اسکی حفاظت کی ضرورت",
+        "title_english": "The Prophetic Temperament of Religion and the Need to Preserve It",
+        "title_arabic": "المزاج النبوي للدين وضرورة حفظه",
+        "title_roman_urdu": "Deen ka Nabawi Mizaj aur Uski Hifazat ki Zaroorat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 143,
+        "pdf_page": 143,
+        "image": "pages/page-0143.webp"
+      },
+      {
+        "title_urdu": "مسلمانوں کی اصل طاقت و قوت ایمان و سیرت ہے",
+        "title_english": "The Real Strength and Power of Muslims Lies in Faith and Character",
+        "title_arabic": "القوة الحقيقية للمسلمين هي الإيمان والسيرة",
+        "title_roman_urdu": "Musalmanon ki Asl Taqat-o-Quwwat Iman-o-Seerat Hai",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 163,
+        "pdf_page": 163,
+        "image": "pages/page-0163.webp"
+      },
+      {
+        "title_urdu": "ہندوستان میں مسلمانوں کی ذمہ داری",
+        "title_english": "The Responsibility of Muslims in India",
+        "title_arabic": "مسؤولية المسلمين في الهند",
+        "title_roman_urdu": "Hindustan mein Musalmanon ki Zimmedari",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 179,
+        "pdf_page": 179,
+        "image": "pages/page-0179.webp"
+      },
+      {
+        "title_urdu": "دعوت اور حکمتِ دعوت",
+        "title_english": "Da'wah and the Wisdom of Da'wah",
+        "title_arabic": "الدعوة وحكمة الدعوة",
+        "title_roman_urdu": "Da'wat aur Hikmat-e-Da'wat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 195,
+        "pdf_page": 195,
+        "image": "pages/page-0195.webp"
+      },
+      {
+        "title_urdu": "عربی زبان کی تحصیل و مہارت کا سب سے طاقتور محرک",
+        "title_english": "The Most Powerful Motive for Learning and Mastering the Arabic Language",
+        "title_arabic": "أقوى دافع لتحصيل اللغة العربية وإتقانها",
+        "title_roman_urdu": "Arabi Zaban ki Tahseel-o-Maharat ka Sab se Taqatwar Muharrik",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 209,
+        "pdf_page": 209,
+        "image": "pages/page-0209.webp"
+      },
+      {
+        "title_urdu": "قصہ سات جواں مردوں کا",
+        "title_english": "The Story of the Seven Young Men (Ashab al-Kahf)",
+        "title_arabic": "قصة السبعة الفتية (أصحاب الكهف)",
+        "title_roman_urdu": "Qissa Saat Jawan Mardon ka",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 223,
+        "pdf_page": 223,
+        "image": "pages/page-0223.webp"
+      },
+      {
+        "title_urdu": "نصرتِ الٰہی کے شرائط",
+        "title_english": "Conditions for Divine Help",
+        "title_arabic": "شروط النصر الإلهي",
+        "title_roman_urdu": "Nusrat-e-Ilahi ke Shara'it",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 237,
+        "pdf_page": 237,
+        "image": "pages/page-0237.webp"
+      },
+      {
+        "title_urdu": "علمائے دین کا منصب",
+        "title_english": "The Office and Status of Religious Scholars",
+        "title_arabic": "منصب علماء الدين",
+        "title_roman_urdu": "Ulama-e-Deen ka Mansab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 257,
+        "pdf_page": 257,
+        "image": "pages/page-0257.webp"
+      },
+      {
+        "title_urdu": "غیر اسلامی شعائر و رسوم کی تقلید سے احتراز کی ضرورت",
+        "title_english": "The Need to Avoid Imitating Non-Islamic Symbols and Customs",
+        "title_arabic": "ضرورة الاحتراز من تقليد الشعائر والرسوم غير الإسلامية",
+        "title_roman_urdu": "Ghair-Islami Sha'air-o-Rusoom ki Taqleed se Ihtiraz ki Zaroorat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 269,
+        "pdf_page": 269,
+        "image": "pages/page-0269.webp"
+      },
+      {
+        "title_urdu": "انسانی معاشرے میں عدل و احسان کی ضرورت",
+        "title_english": "The Need for Justice and Benevolence in Human Society",
+        "title_arabic": "ضرورة العدل والإحسان في المجتمع الإنساني",
+        "title_roman_urdu": "Insani Mu'ashare mein Adl-o-Ihsan ki Zaroorat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 281,
+        "pdf_page": 281,
+        "image": "pages/page-0281.webp"
+      },
+      {
+        "title_urdu": "اخلاقیات سائنس کا موضوع نہیں",
+        "title_english": "Ethics Is Not a Subject of Science",
+        "title_arabic": "الأخلاق ليست من موضوعات العلم التجريبي",
+        "title_roman_urdu": "Akhlaqiyat Science ka Mauzu Nahin",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 295,
+        "pdf_page": 295,
+        "image": "pages/page-0295.webp"
+      },
+      {
+        "title_urdu": "اس سے خبردار رہئے کہ کوئی امریکی یا یورپی اسلام پیدا ہو جائے",
+        "title_english": "Beware Lest an American or European Islam Emerges",
+        "title_arabic": "احذروا أن يظهر إسلام أمريكي أو أوروبي",
+        "title_roman_urdu": "Is se Khabardar Rahiye ke Koi Amriki ya Europi Islam Paida Ho Jaye",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 321,
+        "pdf_page": 321,
+        "image": "pages/page-0321.webp"
+      },
+      {
+        "title_urdu": "مدارسِ دینیہ کے قیام و بقا کے شرائط",
+        "title_english": "Conditions for the Establishment and Survival of Religious Seminaries",
+        "title_arabic": "شروط قيام المدارس الدينية وبقائها",
+        "title_roman_urdu": "Madaris-e-Deeniya ke Qiyam-o-Baqa ke Shara'it",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 337,
+        "pdf_page": 337,
+        "image": "pages/page-0337.webp"
+      },
+      {
+        "title_urdu": "شرفا اور اونچے گھرانوں کی خاص بیماریاں اور ان کے لئے ترقی کا واحد راستہ",
+        "title_english": "Special Ailments of Noble and Elite Families and the Only Path to Their Progress",
+        "title_arabic": "الأمراض الخاصة بالشرفاء والأسر الراقية والسبيل الوحيد لتقدمهم",
+        "title_roman_urdu": "Shurafa aur Oonche Gharanon ki Khas Bimariyan aur Unke Liye Taraqqi ka Wahid Rasta",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 347,
+        "pdf_page": 347,
+        "image": "pages/page-0347.webp"
+      },
+      {
+        "title_urdu": "ایمان جان سے زیادہ عزیز ہونا چاہئے",
+        "title_english": "Faith Must Be Dearer Than Life Itself",
+        "title_arabic": "يجب أن يكون الإيمان أغلى من النفس",
+        "title_roman_urdu": "Iman Jan se Zyada Aziz Hona Chahiye",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 359,
+        "pdf_page": 359,
+        "image": "pages/page-0359.webp"
+      }
+    ]
+  },
+  "khutbat-ur-rasheed-vol-01": {
+    "slug": "khutbat-ur-rasheed-vol-01",
+    "page_offset": 1,
+    "toc_pages": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "entries": [
+      {
+        "title_urdu": "استشارہ واستخارہ",
+        "title_english": "Consultation and Istikhara",
+        "title_arabic": "الاستشارة والاستخارة",
+        "title_roman_urdu": "Istisharah wa Istikharah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 19,
+        "pdf_page": 20,
+        "image": "pages/page-0020.webp"
+      },
+      {
+        "title_urdu": "ایمان کی کسوٹی",
+        "title_english": "The Touchstone of Faith",
+        "title_arabic": "محك الإيمان",
+        "title_roman_urdu": "Iman ki Kasauti",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 57,
+        "pdf_page": 58,
+        "image": "pages/page-0058.webp"
+      },
+      {
+        "title_urdu": "جہاد اور تبلیغ لازم وملزوم ہیں",
+        "title_english": "Jihad and Tabligh Are Inseparable",
+        "title_arabic": "الجهاد والتبليغ متلازمان",
+        "title_roman_urdu": "Jihad aur Tabligh Lazim wa Malzum Hain",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 85,
+        "pdf_page": 86,
+        "image": "pages/page-0086.webp"
+      },
+      {
+        "title_urdu": "ایٹمی دھماکا",
+        "title_english": "The Nuclear Explosion",
+        "title_arabic": "التفجير النووي",
+        "title_roman_urdu": "Atomi Dhamaka",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 135,
+        "pdf_page": 136,
+        "image": "pages/page-0136.webp"
+      },
+      {
+        "title_urdu": "انفاق فی سبیل اللہ",
+        "title_english": "Spending in the Path of Allah",
+        "title_arabic": "الإنفاق في سبيل الله",
+        "title_roman_urdu": "Infaq fi Sabilillah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 157,
+        "pdf_page": 158,
+        "image": "pages/page-0158.webp"
+      },
+      {
+        "title_urdu": "اللہ کے باغی مسلمان",
+        "title_english": "Muslims Who Rebel Against Allah",
+        "title_arabic": "المسلمون المتمردون على الله",
+        "title_roman_urdu": "Allah ke Baghi Musalman",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 228,
+        "pdf_page": 229,
+        "image": "pages/page-0229.webp"
+      }
+    ]
+  },
+  "khutbat-ur-rasheed-vol-02": {
+    "slug": "khutbat-ur-rasheed-vol-02",
+    "page_offset": 1,
+    "toc_pages": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "entries": [
+      {
+        "title_urdu": "آسیب کا علاج",
+        "title_english": "Remedy for Spirit Possession and Affliction",
+        "title_arabic": "علاج المس والجن",
+        "title_roman_urdu": "Aseeb ka Ilaj",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 25,
+        "pdf_page": 26,
+        "image": "pages/page-0026.webp"
+      },
+      {
+        "title_urdu": "بدعات مروجہ اور رسوم باطلہ",
+        "title_english": "Prevalent Innovations and False Customs",
+        "title_arabic": "البدع المروجة والرسوم الباطلة",
+        "title_roman_urdu": "Bidat-e-Murawwajah aur Rusum-e-Batilah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 139,
+        "pdf_page": 140,
+        "image": "pages/page-0140.webp"
+      },
+      {
+        "title_urdu": "بدعات رمضان",
+        "title_english": "Innovations of Ramadan",
+        "title_arabic": "بدع رمضان",
+        "title_roman_urdu": "Bidat-e-Ramadan",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 161,
+        "pdf_page": 162,
+        "image": "pages/page-0162.webp"
+      },
+      {
+        "title_urdu": "بیعت کی حقیقت",
+        "title_english": "The Reality of Bay'ah (Spiritual Allegiance)",
+        "title_arabic": "حقيقة البيعة",
+        "title_roman_urdu": "Bay'at ki Haqiqat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 227,
+        "pdf_page": 228,
+        "image": "pages/page-0228.webp"
+      },
+      {
+        "title_urdu": "تبلیغ کی شرعی حیثیت اور حدود",
+        "title_english": "The Legal Status and Limits of Tabligh",
+        "title_arabic": "الحكم الشرعي للتبليغ وحدوده",
+        "title_roman_urdu": "Tabligh ki Shar'i Haisiyat aur Hudud",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 275,
+        "pdf_page": 276,
+        "image": "pages/page-0276.webp"
+      }
+    ]
+  },
+  "khutbat-ur-rasheed-vol-03": {
+    "slug": "khutbat-ur-rasheed-vol-03",
+    "page_offset": 1,
+    "toc_pages": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "entries": [
+      {
+        "title_urdu": "امتحانِ محبت",
+        "title_english": "The Test of Love",
+        "title_arabic": "امتحان المحبة",
+        "title_roman_urdu": "Imtihan-e-Muhabbat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 23,
+        "pdf_page": 24,
+        "image": "pages/page-0024.webp"
+      },
+      {
+        "title_urdu": "شکرِ نعمت",
+        "title_english": "Gratitude for Blessings",
+        "title_arabic": "شكر النعمة",
+        "title_roman_urdu": "Shukr-e-Ni'mat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 41,
+        "pdf_page": 42,
+        "image": "pages/page-0042.webp"
+      },
+      {
+        "title_urdu": "رحمتِ الٰہیہ",
+        "title_english": "Divine Mercy",
+        "title_arabic": "الرحمة الإلهية",
+        "title_roman_urdu": "Rahmat-e-Ilahiyah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 73,
+        "pdf_page": 74,
+        "image": "pages/page-0074.webp"
+      },
+      {
+        "title_urdu": "نسخۂ اصلاح",
+        "title_english": "Prescription for Self-Reformation",
+        "title_arabic": "وصفة الإصلاح",
+        "title_roman_urdu": "Nuskha-e-Islah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 99,
+        "pdf_page": 100,
+        "image": "pages/page-0100.webp"
+      },
+      {
+        "title_urdu": "نسخۂ سکون",
+        "title_english": "Prescription for Peace of Heart",
+        "title_arabic": "وصفة السكينة والاطمئنان",
+        "title_roman_urdu": "Nuskha-e-Sukoon",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 126,
+        "pdf_page": 127,
+        "image": "pages/page-0127.webp"
+      },
+      {
+        "title_urdu": "نمازوں میں مردوں کی غفلتیں",
+        "title_english": "Negligence of Men in Prayer",
+        "title_arabic": "غفلات الرجال في الصلاة",
+        "title_roman_urdu": "Namazon mein Mardon ki Ghaflatein",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 151,
+        "pdf_page": 152,
+        "image": "pages/page-0152.webp"
+      },
+      {
+        "title_urdu": "نماز میں خواتین کی غفلتیں",
+        "title_english": "Negligence of Women in Prayer",
+        "title_arabic": "غفلات النساء في الصلاة",
+        "title_roman_urdu": "Namaz mein Khawateen ki Ghaflatein",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 173,
+        "pdf_page": 174,
+        "image": "pages/page-0174.webp"
+      },
+      {
+        "title_urdu": "باہمت خواتین",
+        "title_english": "Courageous Women",
+        "title_arabic": "النساء ذوات الهمة العالية",
+        "title_roman_urdu": "Bahimmat Khawateen",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 201,
+        "pdf_page": 202,
+        "image": "pages/page-0202.webp"
+      },
+      {
+        "title_urdu": "وقت کی قیمت",
+        "title_english": "The Value of Time",
+        "title_arabic": "قيمة الوقت",
+        "title_roman_urdu": "Waqt ki Qeemat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 224,
+        "pdf_page": 225,
+        "image": "pages/page-0225.webp"
+      },
+      {
+        "title_urdu": "معاشرت کے چند آداب",
+        "title_english": "Selected Etiquettes of Social Conduct",
+        "title_arabic": "بعض آداب المعاشرة",
+        "title_roman_urdu": "Mu'asharat ke Chand Aadab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 235,
+        "pdf_page": 236,
+        "image": "pages/page-0236.webp"
+      },
+      {
+        "title_urdu": "ملاقات اور ٹیلی فون کے آداب",
+        "title_english": "Etiquettes of Meeting and Telephone Calls",
+        "title_arabic": "آداب الزيارة والهاتف",
+        "title_roman_urdu": "Mulaqat aur Telephone ke Aadab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 257,
+        "pdf_page": 258,
+        "image": "pages/page-0258.webp"
+      },
+      {
+        "title_urdu": "بعض غلطیوں کی اصلاح",
+        "title_english": "Correction of Some Common Mistakes",
+        "title_arabic": "إصلاح بعض الأخطاء",
+        "title_roman_urdu": "Ba'z Ghalatiyon ki Islah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 275,
+        "pdf_page": 276,
+        "image": "pages/page-0276.webp"
+      },
+      {
+        "title_urdu": "بچوں کی تربیت کیسے کریں؟",
+        "title_english": "How to Raise and Educate Children?",
+        "title_arabic": "كيف نربي أولادنا؟",
+        "title_roman_urdu": "Bachon ki Tarbiyat Kaise Karein?",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 285,
+        "pdf_page": 286,
+        "image": "pages/page-0286.webp"
+      },
+      {
+        "title_urdu": "ترکِ گناہ",
+        "title_english": "Abandoning Sin",
+        "title_arabic": "ترك المعاصي والذنوب",
+        "title_roman_urdu": "Tark-e-Gunah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 311,
+        "pdf_page": 312,
+        "image": "pages/page-0312.webp"
+      }
+    ]
+  },
+  "khutbat-ur-rasheed-vol-04": {
+    "slug": "khutbat-ur-rasheed-vol-04",
+    "page_offset": 1,
+    "toc_pages": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "entries": [
+      {
+        "title_urdu": "اللہ کا ذکر کثرت سے کریں",
+        "title_english": "Remember Allah Abundantly",
+        "title_arabic": "اذكروا الله ذكراً كثيراً",
+        "title_roman_urdu": "Allah ka Zikr Kasrat se Karein",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 15,
+        "pdf_page": 16,
+        "image": "pages/page-0016.webp"
+      },
+      {
+        "title_urdu": "جشنِ آزادی کیا ہے؟",
+        "title_english": "What Is the Celebration of Independence?",
+        "title_arabic": "ما هو الاحتفال بعيد الاستقلال؟",
+        "title_roman_urdu": "Jashn-e-Azadi Kya Hai?",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 49,
+        "pdf_page": 50,
+        "image": "pages/page-0050.webp"
+      },
+      {
+        "title_urdu": "جہیز اور داماد",
+        "title_english": "Dowry and the Son-in-Law",
+        "title_arabic": "الجهاز والصهر",
+        "title_roman_urdu": "Jahez aur Damad",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 77,
+        "pdf_page": 78,
+        "image": "pages/page-0078.webp"
+      },
+      {
+        "title_urdu": "حفاظتِ نظر",
+        "title_english": "Guarding the Gaze",
+        "title_arabic": "حفظ البصر",
+        "title_roman_urdu": "Hifazat-e-Nazar",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 127,
+        "pdf_page": 128,
+        "image": "pages/page-0128.webp"
+      },
+      {
+        "title_urdu": "حفاظتِ زبان",
+        "title_english": "Guarding the Tongue",
+        "title_arabic": "حفظ اللسان",
+        "title_roman_urdu": "Hifazat-e-Zaban",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 147,
+        "pdf_page": 148,
+        "image": "pages/page-0148.webp"
+      },
+      {
+        "title_urdu": "حقوق القرآن",
+        "title_english": "Rights of the Quran",
+        "title_arabic": "حقوق القرآن",
+        "title_roman_urdu": "Huquq-ul-Quran",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 183,
+        "pdf_page": 184,
+        "image": "pages/page-0184.webp"
+      },
+      {
+        "title_urdu": "خواتین کی تفریح",
+        "title_english": "Recreation for Women",
+        "title_arabic": "ترويح النساء",
+        "title_roman_urdu": "Khawateen ki Tafreeh",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 205,
+        "pdf_page": 206,
+        "image": "pages/page-0206.webp"
+      },
+      {
+        "title_urdu": "دین داری کے تقاضے",
+        "title_english": "Demands of Religiousness",
+        "title_arabic": "متطلبات التدين",
+        "title_roman_urdu": "Deendari ke Taqaze",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 229,
+        "pdf_page": 230,
+        "image": "pages/page-0230.webp"
+      },
+      {
+        "title_urdu": "دینی جماعتیں",
+        "title_english": "Religious Groups and Movements",
+        "title_arabic": "الجماعات الدينية",
+        "title_roman_urdu": "Deeni Jama'atein",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 245,
+        "pdf_page": 246,
+        "image": "pages/page-0246.webp"
+      }
+    ]
+  },
+  "khutbat-ur-rasheed-vol-05": {
+    "slug": "khutbat-ur-rasheed-vol-05",
+    "page_offset": 1,
+    "toc_pages": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "entries": [
+      {
+        "title_urdu": "دردِ دل",
+        "title_english": "Aching of the Heart (Compassion)",
+        "title_arabic": "ألم القلب والشفقة على الأمة",
+        "title_roman_urdu": "Dard-e-Dil",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 23,
+        "pdf_page": 24,
+        "image": "pages/page-0024.webp"
+      },
+      {
+        "title_urdu": "روایاتِ ضعیفہ اور تحصیلِ فضائل",
+        "title_english": "Weak Narrations and Attaining Virtues",
+        "title_arabic": "الروايات الضعيفة وتحصيل الفضائل",
+        "title_roman_urdu": "Riwayat-e-Za'eefah aur Tahseel-e-Faza'il",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 183,
+        "pdf_page": 184,
+        "image": "pages/page-0184.webp"
+      },
+      {
+        "title_urdu": "ربیع الاول میں جوشِ محبت",
+        "title_english": "Fervor of Love in Rabi-ul-Awwal",
+        "title_arabic": "حماس المحبة في ربيع الأول",
+        "title_roman_urdu": "Rabi-ul-Awwal mein Josh-e-Muhabbat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 193,
+        "pdf_page": 194,
+        "image": "pages/page-0194.webp"
+      },
+      {
+        "title_urdu": "رمضان ماہِ محبت",
+        "title_english": "Ramadan: The Month of Love",
+        "title_arabic": "رمضان شهر المحبة",
+        "title_roman_urdu": "Ramadan Mah-e-Muhabbat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 233,
+        "pdf_page": 234,
+        "image": "pages/page-0234.webp"
+      },
+      {
+        "title_urdu": "زکوٰۃ کے مسائل",
+        "title_english": "Rulings and Issues of Zakat",
+        "title_arabic": "مسائل الزكاة",
+        "title_roman_urdu": "Zakat ke Masa'il",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 321,
+        "pdf_page": 322,
+        "image": "pages/page-0322.webp"
+      },
+      {
+        "title_urdu": "زحمت کو رحمت سے بدلنے کا نسخہ اکسیر",
+        "title_english": "The Elixir to Turn Hardship into Mercy",
+        "title_arabic": "الإكسير لتحويل النقمة إلى رحمة",
+        "title_roman_urdu": "Zahmat ko Rahmat se Badalne ka Nuskha-e-Ikseer",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 353,
+        "pdf_page": 354,
+        "image": "pages/page-0354.webp"
+      },
+      {
+        "title_urdu": "زندگی کا گوشوارہ",
+        "title_english": "The Balance Sheet of Life",
+        "title_arabic": "ميزانية الحياة",
+        "title_roman_urdu": "Zindagi ka Goshwarah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 373,
+        "pdf_page": 374,
+        "image": "pages/page-0374.webp"
+      }
+    ]
+  },
+  "khutbat-ur-rasheed-vol-06": {
+    "slug": "khutbat-ur-rasheed-vol-06",
+    "page_offset": 1,
+    "toc_pages": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "entries": [
+      {
+        "title_urdu": "سیاسی فتنے",
+        "title_english": "Political Tribulations",
+        "title_arabic": "الفتن السياسية",
+        "title_roman_urdu": "Siyasi Fitne",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 19,
+        "pdf_page": 20,
+        "image": "pages/page-0020.webp"
+      },
+      {
+        "title_urdu": "شادی مبارک",
+        "title_english": "Blessed Marriage",
+        "title_arabic": "الزواج المبارك",
+        "title_roman_urdu": "Shadi Mubarak",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 43,
+        "pdf_page": 44,
+        "image": "pages/page-0044.webp"
+      },
+      {
+        "title_urdu": "شرعی پردہ",
+        "title_english": "Islamic Hijab (Shar'i Purdah)",
+        "title_arabic": "الحجاب الشرعي",
+        "title_roman_urdu": "Shar'i Purdah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 79,
+        "pdf_page": 80,
+        "image": "pages/page-0080.webp"
+      },
+      {
+        "title_urdu": "صراط مستقیم",
+        "title_english": "The Straight Path",
+        "title_arabic": "الصراط المستقيم",
+        "title_roman_urdu": "Sirat-e-Mustaqeem",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 151,
+        "pdf_page": 152,
+        "image": "pages/page-0152.webp"
+      },
+      {
+        "title_urdu": "صفات القرآن",
+        "title_english": "Qualities of the Quran",
+        "title_arabic": "صفات القرآن",
+        "title_roman_urdu": "Sifat-ul-Quran",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 183,
+        "pdf_page": 184,
+        "image": "pages/page-0184.webp"
+      },
+      {
+        "title_urdu": "صحبت کا اثر",
+        "title_english": "The Effect of Company",
+        "title_arabic": "أثر الصحبة",
+        "title_roman_urdu": "Suhbat ka Asar",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 209,
+        "pdf_page": 210,
+        "image": "pages/page-0210.webp"
+      },
+      {
+        "title_urdu": "شامتِ اعمال",
+        "title_english": "The Misfortune of Evil Deeds",
+        "title_arabic": "شؤم الأعمال",
+        "title_roman_urdu": "Shamat-e-A'mal",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 225,
+        "pdf_page": 226,
+        "image": "pages/page-0226.webp"
+      },
+      {
+        "title_urdu": "طریق اصلاح",
+        "title_english": "The Method of Reformation",
+        "title_arabic": "طريق الإصلاح",
+        "title_roman_urdu": "Tareeq-e-Islah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 241,
+        "pdf_page": 242,
+        "image": "pages/page-0242.webp"
+      },
+      {
+        "title_urdu": "عیسائیت پسند مسلمان",
+        "title_english": "Muslims Admirers of Christian Ways",
+        "title_arabic": "المسلمون المعجبون بالنصرانية",
+        "title_roman_urdu": "Isaiyat Pasand Musalman",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 265,
+        "pdf_page": 266,
+        "image": "pages/page-0266.webp"
+      },
+      {
+        "title_urdu": "عید کی سچی خوشی",
+        "title_english": "The True Joy of Eid",
+        "title_arabic": "فرحة العيد الحقيقية",
+        "title_roman_urdu": "Eid ki Sachi Khushi",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 319,
+        "pdf_page": 320,
+        "image": "pages/page-0320.webp"
+      }
+    ]
+  },
+  "khutbat-ur-rasheed-vol-07": {
+    "slug": "khutbat-ur-rasheed-vol-07",
+    "page_offset": 1,
+    "toc_pages": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "entries": [
+      {
+        "title_urdu": "علم کے مطابق عمل کیوں نہیں ہوتا؟",
+        "title_english": "Why Do We Not Act According to Knowledge?",
+        "title_arabic": "لماذا لا يُعمل بالعلم؟",
+        "title_roman_urdu": "Ilm ke Mutabiq Amal Kyun Nahin Hota?",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 27,
+        "pdf_page": 28,
+        "image": "pages/page-0028.webp"
+      },
+      {
+        "title_urdu": "علماء کا مقام",
+        "title_english": "The Status of Scholars",
+        "title_arabic": "مكانة العلماء",
+        "title_roman_urdu": "Ulama ka Maqam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 55,
+        "pdf_page": 56,
+        "image": "pages/page-0056.webp"
+      },
+      {
+        "title_urdu": "علاج یا عذاب؟",
+        "title_english": "Cure or Torment?",
+        "title_arabic": "علاج أم عذاب؟",
+        "title_roman_urdu": "Ilaj ya Azab?",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 147,
+        "pdf_page": 148,
+        "image": "pages/page-0148.webp"
+      },
+      {
+        "title_urdu": "غیبت پر عذاب",
+        "title_english": "Punishment for Backbiting",
+        "title_arabic": "عذاب الغيبة",
+        "title_roman_urdu": "Gheebat par Azab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 209,
+        "pdf_page": 210,
+        "image": "pages/page-0210.webp"
+      },
+      {
+        "title_urdu": "عورت کے بندے",
+        "title_english": "Slaves of Women",
+        "title_arabic": "عبيد النساء",
+        "title_roman_urdu": "Aurat ke Bande",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 247,
+        "pdf_page": 248,
+        "image": "pages/page-0248.webp"
+      },
+      {
+        "title_urdu": "عیدی",
+        "title_english": "Eidi (Eid Gifts)",
+        "title_arabic": "العيدية",
+        "title_roman_urdu": "Eidi",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 307,
+        "pdf_page": 308,
+        "image": "pages/page-0308.webp"
+      },
+      {
+        "title_urdu": "قربانی کی حقیقت",
+        "title_english": "The Reality of Sacrifice (Qurbani)",
+        "title_arabic": "حقيقة الأضحية",
+        "title_roman_urdu": "Qurbani ki Haqiqat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 331,
+        "pdf_page": 332,
+        "image": "pages/page-0332.webp"
+      },
+      {
+        "title_urdu": "گلستانِ دل",
+        "title_english": "The Garden of the Heart",
+        "title_arabic": "روضة القلب",
+        "title_roman_urdu": "Gulistan-e-Dil",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 383,
+        "pdf_page": 384,
+        "image": "pages/page-0384.webp"
+      },
+      {
+        "title_urdu": "کشف کی حقیقت",
+        "title_english": "The Reality of Spiritual Unveiling (Kashf)",
+        "title_arabic": "حقيقة الكشف",
+        "title_roman_urdu": "Kashf ki Haqiqat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 409,
+        "pdf_page": 410,
+        "image": "pages/page-0410.webp"
+      }
+    ]
+  },
+  "nida-e-mimbar-o-mehrab-vol-01": {
+    "slug": "nida-e-mimbar-o-mehrab-vol-01",
+    "page_offset": 1,
+    "toc_pages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "entries": [
+      {
+        "title_urdu": "انتساب",
+        "title_english": "Dedication",
+        "title_arabic": "الإهداء",
+        "title_roman_urdu": "Intisab",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 10,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "نقاب کشائی",
+        "title_english": "Preface (Unveiling)",
+        "title_arabic": "كشف النقاب (مقدمة)",
+        "title_roman_urdu": "Naqab Kushai",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 11,
+        "pdf_page": 12,
+        "image": "pages/page-0012.webp"
+      },
+      {
+        "title_urdu": "وجودِ باری تعالیٰ",
+        "title_english": "Existence of God Almighty",
+        "title_arabic": "وجود الباري تعالى",
+        "title_roman_urdu": "Wujood-e-Bari Ta'ala",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 19,
+        "pdf_page": 20,
+        "image": "pages/page-0020.webp"
+      },
+      {
+        "title_urdu": "مقامِ نبوّت",
+        "title_english": "Status of Prophethood",
+        "title_arabic": "مقام النبوة",
+        "title_roman_urdu": "Maqam-e-Nubuwwat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 49,
+        "pdf_page": 50,
+        "image": "pages/page-0050.webp"
+      },
+      {
+        "title_urdu": "محبتِ نبوی صلی اللہ علیہ وسلم",
+        "title_english": "Love for the Prophet (peace be upon him)",
+        "title_arabic": "محبة النبي صلى الله عليه وسلم",
+        "title_roman_urdu": "Muhabbat-e-Nabawi Sallallahu Alaihi Wasallam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 73,
+        "pdf_page": 74,
+        "image": "pages/page-0074.webp"
+      },
+      {
+        "title_urdu": "علماء کا مقام",
+        "title_english": "Status of Islamic Scholars",
+        "title_arabic": "مكانة العلماء",
+        "title_roman_urdu": "Ulama Ka Maqam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 111,
+        "pdf_page": 112,
+        "image": "pages/page-0112.webp"
+      },
+      {
+        "title_urdu": "اتفاق اور اتحاد",
+        "title_english": "Unity and Harmony",
+        "title_arabic": "الاتفاق والاتحاد",
+        "title_roman_urdu": "Ittifaq Aur Ittihad",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 143,
+        "pdf_page": 144,
+        "image": "pages/page-0144.webp"
+      },
+      {
+        "title_urdu": "موسیقی",
+        "title_english": "Music",
+        "title_arabic": "الموسيقى",
+        "title_roman_urdu": "Mausiqi",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 221,
+        "pdf_page": 222,
+        "image": "pages/page-0222.webp"
+      },
+      {
+        "title_urdu": "سکونِ قلب",
+        "title_english": "Peace of Heart",
+        "title_arabic": "سكينة القلب",
+        "title_roman_urdu": "Sukoon-e-Qalb",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 257,
+        "pdf_page": 258,
+        "image": "pages/page-0258.webp"
+      },
+      {
+        "title_urdu": "امانت",
+        "title_english": "Trustworthiness",
+        "title_arabic": "الأمانة",
+        "title_roman_urdu": "Amanat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 295,
+        "pdf_page": 296,
+        "image": "pages/page-0296.webp"
+      },
+      {
+        "title_urdu": "اسلام میں عورت کا مقام",
+        "title_english": "Status of Women in Islam",
+        "title_arabic": "مكانة المرأة في الإسلام",
+        "title_roman_urdu": "Islam Mein Aurat Ka Maqam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 325,
+        "pdf_page": 326,
+        "image": "pages/page-0326.webp"
+      },
+      {
+        "title_urdu": "موت",
+        "title_english": "Death",
+        "title_arabic": "الموت",
+        "title_roman_urdu": "Maut",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 377,
+        "pdf_page": 378,
+        "image": "pages/page-0378.webp"
+      }
+    ]
+  },
+  "nida-e-mimbar-o-mehrab-vol-02": {
+    "slug": "nida-e-mimbar-o-mehrab-vol-02",
+    "page_offset": 1,
+    "toc_pages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "entries": [
+      {
+        "title_urdu": "آئینہ",
+        "title_english": "Mirror (Table of Contents)",
+        "title_arabic": "مرآة المحتويات",
+        "title_roman_urdu": "Aaeena",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 4,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "انتساب",
+        "title_english": "Dedication",
+        "title_arabic": "الإهداء",
+        "title_roman_urdu": "Intisaab",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 11,
+        "pdf_page": 12,
+        "image": "pages/page-0012.webp"
+      },
+      {
+        "title_urdu": "رونمائی",
+        "title_english": "Unveiling / Preface",
+        "title_arabic": "مقدمة (رونمائي)",
+        "title_roman_urdu": "Roonumai",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 12,
+        "pdf_page": 13,
+        "image": "pages/page-0013.webp"
+      },
+      {
+        "title_urdu": "توحید باری تعالیٰ",
+        "title_english": "Oneness of Allah Almighty",
+        "title_arabic": "توحيد الباري تعالى",
+        "title_roman_urdu": "Tauheed-e-Baari Ta'ala",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 15,
+        "pdf_page": 16,
+        "image": "pages/page-0016.webp"
+      },
+      {
+        "title_urdu": "عشاق محمد صلی اللہ علیہ وسلم اور ان کا اندازِ ادب",
+        "title_english": "Lovers of Muhammad (PBUH) and Their Manner of Respect",
+        "title_arabic": "عشاق محمد صلى الله عليه وسلم وأدبهم",
+        "title_roman_urdu": "Ushaaq-e-Muhammad (SAW) aur Un ka Andaaz-e-Adab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 61,
+        "pdf_page": 62,
+        "image": "pages/page-0062.webp"
+      },
+      {
+        "title_urdu": "یارِ غار",
+        "title_english": "Companion of the Cave (Abu Bakr RA)",
+        "title_arabic": "صاحب الغار",
+        "title_roman_urdu": "Yaar-e-Ghaar",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 91,
+        "pdf_page": 92,
+        "image": "pages/page-0092.webp"
+      },
+      {
+        "title_urdu": "محرم حقائق کے آئینے میں",
+        "title_english": "Muharram in the Mirror of Facts",
+        "title_arabic": "المحرم في مرآة الحقائق",
+        "title_roman_urdu": "Muharram Haqaaeq ke Aaeene Mein",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 137,
+        "pdf_page": 138,
+        "image": "pages/page-0138.webp"
+      },
+      {
+        "title_urdu": "خلافت",
+        "title_english": "Caliphate (Khilafah)",
+        "title_arabic": "الخلافة",
+        "title_roman_urdu": "Khilafat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 181,
+        "pdf_page": 182,
+        "image": "pages/page-0182.webp"
+      },
+      {
+        "title_urdu": "مسلمان کے حقوق",
+        "title_english": "Rights of a Muslim",
+        "title_arabic": "حقوق المسلم",
+        "title_roman_urdu": "Musalmaan ke Huqooq",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 231,
+        "pdf_page": 232,
+        "image": "pages/page-0232.webp"
+      },
+      {
+        "title_urdu": "پردہ",
+        "title_english": "Veil / Hijab (Pardah)",
+        "title_arabic": "الحجاب",
+        "title_roman_urdu": "Pardah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 279,
+        "pdf_page": 280,
+        "image": "pages/page-0280.webp"
+      },
+      {
+        "title_urdu": "تربیتِ اولاد",
+        "title_english": "Upbringing of Children",
+        "title_arabic": "تربية الأولاد",
+        "title_roman_urdu": "Tarbiyat-e-Aulaad",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 325,
+        "pdf_page": 326,
+        "image": "pages/page-0326.webp"
+      },
+      {
+        "title_urdu": "پسند اپنی اپنی",
+        "title_english": "To Each Their Own Taste",
+        "title_arabic": "كلٌّ وذوقه",
+        "title_roman_urdu": "Pasand Apni Apni",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 363,
+        "pdf_page": 364,
+        "image": "pages/page-0364.webp"
+      },
+      {
+        "title_urdu": "نقلی ملا جعلی پیر",
+        "title_english": "Fake Mullah, Counterfeit Pir",
+        "title_arabic": "الملا المزيف والمرشد الدجال",
+        "title_roman_urdu": "Naqli Mulla Jaali Peer",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 417,
+        "pdf_page": 418,
+        "image": "pages/page-0418.webp"
+      }
+    ]
+  },
+  "nida-e-mimbar-o-mehrab-vol-03": {
+    "slug": "nida-e-mimbar-o-mehrab-vol-03",
+    "page_offset": 1,
+    "toc_pages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "entries": [
+      {
+        "title_urdu": "انتساب",
+        "title_english": "Dedication",
+        "title_arabic": "الإهداء",
+        "title_roman_urdu": "Intisaab",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 10,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "فتح باب",
+        "title_english": "Opening Words / Foreword",
+        "title_arabic": "فاتحة الباب",
+        "title_roman_urdu": "Fath-e-Baab",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 11,
+        "pdf_page": 12,
+        "image": "pages/page-0012.webp"
+      },
+      {
+        "title_urdu": "قرآن اور صاحبِ قرآن",
+        "title_english": "The Quran and the Bearer of the Quran",
+        "title_arabic": "القرآن وصاحب القرآن",
+        "title_roman_urdu": "Quran aur Saahib-e-Quran",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 19,
+        "pdf_page": 20,
+        "image": "pages/page-0020.webp"
+      },
+      {
+        "title_urdu": "معجزات",
+        "title_english": "Miracles",
+        "title_arabic": "المعجزات",
+        "title_roman_urdu": "Mo'jizaat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 37,
+        "pdf_page": 38,
+        "image": "pages/page-0038.webp"
+      },
+      {
+        "title_urdu": "انسانِ اول کی داستان کے دس اسباق",
+        "title_english": "Ten Lessons from the Story of the First Human",
+        "title_arabic": "عشرة دروس من قصة الإنسان الأول",
+        "title_roman_urdu": "Insaan-e-Awwal ki Daastaan ke Das Asbaaq",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 65,
+        "pdf_page": 66,
+        "image": "pages/page-0066.webp"
+      },
+      {
+        "title_urdu": "طوفانِ نوحؑ",
+        "title_english": "The Flood of Nuh (AS)",
+        "title_arabic": "طوفان نوح عليه السلام",
+        "title_roman_urdu": "Toofaan-e-Nooh (AS)",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 89,
+        "pdf_page": 90,
+        "image": "pages/page-0090.webp"
+      },
+      {
+        "title_urdu": "علم اور اسلام",
+        "title_english": "Knowledge and Islam",
+        "title_arabic": "العلم والإسلام",
+        "title_roman_urdu": "Ilm aur Islam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 117,
+        "pdf_page": 118,
+        "image": "pages/page-0118.webp"
+      },
+      {
+        "title_urdu": "محنت کش اور اسلام",
+        "title_english": "The Laborer and Islam",
+        "title_arabic": "العامل والإسلام",
+        "title_roman_urdu": "Mehnatkash aur Islam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 143,
+        "pdf_page": 144,
+        "image": "pages/page-0144.webp"
+      },
+      {
+        "title_urdu": "عظیم ترین مگر مظلوم ترین کتاب",
+        "title_english": "The Greatest Yet Most Oppressed Book",
+        "title_arabic": "أعظم كتاب لكنه الأكثر مظلومية",
+        "title_roman_urdu": "Azeem Tareen Magar Mazloom Tareen Kitaab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 185,
+        "pdf_page": 186,
+        "image": "pages/page-0186.webp"
+      },
+      {
+        "title_urdu": "مسٹر اور مُلّا",
+        "title_english": "Mister and Mullah",
+        "title_arabic": "الأفندي والملا",
+        "title_roman_urdu": "Mister aur Mulla",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 215,
+        "pdf_page": 216,
+        "image": "pages/page-0216.webp"
+      },
+      {
+        "title_urdu": "جمعۃ المبارک",
+        "title_english": "The Blessed Friday",
+        "title_arabic": "يوم الجمعة المبارك",
+        "title_roman_urdu": "Jumu'at-ul-Mubarak",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 241,
+        "pdf_page": 242,
+        "image": "pages/page-0242.webp"
+      },
+      {
+        "title_urdu": "اذان زندہ حقائق کا اعلان",
+        "title_english": "Azan: Proclamation of Living Truths",
+        "title_arabic": "الأذان إعلان الحقائق الحية",
+        "title_roman_urdu": "Azaan Zindah Haqaaeq ka Elaan",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 267,
+        "pdf_page": 268,
+        "image": "pages/page-0268.webp"
+      },
+      {
+        "title_urdu": "حضرت عمر فاروقؓ",
+        "title_english": "Hazrat Umar Farooq (RA)",
+        "title_arabic": "سيدنا عمر الفاروق رضي الله عنه",
+        "title_roman_urdu": "Hazrat Umar Farooq (RA)",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 305,
+        "pdf_page": 306,
+        "image": "pages/page-0306.webp"
+      },
+      {
+        "title_urdu": "غافلوں کے لئے چند تازیانے",
+        "title_english": "A Few Lashes for the Heedless",
+        "title_arabic": "سياط للغافلين",
+        "title_roman_urdu": "Ghaafilon ke Liye Chand Taaziyaane",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 343,
+        "pdf_page": 344,
+        "image": "pages/page-0344.webp"
+      },
+      {
+        "title_urdu": "بے مثال کتاب",
+        "title_english": "An Unparalleled Book",
+        "title_arabic": "كتاب لا مثيل له",
+        "title_roman_urdu": "Be-Misaal Kitaab",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 375,
+        "pdf_page": 376,
+        "image": "pages/page-0376.webp"
+      },
+      {
+        "title_urdu": "رشوت",
+        "title_english": "Bribery",
+        "title_arabic": "الرشوة",
+        "title_roman_urdu": "Rishwat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 411,
+        "pdf_page": 412,
+        "image": "pages/page-0412.webp"
+      },
+      {
+        "title_urdu": "منشیات",
+        "title_english": "Narcotics / Intoxicants",
+        "title_arabic": "المخدرات",
+        "title_roman_urdu": "Manshiyaat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 447,
+        "pdf_page": 448,
+        "image": "pages/page-0448.webp"
+      }
+    ]
+  },
+  "nida-e-mimbar-o-mehrab-vol-04": {
+    "slug": "nida-e-mimbar-o-mehrab-vol-04",
+    "page_offset": 1,
+    "toc_pages": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "entries": [
+      {
+        "title_urdu": "نذر",
+        "title_english": "Dedication",
+        "title_arabic": "الإهداء",
+        "title_roman_urdu": "Nazr",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 10,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "حروفِ چند",
+        "title_english": "A Few Words (Preface)",
+        "title_arabic": "كلمات معدودة",
+        "title_roman_urdu": "Huroof-e-Chand",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 11,
+        "pdf_page": 12,
+        "image": "pages/page-0012.webp"
+      },
+      {
+        "title_urdu": "سیدنا ابراہیم علیہ السلام",
+        "title_english": "Sayyiduna Ibrahim (AS)",
+        "title_arabic": "سيدنا إبراهيم عليه السلام",
+        "title_roman_urdu": "Sayyiduna Ibrahim (AS)",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 15,
+        "pdf_page": 16,
+        "image": "pages/page-0016.webp"
+      },
+      {
+        "title_urdu": "شہیدِ مظلوم",
+        "title_english": "The Oppressed Martyr (Hazrat Usman RA)",
+        "title_arabic": "الشهيد المظلوم",
+        "title_roman_urdu": "Shaheed-e-Mazloom",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 49,
+        "pdf_page": 50,
+        "image": "pages/page-0050.webp"
+      },
+      {
+        "title_urdu": "صحابہؓ کون تھے",
+        "title_english": "Who Were the Companions (RA)?",
+        "title_arabic": "من هم الصحابة رضي الله عنهم",
+        "title_roman_urdu": "Sahaba (RA) Kaun The",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 87,
+        "pdf_page": 88,
+        "image": "pages/page-0088.webp"
+      },
+      {
+        "title_urdu": "توبہ",
+        "title_english": "Repentance (Tawbah)",
+        "title_arabic": "التوبة",
+        "title_roman_urdu": "Taubah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 119,
+        "pdf_page": 120,
+        "image": "pages/page-0120.webp"
+      },
+      {
+        "title_urdu": "نماز",
+        "title_english": "Prayer (Salah)",
+        "title_arabic": "الصلاة",
+        "title_roman_urdu": "Namaaz",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 157,
+        "pdf_page": 158,
+        "image": "pages/page-0158.webp"
+      },
+      {
+        "title_urdu": "اصلاحِ عالم کے لئے قرآن کا چھ نکاتی پروگرام",
+        "title_english": "The Quran's Six-Point Program for World Reform",
+        "title_arabic": "البرنامج القرآني من ست نقاط لإصلاح العالم",
+        "title_roman_urdu": "Islaah-e-Aalam ke Liye Quran ka Chheh Nukaati Program",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 195,
+        "pdf_page": 196,
+        "image": "pages/page-0196.webp"
+      },
+      {
+        "title_urdu": "جہاد",
+        "title_english": "Jihad",
+        "title_arabic": "الجهاد",
+        "title_roman_urdu": "Jihaad",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 233,
+        "pdf_page": 234,
+        "image": "pages/page-0234.webp"
+      },
+      {
+        "title_urdu": "مجاہد کے اوصاف",
+        "title_english": "Qualities of a Mujahid",
+        "title_arabic": "صفات المجاهد",
+        "title_roman_urdu": "Mujaahid ke Ausaaf",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 273,
+        "pdf_page": 274,
+        "image": "pages/page-0274.webp"
+      },
+      {
+        "title_urdu": "قیامت",
+        "title_english": "The Day of Resurrection",
+        "title_arabic": "القيامة",
+        "title_roman_urdu": "Qiyaamat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 311,
+        "pdf_page": 312,
+        "image": "pages/page-0312.webp"
+      },
+      {
+        "title_urdu": "ظالموں کا انجام",
+        "title_english": "The End of the Oppressors",
+        "title_arabic": "عاقبة الظالمين",
+        "title_roman_urdu": "Zaalimon ka Anjaam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 337,
+        "pdf_page": 338,
+        "image": "pages/page-0338.webp"
+      }
+    ]
+  },
+  "nida-e-mimbar-o-mehrab-vol-05": {
+    "slug": "nida-e-mimbar-o-mehrab-vol-05",
+    "page_offset": 1,
+    "toc_pages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "entries": [
+      {
+        "title_urdu": "انتساب",
+        "title_english": "Dedication",
+        "title_arabic": "الإهداء",
+        "title_roman_urdu": "Intisaab",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 10,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "سعادت کی تلاش",
+        "title_english": "In Search of Felicity",
+        "title_arabic": "البحث عن السعادة",
+        "title_roman_urdu": "Sa'aadat ki Talaash",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 11,
+        "pdf_page": 12,
+        "image": "pages/page-0012.webp"
+      },
+      {
+        "title_urdu": "رسول اللہ صلی اللہ علیہ وسلم کا وصیت نامہ",
+        "title_english": "The Will of the Messenger of Allah (PBUH)",
+        "title_arabic": "وصية رسول الله صلى الله عليه وسلم",
+        "title_roman_urdu": "Rasoolullah (SAW) ka Wasiyyat-Naamah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 17,
+        "pdf_page": 18,
+        "image": "pages/page-0018.webp"
+      },
+      {
+        "title_urdu": "قصۂ یوسفؑ کی چند عبرتیں",
+        "title_english": "Some Lessons from the Story of Yusuf (AS)",
+        "title_arabic": "بعض عبر قصة يوسف عليه السلام",
+        "title_roman_urdu": "Qissah-e-Yusuf (AS) ki Chand Ibratein",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 61,
+        "pdf_page": 62,
+        "image": "pages/page-0062.webp"
+      },
+      {
+        "title_urdu": "روزہ",
+        "title_english": "Fasting (Sawm)",
+        "title_arabic": "الصيام",
+        "title_roman_urdu": "Rozah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 105,
+        "pdf_page": 106,
+        "image": "pages/page-0106.webp"
+      },
+      {
+        "title_urdu": "حضرت علی کرم اللہ وجہہ",
+        "title_english": "Hazrat Ali (Karram Allahu Wajhah)",
+        "title_arabic": "سيدنا علي كرم الله وجهه",
+        "title_roman_urdu": "Hazrat Ali (KAW)",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 147,
+        "pdf_page": 148,
+        "image": "pages/page-0148.webp"
+      },
+      {
+        "title_urdu": "جنت اور جنت میں لے جانے والے اعمال",
+        "title_english": "Paradise and the Deeds That Lead to It",
+        "title_arabic": "الجنة والأعمال الموصلة إليها",
+        "title_roman_urdu": "Jannat aur Jannat Mein Le Jaane Waale A'maal",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 183,
+        "pdf_page": 184,
+        "image": "pages/page-0184.webp"
+      },
+      {
+        "title_urdu": "جہنم اور جہنم میں لے جانے والے اعمال",
+        "title_english": "Hell and the Deeds That Lead to It",
+        "title_arabic": "جهنم والأعمال الموصلة إليها",
+        "title_roman_urdu": "Jahannam aur Jahannam Mein Le Jaane Waale A'maal",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 225,
+        "pdf_page": 226,
+        "image": "pages/page-0226.webp"
+      },
+      {
+        "title_urdu": "یہود اور ہم",
+        "title_english": "The Jews and Us",
+        "title_arabic": "اليهود ونحن",
+        "title_roman_urdu": "Yahood aur Hum",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 265,
+        "pdf_page": 266,
+        "image": "pages/page-0266.webp"
+      },
+      {
+        "title_urdu": "مسلمان عورت",
+        "title_english": "The Muslim Woman",
+        "title_arabic": "المرأة المسلمة",
+        "title_roman_urdu": "Musalmaan Aurat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 295,
+        "pdf_page": 296,
+        "image": "pages/page-0296.webp"
+      },
+      {
+        "title_urdu": "فلمیں اور ڈرامے",
+        "title_english": "Films and Dramas",
+        "title_arabic": "الأفلام والمسلسلات",
+        "title_roman_urdu": "Filmein aur Draame",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 331,
+        "pdf_page": 332,
+        "image": "pages/page-0332.webp"
+      },
+      {
+        "title_urdu": "پاکیزگی",
+        "title_english": "Purity / Cleanliness",
+        "title_arabic": "الطهارة والنقاء",
+        "title_roman_urdu": "Paakeezgi",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 377,
+        "pdf_page": 378,
+        "image": "pages/page-0378.webp"
+      }
+    ]
+  },
+  "nida-e-mimbar-o-mehrab-vol-06": {
+    "slug": "nida-e-mimbar-o-mehrab-vol-06",
+    "page_offset": 1,
+    "toc_pages": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "entries": [
+      {
+        "title_urdu": "ولادت سے نبوت تک",
+        "title_english": "From Birth to Prophethood",
+        "title_arabic": "من الولادة إلى النبوة",
+        "title_roman_urdu": "Wilaadat se Nabuwwat Tak",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 18,
+        "pdf_page": 19,
+        "image": "pages/page-0019.webp"
+      },
+      {
+        "title_urdu": "نبوت سے ہجرت تک",
+        "title_english": "From Prophethood to Migration (Hijrah)",
+        "title_arabic": "من النبوة إلى الهجرة",
+        "title_roman_urdu": "Nabuwwat se Hijrat Tak",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 39,
+        "pdf_page": 40,
+        "image": "pages/page-0040.webp"
+      },
+      {
+        "title_urdu": "ہجرت سے غزوات تک",
+        "title_english": "From Migration to the Battles (Ghazwat)",
+        "title_arabic": "من الهجرة إلى الغزوات",
+        "title_roman_urdu": "Hijrat se Ghazwaat Tak",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 65,
+        "pdf_page": 66,
+        "image": "pages/page-0066.webp"
+      },
+      {
+        "title_urdu": "غزوۂ بدر",
+        "title_english": "The Battle of Badr",
+        "title_arabic": "غزوة بدر",
+        "title_roman_urdu": "Ghazwah-e-Badr",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 83,
+        "pdf_page": 84,
+        "image": "pages/page-0084.webp"
+      },
+      {
+        "title_urdu": "غزوۂ اُحد",
+        "title_english": "The Battle of Uhud",
+        "title_arabic": "غزوة أحد",
+        "title_roman_urdu": "Ghazwah-e-Uhud",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 99,
+        "pdf_page": 100,
+        "image": "pages/page-0100.webp"
+      },
+      {
+        "title_urdu": "غزوۂ خندق",
+        "title_english": "The Battle of the Trench (Khandaq)",
+        "title_arabic": "غزوة الخندق",
+        "title_roman_urdu": "Ghazwah-e-Khandaq",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 117,
+        "pdf_page": 118,
+        "image": "pages/page-0118.webp"
+      },
+      {
+        "title_urdu": "صلح حدیبیہ",
+        "title_english": "The Treaty of Hudaybiyyah",
+        "title_arabic": "صلح الحديبية",
+        "title_roman_urdu": "Sulh-e-Hudaybiyyah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 137,
+        "pdf_page": 138,
+        "image": "pages/page-0138.webp"
+      },
+      {
+        "title_urdu": "غزوۂ خیبر",
+        "title_english": "The Battle of Khaybar",
+        "title_arabic": "غزوة خيبر",
+        "title_roman_urdu": "Ghazwah-e-Khaybar",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 158,
+        "pdf_page": 159,
+        "image": "pages/page-0159.webp"
+      },
+      {
+        "title_urdu": "فتح مکہ",
+        "title_english": "The Conquest of Makkah",
+        "title_arabic": "فتح مكة",
+        "title_roman_urdu": "Fath-e-Makkah",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 179,
+        "pdf_page": 180,
+        "image": "pages/page-0180.webp"
+      },
+      {
+        "title_urdu": "غزوۂ تبوک",
+        "title_english": "The Expedition of Tabuk",
+        "title_arabic": "غزوة تبوك",
+        "title_roman_urdu": "Ghazwah-e-Tabook",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 199,
+        "pdf_page": 200,
+        "image": "pages/page-0200.webp"
+      },
+      {
+        "title_urdu": "حجۃ الوداع",
+        "title_english": "The Farewell Pilgrimage",
+        "title_arabic": "حجة الوداع",
+        "title_roman_urdu": "Hajjat-ul-Widaa",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 225,
+        "pdf_page": 226,
+        "image": "pages/page-0226.webp"
+      },
+      {
+        "title_urdu": "آنحضرت صلی اللہ علیہ وسلم کا سفرِ آخرت",
+        "title_english": "The Prophet's (PBUH) Journey to the Hereafter",
+        "title_arabic": "رحيل النبي صلى الله عليه وسلم إلى الرفيق الأعلى",
+        "title_roman_urdu": "Aanhazrat (SAW) ka Safar-e-Aakhirat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 249,
+        "pdf_page": 250,
+        "image": "pages/page-0250.webp"
+      },
+      {
+        "title_urdu": "میلاد النبی یا سیرت النبی صلی اللہ علیہ وسلم",
+        "title_english": "Milad-un-Nabi or Seerat-un-Nabi (PBUH)",
+        "title_arabic": "ميلاد النبي أم سيرة النبي صلى الله عليه وسلم",
+        "title_roman_urdu": "Meelaad-un-Nabi ya Seerat-un-Nabi (SAW)",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 279,
+        "pdf_page": 280,
+        "image": "pages/page-0280.webp"
+      },
+      {
+        "title_urdu": "بے مثال انسان",
+        "title_english": "The Unparalleled Human Being",
+        "title_arabic": "الإنسان الذي لا مثيل له",
+        "title_roman_urdu": "Be-Misaal Insaan",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 301,
+        "pdf_page": 302,
+        "image": "pages/page-0302.webp"
+      },
+      {
+        "title_urdu": "سپہ سالارِ اعظم صلی اللہ علیہ وسلم",
+        "title_english": "The Supreme Commander (PBUH)",
+        "title_arabic": "القائد الأعظم صلى الله عليه وسلم",
+        "title_roman_urdu": "Sipah-Saalaar-e-Azam (SAW)",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 325,
+        "pdf_page": 326,
+        "image": "pages/page-0326.webp"
+      },
+      {
+        "title_urdu": "آقاؐ کے چھ بڑے احسانات",
+        "title_english": "Six Great Favors of the Prophet (PBUH)",
+        "title_arabic": "ستة إحسانات عظمى للنبي صلى الله عليه وسلم",
+        "title_roman_urdu": "Aaqa (SAW) ke Chheh Bade Ehsaanaat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 353,
+        "pdf_page": 354,
+        "image": "pages/page-0354.webp"
+      },
+      {
+        "title_urdu": "مقصدِ بعثت",
+        "title_english": "Purpose of Prophethood",
+        "title_arabic": "مقصد البعثة",
+        "title_roman_urdu": "Maqsad-e-Be'sat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 395,
+        "pdf_page": 396,
+        "image": "pages/page-0396.webp"
+      },
+      {
+        "title_urdu": "آقاؐ کے چالیس ارشادات",
+        "title_english": "Forty Sayings of the Prophet (PBUH)",
+        "title_arabic": "أربعون حديثاً من إرشادات النبي صلى الله عليه وسلم",
+        "title_roman_urdu": "Aaqa (SAW) ke Chaalees Irshaadaat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 417,
+        "pdf_page": 418,
+        "image": "pages/page-0418.webp"
+      }
+    ]
+  },
+  "nida-e-mimbar-o-mehrab-vol-07": {
+    "slug": "nida-e-mimbar-o-mehrab-vol-07",
+    "page_offset": 14,
+    "toc_pages": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "entries": [
+      {
+        "title_urdu": "انتساب",
+        "title_english": "Dedication",
+        "title_arabic": "الإهداء",
+        "title_roman_urdu": "Intisaab",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 5,
+        "pdf_page": 19,
+        "image": "pages/page-0019.webp"
+      },
+      {
+        "title_urdu": "عرضِ معروض",
+        "title_english": "Foreword / Submission",
+        "title_arabic": "مقدمة وتمهيد",
+        "title_roman_urdu": "Arz-e-Ma'rooz",
+        "level": 1,
+        "type": "front_matter",
+        "printed_page": 7,
+        "pdf_page": 21,
+        "image": "pages/page-0021.webp"
+      },
+      {
+        "title_urdu": "دجالی تہذیب (۱)",
+        "title_english": "The Dajjalic Civilization (Part 1)",
+        "title_arabic": "الحضارة الدجالية (١)",
+        "title_roman_urdu": "Dajjaali Tehzeeb (1)",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 11,
+        "pdf_page": 25,
+        "image": "pages/page-0025.webp"
+      },
+      {
+        "title_urdu": "دجالی تہذیب (۲)",
+        "title_english": "The Dajjalic Civilization (Part 2)",
+        "title_arabic": "الحضارة الدجالية (٢)",
+        "title_roman_urdu": "Dajjaali Tehzeeb (2)",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 22,
+        "pdf_page": 36,
+        "image": "pages/page-0036.webp"
+      },
+      {
+        "title_urdu": "میڈیا کا مثبت اور منفی کردار (۱)",
+        "title_english": "The Positive and Negative Role of Media (Part 1)",
+        "title_arabic": "الدور الإيجابي والسلبي للإعلام (١)",
+        "title_roman_urdu": "Media ka Musbat aur Manfi Kirdaar (1)",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 49,
+        "pdf_page": 63,
+        "image": "pages/page-0063.webp"
+      },
+      {
+        "title_urdu": "قومیت کا اسلامی تصور",
+        "title_english": "The Islamic Concept of Nationalism",
+        "title_arabic": "المفهوم الإسلامي للقومية",
+        "title_roman_urdu": "Qaumiyat ka Islaami Tasawwur",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 72,
+        "pdf_page": 86,
+        "image": "pages/page-0086.webp"
+      },
+      {
+        "title_urdu": "کیا اسلام تلوار کے زور سے پھیلا؟",
+        "title_english": "Did Islam Spread by the Sword?",
+        "title_arabic": "هل انتشر الإسلام بحد السيف؟",
+        "title_roman_urdu": "Kya Islam Talwaar ke Zor se Phaila?",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 93,
+        "pdf_page": 107,
+        "image": "pages/page-0107.webp"
+      },
+      {
+        "title_urdu": "سنت اور سائنس",
+        "title_english": "Sunnah and Science",
+        "title_arabic": "السنة والعلم الحديث",
+        "title_roman_urdu": "Sunnat aur Science",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 166,
+        "pdf_page": 180,
+        "image": "pages/page-0180.webp"
+      },
+      {
+        "title_urdu": "شرحِ صدر",
+        "title_english": "Expansion of the Chest (Sharh-e-Sadr)",
+        "title_arabic": "شرح الصدر",
+        "title_roman_urdu": "Sharh-e-Sadr",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 191,
+        "pdf_page": 205,
+        "image": "pages/page-0205.webp"
+      },
+      {
+        "title_urdu": "خاندانی منصوبہ بندی اور اسلام",
+        "title_english": "Family Planning and Islam",
+        "title_arabic": "تحديد النسل والإسلام",
+        "title_roman_urdu": "Khaandaani Mansoobah-Bandi aur Islam",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 211,
+        "pdf_page": 225,
+        "image": "pages/page-0225.webp"
+      },
+      {
+        "title_urdu": "بندوں سے اللہ کی محبت",
+        "title_english": "Allah's Love for His Servants",
+        "title_arabic": "محبة الله لعباده",
+        "title_roman_urdu": "Bandon se Allah ki Mohabbat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 242,
+        "pdf_page": 256,
+        "image": "pages/page-0256.webp"
+      },
+      {
+        "title_urdu": "سچائی کی تلاش",
+        "title_english": "In Search of Truth",
+        "title_arabic": "البحث عن الحقيقة",
+        "title_roman_urdu": "Sachai ki Talaash",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 261,
+        "pdf_page": 275,
+        "image": "pages/page-0275.webp"
+      },
+      {
+        "title_urdu": "اسلام اور تقسیمِ وراثت",
+        "title_english": "Islam and the Distribution of Inheritance",
+        "title_arabic": "الإسلام وتقسيم الميراث",
+        "title_roman_urdu": "Islam aur Taqseem-e-Wiraasat",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 288,
+        "pdf_page": 302,
+        "image": "pages/page-0302.webp"
+      },
+      {
+        "title_urdu": "اسلام اور فیشن",
+        "title_english": "Islam and Fashion",
+        "title_arabic": "الإسلام والموضة",
+        "title_roman_urdu": "Islam aur Fashion",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 312,
+        "pdf_page": 326,
+        "image": "pages/page-0326.webp"
+      },
+      {
+        "title_urdu": "تعددِ ازواج",
+        "title_english": "Polygyny / Multiple Marriages",
+        "title_arabic": "تعدد الزوجات",
+        "title_roman_urdu": "Ta'addud-e-Azwaaj",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 341,
+        "pdf_page": 355,
+        "image": "pages/page-0355.webp"
+      },
+      {
+        "title_urdu": "رشتے کیوں ٹوٹتے ہیں؟",
+        "title_english": "Why Do Relationships Break?",
+        "title_arabic": "لماذا تنقطع العلاقات والأرحام؟",
+        "title_roman_urdu": "Rishte Kyun Tootte Hain?",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 371,
+        "pdf_page": 385,
+        "image": "pages/page-0385.webp"
+      },
+      {
+        "title_urdu": "اسلام اور زیبائش و آرائش",
+        "title_english": "Islam and Adornment",
+        "title_arabic": "الإسلام والزينة",
+        "title_roman_urdu": "Islam aur Zebaaish-o-Aaraaish",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 406,
+        "pdf_page": 420,
+        "image": "pages/page-0420.webp"
+      },
+      {
+        "title_urdu": "حدود و تعزیرات کا اسلامی تصور",
+        "title_english": "The Islamic Concept of Hudud and Penalties",
+        "title_arabic": "المفهوم الإسلامي للحدود والتعزيرات",
+        "title_roman_urdu": "Hudood-o-Ta'zeeraat ka Islaami Tasawwur",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 432,
+        "pdf_page": 446,
+        "image": "pages/page-0446.webp"
+      },
+      {
+        "title_urdu": "نکاح کتنا مشکل کتنا آسان",
+        "title_english": "Nikah: How Difficult, How Easy",
+        "title_arabic": "النكاح بين الصعوبة والسهولة",
+        "title_roman_urdu": "Nikaah Kitna Mushkil Kitna Aasaan",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 458,
+        "pdf_page": 472,
+        "image": "pages/page-0472.webp"
+      },
+      {
+        "title_urdu": "میڈیا کا مثبت اور منفی کردار (۲)",
+        "title_english": "The Positive and Negative Role of Media (Part 2)",
+        "title_arabic": "الدور الإيجابي والسلبي للإعلام (٢)",
+        "title_roman_urdu": "Media ka Musbat aur Manfi Kirdaar (2)",
+        "level": 1,
+        "type": "chapter",
+        "printed_page": 504,
+        "pdf_page": 518,
+        "image": "pages/page-0518.webp"
+      }
+    ]
+  }
+}

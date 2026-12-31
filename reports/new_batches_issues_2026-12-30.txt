@@ -1,0 +1,49 @@
+================================================================================
+NEWLY ARRIVED BATCHES (2026-12-30) — SUPPLEMENTAL EXCLUSIONS & GAPS
+NOTE: MISSING_AND_ISSUES_GEMINI_PROMPT.txt is currently running in Gemini
+and was intentionally NOT modified. Merge these items after that run finishes.
+================================================================================
+
+--- wave03_account_2 (3 excluded) ---
+  1. khutbat-e-qasmi-vol-03 | khutbat-e-qasmi-vol-03 | Reason: Omitted per target batch list
+  2. khutbat-e-qasmi-vol-04 | khutbat-e-qasmi-vol-04 | Reason: Omitted per target batch list
+  3. rahmatullah-il-wasia-vol-02 | rahmatullah-il-wasia-vol-02 | Reason: Omitted per target batch list
+
+--- wave04_account_3 (17 excluded) ---
+  1. b02_rah_e_etidaal | راہ اعتدال | rendered=49 | saved=4 | URL: https://deobandi-books.aislam.org/pdf/RAH_E_ETIDAAL.pdf | Reason: Automated content/copyright filter blocked verbatim transcription after PDF p. 4 (4/49 completed).
+  2. b07_rashk_e_aoliya_hayaat_e_akhtar | رشک اولیاء حیات اختر | rendered=796 | saved=218 | URL: https://deobandi-books.aislam.org/pdf/RASHK_E_AOLIYA_HAYAAT_E_AKHTAR.pdf | Reason: Automated content/copyright filter blocked verbatim transcription on pp. 201-208 and 259-264 (218/796 completed).
+  3. b13_roza_ham_se_kia_mutalba_karta_hai | روزہ ہم سے کیا مطالبہ کرتا ہے | rendered=32 | saved=4 | URL: https://deobandi-books.aislam.org/pdf/ROZA_HAM_SE_KIA_MUTALBA_KARTA_HAI.PDF | Reason: Automated content/copyright filter blocked verbatim transcription after PDF p. 4 (4/32 completed).
+  4. b27_excluded | شھادۃ الاقوام علی صدق الاسلام - یونیکوڈ - غیر موافق للمطبوع | Reason: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+  5. b28_excluded | شیخ العالم حضرت جی مولانا الیاس علیہ الرحمۃ کی منتخب نصیحتیں | URL: https://deobandi-books.aislam.org/pdf/SEIKH_UL_AALAM_HAZRAT_MAULANA_ILYAAS_KI_MUNTAKHAB_NASIHATAIN.pdf | Reason: Source PDF download failed PDFium format check (corrupt/HTML error page).
+  6. b34_safaaiy_e_muamlaatbyshaykhashrafalithanvir_a | صفائی معاملات - یونیکوڈ - غیر موافق للمطبوع | rendered=65 | saved=65 | URL: https://archive.org/download/bomaat/Safaaiy-e-MuamlaatByShaykhAshrafAliThanvir.a.pdf | Reason: Corrupt source PDF (blank/black body scans).
+  7. b36_sila_rehmi_rishtadaroon_say_husn_e_sulook_par_ajar | صلہ رحمی ۔ یعنی رشتہ داروں کے ساتھ حسن سلوک پر اجر و انعامات | rendered=247 | saved=198 | URL: https://deobandi-books.aislam.org/pdf/SILA_REHMI_RISHTADAROON_SAY_HUSN_E_SULOOK_PAR_AJAR_O_INAAMAAT.pdf | Reason: Automated content/copyright filter blocked verbatim transcription on pp. 118-125 (198/247 completed).
+  8. b48_excluded | عشق مجازی عذاب دو جہاں | Reason: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+  9. b59_ilm_o_zikr_2016 | علم و ذکر | rendered=50 | URL: https://deobandi-books.aislam.org/pdf/ILM_O_ZIKR_2016.pdf | Reason: Automated content/copyright filter blocked verbatim transcription of 2016 edition at pp. 17-24 (0/50 persisted).
+  10. b61_ulma_ka_maqaam_aur_unki_zimmedariya | علماء کا مقام اور ان کی ذمہ داریاں | rendered=192 | saved=96 | URL: https://deobandi-books.aislam.org/pdf/ULMA_KA_MAQAAM_AUR_UNKI_ZIMMEDARIYA.pdf | Reason: Automated content/copyright filter blocked verbatim transcription at pp. 41-48 (96/192 completed).
+  11. b62_ulma_ka_maqaam_aur_unki_zimmedariya_new_edition | علماء کا مقام اور ان کی ذمہ داریاں ۔ دوسرا ایڈیشن اہم اضافوں اور ترمیمات کے ساتھ | rendered=188 | saved=134 | URL: https://deobandi-books.aislam.org/pdf/ULMA_KA_MAQAAM_AUR_UNKI_ZIMMEDARIYA_NEW_EDITION.pdf | Reason: Automated content/copyright filter blocked verbatim transcription at pp. 41-48 (134/188 completed).
+  12. b66_excluded | فضائل آب زمزم - یونیکوڈ - غیر موافق للمطبوع | Reason: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+  13. b68_excluded | فضائل حج و عمرہ - یونیکوڈ - غیر موافق للمطبوع | Reason: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+  14. b71_excluded | فضائل مدینہ منورہ - یونیکوڈ - غیر موافق للمطبوع | Reason: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+  15. b72_excluded | فضائل مسواک - یونیکوڈ - غیر موافق للمطبوع | Reason: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+  16. b73_excluded | فضل العلم و العمل - یونیکوڈ - غیر موافق للمطبوع | Reason: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+  17. b76_maqalaat_w_mazameen_fiqhi_fikri_w_islahi | فقہی ، فکری و اصلاحی مقالات و مضامین | rendered=642 | saved=568 | URL: https://deobandi-books.aislam.org/pdf/MAQALAAT_W_MAZAMEEN_FIQHI_FIKRI_W_ISLAHI.pdf | Reason: Automated content/copyright filter blocked verbatim transcription of long classical Arabic citations at pp. 335-336 and 553-560 (568/642 completed).
+
+--- wave04_account_4 (6 excluded) ---
+  1.  | مستورات کے لئے انقلابی تقاریر | Reason: No downloadable PDF URL resolved on deobandi-books.aislam.org or Archive.org collections.
+  2.  | منازل علم و علم نافع | Reason: Marked 'فائل دستیاب نہیں' (File unavailable, 8p) on deobandi-books.aislam.org with no PDF mirror found.
+  3.  | ٹی وی اور عذاب قبر نیز قبر کی تاریکی اور روشنی - یونیکوڈ - غیر موافق للمطبوع | Reason: Unicode text-only entry on deobandi-books.aislam.org (بغیر پی ڈی ایف); no downloadable PDF found on Archive.org.
+  4. 63_kalamu_rabbil_aalameen | کلام رب العالمین ۔ بجواب قرآن کے مصنفین | downloaded=109 | Reason: Excluded after verbatim transcription was blocked by automated content safety filters (PDF and rendered WebPs preserved on disk; partial OCR not forced).
+  5.  | کوثر العلوم - یونیکوڈ - غیر موافق للمطبوع | Reason: Unicode text-only entry on deobandi-books.aislam.org (بغیر پی ڈی ایف); no downloadable PDF found on Archive.org.
+  6. 73_humjins_parasti_ki_tabah_karian | ہم جنس پرستی کی تباہ کاریاں اور ان کا علاج | downloaded=50 | partial=23 | Reason: Excluded from complete archive after pages 24-50 were blocked by automated content safety filters (partial JSONL checkpoint for pages 1-23 and TOC preserved on disk).
+
+--- wave04_account_3 unmarked empty pages (6 pages across 6 books) ---
+  - b16_60_dilchasp_waqiat: PDF page(s) [3]
+  - b30_sabr_wa_shukar_k_methay_phal: PDF page(s) [4]
+  - b69_fazaeil_e_dawat_o_tableegh: PDF page(s) [109]
+  - b70_fazaeil_e_sayyidul_mursaleen: PDF page(s) [60]
+  - b74_fazeelat_e_taqwa: PDF page(s) [91]
+  - b75_fazeelat_e_eil_wa_hikmat: PDF page(s) [97]
+
+--- Minor typo fixed locally ---
+  - [wave04_account_3] b22_salaf_saleheen_kai_iman_afroz_waqiat pdf_page 854: 'बावजूद' -> 'باوجود' (FIXED locally)
+

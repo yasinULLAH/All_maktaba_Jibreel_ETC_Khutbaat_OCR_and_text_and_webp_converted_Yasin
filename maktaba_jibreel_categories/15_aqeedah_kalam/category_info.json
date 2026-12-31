@@ -1,0 +1,28 @@
+{
+  "category_slug": "15_aqeedah_kalam",
+  "category_prefix": "AQEEDAH_KALAM",
+  "priority": "P2",
+  "title_english": "Aqeedah & Ilm-ul-Kalam",
+  "title_urdu": "عقائد و علم الکلام",
+  "generated_at": "2026-12-30T10:46:26.223470+00:00",
+  "totals": {
+    "total_books": 34,
+    "unicode_local_books": 25,
+    "unicode_local_pages": 3993,
+    "unicode_local_with_pdf": 23,
+    "unicode_local_no_pdf": 2,
+    "ocr_needed_books": 9,
+    "ocr_needed_pages": 3102,
+    "ocr_needed_with_pdf": 9,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 0,
+    "prompt_files_count": 1
+  },
+  "prompts": [
+    {
+      "file": "AQEEDAH_KALAM_BATCH_01_OF_01.txt",
+      "books": 9,
+      "est_pages": 3102
+    }
+  ]
+}

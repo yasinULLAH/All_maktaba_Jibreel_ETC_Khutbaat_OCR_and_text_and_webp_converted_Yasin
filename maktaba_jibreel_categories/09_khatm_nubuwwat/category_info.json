@@ -1,0 +1,38 @@
+{
+  "category_slug": "09_khatm_nubuwwat",
+  "category_prefix": "KHATM_NUBUWWAT",
+  "priority": "P2",
+  "title_english": "Khatm-e-Nubuwwat Literature",
+  "title_urdu": "ختم نبوت",
+  "generated_at": "2026-12-30T10:46:26.170903+00:00",
+  "totals": {
+    "total_books": 134,
+    "unicode_local_books": 90,
+    "unicode_local_pages": 41533,
+    "unicode_local_with_pdf": 58,
+    "unicode_local_no_pdf": 32,
+    "ocr_needed_books": 44,
+    "ocr_needed_pages": 22659,
+    "ocr_needed_with_pdf": 44,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 0,
+    "prompt_files_count": 3
+  },
+  "prompts": [
+    {
+      "file": "KHATM_NUBUWWAT_BATCH_01_OF_03.txt",
+      "books": 18,
+      "est_pages": 7348
+    },
+    {
+      "file": "KHATM_NUBUWWAT_BATCH_02_OF_03.txt",
+      "books": 14,
+      "est_pages": 8397
+    },
+    {
+      "file": "KHATM_NUBUWWAT_BATCH_03_OF_03.txt",
+      "books": 12,
+      "est_pages": 6914
+    }
+  ]
+}

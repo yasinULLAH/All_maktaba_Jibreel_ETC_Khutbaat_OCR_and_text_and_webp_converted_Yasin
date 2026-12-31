@@ -1,0 +1,164 @@
+================================================================================
+MAKTABA v2.1 — AUTONOMOUS MULTIMODAL PDF DIGITIZATION MEGA-TASK
+Category: 06_periodicals (رسائل جرائد مجلات اخبارات — Periodicals, Journals & Magazines)
+Batch ID: PERIODICALS_BATCH_07_OF_10 | Priority: P3
+Scope: 50 volumes (~4,694 pages) | PDF Hints Present: 50/50
+Subcategories: ماہنامہ انوار مدینہ لاہور (30), ماہنامہ الفرقان لکھنؤ (20)
+Primary Language: ur | Direction: rtl (verify English titles individually)
+================================================================================
+
+### SECTION 1 — MANDATORY AUTONOMOUS EXECUTION DIRECTIVE
+1. START IMMEDIATELY IN TURN 1 AND RUN AUTONOMOUSLY UNTIL 100% COMPLETE.
+   Do NOT ask clarifying questions, do NOT stop after downloading or rendering, and do NOT stop early with partial summaries.
+2. USE ALL 10 PARALLEL MULTIMODAL VISION SUBAGENTS AT FULL CAPACITY:
+   Launch 10 workers via `invoke_subagent`, then continuously reuse completed workers via `send_message` across small rolling sub-waves (2–5 books at a time) until EVERY assigned volume is done.
+3. CHECKPOINT EVERY COMPLETED BOOK TO DISK immediately after each sub-wave:
+   `work_periodicals_batch_07_of_10/pdfs/`, `work_periodicals_batch_07_of_10/tocs/`, `clean_ocr_periodicals_batch_07_of_10/`, `maktaba_periodicals_batch_07_of_10/books/<slug>/book.json`.
+4. STRICT HONESTY & ZERO SHORTCUTS:
+   - NEVER use Tesseract or PDF text extraction (`pypdf`, `pdftotext`, `pdfminer`, `PyMuPDF` text layer).
+   - Transcribe strictly from rendered page images using multimodal vision.
+   - NEVER fabricate, paraphrase, summarize, or silently skip any page.
+   - If a book genuinely has no downloadable PDF, returns persistent server errors, is Hindi/Devanagari script, or encounters an automated copyright/content filter on a page/range: log it honestly under `excluded` (with `reason_code`, URL tried, `pages_rendered`, `pages_transcribed`, `missing_range`), emit `"status": "blocked_copyright_filter"` for blocked pages, preserve valid partial pages under `partial_recovered/`, and KEEP GOING.
+5. DISK-BUDGET SAFETY RULE (CRITICAL — SANDBOX ~19 GB LIMIT):
+   - NEVER accumulate all raw PDFs and all rendered WebPs on disk at once.
+   - Work in rolling sub-waves (2–4 books at a time): download -> verify -> render + auto-crop + optimize WebPs -> cover triage -> OCR -> audit -> pack WebPs into <=400 MB `ZIP_STORED` archive part -> verify `testzip() is None` -> DELETE raw PDFs (and packed WebP folders if free disk drops below 4 GB) before starting the next sub-wave!
+6. DELIVER COMPLETE, VERIFIED ARCHIVES:
+   Display ALL generated ZIPs and manifests via `google:show_file`.
+
+### SECTION 2 — VERIFIED SOURCES & HONORIFIC RULES
+Primary Source Repositories (check in order):
+  1. Maktaba Jibreel Google Drive PDF Archive (match exact `PDF Hint` filenames):
+     https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR
+  2. Deobandi Books Mirror: https://deobandi-books.aislam.org/
+  3. Archive.org (polite throttling, max 2 concurrent requests): https://archive.org/
+  4. BestUrduBooks / Marfat / Khanqah / Kitabosunnat:
+     https://besturdubooks.net/ | http://marfat.com/ | https://khanqah.org/ | https://kitabosunnat.com/
+
+Honorific Rule (strict — verify each scholar's living/deceased status on cover/preface):
+  - Deceased scholars: `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` (replace any `دامت برکاتہم` / `مدظلہ` / `(db)`).
+  - Living scholars (e.g., Mufti Taqi Usmani, Mufti Shuaibullah Khan Miftahi, Maulana Khalid Saifullah Rahmani, etc.): `حفظہ اللہ` / `Hafizahullah` (NEVER `رحمۃ اللہ علیہ`).
+
+Watermarks / Footers to Strip:
+  `besturdubooks.wordpress.com`, `islamicbookshub.wordpress.com`, `kitabosunnat.com`,
+  `www.kitabosunnat.com`, `elmedeen.com`, `deobandi-books.aislam.org`, `urdupdfbooks.com`
+
+### SECTION 3 — ASSIGNED VOLUMES (50 BOOKS | ~4,694 PAGES)
+  1. `mj-5131-mahnama-al-furqaan-lakhno-november-2013` | MJBZ ID: `5131` | Title: ماہنامہ الفرقان لکھنؤ نومبر 2013ء مطابق محرم الحرام 1435ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2013 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_NOVEMBER_2013.pdf`
+  2. `mj-5136-mahnama-al-furqaan-lakhno-april-2014` | MJBZ ID: `5136` | Title: ماہنامہ الفرقان لکھنؤ اپریل 2014ء مطابق جمادی الثانیہ 1435ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 55 | Subcat: ماہنامہ الفرقان لکھنؤ/2014 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_APRIL_2014.pdf`
+  3. `mj-5140-mahnama-al-furqaan-lakhno-august-2014` | MJBZ ID: `5140` | Title: ماہنامہ الفرقان لکھنؤ اگست 2014ء مطابق شوال المعظم 1435ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2014 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_AUGUST_2014.pdf`
+  4. `mj-5133-mahnama-al-furqaan-lakhno-jan-2014` | MJBZ ID: `5133` | Title: ماہنامہ الفرقان لکھنؤ جنوری 2014ء مطابق ربیع الاول 1435ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2014 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JAN_2014.pdf`
+  5. `mj-5139-mahnama-al-furqaan-lakhno-july-2014` | MJBZ ID: `5139` | Title: ماہنامہ الفرقان لکھنؤ جولائی 2014ء مطابق رمضان المبارک 1435ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2014 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JULY_2014.pdf`
+  6. `mj-5138-mahnama-al-furqaan-lakhno-june-2014` | MJBZ ID: `5138` | Title: ماہنامہ الفرقان لکھنؤ جون 2014ء مطابق شعبان المعظم 1435ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 52 | Subcat: ماہنامہ الفرقان لکھنؤ/2014 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JUNE_2014.pdf`
+  7. `mj-5134-mahnama-al-furqaan-lakhno-feb-2014` | MJBZ ID: `5134` | Title: ماہنامہ الفرقان لکھنؤ فروری 2014ء مطابق ربیع الثانی 1435ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2014 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_FEB_2014.pdf`
+  8. `mj-5137-mahnama-al-furqaan-lakhno-may-2014` | MJBZ ID: `5137` | Title: ماہنامہ الفرقان لکھنؤ مئی 2014ء مطابق رجب المرجب 1435ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2014 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_MAY_2014.pdf`
+  9. `mj-5135-mahnama-al-furqaan-lakhno-march-2014` | MJBZ ID: `5135` | Title: ماہنامہ الفرقان لکھنؤ مارچ 2014ء مطابق جمادی الاول 1435ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2014 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_MARCH_2014.pdf`
+  10. `mj-5144-mahnama-al-furqaan-lakhno-april-2015` | MJBZ ID: `5144` | Title: ماہنامہ الفرقان لکھنؤ اپریل 2015ء مطابق جمادی الثانی 1436ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 53 | Subcat: ماہنامہ الفرقان لکھنؤ/2015 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_APRIL_2015.pdf`
+  11. `mj-5150-mahnama-al-furqaan-lakhno-october-2015` | MJBZ ID: `5150` | Title: ماہنامہ الفرقان لکھنؤ اکتوبر 2015ء مطابق ذوالحجہ 1436ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2015 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_OCTOBER_2015.pdf`
+  12. `mj-5148-mahnama-al-furqaan-lakhno-august-2015` | MJBZ ID: `5148` | Title: ماہنامہ الفرقان لکھنؤ اگست 2015ء مطابق شوال المکرم 1436ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 55 | Subcat: ماہنامہ الفرقان لکھنؤ/2015 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_AUGUST_2015.pdf`
+  13. `mj-5141-mahnama-al-furqaan-lakhno-january-2015` | MJBZ ID: `5141` | Title: ماہنامہ الفرقان لکھنؤ جنوری 2015ء مطابق ربیع الاول 1436ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 55 | Subcat: ماہنامہ الفرقان لکھنؤ/2015 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JANUARY_2015.pdf`
+  14. `mj-5147-mahnama-al-furqaan-lakhno-july-2015` | MJBZ ID: `5147` | Title: ماہنامہ الفرقان لکھنؤ جولائی 2015ء مطابق رمضان المبارک 1436ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2015 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JULY_2015.pdf`
+  15. `mj-5146-mahnama-al-furqaan-lakhno-june-2015` | MJBZ ID: `5146` | Title: ماہنامہ الفرقان لکھنؤ جون 2015ء مطابق شعبان العظم 1436ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الفرقان لکھنؤ/2015 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_JUNE_2015.pdf`
+  16. `mj-5149-mahnama-al-furqaan-lakhno-september-2015` | MJBZ ID: `5149` | Title: ماہنامہ الفرقان لکھنؤ ستمبر 2015ء مطابق ذوالقعدہ 1436ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 56 | Subcat: ماہنامہ الفرقان لکھنؤ/2015 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_SEPTEMBER_2015.pdf`
+  17. `mj-5142-mahnama-al-furqaan-lakhno-feb-2015` | MJBZ ID: `5142` | Title: ماہنامہ الفرقان لکھنؤ فروری 2015ء مطابق ربیع الثانی 1436ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 55 | Subcat: ماہنامہ الفرقان لکھنؤ/2015 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_FEB_2015.pdf`
+  18. `mj-5145-mahnama-al-furqaan-lakhno-may-2015` | MJBZ ID: `5145` | Title: ماہنامہ الفرقان لکھنؤ مئی 2015ء مطابق رجب المرجب 1436ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 56 | Subcat: ماہنامہ الفرقان لکھنؤ/2015 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_MAY_2015.pdf`
+  19. `mj-5143-mahnama-al-furqaan-lakhno-march-2015` | MJBZ ID: `5143` | Title: ماہنامہ الفرقان لکھنؤ مارچ 2015ء مطابق جمادی الاول 1436ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 55 | Subcat: ماہنامہ الفرقان لکھنؤ/2015 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_MARCH_2015.pdf`
+  20. `mj-5151-mahnama-al-furqaan-lakhno-november-2015` | MJBZ ID: `5151` | Title: ماہنامہ الفرقان لکھنؤ نومبر 2015ء مطابق محرم الحرام 1437ھ | Author: حضرت مولانا خلیل الرحمان سجاد نعمانی صاحب | Lang: ur | Est. Pages: 55 | Subcat: ماہنامہ الفرقان لکھنؤ/2015 | PDF Hint: `MAHNAMA_AL_FURQAAN_LAKHNO_NOVEMBER_2015.pdf`
+  21. `mj-3298-mahnama-anwaar-e-madina-10-1970` | MJBZ ID: `3298` | Title: ماہنامہ انوار مدینہ لاہور اکتوبر 1970 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/1970 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_10_1970.pdf`
+  22. `mj-3297-mahnama-anwaar-e-madina-09-1970` | MJBZ ID: `3297` | Title: ماہنامہ انوار مدینہ لاہور ستمبر 1970 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 63 | Subcat: ماہنامہ انوار مدینہ لاہور/1970 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_09_1970.pdf`
+  23. `mj-3299-mahnama-anwaar-e-madina-11-12-1970` | MJBZ ID: `3299` | Title: ماہنامہ انوار مدینہ لاہور نومبر دسمبر 1970 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/1970 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_11_12_1970.pdf`
+  24. `mj-3308-mahnama-anwaar-e-madina-10-1971` | MJBZ ID: `3308` | Title: ماہنامہ انوار مدینہ لاہور اکتوبر 1971 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 58 | Subcat: ماہنامہ انوار مدینہ لاہور/1971 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_10_1971.pdf`
+  25. `mj-3306-mahnama-anwaar-e-madina-08-1971` | MJBZ ID: `3306` | Title: ماہنامہ انوار مدینہ لاہور اگست 1971 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 58 | Subcat: ماہنامہ انوار مدینہ لاہور/1971 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_08_1971.pdf`
+  26. `mj-3301-mahnama-anwaar-e-madina-01-1971` | MJBZ ID: `3301` | Title: ماہنامہ انوار مدینہ لاہور جنوری 1971 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1971 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_01_1971.pdf`
+  27. `mj-3305-mahnama-anwaar-e-madina-06-07-1971` | MJBZ ID: `3305` | Title: ماہنامہ انوار مدینہ لاہور جون جولائی 1971 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1971 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_06_07_1971.pdf`
+  28. `mj-3307-mahnama-anwaar-e-madina-09-1971` | MJBZ ID: `3307` | Title: ماہنامہ انوار مدینہ لاہور ستمبر 1971 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1971 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_09_1971.pdf`
+  29. `mj-3302-mahnama-anwaar-e-madina-02-1971` | MJBZ ID: `3302` | Title: ماہنامہ انوار مدینہ لاہور فروری 1971 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 58 | Subcat: ماہنامہ انوار مدینہ لاہور/1971 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_02_1971.pdf`
+  30. `mj-3304-mahnama-anwaar-e-madina-05-1971` | MJBZ ID: `3304` | Title: ماہنامہ انوار مدینہ لاہور مئی 1971 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 49 | Subcat: ماہنامہ انوار مدینہ لاہور/1971 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_05_1971.pdf`
+  31. `mj-3303-mahnama-anwaar-e-madina-03-04-1971` | MJBZ ID: `3303` | Title: ماہنامہ انوار مدینہ لاہور مارچ و اپریل 1971 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1971 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_03_04_1971.pdf`
+  32. `mj-3309-mahnama-anwaar-e-madina-11-12-1971` | MJBZ ID: `3309` | Title: ماہنامہ انوار مدینہ لاہور نومبر و دسمبر 1971 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 73 | Subcat: ماہنامہ انوار مدینہ لاہور/1971 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_11_12_1971.pdf`
+  33. `mj-3312-mahnama-anwaar-e-madina-04-1972` | MJBZ ID: `3312` | Title: ماہنامہ انوار مدینہ لاہور اپریل 1972 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 60 | Subcat: ماہنامہ انوار مدینہ لاہور/1972 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_04_1972.pdf`
+  34. `mj-3318-mahnama-anwaar-e-madina-10-1972` | MJBZ ID: `3318` | Title: ماہنامہ انوار مدینہ لاہور اکتوبر 1972 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1972 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_10_1972.pdf`
+  35. `mj-3316-mahnama-anwaar-e-madina-08-1972` | MJBZ ID: `3316` | Title: ماہنامہ انوار مدینہ لاہور اگست 1972 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1972 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_08_1972.pdf`
+  36. `mj-3310-mahnama-anwaar-e-madina-01-02-1972` | MJBZ ID: `3310` | Title: ماہنامہ انوار مدینہ لاہور جنوری و فروری 1972 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 73 | Subcat: ماہنامہ انوار مدینہ لاہور/1972 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_01_02_1972.pdf`
+  37. `mj-3315-mahnama-anwaar-e-madina-07-1972` | MJBZ ID: `3315` | Title: ماہنامہ انوار مدینہ لاہور جولائی 1972 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/1972 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_07_1972.pdf`
+  38. `mj-3314-mahnama-anwaar-e-madina-06-1972` | MJBZ ID: `3314` | Title: ماہنامہ انوار مدینہ لاہور جون 1972 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1972 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_06_1972.pdf`
+  39. `mj-3317-mahnama-anwaar-e-madina-09-1972` | MJBZ ID: `3317` | Title: ماہنامہ انوار مدینہ لاہور ستمبر 1972 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1972 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_09_1972.pdf`
+  40. `mj-3313-mahnama-anwaar-e-madina-05-1972` | MJBZ ID: `3313` | Title: ماہنامہ انوار مدینہ لاہور مئی 1972 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1972 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_05_1972.pdf`
+  41. `mj-3311-mahnama-anwaar-e-madina-03-1972` | MJBZ ID: `3311` | Title: ماہنامہ انوار مدینہ لاہور مارچ 1972 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 59 | Subcat: ماہنامہ انوار مدینہ لاہور/1972 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_03_1972.pdf`
+  42. `mj-3319-mahnama-anwaar-e-madina-11-1972` | MJBZ ID: `3319` | Title: ماہنامہ انوار مدینہ لاہور نومبر 1972 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1972 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_11_1972.pdf`
+  43. `mj-3323-mahnama-anwaar-e-madina-04-05-1973` | MJBZ ID: `3323` | Title: ماہنامہ انوار مدینہ لاہور اپریل و مئی 1973 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1973 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_04_05_1973.pdf`
+  44. `mj-3328-mahnama-anwaar-e-madina-10-1973` | MJBZ ID: `3328` | Title: ماہنامہ انوار مدینہ لاہور اکتوبر 1973 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 33 | Subcat: ماہنامہ انوار مدینہ لاہور/1973 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_10_1973.pdf`
+  45. `mj-3326-mahnama-anwaar-e-madina-08-1973` | MJBZ ID: `3326` | Title: ماہنامہ انوار مدینہ لاہور اگست 1973 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 33 | Subcat: ماہنامہ انوار مدینہ لاہور/1973 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_08_1973.pdf`
+  46. `mj-3325-mahnama-anwaar-e-madina-07-1973` | MJBZ ID: `3325` | Title: ماہنامہ انوار مدینہ لاہور جولائی 1973 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 33 | Subcat: ماہنامہ انوار مدینہ لاہور/1973 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_07_1973.pdf`
+  47. `mj-3324-mahnama-anwaar-e-madina-06-1973` | MJBZ ID: `3324` | Title: ماہنامہ انوار مدینہ لاہور جون 1973 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 1973 | Subcat: ماہنامہ انوار مدینہ لاہور/1973 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_06_1973.pdf`
+  48. `mj-3320-mahnama-anwaar-e-madina-12-1972-01-1973` | MJBZ ID: `3320` | Title: ماہنامہ انوار مدینہ لاہور دسمبر 1972 و جنوری 1973 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 73 | Subcat: ماہنامہ انوار مدینہ لاہور/1973 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_12_1972_01_1973.pdf`
+  49. `mj-3327-mahnama-anwaar-e-madina-09-1973` | MJBZ ID: `3327` | Title: ماہنامہ انوار مدینہ لاہور ستمبر 1973 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 33 | Subcat: ماہنامہ انوار مدینہ لاہور/1973 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_09_1973.pdf`
+  50. `mj-3321-mahnama-anwaar-e-madina-02-1973` | MJBZ ID: `3321` | Title: ماہنامہ انوار مدینہ لاہور فروری 1973 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 57 | Subcat: ماہنامہ انوار مدینہ لاہور/1973 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_02_1973.pdf`
+
+### SECTION 4 — COMPLETE 7-PHASE PIPELINE (FOLLOW EXACTLY)
+
+#### Phase 1 — Throttled, Reliable PDF Acquisition
+- Create isolated directories: `work_periodicals_batch_07_of_10/pdfs`, `work_periodicals_batch_07_of_10/tocs`, `clean_ocr_periodicals_batch_07_of_10`, `maktaba_periodicals_batch_07_of_10/books`.
+- Download using `curl -fsSL --retry 5 --retry-delay 2 -A 'Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)'`.
+- NEVER use Python `urllib` for large PDFs. NEVER burst Archive.org with >2 concurrent requests (space 0.5–1s).
+- Match exact title + author + volume + edition + expected page count. Verify every PDF opens via `pypdfium2.PdfDocument(path)` and log in `work_periodicals_batch_07_of_10/account_manifest.json`.
+- If a PDF's page count differs significantly from `Est. Pages`, look for the matching edition; otherwise set `edition_mismatch: true` explicitly.
+
+#### Phase 2 — Deterministic WebP Rendering, Safe Margin Auto-Crop & Utmost Web Optimization
+- Render every page via `pypdfium2` + Pillow (`scale = max(1.0, min(1200.0 / max(w_pt, 1.0), 3.0))`; resize with `Image.LANCZOS` if width `< 1150` or `> 1250`).
+- **Safe Margin Auto-Crop (`pages/*.webp` ONLY — never aggressively crop full-bleed `cover.webp`):**
+  Convert to grayscale, lightly despeckle (e.g., 5×5 median filter so scanner dust never blocks cropping), detect content bounds (`gray < 185`, ignoring thin outer scan bars/edge shadows), and trim ONLY excess white/empty margins on all 4 sides (left, right, top, bottom) while keeping safe padding (~1.5–2% / 14–20px) on every side so zero letters, harakaat, page numbers, headers, footnotes, or borders are clipped. Skip blank pages or any crop removing >68% of total area.
+- **Utmost Web-Ready WebP Optimization (visually lossless for web apps & websites):**
+  - `maktaba_periodicals_batch_07_of_10/books/<slug>/pages/page-XXXX.webp`: max edge `<=1280px`, `quality=70, method=6, smart_subsampling=True, use_sharp_yuv=True`, strip EXIF/ICC/XMP metadata.
+  - `maktaba_periodicals_batch_07_of_10/books/<slug>/cover.webp` (from page 1): max edge `<=700px`, `quality=78, method=6, smart_subsampling=True, use_sharp_yuv=True`.
+  - 180px base64 thumbnail in `cover_thumbs.json`: `quality=60, method=6`, prefixed `data:image/webp;base64,`.
+  - Keep grayscale scans clean without chroma bloat; preserve crisp diacritics and fine edges; replace existing files only when strictly smaller; record final `width`, `height`, and `size_bytes` in `pages_meta.json`.
+
+#### Phase 3 — Pre-Flight Cover, Language, Authorship & Edition Triage
+- Visually inspect pages 1–5 (and last 2 pages if TOC is at the back) via `view_file` before OCR:
+  - Exclude any unwanted-script PDF (e.g., Hindi/Devanagari `U+0900–U+097F`).
+  - Confirm exact title, author, compiler/translator, publisher, living/deceased honorific, and `page_offset = pdf_page - printed_page`.
+
+#### Phase 4 — 10-Worker Parallel Multimodal Vision Pool (Sub-Wave Loop)
+- Launch 10 workers once and reuse via `send_message`.
+- **TOC Extraction (Worker 01):** Write `work_periodicals_batch_07_of_10/tocs/<slug>_toc.json` with 4-language entries (`title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `level`, `type`, `printed_page`, `pdf_page`, `image` prefixed `"pages/page-XXXX.webp"`), plus verified `page_offset`.
+- **100% Verbatim Vision OCR (All 10 Workers):** 60–120 page chunks per worker, inspect 6–10 WebPs per turn via `view_file`, write to unique UTF-8 JSONL (`clean_ocr_periodicals_batch_07_of_10/wNN_<slug>_<start>_<end>.jsonl`, 1 object/line: `{"slug": "...", "page": <int>, "text": "..."}`).
+- Preserve exact Unicode script, Arabic harakaat/tashkeel, punctuation, poetry line breaks, tables, and footnotes. Strip scan watermarks. Zero Devanagari substitutions.
+- For blank pages emit `{"slug": "...", "page": <int>, "text": ""}`. For filter-blocked pages emit `{"slug": "...", "page": <int>, "text": "", "status": "blocked_copyright_filter"}`.
+
+#### Phase 5 — Automated Audit, Blank-Page Pixel Verification & Locked Schema v2.0 Build
+- Deduplicate JSONL by `(slug, page)` keeping longest clean text; normalize honorifics; strip residual watermarks via regex.
+- **LOCKED CANONICAL SCHEMA v2.0 (DO NOT DRIFT):**
+  - `books/<slug>/book.json`: `schema_version: "2.0"`, `slug`, `mjbz_id`, `series`, `vol_num`, `title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `author_urdu` (flat string), `author_english` (flat string), `honorific_status` (`living`|`deceased`|`unknown`), `publisher` (string), `category` (string), `language`, `direction`, `page_count` (int), `text_pages_count`, `blank_pages_count`, `blank_pages`, `text_char_count`, `toc_count`, `page_offset`, `source_url`, `cover_image: "cover.webp"`, `full_text_file: "full_text.txt"`, `total_webp_bytes`, `generated_at`, `toc: []`, `pages: []`.
+  - Each `pages[]` item: `page_number` (int 1..N), `printed_page`, `image` (`"pages/page-0001.webp"`), `width`, `height`, `size_bytes`, `text_source: "vision_unicode"`, `is_blank` (bool), `blank_reason`, `status` (`"ok"`|`"blank"`|`"blocked_copyright_filter"`), `text`.
+- **Blank-page pixel check (Pillow/NumPy, top 94% of image):** `non_white_pixels == 0` -> `is_blank: true, status: "blank"`; `non_white_pixels > 0` -> inspect and re-transcribe.
+- Build `full_text.txt`, `periodicals_batch_07_of_10_catalog.json` (incl. `excluded`, `deferred_disk_limit`, `partial_recovered`, 5 `samples`/book), and `periodicals_batch_07_of_10_toc.json`.
+- Assert hard metrics equal `0`: `missing_pages == 0`, `invalid_json_lines == 0`, `ufffd == 0`, `devanagari == 0`, `markdown_code_fences == 0`, `watermarks_remaining == 0`, `duplicate_slugs == 0`.
+
+#### Phase 6 — Dual-ZIP Packaging (Auto-Split WebPs <=400 MB Each)
+- Output to `/working_dir/<conversation_id>/artifacts/file_generation/ttl=63d/output/`:
+  1. `books_periodicals_batch_07_of_10_text_and_json.zip` (`ZIP_DEFLATED`): catalog JSON, TOC JSON, manifest, and per-book `book.json`, `full_text.txt`, `cover.webp`.
+  2. `books_periodicals_batch_07_of_10_webps_part1.zip`, `part2.zip`, ... (`ZIP_STORED` for WebPs, <=400 MB each, split cleanly by complete books).
+  3. Put any incomplete filter-blocked books under `partial_recovered/<slug>/` inside the text ZIP — never mix them silently into `books/`.
+  4. Verify every ZIP with `zipfile.ZipFile.testzip() is None`.
+
+#### Phase 7 — Final Delivery Report
+- Call `google:show_file` on EVERY generated ZIP archive.
+- Print verification table (`Slug | MJBZ ID | Lang | Pages | Text | Blank | Blocked | Chars | TOC | Offset | WebP Part`), audit metrics, and clear list of any `excluded`, `edition_mismatch`, `deferred_disk_limit`, or `partial_recovered` entries.
+
+================================================================================
+### MANDATORY 40-MINUTE PROGRESS & ETA + GOOGLE DRIVE DELIVERY RULE
+================================================================================
+1. **40-MINUTE PROGRESS & ETA UPDATES (DO NOT STOP WORK):**
+   - Every **40 minutes** while running, post a **short, clear, easy-to-understand** progress update covering:
+     * Books & pages completed / total (`%`), current phase/sub-wave, and any blocked/excluded items so far.
+     * Elapsed time, current pace (pages/min or books/hr), and realistic **ETA** to completion.
+   - Immediately continue working after posting the update — **never pause or ask permission**.
+2. **UNSTOPPABLE FINAL COMPLETION & GOOGLE DRIVE UPLOAD (CHAT FILE-SIZE LIMIT WORKAROUND):**
+   - Keep running autonomously until **100%** of assigned volumes are finished, audited, and packaged — **do not ask me again**.
+   - When all done, create a **properly named, detailed, professional folder** on **Google Drive** (format: `Maktaba v2.0 - <BATCH_ID> (<N> Books, <P> Pages) - <Scope>`).
+   - Push **ALL — each and every single generated file** (ZERO files skipped or left behind!) to that Google Drive folder:
+     every `*_text_and_json.zip`, every `*_webps_partN.zip`, every catalog/TOC JSON, `account_manifest.json`,
+     `cover_thumbs.json`, audit reports, and any `partial_recovered/` archive/files.
+   - Verify that the uploaded file count and filenames on Google Drive match the local output directory **100%**.
+   - If pushing any large file fails due to size or timeout limits, **split it into smaller parts (choose a reliable part size that uploads cleanly without timing out, split by complete books/files)** and upload **each and every part one by one** until **100%** of all files are safely uploaded and verified on Google Drive — **keep working without asking again** until every single file is done.
+   - Share the Google Drive folder link in the final message AND still call `google:show_file` on every smaller ZIP/manifest that fits inside Gemini's chat display limit.

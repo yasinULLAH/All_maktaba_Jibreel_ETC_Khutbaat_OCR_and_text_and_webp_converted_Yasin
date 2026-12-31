@@ -1,0 +1,185 @@
+================================================================================
+MAKTABA v2.0 — LONG-RUNNING AUTONOMOUS MULTIMODAL PDF DIGITIZATION MEGA-TASK
+Batch ID: REMAIN_ACC2_W03A3_P2 | Remaining Account 2 of 5
+Scope: WAVE03_ACCOUNT_3 split (15 volumes)
+================================================================================
+
+### MANDATORY AUTONOMOUS LONG-RUN EXECUTION DIRECTIVE (READ FIRST)
+1. START IMMEDIATELY IN TURN 1 AND RUN AUTONOMOUSLY UNTIL 100% COMPLETE. Do NOT ask clarifying questions, do NOT ask for permission or confirmation, and do NOT stop early.
+2. USE ALL 10 PARALLEL MULTIMODAL VISION SUBAGENTS (`invoke_subagent`, then continuously reuse completed workers via `send_message` across internal sub-waves of 4–6 books at a time).
+3. CHECKPOINT EVERY COMPLETED BOOK TO DISK (`clean_ocr_remain_acc2_w03a3_p2/`, `maktaba_remain_acc2_w03a3_p2/books/<slug>/book.json`) as each sub-wave finishes.
+4. STRICT HONESTY & ZERO SHORTCUTS: NEVER use Tesseract or PDF text extraction (`pypdf`/`pdftotext`). NEVER fabricate, summarize, or skip pages. If a specific book genuinely has no downloadable PDF or is Hindi/Devanagari script, log it cleanly under `excluded` in the catalog JSON and keep going.
+5. DELIVER COMPLETE FINAL ARCHIVES: package `books_remain_acc2_w03a3_p2_text_and_json.zip` AND `books_remain_acc2_w03a3_p2_full_with_webps.zip` (split into <=450 MB parts `part1.zip`, `part2.zip`, ... if total WebPs exceed 450 MB) and display ALL ZIPs via `google:show_file`.
+
+### ASSIGNED VOLUMES & VERIFIED SOURCES
+
+#### Series 7: مکتوبات معصومیہ (`maktoobat-e-masoomia`) — 3 volumes
+- Author (Urdu): حضرت خواجہ محمد معصوم سرہندی رحمۃ اللہ علیہ؛ ترجمہ: سید زوار حسین شاہ رحمۃ اللہ علیہ
+- Author (English): Khwaja Muhammad Masoom Sirhindi (RA); tr. Syed Zawwar Husain Shah (Rahmatullahi Alayh)
+- Honorific Rule: DECEASED SCHOLAR — ALWAYS use `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` (replace any `دامت برکاتہم` / `مدظلہ` / `(db)`).
+- Size/Pages Estimate: 9-20 MB/vol (compact Urdu translation)
+- CRITICAL PITFALL: Grab only the 3 Urdu Maktoobat-e-Masoomia PDFs inside Maktaba-Maulana-Zawwar-Hussain-Shah-ra.
+- Verified Download URLs:
+  * https://archive.org/details/Maktaba-Maulana-Zawwar-Hussain-Shah-ra (All 3 Urdu vols: 19.8, 9.2, 10.0 MB)
+  * https://archive.org/details/Maktoobat-e-Masoom-113448
+- Exact Volumes to Process:
+   1. `maktoobat-e-masoomia-vol-01` | مکتوبات معصومیہ جلد 1 | lang=ur | dir=rtl
+   2. `maktoobat-e-masoomia-vol-02` | مکتوبات معصومیہ جلد 2 | lang=ur | dir=rtl
+   3. `maktoobat-e-masoomia-vol-03` | مکتوبات معصومیہ جلد 3 | lang=ur | dir=rtl
+
+#### Series 8: اسلام اور تربیت اولاد مکمل (`islam-aur-tarbiyat-e-aulad`) — 2 volumes
+- Author (Urdu): ڈاکٹر عبد اللہ ناصح علوان رحمۃ اللہ علیہ؛ ترجمہ: ڈاکٹر محمد حبیب اللہ مختار شہید رحمۃ اللہ علیہ
+- Author (English): Dr. Abdullah Nasih Ulwan (RA); tr. Dr. Muhammad Habibullah Mukhtar Shaheed (Rahmatullahi Alayh)
+- Honorific Rule: DECEASED SCHOLAR — ALWAYS use `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` (replace any `دامت برکاتہم` / `مدظلہ` / `(db)`).
+- Size/Pages Estimate: ~464 MB total (2 vols)
+- CRITICAL PITFALL: Clean 2-vol Urdu translation.
+- Verified Download URLs:
+  * https://archive.org/details/IslamAurTarbiyatEAuladByShaykhDrMuhammadHabibullahMukhtarr.a (Complete 2 vols, 464.3 MB)
+  * https://archive.org/details/20251108_20251108_0958
+- Exact Volumes to Process:
+   1. `islam-aur-tarbiyat-e-aulad-vol-01` | اسلام اور تربیت اولاد مکمل جلد 1 | lang=ur | dir=rtl
+   2. `islam-aur-tarbiyat-e-aulad-vol-02` | اسلام اور تربیت اولاد مکمل جلد 2 | lang=ur | dir=rtl
+
+#### Series 9: تحفۃ المدارس (`tohfat-ul-madaris`) — 2 volumes
+- Author (Urdu): مولانا محمد اسحاق ملتانی
+- Author (English): Maulana Muhammad Ishaq Multani
+- Honorific Rule: VERIFY ON TITLE PAGE/PREFACE whether author is living (`حفظہ اللہ`) or deceased (`رحمۃ اللہ علیہ`) and apply consistently.
+- Size/Pages Estimate: 577p & 633p (1,210 pages total!)
+- CRITICAL PITFALL: Two heavy volumes — verify honorific on cover.
+- Verified Download URLs:
+  * https://deobandi-books.aislam.org/author.php?a=54 (Vol 1: 577p, Vol 2: 633p)
+  * https://archive.org/details/20210720_20210720_1539 (Both vols inside bundle)
+- Exact Volumes to Process:
+   1. `tohfat-ul-madaris-vol-01` | تحفۃ المدارس جلد 1 | lang=ur | dir=rtl
+   2. `tohfat-ul-madaris-vol-02` | تحفۃ المدارس جلد 2 | lang=ur | dir=rtl
+
+#### Series 10: تربیت عاشقان خدا (`tarbiyat-e-ashiqan-e-khuda`) — 2 volumes
+- Author (Urdu): عارف باللہ حضرت مولانا شاہ حکیم محمد اختر رحمۃ اللہ علیہ
+- Author (English): Maulana Shah Hakeem Muhammad Akhtar (Rahmatullahi Alayh)
+- Honorific Rule: DECEASED SCHOLAR — ALWAYS use `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` (replace any `دامت برکاتہم` / `مدظلہ` / `(db)`).
+- Size/Pages Estimate: Vol 1: 542p
+- CRITICAL PITFALL: Check khanqah.org or deobandi-books.aislam.org/author.php?a=61 for Vol 2 PDF.
+- Verified Download URLs:
+  * https://deobandi-books.aislam.org/book-295-tarbiyat-e-ashiqaan-e-khuda-vol-1 (Vol 1: 542p; check author.php?a=61 for Vol 2)
+  * https://khanqah.org/books/hazrat-molana-hakeem-muhammad-akhtar-rh/tasnefaat/
+- Exact Volumes to Process:
+   1. `tarbiyat-e-ashiqan-e-khuda-vol-01` | تربیت عاشقان خدا جلد 1 | lang=ur | dir=rtl
+   2. `tarbiyat-e-ashiqan-e-khuda-vol-02` | تربیت عاشقان خدا جلد 2 | lang=ur | dir=rtl
+
+#### Series 11: تسھیل تربیت السالک (`tasheel-tarbiyat-us-salik`) — 2 volumes
+- Author (Urdu): حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ
+- Author (English): Maulana Ashraf Ali Thanvi (Rahmatullahi Alayh)
+- Honorific Rule: DECEASED SCHOLAR — ALWAYS use `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` (replace any `دامت برکاتہم` / `مدظلہ` / `(db)`).
+- Size/Pages Estimate: ~525 pages/vol
+- CRITICAL PITFALL: Target list has Vols 2 & 3 (matching 02-KhutbaMW2).
+- Verified Download URLs:
+  * https://archive.org/details/02-KhutbaMW2 (Contains Tasheel Tarbiyat Us Salik 2 & 3)
+  * https://deobandi-books.aislam.org/book.php?b=250 (Vol 2: 525p)
+- Exact Volumes to Process:
+   1. `tasheel-tarbiyat-us-salik-vol-02` | تسھیل تربیت السالک جلد 2 | lang=ur | dir=rtl
+   2. `tasheel-tarbiyat-us-salik-vol-03` | تسھیل تربیت السالک جلد 3 | lang=ur | dir=rtl
+
+#### Series 12: خطبات جمعہ (`khutbat-e-jumuah`) — 2 volumes
+- Author (Urdu): حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ
+- Author (English): Maulana Ashraf Ali Thanvi (Rahmatullahi Alayh)
+- Honorific Rule: DECEASED SCHOLAR — ALWAYS use `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` (replace any `دامت برکاتہم` / `مدظلہ` / `(db)`).
+- Size/Pages Estimate: 497p & 529p (1,026 pages total)
+- CRITICAL PITFALL: Do NOT confuse with Dr. Saud Alam Qasmi's 1-vol Khutbat-e-Juma on BestUrduBooks.
+- Verified Download URLs:
+  * https://deobandi-books.aislam.org/book-297-khutbaat-e-jumah-vol-1 (Vol 1: 497p)
+  * https://deobandi-books.aislam.org/book.php?b=298 (Vol 2: 529p)
+- Exact Volumes to Process:
+   1. `khutbat-e-jumuah-vol-01` | خطبات جمعہ جلد 1 | lang=ur | dir=rtl
+   2. `khutbat-e-jumuah-vol-02` | خطبات جمعہ جلد 2 | lang=ur | dir=rtl
+
+#### Series 13: راہ عمل (`rah-e-amal`) — 2 volumes
+- Author (Urdu): حضرت مولانا خالد سیف اللہ رحمانی حفظہ اللہ
+- Author (English): Maulana Khalid Saifullah Rahmani (Hafizahullah)
+- Honorific Rule: LIVING SCHOLAR — ALWAYS use `حفظہ اللہ` / `Hafizahullah` (NEVER `رحمۃ اللہ علیہ`).
+- Size/Pages Estimate: 2 large volumes (~1.8 GB full scan; check compressed PDFs)
+- CRITICAL PITFALL: Author is LIVING (حفظہ اللہ). Do NOT confuse with Maulana Wahiduddin Khan's Rah-e-Amal.
+- Verified Download URLs:
+  * https://archive.org/details/RahEAmal (Complete 2 vols)
+  * https://archive.org/details/Rah-E-AmalByShaykhKhalidSaifullahRahmani
+- Exact Volumes to Process:
+   1. `rah-e-amal-vol-01` | راہ عمل جلد 1 | lang=ur | dir=rtl
+   2. `rah-e-amal-vol-02` | راہ عمل جلد 2 | lang=ur | dir=rtl
+
+### COMPLETE 7-PHASE LONG-RUN PIPELINE (FOLLOW EXACTLY)
+
+#### Phase 1 — Throttled, Reliable PDF Acquisition
+- Create isolated directories: `work_remain_acc2_w03a3_p2/pdfs`, `work_remain_acc2_w03a3_p2/tocs`, `clean_ocr_remain_acc2_w03a3_p2`, `maktaba_remain_acc2_w03a3_p2/books`.
+- Download PDFs in internal sub-waves (5–8 books per sub-wave) using `curl -fsSL --retry 5 --retry-delay 2 -A 'Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)'`.
+- NEVER use Python `urllib` for large PDFs (it silently truncates Archive.org downloads).
+- NEVER burst Archive.org with >2 concurrent requests (avoids IP rate-limit timeouts; space requests by 0.5–1s; use `google:search`/`google:browse` to resolve exact PDF filenames if needed).
+- Verify every downloaded PDF opens cleanly via `pypdfium2.PdfDocument(path)` and log page counts in `work_remain_acc2_w03a3_p2/account_manifest.json`.
+
+#### Phase 2 — Deterministic WebP Rendering (`pypdfium2` + Pillow)
+- Render EVERY page of EVERY PDF to WebP:
+  * Scale to ~1200px wide (`scale = max(1.0, min(1200.0 / max(w_pt, 1.0), 3.0))`; resize with `LANCZOS` if width <1150 or >1250).
+  * Save `maktaba_remain_acc2_w03a3_p2/books/<slug>/pages/page-XXXX.webp` (`quality=80, method=4`).
+  * Save `maktaba_remain_acc2_w03a3_p2/books/<slug>/cover.webp` (`quality=82, method=4`) from page 1.
+  * Generate 180px-wide base64 WebP thumbnail (`quality=60, method=4`, prefixed `data:image/webp;base64,`) in `cover_thumbs.json`.
+  * **Safe Margin Auto-Crop (WebP pages only, do NOT aggressively crop `cover.webp`):** Before saving each `pages/page-XXXX.webp`, check all 4 sides (left, right, top, bottom) for extra white/empty margins: convert to grayscale, lightly despeckle (e.g., 5x5 median filter so scanner dust never blocks cropping), detect actual content bounds (`gray < 185`, ignoring thin outer scan bars/edge shadows), and trim ONLY excess empty margin while keeping a safe padding buffer (~1.5–2% or 14–20px on every side) so zero letters, diacritics (harakaat), page numbers, running headers, footnotes, or frames are ever clipped. Skip cropping on blank pages (`0` content pixels) or if a crop would remove >68% of total area (safety guard for sparse title/chapter-opener pages). Record the final cropped `width`, `height`, and `size_bytes` in `pages_meta.json`.
+  * Record per-page dimensions & byte sizes in `pages_meta.json`.
+  * **Utmost Web-Ready WebP Optimization (visually lossless for web apps & websites):** After safe margin auto-crop, encode with Pillow's best web flags: `pages/*.webp` max edge `<=1280px` (`~1200px` wide), `quality=70`, `method=6`, `smart_subsampling=True`, `use_sharp_yuv=True`, strip EXIF/ICC/XMP metadata; `cover.webp` max edge `<=700px`, `quality=78`, `method=6`, `smart_subsampling=True`, `use_sharp_yuv=True`; 180px base64 thumbnail `quality=60`, `method=6`. Keep grayscale scans clean in grayscale/RGB without chroma bloat, always preserve crisp Urdu/Arabic diacritics and fine ink edges, replace an existing file ONLY when strictly smaller, and store final `width`, `height`, and `size_bytes` in `pages_meta.json`.
+
+#### Phase 3 — Pre-Flight Cover, Language & Authorship Triage
+- Visually inspect pages 1–5 of each book via `view_file` BEFORE dispatching OCR workers:
+  * Immediately exclude any Hindi/Devanagari translation PDF (`0 Devanagari` rule).
+  * Verify exact author, compiler, and living/deceased honorific from the title page.
+  * Record exact `page_offset = pdf_page - printed_page`.
+
+#### Phase 4 — 10-Worker Parallel Multimodal Vision Pool (Sub-Wave Loop)
+- Launch **10 parallel multimodal vision subagents** (`invoke_subagent`) once, and continuously reuse all 10 completed workers via `send_message` across internal sub-waves until EVERY assigned volume is 100% done.
+- **TOC Extraction (Worker 01)**: Extract 4-language TOC JSON (`work_remain_acc2_w03a3_p2/tocs/<slug>_toc.json`) for every included book with fields: `title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `level` (1/2/3), `type`, `printed_page`, `pdf_page`, `image`, plus verified `page_offset`.
+- **100% Verbatim OCR (All 10 Workers)**: Split each sub-wave's pages into ~60–120 page chunks across all 10 workers.
+  * Each worker inspects 6–10 WebPs in parallel per turn using `view_file` (NO Tesseract, NO PDF text extraction).
+  * Each worker writes ONLY to its own unique UTF-8 JSONL file (`clean_ocr_remain_acc2_w03a3_p2/wNN_<slug>_<start>_<end>.jsonl`, 1 JSON object/line: `{"slug": "...", "page": <int>, "text": "..."}`). Never share a JSONL file between two workers.
+  * Preserve clean Unicode Urdu Nastaliq, Arabic script with diacritics (harakaat/tashkeel), and exact footnotes.
+  * Strip recurring scan/website watermarks (`besturdubooks.wordpress.com`, `kitabosunnat`, `islamicbookshub.wordpress.com`, `elmedeen.com`, `deobandi-books.aislam.org`, etc.).
+  * For genuinely blank pages, still emit `{"slug": "...", "page": <int>, "text": ""}` so `missing_pages` stays 0.
+
+#### Phase 5 — Automated Audit, Blank-Page Pixel Verification & Build
+- Run `work_remain_acc2_w03a3_p2/audit_build_package.py` to:
+  1. Deduplicate JSONL entries by `(slug, page)` keeping the longest clean text.
+  2. Apply honorific normalization matching each book's verified living/deceased status.
+  3. Strip any remaining scan watermarks via regex.
+  4. Assert ALL hard thresholds equal `0`:
+     - `missing_pages == 0`
+     - `invalid_json_lines == 0`
+     - `ufffd (�) == 0`
+     - `devanagari (ऀ-ॿ) == 0`
+     - `markdown_code_fences (\`\`\`) == 0`
+     - `watermarks_remaining == 0`
+  5. For ANY page with `text == ""`, run a Pillow/NumPy pixel check on the top 94% of the image (above any footer watermark):
+     - If `non_white_pixels == 0`, tag that page entry with `"is_blank": true` and `"blank_reason": "Publisher blank page (0 body pixels)"`, and add it to `"blank_pages": [...]` in `book.json`.
+     - If `non_white_pixels > 0`, DO NOT mark blank — inspect and re-transcribe that page before packaging!
+  6. Build `books/<slug>/book.json` (schema_version `2.0`), `books/<slug>/full_text.txt`, `remain_acc2_w03a3_p2_catalog.json` (including `excluded`, `covers`, and 5 `samples` per book), and `remain_acc2_w03a3_p2_toc.json`.
+
+#### Phase 6 — Dual-ZIP Packaging (Auto-Split WebPs if >450 MB)
+- Write to `/working_dir/<conversation_id>/artifacts/file_generation/ttl=63d/output/`:
+  1. `books_remain_acc2_w03a3_p2_text_and_json.zip` (`ZIP_DEFLATED`): catalog JSON, TOC JSON, and per-book `book.json`, `full_text.txt`, `cover.webp`.
+  2. `books_remain_acc2_w03a3_p2_full_with_webps.zip` (`ZIP_STORED` for `pages/*.webp` and `cover.webp` for maximum speed): if total WebP size exceeds 450 MB, split cleanly by complete books into `books_remain_acc2_w03a3_p2_webps_part1.zip`, `part2.zip`, etc. (each <=450 MB) so every download chip works reliably.
+
+#### Phase 7 — Final Delivery
+- Call `google:show_file` on EVERY generated ZIP archive.
+- Output a concise final verification table (`Book | Lang | Pages | Text Pages | Chars | TOC | Offset`), audit metrics (all `0`), and brief notes on any verified blank pages, authorship notes, or exclusions.
+
+================================================================================
+### MANDATORY 40-MINUTE PROGRESS & ETA + GOOGLE DRIVE DELIVERY RULE
+================================================================================
+1. **40-MINUTE PROGRESS & ETA UPDATES (DO NOT STOP WORK):**
+   - Every **40 minutes** while running, post a **short, clear, easy-to-understand** progress update covering:
+     * Books & pages completed / total (`%`), current phase/sub-wave, and any blocked/excluded items so far.
+     * Elapsed time, current pace (pages/min or books/hr), and realistic **ETA** to completion.
+   - Immediately continue working after posting the update — **never pause or ask permission**.
+2. **UNSTOPPABLE FINAL COMPLETION & GOOGLE DRIVE UPLOAD (CHAT FILE-SIZE LIMIT WORKAROUND):**
+   - Keep running autonomously until **100%** of assigned volumes are finished, audited, and packaged — **do not ask me again**.
+   - When all done, create a **properly named, detailed, professional folder** on **Google Drive** (format: `Maktaba v2.0 - <BATCH_ID> (<N> Books, <P> Pages) - <Scope>`).
+   - Push **ALL — each and every single generated file** (ZERO files skipped or left behind!) to that Google Drive folder:
+     every `*_text_and_json.zip`, every `*_webps_partN.zip`, every catalog/TOC JSON, `account_manifest.json`,
+     `cover_thumbs.json`, audit reports, and any `partial_recovered/` archive/files.
+   - Verify that the uploaded file count and filenames on Google Drive match the local output directory **100%**.
+   - If pushing any large file fails due to size or timeout limits, **split it into smaller parts (choose a reliable part size that uploads cleanly without timing out, split by complete books/files)** and upload **each and every part one by one** until **100%** of all files are safely uploaded and verified on Google Drive — **keep working without asking again** until every single file is done.
+   - Share the Google Drive folder link in the final message AND still call `google:show_file` on every smaller ZIP/manifest that fits inside Gemini's chat display limit.

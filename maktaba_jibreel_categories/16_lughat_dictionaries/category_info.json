@@ -1,0 +1,28 @@
+{
+  "category_slug": "16_lughat_dictionaries",
+  "category_prefix": "LUGHAT_DICT",
+  "priority": "P2",
+  "title_english": "Dictionaries & Lexicons",
+  "title_urdu": "لغات",
+  "generated_at": "2026-12-30T10:46:26.228875+00:00",
+  "totals": {
+    "total_books": 7,
+    "unicode_local_books": 5,
+    "unicode_local_pages": 5170,
+    "unicode_local_with_pdf": 5,
+    "unicode_local_no_pdf": 0,
+    "ocr_needed_books": 2,
+    "ocr_needed_pages": 2641,
+    "ocr_needed_with_pdf": 2,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 0,
+    "prompt_files_count": 1
+  },
+  "prompts": [
+    {
+      "file": "LUGHAT_DICT_BATCH_01_OF_01.txt",
+      "books": 2,
+      "est_pages": 2641
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "category_slug": "14_contemporary",
+  "category_prefix": "CONTEMPORARY",
+  "priority": "P2",
+  "title_english": "Contemporary Sciences",
+  "title_urdu": "فنون عصریہ",
+  "generated_at": "2026-12-30T10:46:26.218075+00:00",
+  "totals": {
+    "total_books": 11,
+    "unicode_local_books": 4,
+    "unicode_local_pages": 950,
+    "unicode_local_with_pdf": 3,
+    "unicode_local_no_pdf": 1,
+    "ocr_needed_books": 7,
+    "ocr_needed_pages": 3485,
+    "ocr_needed_with_pdf": 7,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 0,
+    "prompt_files_count": 1
+  },
+  "prompts": [
+    {
+      "file": "CONTEMPORARY_BATCH_01_OF_01.txt",
+      "books": 7,
+      "est_pages": 3485
+    }
+  ]
+}

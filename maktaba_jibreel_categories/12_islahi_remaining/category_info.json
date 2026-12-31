@@ -1,0 +1,38 @@
+{
+  "category_slug": "12_islahi_remaining",
+  "category_prefix": "ISLAHI_REMAINING",
+  "priority": "P2",
+  "title_english": "Remaining Islahi Literature (Non-Khutbat)",
+  "title_urdu": "اصلاحی کتب",
+  "generated_at": "2026-12-30T10:46:26.203947+00:00",
+  "totals": {
+    "total_books": 127,
+    "unicode_local_books": 50,
+    "unicode_local_pages": 8657,
+    "unicode_local_with_pdf": 50,
+    "unicode_local_no_pdf": 0,
+    "ocr_needed_books": 77,
+    "ocr_needed_pages": 15748,
+    "ocr_needed_with_pdf": 77,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 0,
+    "prompt_files_count": 3
+  },
+  "prompts": [
+    {
+      "file": "ISLAHI_REMAINING_BATCH_01_OF_03.txt",
+      "books": 50,
+      "est_pages": 7040
+    },
+    {
+      "file": "ISLAHI_REMAINING_BATCH_02_OF_03.txt",
+      "books": 21,
+      "est_pages": 7393
+    },
+    {
+      "file": "ISLAHI_REMAINING_BATCH_03_OF_03.txt",
+      "books": 6,
+      "est_pages": 1315
+    }
+  ]
+}

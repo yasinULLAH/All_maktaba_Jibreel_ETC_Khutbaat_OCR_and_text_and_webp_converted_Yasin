@@ -1,0 +1,4011 @@
+{
+  "ifadat-e-farooqi-vol-02": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "اُمّ القرآن",
+        "title_english": "Umm al-Quran (The Mother of the Quran)",
+        "title_arabic": "أم القرآن",
+        "title_roman_urdu": "Ummul Quran",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 3,
+        "pdf_page": 4,
+        "image": "pages/page-0004.webp"
+      },
+      {
+        "title_urdu": "مجلسِ ذکر",
+        "title_english": "Gathering of Remembrance (Dhikr)",
+        "title_arabic": "مجلس الذكر",
+        "title_roman_urdu": "Majlis-e-Zikr",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 20,
+        "pdf_page": 21,
+        "image": "pages/page-0021.webp"
+      },
+      {
+        "title_urdu": "حفاظتِ نظر",
+        "title_english": "Guarding the Gaze",
+        "title_arabic": "حفظ البصر",
+        "title_roman_urdu": "Hifazat-e-Nazar",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 42,
+        "pdf_page": 43,
+        "image": "pages/page-0043.webp"
+      }
+    ]
+  },
+  "ifadat-e-farooqi-vol-04": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "عرضِ ناشر",
+        "title_english": "Publisher's Note",
+        "title_arabic": "كلمة الناشر",
+        "title_roman_urdu": "Arz-e-Nashir",
+        "level": 1,
+        "type": "foreword",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "image": "pages/page-0006.webp"
+      },
+      {
+        "title_urdu": "خوشبو ایک محبوب سنت",
+        "title_english": "Fragrance: A Beloved Sunnah",
+        "title_arabic": "الطيب سنة محبوبة",
+        "title_roman_urdu": "Khushbu Aik Mahboob Sunnat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 6,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "اعضاء کی پاکیزگی",
+        "title_english": "Purity of the Limbs",
+        "title_arabic": "طهارة الأعضاء",
+        "title_roman_urdu": "Aza ki Pakeezgi",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 28,
+        "pdf_page": 29,
+        "image": "pages/page-0029.webp"
+      },
+      {
+        "title_urdu": "خوشگوار ازدواجی زندگی",
+        "title_english": "A Happy Married Life",
+        "title_arabic": "الحياة الزوجية السعيدة",
+        "title_roman_urdu": "Khushgawar Azdawaji Zindagi",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 63,
+        "pdf_page": 64,
+        "image": "pages/page-0064.webp"
+      },
+      {
+        "title_urdu": "اصلاحِ خواتین کے دس اصول",
+        "title_english": "Ten Principles for the Reformation of Women",
+        "title_arabic": "عشرة أصول لإصلاح النساء",
+        "title_roman_urdu": "Islah-e-Khawateen ke Das Usool",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 86,
+        "pdf_page": 87,
+        "image": "pages/page-0087.webp"
+      },
+      {
+        "title_urdu": "جامع نصائح",
+        "title_english": "Comprehensive Counsels",
+        "title_arabic": "نصائح جامعة",
+        "title_roman_urdu": "Jame Nasaih",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 107,
+        "pdf_page": 108,
+        "image": "pages/page-0108.webp"
+      }
+    ]
+  },
+  "ifadat-e-farooqi-vol-05": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "عرضِ ناشر",
+        "title_english": "Publisher's Note",
+        "title_arabic": "كلمة الناشر",
+        "title_roman_urdu": "Arz-e-Nashir",
+        "level": 1,
+        "type": "foreword",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "image": "pages/page-0006.webp"
+      },
+      {
+        "title_urdu": "اولاد کی تربیت کے سنہری اصول",
+        "title_english": "Golden Principles for Raising Children",
+        "title_arabic": "الأصول الذهبية لتربية الأولاد",
+        "title_roman_urdu": "Aulad ki Tarbiyat ke Sunehri Usool",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 6,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "بچوں کی تربیت (حصہ اول)",
+        "title_english": "Upbringing of Children (Part 1)",
+        "title_arabic": "تربية الأطفال (الجزء الأول)",
+        "title_roman_urdu": "Bachon ki Tarbiyat (Hissa Awwal)",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 33,
+        "pdf_page": 34,
+        "image": "pages/page-0034.webp"
+      },
+      {
+        "title_urdu": "بچوں کی تربیت (حصہ دوم)",
+        "title_english": "Upbringing of Children (Part 2)",
+        "title_arabic": "تربية الأطفال (الجزء الثاني)",
+        "title_roman_urdu": "Bachon ki Tarbiyat (Hissa Dom)",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 76,
+        "pdf_page": 77,
+        "image": "pages/page-0077.webp"
+      }
+    ]
+  },
+  "ifadat-e-farooqi-vol-06": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "عرضِ ناشر",
+        "title_english": "Publisher's Note",
+        "title_arabic": "كلمة الناشر",
+        "title_roman_urdu": "Arz-e-Nashir",
+        "level": 1,
+        "type": "foreword",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "image": "pages/page-0006.webp"
+      },
+      {
+        "title_urdu": "فکر و ذکر",
+        "title_english": "Contemplation and Remembrance",
+        "title_arabic": "الفكر والذكر",
+        "title_roman_urdu": "Fikr-o-Zikr",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 6,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "مقاماتِ اربعہ",
+        "title_english": "The Four Spiritual Stations",
+        "title_arabic": "المقامات الأربعة",
+        "title_roman_urdu": "Maqamat-e-Arbaa",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 27,
+        "pdf_page": 28,
+        "image": "pages/page-0028.webp"
+      },
+      {
+        "title_urdu": "مراقبہ یعنی فکرِ قلبی",
+        "title_english": "Meditation: Contemplation of the Heart",
+        "title_arabic": "المراقبة أي الفكر القلبي",
+        "title_roman_urdu": "Muraqaba yani Fikr-e-Qalbi",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 53,
+        "pdf_page": 54,
+        "image": "pages/page-0054.webp"
+      },
+      {
+        "title_urdu": "سالکین کے لئے قیمتی نصیحتیں",
+        "title_english": "Valuable Counsels for Spiritual Seekers",
+        "title_arabic": "نصائح ثمينة للسالكين",
+        "title_roman_urdu": "Salikeen ke Liye Qeemti Naseehatein",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 71,
+        "pdf_page": 72,
+        "image": "pages/page-0072.webp"
+      },
+      {
+        "title_urdu": "دارالعلوم نیوکاسل میں طلباء سے خطاب",
+        "title_english": "Address to Students at Darul Uloom Newcastle",
+        "title_arabic": "خطاب للطلاب في دار العلوم نيوكاسل",
+        "title_roman_urdu": "Darul Uloom Newcastle mein Talaba se Khitab",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 92,
+        "pdf_page": 93,
+        "image": "pages/page-0093.webp"
+      }
+    ]
+  },
+  "ifadat-e-farooqi-vol-07": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "عرضِ ناشر",
+        "title_english": "Publisher's Note",
+        "title_arabic": "كلمة الناشر",
+        "title_roman_urdu": "Arz-e-Nashir",
+        "level": 1,
+        "type": "foreword",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "image": "pages/page-0006.webp"
+      },
+      {
+        "title_urdu": "کثرتِ ذکر",
+        "title_english": "Abundance of Remembrance (Dhikr)",
+        "title_arabic": "كثرة الذكر",
+        "title_roman_urdu": "Kasrat-e-Zikr",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 6,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "تعلیماتِ مسیح الامت کا خلاصہ",
+        "title_english": "Summary of the Teachings of Masih-ul-Ummat",
+        "title_arabic": "خلاصة تعاليم مسيح الأمة",
+        "title_roman_urdu": "Taleemat-e-Masihul Ummat ka Khulasa",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 39,
+        "pdf_page": 40,
+        "image": "pages/page-0040.webp"
+      },
+      {
+        "title_urdu": "تعلق مع اللہ میں مہلکات",
+        "title_english": "Destructive Obstacles in the Connection with Allah",
+        "title_arabic": "المهلكات في التعلق مع الله",
+        "title_roman_urdu": "Taalluq ma'Allah mein Muhlikat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 63,
+        "pdf_page": 64,
+        "image": "pages/page-0064.webp"
+      },
+      {
+        "title_urdu": "کامیابی کے تین گر",
+        "title_english": "Three Keys to Success",
+        "title_arabic": "ثلاثة مفاتيح للنجاح",
+        "title_roman_urdu": "Kamyabi ke Teen Gur",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 85,
+        "pdf_page": 86,
+        "image": "pages/page-0086.webp"
+      },
+      {
+        "title_urdu": "اپنی جان کے حقوق",
+        "title_english": "The Rights of One's Own Self",
+        "title_arabic": "حقوق النفس",
+        "title_roman_urdu": "Apni Jaan ke Huqooq",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 119,
+        "pdf_page": 120,
+        "image": "pages/page-0120.webp"
+      }
+    ]
+  },
+  "ifadat-e-farooqi-vol-08": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "عرضِ ناشر",
+        "title_english": "Publisher's Note",
+        "title_arabic": "كلمة الناشر",
+        "title_roman_urdu": "Arz-e-Nashir",
+        "level": 1,
+        "type": "foreword",
+        "printed_page": 6,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "حج کیا ہے؟",
+        "title_english": "What is Hajj?",
+        "title_arabic": "ما هو الحج؟",
+        "title_roman_urdu": "Hajj Kya Hai?",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 7,
+        "pdf_page": 8,
+        "image": "pages/page-0008.webp"
+      },
+      {
+        "title_urdu": "حجِ مبرور",
+        "title_english": "The Accepted Hajj (Hajj Mabrur)",
+        "title_arabic": "الحج المبرور",
+        "title_roman_urdu": "Hajj-e-Mabroor",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 32,
+        "pdf_page": 33,
+        "image": "pages/page-0033.webp"
+      },
+      {
+        "title_urdu": "بارگاہِ رسالت مآب صلی اللہ علیہ وسلم",
+        "title_english": "In the Court of the Messenger (Peace Be Upon Him)",
+        "title_arabic": "في رحاب الرسول صلى الله عليه وسلم",
+        "title_roman_urdu": "Bargah-e-Risalat Ma'ab Sallallahu Alaihi Wasallam",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 79,
+        "pdf_page": 80,
+        "image": "pages/page-0080.webp"
+      }
+    ]
+  },
+  "ifadat-e-farooqi-vol-09": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "پیارے رسول صلی اللہ علیہ وسلم کی پیاری باتیں",
+        "title_english": "Beloved Sayings of the Beloved Messenger (PBUH)",
+        "title_arabic": "أقوال الحبيب المصطفى صلى الله عليه وسلم",
+        "title_roman_urdu": "Pyare Rasool Sallallahu Alaihi Wasallam ki Pyari Batein",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 7,
+        "pdf_page": 8,
+        "image": "pages/page-0008.webp"
+      },
+      {
+        "title_urdu": "نماز کی اہمیت",
+        "title_english": "The Importance of Prayer (Salah)",
+        "title_arabic": "أهمية الصلاة",
+        "title_roman_urdu": "Namaz ki Ahmiyat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 21,
+        "pdf_page": 22,
+        "image": "pages/page-0022.webp"
+      },
+      {
+        "title_urdu": "شکرِ حقیقی",
+        "title_english": "True Gratitude",
+        "title_arabic": "الشكر الحقيقي",
+        "title_roman_urdu": "Shukr-e-Haqeeqi",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 37,
+        "pdf_page": 38,
+        "image": "pages/page-0038.webp"
+      },
+      {
+        "title_urdu": "محبت کی باتیں",
+        "title_english": "Words of Love",
+        "title_arabic": "كلمات في المحبة",
+        "title_roman_urdu": "Mohabbat ki Batein",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 54,
+        "pdf_page": 55,
+        "image": "pages/page-0055.webp"
+      },
+      {
+        "title_urdu": "نعمتِ زبان کا صحیح استعمال",
+        "title_english": "Proper Use of the Blessing of the Tongue",
+        "title_arabic": "الاستعمال الصحيح لنعمة اللسان",
+        "title_roman_urdu": "Naimat-e-Zaban ka Sahih Istemal",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 86,
+        "pdf_page": 87,
+        "image": "pages/page-0087.webp"
+      },
+      {
+        "title_urdu": "طریقِ الٰہی میں سات موانع",
+        "title_english": "Seven Obstacles on the Path to Allah",
+        "title_arabic": "سبعة موانع في الطريق إلى الله",
+        "title_roman_urdu": "Tareeq-e-Ilahi mein Saat Mawane",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 119,
+        "pdf_page": 120,
+        "image": "pages/page-0120.webp"
+      }
+    ]
+  },
+  "mawaiz-e-dard-e-mohabbat-vol-01": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "استغفار کے ثمرات",
+        "title_english": "Fruits of Seeking Forgiveness (Istighfar)",
+        "title_arabic": "ثمرات الاستغفار",
+        "title_roman_urdu": "Istighfar ke Samarat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "image": "pages/page-0006.webp"
+      },
+      {
+        "title_urdu": "فضائلِ توبہ",
+        "title_english": "Virtues of Repentance (Tawbah)",
+        "title_arabic": "فضائل التوبة",
+        "title_roman_urdu": "Fazail-e-Tawbah",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 39,
+        "pdf_page": 40,
+        "image": "pages/page-0040.webp"
+      },
+      {
+        "title_urdu": "تعلق مَعَ اللہ",
+        "title_english": "Connection with Allah",
+        "title_arabic": "التعلق مع الله",
+        "title_roman_urdu": "Ta'alluq ma'Allah",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 73,
+        "pdf_page": 74,
+        "image": "pages/page-0074.webp"
+      },
+      {
+        "title_urdu": "علاج الغضب",
+        "title_english": "Remedy for Anger",
+        "title_arabic": "علاج الغضب",
+        "title_roman_urdu": "Ilaj-ul-Ghazab",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 139,
+        "pdf_page": 140,
+        "image": "pages/page-0140.webp"
+      },
+      {
+        "title_urdu": "علاجِ کِبر",
+        "title_english": "Remedy for Pride (Arrogance)",
+        "title_arabic": "علاج الكبر",
+        "title_roman_urdu": "Ilaj-e-Kibr",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 197,
+        "pdf_page": 198,
+        "image": "pages/page-0198.webp"
+      },
+      {
+        "title_urdu": "تسلیم و رضا",
+        "title_english": "Submission and Contentment with Divine Decree",
+        "title_arabic": "التسليم والرضا",
+        "title_roman_urdu": "Tasleem-o-Raza",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 227,
+        "pdf_page": 228,
+        "image": "pages/page-0228.webp"
+      },
+      {
+        "title_urdu": "خوشگوار ازدواجی زندگی",
+        "title_english": "A Pleasant Married Life",
+        "title_arabic": "الحياة الزوجية السعيدة",
+        "title_roman_urdu": "Khushgawar Azdawaji Zindagi",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 291,
+        "pdf_page": 292,
+        "image": "pages/page-0292.webp"
+      },
+      {
+        "title_urdu": "حقوق النِّساء",
+        "title_english": "Rights of Women",
+        "title_arabic": "حقوق النساء",
+        "title_roman_urdu": "Huqooq-un-Nisa",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 325,
+        "pdf_page": 326,
+        "image": "pages/page-0326.webp"
+      },
+      {
+        "title_urdu": "بدگمانی اور اس کا علاج",
+        "title_english": "Suspicion and Its Remedy",
+        "title_arabic": "سوء الظن وعلاجه",
+        "title_roman_urdu": "Badgumani aur Us ka Ilaj",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 383,
+        "pdf_page": 384,
+        "image": "pages/page-0384.webp"
+      },
+      {
+        "title_urdu": "منازلِ سلوک",
+        "title_english": "Stages of the Spiritual Path",
+        "title_arabic": "منازل السلوك",
+        "title_roman_urdu": "Manazil-e-Sulook",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 417,
+        "pdf_page": 418,
+        "image": "pages/page-0418.webp"
+      }
+    ]
+  },
+  "mawaiz-e-dard-e-mohabbat-vol-02": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "تجلیاتِ جذب (حصہ اول)",
+        "title_english": "Manifestations of Divine Attraction (Part 1)",
+        "title_arabic": "تجليات الجذب (الجزء الأول)",
+        "title_roman_urdu": "Tajalliyat-e-Jazb (Hissa Awwal)",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 9,
+        "pdf_page": 10,
+        "image": "pages/page-0010.webp"
+      },
+      {
+        "title_urdu": "تجلیاتِ جذب (حصہ دوم)",
+        "title_english": "Manifestations of Divine Attraction (Part 2)",
+        "title_arabic": "تجليات الجذب (الجزء الثاني)",
+        "title_roman_urdu": "Tajalliyat-e-Jazb (Hissa Duwum)",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 49,
+        "pdf_page": 50,
+        "image": "pages/page-0050.webp"
+      },
+      {
+        "title_urdu": "تجلیاتِ جذب (حصہ سوم)",
+        "title_english": "Manifestations of Divine Attraction (Part 3)",
+        "title_arabic": "تجليات الجذب (الجزء الثالث)",
+        "title_roman_urdu": "Tajalliyat-e-Jazb (Hissa Suwum)",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 85,
+        "pdf_page": 86,
+        "image": "pages/page-0086.webp"
+      },
+      {
+        "title_urdu": "تجلیاتِ جذب (حصہ چہارم)",
+        "title_english": "Manifestations of Divine Attraction (Part 4)",
+        "title_arabic": "تجليات الجذب (الجزء الرابع)",
+        "title_roman_urdu": "Tajalliyat-e-Jazb (Hissa Chaharum)",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 125,
+        "pdf_page": 126,
+        "image": "pages/page-0126.webp"
+      },
+      {
+        "title_urdu": "تزکیہ نفس",
+        "title_english": "Purification of the Soul",
+        "title_arabic": "تزكية النفس",
+        "title_roman_urdu": "Tazkiyah-e-Nafs",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 169,
+        "pdf_page": 170,
+        "image": "pages/page-0170.webp"
+      },
+      {
+        "title_urdu": "طریقِ ولایت",
+        "title_english": "The Path of Sainthood (Wilayah)",
+        "title_arabic": "طريق الولاية",
+        "title_roman_urdu": "Tareeq-e-Wilayat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 201,
+        "pdf_page": 202,
+        "image": "pages/page-0202.webp"
+      },
+      {
+        "title_urdu": "تکمیلِ معرفت",
+        "title_english": "Perfection of Divine Gnosis (Ma'rifah)",
+        "title_arabic": "تكميل المعرفة",
+        "title_roman_urdu": "Takmeel-e-Ma'rifat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 233,
+        "pdf_page": 234,
+        "image": "pages/page-0234.webp"
+      },
+      {
+        "title_urdu": "مقصدِ حیات",
+        "title_english": "The Purpose of Life",
+        "title_arabic": "مقصد الحياة",
+        "title_roman_urdu": "Maqsad-e-Hayat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 265,
+        "pdf_page": 266,
+        "image": "pages/page-0266.webp"
+      },
+      {
+        "title_urdu": "فیضانِ محبت",
+        "title_english": "Overflowing Grace of Love",
+        "title_arabic": "فيضان المحبة",
+        "title_roman_urdu": "Faizan-e-Mohabbat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 301,
+        "pdf_page": 302,
+        "image": "pages/page-0302.webp"
+      },
+      {
+        "title_urdu": "ذکر اللہ اور اطمینانِ قلب",
+        "title_english": "Remembrance of Allah and Tranquility of the Heart",
+        "title_arabic": "ذكر الله واطمئنان القلب",
+        "title_roman_urdu": "Zikrullah aur Itminan-e-Qalb",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 329,
+        "pdf_page": 330,
+        "image": "pages/page-0330.webp"
+      },
+      {
+        "title_urdu": "تقویٰ کے انعامات",
+        "title_english": "Rewards of God-Consciousness (Taqwa)",
+        "title_arabic": "جوائز التقوى",
+        "title_roman_urdu": "Taqwa ke Ina'amat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 405,
+        "pdf_page": 406,
+        "image": "pages/page-0406.webp"
+      },
+      {
+        "title_urdu": "حیاتِ تقویٰ",
+        "title_english": "A Life of Piety (Taqwa)",
+        "title_arabic": "حياة التقوى",
+        "title_roman_urdu": "Hayat-e-Taqwa",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 445,
+        "pdf_page": 446,
+        "image": "pages/page-0446.webp"
+      },
+      {
+        "title_urdu": "نزولِ سکینہ",
+        "title_english": "Descent of Spiritual Tranquility (Sakinah)",
+        "title_arabic": "نزول السكينة",
+        "title_roman_urdu": "Nuzool-e-Sakeenah",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 485,
+        "pdf_page": 486,
+        "image": "pages/page-0486.webp"
+      }
+    ]
+  },
+  "mawaiz-e-dard-e-mohabbat-vol-03": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "اہل اللہ اور صراط مستقیم",
+        "title_english": "The People of Allah and the Straight Path",
+        "title_arabic": "أهل الله والصراط المستقيم",
+        "title_roman_urdu": "Ahlullah aur Sirat-e-Mustaqeem",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "image": "pages/page-0006.webp"
+      },
+      {
+        "title_urdu": "مجلسِ ذکر",
+        "title_english": "Gathering of Remembrance (Dhikr)",
+        "title_arabic": "مجلس الذكر",
+        "title_roman_urdu": "Majlis-e-Zikr",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 51,
+        "pdf_page": 52,
+        "image": "pages/page-0052.webp"
+      },
+      {
+        "title_urdu": "تعمیرِ وطنِ آخرت",
+        "title_english": "Building the Homeland of the Hereafter",
+        "title_arabic": "تعمير وطن الآخرة",
+        "title_roman_urdu": "Ta'meer-e-Watan-e-Akhirat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 99,
+        "pdf_page": 100,
+        "image": "pages/page-0100.webp"
+      },
+      {
+        "title_urdu": "راہِ مغفرت",
+        "title_english": "The Path of Forgiveness",
+        "title_arabic": "سبيل المغفرة",
+        "title_roman_urdu": "Rah-e-Maghfirat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 155,
+        "pdf_page": 156,
+        "image": "pages/page-0156.webp"
+      },
+      {
+        "title_urdu": "نورِ ہدایت اور اس کی علامات (حصہ اول)",
+        "title_english": "The Light of Guidance and Its Signs (Part 1)",
+        "title_arabic": "نور الهداية وعلاماته (الجزء الأول)",
+        "title_roman_urdu": "Noor-e-Hidayat aur Us ki Alamat (Hissa Awwal)",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 201,
+        "pdf_page": 202,
+        "image": "pages/page-0202.webp"
+      },
+      {
+        "title_urdu": "نورِ ہدایت اور اس کی علامات (حصہ دوم)",
+        "title_english": "The Light of Guidance and Its Signs (Part 2)",
+        "title_arabic": "نور الهداية وعلاماته (الجزء الثاني)",
+        "title_roman_urdu": "Noor-e-Hidayat aur Us ki Alamat (Hissa Duwum)",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 257,
+        "pdf_page": 258,
+        "image": "pages/page-0258.webp"
+      },
+      {
+        "title_urdu": "عظمتِ حفاظ کرام",
+        "title_english": "The Greatness of Memorizers of the Quran (Huffaz)",
+        "title_arabic": "عظمة الحفاظ الكرام",
+        "title_roman_urdu": "Azmat-e-Huffaz Kiram",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 321,
+        "pdf_page": 322,
+        "image": "pages/page-0322.webp"
+      },
+      {
+        "title_urdu": "علاماتِ اہل محبت",
+        "title_english": "Signs of the People of Divine Love",
+        "title_arabic": "علامات أهل المحبة",
+        "title_roman_urdu": "Alamat-e-Ahl-e-Mohabbat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 355,
+        "pdf_page": 356,
+        "image": "pages/page-0356.webp"
+      },
+      {
+        "title_urdu": "بعثتِ نبوت کے مقاصد",
+        "title_english": "Objectives of the Prophetic Mission",
+        "title_arabic": "مقاصد البعثة النبوية",
+        "title_roman_urdu": "Ba'sat-e-Nubuwwat ke Maqasid",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 391,
+        "pdf_page": 392,
+        "image": "pages/page-0392.webp"
+      },
+      {
+        "title_urdu": "تشنگانِ جامِ شہادت",
+        "title_english": "Those Thirsting for the Cup of Martyrdom",
+        "title_arabic": "العطاشى لكأس الشهادة",
+        "title_roman_urdu": "Tishnagan-e-Jam-e-Shahadat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 425,
+        "pdf_page": 426,
+        "image": "pages/page-0426.webp"
+      }
+    ]
+  },
+  "mawaiz-e-dard-e-mohabbat-vol-04": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "عرفانِ محبت",
+        "title_english": "Recognition of Divine Love",
+        "title_arabic": "عرفان المحبة",
+        "title_roman_urdu": "Irfan-e-Mohabbat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "image": "pages/page-0006.webp"
+      },
+      {
+        "title_urdu": "آدابِ راہِ وفا",
+        "title_english": "Etiquettes of the Path of Loyalty",
+        "title_arabic": "آداب طريق الوفاء",
+        "title_roman_urdu": "Aadaab-e-Rah-e-Wafa",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 43,
+        "pdf_page": 44,
+        "image": "pages/page-0044.webp"
+      },
+      {
+        "title_urdu": "اُمیدِ مغفرت و رحمت",
+        "title_english": "Hope in Forgiveness and Mercy",
+        "title_arabic": "رجاء المغفرة والرحمة",
+        "title_roman_urdu": "Umeed-e-Maghfirat-o-Rehmat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 75,
+        "pdf_page": 76,
+        "image": "pages/page-0076.webp"
+      },
+      {
+        "title_urdu": "صبر و مقامِ صدیقین",
+        "title_english": "Patience and the Station of the Truthful (Siddiqin)",
+        "title_arabic": "الصبر ومقام الصديقين",
+        "title_roman_urdu": "Sabr-o-Maqam-e-Siddiqeen",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 99,
+        "pdf_page": 100,
+        "image": "pages/page-0100.webp"
+      },
+      {
+        "title_urdu": "صحبتِ اہل اللہ اور جدید ٹیکنالوجی",
+        "title_english": "Company of the People of Allah and Modern Technology",
+        "title_arabic": "صحبة أهل الله والتقنية الحديثة",
+        "title_roman_urdu": "Suhbat-e-Ahlullah aur Jadeed Technology",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 147,
+        "pdf_page": 148,
+        "image": "pages/page-0148.webp"
+      },
+      {
+        "title_urdu": "عشقِ رسالت ﷺ کا صحیح مفہوم",
+        "title_english": "The True Meaning of Love for the Messenger ﷺ",
+        "title_arabic": "المفهوم الصحيح لعشق الرسالة ﷺ",
+        "title_roman_urdu": "Ishq-e-Risalat ﷺ ka Sahih Mafhoom",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 183,
+        "pdf_page": 184,
+        "image": "pages/page-0184.webp"
+      },
+      {
+        "title_urdu": "منزلِ قربِ الٰہی کا قریب ترین راستہ",
+        "title_english": "The Shortest Path to Divine Nearness",
+        "title_arabic": "أقرب طريق إلى القرب الإلهي",
+        "title_roman_urdu": "Manzil-e-Qurb-e-Ilahi ka Qareeb Tareen Rasta",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 211,
+        "pdf_page": 212,
+        "image": "pages/page-0212.webp"
+      },
+      {
+        "title_urdu": "انوارِ حرم",
+        "title_english": "Lights of the Sacred Sanctuary (Haram)",
+        "title_arabic": "أنوار الحرم",
+        "title_roman_urdu": "Anwar-e-Haram",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 249,
+        "pdf_page": 250,
+        "image": "pages/page-0250.webp"
+      },
+      {
+        "title_urdu": "فیضانِ حرم",
+        "title_english": "Blessings of the Sacred Sanctuary (Haram)",
+        "title_arabic": "فيضان الحرم",
+        "title_roman_urdu": "Faizan-e-Haram",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 293,
+        "pdf_page": 294,
+        "image": "pages/page-0294.webp"
+      },
+      {
+        "title_urdu": "حقیقتِ شکر",
+        "title_english": "The Reality of Gratitude (Shukr)",
+        "title_arabic": "حقيقة الشكر",
+        "title_roman_urdu": "Haqeeqat-e-Shukr",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 357,
+        "pdf_page": 358,
+        "image": "pages/page-0358.webp"
+      }
+    ]
+  },
+  "mawaiz-e-dard-e-mohabbat-vol-05": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "اللہ کے باوفا بندے",
+        "title_english": "The Loyal Servants of Allah",
+        "title_arabic": "عباد الله الأوفياء",
+        "title_roman_urdu": "Allah ke Bawafa Bande",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "image": "pages/page-0006.webp"
+      },
+      {
+        "title_urdu": "قافلہ جنت کی علامت",
+        "title_english": "Signs of the Caravan of Paradise",
+        "title_arabic": "علامة قافلة الجنة",
+        "title_roman_urdu": "Qafila-e-Jannat ki Alamat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 53,
+        "pdf_page": 54,
+        "image": "pages/page-0054.webp"
+      },
+      {
+        "title_urdu": "اللہ تعالیٰ کے ساتھ اشد محبت کی بنیاد",
+        "title_english": "The Foundation of Intense Love for Allah",
+        "title_arabic": "أساس المحبة الشديدة لله تعالى",
+        "title_roman_urdu": "Allah Ta'ala ke Sath Ashad Mohabbat ki Bunyad",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 83,
+        "pdf_page": 84,
+        "image": "pages/page-0084.webp"
+      },
+      {
+        "title_urdu": "یا ارحم الراحمین مولائے رحمۃ للعالمین",
+        "title_english": "O Most Merciful of the Merciful, Lord of the Mercy to the Worlds",
+        "title_arabic": "يا أرحم الراحمين مولى رحمة للعالمين",
+        "title_roman_urdu": "Ya Arham-ar-Rahimeen Mawla-e-Rehmatul-lil-Alameen",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 109,
+        "pdf_page": 110,
+        "image": "pages/page-0110.webp"
+      },
+      {
+        "title_urdu": "ولی اللہ بننے کے پانچ نسخے",
+        "title_english": "Five Prescriptions for Becoming a Friend of Allah (Waliullah)",
+        "title_arabic": "خمس وصفات لتكون ولي الله",
+        "title_roman_urdu": "Waliullah Banne ke Panch Nuskhe",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 145,
+        "pdf_page": 146,
+        "image": "pages/page-0146.webp"
+      },
+      {
+        "title_urdu": "لذتِ ذکر اور لطفِ ترکِ گناہ",
+        "title_english": "Sweetness of Dhikr and Joy of Abandoning Sin",
+        "title_arabic": "لذة الذكر ومتعة ترك المعاصي",
+        "title_roman_urdu": "Lazzat-e-Zikr aur Lutf-e-Tark-e-Gunah",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 177,
+        "pdf_page": 178,
+        "image": "pages/page-0178.webp"
+      },
+      {
+        "title_urdu": "ہم کس کو ملتے ہیں اور ہم کو کون پاتا ہے",
+        "title_english": "Whom Do We Meet and Who Attains Us",
+        "title_arabic": "من نلقى ومن يدركنا",
+        "title_roman_urdu": "Hum Kis ko Milte Hain aur Hum ko Kaun Pata Hai",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 211,
+        "pdf_page": 212,
+        "image": "pages/page-0212.webp"
+      },
+      {
+        "title_urdu": "تحفۂ ماہِ رمضان",
+        "title_english": "Gift of the Month of Ramadan",
+        "title_arabic": "تحفة شهر رمضان",
+        "title_roman_urdu": "Tuhfa-e-Mah-e-Ramazan",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 245,
+        "pdf_page": 246,
+        "image": "pages/page-0246.webp"
+      },
+      {
+        "title_urdu": "عظمتِ رسالت صلی اللہ علیہ وسلم",
+        "title_english": "The Greatness of Prophethood ﷺ",
+        "title_arabic": "عظمة الرسالة ﷺ",
+        "title_roman_urdu": "Azmat-e-Risalat Sallallahu Alayhi Wasallam",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 291,
+        "pdf_page": 292,
+        "image": "pages/page-0292.webp"
+      },
+      {
+        "title_urdu": "اللہ تعالیٰ کا پیغام دوستی",
+        "title_english": "Allah's Message of Friendship",
+        "title_arabic": "رسالة المودة من الله تعالى",
+        "title_roman_urdu": "Allah Ta'ala ka Paigham-e-Dosti",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 351,
+        "pdf_page": 352,
+        "image": "pages/page-0352.webp"
+      }
+    ]
+  },
+  "mawaiz-e-dard-e-mohabbat-vol-07": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "مقامِ اخلاص و محبت",
+        "title_english": "The Station of Sincerity and Love",
+        "title_arabic": "مقام الإخلاص والمحبة",
+        "title_roman_urdu": "Maqam-e-Ikhlas-o-Mohabbat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "image": "pages/page-0006.webp"
+      },
+      {
+        "title_urdu": "ثبوتِ قیامت اور اُس کے دلائل",
+        "title_english": "Proof of the Day of Judgment and Its Evidences",
+        "title_arabic": "إثبات القيامة وأدلته",
+        "title_roman_urdu": "Suboot-e-Qayamat aur Us ke Dalail",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 63,
+        "pdf_page": 64,
+        "image": "pages/page-0064.webp"
+      },
+      {
+        "title_urdu": "حقوق الرجال",
+        "title_english": "Rights of Men (Husbands)",
+        "title_arabic": "حقوق الرجال",
+        "title_roman_urdu": "Huqooq-ur-Rijal",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 113,
+        "pdf_page": 114,
+        "image": "pages/page-0114.webp"
+      },
+      {
+        "title_urdu": "نفس کے حملوں سے بچاؤ کے طریقے",
+        "title_english": "Ways to Guard Against the Attacks of the Ego (Nafs)",
+        "title_arabic": "طرق الوقاية من هجمات النفس",
+        "title_roman_urdu": "Nafs ke Hamlon se Bachao ke Tareeqe",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 159,
+        "pdf_page": 160,
+        "image": "pages/page-0160.webp"
+      },
+      {
+        "title_urdu": "لذتِ قربِ خدا",
+        "title_english": "The Sweetness of Nearness to God",
+        "title_arabic": "لذة القرب من الله",
+        "title_roman_urdu": "Lazzat-e-Qurb-e-Khuda",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 205,
+        "pdf_page": 206,
+        "image": "pages/page-0206.webp"
+      },
+      {
+        "title_urdu": "دین پر استقامت کا راز",
+        "title_english": "The Secret of Steadfastness in Religion",
+        "title_arabic": "سر الاستقامة على الدين",
+        "title_roman_urdu": "Deen par Istiqamat ka Raaz",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 241,
+        "pdf_page": 242,
+        "image": "pages/page-0242.webp"
+      },
+      {
+        "title_urdu": "زندگی کے قیمتی لمحات",
+        "title_english": "Precious Moments of Life",
+        "title_arabic": "اللحظات الثمينة من الحياة",
+        "title_roman_urdu": "Zindagi ke Qeemti Lamhat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 273,
+        "pdf_page": 274,
+        "image": "pages/page-0274.webp"
+      },
+      {
+        "title_urdu": "تعلیمِ قرآن میں شانِ رحمت کی اہمیت",
+        "title_english": "The Importance of Mercy in Teaching the Quran",
+        "title_arabic": "أهمية الرحمة في تعليم القرآن",
+        "title_roman_urdu": "Ta'leem-e-Quran mein Shan-e-Rehmat ki Ahmiyat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 319,
+        "pdf_page": 320,
+        "image": "pages/page-0320.webp"
+      },
+      {
+        "title_urdu": "عزیز و اقارب کے حقوق",
+        "title_english": "Rights of Relatives and Kinfolk",
+        "title_arabic": "حقوق الأقارب وذوي الأرحام",
+        "title_roman_urdu": "Azeez-o-Aqarib ke Huqooq",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 373,
+        "pdf_page": 374,
+        "image": "pages/page-0374.webp"
+      },
+      {
+        "title_urdu": "اہل اللہ کی شانِ استغناء",
+        "title_english": "The Self-Sufficiency and Independence of the People of Allah",
+        "title_arabic": "استغناء أهل الله",
+        "title_roman_urdu": "Ahlullah ki Shan-e-Istighna",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 443,
+        "pdf_page": 444,
+        "image": "pages/page-0444.webp"
+      }
+    ]
+  },
+  "mawaiz-e-dard-e-mohabbat-vol-08": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "دستکِ آہ و فغاں",
+        "title_english": "The Knock of Sighs and Lamentation",
+        "title_arabic": "طرق باب الآهات والأنين",
+        "title_roman_urdu": "Dastak-e-Aah-o-Fughan",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "image": "pages/page-0006.webp"
+      },
+      {
+        "title_urdu": "نگاہِ نبوت صلی اللہ علیہ وسلم میں محبت کا مقام",
+        "title_english": "The Status of Love in the Sight of Prophethood ﷺ",
+        "title_arabic": "مقام المحبة في نظر النبوة ﷺ",
+        "title_roman_urdu": "Nigah-e-Nubuwwat Sallallahu Alayhi Wasallam mein Mohabbat ka Maqam",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 37,
+        "pdf_page": 38,
+        "image": "pages/page-0038.webp"
+      },
+      {
+        "title_urdu": "آدابِ عشقِ رسول ﷺ",
+        "title_english": "Etiquettes of Love for the Messenger ﷺ",
+        "title_arabic": "آداب عشق الرسول ﷺ",
+        "title_roman_urdu": "Aadaab-e-Ishq-e-Rasool ﷺ",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 77,
+        "pdf_page": 78,
+        "image": "pages/page-0078.webp"
+      },
+      {
+        "title_urdu": "علم اور علماء کرام کی عظمت",
+        "title_english": "The Greatness of Knowledge and the Noble Scholars",
+        "title_arabic": "عظمة العلم والعلماء الكرام",
+        "title_roman_urdu": "Ilm aur Ulama-e-Kiram ki Azmat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 125,
+        "pdf_page": 126,
+        "image": "pages/page-0126.webp"
+      },
+      {
+        "title_urdu": "قربِ الٰہی کی منزلیں",
+        "title_english": "Stages of Divine Nearness",
+        "title_arabic": "منازل القرب الإلهي",
+        "title_roman_urdu": "Qurb-e-Ilahi ki Manzilen",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 227,
+        "pdf_page": 228,
+        "image": "pages/page-0228.webp"
+      },
+      {
+        "title_urdu": "روحِ سلوک",
+        "title_english": "The Spirit of the Spiritual Path",
+        "title_arabic": "روح السلوك",
+        "title_roman_urdu": "Rooh-e-Sulook",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 291,
+        "pdf_page": 292,
+        "image": "pages/page-0292.webp"
+      },
+      {
+        "title_urdu": "لا زوال سلطنت",
+        "title_english": "The Everlasting Kingdom",
+        "title_arabic": "السلطنة الباقية",
+        "title_roman_urdu": "La-Zawal Saltanat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 331,
+        "pdf_page": 332,
+        "image": "pages/page-0332.webp"
+      },
+      {
+        "title_urdu": "محبتِ الٰہیہ کی عظمت",
+        "title_english": "The Greatness of Divine Love",
+        "title_arabic": "عظمة المحبة الإلهية",
+        "title_roman_urdu": "Mohabbat-e-Ilahiyah ki Azmat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 377,
+        "pdf_page": 378,
+        "image": "pages/page-0378.webp"
+      },
+      {
+        "title_urdu": "بے پردگی کی تباہ کاریاں",
+        "title_english": "Destructive Consequences of Immodesty (Unveiling)",
+        "title_arabic": "مفاسد السفور والتبرج",
+        "title_roman_urdu": "Be-Pardagi ki Tabah Kariyan",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 417,
+        "pdf_page": 418,
+        "image": "pages/page-0418.webp"
+      },
+      {
+        "title_urdu": "آدابِ محبت",
+        "title_english": "Etiquettes of Love",
+        "title_arabic": "آداب المحبة",
+        "title_roman_urdu": "Aadaab-e-Mohabbat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 453,
+        "pdf_page": 454,
+        "image": "pages/page-0454.webp"
+      }
+    ]
+  },
+  "mawaiz-e-dard-e-mohabbat-vol-09": {
+    "page_offset": 1,
+    "toc": [
+      {
+        "title_urdu": "طریق الی اللہ",
+        "title_english": "The Path to Allah",
+        "title_arabic": "الطريق إلى الله",
+        "title_roman_urdu": "Tareeq ilallah",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 5,
+        "pdf_page": 6,
+        "image": "pages/page-0006.webp"
+      },
+      {
+        "title_urdu": "اولیاء اللہ کی پہچان",
+        "title_english": "Recognizing the Friends of Allah (Awliya)",
+        "title_arabic": "معرفة أولياء الله",
+        "title_roman_urdu": "Awliya Allah ki Pehchan",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 37,
+        "pdf_page": 38,
+        "image": "pages/page-0038.webp"
+      },
+      {
+        "title_urdu": "نسبت مع اللہ کے آثار",
+        "title_english": "Effects of Connection (Nisbah) with Allah",
+        "title_arabic": "آثار النسبة مع الله",
+        "title_roman_urdu": "Nisbat ma'Allah ke Aasar",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 85,
+        "pdf_page": 86,
+        "image": "pages/page-0086.webp"
+      },
+      {
+        "title_urdu": "قلبِ سلیم",
+        "title_english": "The Sound Heart (Qalb-e-Saleem)",
+        "title_arabic": "القلب السليم",
+        "title_roman_urdu": "Qalb-e-Saleem",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 129,
+        "pdf_page": 130,
+        "image": "pages/page-0130.webp"
+      },
+      {
+        "title_urdu": "طریقِ محبت",
+        "title_english": "The Path of Love",
+        "title_arabic": "طريق المحبة",
+        "title_roman_urdu": "Tareeq-e-Mohabbat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 153,
+        "pdf_page": 154,
+        "image": "pages/page-0154.webp"
+      },
+      {
+        "title_urdu": "حقانیتِ اسلام",
+        "title_english": "The Truth of Islam",
+        "title_arabic": "حقانية الإسلام",
+        "title_roman_urdu": "Haqqaniyat-e-Islam",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 173,
+        "pdf_page": 174,
+        "image": "pages/page-0174.webp"
+      },
+      {
+        "title_urdu": "عظمتِ صحابہ",
+        "title_english": "The Greatness of the Companions (Sahabah)",
+        "title_arabic": "عظمة الصحابة",
+        "title_roman_urdu": "Azmat-e-Sahabah",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 197,
+        "pdf_page": 198,
+        "image": "pages/page-0198.webp"
+      },
+      {
+        "title_urdu": "ایمان اور عملِ صالح کا ربط",
+        "title_english": "The Link Between Faith and Righteous Deeds",
+        "title_arabic": "الربط بين الإيمان والعمل الصالح",
+        "title_roman_urdu": "Iman aur Amal-e-Salih ka Rabt",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 241,
+        "pdf_page": 242,
+        "image": "pages/page-0242.webp"
+      },
+      {
+        "title_urdu": "دلِ شکستہ کی قیمت",
+        "title_english": "The Value of a Broken Heart",
+        "title_arabic": "قيمة القلب المنكسر",
+        "title_roman_urdu": "Dil-e-Shikasta ki Qeemat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 269,
+        "pdf_page": 270,
+        "image": "pages/page-0270.webp"
+      },
+      {
+        "title_urdu": "نسبت مع اللہ کی شان و شوکت",
+        "title_english": "The Majesty and Glory of Connection with Allah",
+        "title_arabic": "جلال النسبة مع الله",
+        "title_roman_urdu": "Nisbat ma'Allah ki Shan-o-Shaukat",
+        "level": 1,
+        "type": "discourse",
+        "printed_page": 305,
+        "pdf_page": 306,
+        "image": "pages/page-0306.webp"
+      }
+    ]
+  },
+  "naseem-e-hidayat-ke-jhonke-vol-01": {
+    "page_offset": 0,
+    "toc": [
+      {
+        "title_urdu": "عرض مرتب",
+        "title_english": "Compiler's Note",
+        "title_arabic": "كلمة المرتب",
+        "title_roman_urdu": "Arz-e-Murattib",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 5,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "مقدمہ: حضرت مولانا محمد کلیم صدیقی صاحب حفظہ اللہ",
+        "title_english": "Introduction: Hazrat Maulana Muhammad Kaleem Siddiqui (Hafizahullah)",
+        "title_arabic": "مقدمة: فضيلة الشيخ محمد كليم الصديقي حفظه الله",
+        "title_roman_urdu": "Muqaddama: Hazrat Maulana Muhammad Kaleem Siddiqui Sahib Hafizahullah",
+        "level": 1,
+        "type": "introduction",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "تقریظ: محدث العصر شیخ محمد عوامہ حفظہ اللہ مدینہ منورہ",
+        "title_english": "Endorsement: Muhaddith al-Asr Shaykh Muhammad Awwamah (Hafizahullah), Madinah",
+        "title_arabic": "تقريظ: محدث العصر الشيخ محمد عوامة حفظه الله المدينة المنورة",
+        "title_roman_urdu": "Taqreez: Muhaddith-ul-Asr Shaykh Muhammad Awwamah Hafizahullah Madina Munawwara",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 11,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "تقریظ: حضرت مولانا وصی سلیمان صاحب ندوی مدظلہ",
+        "title_english": "Endorsement: Hazrat Maulana Wasi Sulaiman Nadwi",
+        "title_arabic": "تقريظ: فضيلة الشيخ وصي سليمان الندوي حفظه الله",
+        "title_roman_urdu": "Taqreez: Hazrat Maulana Wasi Sulaiman Sahib Nadwi",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 17,
+        "pdf_page": 17,
+        "image": "pages/page-0017.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا سید محمد شاہد صاحب سہارنپوری مدظلہ العالی",
+        "title_english": "Review: Hazrat Maulana Sayyid Muhammad Shahid Saharanpuri",
+        "title_arabic": "تعليق: فضيلة الشيخ سيد محمد شاهد السهارنفوري حفظه الله",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Sayyid Muhammad Shahid Sahib Saharanpuri",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 20,
+        "pdf_page": 20,
+        "image": "pages/page-0020.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا مفتی محمد شعیب صاحب مظاہر علوم سہارنپور",
+        "title_english": "Review: Hazrat Maulana Mufti Muhammad Shoaib, Mazahir Uloom Saharanpur",
+        "title_arabic": "تعليق: فضيلة المفتي محمد شعيب مظاهر علوم سهارنفور",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Mufti Muhammad Shoaib Sahib Mazahir Uloom Saharanpur",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 21,
+        "pdf_page": 21,
+        "image": "pages/page-0021.webp"
+      },
+      {
+        "title_urdu": "آئیے عہد وفا تازہ کریں",
+        "title_english": "Let Us Renew the Pledge of Fidelity",
+        "title_arabic": "تعالوا نجدد عهد الوفاء",
+        "title_roman_urdu": "Aaiye Ahd-e-Wafa Taza Karein",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 22,
+        "pdf_page": 22,
+        "image": "pages/page-0022.webp"
+      },
+      {
+        "title_urdu": "عبداللہ بھائی (دیپ چند اہیر) سے ایک ملاقات",
+        "title_english": "An Interview with Abdullah Bhai (Deep Chand Ahir)",
+        "title_arabic": "لقاء مع الأخ عبد الله (ديب تشاند أهير)",
+        "title_roman_urdu": "Abdullah Bhai (Deep Chand Ahir) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "image": "pages/page-0025.webp"
+      },
+      {
+        "title_urdu": "ڈاکٹر صفیہ (سروج شالنی) سے ایک ملاقات",
+        "title_english": "An Interview with Dr. Safia (Saroj Shalini)",
+        "title_arabic": "لقاء مع الدكتورة صفية (ساروج شاليني)",
+        "title_roman_urdu": "Dr. Safia (Saroj Shalini) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 40,
+        "pdf_page": 40,
+        "image": "pages/page-0040.webp"
+      },
+      {
+        "title_urdu": "بہن عائشہ (بلوندر کور) سے ایک ملاقات",
+        "title_english": "An Interview with Sister Ayesha (Balwinder Kaur)",
+        "title_arabic": "لقاء مع الأخت عائشة (بالويندر كور)",
+        "title_roman_urdu": "Behan Ayesha (Balwinder Kaur) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 53,
+        "pdf_page": 53,
+        "image": "pages/page-0053.webp"
+      },
+      {
+        "title_urdu": "جمیلہ بہن (پشپا) سے ایک ملاقات",
+        "title_english": "An Interview with Sister Jamila (Pushpa)",
+        "title_arabic": "لقاء مع الأخت جميلة (بوشبا)",
+        "title_roman_urdu": "Jamila Behan (Pushpa) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 66,
+        "pdf_page": 66,
+        "image": "pages/page-0066.webp"
+      },
+      {
+        "title_urdu": "ماسٹر محمد عامر (بلبیر سنگھ) سے ایک چشم کشا ملاقات",
+        "title_english": "An Eye-Opening Interview with Master Muhammad Aamir (Balbir Singh)",
+        "title_arabic": "لقاء مؤثر مع الأستاذ محمد عامر (بالبير سينغ)",
+        "title_roman_urdu": "Master Muhammad Aamir (Balbir Singh) Se Ek Chashm Kusha Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 80,
+        "pdf_page": 80,
+        "image": "pages/page-0080.webp"
+      },
+      {
+        "title_urdu": "طیب بھائی (رام ویر) سے ایک ملاقات",
+        "title_english": "An Interview with Tayyab Bhai (Ram Veer)",
+        "title_arabic": "لقاء مع الأخ طيب (رام فير)",
+        "title_roman_urdu": "Tayyab Bhai (Ram Veer) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 95,
+        "pdf_page": 95,
+        "image": "pages/page-0095.webp"
+      },
+      {
+        "title_urdu": "ڈاکٹر سعید احمد (شیلندر کمار ملہوترا) سے ایک چشم کشا ملاقات",
+        "title_english": "An Eye-Opening Interview with Dr. Saeed Ahmad (Shailendra Kumar Malhotra)",
+        "title_arabic": "لقاء مؤثر مع الدكتور سعيد أحمد (شيليندرا كومار مالهوترا)",
+        "title_roman_urdu": "Dr. Saeed Ahmad (Shailendra Kumar Malhotra) Se Ek Chashm Kusha Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 106,
+        "pdf_page": 106,
+        "image": "pages/page-0106.webp"
+      },
+      {
+        "title_urdu": "ڈاکٹر محمد حذیفہ (رام کمار) سے ایک ملاقات",
+        "title_english": "An Interview with Dr. Muhammad Huzaifa (Ram Kumar)",
+        "title_arabic": "لقاء مع الدكتور محمد حذيفة (رام كومار)",
+        "title_roman_urdu": "Dr. Muhammad Huzaifa (Ram Kumar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 117,
+        "pdf_page": 117,
+        "image": "pages/page-0117.webp"
+      },
+      {
+        "title_urdu": "جناب عبدالرحمن (انل راؤ) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Abdur Rahman (Anil Rao)",
+        "title_arabic": "لقاء مع السيد عبد الرحمن (أنيل راو)",
+        "title_roman_urdu": "Janab Abdur Rahman (Anil Rao) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 131,
+        "pdf_page": 131,
+        "image": "pages/page-0131.webp"
+      },
+      {
+        "title_urdu": "جناب نور محمد (رام پھل) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Noor Muhammad (Ram Phal)",
+        "title_arabic": "لقاء مع السيد نور محمد (رام بهال)",
+        "title_roman_urdu": "Janab Noor Muhammad (Ram Phal) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 147,
+        "pdf_page": 147,
+        "image": "pages/page-0147.webp"
+      },
+      {
+        "title_urdu": "انجینئر محمد خالد (ونود کمار کھنہ) سے ایک ملاقات",
+        "title_english": "An Interview with Engineer Muhammad Khalid (Vinod Kumar Khanna)",
+        "title_arabic": "لقاء مع المهندس محمد خالد (فينود كومار خانا)",
+        "title_roman_urdu": "Engineer Muhammad Khalid (Vinod Kumar Khanna) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 160,
+        "pdf_page": 160,
+        "image": "pages/page-0160.webp"
+      },
+      {
+        "title_urdu": "توحید بھائی (دھرمیندر) سے ایک ملاقات",
+        "title_english": "An Interview with Tawheed Bhai (Dharmendra)",
+        "title_arabic": "لقاء مع الأخ توحيد (دارميندرا)",
+        "title_roman_urdu": "Tawheed Bhai (Dharmendra) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 174,
+        "pdf_page": 174,
+        "image": "pages/page-0174.webp"
+      },
+      {
+        "title_urdu": "عبداللہ کنکلی (سنجیو پٹنائک) سے ایک ملاقات",
+        "title_english": "An Interview with Abdullah Kankli (Sanjeev Patnaik)",
+        "title_arabic": "لقاء مع عبد الله كانكلي (سانجيف باتنايك)",
+        "title_roman_urdu": "Abdullah Kankli (Sanjeev Patnaik) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 184,
+        "pdf_page": 184,
+        "image": "pages/page-0184.webp"
+      },
+      {
+        "title_urdu": "ڈاکٹر محمد احمد (رام چندر) سے گفتگو",
+        "title_english": "A Conversation with Dr. Muhammad Ahmad (Ram Chandar)",
+        "title_arabic": "حوار مع الدكتور محمد أحمد (رام تشاندرا)",
+        "title_roman_urdu": "Dr. Muhammad Ahmad (Ram Chandar) Se Guftagu",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 197,
+        "pdf_page": 197,
+        "image": "pages/page-0197.webp"
+      },
+      {
+        "title_urdu": "سہیل صدیقی (یوراج سنگھ) سے ایک چشم کشا ملاقات",
+        "title_english": "An Eye-Opening Interview with Suhail Siddiqui (Yuvraj Singh)",
+        "title_arabic": "لقاء مؤثر مع سهيل صديقي (يوفراج سينغ)",
+        "title_roman_urdu": "Suhail Siddiqui (Yuvraj Singh) Se Ek Chashm Kusha Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 209,
+        "pdf_page": 209,
+        "image": "pages/page-0209.webp"
+      },
+      {
+        "title_urdu": "ماسٹر عبدالواحد (سنجیو استھانا) سے ایک ملاقات",
+        "title_english": "An Interview with Master Abdul Wahid (Sanjeev Asthana)",
+        "title_arabic": "لقاء مع الأستاذ عبد الواحد (سانجيف أستانا)",
+        "title_roman_urdu": "Master Abdul Wahid (Sanjeev Asthana) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 219,
+        "pdf_page": 219,
+        "image": "pages/page-0219.webp"
+      },
+      {
+        "title_urdu": "محمد اسحاق (اشوک کمار) سے ایک دلچسپ ملاقات",
+        "title_english": "An Interesting Interview with Muhammad Ishaq (Ashok Kumar)",
+        "title_arabic": "لقاء شيق مع محمد إسحاق (أشوك كومار)",
+        "title_roman_urdu": "Muhammad Ishaq (Ashok Kumar) Se Ek Dilchasp Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 229,
+        "pdf_page": 229,
+        "image": "pages/page-0229.webp"
+      },
+      {
+        "title_urdu": "محمد سلمان (بنواری لال) سے ایک ملاقات",
+        "title_english": "An Interview with Muhammad Salman (Banwari Lal)",
+        "title_arabic": "لقاء مع محمد سلمان (بانواري لال)",
+        "title_roman_urdu": "Muhammad Salman (Banwari Lal) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 238,
+        "pdf_page": 238,
+        "image": "pages/page-0238.webp"
+      },
+      {
+        "title_urdu": "بھائی حسن ابدال (جئے دروشن) سے ایک ملاقات",
+        "title_english": "An Interview with Brother Hasan Abdal (Jai Darshan)",
+        "title_arabic": "لقاء مع الأخ حسن أبدال (جاي دارشان)",
+        "title_roman_urdu": "Bhai Hasan Abdal (Jai Darshan) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 251,
+        "pdf_page": 251,
+        "image": "pages/page-0251.webp"
+      },
+      {
+        "title_urdu": "ندیم احمد صاحب سے ایک ملاقات",
+        "title_english": "An Interview with Nadeem Ahmad Sahib",
+        "title_arabic": "لقاء مع السيد نديم أحمد",
+        "title_roman_urdu": "Nadeem Ahmad Sahib Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 263,
+        "pdf_page": 263,
+        "image": "pages/page-0263.webp"
+      },
+      {
+        "title_urdu": "ماہنامہ ارمغان کا مختصر تعارف",
+        "title_english": "Brief Introduction to Monthly Armaghan",
+        "title_arabic": "تعريف موجز بمجلة أرمغان الشهرية",
+        "title_roman_urdu": "Mahnama Armaghan Ka Mukhtasar Taaruf",
+        "level": 1,
+        "type": "appendix",
+        "printed_page": 273,
+        "pdf_page": 273,
+        "image": "pages/page-0273.webp"
+      }
+    ]
+  },
+  "naseem-e-hidayat-ke-jhonke-vol-02": {
+    "page_offset": 0,
+    "toc": [
+      {
+        "title_urdu": "عرض مرتب",
+        "title_english": "Compiler's Note",
+        "title_arabic": "كلمة المرتب",
+        "title_roman_urdu": "Arz-e-Murattib",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 5,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "مقدمہ: حضرت مولانا محمد کلیم صدیقی صاحب حفظہ اللہ",
+        "title_english": "Introduction: Hazrat Maulana Muhammad Kaleem Siddiqui (Hafizahullah)",
+        "title_arabic": "مقدمة: فضيلة الشيخ محمد كليم الصديقي حفظه الله",
+        "title_roman_urdu": "Muqaddama: Hazrat Maulana Muhammad Kaleem Siddiqui Sahib Hafizahullah",
+        "level": 1,
+        "type": "introduction",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "تقریظ: محدث العصر شیخ محمد عوامہ حفظہ اللہ مدینہ منورہ",
+        "title_english": "Endorsement: Muhaddith al-Asr Shaykh Muhammad Awwamah (Hafizahullah), Madinah",
+        "title_arabic": "تقريظ: محدث العصر الشيخ محمد عوامة حفظه الله المدينة المنورة",
+        "title_roman_urdu": "Taqreez: Muhaddith-ul-Asr Shaykh Muhammad Awwamah Hafizahullah Madina Munawwara",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 11,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "تقریظ: مولانا وصی سلیمان صاحب ندوی مدظلہ",
+        "title_english": "Endorsement: Maulana Wasi Sulaiman Nadwi",
+        "title_arabic": "تقريظ: فضيلة الشيخ وصي سليمان الندوي حفظه الله",
+        "title_roman_urdu": "Taqreez: Maulana Wasi Sulaiman Sahib Nadwi",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 17,
+        "pdf_page": 17,
+        "image": "pages/page-0017.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا سید محمد شاہد صاحب سہارنپوری مدظلہ العالی",
+        "title_english": "Review: Hazrat Maulana Sayyid Muhammad Shahid Saharanpuri",
+        "title_arabic": "تعليق: فضيلة الشيخ سيد محمد شاهد السهارنفوري حفظه الله",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Sayyid Muhammad Shahid Sahib Saharanpuri",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 20,
+        "pdf_page": 20,
+        "image": "pages/page-0020.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا مفتی محمد شعیب صاحب مظاہر علوم سہارنپور",
+        "title_english": "Review: Hazrat Maulana Mufti Muhammad Shoaib, Mazahir Uloom Saharanpur",
+        "title_arabic": "تعليق: فضيلة المفتي محمد شعيب مظاهر علوم سهارنفور",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Mufti Muhammad Shoaib Sahib Mazahir Uloom Saharanpur",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 21,
+        "pdf_page": 21,
+        "image": "pages/page-0021.webp"
+      },
+      {
+        "title_urdu": "آئیے عہد وفا تازہ کریں",
+        "title_english": "Let Us Renew the Pledge of Fidelity",
+        "title_arabic": "تعالوا نجدد عهد الوفاء",
+        "title_roman_urdu": "Aaiye Ahd-e-Wafa Taza Karein",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 22,
+        "pdf_page": 22,
+        "image": "pages/page-0022.webp"
+      },
+      {
+        "title_urdu": "ایک خوش قسمت مہاجرہ آمنہ (انجو دیوی) سے ملاقات",
+        "title_english": "An Interview with a Fortunate Revert Amina (Anju Devi)",
+        "title_arabic": "لقاء مع المهاجرة السعيدة آمنة (أنجو ديفي)",
+        "title_roman_urdu": "Ek Khush Qismat Muhajira Amina (Anju Devi) Se Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "image": "pages/page-0025.webp"
+      },
+      {
+        "title_urdu": "جناب محمد نعیم صاحب (اترپال سنگھ چوہان) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Naeem (Utarpal Singh Chauhan)",
+        "title_arabic": "لقاء مع السيد محمد نعيم (أوتاربال سينغ تشوهان)",
+        "title_roman_urdu": "Janab Muhammad Naeem Sahib (Utarpal Singh Chauhan) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 37,
+        "pdf_page": 37,
+        "image": "pages/page-0037.webp"
+      },
+      {
+        "title_urdu": "جناب رضوان احمد (راجن) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Rizwan Ahmad (Rajan)",
+        "title_arabic": "لقاء مع السيد رضوان أحمد (راجن)",
+        "title_roman_urdu": "Janab Rizwan Ahmad (Rajan) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 46,
+        "pdf_page": 46,
+        "image": "pages/page-0046.webp"
+      },
+      {
+        "title_urdu": "ایک عاشق رسول جناب محمد احمد (رام کرشن شرما) سے ایک ملاقات",
+        "title_english": "An Interview with Muhammad Ahmad (Ram Krishan Sharma)",
+        "title_arabic": "لقاء مع محب الرسول محمد أحمد (رام كريشنا شارما)",
+        "title_roman_urdu": "Ek Ashiq-e-Rasool Janab Muhammad Ahmad (Ram Krishan Sharma) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 55,
+        "pdf_page": 55,
+        "image": "pages/page-0055.webp"
+      },
+      {
+        "title_urdu": "حکیم عبدالرحمن (امت کمار) سے ایک ملاقات",
+        "title_english": "An Interview with Hakim Abdur Rahman (Amit Kumar)",
+        "title_arabic": "لقاء مع الحكيم عبد الرحمن (أميت كومار)",
+        "title_roman_urdu": "Hakim Abdur Rahman (Amit Kumar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 65,
+        "pdf_page": 65,
+        "image": "pages/page-0065.webp"
+      },
+      {
+        "title_urdu": "محمد سلمان (رام ویر سنگھ) وزیرآباد دہلی سے ایک ملاقات",
+        "title_english": "An Interview with Muhammad Salman (Ram Veer Singh), Wazirabad Delhi",
+        "title_arabic": "لقاء مع محمد سلمان (رام فير سينغ) وزيرآباد دلهي",
+        "title_roman_urdu": "Muhammad Salman (Ram Veer Singh) Wazirabad Delhi Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 74,
+        "pdf_page": 74,
+        "image": "pages/page-0074.webp"
+      },
+      {
+        "title_urdu": "چودھری عبداللہ سے ایک ملاقات",
+        "title_english": "An Interview with Chaudhry Abdullah",
+        "title_arabic": "لقاء مع شودري عبد الله",
+        "title_roman_urdu": "Chaudhry Abdullah Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 87,
+        "pdf_page": 87,
+        "image": "pages/page-0087.webp"
+      },
+      {
+        "title_urdu": "جناب محمد عمر (گوتم) کی آپ بیتی",
+        "title_english": "Autobiography of Mr. Muhammad Umar (Gautam)",
+        "title_arabic": "السيرة الذاتية للسيد محمد عمر (غوتام)",
+        "title_roman_urdu": "Janab Muhammad Umar (Gautam) Ki Aap Beeti",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 97,
+        "pdf_page": 97,
+        "image": "pages/page-0097.webp"
+      },
+      {
+        "title_urdu": "ایک خوش قسمت بہن زینب (چوہان) سے ایک ملاقات",
+        "title_english": "An Interview with a Fortunate Sister Zainab (Chauhan)",
+        "title_arabic": "لقاء مع الأخت السعيدة زينب (تشوهان)",
+        "title_roman_urdu": "Ek Khush Qismat Behan Zainab (Chauhan) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 105,
+        "pdf_page": 105,
+        "image": "pages/page-0105.webp"
+      },
+      {
+        "title_urdu": "دسترخوان اسلام پر نووارد بہن خدیجہ (سیما گپتا) سے ملاقات",
+        "title_english": "An Interview with Sister Khadija (Seema Gupta)",
+        "title_arabic": "لقاء مع الأخت خديجة (سيما غوبتا)",
+        "title_roman_urdu": "Dastarkhwan-e-Islam Par Nau-Warid Behan Khadija (Seema Gupta) Se Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 118,
+        "pdf_page": 118,
+        "image": "pages/page-0118.webp"
+      },
+      {
+        "title_urdu": "جناب محمد شاہد (رام دھن) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Shahid (Ram Dhan)",
+        "title_arabic": "لقاء مع السيد محمد شاهد (رام دهان)",
+        "title_roman_urdu": "Janab Muhammad Shahid (Ram Dhan) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 132,
+        "pdf_page": 132,
+        "image": "pages/page-0132.webp"
+      },
+      {
+        "title_urdu": "شمیم بھائی (شیام سندر) سے ایک ملاقات",
+        "title_english": "An Interview with Shamim Bhai (Shyam Sundar)",
+        "title_arabic": "لقاء مع الأخ شميم (شيام سوندار)",
+        "title_roman_urdu": "Shamim Bhai (Shyam Sundar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 141,
+        "pdf_page": 141,
+        "image": "pages/page-0141.webp"
+      },
+      {
+        "title_urdu": "محمد اسجد صاحب (ونود کمار) سے ایک ملاقات",
+        "title_english": "An Interview with Muhammad Asjad Sahib (Vinod Kumar)",
+        "title_arabic": "لقاء مع السيد محمد أسجد (فينود كومار)",
+        "title_roman_urdu": "Muhammad Asjad Sahib (Vinod Kumar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 150,
+        "pdf_page": 150,
+        "image": "pages/page-0150.webp"
+      },
+      {
+        "title_urdu": "جناب عبدالحلیم (نرمل کمار) سے ایک گفتگو",
+        "title_english": "A Conversation with Mr. Abdul Haleem (Nirmal Kumar)",
+        "title_arabic": "حوار مع السيد عبد الحليم (نيرمال كومار)",
+        "title_roman_urdu": "Janab Abdul Haleem (Nirmal Kumar) Se Ek Guftagu",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 161,
+        "pdf_page": 161,
+        "image": "pages/page-0161.webp"
+      },
+      {
+        "title_urdu": "ڈاکٹر محمد عمر (راج بہر ٹھاکر) سے ایک ملاقات",
+        "title_english": "An Interview with Dr. Muhammad Umar (Raj Behar Thakur)",
+        "title_arabic": "لقاء مع الدكتور محمد عمر (راج بيهار ثاكور)",
+        "title_roman_urdu": "Dr. Muhammad Umar (Raj Behar Thakur) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 168,
+        "pdf_page": 168,
+        "image": "pages/page-0168.webp"
+      },
+      {
+        "title_urdu": "محمد اکبر (مہیش چندر شرما) سے ایک ملاقات",
+        "title_english": "An Interview with Muhammad Akbar (Mahesh Chandar Sharma)",
+        "title_arabic": "لقاء مع محمد أكبر (ماهيش تشاندرا شارما)",
+        "title_roman_urdu": "Muhammad Akbar (Mahesh Chandar Sharma) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 179,
+        "pdf_page": 179,
+        "image": "pages/page-0179.webp"
+      },
+      {
+        "title_urdu": "عبدالرشید دوستم (سنیت کمار سوریہ ونشی) سے مفید ملاقات",
+        "title_english": "A Beneficial Interview with Abdur Rashid Dostum (Sunit Kumar Suryavanshi)",
+        "title_arabic": "لقاء مفيد مع عبد الرشيد دوستم (سونيت كومار سوريا فانشي)",
+        "title_roman_urdu": "Abdur Rashid Dostum (Sunit Kumar Suryavanshi) Se Mufeed Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 189,
+        "pdf_page": 189,
+        "image": "pages/page-0189.webp"
+      },
+      {
+        "title_urdu": "محمد اکرم (وکرم سنگھ) سے ایک دلچسپ ملاقات",
+        "title_english": "An Interesting Interview with Muhammad Akram (Vikram Singh)",
+        "title_arabic": "لقاء شيق مع محمد أكرم (فيكرام سينغ)",
+        "title_roman_urdu": "Muhammad Akram (Vikram Singh) Se Ek Dilchasp Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 197,
+        "pdf_page": 197,
+        "image": "pages/page-0197.webp"
+      },
+      {
+        "title_urdu": "جناب شیخ محمد عثمان (ستیش چندر گوئل) سے ایک ملاقات",
+        "title_english": "An Interview with Shaykh Muhammad Usman (Satish Chandar Goel)",
+        "title_arabic": "لقاء مع الشيخ محمد عثمان (ساتيش تشاندرا غويل)",
+        "title_roman_urdu": "Janab Shaykh Muhammad Usman (Satish Chandar Goel) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 206,
+        "pdf_page": 206,
+        "image": "pages/page-0206.webp"
+      },
+      {
+        "title_urdu": "بھائی علاء الدین (راجیشور) سے ایک ملاقات",
+        "title_english": "An Interview with Brother Alauddin (Rajeshwar)",
+        "title_arabic": "لقاء مع الأخ علاء الدين (راجيشوار)",
+        "title_roman_urdu": "Bhai Alauddin (Rajeshwar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 217,
+        "pdf_page": 217,
+        "image": "pages/page-0217.webp"
+      },
+      {
+        "title_urdu": "جناب محمد اکبر (جتیندر کمار) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Akbar (Jitendra Kumar)",
+        "title_arabic": "لقاء مع السيد محمد أكبر (جيتيندرا كومار)",
+        "title_roman_urdu": "Janab Muhammad Akbar (Jitendra Kumar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 226,
+        "pdf_page": 226,
+        "image": "pages/page-0226.webp"
+      },
+      {
+        "title_urdu": "جناب سیٹھ محمد عمر (رام جی لال گپتا) سے ایک ملاقات",
+        "title_english": "An Interview with Seth Muhammad Umar (Ramji Lal Gupta)",
+        "title_arabic": "لقاء مع السيد سيث محمد عمر (رامجى لال غوبتا)",
+        "title_roman_urdu": "Janab Seth Muhammad Umar (Ramji Lal Gupta) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 237,
+        "pdf_page": 237,
+        "image": "pages/page-0237.webp"
+      },
+      {
+        "title_urdu": "ماہنامہ ارمغان کا مختصر تعارف",
+        "title_english": "Brief Introduction to Monthly Armaghan",
+        "title_arabic": "تعريف موجز بمجلة أرمغان الشهرية",
+        "title_roman_urdu": "Mahnama Armaghan Ka Mukhtasar Taaruf",
+        "level": 1,
+        "type": "appendix",
+        "printed_page": 245,
+        "pdf_page": 245,
+        "image": "pages/page-0245.webp"
+      }
+    ]
+  },
+  "naseem-e-hidayat-ke-jhonke-vol-03": {
+    "page_offset": 0,
+    "toc": [
+      {
+        "title_urdu": "عرض مرتب",
+        "title_english": "Compiler's Note",
+        "title_arabic": "كلمة المرتب",
+        "title_roman_urdu": "Arz-e-Murattib",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 5,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "مقدمہ: داعیٔ اسلام حضرت مولانا محمد کلیم صدیقی صاحب حفظہ اللہ",
+        "title_english": "Introduction: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui (Hafizahullah)",
+        "title_arabic": "مقدمة: داعي الإسلام فضيلة الشيخ محمد كليم الصديقي حفظه الله",
+        "title_roman_urdu": "Muqaddama: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui Sahib Hafizahullah",
+        "level": 1,
+        "type": "introduction",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "تقریظ: محدث العصر شیخ محمد عوامہ حفظہ اللہ مدینہ منورہ",
+        "title_english": "Endorsement: Muhaddith al-Asr Shaykh Muhammad Awwamah (Hafizahullah), Madinah",
+        "title_arabic": "تقريظ: محدث العصر الشيخ محمد عوامة حفظه الله المدينة المنورة",
+        "title_roman_urdu": "Taqreez: Muhaddith-ul-Asr Shaykh Muhammad Awwamah Hafizahullah Madina Munawwara",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 11,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "تقریظ: مولانا وصی سلیمان صاحب ندوی مدظلہ",
+        "title_english": "Endorsement: Maulana Wasi Sulaiman Nadwi",
+        "title_arabic": "تقريظ: فضيلة الشيخ وصي سليمان الندوي حفظه الله",
+        "title_roman_urdu": "Taqreez: Maulana Wasi Sulaiman Sahib Nadwi",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 17,
+        "pdf_page": 17,
+        "image": "pages/page-0017.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا سید محمد شاہد صاحب سہارنپوری مدظلہ العالی",
+        "title_english": "Review: Hazrat Maulana Sayyid Muhammad Shahid Saharanpuri",
+        "title_arabic": "تعليق: فضيلة الشيخ سيد محمد شاهد السهارنفوري حفظه الله",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Sayyid Muhammad Shahid Sahib Saharanpuri",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 20,
+        "pdf_page": 20,
+        "image": "pages/page-0020.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا مفتی محمد شعیب صاحب مظاہر علوم سہارنپور",
+        "title_english": "Review: Hazrat Maulana Mufti Muhammad Shoaib, Mazahir Uloom Saharanpur",
+        "title_arabic": "تعليق: فضيلة المفتي محمد شعيب مظاهر علوم سهارنفور",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Mufti Muhammad Shoaib Sahib Mazahir Uloom Saharanpur",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 21,
+        "pdf_page": 21,
+        "image": "pages/page-0021.webp"
+      },
+      {
+        "title_urdu": "آئیے عہد وفا تازہ کریں",
+        "title_english": "Let Us Renew the Pledge of Fidelity",
+        "title_arabic": "تعالوا نجدد عهد الوفاء",
+        "title_roman_urdu": "Aaiye Ahd-e-Wafa Taza Karein",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 22,
+        "pdf_page": 22,
+        "image": "pages/page-0022.webp"
+      },
+      {
+        "title_urdu": "جناب عبداللہ صاحب (گنگا رام چوپڑا جی) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Abdullah (Ganga Ram Chopra)",
+        "title_arabic": "لقاء مع السيد عبد الله (غانغا رام تشوبرا)",
+        "title_roman_urdu": "Janab Abdullah Sahib (Ganga Ram Chopra Ji) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "image": "pages/page-0025.webp"
+      },
+      {
+        "title_urdu": "ڈاکٹر ارم صاحبہ (مہاجرہ) سے ایک ملاقات",
+        "title_english": "An Interview with Dr. Iram (Muhajira)",
+        "title_arabic": "لقاء مع الدكتورة إرم (مهاجرة)",
+        "title_roman_urdu": "Dr. Iram Sahiba (Muhajira) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 38,
+        "pdf_page": 38,
+        "image": "pages/page-0038.webp"
+      },
+      {
+        "title_urdu": "محترمہ شہناز صاحبہ (مہاجرہ) سے ایک ملاقات",
+        "title_english": "An Interview with Mrs. Shahnaz (Muhajira)",
+        "title_arabic": "لقاء مع السيدة شهناز (مهاجرة)",
+        "title_roman_urdu": "Mohtarma Shahnaz Sahiba (Muhajira) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 48,
+        "pdf_page": 48,
+        "image": "pages/page-0048.webp"
+      },
+      {
+        "title_urdu": "محترمہ سلمیٰ انجم صاحبہ (مدھو گوئل) سے ایک ملاقات",
+        "title_english": "An Interview with Mrs. Salma Anjum (Madhu Goel)",
+        "title_arabic": "لقاء مع السيدة سلمى أنجم (مادهو غويل)",
+        "title_roman_urdu": "Mohtarma Salma Anjum Sahiba (Madhu Goel) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 60,
+        "pdf_page": 60,
+        "image": "pages/page-0060.webp"
+      },
+      {
+        "title_urdu": "محترمہ حلیمہ سعدیہ صاحبہ (مہاجرہ) سے ایک ملاقات",
+        "title_english": "An Interview with Mrs. Halima Saadia (Muhajira)",
+        "title_arabic": "لقاء مع السيدة حليمة سعدية (مهاجرة)",
+        "title_roman_urdu": "Mohtarma Halima Saadia Sahiba (Muhajira) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 69,
+        "pdf_page": 69,
+        "image": "pages/page-0069.webp"
+      },
+      {
+        "title_urdu": "جناب محمد لیاقت صاحب (چوبل سنگھ) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Liaqat (Chobal Singh)",
+        "title_arabic": "لقاء مع السيد محمد لياقت (تشوبال سينغ)",
+        "title_roman_urdu": "Janab Muhammad Liaqat Sahib (Chobal Singh) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 76,
+        "pdf_page": 76,
+        "image": "pages/page-0076.webp"
+      },
+      {
+        "title_urdu": "ڈاکٹر عبدالرحمن صاحب (کمل سکینہ) سے ایک ملاقات",
+        "title_english": "An Interview with Dr. Abdur Rahman (Kamal Sakeena)",
+        "title_arabic": "لقاء مع الدكتور عبد الرحمن (كمال سكينة)",
+        "title_roman_urdu": "Dr. Abdur Rahman Sahib (Kamal Sakeena) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 87,
+        "pdf_page": 87,
+        "image": "pages/page-0087.webp"
+      },
+      {
+        "title_urdu": "جناب محمد انس صاحب (ورن کمار چکرورتی) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Anas (Varun Kumar Chakraborty)",
+        "title_arabic": "لقاء مع السيد محمد أنس (فارون كومار تشاكرابورتي)",
+        "title_roman_urdu": "Janab Muhammad Anas Sahib (Varun Kumar Chakraborty) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 97,
+        "pdf_page": 97,
+        "image": "pages/page-0097.webp"
+      },
+      {
+        "title_urdu": "جناب ڈاکٹر قاسم صاحب (پرمود کیسوانی) سے ایک ملاقات",
+        "title_english": "An Interview with Dr. Qasim (Pramod Keswani)",
+        "title_arabic": "لقاء مع الدكتور قاسم (برامود كيسواني)",
+        "title_roman_urdu": "Janab Dr. Qasim Sahib (Pramod Keswani) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 108,
+        "pdf_page": 108,
+        "image": "pages/page-0108.webp"
+      },
+      {
+        "title_urdu": "محترمہ خیرالنساء صاحبہ (شالنی دیوی) سے ایک ملاقات",
+        "title_english": "An Interview with Mrs. Khairun Nisa (Shalini Devi)",
+        "title_arabic": "لقاء مع السيدة خير النساء (شاليني ديفي)",
+        "title_roman_urdu": "Mohtarma Khairun Nisa Sahiba (Shalini Devi) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 120,
+        "pdf_page": 120,
+        "image": "pages/page-0120.webp"
+      },
+      {
+        "title_urdu": "جناب محسن صاحب (رمیش سین) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Mohsin (Ramesh Sen)",
+        "title_arabic": "لقاء مع السيد محسن (راميش سين)",
+        "title_roman_urdu": "Janab Mohsin Sahib (Ramesh Sen) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 127,
+        "pdf_page": 127,
+        "image": "pages/page-0127.webp"
+      },
+      {
+        "title_urdu": "مولانا محمد عثمان صاحب قاسمی (سنیل کمار) سے ایک ملاقات",
+        "title_english": "An Interview with Maulana Muhammad Usman Qasmi (Sunil Kumar)",
+        "title_arabic": "لقاء مع الشيخ محمد عثمان القاسمي (سونيل كومار)",
+        "title_roman_urdu": "Maulana Muhammad Usman Sahib Qasmi (Sunil Kumar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 138,
+        "pdf_page": 138,
+        "image": "pages/page-0138.webp"
+      },
+      {
+        "title_urdu": "جناب بلال صاحب (ہیرا لعل) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Bilal (Heera Lal)",
+        "title_arabic": "لقاء مع السيد بلال (هيرا لال)",
+        "title_roman_urdu": "Janab Bilal Sahib (Heera Lal) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 145,
+        "pdf_page": 145,
+        "image": "pages/page-0145.webp"
+      },
+      {
+        "title_urdu": "چودھری آر کے عادل صاحب (رام کرشن لاکڑا) سے ایک ملاقات",
+        "title_english": "An Interview with Chaudhry R.K. Adil (Ram Krishan Lakra)",
+        "title_arabic": "لقاء مع شودري آر كي عادل (رام كريشنا لاكرا)",
+        "title_roman_urdu": "Chaudhry RK Adil Sahib (Ram Krishan Lakra) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 153,
+        "pdf_page": 153,
+        "image": "pages/page-0153.webp"
+      },
+      {
+        "title_urdu": "جناب ماسٹر محمد اسلام صاحب (پرمود کمار) سے ایک ملاقات",
+        "title_english": "An Interview with Master Muhammad Islam (Pramod Kumar)",
+        "title_arabic": "لقاء مع الأستاذ محمد إسلام (برامود كومار)",
+        "title_roman_urdu": "Janab Master Muhammad Islam Sahib (Pramod Kumar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 168,
+        "pdf_page": 168,
+        "image": "pages/page-0168.webp"
+      },
+      {
+        "title_urdu": "جناب عبدالرحمن صاحب (رگھوبیر سنگھ) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Abdur Rahman (Raghubir Singh)",
+        "title_arabic": "لقاء مع السيد عبد الرحمن (راغوبير سينغ)",
+        "title_roman_urdu": "Janab Abdur Rahman Sahib (Raghubir Singh) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 177,
+        "pdf_page": 177,
+        "image": "pages/page-0177.webp"
+      },
+      {
+        "title_urdu": "جناب محمد صادق ایڈوکیٹ (ستیندر ملک) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Sadiq Advocate (Satendra Malik)",
+        "title_arabic": "لقاء مع المحامي محمد صادق (ساتيندرا مالك)",
+        "title_roman_urdu": "Janab Muhammad Sadiq Advocate (Satendra Malik) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 187,
+        "pdf_page": 187,
+        "image": "pages/page-0187.webp"
+      },
+      {
+        "title_urdu": "محترمہ عائشہ باجی صاحبہ (مہاجرہ) سے ایک ملاقات",
+        "title_english": "An Interview with Sister Ayesha Baji (Muhajira)",
+        "title_arabic": "لقاء مع الأخت عائشة باجي (مهاجرة)",
+        "title_roman_urdu": "Mohtarma Ayesha Baji Sahiba (Muhajira) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 200,
+        "pdf_page": 200,
+        "image": "pages/page-0200.webp"
+      },
+      {
+        "title_urdu": "جناب قاضی محمد شریح صاحب (سمیر) سے ایک ملاقات",
+        "title_english": "An Interview with Qazi Muhammad Shuraih (Sameer)",
+        "title_arabic": "لقاء مع القاضي محمد شريح (سمير)",
+        "title_roman_urdu": "Janab Qazi Muhammad Shuraih Sahib (Sameer) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 209,
+        "pdf_page": 209,
+        "image": "pages/page-0209.webp"
+      },
+      {
+        "title_urdu": "جناب محمد عمر صاحب (آدیش) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Umar (Aadesh)",
+        "title_arabic": "لقاء مع السيد محمد عمر (آديش)",
+        "title_roman_urdu": "Janab Muhammad Umar Sahib (Aadesh) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 217,
+        "pdf_page": 217,
+        "image": "pages/page-0217.webp"
+      },
+      {
+        "title_urdu": "ڈاکٹر محمد اسعد صاحب (راجکمار) سے ایک ملاقات",
+        "title_english": "An Interview with Dr. Muhammad Asad (Rajkumar)",
+        "title_arabic": "لقاء مع الدكتور محمد أسعد (راجكومار)",
+        "title_roman_urdu": "Dr. Muhammad Asad Sahib (Rajkumar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 225,
+        "pdf_page": 225,
+        "image": "pages/page-0225.webp"
+      },
+      {
+        "title_urdu": "ماہنامہ ارمغان کا مختصر تعارف",
+        "title_english": "Brief Introduction to Monthly Armaghan",
+        "title_arabic": "تعريف موجز بمجلة أرمغان الشهرية",
+        "title_roman_urdu": "Mahnama Armaghan Ka Mukhtasar Taaruf",
+        "level": 1,
+        "type": "appendix",
+        "printed_page": 236,
+        "pdf_page": 236,
+        "image": "pages/page-0236.webp"
+      }
+    ]
+  },
+  "naseem-e-hidayat-ke-jhonke-vol-04": {
+    "page_offset": 0,
+    "toc": [
+      {
+        "title_urdu": "عرض مرتب",
+        "title_english": "Compiler's Note",
+        "title_arabic": "كلمة المرتب",
+        "title_roman_urdu": "Arz-e-Murattib",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 5,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "مقدمہ: داعیٔ اسلام حضرت مولانا محمد کلیم صدیقی صاحب حفظہ اللہ",
+        "title_english": "Introduction: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui (Hafizahullah)",
+        "title_arabic": "مقدمة: داعي الإسلام فضيلة الشيخ محمد كليم الصديقي حفظه الله",
+        "title_roman_urdu": "Muqaddama: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui Sahib Hafizahullah",
+        "level": 1,
+        "type": "introduction",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "تقریظ: محدث العصر شیخ محمد عوامہ حفظہ اللہ مدینہ منورہ",
+        "title_english": "Endorsement: Muhaddith al-Asr Shaykh Muhammad Awwamah (Hafizahullah), Madinah",
+        "title_arabic": "تقريظ: محدث العصر الشيخ محمد عوامة حفظه الله المدينة المنورة",
+        "title_roman_urdu": "Taqreez: Muhaddith-ul-Asr Shaykh Muhammad Awwamah Hafizahullah Madina Munawwara",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 11,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "تقریظ: مولانا وصی سلیمان صاحب ندوی مدظلہ",
+        "title_english": "Endorsement: Maulana Wasi Sulaiman Nadwi",
+        "title_arabic": "تقريظ: فضيلة الشيخ وصي سليمان الندوي حفظه الله",
+        "title_roman_urdu": "Taqreez: Maulana Wasi Sulaiman Sahib Nadwi",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 17,
+        "pdf_page": 17,
+        "image": "pages/page-0017.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا محمد شاہد صاحب سہارنپوری جامعہ مظاہر علوم سہارنپور",
+        "title_english": "Review: Hazrat Maulana Muhammad Shahid Saharanpuri, Mazahir Uloom",
+        "title_arabic": "تعليق: فضيلة الشيخ محمد شاهد السهارنفوري مظاهر علوم",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Muhammad Shahid Sahib Saharanpuri Mazahir Uloom",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 20,
+        "pdf_page": 20,
+        "image": "pages/page-0020.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا مفتی محمد شعیب صاحب مدرسہ مظاہر علوم سہارنپور",
+        "title_english": "Review: Hazrat Maulana Mufti Muhammad Shoaib, Mazahir Uloom Saharanpur",
+        "title_arabic": "تعليق: فضيلة المفتي محمد شعيب مظاهر علوم سهارنفور",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Mufti Muhammad Shoaib Sahib Mazahir Uloom Saharanpur",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 21,
+        "pdf_page": 21,
+        "image": "pages/page-0021.webp"
+      },
+      {
+        "title_urdu": "آئیے عہد وفا تازہ کریں",
+        "title_english": "Let Us Renew the Pledge of Fidelity",
+        "title_arabic": "تعالوا نجدد عهد الوفاء",
+        "title_roman_urdu": "Aaiye Ahd-e-Wafa Taza Karein",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 22,
+        "pdf_page": 22,
+        "image": "pages/page-0022.webp"
+      },
+      {
+        "title_urdu": "داعیٔ اسلام حضرت مولانا محمد کلیم صدیقی صاحب حفظہ اللہ سے ایک گفتگو",
+        "title_english": "A Conversation with Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui (Hafizahullah)",
+        "title_arabic": "حوار مع داعي الإسلام فضيلة الشيخ محمد كليم الصديقي حفظه الله",
+        "title_roman_urdu": "Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui Sahib Hafizahullah Se Ek Guftagu",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "image": "pages/page-0025.webp"
+      },
+      {
+        "title_urdu": "جناب محمد حسن صاحب (رویندر ملک) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Hasan (Ravindra Malik)",
+        "title_arabic": "لقاء مع السيد محمد حسن (رافيندرا مالك)",
+        "title_roman_urdu": "Janab Muhammad Hasan Sahib (Ravindra Malik) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 82,
+        "pdf_page": 82,
+        "image": "pages/page-0082.webp"
+      },
+      {
+        "title_urdu": "ایک مہاجرہ داعیہ ڈاکٹر اسما علی (کلپنا) سے ایک ملاقات",
+        "title_english": "An Interview with a Revert Caller Dr. Asma Ali (Kalpana)",
+        "title_arabic": "لقاء مع الداعية المهاجرة الدكتورة أسماء علي (كالبانا)",
+        "title_roman_urdu": "Ek Muhajira Daiya Dr. Asma Ali (Kalpana) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 93,
+        "pdf_page": 93,
+        "image": "pages/page-0093.webp"
+      },
+      {
+        "title_urdu": "ایک بالکل امی اور مخلص داعیہ فاطمہ سے انٹرویو",
+        "title_english": "An Interview with an Unlettered and Sincere Caller Fatima",
+        "title_arabic": "لقاء مع الداعية المخلصة فاطمة",
+        "title_roman_urdu": "Ek Bilkul Ummi Aur Mukhlis Daiya Fatima Se Interview",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 105,
+        "pdf_page": 105,
+        "image": "pages/page-0105.webp"
+      },
+      {
+        "title_urdu": "ایک بھگوان جو انسان بن گیا: محمد محب اللہ (سوامی آنندہ)",
+        "title_english": "A God Who Became Human: Muhammad Muhibbullah (Swami Ananda)",
+        "title_arabic": "من إله إلى إنسان: محمد محب الله (سوامي أناندا)",
+        "title_roman_urdu": "Ek Bhagwan Jo Insaan Ban Gaya: Muhammad Muhibbullah (Swami Ananda)",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 114,
+        "pdf_page": 114,
+        "image": "pages/page-0114.webp"
+      },
+      {
+        "title_urdu": "مولوی محمد یونس صاحب (سبھاش شنکر لال) سے ایک ملاقات",
+        "title_english": "An Interview with Maulvi Muhammad Yunus (Subhash Shankar Lal)",
+        "title_arabic": "لقاء مع المولوي محمد يونس (سوبهاش شانكار لال)",
+        "title_roman_urdu": "Maulvi Muhammad Yunus Sahib (Subhash Shankar Lal) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 132,
+        "pdf_page": 132,
+        "image": "pages/page-0132.webp"
+      },
+      {
+        "title_urdu": "جناب محمد طہٰ (جونی) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Taha (Johnny)",
+        "title_arabic": "لقاء مع السيد محمد طه (جوني)",
+        "title_roman_urdu": "Janab Muhammad Taha (Johnny) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 142,
+        "pdf_page": 142,
+        "image": "pages/page-0142.webp"
+      },
+      {
+        "title_urdu": "محترمہ کملا ثریا (کملا داس) سے ایک انٹرویو",
+        "title_english": "An Interview with Mrs. Kamala Surayya (Kamala Das)",
+        "title_arabic": "لقاء مع السيدة كمالا ثريا (كمالاس داس)",
+        "title_roman_urdu": "Mohtarma Kamala Surayya (Kamala Das) Se Ek Interview",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 150,
+        "pdf_page": 150,
+        "image": "pages/page-0150.webp"
+      },
+      {
+        "title_urdu": "مائیکل جیکسن کے بھائی جرمین جیکسن سے انٹرویو",
+        "title_english": "Interview with Michael Jackson's Brother Jermaine Jackson",
+        "title_arabic": "لقاء مع جيرمين جاكسون شقيق مايكل جاكسون",
+        "title_roman_urdu": "Michael Jackson Ke Bhai Jermaine Jackson Se Interview",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 159,
+        "pdf_page": 159,
+        "image": "pages/page-0159.webp"
+      },
+      {
+        "title_urdu": "مائیکل جیکسن (میکائیل) کا قبول اسلام",
+        "title_english": "Acceptance of Islam by Michael Jackson (Mikaeel)",
+        "title_arabic": "إسلام مايكل جاكسون (ميكائيل)",
+        "title_roman_urdu": "Michael Jackson (Mikaeel) Ka Qubool-e-Islam",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 165,
+        "pdf_page": 165,
+        "image": "pages/page-0165.webp"
+      },
+      {
+        "title_urdu": "محمد یوسف (یوسف یوحنا) کا قبول اسلام",
+        "title_english": "Acceptance of Islam by Muhammad Yousuf (Yousuf Youhana)",
+        "title_arabic": "إسلام محمد يوسف (يوسف يوحنا)",
+        "title_roman_urdu": "Muhammad Yousuf (Yousuf Youhana) Ka Qubool-e-Islam",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 171,
+        "pdf_page": 171,
+        "image": "pages/page-0171.webp"
+      },
+      {
+        "title_urdu": "ایک نوجوان محمد ہاشم (پرساد سنگھ) سے ملاقات",
+        "title_english": "An Interview with a Young Man Muhammad Hashim (Prasad Singh)",
+        "title_arabic": "لقاء مع الشاب محمد هاشم (براساد سينغ)",
+        "title_roman_urdu": "Ek Naujawan Muhammad Hashim (Prasad Singh) Se Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 178,
+        "pdf_page": 178,
+        "image": "pages/page-0178.webp"
+      },
+      {
+        "title_urdu": "ایک امریکی مہاجرہ بچی سارہ سے انٹرویو",
+        "title_english": "An Interview with an American Revert Girl Sarah",
+        "title_arabic": "لقاء مع الفتاة الأمريكية المهاجرة سارة",
+        "title_roman_urdu": "Ek Amreeki Muhajira Bachi Sarah Se Interview",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 184,
+        "pdf_page": 184,
+        "image": "pages/page-0184.webp"
+      },
+      {
+        "title_urdu": "کولن چیک سے ایک گفتگو",
+        "title_english": "A Conversation with Colin Cheek",
+        "title_arabic": "حوار مع كولين تشيك",
+        "title_roman_urdu": "Colin Cheek Se Ek Guftagu",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 190,
+        "pdf_page": 190,
+        "image": "pages/page-0190.webp"
+      },
+      {
+        "title_urdu": "محمد داؤد (فادر مارکس، اڑیسہ) سے انٹرویو",
+        "title_english": "An Interview with Muhammad Dawood (Father Marcus, Odisha)",
+        "title_arabic": "لقاء مع محمد داؤود (الأب ماركس، أوديشا)",
+        "title_roman_urdu": "Muhammad Dawood (Father Marcus, Odisha) Se Interview",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 199,
+        "pdf_page": 199,
+        "image": "pages/page-0199.webp"
+      },
+      {
+        "title_urdu": "جناب اقبال احمد (مہاجر) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Iqbal Ahmad (Muhajir)",
+        "title_arabic": "لقاء مع السيد إقبال أحمد (مهاجر)",
+        "title_roman_urdu": "Janab Iqbal Ahmad (Muhajir) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 209,
+        "pdf_page": 209,
+        "image": "pages/page-0209.webp"
+      },
+      {
+        "title_urdu": "ایک مہاجر بھائی عبیداللہ (ونود کمار گوئل) سے ایک ملاقات",
+        "title_english": "An Interview with Revert Brother Ubaidullah (Vinod Kumar Goel)",
+        "title_arabic": "لقاء مع الأخ المهاجر عبيد الله (فينود كومار غويل)",
+        "title_roman_urdu": "Ek Muhajir Bhai Ubaidullah (Vinod Kumar Goel) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 217,
+        "pdf_page": 217,
+        "image": "pages/page-0217.webp"
+      },
+      {
+        "title_urdu": "محمد اقبال ایڈوکیٹ (راجندر ملک) سے ایک ملاقات",
+        "title_english": "An Interview with Muhammad Iqbal Advocate (Rajendra Malik)",
+        "title_arabic": "لقاء مع المحامي محمد إقبال (راجيندرا مالك)",
+        "title_roman_urdu": "Muhammad Iqbal Advocate (Rajendra Malik) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 229,
+        "pdf_page": 229,
+        "image": "pages/page-0229.webp"
+      },
+      {
+        "title_urdu": "بھائی محمد رئیس (رمیش کمار) سے ایک ملاقات",
+        "title_english": "An Interview with Brother Muhammad Raees (Ramesh Kumar)",
+        "title_arabic": "لقاء مع الأخ محمد رئيس (راميش كومار)",
+        "title_roman_urdu": "Bhai Muhammad Raees (Ramesh Kumar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 240,
+        "pdf_page": 240,
+        "image": "pages/page-0240.webp"
+      },
+      {
+        "title_urdu": "سلمان صدیقی (ارون کمار) سے ایک ملاقات",
+        "title_english": "An Interview with Salman Siddiqui (Arun Kumar)",
+        "title_arabic": "لقاء مع سلمان صديقي (أرون كومار)",
+        "title_roman_urdu": "Salman Siddiqui (Arun Kumar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 252,
+        "pdf_page": 252,
+        "image": "pages/page-0252.webp"
+      },
+      {
+        "title_urdu": "ماہنامہ ارمغان کا مختصر تعارف",
+        "title_english": "Brief Introduction to Monthly Armaghan",
+        "title_arabic": "تعريف موجز بمجلة أرمغان الشهرية",
+        "title_roman_urdu": "Mahnama Armaghan Ka Mukhtasar Taaruf",
+        "level": 1,
+        "type": "appendix",
+        "printed_page": 260,
+        "pdf_page": 260,
+        "image": "pages/page-0260.webp"
+      }
+    ]
+  },
+  "naseem-e-hidayat-ke-jhonke-vol-05": {
+    "page_offset": 0,
+    "toc": [
+      {
+        "title_urdu": "عرض مرتب",
+        "title_english": "Compiler's Note",
+        "title_arabic": "كلمة المرتب",
+        "title_roman_urdu": "Arz-e-Murattib",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 5,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "مقدمہ: داعیٔ اسلام حضرت مولانا محمد کلیم صدیقی صاحب حفظہ اللہ",
+        "title_english": "Introduction: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui (Hafizahullah)",
+        "title_arabic": "مقدمة: داعي الإسلام فضيلة الشيخ محمد كليم الصديقي حفظه الله",
+        "title_roman_urdu": "Muqaddama: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui Sahib Hafizahullah",
+        "level": 1,
+        "type": "introduction",
+        "printed_page": 7,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "تقریظ: شیخ الاسلام حضرت مولانا مفتی محمد تقی عثمانی صاحب",
+        "title_english": "Endorsement: Shaykh-ul-Islam Hazrat Maulana Mufti Muhammad Taqi Usmani",
+        "title_arabic": "تقريظ: شيخ الإسلام المفتي محمد تقي العثماني حفظه الله",
+        "title_roman_urdu": "Taqreez: Shaykh-ul-Islam Hazrat Maulana Mufti Muhammad Taqi Usmani Sahib",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 11,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "تقریظ: محدث العصر شیخ محمد عوامہ حفظہ اللہ مدینہ منورہ",
+        "title_english": "Endorsement: Muhaddith al-Asr Shaykh Muhammad Awwamah (Hafizahullah), Madinah",
+        "title_arabic": "تقريظ: محدث العصر الشيخ محمد عوامة حفظه الله المدينة المنورة",
+        "title_roman_urdu": "Taqreez: Muhaddith-ul-Asr Shaykh Muhammad Awwamah Hafizahullah Madina Munawwara",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 14,
+        "pdf_page": 14,
+        "image": "pages/page-0014.webp"
+      },
+      {
+        "title_urdu": "تقریظ: مولانا وصی سلیمان صاحب ندوی مدظلہ",
+        "title_english": "Endorsement: Maulana Wasi Sulaiman Nadwi",
+        "title_arabic": "تقريظ: فضيلة الشيخ وصي سليمان الندوي حفظه الله",
+        "title_roman_urdu": "Taqreez: Maulana Wasi Sulaiman Sahib Nadwi",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 20,
+        "pdf_page": 20,
+        "image": "pages/page-0020.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا سید محمد شاہد صاحب سہارنپوری مدظلہ العالی",
+        "title_english": "Review: Hazrat Maulana Sayyid Muhammad Shahid Saharanpuri",
+        "title_arabic": "تعليق: فضيلة الشيخ سيد محمد شاهد السهارنفوري حفظه الله",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Sayyid Muhammad Shahid Sahib Saharanpuri",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 23,
+        "pdf_page": 23,
+        "image": "pages/page-0023.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا مفتی محمد شعیب صاحب مظاہر علوم سہارنپور",
+        "title_english": "Review: Hazrat Maulana Mufti Muhammad Shoaib, Mazahir Uloom Saharanpur",
+        "title_arabic": "تعليق: فضيلة المفتي محمد شعيب مظاهر علوم سهارنفور",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Mufti Muhammad Shoaib Sahib Mazahir Uloom Saharanpur",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 24,
+        "pdf_page": 24,
+        "image": "pages/page-0024.webp"
+      },
+      {
+        "title_urdu": "آئیے عہد وفا تازہ کریں",
+        "title_english": "Let Us Renew the Pledge of Fidelity",
+        "title_arabic": "تعالوا نجدد عهد الوفاء",
+        "title_roman_urdu": "Aaiye Ahd-e-Wafa Taza Karein",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 25,
+        "pdf_page": 25,
+        "image": "pages/page-0025.webp"
+      },
+      {
+        "title_urdu": "جناب مزمل بھائی (سومن ویر) سے ایک ملاقات",
+        "title_english": "An Interview with Muzammil Bhai (Soman Veer)",
+        "title_arabic": "لقاء مع الأخ مزمل (سومان فير)",
+        "title_roman_urdu": "Janab Muzammil Bhai (Soman Veer) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 28,
+        "pdf_page": 28,
+        "image": "pages/page-0028.webp"
+      },
+      {
+        "title_urdu": "انجینئر عبدالاحد صاحب (پرمود کمار کھرانہ) سے ایک ملاقات",
+        "title_english": "An Interview with Engineer Abdul Ahad (Pramod Kumar Khurana)",
+        "title_arabic": "لقاء مع المهندس عبد الأحد (برامود كومار خورانا)",
+        "title_roman_urdu": "Engineer Abdul Ahad Sahib (Pramod Kumar Khurana) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 43,
+        "pdf_page": 43,
+        "image": "pages/page-0043.webp"
+      },
+      {
+        "title_urdu": "ماسٹر عبداللہ صاحب (ٹھاکرے) سے ایک ملاقات",
+        "title_english": "An Interview with Master Abdullah (Thackeray)",
+        "title_arabic": "لقاء مع الأستاذ عبد الله (ثاكري)",
+        "title_roman_urdu": "Master Abdullah Sahib (Thackeray) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 53,
+        "pdf_page": 53,
+        "image": "pages/page-0053.webp"
+      },
+      {
+        "title_urdu": "ماسٹر محمد اسعد صاحب (ریوتی شرن شکل) سے ایک ملاقات",
+        "title_english": "An Interview with Master Muhammad Asad (Revati Sharan Shukla)",
+        "title_arabic": "لقاء مع الأستاذ محمد أسعد (ريفاتي شاران شوكلا)",
+        "title_roman_urdu": "Master Muhammad Asad Sahib (Revati Sharan Shukla) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 63,
+        "pdf_page": 63,
+        "image": "pages/page-0063.webp"
+      },
+      {
+        "title_urdu": "محترمہ مومنہ تبسم عبدالکریم (ارچنا) سے ایک ملاقات",
+        "title_english": "An Interview with Mrs. Momina Tabassum Abdul Karim (Archana)",
+        "title_arabic": "لقاء مع السيدة مؤمنة تبسم عبد الكريم (أرتشانا)",
+        "title_roman_urdu": "Mohtarma Momina Tabassum Abdul Karim (Archana) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 73,
+        "pdf_page": 73,
+        "image": "pages/page-0073.webp"
+      },
+      {
+        "title_urdu": "حسینہ بیگم (راج کماری) کے قبول اسلام کی ایمان افروز روداد",
+        "title_english": "Faith-Reviving Account of Haseena Begum's (Rajkumari) Acceptance of Islam",
+        "title_arabic": "قصة إسلام حسينة بيغوم (راجكوماري) المفعمة بالإيمان",
+        "title_roman_urdu": "Haseena Begum (Rajkumari) Ke Qubool-e-Islam Ki Iman Afroz Roodad",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 81,
+        "pdf_page": 81,
+        "image": "pages/page-0081.webp"
+      },
+      {
+        "title_urdu": "جناب عبداللہ پٹیل سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Abdullah Patel",
+        "title_arabic": "لقاء مع السيد عبد الله باتيل",
+        "title_roman_urdu": "Janab Abdullah Patel Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 89,
+        "pdf_page": 89,
+        "image": "pages/page-0089.webp"
+      },
+      {
+        "title_urdu": "محترمہ عفیفہ بہن (پریتی) سے ایک ملاقات",
+        "title_english": "An Interview with Sister Afifa (Preeti)",
+        "title_arabic": "لقاء مع الأخت عفيفة (بريتي)",
+        "title_roman_urdu": "Mohtarma Afifa Behan (Preeti) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 100,
+        "pdf_page": 100,
+        "image": "pages/page-0100.webp"
+      },
+      {
+        "title_urdu": "بھائی محمد نعیم الدین سے ایک ملاقات",
+        "title_english": "An Interview with Brother Muhammad Naeemuddin",
+        "title_arabic": "لقاء مع الأخ محمد نعيم الدين",
+        "title_roman_urdu": "Bhai Muhammad Naeemuddin Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 110,
+        "pdf_page": 110,
+        "image": "pages/page-0110.webp"
+      },
+      {
+        "title_urdu": "ڈاکٹر محمد احمد (گوتم داس) سے ایک ملاقات",
+        "title_english": "An Interview with Dr. Muhammad Ahmad (Gautam Das)",
+        "title_arabic": "لقاء مع الدكتور محمد أحمد (غوتام داس)",
+        "title_roman_urdu": "Dr. Muhammad Ahmad (Gautam Das) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 121,
+        "pdf_page": 121,
+        "image": "pages/page-0121.webp"
+      },
+      {
+        "title_urdu": "جناب جاوید احمد (جوگیندر اشش پٹیل) سے ایک دلچسپ ملاقات",
+        "title_english": "An Interesting Interview with Mr. Javed Ahmad (Joginder Ashish Patel)",
+        "title_arabic": "لقاء شيق مع السيد جاويد أحمد (جوغيندرا أشيش باتيل)",
+        "title_roman_urdu": "Janab Javed Ahmad (Joginder Ashish Patel) Se Ek Dilchasp Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 128,
+        "pdf_page": 128,
+        "image": "pages/page-0128.webp"
+      },
+      {
+        "title_urdu": "مسعود احمد صاحب سے ایک ملاقات",
+        "title_english": "An Interview with Masood Ahmad Sahib",
+        "title_arabic": "لقاء مع السيد مسعود أحمد",
+        "title_roman_urdu": "Masood Ahmad Sahib Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 139,
+        "pdf_page": 139,
+        "image": "pages/page-0139.webp"
+      },
+      {
+        "title_urdu": "جناب محمد عمر (پون کمار کیوٹ) کا جیل سے لکھا گیا مکتوب",
+        "title_english": "A Letter Written from Prison by Muhammad Umar (Pawan Kumar Kewat)",
+        "title_arabic": "رسالة من السجن كتبها محمد عمر (باوان كومار كيوات)",
+        "title_roman_urdu": "Janab Muhammad Umar (Pawan Kumar Kewat) Ka Jail Se Likha Gaya Maktoob",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 150,
+        "pdf_page": 150,
+        "image": "pages/page-0150.webp"
+      },
+      {
+        "title_urdu": "جناب ہارون صاحب سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Haroon Sahib",
+        "title_arabic": "لقاء مع السيد هارون",
+        "title_roman_urdu": "Janab Haroon Sahib Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 158,
+        "pdf_page": 158,
+        "image": "pages/page-0158.webp"
+      },
+      {
+        "title_urdu": "محترمہ زینب انجم (ریکھا لہا سے) سے ایک ملاقات",
+        "title_english": "An Interview with Mrs. Zainab Anjum (Rekha Lhase)",
+        "title_arabic": "لقاء مع السيدة زينب أنجم (ريخا لاسي)",
+        "title_roman_urdu": "Mohtarma Zainab Anjum (Rekha Lhase) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 169,
+        "pdf_page": 169,
+        "image": "pages/page-0169.webp"
+      },
+      {
+        "title_urdu": "جناب شفیق احمد (راج کمار گپتا) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Shafiq Ahmad (Raj Kumar Gupta)",
+        "title_arabic": "لقاء مع السيد شفيق أحمد (راج كومار غوبتا)",
+        "title_roman_urdu": "Janab Shafiq Ahmad (Raj Kumar Gupta) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 177,
+        "pdf_page": 177,
+        "image": "pages/page-0177.webp"
+      },
+      {
+        "title_urdu": "محمد اسعد پٹیل سے ایک ملاقات",
+        "title_english": "An Interview with Muhammad Asad Patel",
+        "title_arabic": "لقاء مع محمد أسعد باتيل",
+        "title_roman_urdu": "Muhammad Asad Patel Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 189,
+        "pdf_page": 189,
+        "image": "pages/page-0189.webp"
+      },
+      {
+        "title_urdu": "ڈاکٹر محمد یوسف (سنیل کمار) سے ایک ملاقات",
+        "title_english": "An Interview with Dr. Muhammad Yousuf (Sunil Kumar)",
+        "title_arabic": "لقاء مع الدكتور محمد يوسف (سونيل كومار)",
+        "title_roman_urdu": "Dr. Muhammad Yousuf (Sunil Kumar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 202,
+        "pdf_page": 202,
+        "image": "pages/page-0202.webp"
+      },
+      {
+        "title_urdu": "نورالامین بھائی (اشوک کمار سوم) سے ایک ملاقات",
+        "title_english": "An Interview with Noor-ul-Ameen Bhai (Ashok Kumar Som)",
+        "title_arabic": "لقاء مع الأخ نور الأمين (أشوك كومار سوم)",
+        "title_roman_urdu": "Noor-ul-Ameen Bhai (Ashok Kumar Som) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 211,
+        "pdf_page": 211,
+        "image": "pages/page-0211.webp"
+      },
+      {
+        "title_urdu": "عبدالعزیز صاحب (پیر کھلائی ناتھ) سے ایک ملاقات",
+        "title_english": "An Interview with Abdul Aziz Sahib (Pir Khilai Nath)",
+        "title_arabic": "لقاء مع السيد عبد العزيز (بير خيلاي ناث)",
+        "title_roman_urdu": "Abdul Aziz Sahib (Pir Khilai Nath) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 222,
+        "pdf_page": 222,
+        "image": "pages/page-0222.webp"
+      },
+      {
+        "title_urdu": "نوراللہ جی (اوم پرکاش) سے ایک ملاقات",
+        "title_english": "An Interview with Noorullah Ji (Om Prakash)",
+        "title_arabic": "لقاء مع نور الله جي (أوم براكاش)",
+        "title_roman_urdu": "Noorullah Ji (Om Prakash) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 229,
+        "pdf_page": 229,
+        "image": "pages/page-0229.webp"
+      },
+      {
+        "title_urdu": "ماہنامہ ارمغان کا مختصر تعارف",
+        "title_english": "Brief Introduction to Monthly Armaghan",
+        "title_arabic": "تعريف موجز بمجلة أرمغان الشهرية",
+        "title_roman_urdu": "Mahnama Armaghan Ka Mukhtasar Taaruf",
+        "level": 1,
+        "type": "appendix",
+        "printed_page": 235,
+        "pdf_page": 235,
+        "image": "pages/page-0235.webp"
+      }
+    ]
+  },
+  "naseem-e-hidayat-ke-jhonke-vol-06": {
+    "page_offset": 2,
+    "toc": [
+      {
+        "title_urdu": "عرض مرتب",
+        "title_english": "Compiler's Note",
+        "title_arabic": "كلمة المرتب",
+        "title_roman_urdu": "Arz-e-Murattib",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 3,
+        "pdf_page": 5,
+        "image": "pages/page-0005.webp"
+      },
+      {
+        "title_urdu": "مقدمہ: داعیٔ اسلام حضرت مولانا محمد کلیم صدیقی صاحب حفظہ اللہ",
+        "title_english": "Introduction: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui (Hafizahullah)",
+        "title_arabic": "مقدمة: داعي الإسلام فضيلة الشيخ محمد كليم الصديقي حفظه الله",
+        "title_roman_urdu": "Muqaddama: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui Sahib Hafizahullah",
+        "level": 1,
+        "type": "introduction",
+        "printed_page": 5,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "پیش لفظ: شیخ الاسلام حضرت مولانا مفتی محمد تقی عثمانی صاحب",
+        "title_english": "Foreword: Shaykh-ul-Islam Hazrat Maulana Mufti Muhammad Taqi Usmani",
+        "title_arabic": "تصدير: شيخ الإسلام المفتي محمد تقي العثماني حفظه الله",
+        "title_roman_urdu": "Pesh Lafz: Shaykh-ul-Islam Hazrat Maulana Mufti Muhammad Taqi Usmani Sahib",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 9,
+        "pdf_page": 11,
+        "image": "pages/page-0011.webp"
+      },
+      {
+        "title_urdu": "تقریظ: محدث العصر شیخ محمد عوامہ حفظہ اللہ مدینہ منورہ",
+        "title_english": "Endorsement: Muhaddith al-Asr Shaykh Muhammad Awwamah (Hafizahullah), Madinah",
+        "title_arabic": "تقريظ: محدث العصر الشيخ محمد عوامة حفظه الله المدينة المنورة",
+        "title_roman_urdu": "Taqreez: Muhaddith-ul-Asr Shaykh Muhammad Awwamah Hafizahullah Madina Munawwara",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 12,
+        "pdf_page": 14,
+        "image": "pages/page-0014.webp"
+      },
+      {
+        "title_urdu": "تقریظ: مولانا وصی سلیمان صاحب ندوی مدظلہ",
+        "title_english": "Endorsement: Maulana Wasi Sulaiman Nadwi",
+        "title_arabic": "تقريظ: فضيلة الشيخ وصي سليمان الندوي حفظه الله",
+        "title_roman_urdu": "Taqreez: Maulana Wasi Sulaiman Sahib Nadwi",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 18,
+        "pdf_page": 20,
+        "image": "pages/page-0020.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا سید محمد شاہد صاحب سہارنپوری مدظلہ العالی",
+        "title_english": "Review: Hazrat Maulana Sayyid Muhammad Shahid Saharanpuri",
+        "title_arabic": "تعليق: فضيلة الشيخ سيد محمد شاهد السهارنفوري حفظه الله",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Sayyid Muhammad Shahid Sahib Saharanpuri",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 21,
+        "pdf_page": 23,
+        "image": "pages/page-0023.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا مفتی محمد شعیب صاحب مظاہر علوم سہارنپور",
+        "title_english": "Review: Hazrat Maulana Mufti Muhammad Shoaib, Mazahir Uloom Saharanpur",
+        "title_arabic": "تعليق: فضيلة المفتي محمد شعيب مظاهر علوم سهارنفور",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Mufti Muhammad Shoaib Sahib Mazahir Uloom Saharanpur",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 22,
+        "pdf_page": 24,
+        "image": "pages/page-0024.webp"
+      },
+      {
+        "title_urdu": "آئیے عہد وفا تازہ کریں",
+        "title_english": "Let Us Renew the Pledge of Fidelity",
+        "title_arabic": "تعالوا نجدد عهد الوفاء",
+        "title_roman_urdu": "Aaiye Ahd-e-Wafa Taza Karein",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 23,
+        "pdf_page": 25,
+        "image": "pages/page-0025.webp"
+      },
+      {
+        "title_urdu": "مولوی محمد عمیر (کل دیپ سنگھ) سے ایک ملاقات",
+        "title_english": "An Interview with Maulvi Muhammad Umair (Kuldeep Singh)",
+        "title_arabic": "لقاء مع المولوي محمد عمير (كولديب سينغ)",
+        "title_roman_urdu": "Maulvi Muhammad Umair (Kuldeep Singh) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 26,
+        "pdf_page": 28,
+        "image": "pages/page-0028.webp"
+      },
+      {
+        "title_urdu": "عمر فاروق صاحب (مہاجر) سے ایک ملاقات",
+        "title_english": "An Interview with Umar Farooq Sahib (Muhajir)",
+        "title_arabic": "لقاء مع السيد عمر فاروق (مهاجر)",
+        "title_roman_urdu": "Umar Farooq Sahib (Muhajir) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 38,
+        "pdf_page": 40,
+        "image": "pages/page-0040.webp"
+      },
+      {
+        "title_urdu": "بھائی سلیمان (ابھیشیک وشوکرما) سے ایک ملاقات",
+        "title_english": "An Interview with Brother Sulaiman (Abhishek Vishwakarma)",
+        "title_arabic": "لقاء مع الأخ سليمان (أبيشيك فيشواكارما)",
+        "title_roman_urdu": "Bhai Sulaiman (Abhishek Vishwakarma) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 50,
+        "pdf_page": 52,
+        "image": "pages/page-0052.webp"
+      },
+      {
+        "title_urdu": "فاطمہ بہن (لکشمی بائی) سے ایک چشم کشا ملاقات",
+        "title_english": "An Eye-Opening Interview with Sister Fatima (Lakshmi Bai)",
+        "title_arabic": "لقاء مؤثر مع الأخت فاطمة (لاكشمي باي)",
+        "title_roman_urdu": "Fatima Behan (Lakshmi Bai) Se Ek Chashm Kusha Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 64,
+        "pdf_page": 66,
+        "image": "pages/page-0066.webp"
+      },
+      {
+        "title_urdu": "اصغر علی (چھوٹو سنگھ) سے ایک چشم کشا ملاقات",
+        "title_english": "An Eye-Opening Interview with Asghar Ali (Chhotu Singh)",
+        "title_arabic": "لقاء مؤثر مع أصغر علي (تشوتو سينغ)",
+        "title_roman_urdu": "Asghar Ali (Chhotu Singh) Se Ek Chashm Kusha Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 78,
+        "pdf_page": 80,
+        "image": "pages/page-0080.webp"
+      },
+      {
+        "title_urdu": "جناب محمد سمیر (منوج کمار شرما) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Sameer (Manoj Kumar Sharma)",
+        "title_arabic": "لقاء مع السيد محمد سمير (مانوج كومار شارما)",
+        "title_roman_urdu": "Janab Muhammad Sameer (Manoj Kumar Sharma) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 91,
+        "pdf_page": 93,
+        "image": "pages/page-0093.webp"
+      },
+      {
+        "title_urdu": "داؤد موسیٰ (پیٹ کاک) کے قبول اسلام کی ایمان افروز روداد",
+        "title_english": "Faith-Reviving Account of Dawood Musa's (Peacock) Acceptance of Islam",
+        "title_arabic": "قصة إسلام داؤود موسى (بيكوك) المفعمة بالإيمان",
+        "title_roman_urdu": "Dawood Musa (Peacock) Ke Qubool-e-Islam Ki Iman Afroz Roodad",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 105,
+        "pdf_page": 107,
+        "image": "pages/page-0107.webp"
+      },
+      {
+        "title_urdu": "جناب محمد شکیل (سنیل جوشی) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Shakeel (Sunil Joshi)",
+        "title_arabic": "لقاء مع السيد محمد شكيل (سونيل جوشي)",
+        "title_roman_urdu": "Janab Muhammad Shakeel (Sunil Joshi) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 112,
+        "pdf_page": 114,
+        "image": "pages/page-0114.webp"
+      },
+      {
+        "title_urdu": "عبدالرحمن بھائی (مہاجر) سے ایک ملاقات",
+        "title_english": "An Interview with Abdur Rahman Bhai (Muhajir)",
+        "title_arabic": "لقاء مع الأخ عبد الرحمن (مهاجر)",
+        "title_roman_urdu": "Abdur Rahman Bhai (Muhajir) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 124,
+        "pdf_page": 126,
+        "image": "pages/page-0126.webp"
+      },
+      {
+        "title_urdu": "محمد فاروق اعظم (سکھ رام) سے ایک ملاقات",
+        "title_english": "An Interview with Muhammad Farooq Azam (Sukh Ram)",
+        "title_arabic": "لقاء مع محمد فاروق أعظم (سوخ رام)",
+        "title_roman_urdu": "Muhammad Farooq Azam (Sukh Ram) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 136,
+        "pdf_page": 138,
+        "image": "pages/page-0138.webp"
+      },
+      {
+        "title_urdu": "جناب نورالاسلام (پریم انکش شیکھر ادھیکاری) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Noor-ul-Islam (Prem Ankush Shekhar Adhikari)",
+        "title_arabic": "لقاء مع السيد نور الإسلام (بريم أنكوش شيخار أديكاري)",
+        "title_roman_urdu": "Janab Noor-ul-Islam (Prem Ankush Shekhar Adhikari) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 147,
+        "pdf_page": 149,
+        "image": "pages/page-0149.webp"
+      },
+      {
+        "title_urdu": "جناب محمد خلیل (انل کمار) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Khalil (Anil Kumar)",
+        "title_arabic": "لقاء مع السيد محمد خليل (أنيل كومار)",
+        "title_roman_urdu": "Janab Muhammad Khalil (Anil Kumar) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 170,
+        "pdf_page": 172,
+        "image": "pages/page-0172.webp"
+      },
+      {
+        "title_urdu": "جناب احمد راٹھور (امیت راجپوت راٹھور) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Ahmad Rathore (Amit Rajput Rathore)",
+        "title_arabic": "لقاء مع السيد أحمد راثور (أميت راجبوت راثور)",
+        "title_roman_urdu": "Janab Ahmad Rathore (Amit Rajput Rathore) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 181,
+        "pdf_page": 183,
+        "image": "pages/page-0183.webp"
+      },
+      {
+        "title_urdu": "جناب محمد علی (نتن آکودے) سے ایک ملاقات",
+        "title_english": "An Interview with Mr. Muhammad Ali (Nitin Akode)",
+        "title_arabic": "لقاء مع السيد محمد علي (نيتين أكودي)",
+        "title_roman_urdu": "Janab Muhammad Ali (Nitin Akode) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 191,
+        "pdf_page": 193,
+        "image": "pages/page-0193.webp"
+      },
+      {
+        "title_urdu": "جناب عبدالرحمن (ہرموہن مشرا) سے ملاقات",
+        "title_english": "An Interview with Mr. Abdur Rahman (Harmohan Mishra)",
+        "title_arabic": "لقاء مع السيد عبد الرحمن (هارموهان ميشرا)",
+        "title_roman_urdu": "Janab Abdur Rahman (Harmohan Mishra) Se Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 197,
+        "pdf_page": 199,
+        "image": "pages/page-0199.webp"
+      },
+      {
+        "title_urdu": "آسیہ بیگم (مہاجرہ) سے ایک ملاقات",
+        "title_english": "An Interview with Asiya Begum (Muhajira)",
+        "title_arabic": "لقاء مع آسية بيغوم (مهاجرة)",
+        "title_roman_urdu": "Asiya Begum (Muhajira) Se Ek Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 208,
+        "pdf_page": 210,
+        "image": "pages/page-0210.webp"
+      },
+      {
+        "title_urdu": "ایک جرمن ڈاکٹر الفرد ہوف مین کا قبول اسلام",
+        "title_english": "Acceptance of Islam by a German Doctor, Alfred Hofmann",
+        "title_arabic": "إسلام الطبيب الألماني ألفريد هوفمان",
+        "title_roman_urdu": "Ek German Doctor Alfred Hofmann Ka Qubool-e-Islam",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 219,
+        "pdf_page": 221,
+        "image": "pages/page-0221.webp"
+      },
+      {
+        "title_urdu": "جناب عطاء اللہ بھائی (دیا رام) سے ملاقات",
+        "title_english": "An Interview with Ataullah Bhai (Daya Ram)",
+        "title_arabic": "لقاء مع الأخ عطاء الله (دايا رام)",
+        "title_roman_urdu": "Janab Ataullah Bhai (Daya Ram) Se Mulaqat",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 232,
+        "pdf_page": 234,
+        "image": "pages/page-0234.webp"
+      },
+      {
+        "title_urdu": "ماہنامہ ارمغان کا مختصر تعارف",
+        "title_english": "Brief Introduction to Monthly Armaghan",
+        "title_arabic": "تعريف موجز بمجلة أرمغان الشهرية",
+        "title_roman_urdu": "Mahnama Armaghan Ka Mukhtasar Taaruf",
+        "level": 1,
+        "type": "appendix",
+        "printed_page": 240,
+        "pdf_page": 242,
+        "image": "pages/page-0242.webp"
+      }
+    ]
+  },
+  "naseem-e-hidayat-ke-jhonke-vol-07": {
+    "page_offset": 2,
+    "toc": [
+      {
+        "title_urdu": "عرض مرتب",
+        "title_english": "Compiler's Note",
+        "title_arabic": "كلمة المرتب",
+        "title_roman_urdu": "Arz-e-Murattib",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 5,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "مقدمہ: داعیٔ اسلام حضرت مولانا محمد کلیم صدیقی صاحب حفظہ اللہ",
+        "title_english": "Introduction: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui (Hafizahullah)",
+        "title_arabic": "مقدمة: داعي الإسلام فضيلة الشيخ محمد كليم الصديقي حفظه الله",
+        "title_roman_urdu": "Muqaddama: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui Sahib Hafizahullah",
+        "level": 1,
+        "type": "introduction",
+        "printed_page": 7,
+        "pdf_page": 9,
+        "image": "pages/page-0009.webp"
+      },
+      {
+        "title_urdu": "پیش لفظ: شیخ الاسلام حضرت مولانا مفتی محمد تقی عثمانی صاحب",
+        "title_english": "Foreword: Shaykh-ul-Islam Hazrat Maulana Mufti Muhammad Taqi Usmani",
+        "title_arabic": "تصدير: شيخ الإسلام المفتي محمد تقي العثماني حفظه الله",
+        "title_roman_urdu": "Pesh Lafz: Shaykh-ul-Islam Hazrat Maulana Mufti Muhammad Taqi Usmani Sahib",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 11,
+        "pdf_page": 13,
+        "image": "pages/page-0013.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا مفتی سعید احمد صاحب پالنپوری شیخ الحدیث دارالعلوم دیوبند",
+        "title_english": "Review: Hazrat Maulana Mufti Saeed Ahmad Palanpuri, Darul Uloom Deoband",
+        "title_arabic": "تعليق: فضيلة المفتي سعيد أحمد البالنبوري شيخ الحديث دار العلوم ديوبند",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Mufti Saeed Ahmad Sahib Palanpuri",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 13,
+        "pdf_page": 15,
+        "image": "pages/page-0015.webp"
+      },
+      {
+        "title_urdu": "تقریظ: محدث العصر شیخ محمد عوامہ حفظہ اللہ مدینہ منورہ",
+        "title_english": "Endorsement: Muhaddith al-Asr Shaykh Muhammad Awwamah (Hafizahullah), Madinah",
+        "title_arabic": "تقريظ: محدث العصر الشيخ محمد عوامة حفظه الله المدينة المنورة",
+        "title_roman_urdu": "Taqreez: Muhaddith-ul-Asr Shaykh Muhammad Awwamah Hafizahullah Madina Munawwara",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 17,
+        "pdf_page": 19,
+        "image": "pages/page-0019.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا سید محمد شاہد صاحب سہارنپوری مدظلہم",
+        "title_english": "Review: Hazrat Maulana Sayyid Muhammad Shahid Saharanpuri",
+        "title_arabic": "تعليق: فضيلة الشيخ سيد محمد شاهد السهارنفوري حفظه الله",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Sayyid Muhammad Shahid Sahib Saharanpuri",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 22,
+        "pdf_page": 24,
+        "image": "pages/page-0024.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا مفتی محمد شعیب صاحب مظاہر علوم سہارنپور",
+        "title_english": "Review: Hazrat Maulana Mufti Muhammad Shoaib, Mazahir Uloom Saharanpur",
+        "title_arabic": "تعليق: فضيلة المفتي محمد شعيب مظاهر علوم سهارنفور",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Mufti Muhammad Shoaib Sahib Mazahir Uloom Saharanpur",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 25,
+        "pdf_page": 27,
+        "image": "pages/page-0027.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا محمد حبیب الرحمن صاحب قاسمی مدظلہم",
+        "title_english": "Review: Hazrat Maulana Muhammad Habibur Rahman Qasmi",
+        "title_arabic": "تعليق: فضيلة الشيخ محمد حبيب الرحمن القاسمي حفظه الله",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Muhammad Habibur Rahman Sahib Qasmi",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 26,
+        "pdf_page": 28,
+        "image": "pages/page-0028.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا احمد میرٹھی قاسمی صاحب مدظلہم",
+        "title_english": "Review: Hazrat Maulana Ahmad Meeruthi Qasmi",
+        "title_arabic": "تعليق: فضيلة الشيخ أحمد الميرثي القاسمي حفظه الله",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Ahmad Meeruthi Qasmi Sahib",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 28,
+        "pdf_page": 30,
+        "image": "pages/page-0030.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا مفتی گلزار احمد صاحب مدظلہم",
+        "title_english": "Review: Hazrat Maulana Mufti Gulzar Ahmad",
+        "title_arabic": "تعليق: فضيلة المفتي غلزار أحمد حفظه الله",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Mufti Gulzar Ahmad Sahib",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 31,
+        "pdf_page": 33,
+        "image": "pages/page-0033.webp"
+      },
+      {
+        "title_urdu": "تقریظ: مولانا وصی سلیمان صاحب ندوی مدظلہ العالی",
+        "title_english": "Endorsement: Maulana Wasi Sulaiman Nadwi",
+        "title_arabic": "تقريظ: فضيلة الشيخ وصي سليمان الندوي حفظه الله",
+        "title_roman_urdu": "Taqreez: Maulana Wasi Sulaiman Sahib Nadwi",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 32,
+        "pdf_page": 34,
+        "image": "pages/page-0034.webp"
+      },
+      {
+        "title_urdu": "آئیے عہد وفا تازہ کریں",
+        "title_english": "Let Us Renew the Pledge of Fidelity",
+        "title_arabic": "تعالوا نجدد عهد الوفاء",
+        "title_roman_urdu": "Aaiye Ahd-e-Wafa Taza Karein",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 35,
+        "pdf_page": 37,
+        "image": "pages/page-0037.webp"
+      },
+      {
+        "title_urdu": "مسلمانوں کا رہن سہن پسند آیا اور میں مسلمان ہوگئی — محترمہ آرزو شاہ (رچنا سراگے) سے ایک ملاقات",
+        "title_english": "I Liked the Muslim Lifestyle and Became Muslim — Sister Arzoo Shah (Rachna Sarage)",
+        "title_arabic": "أعجبتني حياة المسلمين فأسلمت — لقاء مع الأخت آرزو شاه (راتشنا ساراغي)",
+        "title_roman_urdu": "Musalmanon Ka Rehan Sehan Pasand Aaya Aur Main Musalman Ho Gayi — Mohtarma Arzoo Shah (Rachna Sarage)",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 39,
+        "pdf_page": 41,
+        "image": "pages/page-0041.webp"
+      },
+      {
+        "title_urdu": "رمضان کی بہار دیکھ کر میں مسلمان ہوگیا — جناب محمد عبداللہ (تیرن پراری) سے ایک ملاقات",
+        "title_english": "Seeing the Beauty of Ramadan I Became Muslim — Mr. Muhammad Abdullah (Tiran Parari)",
+        "title_arabic": "رأيت بهجة رمضان فأسلمت — لقاء مع السيد محمد عبد الله (تيران باراري)",
+        "title_roman_urdu": "Ramazan Ki Bahar Dekh Kar Main Musalman Ho Gaya — Janab Muhammad Abdullah (Tiran Parari)",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 44,
+        "pdf_page": 46,
+        "image": "pages/page-0046.webp"
+      },
+      {
+        "title_urdu": "مجاہدہ کی بھٹی میں تپ کر میرا ایمان نکھرا — جناب حسن احمد (امت کمار) سے ایک ملاقات",
+        "title_english": "Through the Furnace of Struggle My Faith Shone — Mr. Hasan Ahmad (Amit Kumar)",
+        "title_arabic": "في أتون المجاهدة صفا إيماني — لقاء مع السيد حسن أحمد (أميت كومار)",
+        "title_roman_urdu": "Mujahida Ki Bhatti Mein Tap Kar Mera Iman Nikhra — Janab Hasan Ahmad (Amit Kumar)",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 53,
+        "pdf_page": 55,
+        "image": "pages/page-0055.webp"
+      },
+      {
+        "title_urdu": "اللہ سے ملاقات کے دو عمل ہیں ایک نماز دوسرے قرآن کی تلاوت — جناب محمد رضی صاحب سے ایک ملاقات",
+        "title_english": "Two Acts to Meet Allah: Prayer and Quran Recitation — Mr. Muhammad Razi",
+        "title_arabic": "عملان للقاء الله: الصلاة وتلاوة القرآن — لقاء مع السيد محمد رضي",
+        "title_roman_urdu": "Allah Se Mulaqat Ke Do Amal Hain Ek Namaz Doosre Quran Ki Tilawat — Janab Muhammad Razi Sahib",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 64,
+        "pdf_page": 66,
+        "image": "pages/page-0066.webp"
+      },
+      {
+        "title_urdu": "وہ خدا کیسے ہوسکتا ہے جس نے جھولے میں بندگی کا اقرار کیا — جناب محمد بلال (مسیح) سے ایک ملاقات",
+        "title_english": "How Can He Be God Who Confessed Servitude in the Cradle? — Mr. Muhammad Bilal (Masih)",
+        "title_arabic": "كيف يكون إلهاً من أقر بالعبودية في المهد — لقاء مع السيد محمد بلال (مسيح)",
+        "title_roman_urdu": "Woh Khuda Kaise Ho Sakta Hai Jis Ne Jhoole Mein Bandagi Ka Iqrar Kiya — Janab Muhammad Bilal (Masih)",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 76,
+        "pdf_page": 78,
+        "image": "pages/page-0078.webp"
+      },
+      {
+        "title_urdu": "اعجازِ قرآنی نے مجھے مسلمان بنادیا — فرانسیسی موسیقار کے قبول اسلام کی دلچسپ روداد",
+        "title_english": "Miracle of the Quran Made Me Muslim — French Musician's Story",
+        "title_arabic": "إعجاز القرآن أسلمني — قصة إسلام موسيقي فرنسي",
+        "title_roman_urdu": "Ijaz-e-Qurani Ne Mujhe Musalman Bana Diya — Francisi Moosiqar Ke Qubool-e-Islam Ki Roodad",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 87,
+        "pdf_page": 89,
+        "image": "pages/page-0089.webp"
+      },
+      {
+        "title_urdu": "اے لوگو! تمہارا رب اور تمہارا باپ ایک ہے — جناب بھائی سہیل احمد (سشیل کمار) سے ایک ملاقات",
+        "title_english": "O People! Your Lord and Father Are One — Brother Suhail Ahmad (Sushil Kumar)",
+        "title_arabic": "يا أيها الناس ربكم وأبوكم واحد — لقاء مع الأخ سهيل أحمد (سوشيل كومار)",
+        "title_roman_urdu": "Ae Logo! Tumhara Rab Aur Tumhara Baap Ek Hai — Janab Bhai Suhail Ahmad (Sushil Kumar)",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 94,
+        "pdf_page": 96,
+        "image": "pages/page-0096.webp"
+      },
+      {
+        "title_urdu": "رب سے بچھڑنے کے بعد اس سے تعلق نے بچھڑے بیوی بچوں کو ملادیا — جناب بھائی بشیر احمد (مشرا جی) سے ایک ملاقات",
+        "title_english": "Reconnecting with the Lord Reunited Me with My Family — Brother Bashir Ahmad (Mishra Ji)",
+        "title_arabic": "العودة إلى الله جمعت شملي بأسرتي — لقاء مع الأخ بشير أحمد (ميشرا جي)",
+        "title_roman_urdu": "Rab Se Bichharne Ke Baad Us Se Talluq Ne Bichhre Biwi Bachon Ko Mila Diya — Janab Bhai Bashir Ahmad (Mishra Ji)",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 104,
+        "pdf_page": 106,
+        "image": "pages/page-0106.webp"
+      },
+      {
+        "title_urdu": "مذاق میں پڑھا ہوا کلمہ بھی حقیقی بن گیا — جناب سلمان پٹیل سے ایک ملاقات",
+        "title_english": "Even the Kalima Recited in Jest Became Real — Mr. Salman Patel",
+        "title_arabic": "الشهادة التي نطقت بها مازحاً أصبحت حقيقة — لقاء مع السيد سلمان باتيل",
+        "title_roman_urdu": "Mazaq Mein Parha Hua Kalima Bhi Haqeeqi Ban Gaya — Janab Salman Patel",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 115,
+        "pdf_page": 117,
+        "image": "pages/page-0117.webp"
+      },
+      {
+        "title_urdu": "ملک کا قانون یہ ہے کہ دین بدلنے والوں کو روکنا قانوناً جرم ہے — جناب عبدالرحمن سے ایک ملاقات",
+        "title_english": "Stopping People from Choosing Their Faith Is Illegal — Mr. Abdur Rahman",
+        "title_arabic": "قانون البلاد يجرم منع من يغير دينه — لقاء مع السيد عبد الرحمن",
+        "title_roman_urdu": "Mulk Ka Qanoon Yeh Hai Ke Deen Badalne Walon Ko Rokna Qanoonan Jurm Hai — Janab Abdur Rahman",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 128,
+        "pdf_page": 130,
+        "image": "pages/page-0130.webp"
+      },
+      {
+        "title_urdu": "اللہ کے گھر کی خدمت اور اللہ کے کلام کے ادب نے ہمارے پورے گھرانے کو اسلام سے نواز دیا — جناب بھائی شمیم احمد سے ایک ملاقات",
+        "title_english": "Serving Allah's House and Respecting His Word Brought My Family to Islam — Brother Shamim Ahmad",
+        "title_arabic": "خدمة بيت الله وأدب كلامه هدى أسرتي كلها للإسلام — لقاء مع الأخ شميم أحمد",
+        "title_roman_urdu": "Allah Ke Ghar Ki Khidmat Aur Allah Ke Kalam Ke Adab Ne Hamare Poore Gharane Ko Islam Se Nawaz Diya — Shamim Ahmad",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 139,
+        "pdf_page": 141,
+        "image": "pages/page-0141.webp"
+      },
+      {
+        "title_urdu": "دعوت کا کام کرنے والوں میں سمندر جیسا دل چاہئے — جناب بھائی عبدالرحمن سے ایک ملاقات",
+        "title_english": "Callers to Islam Need a Heart as Vast as the Ocean — Brother Abdur Rahman",
+        "title_arabic": "الدعاة يحتاجون إلى قلب واسع كالبحر — لقاء مع الأخ عبد الرحمن",
+        "title_roman_urdu": "Dawat Ka Kaam Karne Walon Mein Samandar Jaisa Dil Chahiye — Janab Bhai Abdur Rahman",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 152,
+        "pdf_page": 154,
+        "image": "pages/page-0154.webp"
+      },
+      {
+        "title_urdu": "قادیانیوں کے تیسرے خلیفہ مرزا ناصر کے بیٹے مرزا احمد بلال کا قبول اسلام",
+        "title_english": "Acceptance of Islam by Mirza Ahmad Bilal, Son of Qadiani Third Khalifa Mirza Nasir",
+        "title_arabic": "إسلام ميرزا أحمد بلال ابن الخليفة الثالث للقاديانية ميرزا ناصر",
+        "title_roman_urdu": "Qadianiyon Ke Teesre Khalifa Mirza Nasir Ke Bete Mirza Ahmad Bilal Ka Qubool-e-Islam",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 166,
+        "pdf_page": 168,
+        "image": "pages/page-0168.webp"
+      },
+      {
+        "title_urdu": "حضرت عمر رضی اللہ عنہ کی طرح اسلام کی دولت ملی — جناب بھائی محمد عثمان سے ایک ملاقات",
+        "title_english": "Received the Wealth of Islam Like Hazrat Umar (RA) — Brother Muhammad Usman",
+        "title_arabic": "رزقت بنعمة الإسلام مثل سيدنا عمر رضي الله عنه — لقاء مع الأخ محمد عثمان",
+        "title_roman_urdu": "Hazrat Umar (RA) Ki Tarah Islam Ki Daulat Mili — Janab Bhai Muhammad Usman",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 175,
+        "pdf_page": 177,
+        "image": "pages/page-0177.webp"
+      },
+      {
+        "title_urdu": "کچرے میں ملی کتاب نے سیکڑوں کو جہنم سے بچالیا — جناب بھائی محمد ابراہیم سے ایک ملاقات",
+        "title_english": "A Book Found in Trash Saved Hundreds from Hell — Brother Muhammad Ibrahim",
+        "title_arabic": "كتاب وجدته في النفايات أنقذ المئات — لقاء مع الأخ محمد إبراهيم",
+        "title_roman_urdu": "Kachre Mein Mili Kitab Ne Saikron Ko Jahannam Se Bacha Liya — Janab Bhai Muhammad Ibrahim",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 188,
+        "pdf_page": 190,
+        "image": "pages/page-0190.webp"
+      },
+      {
+        "title_urdu": "اسلام ایک صاف ستھرا دین ہے — جناب پرویز مسیح سے ایک ملاقات",
+        "title_english": "Islam Is a Clean and Pure Religion — Mr. Parvez Masih",
+        "title_arabic": "الإسلام دين نقي طاهر — لقاء مع السيد برويز مسيح",
+        "title_roman_urdu": "Islam Ek Saaf Suthra Deen Hai — Janab Parvez Masih",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 196,
+        "pdf_page": 198,
+        "image": "pages/page-0198.webp"
+      },
+      {
+        "title_urdu": "بھگوان شنکر کی تلاش میں نکلے ہوئے کو اذان سن کر ہدایت ملی — جناب عبدالرحمن (ارون) سے ایک ملاقات",
+        "title_english": "Searching for Shiva, He Found Guidance Upon Hearing the Adhan — Mr. Abdur Rahman (Arun)",
+        "title_arabic": "خرج يبحث عن الإله شيفا فاهتدى بسماع الأذان — لقاء مع السيد عبد الرحمن (أرون)",
+        "title_roman_urdu": "Bhagwan Shankar Ki Talash Mein Nikle Hue Ko Azan Sun Kar Hidayat Mili — Janab Abdur Rahman (Arun)",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 206,
+        "pdf_page": 208,
+        "image": "pages/page-0208.webp"
+      },
+      {
+        "title_urdu": "آقا کا فرمان کہ جاؤ ہندوستان، ہوگیا تمہارے گھر کی ہدایت کا سامان — جناب محمد عمر سے ایک ملاقات",
+        "title_english": "The Master's Command: Go to India, Your Family's Guidance Is Arranged — Mr. Muhammad Umar",
+        "title_arabic": "أمر النبي بالذهاب إلى الهند فاهتدى أهلي — لقاء مع السيد محمد عمر",
+        "title_roman_urdu": "Aaqa Ka Farman Ke Jao Hindustan Ho Gaya Tumhare Ghar Ki Hidayat Ka Saman — Janab Muhammad Umar",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 215,
+        "pdf_page": 217,
+        "image": "pages/page-0217.webp"
+      },
+      {
+        "title_urdu": "ہمارے ملک کا قانون اسلام قبول کرنے والوں اور دعوت دینے والوں کے لئے بڑی رحمت ہے — محترمہ خدیجہ بہن سے ایک ملاقات",
+        "title_english": "Our Country's Law Is a Blessing for Reverts and Callers — Sister Khadija",
+        "title_arabic": "قانون بلدنا نعمة لمن أسلم وللدعاة — لقاء مع الأخت خديجة",
+        "title_roman_urdu": "Hamare Mulk Ka Qanoon Islam Qubool Karne Walon Aur Dawat Dene Walon Ke Liye Badi Rehmat Hai — Khadija Behan",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 229,
+        "pdf_page": 231,
+        "image": "pages/page-0231.webp"
+      },
+      {
+        "title_urdu": "ماہنامہ ارمغان کا مختصر تعارف",
+        "title_english": "Brief Introduction to Monthly Armaghan",
+        "title_arabic": "تعريف موجز بمجلة أرمغان الشهرية",
+        "title_roman_urdu": "Mahnama Armaghan Ka Mukhtasar Taaruf",
+        "level": 1,
+        "type": "appendix",
+        "printed_page": 242,
+        "pdf_page": 244,
+        "image": "pages/page-0244.webp"
+      },
+      {
+        "title_urdu": "دعوت و تبلیغ سے متعلق مفتی محمد روشن شاہ قاسمی کی مرتب کردہ کتابیں",
+        "title_english": "Books on Dawah & Tabligh Compiled by Mufti Muhammad Roshan Shah Qasmi",
+        "title_arabic": "مؤلفات المفتي محمد روشن شاه القاسمي في الدعوة والتبليغ",
+        "title_roman_urdu": "Dawat-o-Tabligh Se Mutalliq Mufti Muhammad Roshan Shah Qasmi Ki Murattab Karda Kitabein",
+        "level": 1,
+        "type": "appendix",
+        "printed_page": 243,
+        "pdf_page": 245,
+        "image": "pages/page-0245.webp"
+      }
+    ]
+  },
+  "naseem-e-hidayat-ke-jhonke-vol-08": {
+    "page_offset": 2,
+    "toc": [
+      {
+        "title_urdu": "عرض مرتب",
+        "title_english": "Compiler's Note",
+        "title_arabic": "كلمة المرتب",
+        "title_roman_urdu": "Arz-e-Murattib",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 5,
+        "pdf_page": 7,
+        "image": "pages/page-0007.webp"
+      },
+      {
+        "title_urdu": "مقدمہ: داعیٔ اسلام حضرت مولانا محمد کلیم صدیقی صاحب حفظہ اللہ",
+        "title_english": "Introduction: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui (Hafizahullah)",
+        "title_arabic": "مقدمة: داعي الإسلام فضيلة الشيخ محمد كليم الصديقي حفظه الله",
+        "title_roman_urdu": "Muqaddama: Dai-e-Islam Hazrat Maulana Muhammad Kaleem Siddiqui Sahib Hafizahullah",
+        "level": 1,
+        "type": "introduction",
+        "printed_page": 7,
+        "pdf_page": 9,
+        "image": "pages/page-0009.webp"
+      },
+      {
+        "title_urdu": "پیش لفظ: شیخ الاسلام حضرت مولانا مفتی محمد تقی عثمانی صاحب",
+        "title_english": "Foreword: Shaykh-ul-Islam Hazrat Maulana Mufti Muhammad Taqi Usmani",
+        "title_arabic": "تصدير: شيخ الإسلام المفتي محمد تقي العثماني حفظه الله",
+        "title_roman_urdu": "Pesh Lafz: Shaykh-ul-Islam Hazrat Maulana Mufti Muhammad Taqi Usmani Sahib",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 11,
+        "pdf_page": 13,
+        "image": "pages/page-0013.webp"
+      },
+      {
+        "title_urdu": "تقریظ: محدث العصر شیخ محمد عوامہ حفظہ اللہ مدینہ منورہ",
+        "title_english": "Endorsement: Muhaddith al-Asr Shaykh Muhammad Awwamah (Hafizahullah), Madinah",
+        "title_arabic": "تقريظ: محدث العصر الشيخ محمد عوامة حفظه الله المدينة المنورة",
+        "title_roman_urdu": "Taqreez: Muhaddith-ul-Asr Shaykh Muhammad Awwamah Hafizahullah Madina Munawwara",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 13,
+        "pdf_page": 15,
+        "image": "pages/page-0015.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا سید محمد شاہد صاحب سہارنپوری مدظلہم",
+        "title_english": "Review: Hazrat Maulana Sayyid Muhammad Shahid Saharanpuri",
+        "title_arabic": "تعليق: فضيلة الشيخ سيد محمد شاهد السهارنفوري حفظه الله",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Sayyid Muhammad Shahid Sahib Saharanpuri",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 18,
+        "pdf_page": 20,
+        "image": "pages/page-0020.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا مفتی محمد شعیب صاحب مظاہر علوم سہارنپور",
+        "title_english": "Review: Hazrat Maulana Mufti Muhammad Shoaib, Mazahir Uloom Saharanpur",
+        "title_arabic": "تعليق: فضيلة المفتي محمد شعيب مظاهر علوم سهارنفور",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Mufti Muhammad Shoaib Sahib Mazahir Uloom Saharanpur",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 21,
+        "pdf_page": 23,
+        "image": "pages/page-0023.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: حضرت مولانا محمد حبیب الرحمن صاحب قاسمی مدظلہم",
+        "title_english": "Review: Hazrat Maulana Muhammad Habibur Rahman Qasmi",
+        "title_arabic": "تعليق: فضيلة الشيخ محمد حبيب الرحمن القاسمي حفظه الله",
+        "title_roman_urdu": "Tabsira: Hazrat Maulana Muhammad Habibur Rahman Sahib Qasmi",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 22,
+        "pdf_page": 24,
+        "image": "pages/page-0024.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا احمد میرٹھی قاسمی صاحب مدظلہم",
+        "title_english": "Review: Hazrat Maulana Ahmad Meeruthi Qasmi",
+        "title_arabic": "تعليق: فضيلة الشيخ أحمد الميرثي القاسمي حفظه الله",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Ahmad Meeruthi Qasmi Sahib",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 26,
+        "pdf_page": 28,
+        "image": "pages/page-0028.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا مفتی گلزار احمد صاحب مدظلہم",
+        "title_english": "Review: Hazrat Maulana Mufti Gulzar Ahmad",
+        "title_arabic": "تعليق: فضيلة المفتي غلزار أحمد حفظه الله",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Mufti Gulzar Ahmad Sahib",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 27,
+        "pdf_page": 29,
+        "image": "pages/page-0029.webp"
+      },
+      {
+        "title_urdu": "تبصرہ: از حضرت مولانا مفتی سعید احمد صاحب پالنپوری مدظلہم",
+        "title_english": "Review: Hazrat Maulana Mufti Saeed Ahmad Palanpuri",
+        "title_arabic": "تعليق: فضيلة المفتي سعيد أحمد البالنبوري حفظه الله",
+        "title_roman_urdu": "Tabsira: Az Hazrat Maulana Mufti Saeed Ahmad Sahib Palanpuri",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 28,
+        "pdf_page": 30,
+        "image": "pages/page-0030.webp"
+      },
+      {
+        "title_urdu": "تقریظ: مولانا وصی سلیمان صاحب ندوی مدظلہ العالی",
+        "title_english": "Endorsement: Maulana Wasi Sulaiman Nadwi",
+        "title_arabic": "تقريظ: فضيلة الشيخ وصي سليمان الندوي حفظه الله",
+        "title_roman_urdu": "Taqreez: Maulana Wasi Sulaiman Sahib Nadwi",
+        "level": 1,
+        "type": "endorsement",
+        "printed_page": 32,
+        "pdf_page": 34,
+        "image": "pages/page-0034.webp"
+      },
+      {
+        "title_urdu": "آئیے عہد وفا تازہ کریں",
+        "title_english": "Let Us Renew the Pledge of Fidelity",
+        "title_arabic": "تعالوا نجدد عهد الوفاء",
+        "title_roman_urdu": "Aaiye Ahd-e-Wafa Taza Karein",
+        "level": 1,
+        "type": "preface",
+        "printed_page": 35,
+        "pdf_page": 37,
+        "image": "pages/page-0037.webp"
+      },
+      {
+        "title_urdu": "دعوتی شعور ارتداد کے مسئلہ کا حل ہے — جناب سراج الدین بھائی سے ایک ملاقات",
+        "title_english": "Dawah Awareness Is the Solution to Apostasy — Brother Sirajuddin",
+        "title_arabic": "الوعي الدعوي حل لمشكلة الردة — لقاء مع الأخ سراج الدين",
+        "title_roman_urdu": "Dawati Shaur Irtidad Ke Masle Ka Hal Hai — Janab Sirajuddin Bhai",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 37,
+        "pdf_page": 39,
+        "image": "pages/page-0039.webp"
+      },
+      {
+        "title_urdu": "ہر نبی کا امتی اسلام کے خزانہ کا تاجر ہے — جناب جمیل الدین بھائی سے ایک ملاقات",
+        "title_english": "Every Follower of the Prophet Is a Merchant of Islam's Treasure — Brother Jameeluddin",
+        "title_arabic": "كل فرد من الأمة تاجر بكنز الإسلام — لقاء مع الأخ جميل الدين",
+        "title_roman_urdu": "Har Nabi Ka Ummati Islam Ke Khazane Ka Tajir Hai — Janab Jameeluddin Bhai",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 47,
+        "pdf_page": 49,
+        "image": "pages/page-0049.webp"
+      },
+      {
+        "title_urdu": "جو نہ تھے خود راہ پر اوروں کے ہادی بن گئے — جناب بھائی وسیم سے ایک ملاقات",
+        "title_english": "Those Not on the Path Became Guides for Others — Brother Waseem",
+        "title_arabic": "من لم يكونوا على الطريق صاروا هداة لغيرهم — لقاء مع الأخ وسيم",
+        "title_roman_urdu": "Jo Na The Khud Rah Par Auron Ke Hadi Ban Gaye — Janab Bhai Waseem",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 60,
+        "pdf_page": 62,
+        "image": "pages/page-0062.webp"
+      },
+      {
+        "title_urdu": "اسلام کی حقانیت کا ایک چمکتا ستارہ — جناب محمد مارماڈ پکتھال سے ایک ملاقات",
+        "title_english": "A Shining Star of the Truth of Islam — Muhammad Marmaduke Pickthall",
+        "title_arabic": "نجم ساطع لحقيقة الإسلام — لقاء مع محمد مارمادوك بيكثال",
+        "title_roman_urdu": "Islam Ki Haqqaniyat Ka Ek Chamakta Sitara — Janab Muhammad Marmaduke Pickthall",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 75,
+        "pdf_page": 77,
+        "image": "pages/page-0077.webp"
+      },
+      {
+        "title_urdu": "جسمانی ڈاکٹر رب کی مہربانی سے طبیبِ روحانی بن گیا — جناب ڈاکٹر فیصل سے ایک ملاقات",
+        "title_english": "A Physician Became a Spiritual Healer by Allah's Grace — Dr. Faisal",
+        "title_arabic": "طبيب الأبدان أصبح طبيباً للقلوب بفضل الله — لقاء مع الدكتور فيصل",
+        "title_roman_urdu": "Jismani Doctor Rab Ki Meherbani Se Tabeeb-e-Roohani Ban Gaya — Dr. Faisal",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 89,
+        "pdf_page": 91,
+        "image": "pages/page-0091.webp"
+      },
+      {
+        "title_urdu": "اسلامی تہذیب کی کشش نفرتوں کے جالے صاف کر دے گی — جناب عبدالرحمن چوہان سے ایک ملاقات",
+        "title_english": "The Appeal of Islamic Civilization Will Clear Away Hatred — Mr. Abdur Rahman Chauhan",
+        "title_arabic": "جاذبية الحضارة الإسلامية ستزيل خيوط الكراهية — لقاء مع السيد عبد الرحمن تشوهان",
+        "title_roman_urdu": "Islami Tehzeeb Ki Kashish Nafraton Ke Jaale Saaf Kar De Gi — Janab Abdur Rahman Chauhan",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 101,
+        "pdf_page": 103,
+        "image": "pages/page-0103.webp"
+      },
+      {
+        "title_urdu": "علم و عقل کی ذہنیت کو صرف اسلام مطمئن کر سکتا ہے — جناب محمد عمر ایڈوکیٹ سے ایک ملاقات",
+        "title_english": "Only Islam Can Satisfy the Rational Mind — Mr. Muhammad Umar Advocate",
+        "title_arabic": "الإسلام وحده يروي ظمأ العقل والعلم — لقاء مع المحامي محمد عمر",
+        "title_roman_urdu": "Ilm-o-Aql Ki Zehniyat Ko Sirf Islam Mutmain Kar Sakta Hai — Muhammad Umar Advocate",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 111,
+        "pdf_page": 113,
+        "image": "pages/page-0113.webp"
+      },
+      {
+        "title_urdu": "اللہ سے تعلق نہ ہو تو زندگی دوزخ سی لگتی ہے — جناب شمس بھائی سے ایک ملاقات",
+        "title_english": "Without Connection to Allah Life Feels Like Hell — Brother Shams",
+        "title_arabic": "بدون صلة بالله تصبح الحياة كالجحيم — لقاء مع الأخ شمس",
+        "title_roman_urdu": "Allah Se Talluq Na Ho To Zindagi Dozakh Si Lagti Hai — Janab Shams Bhai",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 123,
+        "pdf_page": 125,
+        "image": "pages/page-0125.webp"
+      },
+      {
+        "title_urdu": "پردہ کا حکم عورتوں پر اللہ کا انعام ہے — بہن حفصہ سے ایک ملاقات",
+        "title_english": "The Command of Hijab Is Allah's Gift to Women — Sister Hafsa",
+        "title_arabic": "الحجاب نعمة من الله على النساء — لقاء مع الأخت حفصة",
+        "title_roman_urdu": "Parda Ka Hukm Auraton Par Allah Ka Inam Hai — Behan Hafsa",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 137,
+        "pdf_page": 139,
+        "image": "pages/page-0139.webp"
+      },
+      {
+        "title_urdu": "داعی نہیں بنیں گے تو مدعو بن جائیں گے — داعی محمد عمر سے ایک ملاقات",
+        "title_english": "If We Don't Become Callers, We Will Become Called — Dai Muhammad Umar",
+        "title_arabic": "إن لم نكن دعاة أصبحنا مدعوين — لقاء مع الداعي محمد عمر",
+        "title_roman_urdu": "Dai Nahin Banein Ge To Madu Ban Jayein Ge — Dai Muhammad Umar",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 149,
+        "pdf_page": 151,
+        "image": "pages/page-0151.webp"
+      },
+      {
+        "title_urdu": "مسافر کا اہتمام نماز اسلام کی طرف راغب کیا — ماسٹر محمد اسعد سے ایک ملاقات",
+        "title_english": "A Traveler's Care for Prayer Drew Me to Islam — Master Muhammad Asad",
+        "title_arabic": "محافظة مسافر على الصلاة جذبتني للإسلام — لقاء مع الأستاذ محمد أسعد",
+        "title_roman_urdu": "Musafir Ka Ehtimam-e-Namaz Islam Ki Taraf Raghib Kiya — Master Muhammad Asad",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 159,
+        "pdf_page": 161,
+        "image": "pages/page-0161.webp"
+      },
+      {
+        "title_urdu": "سچ کے متلاشی کو سچ بات پہنچائی جائے — جناب محمد عمیس سے ایک ملاقات",
+        "title_english": "Deliver the Truth to the Seeker of Truth — Mr. Muhammad Umais",
+        "title_arabic": "ليُبلّغ الحق للباحث عن الحق — لقاء مع السيد محمد عميس",
+        "title_roman_urdu": "Sach Ke Mutalashi Ko Sach Baat Pahunchai Jaye — Janab Muhammad Umais",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 171,
+        "pdf_page": 173,
+        "image": "pages/page-0173.webp"
+      },
+      {
+        "title_urdu": "طبیب کی ذمہ داری احتجاج نہیں بلکہ علاج ہے — جناب عبدالرحمن سے ایک ملاقات",
+        "title_english": "A Physician's Duty Is Treatment, Not Protest — Mr. Abdur Rahman",
+        "title_arabic": "مهمة الطبيب العلاج لا الاحتجاج — لقاء مع السيد عبد الرحمن",
+        "title_roman_urdu": "Tabeeb Ki Zimmedari Ehtijaj Nahin Balke Ilaj Hai — Janab Abdur Rahman",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 185,
+        "pdf_page": 187,
+        "image": "pages/page-0187.webp"
+      },
+      {
+        "title_urdu": "اللہ کی رضا پر ہر انسان کی منزل مراد ہونی چاہئے — بھائی عبداللہ آدم شیخ سے ایک ملاقات",
+        "title_english": "Allah's Pleasure Should Be Every Person's Goal — Brother Abdullah Adam Shaikh",
+        "title_arabic": "رضا الله هو غاية كل إنسان — لقاء مع الأخ عبد الله آدم شيخ",
+        "title_roman_urdu": "Allah Ki Raza Par Har Insaan Ki Manzil-e-Murad Honi Chahiye — Bhai Abdullah Adam Shaikh",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 199,
+        "pdf_page": 201,
+        "image": "pages/page-0201.webp"
+      },
+      {
+        "title_urdu": "میری طلب بھی کسی کے کرم کا صدقہ ہے — جناب سلمان بھائی سے ایک ملاقات",
+        "title_english": "Even My Seeking Is by Someone's Kindness — Brother Salman",
+        "title_arabic": "طلبي للحق بفضل الله وكرمه — لقاء مع الأخ سلمان",
+        "title_roman_urdu": "Meri Talab Bhi Kisi Ke Karam Ka Sadqa Hai — Janab Salman Bhai",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 207,
+        "pdf_page": 209,
+        "image": "pages/page-0209.webp"
+      },
+      {
+        "title_urdu": "دل سے جو بات نکلتی ہے اثر رکھتی ہے — جناب محمد عاشق راٹھور سے ایک ملاقات",
+        "title_english": "Words Spoken from the Heart Have Effect — Mr. Muhammad Ashiq Rathore",
+        "title_arabic": "الكلام الذي يخرج من القلب يؤثر — لقاء مع السيد محمد عاشق راثور",
+        "title_roman_urdu": "Dil Se Jo Baat Nikalti Hai Asar Rakhti Hai — Janab Muhammad Ashiq Rathore",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 219,
+        "pdf_page": 221,
+        "image": "pages/page-0221.webp"
+      },
+      {
+        "title_urdu": "ہندوستانی قانون اور عوام کے محبتی مزاج سے دعوتی فائدہ اٹھائیے — جناب عبداللہ چودھری سے ایک ملاقات",
+        "title_english": "Benefit for Dawah from Indian Law and People's Friendly Nature — Mr. Abdullah Chaudhry",
+        "title_arabic": "الاستفادة الدعوية من قانون الهند وطيبة شعبها — لقاء مع السيد عبد الله شودري",
+        "title_roman_urdu": "Hindustani Qanoon Aur Awam Ke Mahabati Mizaj Se Dawati Faida Uthaiye — Abdullah Chaudhry",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 231,
+        "pdf_page": 233,
+        "image": "pages/page-0233.webp"
+      },
+      {
+        "title_urdu": "شہادت ہے مطلوب و مقصود مومن — عزیزہ بشریٰ سے ایک ملاقات",
+        "title_english": "Martyrdom Is the Goal of the Believer — Aziza Bushra",
+        "title_arabic": "الشهادة غاية المؤمن — لقاء مع الأخت بشرى",
+        "title_roman_urdu": "Shahadat Hai Matloob-o-Maqsood-e-Momin — Aziza Bushra",
+        "level": 1,
+        "type": "interview",
+        "printed_page": 239,
+        "pdf_page": 241,
+        "image": "pages/page-0241.webp"
+      },
+      {
+        "title_urdu": "ماہنامہ ارمغان کا مختصر تعارف",
+        "title_english": "Brief Introduction to Monthly Armaghan",
+        "title_arabic": "تعريف موجز بمجلة أرمغان الشهرية",
+        "title_roman_urdu": "Mahnama Armaghan Ka Mukhtasar Taaruf",
+        "level": 1,
+        "type": "appendix",
+        "printed_page": 251,
+        "pdf_page": 253,
+        "image": "pages/page-0253.webp"
+      }
+    ]
+  }
+}

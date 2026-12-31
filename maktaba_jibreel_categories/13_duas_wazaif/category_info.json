@@ -1,0 +1,28 @@
+{
+  "category_slug": "13_duas_wazaif",
+  "category_prefix": "DUAS_WAZAIF",
+  "priority": "P2",
+  "title_english": "Duas, Adhkar & Wazaif",
+  "title_urdu": "دعائیں وظائف و عملیات",
+  "generated_at": "2026-12-30T10:46:26.211888+00:00",
+  "totals": {
+    "total_books": 21,
+    "unicode_local_books": 13,
+    "unicode_local_pages": 1609,
+    "unicode_local_with_pdf": 9,
+    "unicode_local_no_pdf": 4,
+    "ocr_needed_books": 8,
+    "ocr_needed_pages": 4139,
+    "ocr_needed_with_pdf": 8,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 0,
+    "prompt_files_count": 1
+  },
+  "prompts": [
+    {
+      "file": "DUAS_WAZAIF_BATCH_01_OF_01.txt",
+      "books": 8,
+      "est_pages": 4139
+    }
+  ]
+}

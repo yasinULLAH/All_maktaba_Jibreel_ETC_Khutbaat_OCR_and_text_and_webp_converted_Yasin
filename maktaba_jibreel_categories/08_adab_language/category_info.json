@@ -1,0 +1,43 @@
+{
+  "category_slug": "08_adab_language",
+  "category_prefix": "ADAB_LANGUAGE",
+  "priority": "P2",
+  "title_english": "Language, Literature & Letters",
+  "title_urdu": "زبان و ادب",
+  "generated_at": "2026-12-30T10:46:26.162183+00:00",
+  "totals": {
+    "total_books": 53,
+    "unicode_local_books": 20,
+    "unicode_local_pages": 5434,
+    "unicode_local_with_pdf": 15,
+    "unicode_local_no_pdf": 5,
+    "ocr_needed_books": 33,
+    "ocr_needed_pages": 24271,
+    "ocr_needed_with_pdf": 33,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 0,
+    "prompt_files_count": 4
+  },
+  "prompts": [
+    {
+      "file": "ADAB_LANGUAGE_BATCH_01_OF_04.txt",
+      "books": 10,
+      "est_pages": 8157
+    },
+    {
+      "file": "ADAB_LANGUAGE_BATCH_02_OF_04.txt",
+      "books": 11,
+      "est_pages": 7467
+    },
+    {
+      "file": "ADAB_LANGUAGE_BATCH_03_OF_04.txt",
+      "books": 8,
+      "est_pages": 7666
+    },
+    {
+      "file": "ADAB_LANGUAGE_BATCH_04_OF_04.txt",
+      "books": 4,
+      "est_pages": 981
+    }
+  ]
+}

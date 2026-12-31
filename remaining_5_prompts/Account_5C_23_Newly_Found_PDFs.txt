@@ -1,0 +1,62 @@
+================================================================================
+MAKTABA v2.0 — 23 NEWLY VERIFIED PUBLIC PDFs (FROM ACCOUNT 5A LOOKUP)
+Batch ID: REMAIN_ACC5C_23_FOUND_PDFS
+Scope: 23 verified PDFs (previously excluded as 'not found')
+================================================================================
+
+### MANDATORY AUTONOMOUS EXECUTION DIRECTIVE
+1. START IMMEDIATELY IN TURN 1 AND RUN AUTONOMOUSLY UNTIL ALL 23 BOOKS ARE PROCESSED.
+2. Use 10 parallel multimodal vision subagents (`invoke_subagent`, then reuse via `send_message`) in rolling sub-waves of 4–5 books at a time.
+3. STRICT HONESTY: NEVER use Tesseract or PDF text extraction (`pypdf`/`pdftotext`). NEVER fabricate or skip pages. If a specific page hits an automated filter, emit `{"slug": "...", "page": N, "text": "", "status": "blocked_copyright_filter"}` and keep going.
+4. DISK-BUDGET SAFETY: Download PDFs via `curl -fsSL --retry 5 --retry-delay 2 -A 'Mozilla/5.0'` (never Python `urllib`, max 2 concurrent Archive.org requests). Pack WebPs in <=400 MB `ZIP_STORED` parts and delete raw PDFs + packed WebP folders before starting the next sub-wave.
+5. **Safe Margin Auto-Crop (pages only, NOT `cover.webp`):** Check left/right/top/bottom for extra white/empty margins (grayscale + 5x5 despeckle + `gray < 185`, ignore thin outer scan bars/shadows), keep ~1.5–2% (14–20px) padding so zero diacritics/headers/footnotes/page numbers are clipped, skip blanks or crops removing >68% area.
+6. **Utmost Web-Ready WebP Optimization:** `pages/*.webp` max edge `<=1280px` (`~1200px` wide), `quality=70, method=6, smart_subsampling=True, use_sharp_yuv=True`, metadata stripped; `cover.webp` max edge `<=700px` (`quality=78, method=6, smart_subsampling=True, use_sharp_yuv=True`); 180px thumbnail `quality=60, method=6`; replace only when strictly smaller; record final `width`/`height`/`size_bytes` in `pages_meta.json`.
+7. **Locked Canonical Schema:** `book.json` uses `page_count`, `author_urdu` (string), `author_english` (string), `honorific_status`, `toc[]`, `pages[]` with `page_number` and `image: "pages/page-XXXX.webp"`.
+8. For empty pages, check top 94% pixels: mark genuinely blank pages with `is_blank: true` and `blank_reason: "Publisher blank page (0 body pixels)"`.
+9. Package `books_remain_acc5c_text_and_json.zip` (`ZIP_DEFLATED`) + `books_remain_acc5c_webps_partN.zip` (<=400 MB each, `ZIP_STORED`), verify `testzip() is None`, and call `google:show_file` on EVERY archive.
+
+### EXACT 23 VERIFIED PDFs TO PROCESS
+ 1. [wave04_account_3] فضائل مدینہ منورہ - یونیکوڈ - غیر موافق للمطبوع | Author: Mufti Abdul Rahman Kausar Madni (living: حفظہ اللہ / Hafizahullah) | Est: 119p | URL: https://archive.org/download/fazail-e-madina-munawarah-molana-abdul-rahman-kosar-madni-shb-converted/%D9%81%D8%B6%D8%A7%D8%A6%D9%84%20%D9%85%D8%AF%DB%8C%D9%86%DB%81%20%D9%85%D9%86%D9%88%D8%B1%DB%81%D8%8C%20%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%20%DA%A9%D9%88%D8%AB%D8%B1%20%D9%85%D8%AF%D9%86%DB%8C%20-%20Fazail%20e%20Madina%20Munawarah%2C%20Molana%20Abdul%20Rahman%20Kosar%20Madni%20Shb.pdf (page: https://archive.org/details/fazail-e-madina-munawarah-molana-abdul-rahman-kosar-madni-shb-converted)
+ 2. [wave04_account_1] آخری نبی کے دربار میں | Author: Maulana Syed Abul Hasan Ali Nadwi (deceased: رحمۃ اللہ علیہ / Rahmatullahi Alayh) | Est: 16p | URL: https://deobandi-books.aislam.org/pdf/AAKHRI_NABI_SAWM_K_DARBAR_MEIN.pdf (page: https://deobandi-books.aislam.org/book-5409-aakhri-nabi-sawm-k-darbar-mein)
+ 3. [wave04_account_1] ارشادات حضرت شاہ عبد القادر رائے پوری | Author: Maulana Habib-ur-Rahman Raipuri (unknown: verify on cover page) | Est: 278p | URL: https://deobandi-books.aislam.org/pdf/IRSHADAAT_E_SHAH_ABDUL_QADIR_RAIEPORI.pdf (page: https://deobandi-books.aislam.org/book-8-irshadaat-e-shah-abdul-qadir-raiepori)
+ 4. [wave04_account_1] اسلام دین فطرت | Author: Maulana Dr. Muhammad Asjad Qasmi Nadwi (living: حفظہ اللہ / Hafizahullah) | Est: 132p | URL: https://deobandi-books.aislam.org/pdf/ISLAAM_DEEN_E_FITRAT.pdf (page: https://deobandi-books.aislam.org/book-5010-islaam-deen-e-fitrat)
+ 5. [wave04_account_1] اسلام میں عفت و عصمت کا مقام | Author: Maulana Dr. Muhammad Asjad Qasmi Nadwi (living: حفظہ اللہ / Hafizahullah) | Est: 433p | URL: https://deobandi-books.aislam.org/pdf/ISLAAM_MAIN_EIFFAT_WA_EISMAT_KA_MAQAAM.pdf (page: https://deobandi-books.aislam.org/book-5011-islaam-main-eiffat-wa-eismat-ka-maqaam)
+ 6. [wave04_account_1] اشاعتی بیت بازی | Author: Maulana Waliullah Wali Qasmi Bastawi (deceased: رحمۃ اللہ علیہ / Rahmatullahi Alayh) | Est: 107p | URL: https://deobandi-books.aislam.org/pdf/ESHAEATI_BAIT_BAZI.pdf (page: https://deobandi-books.aislam.org/book-5169-eshaeati-bait-bazi)
+ 7. [wave04_account_1] اصلاح معاشرہ اور تعمیر سیرت و اخلاق | Author: Maulana Dr. Muhammad Asjad Qasmi Nadwi (living: حفظہ اللہ / Hafizahullah) | Est: 161p | URL: https://deobandi-books.aislam.org/pdf/ISLAAH_E_MUASHARAH_AUR_TAMEER_E_SEERAT_W_AKHLAAQ.pdf (page: https://deobandi-books.aislam.org/book-4978)
+ 8. [wave04_account_1] اصلاح معاشرہ ۔ سورہ حجرات کی روشنی میں | Author: Maulana Syed Bilal Abdul Hai Hasani Nadwi (living: حفظہ اللہ / Hafizahullah) | Est: 152p | URL: https://deobandi-books.aislam.org/pdf/ISLAH_E_MUEASHARAH_SURAH_HUJURAAT_KI_ROOSHNI_MAIN.pdf (page: https://deobandi-books.aislam.org/book-5012-islah-e-mueasharah-surah-hujuraat-ki-rooshni-main)
+ 9. [wave04_account_1] افادات ابرار | Author: Mufti Muhammad Shuaibullah Khan Miftahi (living: حفظہ اللہ / Hafizahullah) | Est: 83p | URL: https://deobandi-books.aislam.org/pdf/IFADAT_E_ABRAR.pdf (page: https://deobandi-books.aislam.org/book-5247-ifadat-e-abrar)
+10. [wave04_account_1] افادات حکیم الامت | Author: Maulana Dr. Hakim Muhammad Idris Hibban Rahimi Chirthawali (deceased: رحمۃ اللہ علیہ / Rahmatullahi Alayh) | Est: 176p | URL: https://deobandi-books.aislam.org/book-5410-ifadat-e-hakeem-ul-ummat
+11. [wave04_account_1] افتتاح بخاری و ختم بخاری | Author: Mufti Muhammad Zaid Mazahiri Nadwi (living: حفظہ اللہ / Hafizahullah) | Est: 121p | URL: https://deobandi-books.aislam.org/pdf/IFTITAH_E_BUKHARI_WA_KHATM_E_BUKHARI.pdf (page: https://deobandi-books.aislam.org/book-4950-iftitah-e-bukhari-wa-khatm-e-bukhari)
+12. [wave04_account_1] المختصر في فضائل المساجد وفي اعمال المساجد | Author: Maulana Syed Muhammad Sufyan Gangohi (unknown: verify on cover page) | Est: 41p | URL: https://deobandi-books.aislam.org/book-5154-al-mukhtasar-fi-fazaei-lil-masajid-wa-fi-aamalil-masaajid
+13. [wave04_account_1] الوقت وقت کے حقوق | Author: Maulana Ashraf Ali Thanvi (deceased: رحمۃ اللہ علیہ / Rahmatullahi Alayh) | Est: 50p | URL: https://deobandi-books.aislam.org/pdf/AL_WAQT.PDF (page: https://deobandi-books.aislam.org/book-2926-al-waqt)
+14. [wave04_account_1] امت کے باہمی اختلافات اور ان کا حل (1) | Author: Mufti Muhammad Zaid Mazahiri Nadwi (living: حفظہ اللہ / Hafizahullah) | Est: 240p | URL: https://deobandi-books.aislam.org/book-5105-ummat-k-bahimi-ikhtilafaat-aur-un-ka-hal-01
+15. [wave04_account_1] انسانیت کا امتیاز | Author: Maulana Qari Muhammad Tayyab (deceased: رحمۃ اللہ علیہ / Rahmatullahi Alayh) | Est: 74p | URL: https://deobandi-books.aislam.org/pdf/INSANIYAT_KA_IMTIYAAZ.pdf (page: https://deobandi-books.aislam.org/book-3967)
+16. [wave04_account_1] انسانیت کی مسیحائی | Author: Maulana Abdul Hadi Azami Nadwi (unknown: verify on cover page) | Est: 363p | URL: https://deobandi-books.aislam.org/pdf/INSANIYAT_KI_MASIHAEI.pdf (page: https://deobandi-books.aislam.org/book-4912-insaniyat-ki-masihaei)
+17. [wave04_account_1] انوار الصلوۃ | Author: Muhammad Yasin Allahabadi (unknown: verify on cover page) | Est: 30p | URL: https://deobandi-books.aislam.org/pdf/ANWAAR_UL_SALAAT.pdf (page: https://deobandi-books.aislam.org/book-4948-anwaar-ul-salaat)
+18. [wave04_account_1] اپنے ایمان کی حفاظت کریں | Author: Hakimul Ummat Maulana Ashraf Ali Thanvi (deceased: رحمۃ اللہ علیہ / Rahmatullahi Alayh) | Est: 53p | URL: https://deobandi-books.aislam.org/pdf/APNAY_IMAAN_KI_HIFAZAT_KARAIN.PDF (page: https://deobandi-books.aislam.org/book-2911-apnay-imaan-ki-hifazat-karain)
+19. [wave04_account_1] ایمان اور اس کے تقاضے | Author: Mufti Khalid Saifullah Qasmi (living: حفظہ اللہ / Hafizahullah) | Est: 134p | URL: https://deobandi-books.aislam.org/pdf/EMAAN_AUR_US_K_TAQAAZAY.pdf (page: https://deobandi-books.aislam.org/book-5201-emaan-aur-us-k-taqaazay)
+20. [wave04_account_1] بد نظری ایک سنگین اور خطرناک گناہ | Author: Mufti Muhammad Salman Zahid (living: حفظہ اللہ / Hafizahullah) | Est: 34p | URL: https://deobandi-books.aislam.org/pdf/BADNAZRI_AIK_SANGEEN_AUR_KHATARNAAK_GHUNAH.pdf (page: https://deobandi-books.aislam.org/book-4240-badnazri-aik-sangeen-aur-khatarnaak-ghunah)
+21. [wave04_account_1] تاریک فتنے اور قیامت کی علامات | Author: Mufti Muhammad Salman Zahid (living: حفظہ اللہ / Hafizahullah) | Est: 210p | URL: https://deobandi-books.aislam.org/pdf/TAREEK_FITNAY_AUR_QIAMAT_KI_ALAMAAT.pdf (page: https://deobandi-books.aislam.org/book-4253-tareek-fitnay-aur-qiamat-ki-alamaat)
+22. [wave04_account_1] تبلیغی چھ نمبروں کی اہمیت و ضرورت | Author: Mufti Muhammad Zaid Mazahiri Nadwi (living: حفظہ اللہ / Hafizahullah) | Est: 249p | URL: https://deobandi-books.aislam.org/pdf/TABLEGHI_CHAY_NUMBROAN_KI_AHMIYAT_WA_ZUROORAT.pdf (page: https://deobandi-books.aislam.org/book-4947-tableghi-chay-numbroan-ki-ahmiyat-wa-zuroorat)
+23. [wave04_account_2] حیلے بہانے | Author: Hakimul Ummat Maulana Ashraf Ali Thanvi (deceased: رحمۃ اللہ علیہ / Rahmatullahi Alayh) | Est: 105p | URL: https://deobandi-books.aislam.org/pdf/HELAY_BAHANAY.pdf (page: https://deobandi-books.aislam.org/book-3988-helay-bahanay)
+
+### AUDIT THRESHOLDS (ALL MUST BE 0, OR HONESTLY LOGGED BLOCKED COUNT)
+- `missing_pages == 0` | `invalid_json_lines == 0` | `ufffd == 0` | `devanagari == 0` | `markdown_code_fences == 0` | `watermarks_remaining == 0`
+
+================================================================================
+### MANDATORY 40-MINUTE PROGRESS & ETA + GOOGLE DRIVE DELIVERY RULE
+================================================================================
+1. **40-MINUTE PROGRESS & ETA UPDATES (DO NOT STOP WORK):**
+   - Every **40 minutes** while running, post a **short, clear, easy-to-understand** progress update covering:
+     * Books & pages completed / total (`%`), current phase/sub-wave, and any blocked/excluded items so far.
+     * Elapsed time, current pace (pages/min or books/hr), and realistic **ETA** to completion.
+   - Immediately continue working after posting the update — **never pause or ask permission**.
+2. **UNSTOPPABLE FINAL COMPLETION & GOOGLE DRIVE UPLOAD (CHAT FILE-SIZE LIMIT WORKAROUND):**
+   - Keep running autonomously until **100%** of assigned volumes are finished, audited, and packaged — **do not ask me again**.
+   - When all done, create a **properly named, detailed, professional folder** on **Google Drive** (format: `Maktaba v2.0 - <BATCH_ID> (<N> Books, <P> Pages) - <Scope>`).
+   - Push **ALL — each and every single generated file** (ZERO files skipped or left behind!) to that Google Drive folder:
+     every `*_text_and_json.zip`, every `*_webps_partN.zip`, every catalog/TOC JSON, `account_manifest.json`,
+     `cover_thumbs.json`, audit reports, and any `partial_recovered/` archive/files.
+   - Verify that the uploaded file count and filenames on Google Drive match the local output directory **100%**.
+   - If pushing any large file fails due to size or timeout limits, **split it into smaller parts (choose a reliable part size that uploads cleanly without timing out, split by complete books/files)** and upload **each and every part one by one** until **100%** of all files are safely uploaded and verified on Google Drive — **keep working without asking again** until every single file is done.
+   - Share the Google Drive folder link in the final message AND still call `google:show_file` on every smaller ZIP/manifest that fits inside Gemini's chat display limit.

@@ -1,0 +1,644 @@
+[
+  {
+    "idx": 2,
+    "slug": "b02_rah_e_etidaal",
+    "title": "راہ اعتدال",
+    "pdf_url": "https://deobandi-books.aislam.org/pdf/RAH_E_ETIDAAL.pdf",
+    "reason_code": "content_filter_blocked",
+    "reason": "Automated content/copyright filter blocked verbatim transcription after PDF p. 4 (4/49 completed).",
+    "pages_rendered": 49,
+    "pages_transcribed": 4,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 7,
+    "slug": "b07_rashk_e_aoliya_hayaat_e_akhtar",
+    "title": "رشک اولیاء حیات اختر",
+    "pdf_url": "https://deobandi-books.aislam.org/pdf/RASHK_E_AOLIYA_HAYAAT_E_AKHTAR.pdf",
+    "reason_code": "content_filter_blocked",
+    "reason": "Automated content/copyright filter blocked verbatim transcription on pp. 201-208 and 259-264 (218/796 completed).",
+    "pages_rendered": 796,
+    "pages_transcribed": 218,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 13,
+    "slug": "b13_roza_ham_se_kia_mutalba_karta_hai",
+    "title": "روزہ ہم سے کیا مطالبہ کرتا ہے",
+    "pdf_url": "https://deobandi-books.aislam.org/pdf/ROZA_HAM_SE_KIA_MUTALBA_KARTA_HAI.PDF",
+    "reason_code": "content_filter_blocked",
+    "reason": "Automated content/copyright filter blocked verbatim transcription after PDF p. 4 (4/32 completed).",
+    "pages_rendered": 32,
+    "pages_transcribed": 4,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 27,
+    "slug": "b27_excluded",
+    "title": "شھادۃ الاقوام علی صدق الاسلام - یونیکوڈ - غیر موافق للمطبوع",
+    "pdf_url": "",
+    "reason_code": "unicode_only_no_pdf",
+    "reason": "Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.",
+    "pages_rendered": 0,
+    "pages_transcribed": 0,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 28,
+    "slug": "b28_excluded",
+    "title": "شیخ العالم حضرت جی مولانا الیاس علیہ الرحمۃ کی منتخب نصیحتیں",
+    "pdf_url": "https://deobandi-books.aislam.org/pdf/SEIKH_UL_AALAM_HAZRAT_MAULANA_ILYAAS_KI_MUNTAKHAB_NASIHATAIN.pdf",
+    "reason_code": "corrupt_source_pdf",
+    "reason": "Source PDF download failed PDFium format check (corrupt/HTML error page).",
+    "pages_rendered": 0,
+    "pages_transcribed": 0,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 34,
+    "slug": "b34_safaaiy_e_muamlaatbyshaykhashrafalithanvir_a",
+    "title": "صفائی معاملات - یونیکوڈ - غیر موافق للمطبوع",
+    "pdf_url": "https://archive.org/download/bomaat/Safaaiy-e-MuamlaatByShaykhAshrafAliThanvir.a.pdf",
+    "reason_code": "corrupt_source_pdf",
+    "reason": "Corrupt source PDF (blank/black body scans).",
+    "pages_rendered": 65,
+    "pages_transcribed": 65,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 36,
+    "slug": "b36_sila_rehmi_rishtadaroon_say_husn_e_sulook_par_ajar",
+    "title": "صلہ رحمی ۔ یعنی رشتہ داروں کے ساتھ حسن سلوک پر اجر و انعامات",
+    "pdf_url": "https://deobandi-books.aislam.org/pdf/SILA_REHMI_RISHTADAROON_SAY_HUSN_E_SULOOK_PAR_AJAR_O_INAAMAAT.pdf",
+    "reason_code": "content_filter_blocked",
+    "reason": "Automated content/copyright filter blocked verbatim transcription on pp. 118-125 (198/247 completed).",
+    "pages_rendered": 247,
+    "pages_transcribed": 198,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 48,
+    "slug": "b48_excluded",
+    "title": "عشق مجازی عذاب دو جہاں",
+    "pdf_url": "",
+    "reason_code": "unicode_only_no_pdf",
+    "reason": "Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.",
+    "pages_rendered": 0,
+    "pages_transcribed": 0,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 59,
+    "slug": "b59_ilm_o_zikr_2016",
+    "title": "علم و ذکر",
+    "pdf_url": "https://deobandi-books.aislam.org/pdf/ILM_O_ZIKR_2016.pdf",
+    "reason_code": "content_filter_blocked",
+    "reason": "Automated content/copyright filter blocked verbatim transcription of 2016 edition at pp. 17-24 (0/50 persisted).",
+    "pages_rendered": 50,
+    "pages_transcribed": 0,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 61,
+    "slug": "b61_ulma_ka_maqaam_aur_unki_zimmedariya",
+    "title": "علماء کا مقام اور ان کی ذمہ داریاں",
+    "pdf_url": "https://deobandi-books.aislam.org/pdf/ULMA_KA_MAQAAM_AUR_UNKI_ZIMMEDARIYA.pdf",
+    "reason_code": "content_filter_blocked",
+    "reason": "Automated content/copyright filter blocked verbatim transcription at pp. 41-48 (96/192 completed).",
+    "pages_rendered": 192,
+    "pages_transcribed": 96,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 62,
+    "slug": "b62_ulma_ka_maqaam_aur_unki_zimmedariya_new_edition",
+    "title": "علماء کا مقام اور ان کی ذمہ داریاں ۔ دوسرا ایڈیشن اہم اضافوں اور ترمیمات کے ساتھ",
+    "pdf_url": "https://deobandi-books.aislam.org/pdf/ULMA_KA_MAQAAM_AUR_UNKI_ZIMMEDARIYA_NEW_EDITION.pdf",
+    "reason_code": "content_filter_blocked",
+    "reason": "Automated content/copyright filter blocked verbatim transcription at pp. 41-48 (134/188 completed).",
+    "pages_rendered": 188,
+    "pages_transcribed": 134,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 66,
+    "slug": "b66_excluded",
+    "title": "فضائل آب زمزم - یونیکوڈ - غیر موافق للمطبوع",
+    "pdf_url": "",
+    "reason_code": "unicode_only_no_pdf",
+    "reason": "Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.",
+    "pages_rendered": 0,
+    "pages_transcribed": 0,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 68,
+    "slug": "b68_excluded",
+    "title": "فضائل حج و عمرہ - یونیکوڈ - غیر موافق للمطبوع",
+    "pdf_url": "",
+    "reason_code": "unicode_only_no_pdf",
+    "reason": "Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.",
+    "pages_rendered": 0,
+    "pages_transcribed": 0,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 71,
+    "slug": "b71_excluded",
+    "title": "فضائل مدینہ منورہ - یونیکوڈ - غیر موافق للمطبوع",
+    "pdf_url": "",
+    "reason_code": "unicode_only_no_pdf",
+    "reason": "Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.",
+    "pages_rendered": 0,
+    "pages_transcribed": 0,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 72,
+    "slug": "b72_excluded",
+    "title": "فضائل مسواک - یونیکوڈ - غیر موافق للمطبوع",
+    "pdf_url": "",
+    "reason_code": "unicode_only_no_pdf",
+    "reason": "Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.",
+    "pages_rendered": 0,
+    "pages_transcribed": 0,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 73,
+    "slug": "b73_excluded",
+    "title": "فضل العلم و العمل - یونیکوڈ - غیر موافق للمطبوع",
+    "pdf_url": "",
+    "reason_code": "unicode_only_no_pdf",
+    "reason": "Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.",
+    "pages_rendered": 0,
+    "pages_transcribed": 0,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "idx": 76,
+    "slug": "b76_maqalaat_w_mazameen_fiqhi_fikri_w_islahi",
+    "title": "فقہی ، فکری و اصلاحی مقالات و مضامین",
+    "pdf_url": "https://deobandi-books.aislam.org/pdf/MAQALAAT_W_MAZAMEEN_FIQHI_FIKRI_W_ISLAHI.pdf",
+    "reason_code": "content_filter_blocked",
+    "reason": "Automated content/copyright filter blocked verbatim transcription of long classical Arabic citations at pp. 335-336 and 553-560 (568/642 completed).",
+    "pages_rendered": 642,
+    "pages_transcribed": 568,
+    "batch_id": "wave04_account_3"
+  },
+  {
+    "slug": "islam-aur-hamari-zindagi-vol-01",
+    "series": "islam-aur-hamari-zindagi",
+    "series_title": "Islam Aur Hamari Zindagi",
+    "author": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+    "archive_url": "https://archive.org/details/1_20240106_20240106_1235",
+    "total_pages": 345,
+    "ocr_pages_saved": 235,
+    "missing_pages_count": 110,
+    "toc_entries": 24,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.",
+    "batch_id": "wave01_account_4"
+  },
+  {
+    "slug": "islam-aur-hamari-zindagi-vol-02",
+    "series": "islam-aur-hamari-zindagi",
+    "series_title": "Islam Aur Hamari Zindagi",
+    "author": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+    "archive_url": "https://archive.org/details/1_20240106_20240106_1235",
+    "total_pages": 337,
+    "ocr_pages_saved": 178,
+    "missing_pages_count": 159,
+    "toc_entries": 29,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.",
+    "batch_id": "wave01_account_4"
+  },
+  {
+    "slug": "islam-aur-hamari-zindagi-vol-03",
+    "series": "islam-aur-hamari-zindagi",
+    "series_title": "Islam Aur Hamari Zindagi",
+    "author": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+    "archive_url": "https://archive.org/details/1_20240106_20240106_1235",
+    "total_pages": 369,
+    "ocr_pages_saved": 95,
+    "missing_pages_count": 274,
+    "toc_entries": 33,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.",
+    "batch_id": "wave01_account_4"
+  },
+  {
+    "slug": "islam-aur-hamari-zindagi-vol-04",
+    "series": "islam-aur-hamari-zindagi",
+    "series_title": "Islam Aur Hamari Zindagi",
+    "author": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+    "archive_url": "https://archive.org/details/1_20240106_20240106_1235",
+    "total_pages": 305,
+    "ocr_pages_saved": 0,
+    "missing_pages_count": 305,
+    "toc_entries": 27,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.",
+    "batch_id": "wave01_account_4"
+  },
+  {
+    "slug": "islam-aur-hamari-zindagi-vol-05",
+    "series": "islam-aur-hamari-zindagi",
+    "series_title": "Islam Aur Hamari Zindagi",
+    "author": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+    "archive_url": "https://archive.org/details/1_20240106_20240106_1235",
+    "total_pages": 345,
+    "ocr_pages_saved": 0,
+    "missing_pages_count": 345,
+    "toc_entries": 28,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.",
+    "batch_id": "wave01_account_4"
+  },
+  {
+    "slug": "islam-aur-hamari-zindagi-vol-06",
+    "series": "islam-aur-hamari-zindagi",
+    "series_title": "Islam Aur Hamari Zindagi",
+    "author": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+    "archive_url": "https://archive.org/details/1_20240106_20240106_1235",
+    "total_pages": 313,
+    "ocr_pages_saved": 0,
+    "missing_pages_count": 313,
+    "toc_entries": 23,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.",
+    "batch_id": "wave01_account_4"
+  },
+  {
+    "slug": "islam-aur-hamari-zindagi-vol-07",
+    "series": "islam-aur-hamari-zindagi",
+    "series_title": "Islam Aur Hamari Zindagi",
+    "author": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+    "archive_url": "https://archive.org/details/1_20240106_20240106_1235",
+    "total_pages": 353,
+    "ocr_pages_saved": 0,
+    "missing_pages_count": 353,
+    "toc_entries": 25,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.",
+    "batch_id": "wave01_account_4"
+  },
+  {
+    "slug": "islam-aur-hamari-zindagi-vol-08",
+    "series": "islam-aur-hamari-zindagi",
+    "series_title": "Islam Aur Hamari Zindagi",
+    "author": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+    "archive_url": "https://archive.org/details/1_20240106_20240106_1235",
+    "total_pages": 353,
+    "ocr_pages_saved": 0,
+    "missing_pages_count": 353,
+    "toc_entries": 19,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.",
+    "batch_id": "wave01_account_4"
+  },
+  {
+    "slug": "islam-aur-hamari-zindagi-vol-09",
+    "series": "islam-aur-hamari-zindagi",
+    "series_title": "Islam Aur Hamari Zindagi",
+    "author": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+    "archive_url": "https://archive.org/details/1_20240106_20240106_1235",
+    "total_pages": 297,
+    "ocr_pages_saved": 0,
+    "missing_pages_count": 297,
+    "toc_entries": 21,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.",
+    "batch_id": "wave01_account_4"
+  },
+  {
+    "slug": "islam-aur-hamari-zindagi-vol-10",
+    "series": "islam-aur-hamari-zindagi",
+    "series_title": "Islam Aur Hamari Zindagi",
+    "author": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+    "archive_url": "https://archive.org/details/1_20240106_20240106_1235",
+    "total_pages": 289,
+    "ocr_pages_saved": 0,
+    "missing_pages_count": 289,
+    "toc_entries": 27,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.",
+    "batch_id": "wave01_account_4"
+  },
+  {
+    "slug": "mawaiz-e-dard-e-mohabbat-vol-06",
+    "reason": "Absent on both source list and Deobandi Books (author.php?a=61 lists only Vols 1–5, 7–9).",
+    "batch_id": "wave02_account_4"
+  },
+  {
+    "slug": "ifadat-e-farooqi-vol-01",
+    "reason": "Not in assigned scope (target vols: 2, 4–9).",
+    "batch_id": "wave02_account_4"
+  },
+  {
+    "slug": "ifadat-e-farooqi-vol-03",
+    "reason": "Not in assigned scope (target vols: 2, 4–9).",
+    "batch_id": "wave02_account_4"
+  },
+  {
+    "slug": "khutbat-e-qasmi-vol-03",
+    "reason": "Omitted per target batch list",
+    "batch_id": "wave03_account_2"
+  },
+  {
+    "slug": "khutbat-e-qasmi-vol-04",
+    "reason": "Omitted per target batch list",
+    "batch_id": "wave03_account_2"
+  },
+  {
+    "slug": "rahmatullah-il-wasia-vol-02",
+    "reason": "Omitted per target batch list",
+    "batch_id": "wave03_account_2"
+  },
+  {
+    "slug": "aansuon-ka-samandar",
+    "author": "Maulana Shah Hakeem Muhammad Akhtar (RA)",
+    "total_pages": 336,
+    "ocr_pages_saved": 0,
+    "reason": "No verified downloadable PDF for the Hakeem Akhtar edition found on Archive.org or deobandi-books.aislam.org (other editions on web are by Allama Ibn al-Jawzi / Mufti Imdadullah Anwar).",
+    "batch_id": "wave03_account_4"
+  },
+  {
+    "slug": "fazail-e-aamaal",
+    "author": "Maulana Muhammad Zakariyya Kandhlawi (RA)",
+    "total_pages": 833,
+    "ocr_pages_saved": 0,
+    "reason": "Deferred to keep total sandbox disk usage well within the 20 GB limit (Archive.org PDFs are 165.9 MB + 150.5 MB = 316.4 MB raw PDFs before rendering).",
+    "batch_id": "wave03_account_4"
+  },
+  {
+    "slug": "aaftab-e-nisbat-e-ma-allah",
+    "author": "Maulana Shah Hakeem Muhammad Akhtar",
+    "archive_id": "UrduBooksCollection",
+    "total_pages": 786,
+    "ocr_pages_saved": 738,
+    "missing_pages_count": 48,
+    "missing_range": "518..565",
+    "toc_entries": 52,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content/safety filter blocked verbatim transcription of this page range; partial OCR omitted from complete-book package.",
+    "batch_id": "wave03_account_4"
+  },
+  {
+    "slug": "kitabul-janaiz",
+    "author": "Mufti Muhammad Salman Zahid",
+    "archive_id": "deobandi-books",
+    "total_pages": 255,
+    "ocr_pages_saved": 232,
+    "missing_pages_count": 23,
+    "missing_range": "106..128",
+    "toc_entries": 217,
+    "page_offset": 1,
+    "reason": "Automated copyrighted-content/safety filter blocked verbatim transcription of this page range; partial OCR omitted from complete-book package.",
+    "batch_id": "wave03_account_4"
+  },
+  {
+    "index": 3,
+    "title_ur": "آخری نبی کے دربار میں",
+    "reason": "No verified downloadable PDF located on Archive.org Maktaba collections or deobandi-books mirror",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 10,
+    "title_ur": "اخلاق العلماء مترجم اردو",
+    "reason": "No verified downloadable Urdu PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 13,
+    "title_ur": "ارشادات حضرت شاہ عبد القادر رائے پوری",
+    "reason": "No verified downloadable standalone PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 17,
+    "title_ur": "اسلام دین فطرت",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 18,
+    "title_ur": "اسلام میں عفت و عصمت کا مقام",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 21,
+    "title_ur": "اشاعتی بیت بازی",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 24,
+    "title_ur": "اصلاح معاشرہ اور تعمیر سیرت و اخلاق",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 25,
+    "title_ur": "اصلاح معاشرہ ۔ سورہ حجرات کی روشنی میں",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 29,
+    "title_ur": "افادات ابرار",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 30,
+    "title_ur": "افادات حکیم الامت",
+    "reason": "No verified downloadable standalone PDF located (generic phrase matches dozens of Thanvi works)",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 31,
+    "title_ur": "افادات محمود - یونیکوڈ",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 32,
+    "title_ur": "افتتاح بخاری و ختم بخاری",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 33,
+    "title_ur": "العلم و الخشیۃ - یونیکوڈ",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 36,
+    "title_ur": "اللہ کی باتیں - یونیکوڈ",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 39,
+    "title_ur": "المختصر في فضائل المساجد وفي اعمال المساجد",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 40,
+    "title_ur": "الوقت وقت کے حقوق",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 41,
+    "title_ur": "امت کے باہمی اختلافات اور ان کا حل (1)",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 43,
+    "title_ur": "انسانیت کا امتیاز",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 44,
+    "title_ur": "انسانیت کی مسیحائی",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 46,
+    "title_ur": "انفاس عیسی - یونیکوڈ",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 47,
+    "title_ur": "انوار الصلوۃ",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 48,
+    "title_ur": "انوار المجید - یونیکوڈ",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 52,
+    "title_ur": "اپنے ایمان کی حفاظت کریں",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 53,
+    "title_ur": "اکرام المسلمین مع حقوق العباد کی فکر کیجیے",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 58,
+    "title_ur": "ایمان اور اس کے تقاضے",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 66,
+    "title_ur": "بد نظری ایک سنگین اور خطرناک گناہ",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 71,
+    "title_ur": "تاریک فتنے اور قیامت کی علامات",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 72,
+    "title_ur": "تبلیغ دین مترجم اردو (یونیکوڈ)",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "index": 73,
+    "title_ur": "تبلیغی چھ نمبروں کی اہمیت و ضرورت",
+    "reason": "No verified downloadable PDF located",
+    "batch_id": "wave04_account_1"
+  },
+  {
+    "target_index": 22,
+    "slug": "tameem-ut-taleem",
+    "title_urdu": "تعمیم التعلیم - یونیکوڈ - غیر موافق للمطبوع",
+    "reason": "Unicode-only listing on deobandi-books.aislam.org; no downloadable PDF edition available on source portal or Archive.org.",
+    "batch_id": "wave04_account_2"
+  },
+  {
+    "target_index": 48,
+    "slug": "heele-bahane",
+    "title_urdu": "حیلے بہانے",
+    "reason": "Unicode-only listing on deobandi-books.aislam.org (book-3961); no downloadable PDF available on source portal or Archive.org.",
+    "batch_id": "wave04_account_2"
+  },
+  {
+    "target_index": 52,
+    "slug": "khutab-e-qaseera-khutbat-e-gangoh",
+    "title_urdu": "خطب قصيرة المعروف خطبات گنگوه",
+    "reason": "Source PDF endpoint (/pdf/KHUTAB_QASEERATUN_AL_MAROOF_KHUTBAAT_E_GHANGHOOH.pdf) returned HTTP 500 server error.",
+    "batch_id": "wave04_account_2"
+  },
+  {
+    "target_index": 57,
+    "slug": "khawateen-ke-liye-islahi-taqareer",
+    "title_urdu": "خواتین کے لئے اصلاحی تقاریر",
+    "reason": "No downloadable PDF match available on deobandi-books.aislam.org or Archive.org.",
+    "batch_id": "wave04_account_2"
+  },
+  {
+    "idx": 29,
+    "title_urdu": "مستورات کے لئے انقلابی تقاریر",
+    "reason": "No downloadable PDF URL resolved on deobandi-books.aislam.org or Archive.org collections.",
+    "batch_id": "wave04_account_4"
+  },
+  {
+    "idx": 38,
+    "title_urdu": "منازل علم و علم نافع",
+    "reason": "Marked 'فائل دستیاب نہیں' (File unavailable, 8p) on deobandi-books.aislam.org with no PDF mirror found.",
+    "batch_id": "wave04_account_4"
+  },
+  {
+    "idx": 55,
+    "title_urdu": "ٹی وی اور عذاب قبر نیز قبر کی تاریکی اور روشنی - یونیکوڈ - غیر موافق للمطبوع",
+    "reason": "Unicode text-only entry on deobandi-books.aislam.org (بغیر پی ڈی ایف); no downloadable PDF found on Archive.org.",
+    "batch_id": "wave04_account_4"
+  },
+  {
+    "idx": 63,
+    "slug": "63_kalamu_rabbil_aalameen",
+    "title_urdu": "کلام رب العالمین ۔ بجواب قرآن کے مصنفین",
+    "pages_downloaded": 109,
+    "reason": "Excluded after verbatim transcription was blocked by automated content safety filters (PDF and rendered WebPs preserved on disk; partial OCR not forced).",
+    "batch_id": "wave04_account_4"
+  },
+  {
+    "idx": 66,
+    "title_urdu": "کوثر العلوم - یونیکوڈ - غیر موافق للمطبوع",
+    "reason": "Unicode text-only entry on deobandi-books.aislam.org (بغیر پی ڈی ایف); no downloadable PDF found on Archive.org.",
+    "batch_id": "wave04_account_4"
+  },
+  {
+    "idx": 73,
+    "slug": "73_humjins_parasti_ki_tabah_karian",
+    "title_urdu": "ہم جنس پرستی کی تباہ کاریاں اور ان کا علاج",
+    "pages_downloaded": 50,
+    "pages_transcribed_partial": 23,
+    "reason": "Excluded from complete archive after pages 24-50 were blocked by automated content safety filters (partial JSONL checkpoint for pages 1-23 and TOC preserved on disk).",
+    "batch_id": "wave04_account_4"
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "category_slug": "05_seerah",
+  "category_prefix": "SEERAH",
+  "priority": "P1",
+  "title_english": "Seerah, Sahaba & Biographies",
+  "title_urdu": "سیرت",
+  "generated_at": "2026-12-30T10:46:26.097977+00:00",
+  "totals": {
+    "total_books": 231,
+    "unicode_local_books": 129,
+    "unicode_local_pages": 31441,
+    "unicode_local_with_pdf": 115,
+    "unicode_local_no_pdf": 14,
+    "ocr_needed_books": 102,
+    "ocr_needed_pages": 49844,
+    "ocr_needed_with_pdf": 102,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 1,
+    "prompt_files_count": 7
+  },
+  "prompts": [
+    {
+      "file": "SEERAH_BATCH_01_OF_07.txt",
+      "books": 18,
+      "est_pages": 7668
+    },
+    {
+      "file": "SEERAH_BATCH_02_OF_07.txt",
+      "books": 12,
+      "est_pages": 7528
+    },
+    {
+      "file": "SEERAH_BATCH_03_OF_07.txt",
+      "books": 13,
+      "est_pages": 7367
+    },
+    {
+      "file": "SEERAH_BATCH_04_OF_07.txt",
+      "books": 13,
+      "est_pages": 7437
+    },
+    {
+      "file": "SEERAH_BATCH_05_OF_07.txt",
+      "books": 17,
+      "est_pages": 7509
+    },
+    {
+      "file": "SEERAH_BATCH_06_OF_07.txt",
+      "books": 18,
+      "est_pages": 7481
+    },
+    {
+      "file": "SEERAH_BATCH_07_OF_07.txt",
+      "books": 11,
+      "est_pages": 4854
+    }
+  ]
+}

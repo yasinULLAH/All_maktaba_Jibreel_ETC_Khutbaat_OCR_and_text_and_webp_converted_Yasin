@@ -1,0 +1,33 @@
+{
+  "category_slug": "10_arabic_books",
+  "category_prefix": "ARABIC_BOOKS",
+  "priority": "P2",
+  "title_english": "Classical Arabic Corpus",
+  "title_urdu": "الكتب العربية",
+  "generated_at": "2026-12-30T10:46:26.180845+00:00",
+  "totals": {
+    "total_books": 329,
+    "unicode_local_books": 311,
+    "unicode_local_pages": 169870,
+    "unicode_local_with_pdf": 216,
+    "unicode_local_no_pdf": 95,
+    "ocr_needed_books": 18,
+    "ocr_needed_pages": 10202,
+    "ocr_needed_with_pdf": 18,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 14,
+    "prompt_files_count": 2
+  },
+  "prompts": [
+    {
+      "file": "ARABIC_BOOKS_BATCH_01_OF_02.txt",
+      "books": 13,
+      "est_pages": 7801
+    },
+    {
+      "file": "ARABIC_BOOKS_BATCH_02_OF_02.txt",
+      "books": 5,
+      "est_pages": 2401
+    }
+  ]
+}

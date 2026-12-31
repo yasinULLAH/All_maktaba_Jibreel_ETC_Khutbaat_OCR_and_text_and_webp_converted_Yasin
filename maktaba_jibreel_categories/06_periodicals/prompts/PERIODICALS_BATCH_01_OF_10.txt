@@ -1,0 +1,164 @@
+================================================================================
+MAKTABA v2.1 — AUTONOMOUS MULTIMODAL PDF DIGITIZATION MEGA-TASK
+Category: 06_periodicals (رسائل جرائد مجلات اخبارات — Periodicals, Journals & Magazines)
+Batch ID: PERIODICALS_BATCH_01_OF_10 | Priority: P3
+Scope: 50 volumes (~3,408 pages) | PDF Hints Present: 49/50
+Subcategories: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان (42), ماہنامہ الامداد لاہور (6), (root) (1), ماہنامہ البینات کراچی (1)
+Primary Language: ur | Direction: rtl (verify English titles individually)
+================================================================================
+
+### SECTION 1 — MANDATORY AUTONOMOUS EXECUTION DIRECTIVE
+1. START IMMEDIATELY IN TURN 1 AND RUN AUTONOMOUSLY UNTIL 100% COMPLETE.
+   Do NOT ask clarifying questions, do NOT stop after downloading or rendering, and do NOT stop early with partial summaries.
+2. USE ALL 10 PARALLEL MULTIMODAL VISION SUBAGENTS AT FULL CAPACITY:
+   Launch 10 workers via `invoke_subagent`, then continuously reuse completed workers via `send_message` across small rolling sub-waves (2–5 books at a time) until EVERY assigned volume is done.
+3. CHECKPOINT EVERY COMPLETED BOOK TO DISK immediately after each sub-wave:
+   `work_periodicals_batch_01_of_10/pdfs/`, `work_periodicals_batch_01_of_10/tocs/`, `clean_ocr_periodicals_batch_01_of_10/`, `maktaba_periodicals_batch_01_of_10/books/<slug>/book.json`.
+4. STRICT HONESTY & ZERO SHORTCUTS:
+   - NEVER use Tesseract or PDF text extraction (`pypdf`, `pdftotext`, `pdfminer`, `PyMuPDF` text layer).
+   - Transcribe strictly from rendered page images using multimodal vision.
+   - NEVER fabricate, paraphrase, summarize, or silently skip any page.
+   - If a book genuinely has no downloadable PDF, returns persistent server errors, is Hindi/Devanagari script, or encounters an automated copyright/content filter on a page/range: log it honestly under `excluded` (with `reason_code`, URL tried, `pages_rendered`, `pages_transcribed`, `missing_range`), emit `"status": "blocked_copyright_filter"` for blocked pages, preserve valid partial pages under `partial_recovered/`, and KEEP GOING.
+5. DISK-BUDGET SAFETY RULE (CRITICAL — SANDBOX ~19 GB LIMIT):
+   - NEVER accumulate all raw PDFs and all rendered WebPs on disk at once.
+   - Work in rolling sub-waves (2–4 books at a time): download -> verify -> render + auto-crop + optimize WebPs -> cover triage -> OCR -> audit -> pack WebPs into <=400 MB `ZIP_STORED` archive part -> verify `testzip() is None` -> DELETE raw PDFs (and packed WebP folders if free disk drops below 4 GB) before starting the next sub-wave!
+6. DELIVER COMPLETE, VERIFIED ARCHIVES:
+   Display ALL generated ZIPs and manifests via `google:show_file`.
+
+### SECTION 2 — VERIFIED SOURCES & HONORIFIC RULES
+Primary Source Repositories (check in order):
+  1. Maktaba Jibreel Google Drive PDF Archive (match exact `PDF Hint` filenames):
+     https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR
+  2. Deobandi Books Mirror: https://deobandi-books.aislam.org/
+  3. Archive.org (polite throttling, max 2 concurrent requests): https://archive.org/
+  4. BestUrduBooks / Marfat / Khanqah / Kitabosunnat:
+     https://besturdubooks.net/ | http://marfat.com/ | https://khanqah.org/ | https://kitabosunnat.com/
+
+Honorific Rule (strict — verify each scholar's living/deceased status on cover/preface):
+  - Deceased scholars: `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` (replace any `دامت برکاتہم` / `مدظلہ` / `(db)`).
+  - Living scholars (e.g., Mufti Taqi Usmani, Mufti Shuaibullah Khan Miftahi, Maulana Khalid Saifullah Rahmani, etc.): `حفظہ اللہ` / `Hafizahullah` (NEVER `رحمۃ اللہ علیہ`).
+
+Watermarks / Footers to Strip:
+  `besturdubooks.wordpress.com`, `islamicbookshub.wordpress.com`, `kitabosunnat.com`,
+  `www.kitabosunnat.com`, `elmedeen.com`, `deobandi-books.aislam.org`, `urdupdfbooks.com`
+
+### SECTION 3 — ASSIGNED VOLUMES (50 BOOKS | ~3,408 PAGES)
+  1. `mj-5026-zikr-o-fikr` | MJBZ ID: `5026` | Title: ذکر و فکر | Author: حضرت مولانا مفتی محمد تقی عثمانی صاحب | Lang: ur | Est. Pages: 356 | Subcat: (root) | PDF Hint: `ZIKR_O_FIKR.pdf`
+  2. `mj-2947-naseehat-hasil-karna` | MJBZ ID: `2947` | Title: الاتعاظ بالغیر ۔ دوسروں سے نصیحت حاصل کرنا | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 34 | Subcat: ماہنامہ الامداد لاہور | PDF Hint: `NASEEHAT_HASIL_KARNA.PDF`
+  3. `mj-2942-khush-khabree` | MJBZ ID: `2942` | Title: التبشیر ۔ خوشخبری | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ الامداد لاہور | PDF Hint: `KHUSH_KHABREE.PDF`
+  4. `mj-2945-museebat-se-sabaq-hasil-karna` | MJBZ ID: `2945` | Title: تادیب المصیبۃ ۔ مصیبت سے سبق حاصل کرنا | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 26 | Subcat: ماہنامہ الامداد لاہور | PDF Hint: `MUSEEBAT_SE_SABAQ_HASIL_KARNA.PDF`
+  5. `mj-2944-maut-ka-zikr` | MJBZ ID: `2944` | Title: ذکر الموت ۔ مراقبہ موت | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 37 | Subcat: ماہنامہ الامداد لاہور | PDF Hint: `MAUT_KA_ZIKR.PDF`
+  6. `mj-2943-kibr-ka-ilaaj` | MJBZ ID: `2943` | Title: علاج الکبر ۔ تکبر کا علاج | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 34 | Subcat: ماہنامہ الامداد لاہور | PDF Hint: `KIBR_KA_ILAAJ.PDF`
+  7. `mj-2946-museebat-zadon-ki-ghamkhuari` | MJBZ ID: `2946` | Title: مواساۃ المصابین ۔ مصیبت زدوں کی غمخواری | Author: حکیم الامت حضرت مولانا اشرف علی تھانوی صاحب | Lang: ur | Est. Pages: 42 | Subcat: ماہنامہ الامداد لاہور | PDF Hint: `MUSEEBAT_ZADON_KI_GHAMKHUARI.PDF`
+  8. `mj-460` | MJBZ ID: `460` | Title: ماہنامہ البینات کراچی ذوالقعدہ ۱۴۳۰ھ - نومبر  ۲۰۰۹ء | Author: جامعہ العلوم الاسلامیہ علامہ محمد یوسف بنوری ٹاؤن کراچی پاکستان | Lang: ur | Est. Pages: 10 | Subcat: ماہنامہ البینات کراچی/2009 | PDF Hint: `(search by title/author)`
+  9. `mj-3514-mahnama-alhaq-vol-01-04-1966` | MJBZ ID: `3514` | Title: ماہنامہ الحق اپریل 1966ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_04_1966.pdf`
+  10. `mj-3508-mahnama-alhaq-vol-01-10-1965` | MJBZ ID: `3508` | Title: ماہنامہ الحق اکتوبر 1965ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 58 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_10_1965.pdf`
+  11. `mj-3518-mahnama-alhaq-vol-01-08-1966` | MJBZ ID: `3518` | Title: ماہنامہ الحق اگست 1966ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_08_1966.pdf`
+  12. `mj-3511-mahnama-alhaq-vol-01-01-1966` | MJBZ ID: `3511` | Title: ماہنامہ الحق جنوری 1966ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 60 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_01_1966.pdf`
+  13. `mj-3517-mahnama-alhaq-vol-01-07-1966` | MJBZ ID: `3517` | Title: ماہنامہ الحق جولائی 1966ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 62 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_07_1966.pdf`
+  14. `mj-3516-mahnama-alhaq-vol-01-06-1966` | MJBZ ID: `3516` | Title: ماہنامہ الحق جون 1966ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_06_1966.pdf`
+  15. `mj-3510-mahnama-alhaq-vol-01-12-1965` | MJBZ ID: `3510` | Title: ماہنامہ الحق دسمبر 1965ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_12_1965.pdf`
+  16. `mj-3519-mahnama-alhaq-vol-01-09-1966` | MJBZ ID: `3519` | Title: ماہنامہ الحق ستمبر 1966ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 54 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_09_1966.pdf`
+  17. `mj-3512-mahnama-alhaq-vol-01-02-1966` | MJBZ ID: `3512` | Title: ماہنامہ الحق فروری 1966ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 58 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_02_1966.pdf`
+  18. `mj-3515-mahnama-alhaq-vol-01-05-1966` | MJBZ ID: `3515` | Title: ماہنامہ الحق مئی 1966ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 62 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_05_1966.pdf`
+  19. `mj-3513-mahnama-alhaq-vol-01-03-1966` | MJBZ ID: `3513` | Title: ماہنامہ الحق مارچ 1966ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_03_1966.pdf`
+  20. `mj-3509-mahnama-alhaq-vol-01-11-1965` | MJBZ ID: `3509` | Title: ماہنامہ الحق نومبر 1965ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 1 | PDF Hint: `MAHNAMA_ALHAQ_VOL_01_11_1965.pdf`
+  21. `mj-3599-mahnama-alhaq-vol-15-04-1980` | MJBZ ID: `3599` | Title: ماہنامہ الحق اپریل 1980ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 84 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 15 | PDF Hint: `MAHNAMA_ALHAQ_VOL_15_04_1980.pdf`
+  22. `mj-3594-mahnama-alhaq-vol-15-10-1979` | MJBZ ID: `3594` | Title: ماہنامہ الحق اکتوبر 1979ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 60 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 15 | PDF Hint: `MAHNAMA_ALHAQ_VOL_15_10_1979.pdf`
+  23. `mj-3603-mahnama-alhaq-vol-15-08-1980` | MJBZ ID: `3603` | Title: ماہنامہ الحق اگست 1980ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 15 | PDF Hint: `MAHNAMA_ALHAQ_VOL_15_08_1980.pdf`
+  24. `mj-3597-mahnama-alhaq-vol-15-01-1980` | MJBZ ID: `3597` | Title: ماہنامہ الحق جنوری 1980ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 15 | PDF Hint: `MAHNAMA_ALHAQ_VOL_15_01_1980.pdf`
+  25. `mj-3602-mahnama-alhaq-vol-15-07-1980` | MJBZ ID: `3602` | Title: ماہنامہ الحق جولائی 1980ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 15 | PDF Hint: `MAHNAMA_ALHAQ_VOL_15_07_1980.pdf`
+  26. `mj-3601-mahnama-alhaq-vol-15-06-1980` | MJBZ ID: `3601` | Title: ماہنامہ الحق جون 1980ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 15 | PDF Hint: `MAHNAMA_ALHAQ_VOL_15_06_1980.pdf`
+  27. `mj-3596-mahnama-alhaq-vol-15-12-1979` | MJBZ ID: `3596` | Title: ماہنامہ الحق دسمبر 1979ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 15 | PDF Hint: `MAHNAMA_ALHAQ_VOL_15_12_1979.pdf`
+  28. `mj-3604-mahnama-alhaq-vol-15-09-1980` | MJBZ ID: `3604` | Title: ماہنامہ الحق ستمبر 1980ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 15 | PDF Hint: `MAHNAMA_ALHAQ_VOL_15_09_1980.pdf`
+  29. `mj-3598-mahnama-alhaq-vol-15-02-03-1980` | MJBZ ID: `3598` | Title: ماہنامہ الحق فروری مارچ 1980ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 15 | PDF Hint: `MAHNAMA_ALHAQ_VOL_15_02_03_1980.pdf`
+  30. `mj-3600-mahnama-alhaq-vol-15-05-1980` | MJBZ ID: `3600` | Title: ماہنامہ الحق مئی 1980ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 15 | PDF Hint: `MAHNAMA_ALHAQ_VOL_15_05_1980.pdf`
+  31. `mj-3595-mahnama-alhaq-vol-15-11-1979` | MJBZ ID: `3595` | Title: ماہنامہ الحق نومبر 1979ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 60 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 15 | PDF Hint: `MAHNAMA_ALHAQ_VOL_15_11_1979.pdf`
+  32. `mj-3610-mahnama-alhaq-vol-16-04-1981` | MJBZ ID: `3610` | Title: ماہنامہ الحق اپریل 1981ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 16 | PDF Hint: `MAHNAMA_ALHAQ_VOL_16_04_1981.pdf`
+  33. `mj-3605-mahnama-alhaq-vol-16-10-11-1980` | MJBZ ID: `3605` | Title: ماہنامہ الحق اکتوبر نومبر 1980ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 16 | PDF Hint: `MAHNAMA_ALHAQ_VOL_16_10_11_1980.pdf`
+  34. `mj-3614-mahnama-alhaq-vol-16-08-1981` | MJBZ ID: `3614` | Title: ماہنامہ الحق اگست 1981ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 16 | PDF Hint: `MAHNAMA_ALHAQ_VOL_16_08_1981.pdf`
+  35. `mj-3607-mahnama-alhaq-vol-16-01-1981` | MJBZ ID: `3607` | Title: ماہنامہ الحق جنوری 1981ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 16 | PDF Hint: `MAHNAMA_ALHAQ_VOL_16_01_1981.pdf`
+  36. `mj-3613-mahnama-alhaq-vol-16-07-1981` | MJBZ ID: `3613` | Title: ماہنامہ الحق جولائی 1981ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 16 | PDF Hint: `MAHNAMA_ALHAQ_VOL_16_07_1981.pdf`
+  37. `mj-3612-mahnama-alhaq-vol-16-06-1981` | MJBZ ID: `3612` | Title: ماہنامہ الحق جون 1981ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 76 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 16 | PDF Hint: `MAHNAMA_ALHAQ_VOL_16_06_1981.pdf`
+  38. `mj-3615-mahnama-alhaq-vol-16-09-1981` | MJBZ ID: `3615` | Title: ماہنامہ الحق ستمبر 1981ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 16 | PDF Hint: `MAHNAMA_ALHAQ_VOL_16_09_1981.pdf`
+  39. `mj-3608-mahnama-alhaq-vol-16-02-1981` | MJBZ ID: `3608` | Title: ماہنامہ الحق فروری 1981ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 16 | PDF Hint: `MAHNAMA_ALHAQ_VOL_16_02_1981.pdf`
+  40. `mj-3611-mahnama-alhaq-vol-16-05-1981` | MJBZ ID: `3611` | Title: ماہنامہ الحق مئی 1981ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 16 | PDF Hint: `MAHNAMA_ALHAQ_VOL_16_05_1981.pdf`
+  41. `mj-3609-mahnama-alhaq-vol-16-03-1981` | MJBZ ID: `3609` | Title: ماہنامہ الحق مارچ 1981ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 16 | PDF Hint: `MAHNAMA_ALHAQ_VOL_16_03_1981.pdf`
+  42. `mj-3606-mahnama-alhaq-vol-16-11-12-1980` | MJBZ ID: `3606` | Title: ماہنامہ الحق نومبر دسمبر 1980ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 80 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 16 | PDF Hint: `MAHNAMA_ALHAQ_VOL_16_11_12_1980.pdf`
+  43. `mj-3621-mahnama-alhaq-vol-17-04-1982` | MJBZ ID: `3621` | Title: ماہنامہ الحق اپریل 1982ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 70 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 17 | PDF Hint: `MAHNAMA_ALHAQ_VOL_17_04_1982.pdf`
+  44. `mj-3616-mahnama-alhaq-vol-17-10-11-1981` | MJBZ ID: `3616` | Title: ماہنامہ الحق اکتوبر نومبر 1981ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 17 | PDF Hint: `MAHNAMA_ALHAQ_VOL_17_10_11_1981.pdf`
+  45. `mj-3625-mahnama-alhaq-vol-17-08-1982` | MJBZ ID: `3625` | Title: ماہنامہ الحق اگست 1982ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 17 | PDF Hint: `MAHNAMA_ALHAQ_VOL_17_08_1982.pdf`
+  46. `mj-3618-mahnama-alhaq-vol-17-01-1982` | MJBZ ID: `3618` | Title: ماہنامہ الحق جنوری 1982ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 72 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 17 | PDF Hint: `MAHNAMA_ALHAQ_VOL_17_01_1982.pdf`
+  47. `mj-3624-mahnama-alhaq-vol-17-07-1982` | MJBZ ID: `3624` | Title: ماہنامہ الحق جولائی 1982ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 83 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 17 | PDF Hint: `MAHNAMA_ALHAQ_VOL_17_07_1982.pdf`
+  48. `mj-3623-mahnama-alhaq-vol-17-06-1982` | MJBZ ID: `3623` | Title: ماہنامہ الحق جون 1982ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 66 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 17 | PDF Hint: `MAHNAMA_ALHAQ_VOL_17_06_1982.pdf`
+  49. `mj-3626-mahnama-alhaq-vol-17-09-1982` | MJBZ ID: `3626` | Title: ماہنامہ الحق ستمبر 1982ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 17 | PDF Hint: `MAHNAMA_ALHAQ_VOL_17_09_1982.pdf`
+  50. `mj-3619-mahnama-alhaq-vol-17-02-1982` | MJBZ ID: `3619` | Title: ماہنامہ الحق فروری 1982ء | Author: جامعہ دار العلوم حقانیہ اکوڑہ خٹک نوشہرہ پاکستان | Lang: ur | Est. Pages: 68 | Subcat: ماہنامہ الحق اکوڑہ خٹک نوشہرہ پاکستان/جلد 17 | PDF Hint: `MAHNAMA_ALHAQ_VOL_17_02_1982.pdf`
+
+### SECTION 4 — COMPLETE 7-PHASE PIPELINE (FOLLOW EXACTLY)
+
+#### Phase 1 — Throttled, Reliable PDF Acquisition
+- Create isolated directories: `work_periodicals_batch_01_of_10/pdfs`, `work_periodicals_batch_01_of_10/tocs`, `clean_ocr_periodicals_batch_01_of_10`, `maktaba_periodicals_batch_01_of_10/books`.
+- Download using `curl -fsSL --retry 5 --retry-delay 2 -A 'Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)'`.
+- NEVER use Python `urllib` for large PDFs. NEVER burst Archive.org with >2 concurrent requests (space 0.5–1s).
+- Match exact title + author + volume + edition + expected page count. Verify every PDF opens via `pypdfium2.PdfDocument(path)` and log in `work_periodicals_batch_01_of_10/account_manifest.json`.
+- If a PDF's page count differs significantly from `Est. Pages`, look for the matching edition; otherwise set `edition_mismatch: true` explicitly.
+
+#### Phase 2 — Deterministic WebP Rendering, Safe Margin Auto-Crop & Utmost Web Optimization
+- Render every page via `pypdfium2` + Pillow (`scale = max(1.0, min(1200.0 / max(w_pt, 1.0), 3.0))`; resize with `Image.LANCZOS` if width `< 1150` or `> 1250`).
+- **Safe Margin Auto-Crop (`pages/*.webp` ONLY — never aggressively crop full-bleed `cover.webp`):**
+  Convert to grayscale, lightly despeckle (e.g., 5×5 median filter so scanner dust never blocks cropping), detect content bounds (`gray < 185`, ignoring thin outer scan bars/edge shadows), and trim ONLY excess white/empty margins on all 4 sides (left, right, top, bottom) while keeping safe padding (~1.5–2% / 14–20px) on every side so zero letters, harakaat, page numbers, headers, footnotes, or borders are clipped. Skip blank pages or any crop removing >68% of total area.
+- **Utmost Web-Ready WebP Optimization (visually lossless for web apps & websites):**
+  - `maktaba_periodicals_batch_01_of_10/books/<slug>/pages/page-XXXX.webp`: max edge `<=1280px`, `quality=70, method=6, smart_subsampling=True, use_sharp_yuv=True`, strip EXIF/ICC/XMP metadata.
+  - `maktaba_periodicals_batch_01_of_10/books/<slug>/cover.webp` (from page 1): max edge `<=700px`, `quality=78, method=6, smart_subsampling=True, use_sharp_yuv=True`.
+  - 180px base64 thumbnail in `cover_thumbs.json`: `quality=60, method=6`, prefixed `data:image/webp;base64,`.
+  - Keep grayscale scans clean without chroma bloat; preserve crisp diacritics and fine edges; replace existing files only when strictly smaller; record final `width`, `height`, and `size_bytes` in `pages_meta.json`.
+
+#### Phase 3 — Pre-Flight Cover, Language, Authorship & Edition Triage
+- Visually inspect pages 1–5 (and last 2 pages if TOC is at the back) via `view_file` before OCR:
+  - Exclude any unwanted-script PDF (e.g., Hindi/Devanagari `U+0900–U+097F`).
+  - Confirm exact title, author, compiler/translator, publisher, living/deceased honorific, and `page_offset = pdf_page - printed_page`.
+
+#### Phase 4 — 10-Worker Parallel Multimodal Vision Pool (Sub-Wave Loop)
+- Launch 10 workers once and reuse via `send_message`.
+- **TOC Extraction (Worker 01):** Write `work_periodicals_batch_01_of_10/tocs/<slug>_toc.json` with 4-language entries (`title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `level`, `type`, `printed_page`, `pdf_page`, `image` prefixed `"pages/page-XXXX.webp"`), plus verified `page_offset`.
+- **100% Verbatim Vision OCR (All 10 Workers):** 60–120 page chunks per worker, inspect 6–10 WebPs per turn via `view_file`, write to unique UTF-8 JSONL (`clean_ocr_periodicals_batch_01_of_10/wNN_<slug>_<start>_<end>.jsonl`, 1 object/line: `{"slug": "...", "page": <int>, "text": "..."}`).
+- Preserve exact Unicode script, Arabic harakaat/tashkeel, punctuation, poetry line breaks, tables, and footnotes. Strip scan watermarks. Zero Devanagari substitutions.
+- For blank pages emit `{"slug": "...", "page": <int>, "text": ""}`. For filter-blocked pages emit `{"slug": "...", "page": <int>, "text": "", "status": "blocked_copyright_filter"}`.
+
+#### Phase 5 — Automated Audit, Blank-Page Pixel Verification & Locked Schema v2.0 Build
+- Deduplicate JSONL by `(slug, page)` keeping longest clean text; normalize honorifics; strip residual watermarks via regex.
+- **LOCKED CANONICAL SCHEMA v2.0 (DO NOT DRIFT):**
+  - `books/<slug>/book.json`: `schema_version: "2.0"`, `slug`, `mjbz_id`, `series`, `vol_num`, `title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `author_urdu` (flat string), `author_english` (flat string), `honorific_status` (`living`|`deceased`|`unknown`), `publisher` (string), `category` (string), `language`, `direction`, `page_count` (int), `text_pages_count`, `blank_pages_count`, `blank_pages`, `text_char_count`, `toc_count`, `page_offset`, `source_url`, `cover_image: "cover.webp"`, `full_text_file: "full_text.txt"`, `total_webp_bytes`, `generated_at`, `toc: []`, `pages: []`.
+  - Each `pages[]` item: `page_number` (int 1..N), `printed_page`, `image` (`"pages/page-0001.webp"`), `width`, `height`, `size_bytes`, `text_source: "vision_unicode"`, `is_blank` (bool), `blank_reason`, `status` (`"ok"`|`"blank"`|`"blocked_copyright_filter"`), `text`.
+- **Blank-page pixel check (Pillow/NumPy, top 94% of image):** `non_white_pixels == 0` -> `is_blank: true, status: "blank"`; `non_white_pixels > 0` -> inspect and re-transcribe.
+- Build `full_text.txt`, `periodicals_batch_01_of_10_catalog.json` (incl. `excluded`, `deferred_disk_limit`, `partial_recovered`, 5 `samples`/book), and `periodicals_batch_01_of_10_toc.json`.
+- Assert hard metrics equal `0`: `missing_pages == 0`, `invalid_json_lines == 0`, `ufffd == 0`, `devanagari == 0`, `markdown_code_fences == 0`, `watermarks_remaining == 0`, `duplicate_slugs == 0`.
+
+#### Phase 6 — Dual-ZIP Packaging (Auto-Split WebPs <=400 MB Each)
+- Output to `/working_dir/<conversation_id>/artifacts/file_generation/ttl=63d/output/`:
+  1. `books_periodicals_batch_01_of_10_text_and_json.zip` (`ZIP_DEFLATED`): catalog JSON, TOC JSON, manifest, and per-book `book.json`, `full_text.txt`, `cover.webp`.
+  2. `books_periodicals_batch_01_of_10_webps_part1.zip`, `part2.zip`, ... (`ZIP_STORED` for WebPs, <=400 MB each, split cleanly by complete books).
+  3. Put any incomplete filter-blocked books under `partial_recovered/<slug>/` inside the text ZIP — never mix them silently into `books/`.
+  4. Verify every ZIP with `zipfile.ZipFile.testzip() is None`.
+
+#### Phase 7 — Final Delivery Report
+- Call `google:show_file` on EVERY generated ZIP archive.
+- Print verification table (`Slug | MJBZ ID | Lang | Pages | Text | Blank | Blocked | Chars | TOC | Offset | WebP Part`), audit metrics, and clear list of any `excluded`, `edition_mismatch`, `deferred_disk_limit`, or `partial_recovered` entries.
+
+================================================================================
+### MANDATORY 40-MINUTE PROGRESS & ETA + GOOGLE DRIVE DELIVERY RULE
+================================================================================
+1. **40-MINUTE PROGRESS & ETA UPDATES (DO NOT STOP WORK):**
+   - Every **40 minutes** while running, post a **short, clear, easy-to-understand** progress update covering:
+     * Books & pages completed / total (`%`), current phase/sub-wave, and any blocked/excluded items so far.
+     * Elapsed time, current pace (pages/min or books/hr), and realistic **ETA** to completion.
+   - Immediately continue working after posting the update — **never pause or ask permission**.
+2. **UNSTOPPABLE FINAL COMPLETION & GOOGLE DRIVE UPLOAD (CHAT FILE-SIZE LIMIT WORKAROUND):**
+   - Keep running autonomously until **100%** of assigned volumes are finished, audited, and packaged — **do not ask me again**.
+   - When all done, create a **properly named, detailed, professional folder** on **Google Drive** (format: `Maktaba v2.0 - <BATCH_ID> (<N> Books, <P> Pages) - <Scope>`).
+   - Push **ALL — each and every single generated file** (ZERO files skipped or left behind!) to that Google Drive folder:
+     every `*_text_and_json.zip`, every `*_webps_partN.zip`, every catalog/TOC JSON, `account_manifest.json`,
+     `cover_thumbs.json`, audit reports, and any `partial_recovered/` archive/files.
+   - Verify that the uploaded file count and filenames on Google Drive match the local output directory **100%**.
+   - If pushing any large file fails due to size or timeout limits, **split it into smaller parts (choose a reliable part size that uploads cleanly without timing out, split by complete books/files)** and upload **each and every part one by one** until **100%** of all files are safely uploaded and verified on Google Drive — **keep working without asking again** until every single file is done.
+   - Share the Google Drive folder link in the final message AND still call `google:show_file` on every smaller ZIP/manifest that fits inside Gemini's chat display limit.

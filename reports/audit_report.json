@@ -1,0 +1,603 @@
+{
+  "generated_at": "2026-12-30T09:57:44.546619+00:00",
+  "elapsed_sec": 35.3,
+  "totals": {
+    "books": 637,
+    "pages": 153501,
+    "text_pages": 151722,
+    "blank_pages": 614,
+    "webp_files": 143613,
+    "chars": 230349064,
+    "toc": 67265,
+    "webp_bytes": 20012482946,
+    "ufffd": 0,
+    "devanagari_pages": 0,
+    "fence_pages": 0,
+    "watermark_pages": 0,
+    "unmarked_empty_pages": 1165
+  },
+  "total_excluded_logged": 76,
+  "issue_counts": {
+    "error:missing_all_webps": 20,
+    "warning:empty_unmarked_pages": 37
+  },
+  "batch_stats": {
+    "peerzulfiqar_90": {
+      "books": 90,
+      "pages": 20546,
+      "text_pages": 20529,
+      "blank_pages": 17,
+      "webp_files": 20546,
+      "chars": 26082651,
+      "toc": 17184,
+      "webp_bytes": 1590053608,
+      "books_missing_webps": 0
+    },
+    "wave01_account_1": {
+      "books": 38,
+      "pages": 14657,
+      "text_pages": 14641,
+      "blank_pages": 16,
+      "webp_files": 14657,
+      "chars": 26801246,
+      "toc": 404,
+      "webp_bytes": 2397668996,
+      "books_missing_webps": 0
+    },
+    "wave01_account_2": {
+      "books": 34,
+      "pages": 11816,
+      "text_pages": 11809,
+      "blank_pages": 6,
+      "webp_files": 11511,
+      "chars": 19492401,
+      "toc": 14967,
+      "webp_bytes": 1960567310,
+      "books_missing_webps": 1
+    },
+    "wave01_account_3": {
+      "books": 30,
+      "pages": 9184,
+      "text_pages": 8746,
+      "blank_pages": 97,
+      "webp_files": 9184,
+      "chars": 9423915,
+      "toc": 460,
+      "webp_bytes": 1046713052,
+      "books_missing_webps": 0
+    },
+    "wave01_account_4": {
+      "books": 20,
+      "pages": 10106,
+      "text_pages": 10104,
+      "blank_pages": 2,
+      "webp_files": 7933,
+      "chars": 20857559,
+      "toc": 239,
+      "webp_bytes": 1583838454,
+      "books_missing_webps": 4
+    },
+    "wave02_account_1": {
+      "books": 34,
+      "pages": 4366,
+      "text_pages": 4341,
+      "blank_pages": 25,
+      "webp_files": 4366,
+      "chars": 7924518,
+      "toc": 4657,
+      "webp_bytes": 737010258,
+      "books_missing_webps": 0
+    },
+    "wave02_account_2": {
+      "books": 25,
+      "pages": 6910,
+      "text_pages": 6731,
+      "blank_pages": 179,
+      "webp_files": 6910,
+      "chars": 7614443,
+      "toc": 332,
+      "webp_bytes": 799949804,
+      "books_missing_webps": 0
+    },
+    "wave02_account_3": {
+      "books": 28,
+      "pages": 11643,
+      "text_pages": 10984,
+      "blank_pages": 139,
+      "webp_files": 11643,
+      "chars": 14820053,
+      "toc": 2187,
+      "webp_bytes": 1502874274,
+      "books_missing_webps": 0
+    },
+    "wave02_account_4": {
+      "books": 23,
+      "pages": 6429,
+      "text_pages": 6118,
+      "blank_pages": 37,
+      "webp_files": 6429,
+      "chars": 7444982,
+      "toc": 354,
+      "webp_bytes": 899332324,
+      "books_missing_webps": 0
+    },
+    "wave03_account_1": {
+      "books": 24,
+      "pages": 10514,
+      "text_pages": 10494,
+      "blank_pages": 6,
+      "webp_files": 10514,
+      "chars": 19306119,
+      "toc": 704,
+      "webp_bytes": 1424173580,
+      "books_missing_webps": 0
+    },
+    "wave03_account_2": {
+      "books": 27,
+      "pages": 11678,
+      "text_pages": 11624,
+      "blank_pages": 54,
+      "webp_files": 11678,
+      "chars": 19484136,
+      "toc": 7284,
+      "webp_bytes": 1671734724,
+      "books_missing_webps": 0
+    },
+    "wave03_account_4": {
+      "books": 15,
+      "pages": 7410,
+      "text_pages": 7385,
+      "blank_pages": 25,
+      "webp_files": 0,
+      "chars": 11129161,
+      "toc": 3274,
+      "webp_bytes": 2816888,
+      "books_missing_webps": 15
+    },
+    "wave04_account_1": {
+      "books": 48,
+      "pages": 4426,
+      "text_pages": 4416,
+      "blank_pages": 1,
+      "webp_files": 4426,
+      "chars": 6055101,
+      "toc": 1282,
+      "webp_bytes": 673457814,
+      "books_missing_webps": 0
+    },
+    "wave04_account_2": {
+      "books": 72,
+      "pages": 9902,
+      "text_pages": 9899,
+      "blank_pages": 2,
+      "webp_files": 9902,
+      "chars": 14476517,
+      "toc": 6029,
+      "webp_bytes": 1661171500,
+      "books_missing_webps": 0
+    },
+    "wave04_account_3": {
+      "books": 59,
+      "pages": 6647,
+      "text_pages": 6641,
+      "blank_pages": 1,
+      "webp_files": 6647,
+      "chars": 9468799,
+      "toc": 3508,
+      "webp_bytes": 1003204600,
+      "books_missing_webps": 0
+    },
+    "wave04_account_4": {
+      "books": 70,
+      "pages": 7267,
+      "text_pages": 7260,
+      "blank_pages": 7,
+      "webp_files": 7267,
+      "chars": 9967463,
+      "toc": 4400,
+      "webp_bytes": 1057915760,
+      "books_missing_webps": 0
+    }
+  },
+  "issues": [
+    {
+      "slug": "101-sabaq-amooz-waqiat",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/417 page WebPs present"
+    },
+    {
+      "slug": "aasar-e-muhabbat-e-ilahiyya",
+      "batch_id": "wave04_account_1",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "9 empty pages without is_blank flag"
+    },
+    {
+      "slug": "aik-hazar-anmol-moti-vol-01",
+      "batch_id": "wave03_account_1",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "6 empty pages without is_blank flag"
+    },
+    {
+      "slug": "aik-hazar-anmol-moti-vol-02",
+      "batch_id": "wave03_account_1",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "8 empty pages without is_blank flag"
+    },
+    {
+      "slug": "b16_60_dilchasp_waqiat",
+      "batch_id": "wave04_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "1 empty pages without is_blank flag"
+    },
+    {
+      "slug": "b69_fazaeil_e_dawat_o_tableegh",
+      "batch_id": "wave04_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "1 empty pages without is_blank flag"
+    },
+    {
+      "slug": "b70_fazaeil_e_sayyidul_mursaleen",
+      "batch_id": "wave04_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "1 empty pages without is_blank flag"
+    },
+    {
+      "slug": "b74_fazeelat_e_taqwa",
+      "batch_id": "wave04_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "1 empty pages without is_blank flag"
+    },
+    {
+      "slug": "b75_fazeelat_e_eil_wa_hikmat",
+      "batch_id": "wave04_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "1 empty pages without is_blank flag"
+    },
+    {
+      "slug": "faghan-e-roomi",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/438 page WebPs present"
+    },
+    {
+      "slug": "fazail-e-sadaqaat",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/596 page WebPs present"
+    },
+    {
+      "slug": "hayat-ul-muslimeen",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/190 page WebPs present"
+    },
+    {
+      "slug": "islah-e-inqilab-e-ummat-vol-01",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/309 page WebPs present"
+    },
+    {
+      "slug": "islah-e-inqilab-e-ummat-vol-02",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/232 page WebPs present"
+    },
+    {
+      "slug": "islah-un-nisa",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/310 page WebPs present"
+    },
+    {
+      "slug": "islahi-khutbat-vol-01",
+      "batch_id": "wave01_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "205 empty pages without is_blank flag"
+    },
+    {
+      "slug": "islahi-khutbat-vol-04",
+      "batch_id": "wave01_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "19 empty pages without is_blank flag"
+    },
+    {
+      "slug": "islahi-khutbat-vol-07",
+      "batch_id": "wave01_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "3 empty pages without is_blank flag"
+    },
+    {
+      "slug": "islahi-khutbat-vol-09",
+      "batch_id": "wave01_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "3 empty pages without is_blank flag"
+    },
+    {
+      "slug": "islahi-khutbat-vol-10",
+      "batch_id": "wave01_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "7 empty pages without is_blank flag"
+    },
+    {
+      "slug": "islahi-khutbat-vol-13",
+      "batch_id": "wave01_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "25 empty pages without is_blank flag"
+    },
+    {
+      "slug": "islahi-khutbat-vol-16",
+      "batch_id": "wave01_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "63 empty pages without is_blank flag"
+    },
+    {
+      "slug": "islahi-khutbat-vol-21",
+      "batch_id": "wave01_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "3 empty pages without is_blank flag"
+    },
+    {
+      "slug": "islahi-khutbat-vol-22",
+      "batch_id": "wave01_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "12 empty pages without is_blank flag"
+    },
+    {
+      "slug": "islahi-khutbat-vol-23",
+      "batch_id": "wave01_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "1 empty pages without is_blank flag"
+    },
+    {
+      "slug": "kaleed-e-masnavi-3-4",
+      "batch_id": "wave01_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/714 page WebPs present"
+    },
+    {
+      "slug": "kaleed-e-masnavi-5-6",
+      "batch_id": "wave01_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/545 page WebPs present"
+    },
+    {
+      "slug": "kaleed-e-masnavi-vol-01",
+      "batch_id": "wave01_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/481 page WebPs present"
+    },
+    {
+      "slug": "kaleed-e-masnavi-vol-02",
+      "batch_id": "wave01_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/433 page WebPs present"
+    },
+    {
+      "slug": "kashkol-e-maarifat",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/538 page WebPs present"
+    },
+    {
+      "slug": "khazain-e-maarifat-o-muhabbat",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/456 page WebPs present"
+    },
+    {
+      "slug": "khazain-ul-quran",
+      "batch_id": "wave04_account_2",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "1 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-e-ali-miyan-vol-03",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "4 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-e-ali-miyan-vol-08",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "26 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-e-mufakkir-e-islam-vol-01",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "122 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-e-mufakkir-e-islam-vol-02",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "29 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-e-mufakkir-e-islam-vol-03",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "29 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-e-mufakkir-e-islam-vol-04",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "26 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-e-mufakkir-e-islam-vol-05",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "30 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-e-mufakkir-e-islam-vol-06",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "28 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-ur-rasheed-vol-02",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "76 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-ur-rasheed-vol-03",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "37 empty pages without is_blank flag"
+    },
+    {
+      "slug": "khutbat-ur-rasheed-vol-06",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "112 empty pages without is_blank flag"
+    },
+    {
+      "slug": "maarif-e-masnavi",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/771 page WebPs present"
+    },
+    {
+      "slug": "maarif-e-shams-tabraiz",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/426 page WebPs present"
+    },
+    {
+      "slug": "maarifat-e-ilahiya",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/522 page WebPs present"
+    },
+    {
+      "slug": "majalis-e-abrar",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/562 page WebPs present"
+    },
+    {
+      "slug": "maktoobat-imam-rabbani-vol-2",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/674 page WebPs present"
+    },
+    {
+      "slug": "malfoozat-e-hakeem-ul-ummat-vol-10",
+      "batch_id": "wave01_account_2",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "1 empty pages without is_blank flag"
+    },
+    {
+      "slug": "malfoozat-e-hakeem-ul-ummat-vol-30",
+      "batch_id": "wave01_account_2",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/305 page WebPs present"
+    },
+    {
+      "slug": "naseem-e-hidayat-ke-jhonke-vol-01",
+      "batch_id": "wave02_account_4",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "126 empty pages without is_blank flag"
+    },
+    {
+      "slug": "naseem-e-hidayat-ke-jhonke-vol-02",
+      "batch_id": "wave02_account_4",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "36 empty pages without is_blank flag"
+    },
+    {
+      "slug": "naseem-e-hidayat-ke-jhonke-vol-03",
+      "batch_id": "wave02_account_4",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "18 empty pages without is_blank flag"
+    },
+    {
+      "slug": "naseem-e-hidayat-ke-jhonke-vol-04",
+      "batch_id": "wave02_account_4",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "88 empty pages without is_blank flag"
+    },
+    {
+      "slug": "naseem-e-hidayat-ke-jhonke-vol-08",
+      "batch_id": "wave02_account_4",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "6 empty pages without is_blank flag"
+    },
+    {
+      "slug": "nida-e-mimbar-o-mehrab-vol-01",
+      "batch_id": "wave02_account_3",
+      "severity": "warning",
+      "issue_type": "empty_unmarked_pages",
+      "details": "1 empty pages without is_blank flag"
+    },
+    {
+      "slug": "tohfa-e-khawateen",
+      "batch_id": "wave03_account_4",
+      "severity": "error",
+      "issue_type": "missing_all_webps",
+      "details": "0/969 page WebPs present"
+    }
+  ]
+}

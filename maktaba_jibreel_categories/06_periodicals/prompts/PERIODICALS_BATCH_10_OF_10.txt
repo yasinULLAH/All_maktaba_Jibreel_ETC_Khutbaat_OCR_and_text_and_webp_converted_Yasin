@@ -1,0 +1,140 @@
+================================================================================
+MAKTABA v2.1 — AUTONOMOUS MULTIMODAL PDF DIGITIZATION MEGA-TASK
+Category: 06_periodicals (رسائل جرائد مجلات اخبارات — Periodicals, Journals & Magazines)
+Batch ID: PERIODICALS_BATCH_10_OF_10 | Priority: P3
+Scope: 26 volumes (~1,682 pages) | PDF Hints Present: 26/26
+Subcategories: ماہنامہ انوار مدینہ لاہور (22), ماہنامہ وفاق المدارس ملتان پاکستان (4)
+Primary Language: ur | Direction: rtl (verify English titles individually)
+================================================================================
+
+### SECTION 1 — MANDATORY AUTONOMOUS EXECUTION DIRECTIVE
+1. START IMMEDIATELY IN TURN 1 AND RUN AUTONOMOUSLY UNTIL 100% COMPLETE.
+   Do NOT ask clarifying questions, do NOT stop after downloading or rendering, and do NOT stop early with partial summaries.
+2. USE ALL 10 PARALLEL MULTIMODAL VISION SUBAGENTS AT FULL CAPACITY:
+   Launch 10 workers via `invoke_subagent`, then continuously reuse completed workers via `send_message` across small rolling sub-waves (2–5 books at a time) until EVERY assigned volume is done.
+3. CHECKPOINT EVERY COMPLETED BOOK TO DISK immediately after each sub-wave:
+   `work_periodicals_batch_10_of_10/pdfs/`, `work_periodicals_batch_10_of_10/tocs/`, `clean_ocr_periodicals_batch_10_of_10/`, `maktaba_periodicals_batch_10_of_10/books/<slug>/book.json`.
+4. STRICT HONESTY & ZERO SHORTCUTS:
+   - NEVER use Tesseract or PDF text extraction (`pypdf`, `pdftotext`, `pdfminer`, `PyMuPDF` text layer).
+   - Transcribe strictly from rendered page images using multimodal vision.
+   - NEVER fabricate, paraphrase, summarize, or silently skip any page.
+   - If a book genuinely has no downloadable PDF, returns persistent server errors, is Hindi/Devanagari script, or encounters an automated copyright/content filter on a page/range: log it honestly under `excluded` (with `reason_code`, URL tried, `pages_rendered`, `pages_transcribed`, `missing_range`), emit `"status": "blocked_copyright_filter"` for blocked pages, preserve valid partial pages under `partial_recovered/`, and KEEP GOING.
+5. DISK-BUDGET SAFETY RULE (CRITICAL — SANDBOX ~19 GB LIMIT):
+   - NEVER accumulate all raw PDFs and all rendered WebPs on disk at once.
+   - Work in rolling sub-waves (2–4 books at a time): download -> verify -> render + auto-crop + optimize WebPs -> cover triage -> OCR -> audit -> pack WebPs into <=400 MB `ZIP_STORED` archive part -> verify `testzip() is None` -> DELETE raw PDFs (and packed WebP folders if free disk drops below 4 GB) before starting the next sub-wave!
+6. DELIVER COMPLETE, VERIFIED ARCHIVES:
+   Display ALL generated ZIPs and manifests via `google:show_file`.
+
+### SECTION 2 — VERIFIED SOURCES & HONORIFIC RULES
+Primary Source Repositories (check in order):
+  1. Maktaba Jibreel Google Drive PDF Archive (match exact `PDF Hint` filenames):
+     https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR
+  2. Deobandi Books Mirror: https://deobandi-books.aislam.org/
+  3. Archive.org (polite throttling, max 2 concurrent requests): https://archive.org/
+  4. BestUrduBooks / Marfat / Khanqah / Kitabosunnat:
+     https://besturdubooks.net/ | http://marfat.com/ | https://khanqah.org/ | https://kitabosunnat.com/
+
+Honorific Rule (strict — verify each scholar's living/deceased status on cover/preface):
+  - Deceased scholars: `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` (replace any `دامت برکاتہم` / `مدظلہ` / `(db)`).
+  - Living scholars (e.g., Mufti Taqi Usmani, Mufti Shuaibullah Khan Miftahi, Maulana Khalid Saifullah Rahmani, etc.): `حفظہ اللہ` / `Hafizahullah` (NEVER `رحمۃ اللہ علیہ`).
+
+Watermarks / Footers to Strip:
+  `besturdubooks.wordpress.com`, `islamicbookshub.wordpress.com`, `kitabosunnat.com`,
+  `www.kitabosunnat.com`, `elmedeen.com`, `deobandi-books.aislam.org`, `urdupdfbooks.com`
+
+### SECTION 3 — ASSIGNED VOLUMES (26 BOOKS | ~1,682 PAGES)
+  1. `mj-3433-mahnama-anwaar-e-madina-12-2000` | MJBZ ID: `3433` | Title: ماہنامہ انوار مدینہ لاہور دسمبر 2000 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2000 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_12_2000.pdf`
+  2. `mj-3430-mahnama-anwaar-e-madina-09-2000` | MJBZ ID: `3430` | Title: ماہنامہ انوار مدینہ لاہور ستمبر 2000 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2000 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_09_2000.pdf`
+  3. `mj-3423-mahnama-anwaar-e-madina-02-2000` | MJBZ ID: `3423` | Title: ماہنامہ انوار مدینہ لاہور فروری 2000 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2000 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_02_2000.pdf`
+  4. `mj-3426-mahnama-anwaar-e-madina-05-2000` | MJBZ ID: `3426` | Title: ماہنامہ انوار مدینہ لاہور مئی 2000 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 66 | Subcat: ماہنامہ انوار مدینہ لاہور/2000 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_05_2000.pdf`
+  5. `mj-3424-mahnama-anwaar-e-madina-03-2000` | MJBZ ID: `3424` | Title: ماہنامہ انوار مدینہ لاہور مارچ 2000 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2000 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_03_2000.pdf`
+  6. `mj-3432-mahnama-anwaar-e-madina-11-2000` | MJBZ ID: `3432` | Title: ماہنامہ انوار مدینہ لاہور نومبر 2000 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2000 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_11_2000.pdf`
+  7. `mj-3437-mahnama-anwaar-e-madina-04-2001` | MJBZ ID: `3437` | Title: ماہنامہ انوار مدینہ لاہور اپریل 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_04_2001.pdf`
+  8. `mj-3443-mahnama-anwaar-e-madina-10-2001` | MJBZ ID: `3443` | Title: ماہنامہ انوار مدینہ لاہور اکتوبر 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_10_2001.pdf`
+  9. `mj-3441-mahnama-anwaar-e-madina-08-2001` | MJBZ ID: `3441` | Title: ماہنامہ انوار مدینہ لاہور اگست 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_08_2001.pdf`
+  10. `mj-3434-mahnama-anwaar-e-madina-01-2001` | MJBZ ID: `3434` | Title: ماہنامہ انوار مدینہ لاہور جنوری 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 66 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_01_2001.pdf`
+  11. `mj-3440-mahnama-anwaar-e-madina-07-2001` | MJBZ ID: `3440` | Title: ماہنامہ انوار مدینہ لاہور جولائی 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_07_2001.pdf`
+  12. `mj-3439-mahnama-anwaar-e-madina-06-2001` | MJBZ ID: `3439` | Title: ماہنامہ انوار مدینہ لاہور جون 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_06_2001.pdf`
+  13. `mj-3445-mahnama-anwaar-e-madina-12-2001` | MJBZ ID: `3445` | Title: ماہنامہ انوار مدینہ لاہور دسمبر 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_12_2001.pdf`
+  14. `mj-3442-mahnama-anwaar-e-madina-09-2001` | MJBZ ID: `3442` | Title: ماہنامہ انوار مدینہ لاہور ستمبر 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_09_2001.pdf`
+  15. `mj-3435-mahnama-anwaar-e-madina-02-2001` | MJBZ ID: `3435` | Title: ماہنامہ انوار مدینہ لاہور فروری 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 66 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_02_2001.pdf`
+  16. `mj-3438-mahnama-anwaar-e-madina-05-2001` | MJBZ ID: `3438` | Title: ماہنامہ انوار مدینہ لاہور مئی 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 66 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_05_2001.pdf`
+  17. `mj-3436-mahnama-anwaar-e-madina-03-2001` | MJBZ ID: `3436` | Title: ماہنامہ انوار مدینہ لاہور مارچ 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_03_2001.pdf`
+  18. `mj-3444-mahnama-anwaar-e-madina-11-2001` | MJBZ ID: `3444` | Title: ماہنامہ انوار مدینہ لاہور نومبر 2001 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2001 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_11_2001.pdf`
+  19. `mj-3446-mahnama-anwaar-e-madina-01-2002` | MJBZ ID: `3446` | Title: ماہنامہ انوار مدینہ لاہور جنوری 2002 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2002 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_01_2002.pdf`
+  20. `mj-3447-mahnama-anwaar-e-madina-02-2002` | MJBZ ID: `3447` | Title: ماہنامہ انوار مدینہ لاہور فروری 2002 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 67 | Subcat: ماہنامہ انوار مدینہ لاہور/2002 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_02_2002.pdf`
+  21. `mj-625-mahnama-anwaar-e-madina-02-2004` | MJBZ ID: `625` | Title: ماہنامہ انوار مدینہ لاہور فروری 2004 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 65 | Subcat: ماہنامہ انوار مدینہ لاہور/2004 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_02_2004.pdf`
+  22. `mj-709-mahnama-anwaar-e-madina-02-2011` | MJBZ ID: `709` | Title: ماہنامہ انوار مدینہ لاہور فروری 2011 | Author: جامعہ مدنیہ لاہور | Lang: ur | Est. Pages: 64 | Subcat: ماہنامہ انوار مدینہ لاہور/2011 | PDF Hint: `MAHNAMA_ANWAAR_E_MADINA_02_2011.pdf`
+  23. `mj-3901-mahnama-wifaqul-madaris-01-2015` | MJBZ ID: `3901` | Title: ماہنامہ وفاق المدارس ربیع الاول 1436 ھ جنوری 2015 ء | Author: وفاق المدارس العربیہ ملتان پاکستان | Lang: ur | Est. Pages: 62 | Subcat: ماہنامہ وفاق المدارس ملتان پاکستان/1436 | PDF Hint: `MAHNAMA_WIFAQUL_MADARIS_01_2015.pdf`
+  24. `mj-3916-mahnama-wifaqul-madaris-02-2015` | MJBZ ID: `3916` | Title: ماہنامہ وفاق المدارس ربیع الثانی 1436 ھ فروری 2015 ء | Author: وفاق المدارس العربیہ ملتان پاکستان | Lang: ur | Est. Pages: 63 | Subcat: ماہنامہ وفاق المدارس ملتان پاکستان/1436 | PDF Hint: `MAHNAMA_WIFAQUL_MADARIS_02_2015.pdf`
+  25. `mj-3900-mahnama-wifaqul-madaris-11-2014` | MJBZ ID: `3900` | Title: ماہنامہ وفاق المدارس محرم الحرام 1436 ھ نومبر 2014 ء | Author: وفاق المدارس العربیہ ملتان پاکستان | Lang: ur | Est. Pages: 63 | Subcat: ماہنامہ وفاق المدارس ملتان پاکستان/1436 | PDF Hint: `MAHNAMA_WIFAQUL_MADARIS_11_2014.pdf`
+  26. `mj-3904-mahnama-wifaqul-madaris-08-2016` | MJBZ ID: `3904` | Title: ماہنامہ وفاق المدارس ذیقعدہ 1437 ھ اگست 2016 ء | Author: وفاق المدارس العربیہ ملتان پاکستان | Lang: ur | Est. Pages: 61 | Subcat: ماہنامہ وفاق المدارس ملتان پاکستان/1437 | PDF Hint: `MAHNAMA_WIFAQUL_MADARIS_08_2016.pdf`
+
+### SECTION 4 — COMPLETE 7-PHASE PIPELINE (FOLLOW EXACTLY)
+
+#### Phase 1 — Throttled, Reliable PDF Acquisition
+- Create isolated directories: `work_periodicals_batch_10_of_10/pdfs`, `work_periodicals_batch_10_of_10/tocs`, `clean_ocr_periodicals_batch_10_of_10`, `maktaba_periodicals_batch_10_of_10/books`.
+- Download using `curl -fsSL --retry 5 --retry-delay 2 -A 'Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)'`.
+- NEVER use Python `urllib` for large PDFs. NEVER burst Archive.org with >2 concurrent requests (space 0.5–1s).
+- Match exact title + author + volume + edition + expected page count. Verify every PDF opens via `pypdfium2.PdfDocument(path)` and log in `work_periodicals_batch_10_of_10/account_manifest.json`.
+- If a PDF's page count differs significantly from `Est. Pages`, look for the matching edition; otherwise set `edition_mismatch: true` explicitly.
+
+#### Phase 2 — Deterministic WebP Rendering, Safe Margin Auto-Crop & Utmost Web Optimization
+- Render every page via `pypdfium2` + Pillow (`scale = max(1.0, min(1200.0 / max(w_pt, 1.0), 3.0))`; resize with `Image.LANCZOS` if width `< 1150` or `> 1250`).
+- **Safe Margin Auto-Crop (`pages/*.webp` ONLY — never aggressively crop full-bleed `cover.webp`):**
+  Convert to grayscale, lightly despeckle (e.g., 5×5 median filter so scanner dust never blocks cropping), detect content bounds (`gray < 185`, ignoring thin outer scan bars/edge shadows), and trim ONLY excess white/empty margins on all 4 sides (left, right, top, bottom) while keeping safe padding (~1.5–2% / 14–20px) on every side so zero letters, harakaat, page numbers, headers, footnotes, or borders are clipped. Skip blank pages or any crop removing >68% of total area.
+- **Utmost Web-Ready WebP Optimization (visually lossless for web apps & websites):**
+  - `maktaba_periodicals_batch_10_of_10/books/<slug>/pages/page-XXXX.webp`: max edge `<=1280px`, `quality=70, method=6, smart_subsampling=True, use_sharp_yuv=True`, strip EXIF/ICC/XMP metadata.
+  - `maktaba_periodicals_batch_10_of_10/books/<slug>/cover.webp` (from page 1): max edge `<=700px`, `quality=78, method=6, smart_subsampling=True, use_sharp_yuv=True`.
+  - 180px base64 thumbnail in `cover_thumbs.json`: `quality=60, method=6`, prefixed `data:image/webp;base64,`.
+  - Keep grayscale scans clean without chroma bloat; preserve crisp diacritics and fine edges; replace existing files only when strictly smaller; record final `width`, `height`, and `size_bytes` in `pages_meta.json`.
+
+#### Phase 3 — Pre-Flight Cover, Language, Authorship & Edition Triage
+- Visually inspect pages 1–5 (and last 2 pages if TOC is at the back) via `view_file` before OCR:
+  - Exclude any unwanted-script PDF (e.g., Hindi/Devanagari `U+0900–U+097F`).
+  - Confirm exact title, author, compiler/translator, publisher, living/deceased honorific, and `page_offset = pdf_page - printed_page`.
+
+#### Phase 4 — 10-Worker Parallel Multimodal Vision Pool (Sub-Wave Loop)
+- Launch 10 workers once and reuse via `send_message`.
+- **TOC Extraction (Worker 01):** Write `work_periodicals_batch_10_of_10/tocs/<slug>_toc.json` with 4-language entries (`title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `level`, `type`, `printed_page`, `pdf_page`, `image` prefixed `"pages/page-XXXX.webp"`), plus verified `page_offset`.
+- **100% Verbatim Vision OCR (All 10 Workers):** 60–120 page chunks per worker, inspect 6–10 WebPs per turn via `view_file`, write to unique UTF-8 JSONL (`clean_ocr_periodicals_batch_10_of_10/wNN_<slug>_<start>_<end>.jsonl`, 1 object/line: `{"slug": "...", "page": <int>, "text": "..."}`).
+- Preserve exact Unicode script, Arabic harakaat/tashkeel, punctuation, poetry line breaks, tables, and footnotes. Strip scan watermarks. Zero Devanagari substitutions.
+- For blank pages emit `{"slug": "...", "page": <int>, "text": ""}`. For filter-blocked pages emit `{"slug": "...", "page": <int>, "text": "", "status": "blocked_copyright_filter"}`.
+
+#### Phase 5 — Automated Audit, Blank-Page Pixel Verification & Locked Schema v2.0 Build
+- Deduplicate JSONL by `(slug, page)` keeping longest clean text; normalize honorifics; strip residual watermarks via regex.
+- **LOCKED CANONICAL SCHEMA v2.0 (DO NOT DRIFT):**
+  - `books/<slug>/book.json`: `schema_version: "2.0"`, `slug`, `mjbz_id`, `series`, `vol_num`, `title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `author_urdu` (flat string), `author_english` (flat string), `honorific_status` (`living`|`deceased`|`unknown`), `publisher` (string), `category` (string), `language`, `direction`, `page_count` (int), `text_pages_count`, `blank_pages_count`, `blank_pages`, `text_char_count`, `toc_count`, `page_offset`, `source_url`, `cover_image: "cover.webp"`, `full_text_file: "full_text.txt"`, `total_webp_bytes`, `generated_at`, `toc: []`, `pages: []`.
+  - Each `pages[]` item: `page_number` (int 1..N), `printed_page`, `image` (`"pages/page-0001.webp"`), `width`, `height`, `size_bytes`, `text_source: "vision_unicode"`, `is_blank` (bool), `blank_reason`, `status` (`"ok"`|`"blank"`|`"blocked_copyright_filter"`), `text`.
+- **Blank-page pixel check (Pillow/NumPy, top 94% of image):** `non_white_pixels == 0` -> `is_blank: true, status: "blank"`; `non_white_pixels > 0` -> inspect and re-transcribe.
+- Build `full_text.txt`, `periodicals_batch_10_of_10_catalog.json` (incl. `excluded`, `deferred_disk_limit`, `partial_recovered`, 5 `samples`/book), and `periodicals_batch_10_of_10_toc.json`.
+- Assert hard metrics equal `0`: `missing_pages == 0`, `invalid_json_lines == 0`, `ufffd == 0`, `devanagari == 0`, `markdown_code_fences == 0`, `watermarks_remaining == 0`, `duplicate_slugs == 0`.
+
+#### Phase 6 — Dual-ZIP Packaging (Auto-Split WebPs <=400 MB Each)
+- Output to `/working_dir/<conversation_id>/artifacts/file_generation/ttl=63d/output/`:
+  1. `books_periodicals_batch_10_of_10_text_and_json.zip` (`ZIP_DEFLATED`): catalog JSON, TOC JSON, manifest, and per-book `book.json`, `full_text.txt`, `cover.webp`.
+  2. `books_periodicals_batch_10_of_10_webps_part1.zip`, `part2.zip`, ... (`ZIP_STORED` for WebPs, <=400 MB each, split cleanly by complete books).
+  3. Put any incomplete filter-blocked books under `partial_recovered/<slug>/` inside the text ZIP — never mix them silently into `books/`.
+  4. Verify every ZIP with `zipfile.ZipFile.testzip() is None`.
+
+#### Phase 7 — Final Delivery Report
+- Call `google:show_file` on EVERY generated ZIP archive.
+- Print verification table (`Slug | MJBZ ID | Lang | Pages | Text | Blank | Blocked | Chars | TOC | Offset | WebP Part`), audit metrics, and clear list of any `excluded`, `edition_mismatch`, `deferred_disk_limit`, or `partial_recovered` entries.
+
+================================================================================
+### MANDATORY 40-MINUTE PROGRESS & ETA + GOOGLE DRIVE DELIVERY RULE
+================================================================================
+1. **40-MINUTE PROGRESS & ETA UPDATES (DO NOT STOP WORK):**
+   - Every **40 minutes** while running, post a **short, clear, easy-to-understand** progress update covering:
+     * Books & pages completed / total (`%`), current phase/sub-wave, and any blocked/excluded items so far.
+     * Elapsed time, current pace (pages/min or books/hr), and realistic **ETA** to completion.
+   - Immediately continue working after posting the update — **never pause or ask permission**.
+2. **UNSTOPPABLE FINAL COMPLETION & GOOGLE DRIVE UPLOAD (CHAT FILE-SIZE LIMIT WORKAROUND):**
+   - Keep running autonomously until **100%** of assigned volumes are finished, audited, and packaged — **do not ask me again**.
+   - When all done, create a **properly named, detailed, professional folder** on **Google Drive** (format: `Maktaba v2.0 - <BATCH_ID> (<N> Books, <P> Pages) - <Scope>`).
+   - Push **ALL — each and every single generated file** (ZERO files skipped or left behind!) to that Google Drive folder:
+     every `*_text_and_json.zip`, every `*_webps_partN.zip`, every catalog/TOC JSON, `account_manifest.json`,
+     `cover_thumbs.json`, audit reports, and any `partial_recovered/` archive/files.
+   - Verify that the uploaded file count and filenames on Google Drive match the local output directory **100%**.
+   - If pushing any large file fails due to size or timeout limits, **split it into smaller parts (choose a reliable part size that uploads cleanly without timing out, split by complete books/files)** and upload **each and every part one by one** until **100%** of all files are safely uploaded and verified on Google Drive — **keep working without asking again** until every single file is done.
+   - Share the Google Drive folder link in the final message AND still call `google:show_file` on every smaller ZIP/manifest that fits inside Gemini's chat display limit.

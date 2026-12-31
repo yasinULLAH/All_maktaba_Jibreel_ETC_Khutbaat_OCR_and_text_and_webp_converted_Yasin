@@ -1,0 +1,292 @@
+================================================================================
+MAKTABA v2.0 — MISSING BOOKS, MISSING WEBPS, SKIPPED PAGES & ISSUES REMEDIATION
+Generated from verified local audit (481 extracted books | 127,909 pages)
+================================================================================
+
+### SCOPE & EXCLUSIONS FROM THIS PROMPT
+- EXCLUDED because CURRENTLY RUNNING in Gemini (do NOT redo):
+  1. WAVE03_ACCOUNT_2 (hakeem-ul-islam-qasmi-marifat-jawahirat-wasia-behlvi — 27 vols)
+  2. WAVE04_ACCOUNT_3 (standalone-books-and-booklets-part-3 — 76 vols)
+  3. WAVE04_ACCOUNT_4 (standalone-books-and-booklets-part-4 — 76 vols)
+- NOT IN RESULTS YET (expected to arrive separately — do NOT redo unless missing later):
+  1. WAVE03_ACCOUNT_3 (all-2vol-and-3vol-series-20-sets — 47 vols)
+
+### MANDATORY AUTONOMOUS EXECUTION DIRECTIVE
+1. Process EVERY item below using the exact Maktaba v2.0 7-phase pipeline.
+2. Use all 10 parallel multimodal vision subagents (`invoke_subagent`, then reuse via `send_message`).
+3. STRICT HONESTY: NEVER use Tesseract or PDF text extraction (`pypdf`/`pdftotext`). NEVER skip pages, NEVER fabricate, NEVER leave content pages empty.
+4. For skipped/empty page remediation (Section B), check every listed page image first: if genuinely blank (0 body pixels in top 94%), emit `"text": "", "is_blank": true, "blank_reason": "Publisher blank page (0 body pixels)"`; if it has text, transcribe 100% verbatim Unicode Urdu/Arabic with diacritics.
+5. Package outputs as `remediation_patch_text_and_json.zip` (patch JSONLs / updated `book.json` / `full_text.txt` / TOCs) and `remediation_webps_partN.zip` (<=450 MB each, `ZIP_STORED`).
+6. Honorific rule: ALWAYS `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` for deceased scholars (Thanvi, Hakeem Akhtar, Zakariyya Kandhlawi, Nadwi, Ludhianvi, Shafi, Abrar-ul-Haq, Peer Zulfiqar, Qasmi, Rasheed, Sheikhupuri, Farooqi, Safdar, Ehtisham, Mahmood, etc.) and `حفظہ اللہ` / `Hafizahullah` for living scholars (Mufti Taqi Usmani, Mufti Shuaibullah Khan Miftahi, Maulana Khalid Saifullah Rahmani).
+
+Primary Verified Repositories:
+- https://deobandi-books.aislam.org/categories.php?c=10
+- https://deobandi-books.aislam.org/author.php?a=61 (Hakeem Muhammad Akhtar RA)
+- https://deobandi-books.aislam.org/publisher.php?p=87 (Kutab Khana Mazhari)
+- https://deobandi-books.aislam.org/publisher.php?p=23 (Elmedeen Unicode mirror)
+- https://deobandi-books.aislam.org/publisher.php?p=194 (Khanqah Imdadia Ashrafia)
+- https://khanqah.org/books/hazrat-molana-hakeem-muhammad-akhtar-rh/tasnefaat/
+- https://archive.org/details/UrduBooksCollection
+- https://archive.org/details/Maktaba-Hakeem-ul-Ummat-Maulana-Ashraf-Ali-Thanvi-ra
+- https://archive.org/details/bomaat
+- https://archive.org/details/Maktaba-Maulana-Zakariyya-Kandhalvi-ra
+- https://archive.org/details/Maktaba-Mufti-Taqi-Usmani-Sahib
+- https://archive.org/details/Maktaba-Mufti-Shafi-Usmani-ra
+- https://archive.org/details/Maktaba-Maulana-Shah-Abrar-ul-Haq-ra
+- https://archive.org/details/Maktaba-Maulana-Manzoor-Nomani-ra
+- https://archive.org/details/Maktaba-Maulana-Ilyas-Kandhalvi-ra
+- https://archive.org/details/Maktaba-Dr-Abdul-Hai-Arifi-ra
+- https://archive.org/details/Maktaba-Maulana-Ashiq-Ilahi-Bulandshahri-ra
+- http://marfat.com/
+
+================================================================================
+SECTION A — EXCLUDED / MISSING VOLUMES FROM COMPLETED BATCHES (50 logged)
+================================================================================
+
+--- wave01_account_4 (10 items) ---
+  1. islam-aur-hamari-zindagi-vol-01 | Islam Aur Hamari Zindagi | pages=345 | saved=235 | missing_count=110 | URL: https://archive.org/details/1_20240106_20240106_1235 | Reason: Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.
+  2. islam-aur-hamari-zindagi-vol-02 | Islam Aur Hamari Zindagi | pages=337 | saved=178 | missing_count=159 | URL: https://archive.org/details/1_20240106_20240106_1235 | Reason: Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.
+  3. islam-aur-hamari-zindagi-vol-03 | Islam Aur Hamari Zindagi | pages=369 | saved=95 | missing_count=274 | URL: https://archive.org/details/1_20240106_20240106_1235 | Reason: Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.
+  4. islam-aur-hamari-zindagi-vol-04 | Islam Aur Hamari Zindagi | pages=305 | missing_count=305 | URL: https://archive.org/details/1_20240106_20240106_1235 | Reason: Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.
+  5. islam-aur-hamari-zindagi-vol-05 | Islam Aur Hamari Zindagi | pages=345 | missing_count=345 | URL: https://archive.org/details/1_20240106_20240106_1235 | Reason: Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.
+  6. islam-aur-hamari-zindagi-vol-06 | Islam Aur Hamari Zindagi | pages=313 | missing_count=313 | URL: https://archive.org/details/1_20240106_20240106_1235 | Reason: Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.
+  7. islam-aur-hamari-zindagi-vol-07 | Islam Aur Hamari Zindagi | pages=353 | missing_count=353 | URL: https://archive.org/details/1_20240106_20240106_1235 | Reason: Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.
+  8. islam-aur-hamari-zindagi-vol-08 | Islam Aur Hamari Zindagi | pages=353 | missing_count=353 | URL: https://archive.org/details/1_20240106_20240106_1235 | Reason: Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.
+  9. islam-aur-hamari-zindagi-vol-09 | Islam Aur Hamari Zindagi | pages=297 | missing_count=297 | URL: https://archive.org/details/1_20240106_20240106_1235 | Reason: Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.
+  10. islam-aur-hamari-zindagi-vol-10 | Islam Aur Hamari Zindagi | pages=289 | missing_count=289 | URL: https://archive.org/details/1_20240106_20240106_1235 | Reason: Automated copyrighted-content recitation filter blocked full transcription of this 2010 edition by a living author.
+
+--- wave02_account_4 (3 items) ---
+  1. mawaiz-e-dard-e-mohabbat-vol-06 | Reason: Absent on both source list and Deobandi Books (author.php?a=61 lists only Vols 1–5, 7–9).
+  2. ifadat-e-farooqi-vol-01 | Reason: Not in assigned scope (target vols: 2, 4–9).
+  3. ifadat-e-farooqi-vol-03 | Reason: Not in assigned scope (target vols: 2, 4–9).
+
+--- wave03_account_4 (4 items) ---
+  1. aansuon-ka-samandar | pages=336 | Reason: No verified downloadable PDF for the Hakeem Akhtar edition found on Archive.org or deobandi-books.aislam.org (other editions on web are by Allama Ibn al-Jawzi / Mufti Imdadullah Anwar).
+  2. fazail-e-aamaal | pages=833 | Reason: Deferred to keep total sandbox disk usage well within the 20 GB limit (Archive.org PDFs are 165.9 MB + 150.5 MB = 316.4 MB raw PDFs before rendering).
+  3. aaftab-e-nisbat-e-ma-allah | pages=786 | saved=738 | missing=518..565 | Reason: Automated copyrighted-content/safety filter blocked verbatim transcription of this page range; partial OCR omitted from complete-book package.
+  4. kitabul-janaiz | pages=255 | saved=232 | missing=106..128 | Reason: Automated copyrighted-content/safety filter blocked verbatim transcription of this page range; partial OCR omitted from complete-book package.
+
+--- wave04_account_1 (29 items) ---
+  1. آخری نبی کے دربار میں | Reason: No verified downloadable PDF located on Archive.org Maktaba collections or deobandi-books mirror
+  2. اخلاق العلماء مترجم اردو | Reason: No verified downloadable Urdu PDF located
+  3. ارشادات حضرت شاہ عبد القادر رائے پوری | Reason: No verified downloadable standalone PDF located
+  4. اسلام دین فطرت | Reason: No verified downloadable PDF located
+  5. اسلام میں عفت و عصمت کا مقام | Reason: No verified downloadable PDF located
+  6. اشاعتی بیت بازی | Reason: No verified downloadable PDF located
+  7. اصلاح معاشرہ اور تعمیر سیرت و اخلاق | Reason: No verified downloadable PDF located
+  8. اصلاح معاشرہ ۔ سورہ حجرات کی روشنی میں | Reason: No verified downloadable PDF located
+  9. افادات ابرار | Reason: No verified downloadable PDF located
+  10. افادات حکیم الامت | Reason: No verified downloadable standalone PDF located (generic phrase matches dozens of Thanvi works)
+  11. افادات محمود - یونیکوڈ | Reason: No verified downloadable PDF located
+  12. افتتاح بخاری و ختم بخاری | Reason: No verified downloadable PDF located
+  13. العلم و الخشیۃ - یونیکوڈ | Reason: No verified downloadable PDF located
+  14. اللہ کی باتیں - یونیکوڈ | Reason: No verified downloadable PDF located
+  15. المختصر في فضائل المساجد وفي اعمال المساجد | Reason: No verified downloadable PDF located
+  16. الوقت وقت کے حقوق | Reason: No verified downloadable PDF located
+  17. امت کے باہمی اختلافات اور ان کا حل (1) | Reason: No verified downloadable PDF located
+  18. انسانیت کا امتیاز | Reason: No verified downloadable PDF located
+  19. انسانیت کی مسیحائی | Reason: No verified downloadable PDF located
+  20. انفاس عیسی - یونیکوڈ | Reason: No verified downloadable PDF located
+  21. انوار الصلوۃ | Reason: No verified downloadable PDF located
+  22. انوار المجید - یونیکوڈ | Reason: No verified downloadable PDF located
+  23. اپنے ایمان کی حفاظت کریں | Reason: No verified downloadable PDF located
+  24. اکرام المسلمین مع حقوق العباد کی فکر کیجیے | Reason: No verified downloadable PDF located
+  25. ایمان اور اس کے تقاضے | Reason: No verified downloadable PDF located
+  26. بد نظری ایک سنگین اور خطرناک گناہ | Reason: No verified downloadable PDF located
+  27. تاریک فتنے اور قیامت کی علامات | Reason: No verified downloadable PDF located
+  28. تبلیغ دین مترجم اردو (یونیکوڈ) | Reason: No verified downloadable PDF located
+  29. تبلیغی چھ نمبروں کی اہمیت و ضرورت | Reason: No verified downloadable PDF located
+
+--- wave04_account_2 (4 items) ---
+  1. tameem-ut-taleem | تعمیم التعلیم - یونیکوڈ - غیر موافق للمطبوع | Reason: Unicode-only listing on deobandi-books.aislam.org; no downloadable PDF edition available on source portal or Archive.org.
+  2. heele-bahane | حیلے بہانے | Reason: Unicode-only listing on deobandi-books.aislam.org (book-3961); no downloadable PDF available on source portal or Archive.org.
+  3. khutab-e-qaseera-khutbat-e-gangoh | خطب قصيرة المعروف خطبات گنگوه | Reason: Source PDF endpoint (/pdf/KHUTAB_QASEERATUN_AL_MAROOF_KHUTBAAT_E_GHANGHOOH.pdf) returned HTTP 500 server error.
+  4. khawateen-ke-liye-islahi-taqareer | خواتین کے لئے اصلاحی تقاریر | Reason: No downloadable PDF match available on deobandi-books.aislam.org or Archive.org.
+
+================================================================================
+SECTION B — UNTRANSCRIBED / EMPTY UNMARKED PAGES IN EXTRACTED BOOKS
+IMPORTANT: Spot-checked sample (islahi-khutbat-vol-01 p.25) HAS FULL URDU TEXT.
+Verify every page below visually: transcribe if text exists, or tag is_blank=true if publisher blank.
+================================================================================
+Total unmarked empty pages across all completed batches: 3054
+
+--- peerzulfiqar_90 (8 books, 18 pages) ---
+  - ahle-dil-vol-04 (1/311 pages) | PDF pages: 49 | src=https://archive.org/download/boszan/AHLE_DIL_KE_TARPA_DAINAI_WALE_WAQIAAT_04.pdf
+  - khutbaat-e-faqeer-vol-15 (1/281 pages) | PDF pages: 125 | src=https://archive.org/details/KHUTBAATEFAQEERAllInOne
+  - khutbaat-e-faqeer-vol-16 (1/273 pages) | PDF pages: 11 | src=https://archive.org/details/KHUTBAATEFAQEERAllInOne
+  - khutbaat-e-faqeer-vol-18 (1/265 pages) | PDF pages: 99 | src=https://archive.org/details/KHUTBAATEFAQEERAllInOne
+  - love-for-allah (8/129 pages) | PDF pages: 7, 11-12, 15, 31, 99, 115, 125
+  - misali-aurat (2/194 pages) | PDF pages: 192-193
+  - quran-majeed-ke-adbi-asrar-o-ramooz (2/212 pages) | PDF pages: 2, 211 | src=https://archive.org/download/boszan/Quran-Majeed-Key-Adbi-Asrar-o-Ramooz.pdf
+  - umoor-e-khana-dari-mein-husn-e-intizam (2/268 pages) | PDF pages: 264-265 | src=https://archive.org/download/boszan/UMOOR_E_KHANA_DARI_MEIN_HUSN_E_INTIZAM.pdf
+
+--- wave01_account_2 (1 books, 1 pages) ---
+  - malfoozat-e-hakeem-ul-ummat-vol-10 (1/368 pages) | PDF pages: 147
+
+--- wave01_account_3 (25 books, 1674 pages) ---
+  - islahi-khutbat-vol-01 (221/241 pages) | PDF pages: 21-241 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume1-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-02 (2/263 pages) | PDF pages: 149, 245 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume2-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-03 (5/254 pages) | PDF pages: 135, 157, 173, 197, 247 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume3-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-04 (135/271 pages) | PDF pages: 1-135 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume4-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-05 (3/316 pages) | PDF pages: 63, 117, 135 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume5-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-06 (4/273 pages) | PDF pages: 23, 139, 163, 197 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume6-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-07 (162/320 pages) | PDF pages: 1-160, 267, 293 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume7-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-08 (6/321 pages) | PDF pages: 25, 55, 135, 171, 197, 211 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume8-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-09 (159/313 pages) | PDF pages: 1-156, 177, 205, 255 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume9-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-10 (149/297 pages) | PDF pages: 1-148, 163 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume10-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-11 (5/321 pages) | PDF pages: 83, 147, 169, 265, 301 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume11-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-12 (3/318 pages) | PDF pages: 193, 257, 285 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume12-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-13 (180/361 pages) | PDF pages: 1-180 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume13-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-14 (1/321 pages) | PDF pages: 29 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume14-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-15 (4/304 pages) | PDF pages: 29, 251, 269, 299 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume15-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-16 (160/321 pages) | PDF pages: 1-160 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume16-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-19 (1/290 pages) | PDF pages: 205 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume19-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-21 (137/274 pages) | PDF pages: 1-137 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume21-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-22 (149/298 pages) | PDF pages: 1-149 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume22-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-khutbat-vol-23 (141/282 pages) | PDF pages: 1-141 | src=https://archive.org/download/islahi-khutbat-by-mufti-taqi-usmani_202104/IslahiKhutbat-Volume23-ByShaykhMuftiMuhammadTaqiUsmani.pdf
+  - islahi-majalis-vol-01 (25/338 pages) | PDF pages: 25, 39, 41, 57, 59, 73, 75, 91, 93, 117, 119, 137, 159, 171, 173, 191, 213, 227, 229, 246, 271, 291, 293, 313, 315 | src=https://archive.org/download/IslahiMajalis-7Volumes-ByShaykhMuftiMuhammadTaqiUsmani/IslahiMajalis-Volume1-ByShaykhMuftiTaqiUsmani.pdf
+  - islahi-majalis-vol-02 (10/310 pages) | PDF pages: 43, 60, 93, 127, 155, 205, 223, 237, 251, 269 | src=https://archive.org/download/IslahiMajalis-7Volumes-ByShaykhMuftiMuhammadTaqiUsmani/IslahiMajalis-Volume2-ByShaykhMuftiTaqiUsmani.pdf
+  - islahi-majalis-vol-03 (5/319 pages) | PDF pages: 47, 71, 113, 227, 277 | src=https://archive.org/download/IslahiMajalis-7Volumes-ByShaykhMuftiMuhammadTaqiUsmani/IslahiMajalis-Volume3-ByShaykhMuftiTaqiUsmani.pdf
+  - islahi-majalis-vol-05 (3/331 pages) | PDF pages: 45, 121, 199 | src=https://archive.org/download/IslahiMajalis-7Volumes-ByShaykhMuftiMuhammadTaqiUsmani/IslahiMajalis-Volume5-ByShaykhMuftiTaqiUsmani.pdf
+  - islahi-majalis-vol-06 (4/321 pages) | PDF pages: 29, 87, 131, 155 | src=https://archive.org/download/IslahiMajalis-7Volumes-ByShaykhMuftiMuhammadTaqiUsmani/IslahiMajalis-Volume6-ByShaykhMuftiTaqiUsmani.pdf
+
+--- wave02_account_3 (22 books, 737 pages) ---
+  - khutbat-e-ali-miyan-vol-01 (2/401 pages) | PDF pages: 3, 21
+  - khutbat-e-ali-miyan-vol-02 (2/417 pages) | PDF pages: 5, 19
+  - khutbat-e-ali-miyan-vol-03 (6/433 pages) | PDF pages: 3, 23, 221-224
+  - khutbat-e-ali-miyan-vol-04 (19/449 pages) | PDF pages: 33, 55, 77, 97, 101, 123, 149, 153, 163, 171, 181, 207, 215, 227, 251, 305, 375, 393, 427
+  - khutbat-e-ali-miyan-vol-05 (15/449 pages) | PDF pages: 19, 61, 79, 97, 109, 127, 133, 157, 165, 233, 269, 291, 359, 367, 405
+  - khutbat-e-ali-miyan-vol-06 (6/425 pages) | PDF pages: 3, 215, 277, 297, 325, 423
+  - khutbat-e-ali-miyan-vol-07 (15/401 pages) | PDF pages: 3, 101, 115, 189, 243, 253, 263, 269, 275, 289, 311, 323, 353, 369, 381
+  - khutbat-e-ali-miyan-vol-08 (35/369 pages) | PDF pages: 19, 67, 81, 133, 157-184, 251, 307, 315
+  - khutbat-e-mufakkir-e-islam-vol-01 (123/368 pages) | PDF pages: 12, 16, 36, 38, 58, 60, 95-125, 148, 150, 168, 171-245, 260, 262, 282, 290, 306, 326, 346, 348
+  - khutbat-e-mufakkir-e-islam-vol-02 (30/366 pages) | PDF pages: 10, 34, 54, 86, 88, 102, 104, 118, 140, 158, 170, 172, 186, 208, 210, 232, 234, 248, 250, 262, 264, 270, 272, 286, 288, 302, 304, 326, 328, 350
+  - khutbat-e-mufakkir-e-islam-vol-03 (32/368 pages) | PDF pages: 14, 30, 70, 72, 82, 84, 98, 112, 114, 126, 140, 142, 162, 164, 176, 194, 204, 206, 220, 234, 236, 254, 268, 282, 284, 294, 314, 326, 328, 350, 356, 358
+  - khutbat-e-mufakkir-e-islam-vol-04 (26/368 pages) | PDF pages: 12, 14, 30, 44, 58, 84, 102, 128, 148, 150, 166, 194, 196, 208, 210, 242, 254, 256, 268, 282, 284, 292, 316, 318, 338, 352
+  - khutbat-e-mufakkir-e-islam-vol-05 (36/368 pages) | PDF pages: 10, 24, 46, 48, 60, 62, 74, 90, 110, 112, 134, 136, 146, 162, 164, 178, 180, 196, 206, 218, 228, 230, 244, 258, 260, 270, 282, 284, 296, 298, 316, 326, 336, 350, 352, 358
+  - khutbat-e-mufakkir-e-islam-vol-06 (35/368 pages) | PDF pages: 10, 24, 26, 40, 42, 58, 74, 76, 86, 88, 128, 130, 144, 164, 180, 196, 208, 210, 224, 236, 238, 256, 258, 270, 280, 282, 294, 296, 320, 322, 336, 338, 348, 358, 360
+  - khutbat-ur-rasheed-vol-02 (76/690 pages) | PDF pages: 385-460
+  - khutbat-ur-rasheed-vol-03 (87/329 pages) | PDF pages: 24-110
+  - khutbat-ur-rasheed-vol-06 (167/377 pages) | PDF pages: 84-250
+  - nida-e-mimbar-o-mehrab-vol-01 (3/433 pages) | PDF pages: 73, 111, 377
+  - nida-e-mimbar-o-mehrab-vol-03 (7/483 pages) | PDF pages: 17, 143, 185, 215, 241, 305, 447
+  - nida-e-mimbar-o-mehrab-vol-04 (5/373 pages) | PDF pages: 13, 157, 271, 309, 345
+  - nida-e-mimbar-o-mehrab-vol-05 (4/417 pages) | PDF pages: 106, 147, 181, 263
+  - nida-e-mimbar-o-mehrab-vol-06 (6/481 pages) | PDF pages: 97, 177, 277, 299, 323, 393
+
+--- wave02_account_4 (15 books, 360 pages) ---
+  - ifadat-e-farooqi-vol-04 (3/136 pages) | PDF pages: 2-3, 136 | src=https://deobandi-books.aislam.org/author.php?a=19
+  - ifadat-e-farooqi-vol-05 (2/111 pages) | PDF pages: 2-3 | src=https://deobandi-books.aislam.org/author.php?a=19
+  - ifadat-e-farooqi-vol-06 (2/111 pages) | PDF pages: 2-3 | src=https://deobandi-books.aislam.org/author.php?a=19
+  - ifadat-e-farooqi-vol-07 (2/143 pages) | PDF pages: 2-3 | src=https://deobandi-books.aislam.org/author.php?a=19
+  - ifadat-e-farooqi-vol-08 (2/111 pages) | PDF pages: 2-3 | src=https://deobandi-books.aislam.org/author.php?a=19
+  - ifadat-e-farooqi-vol-09 (2/144 pages) | PDF pages: 2-3 | src=https://deobandi-books.aislam.org/author.php?a=19
+  - mawaiz-e-dard-e-mohabbat-vol-04 (2/383 pages) | PDF pages: 101, 149 | src=https://deobandi-books.aislam.org/author.php?a=61
+  - mawaiz-e-dard-e-mohabbat-vol-08 (1/513 pages) | PDF pages: 10 | src=https://deobandi-books.aislam.org/author.php?a=61
+  - naseem-e-hidayat-ke-jhonke-vol-01 (167/274 pages) | PDF pages: 40, 42-79, 101-137, 148-179, 204-237, 242-251, 256-265, 270-274 | src=https://deobandi-books.aislam.org/author.php?a=769
+  - naseem-e-hidayat-ke-jhonke-vol-02 (50/246 pages) | PDF pages: 118, 121-149, 170-184, 241-244, 246 | src=https://deobandi-books.aislam.org/author.php?a=769
+  - naseem-e-hidayat-ke-jhonke-vol-03 (19/237 pages) | PDF pages: 61-68, 77-81, 110-114, 237 | src=https://deobandi-books.aislam.org/author.php?a=769
+  - naseem-e-hidayat-ke-jhonke-vol-04 (92/261 pages) | PDF pages: 116-166, 215-254, 261 | src=https://deobandi-books.aislam.org/author.php?a=769
+  - naseem-e-hidayat-ke-jhonke-vol-05 (1/236 pages) | PDF pages: 236 | src=https://deobandi-books.aislam.org/author.php?a=769
+  - naseem-e-hidayat-ke-jhonke-vol-06 (1/243 pages) | PDF pages: 243 | src=https://deobandi-books.aislam.org/author.php?a=769
+  - naseem-e-hidayat-ke-jhonke-vol-08 (14/253 pages) | PDF pages: 50, 66-71, 76, 124, 138, 160, 186, 200, 232 | src=https://deobandi-books.aislam.org/author.php?a=769
+
+--- wave03_account_1 (6 books, 243 pages) ---
+  - aik-hazar-anmol-moti-vol-01 (65/537 pages) | PDF pages: 206-270
+  - aik-hazar-anmol-moti-vol-02 (173/409 pages) | PDF pages: 3, 168-273, 344-409
+  - aik-hazar-anmol-moti-vol-05 (2/401 pages) | PDF pages: 4-5
+  - aik-hazar-anmol-moti-vol-06 (1/417 pages) | PDF pages: 3
+  - khutbat-e-ehtisham-vol-02 (1/201 pages) | PDF pages: 3
+  - shuab-ul-iman-urdu-vol-02 (1/501 pages) | PDF pages: 3
+
+--- wave04_account_1 (1 books, 17 pages) ---
+  - aasar-e-muhabbat-e-ilahiyya (17/34 pages) | PDF pages: 18-34
+
+--- wave04_account_2 (3 books, 4 pages) ---
+  - dars-e-masnavi-maulana-rum (1/258 pages) | PDF pages: 112
+  - khazain-ul-quran (1/426 pages) | PDF pages: 342
+  - khutbat-e-dawat-maulana-ahmad-lat (2/266 pages) | PDF pages: 69, 265
+
+================================================================================
+SECTION C — BOOKS WITH 0 TOC ENTRIES (NEED 4-LANGUAGE TOC EXTRACTION)
+================================================================================
+Total books missing TOC: 8
+  - [wave02_account_3] khutbat-e-ali-miyan-vol-01 | خطبات علی میاں جلد 1 | 401p | src=
+  - [wave02_account_3] khutbat-e-ali-miyan-vol-02 | خطبات علی میاں جلد 2 | 417p | src=
+  - [wave02_account_3] khutbat-e-ali-miyan-vol-03 | خطبات علی میاں جلد 3 | 433p | src=
+  - [wave02_account_3] khutbat-e-ali-miyan-vol-04 | خطبات علی میاں جلد 4 | 449p | src=
+  - [wave02_account_3] khutbat-e-ali-miyan-vol-05 | خطبات علی میاں جلد 5 | 449p | src=
+  - [wave02_account_3] khutbat-e-ali-miyan-vol-06 | خطبات علی میاں جلد 6 | 425p | src=
+  - [wave02_account_3] khutbat-e-ali-miyan-vol-07 | خطبات علی میاں جلد 7 | 401p | src=
+  - [wave02_account_3] khutbat-e-ali-miyan-vol-08 | خطبات علی میاں جلد 8 | 369p | src=
+
+================================================================================
+SECTION D — BOOKS WITH TEXT COMPLETE BUT MISSING WEBP PAGE SCANS (47 books)
+Check Google Drive / original Gemini output first — these WebP ZIPs were simply absent locally.
+If lost, re-render PDFs to WebP (1200px wide, q=80, method=4) WITHOUT re-doing OCR.
+================================================================================
+
+--- wave01_account_2: 28 books (missing books_wave01_account_2_webps_part2..N.zip; only part1 with 6 books was present) ---
+  - malfoozat-e-hakeem-ul-ummat-27-28: 0/558 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-02: 0/383 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-03: 0/321 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-04: 0/353 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-05: 0/377 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-06: 0/432 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-07: 0/353 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-08: 0/361 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-09: 0/321 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-10: 0/368 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-11: 0/289 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-12: 0/232 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-13: 0/305 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-14: 0/269 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-15: 0/313 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-16: 0/281 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-17: 0/321 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-18: 0/315 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-19: 0/401 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-20: 0/353 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-21: 0/377 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-22: 0/289 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-23: 0/553 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-24: 0/345 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-25: 0/281 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-26: 0/489 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-29: 0/433 page WebPs present
+  - malfoozat-e-hakeem-ul-ummat-vol-30: 0/305 page WebPs present
+
+--- wave01_account_4: 4 books (missing books_wave01_account_4_webps_part3.zip; parts 1, 2, 4, 5 were present) ---
+  - kaleed-e-masnavi-3-4: 0/714 page WebPs present
+  - kaleed-e-masnavi-5-6: 0/545 page WebPs present
+  - kaleed-e-masnavi-vol-01: 0/481 page WebPs present
+  - kaleed-e-masnavi-vol-02: 0/433 page WebPs present
+
+--- wave03_account_4: 15 books (only text/json/covers archive was present; no WebP ZIPs delivered) ---
+  - 101-sabaq-amooz-waqiat: 0/417 page WebPs present | src=https://archive.org/download/101SabaqAmozWaqiat/101%20Sabaq%20Amoz%20Waqiat%20By%20Maulana%20Haroon%20Muavia.pdf
+  - faghan-e-roomi: 0/438 page WebPs present | src=https://archive.org/download/UrduBooksCollection/1%20Fughaan-e-Roomee%20%28R%27A%29.pdf
+  - fazail-e-sadaqaat: 0/596 page WebPs present | src=https://archive.org/download/20230421_20230421_0407/%D9%81%D8%B6%D8%A7%D8%A6%D9%84%20%D8%B5%D8%AF%D9%82%D8%A7%D8%AA%20%D8%A7%D8%B2%20%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B2%DA%A9%D8%B1%DB%8C%D8%A7.pdf
+  - hayat-ul-muslimeen: 0/190 page WebPs present | src=https://archive.org/download/hayat-ul-muslimeen_202107/Hayat-ul-Muslimeen.pdf
+  - islah-e-inqilab-e-ummat-vol-01: 0/309 page WebPs present | src=https://archive.org/download/Islah-e-inqilab-e-UmmatByShaykhAshrafAliThanvir.a/Islah-e-inqilab-e-Ummat-Volume1-ByShaykhAshrafAliThanvir.a.pdf
+  - islah-e-inqilab-e-ummat-vol-02: 0/232 page WebPs present | src=https://archive.org/download/Islah-e-inqilab-e-UmmatByShaykhAshrafAliThanvir.a/Islah-e-inqilab-e-Ummat-Volume2-ByShaykhAshrafAliThanvir.a.pdf
+  - islah-un-nisa: 0/310 page WebPs present | src=https://deobandi-books.aislam.org/pdf/ISLAHUN_NISA_BUSHRA.pdf
+  - kashkol-e-maarifat: 0/538 page WebPs present | src=https://archive.org/download/UrduBooksCollection/Kashkool-e-Ma%27arifat.pdf
+  - khazain-e-maarifat-o-muhabbat: 0/456 page WebPs present | src=https://archive.org/download/UrduBooksCollection/Khazain-e-Ma%27arifat%20o%20Muhabbat.pdf
+  - maarif-e-masnavi: 0/771 page WebPs present | src=https://archive.org/download/UrduBooksCollection/3%20Ma%27arif-e-Mathnawee-i-Maanawee.pdf
+  - maarif-e-shams-tabraiz: 0/426 page WebPs present | src=https://archive.org/download/UrduBooksCollection/4Maarif-e-shamsTabbreezeera.pdf
+  - maarifat-e-ilahiya: 0/522 page WebPs present | src=https://archive.org/download/UrduBooksCollection/Maarifat-e-Ilaahiyah.pdf
+  - majalis-e-abrar: 0/562 page WebPs present | src=https://archive.org/download/UrduBooksCollection/Majalis-e-Abbrawr.pdf
+  - maktoobat-imam-rabbani-vol-2: 0/674 page WebPs present | src=https://archive.org/download/maktoobateimamerabbanijild1/Maktobaat%20imam%20e%20Rabbani%20Jild%202.pdf
+  - tohfa-e-khawateen: 0/969 page WebPs present | src=https://archive.org/download/TohfaEKhawateenByShaykhAshiqIlahiMadnira/Tohfa%20e%20Khawateen%20By%20Shaykh%20Ashiq%20Ilahi%20Madni%20%28ra%29.pdf
+
+================================================================================
+SECTION E — MINOR DATA QUALITY FIXES
+================================================================================
+  1. [peerzulfiqar_90] khutbaat-e-faqeer-vol-09 page 120: ALREADY FIXED locally in
+     maktaba/books/khutbaat-e-faqeer-vol-09 (replaced 'डाला' -> 'ڈالا').
+     (Still unpatched in source PeerZulfiqarSB folder if you sync that repo separately.)
+  2. [wave02_account_4] Note: mawaiz-e-dard-e-mohabbat-vol-06 and ifadat-e-farooqi-vol-01/03 were logged excluded as absent/out-of-scope — no action needed unless you want to verify Vol 6.
+
+================================================================================
+END OF REMEDIATION PROMPT
+================================================================================

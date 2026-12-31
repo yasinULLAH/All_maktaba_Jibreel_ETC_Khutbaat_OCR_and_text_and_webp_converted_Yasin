@@ -1,0 +1,45 @@
+================================================================================
+MAKTABA v2.0 — SINGLE-BOOK ARCHIVE TASK: FAZAIL-E-AAMAAL (URDU)
+Batch ID: REMAIN_ACC5B_FAZAIL_E_AAMAAL
+Scope: 1 classic volume (previously deferred due to sandbox disk budget)
+================================================================================
+
+### BOOK DETAILS
+- Slug: `fazail-e-aamaal`
+- Title (Urdu): فضائل اعمال
+- Title (English): Fazail-e-Aamaal (Virtues of Deeds — Complete Urdu Edition)
+- Author: حضرت مولانا محمد زکریا کاندھلوی رحمۃ اللہ علیہ / Maulana Muhammad Zakariyya Kandhlawi (Rahmatullahi Alayh, 1898–1982)
+- Honorific Rule: DECEASED SCHOLAR — ALWAYS `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh`.
+- Language: `ur` | Direction: `rtl`
+- Verified Public Archive.org URLs (choose the cleanest complete Urdu scan):
+  1. https://archive.org/download/Maktaba-Maulana-Zakariyya-Kandhalvi-ra/Fazail-i-Aamal-Urdu-Bushra.pdf
+  2. https://archive.org/download/Maktaba-Maulana-Zakariyya-Kandhalvi-ra/Fazail-i-Aamal-Urdu-Gaba.pdf
+
+### PIPELINE
+1. Download ONE PDF cleanly via `curl -fsSL --retry 5 --retry-delay 2 -A 'Mozilla/5.0'` (do not use Python `urllib`).
+2. Verify with `pypdfium2`, inspect pages 1–5 visually (`0` Devanagari, verify author & `page_offset = pdf_page - printed_page`).
+3. Render EVERY page to ~1200px wide WebP (`pages/page-XXXX.webp`, `quality=70, method=6, smart_subsampling=True, use_sharp_yuv=True`, max edge `<=1280px`, metadata stripped), `cover.webp` (max edge `<=700px`, `quality=78, method=6, smart_subsampling=True, use_sharp_yuv=True`), and `pages_meta.json`. Apply **Safe Margin Auto-Crop** on `pages/*.webp` (NOT full-bleed `cover.webp`): check left/right/top/bottom extra white/empty margins (grayscale + 5x5 despeckle + `gray < 185`, ignore thin outer scan bars/shadows), keep ~1.5–2% (14–20px) safety padding so zero diacritics/headers/footnotes/page numbers are clipped, skip blanks or crops removing >68% area, and apply **Utmost Web-Ready WebP Optimization** (replace only when strictly smaller, record final `width`/`height`/`size_bytes` in `pages_meta.json`).
+4. **Delete the raw PDF immediately after rendering** so sandbox disk stays well under the 19 GB limit.
+5. Use 10 parallel vision workers (`invoke_subagent` + reuse via `send_message`), unique JSONL per worker, NO Tesseract, NO `pypdf`/`pdftotext` text extraction.
+6. Extract 4-language TOC (`title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `level`, `type`, `printed_page`, `pdf_page`, `image: "pages/page-XXXX.webp"`).
+7. For empty pages, check top 94% pixels: mark genuinely blank pages with `is_blank: true` and `blank_reason: "Publisher blank page (0 body pixels)"`. If any page hits a content/recitation filter, record `status: "blocked_copyright_filter"` honestly and keep going.
+8. Build canonical `books/fazail-e-aamaal/book.json` (`page_count`, `page_number`, `image: "pages/page-XXXX.webp"`), `full_text.txt`, `fazail_e_aamaal_catalog.json`, and `fazail_e_aamaal_toc.json`.
+9. Package `books_fazail_e_aamaal_text_and_json.zip` (`ZIP_DEFLATED`) and `books_fazail_e_aamaal_webps_part1.zip` (`part2.zip` if >400 MB, `ZIP_STORED`), verify `testzip() is None`, and display ALL ZIPs via `google:show_file`.
+
+================================================================================
+### MANDATORY 40-MINUTE PROGRESS & ETA + GOOGLE DRIVE DELIVERY RULE
+================================================================================
+1. **40-MINUTE PROGRESS & ETA UPDATES (DO NOT STOP WORK):**
+   - Every **40 minutes** while running, post a **short, clear, easy-to-understand** progress update covering:
+     * Books & pages completed / total (`%`), current phase/sub-wave, and any blocked/excluded items so far.
+     * Elapsed time, current pace (pages/min or books/hr), and realistic **ETA** to completion.
+   - Immediately continue working after posting the update — **never pause or ask permission**.
+2. **UNSTOPPABLE FINAL COMPLETION & GOOGLE DRIVE UPLOAD (CHAT FILE-SIZE LIMIT WORKAROUND):**
+   - Keep running autonomously until **100%** of assigned volumes are finished, audited, and packaged — **do not ask me again**.
+   - When all done, create a **properly named, detailed, professional folder** on **Google Drive** (format: `Maktaba v2.0 - <BATCH_ID> (<N> Books, <P> Pages) - <Scope>`).
+   - Push **ALL — each and every single generated file** (ZERO files skipped or left behind!) to that Google Drive folder:
+     every `*_text_and_json.zip`, every `*_webps_partN.zip`, every catalog/TOC JSON, `account_manifest.json`,
+     `cover_thumbs.json`, audit reports, and any `partial_recovered/` archive/files.
+   - Verify that the uploaded file count and filenames on Google Drive match the local output directory **100%**.
+   - If pushing any large file fails due to size or timeout limits, **split it into smaller parts (choose a reliable part size that uploads cleanly without timing out, split by complete books/files)** and upload **each and every part one by one** until **100%** of all files are safely uploaded and verified on Google Drive — **keep working without asking again** until every single file is done.
+   - Share the Google Drive folder link in the final message AND still call `google:show_file` on every smaller ZIP/manifest that fits inside Gemini's chat display limit.

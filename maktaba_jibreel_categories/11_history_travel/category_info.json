@@ -1,0 +1,38 @@
+{
+  "category_slug": "11_history_travel",
+  "category_prefix": "HISTORY_TRAVEL",
+  "priority": "P2",
+  "title_english": "History, Geography & Travelogues",
+  "title_urdu": "تاریخ جغرافیہ و ممالک",
+  "generated_at": "2026-12-30T10:46:26.194672+00:00",
+  "totals": {
+    "total_books": 57,
+    "unicode_local_books": 22,
+    "unicode_local_pages": 7406,
+    "unicode_local_with_pdf": 19,
+    "unicode_local_no_pdf": 3,
+    "ocr_needed_books": 35,
+    "ocr_needed_pages": 20310,
+    "ocr_needed_with_pdf": 35,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 0,
+    "prompt_files_count": 3
+  },
+  "prompts": [
+    {
+      "file": "HISTORY_TRAVEL_BATCH_01_OF_03.txt",
+      "books": 14,
+      "est_pages": 7622
+    },
+    {
+      "file": "HISTORY_TRAVEL_BATCH_02_OF_03.txt",
+      "books": 11,
+      "est_pages": 7423
+    },
+    {
+      "file": "HISTORY_TRAVEL_BATCH_03_OF_03.txt",
+      "books": 10,
+      "est_pages": 5265
+    }
+  ]
+}

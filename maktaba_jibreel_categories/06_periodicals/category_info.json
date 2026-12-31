@@ -1,0 +1,73 @@
+{
+  "category_slug": "06_periodicals",
+  "category_prefix": "PERIODICALS",
+  "priority": "P3",
+  "title_english": "Periodicals, Journals & Magazines",
+  "title_urdu": "رسائل جرائد مجلات اخبارات",
+  "generated_at": "2026-12-30T10:46:26.122787+00:00",
+  "totals": {
+    "total_books": 1234,
+    "unicode_local_books": 758,
+    "unicode_local_pages": 41444,
+    "unicode_local_with_pdf": 293,
+    "unicode_local_no_pdf": 465,
+    "ocr_needed_books": 476,
+    "ocr_needed_pages": 32880,
+    "ocr_needed_with_pdf": 475,
+    "ocr_needed_no_pdf": 1,
+    "partial_triaged": 2,
+    "prompt_files_count": 10
+  },
+  "prompts": [
+    {
+      "file": "PERIODICALS_BATCH_01_OF_10.txt",
+      "books": 50,
+      "est_pages": 3408
+    },
+    {
+      "file": "PERIODICALS_BATCH_02_OF_10.txt",
+      "books": 50,
+      "est_pages": 3432
+    },
+    {
+      "file": "PERIODICALS_BATCH_03_OF_10.txt",
+      "books": 50,
+      "est_pages": 3456
+    },
+    {
+      "file": "PERIODICALS_BATCH_04_OF_10.txt",
+      "books": 50,
+      "est_pages": 3395
+    },
+    {
+      "file": "PERIODICALS_BATCH_05_OF_10.txt",
+      "books": 50,
+      "est_pages": 3420
+    },
+    {
+      "file": "PERIODICALS_BATCH_06_OF_10.txt",
+      "books": 50,
+      "est_pages": 3131
+    },
+    {
+      "file": "PERIODICALS_BATCH_07_OF_10.txt",
+      "books": 50,
+      "est_pages": 4694
+    },
+    {
+      "file": "PERIODICALS_BATCH_08_OF_10.txt",
+      "books": 50,
+      "est_pages": 2968
+    },
+    {
+      "file": "PERIODICALS_BATCH_09_OF_10.txt",
+      "books": 50,
+      "est_pages": 3294
+    },
+    {
+      "file": "PERIODICALS_BATCH_10_OF_10.txt",
+      "books": 26,
+      "est_pages": 1682
+    }
+  ]
+}

@@ -1,0 +1,1671 @@
+{
+  "total_chunks": 145,
+  "total_files": 7337,
+  "total_books": 70,
+  "chunks": [
+    {
+      "chunk_index": 1,
+      "filename": "webp_scans_batch_001.zip",
+      "size_bytes": 7280988,
+      "file_count": 60,
+      "books": [
+        "01_mukalamaat_fiqhi_fikri_w_islahi"
+      ],
+      "first_entry": "books/01_mukalamaat_fiqhi_fikri_w_islahi/pages_meta.json",
+      "last_entry": "books/01_mukalamaat_fiqhi_fikri_w_islahi/pages/page-0059.webp"
+    },
+    {
+      "chunk_index": 2,
+      "filename": "webp_scans_batch_002.zip",
+      "size_bytes": 7307764,
+      "file_count": 56,
+      "books": [
+        "01_mukalamaat_fiqhi_fikri_w_islahi"
+      ],
+      "first_entry": "books/01_mukalamaat_fiqhi_fikri_w_islahi/pages/page-0060.webp",
+      "last_entry": "books/01_mukalamaat_fiqhi_fikri_w_islahi/pages/page-0115.webp"
+    },
+    {
+      "chunk_index": 3,
+      "filename": "webp_scans_batch_003.zip",
+      "size_bytes": 7331786,
+      "file_count": 57,
+      "books": [
+        "01_mukalamaat_fiqhi_fikri_w_islahi"
+      ],
+      "first_entry": "books/01_mukalamaat_fiqhi_fikri_w_islahi/pages/page-0116.webp",
+      "last_entry": "books/01_mukalamaat_fiqhi_fikri_w_islahi/pages/page-0172.webp"
+    },
+    {
+      "chunk_index": 4,
+      "filename": "webp_scans_batch_004.zip",
+      "size_bytes": 7351479,
+      "file_count": 70,
+      "books": [
+        "01_mukalamaat_fiqhi_fikri_w_islahi",
+        "02_faizan_e_haram"
+      ],
+      "first_entry": "books/01_mukalamaat_fiqhi_fikri_w_islahi/pages/page-0173.webp",
+      "last_entry": "books/02_faizan_e_haram/pages/page-0023.webp"
+    },
+    {
+      "chunk_index": 5,
+      "filename": "webp_scans_batch_005.zip",
+      "size_bytes": 7342442,
+      "file_count": 81,
+      "books": [
+        "02_faizan_e_haram",
+        "03_faizan_e_rehmat_e_illahi"
+      ],
+      "first_entry": "books/02_faizan_e_haram/pages/page-0024.webp",
+      "last_entry": "books/03_faizan_e_rehmat_e_illahi/pages/page-0022.webp"
+    },
+    {
+      "chunk_index": 6,
+      "filename": "webp_scans_batch_006.zip",
+      "size_bytes": 7347637,
+      "file_count": 51,
+      "books": [
+        "03_faizan_e_rehmat_e_illahi",
+        "04_faizan_e_sauhbat_e_awlia"
+      ],
+      "first_entry": "books/03_faizan_e_rehmat_e_illahi/pages/page-0023.webp",
+      "last_entry": "books/04_faizan_e_sauhbat_e_awlia/pages/page-0038.webp"
+    },
+    {
+      "chunk_index": 7,
+      "filename": "webp_scans_batch_007.zip",
+      "size_bytes": 7181018,
+      "file_count": 42,
+      "books": [
+        "04_faizan_e_sauhbat_e_awlia",
+        "05_faizan_e_mahabat"
+      ],
+      "first_entry": "books/04_faizan_e_sauhbat_e_awlia/pages/page-0039.webp",
+      "last_entry": "books/05_faizan_e_mahabat/pages/page-0037.webp"
+    },
+    {
+      "chunk_index": 8,
+      "filename": "webp_scans_batch_008.zip",
+      "size_bytes": 7310407,
+      "file_count": 97,
+      "books": [
+        "05_faizan_e_mahabat",
+        "06_qafila_e_jannat_ki_allamat",
+        "07_iman_per_khatmay_7_nuskhay",
+        "08_qurb_e_ilahi_ka_aala_muqam"
+      ],
+      "first_entry": "books/05_faizan_e_mahabat/pages/page-0038.webp",
+      "last_entry": "books/08_qurb_e_ilahi_ka_aala_muqam/pages/page-0012.webp"
+    },
+    {
+      "chunk_index": 9,
+      "filename": "webp_scans_batch_009.zip",
+      "size_bytes": 7240281,
+      "file_count": 49,
+      "books": [
+        "08_qurb_e_ilahi_ka_aala_muqam",
+        "09_qurb_e_ilahi_ki_manzilain"
+      ],
+      "first_entry": "books/08_qurb_e_ilahi_ka_aala_muqam/pages/page-0013.webp",
+      "last_entry": "books/09_qurb_e_ilahi_ki_manzilain/pages/page-0026.webp"
+    },
+    {
+      "chunk_index": 10,
+      "filename": "webp_scans_batch_010.zip",
+      "size_bytes": 7304703,
+      "file_count": 50,
+      "books": [
+        "09_qurb_e_ilahi_ki_manzilain",
+        "10_qatra_qatra_samandar"
+      ],
+      "first_entry": "books/09_qurb_e_ilahi_ki_manzilain/pages/page-0027.webp",
+      "last_entry": "books/10_qatra_qatra_samandar/pages/page-0017.webp"
+    },
+    {
+      "chunk_index": 11,
+      "filename": "webp_scans_batch_011.zip",
+      "size_bytes": 7280794,
+      "file_count": 51,
+      "books": [
+        "10_qatra_qatra_samandar"
+      ],
+      "first_entry": "books/10_qatra_qatra_samandar/pages/page-0018.webp",
+      "last_entry": "books/10_qatra_qatra_samandar/pages/page-0068.webp"
+    },
+    {
+      "chunk_index": 12,
+      "filename": "webp_scans_batch_012.zip",
+      "size_bytes": 7280238,
+      "file_count": 52,
+      "books": [
+        "10_qatra_qatra_samandar"
+      ],
+      "first_entry": "books/10_qatra_qatra_samandar/pages/page-0069.webp",
+      "last_entry": "books/10_qatra_qatra_samandar/pages/page-0120.webp"
+    },
+    {
+      "chunk_index": 13,
+      "filename": "webp_scans_batch_013.zip",
+      "size_bytes": 7209332,
+      "file_count": 46,
+      "books": [
+        "10_qatra_qatra_samandar"
+      ],
+      "first_entry": "books/10_qatra_qatra_samandar/pages/page-0121.webp",
+      "last_entry": "books/10_qatra_qatra_samandar/pages/page-0166.webp"
+    },
+    {
+      "chunk_index": 14,
+      "filename": "webp_scans_batch_014.zip",
+      "size_bytes": 7211612,
+      "file_count": 50,
+      "books": [
+        "10_qatra_qatra_samandar"
+      ],
+      "first_entry": "books/10_qatra_qatra_samandar/pages/page-0167.webp",
+      "last_entry": "books/10_qatra_qatra_samandar/pages/page-0216.webp"
+    },
+    {
+      "chunk_index": 15,
+      "filename": "webp_scans_batch_015.zip",
+      "size_bytes": 7240246,
+      "file_count": 47,
+      "books": [
+        "10_qatra_qatra_samandar"
+      ],
+      "first_entry": "books/10_qatra_qatra_samandar/pages/page-0217.webp",
+      "last_entry": "books/10_qatra_qatra_samandar/pages/page-0263.webp"
+    },
+    {
+      "chunk_index": 16,
+      "filename": "webp_scans_batch_016.zip",
+      "size_bytes": 7219306,
+      "file_count": 50,
+      "books": [
+        "10_qatra_qatra_samandar"
+      ],
+      "first_entry": "books/10_qatra_qatra_samandar/pages/page-0264.webp",
+      "last_entry": "books/10_qatra_qatra_samandar/pages/page-0313.webp"
+    },
+    {
+      "chunk_index": 17,
+      "filename": "webp_scans_batch_017.zip",
+      "size_bytes": 7202120,
+      "file_count": 50,
+      "books": [
+        "10_qatra_qatra_samandar"
+      ],
+      "first_entry": "books/10_qatra_qatra_samandar/pages/page-0314.webp",
+      "last_entry": "books/10_qatra_qatra_samandar/pages/page-0363.webp"
+    },
+    {
+      "chunk_index": 18,
+      "filename": "webp_scans_batch_018.zip",
+      "size_bytes": 7270696,
+      "file_count": 50,
+      "books": [
+        "10_qatra_qatra_samandar"
+      ],
+      "first_entry": "books/10_qatra_qatra_samandar/pages/page-0364.webp",
+      "last_entry": "books/10_qatra_qatra_samandar/pages/page-0413.webp"
+    },
+    {
+      "chunk_index": 19,
+      "filename": "webp_scans_batch_019.zip",
+      "size_bytes": 7345816,
+      "file_count": 50,
+      "books": [
+        "10_qatra_qatra_samandar",
+        "11_qalb_e_arif_ki_aah_o_fughan"
+      ],
+      "first_entry": "books/10_qatra_qatra_samandar/pages/page-0414.webp",
+      "last_entry": "books/11_qalb_e_arif_ki_aah_o_fughan/pages/page-0046.webp"
+    },
+    {
+      "chunk_index": 20,
+      "filename": "webp_scans_batch_020.zip",
+      "size_bytes": 7254616,
+      "file_count": 56,
+      "books": [
+        "11_qalb_e_arif_ki_aah_o_fughan",
+        "12_quloob_e_aulia_or_noor_e_khuda",
+        "13_qimati_batain"
+      ],
+      "first_entry": "books/11_qalb_e_arif_ki_aah_o_fughan/pages/page-0047.webp",
+      "last_entry": "books/13_qimati_batain/pages/page-0008.webp"
+    },
+    {
+      "chunk_index": 21,
+      "filename": "webp_scans_batch_021.zip",
+      "size_bytes": 7285218,
+      "file_count": 52,
+      "books": [
+        "13_qimati_batain",
+        "14_lazawal_saltanat",
+        "15_libaas_k_islami_aadaab"
+      ],
+      "first_entry": "books/13_qimati_batain/pages/page-0009.webp",
+      "last_entry": "books/15_libaas_k_islami_aadaab/pages/page-0007.webp"
+    },
+    {
+      "chunk_index": 22,
+      "filename": "webp_scans_batch_022.zip",
+      "size_bytes": 7313434,
+      "file_count": 61,
+      "books": [
+        "15_libaas_k_islami_aadaab"
+      ],
+      "first_entry": "books/15_libaas_k_islami_aadaab/pages/page-0008.webp",
+      "last_entry": "books/15_libaas_k_islami_aadaab/pages/page-0068.webp"
+    },
+    {
+      "chunk_index": 23,
+      "filename": "webp_scans_batch_023.zip",
+      "size_bytes": 7297358,
+      "file_count": 60,
+      "books": [
+        "15_libaas_k_islami_aadaab"
+      ],
+      "first_entry": "books/15_libaas_k_islami_aadaab/pages/page-0069.webp",
+      "last_entry": "books/15_libaas_k_islami_aadaab/pages/page-0128.webp"
+    },
+    {
+      "chunk_index": 24,
+      "filename": "webp_scans_batch_024.zip",
+      "size_bytes": 7251544,
+      "file_count": 50,
+      "books": [
+        "15_libaas_k_islami_aadaab",
+        "16_lazzat_e_aetaraf_e_qasoor"
+      ],
+      "first_entry": "books/15_libaas_k_islami_aadaab/pages/page-0129.webp",
+      "last_entry": "books/16_lazzat_e_aetaraf_e_qasoor/pages/page-0037.webp"
+    },
+    {
+      "chunk_index": 25,
+      "filename": "webp_scans_batch_025.zip",
+      "size_bytes": 7296613,
+      "file_count": 69,
+      "books": [
+        "16_lazzat_e_aetaraf_e_qasoor",
+        "17_lazat_e_zikr_aur_lutf_e_tark_e_gunah",
+        "18_lazzat_e_zikr_ki_wajd_afreeni"
+      ],
+      "first_entry": "books/16_lazzat_e_aetaraf_e_qasoor/pages/page-0038.webp",
+      "last_entry": "books/18_lazzat_e_zikr_ki_wajd_afreeni/pages/page-0021.webp"
+    },
+    {
+      "chunk_index": 26,
+      "filename": "webp_scans_batch_026.zip",
+      "size_bytes": 7328020,
+      "file_count": 45,
+      "books": [
+        "18_lazzat_e_zikr_ki_wajd_afreeni",
+        "19_lazzat_e_rashk_e_kainaat"
+      ],
+      "first_entry": "books/18_lazzat_e_zikr_ki_wajd_afreeni/pages/page-0022.webp",
+      "last_entry": "books/19_lazzat_e_rashk_e_kainaat/pages/page-0031.webp"
+    },
+    {
+      "chunk_index": 27,
+      "filename": "webp_scans_batch_027.zip",
+      "size_bytes": 7245731,
+      "file_count": 48,
+      "books": [
+        "19_lazzat_e_rashk_e_kainaat",
+        "20_lazzat_e_qurb_e_khuda",
+        "21_mah_shabaan_k_fazael_w_amaal"
+      ],
+      "first_entry": "books/19_lazzat_e_rashk_e_kainaat/pages/page-0032.webp",
+      "last_entry": "books/21_mah_shabaan_k_fazael_w_amaal/pages/page-0009.webp"
+    },
+    {
+      "chunk_index": 28,
+      "filename": "webp_scans_batch_028.zip",
+      "size_bytes": 7307709,
+      "file_count": 54,
+      "books": [
+        "21_mah_shabaan_k_fazael_w_amaal",
+        "22_majalis_e_siddiq_vol_01"
+      ],
+      "first_entry": "books/21_mah_shabaan_k_fazael_w_amaal/pages/page-0010.webp",
+      "last_entry": "books/22_majalis_e_siddiq_vol_01/pages/page-0030.webp"
+    },
+    {
+      "chunk_index": 29,
+      "filename": "webp_scans_batch_029.zip",
+      "size_bytes": 7280738,
+      "file_count": 38,
+      "books": [
+        "22_majalis_e_siddiq_vol_01"
+      ],
+      "first_entry": "books/22_majalis_e_siddiq_vol_01/pages/page-0031.webp",
+      "last_entry": "books/22_majalis_e_siddiq_vol_01/pages/page-0068.webp"
+    },
+    {
+      "chunk_index": 30,
+      "filename": "webp_scans_batch_030.zip",
+      "size_bytes": 7285444,
+      "file_count": 39,
+      "books": [
+        "22_majalis_e_siddiq_vol_01"
+      ],
+      "first_entry": "books/22_majalis_e_siddiq_vol_01/pages/page-0069.webp",
+      "last_entry": "books/22_majalis_e_siddiq_vol_01/pages/page-0107.webp"
+    },
+    {
+      "chunk_index": 31,
+      "filename": "webp_scans_batch_031.zip",
+      "size_bytes": 7328420,
+      "file_count": 40,
+      "books": [
+        "22_majalis_e_siddiq_vol_01"
+      ],
+      "first_entry": "books/22_majalis_e_siddiq_vol_01/pages/page-0108.webp",
+      "last_entry": "books/22_majalis_e_siddiq_vol_01/pages/page-0147.webp"
+    },
+    {
+      "chunk_index": 32,
+      "filename": "webp_scans_batch_032.zip",
+      "size_bytes": 7268430,
+      "file_count": 39,
+      "books": [
+        "22_majalis_e_siddiq_vol_01"
+      ],
+      "first_entry": "books/22_majalis_e_siddiq_vol_01/pages/page-0148.webp",
+      "last_entry": "books/22_majalis_e_siddiq_vol_01/pages/page-0186.webp"
+    },
+    {
+      "chunk_index": 33,
+      "filename": "webp_scans_batch_033.zip",
+      "size_bytes": 7282180,
+      "file_count": 48,
+      "books": [
+        "22_majalis_e_siddiq_vol_01",
+        "23_majlis_e_zikr"
+      ],
+      "first_entry": "books/22_majalis_e_siddiq_vol_01/pages/page-0187.webp",
+      "last_entry": "books/23_majlis_e_zikr/pages/page-0017.webp"
+    },
+    {
+      "chunk_index": 34,
+      "filename": "webp_scans_batch_034.zip",
+      "size_bytes": 7267888,
+      "file_count": 57,
+      "books": [
+        "23_majlis_e_zikr",
+        "24_muhaabat_e_illahia_ki_azmat"
+      ],
+      "first_entry": "books/23_majlis_e_zikr/pages/page-0018.webp",
+      "last_entry": "books/24_muhaabat_e_illahia_ki_azmat/pages/page-0024.webp"
+    },
+    {
+      "chunk_index": 35,
+      "filename": "webp_scans_batch_035.zip",
+      "size_bytes": 7283907,
+      "file_count": 51,
+      "books": [
+        "24_muhaabat_e_illahia_ki_azmat",
+        "25_muhabbat_e_ilahiya_kay_samrat",
+        "26_mahboob_e_elahi_bannay_ka_tareqa"
+      ],
+      "first_entry": "books/24_muhaabat_e_illahia_ki_azmat/pages/page-0025.webp",
+      "last_entry": "books/26_mahboob_e_elahi_bannay_ka_tareqa/pages/page-0001.webp"
+    },
+    {
+      "chunk_index": 36,
+      "filename": "webp_scans_batch_036.zip",
+      "size_bytes": 7275158,
+      "file_count": 45,
+      "books": [
+        "26_mahboob_e_elahi_bannay_ka_tareqa",
+        "27_madaris_e_islamiyah"
+      ],
+      "first_entry": "books/26_mahboob_e_elahi_bannay_ka_tareqa/pages/page-0002.webp",
+      "last_entry": "books/27_madaris_e_islamiyah/pages/page-0011.webp"
+    },
+    {
+      "chunk_index": 37,
+      "filename": "webp_scans_batch_037.zip",
+      "size_bytes": 7306944,
+      "file_count": 52,
+      "books": [
+        "27_madaris_e_islamiyah"
+      ],
+      "first_entry": "books/27_madaris_e_islamiyah/pages/page-0012.webp",
+      "last_entry": "books/27_madaris_e_islamiyah/pages/page-0063.webp"
+    },
+    {
+      "chunk_index": 38,
+      "filename": "webp_scans_batch_038.zip",
+      "size_bytes": 7336052,
+      "file_count": 55,
+      "books": [
+        "27_madaris_e_islamiyah"
+      ],
+      "first_entry": "books/27_madaris_e_islamiyah/pages/page-0064.webp",
+      "last_entry": "books/27_madaris_e_islamiyah/pages/page-0118.webp"
+    },
+    {
+      "chunk_index": 39,
+      "filename": "webp_scans_batch_039.zip",
+      "size_bytes": 7221212,
+      "file_count": 52,
+      "books": [
+        "27_madaris_e_islamiyah"
+      ],
+      "first_entry": "books/27_madaris_e_islamiyah/pages/page-0119.webp",
+      "last_entry": "books/27_madaris_e_islamiyah/pages/page-0170.webp"
+    },
+    {
+      "chunk_index": 40,
+      "filename": "webp_scans_batch_040.zip",
+      "size_bytes": 7338688,
+      "file_count": 66,
+      "books": [
+        "27_madaris_e_islamiyah",
+        "28_madrasa_qaeim_karnay_ka_tareeqa"
+      ],
+      "first_entry": "books/27_madaris_e_islamiyah/pages/page-0171.webp",
+      "last_entry": "books/28_madrasa_qaeim_karnay_ka_tareeqa/pages/page-0041.webp"
+    },
+    {
+      "chunk_index": 41,
+      "filename": "webp_scans_batch_041.zip",
+      "size_bytes": 7335584,
+      "file_count": 70,
+      "books": [
+        "28_madrasa_qaeim_karnay_ka_tareeqa"
+      ],
+      "first_entry": "books/28_madrasa_qaeim_karnay_ka_tareeqa/pages/page-0042.webp",
+      "last_entry": "books/28_madrasa_qaeim_karnay_ka_tareeqa/pages/page-0111.webp"
+    },
+    {
+      "chunk_index": 42,
+      "filename": "webp_scans_batch_042.zip",
+      "size_bytes": 7283729,
+      "file_count": 84,
+      "books": [
+        "28_madrasa_qaeim_karnay_ka_tareeqa",
+        "30_muslim_moasharay_ka_nizam_e_taleem"
+      ],
+      "first_entry": "books/28_madrasa_qaeim_karnay_ka_tareeqa/pages/page-0112.webp",
+      "last_entry": "books/30_muslim_moasharay_ka_nizam_e_taleem/pages/page-0082.webp"
+    },
+    {
+      "chunk_index": 43,
+      "filename": "webp_scans_batch_043.zip",
+      "size_bytes": 7318582,
+      "file_count": 78,
+      "books": [
+        "30_muslim_moasharay_ka_nizam_e_taleem"
+      ],
+      "first_entry": "books/30_muslim_moasharay_ka_nizam_e_taleem/pages/page-0083.webp",
+      "last_entry": "books/30_muslim_moasharay_ka_nizam_e_taleem/pages/page-0160.webp"
+    },
+    {
+      "chunk_index": 44,
+      "filename": "webp_scans_batch_044.zip",
+      "size_bytes": 7350398,
+      "file_count": 74,
+      "books": [
+        "30_muslim_moasharay_ka_nizam_e_taleem"
+      ],
+      "first_entry": "books/30_muslim_moasharay_ka_nizam_e_taleem/pages/page-0161.webp",
+      "last_entry": "books/30_muslim_moasharay_ka_nizam_e_taleem/pages/page-0234.webp"
+    },
+    {
+      "chunk_index": 45,
+      "filename": "webp_scans_batch_045.zip",
+      "size_bytes": 7332215,
+      "file_count": 74,
+      "books": [
+        "30_muslim_moasharay_ka_nizam_e_taleem",
+        "31_muslim_mamalik_me_islamiyat_aur_magribiyat"
+      ],
+      "first_entry": "books/30_muslim_moasharay_ka_nizam_e_taleem/pages/page-0235.webp",
+      "last_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0014.webp"
+    },
+    {
+      "chunk_index": 46,
+      "filename": "webp_scans_batch_046.zip",
+      "size_bytes": 7270036,
+      "file_count": 40,
+      "books": [
+        "31_muslim_mamalik_me_islamiyat_aur_magribiyat"
+      ],
+      "first_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0015.webp",
+      "last_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0054.webp"
+    },
+    {
+      "chunk_index": 47,
+      "filename": "webp_scans_batch_047.zip",
+      "size_bytes": 7232262,
+      "file_count": 38,
+      "books": [
+        "31_muslim_mamalik_me_islamiyat_aur_magribiyat"
+      ],
+      "first_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0055.webp",
+      "last_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0092.webp"
+    },
+    {
+      "chunk_index": 48,
+      "filename": "webp_scans_batch_048.zip",
+      "size_bytes": 7188888,
+      "file_count": 36,
+      "books": [
+        "31_muslim_mamalik_me_islamiyat_aur_magribiyat"
+      ],
+      "first_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0093.webp",
+      "last_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0128.webp"
+    },
+    {
+      "chunk_index": 49,
+      "filename": "webp_scans_batch_049.zip",
+      "size_bytes": 7151200,
+      "file_count": 37,
+      "books": [
+        "31_muslim_mamalik_me_islamiyat_aur_magribiyat"
+      ],
+      "first_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0129.webp",
+      "last_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0165.webp"
+    },
+    {
+      "chunk_index": 50,
+      "filename": "webp_scans_batch_050.zip",
+      "size_bytes": 7302024,
+      "file_count": 36,
+      "books": [
+        "31_muslim_mamalik_me_islamiyat_aur_magribiyat"
+      ],
+      "first_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0166.webp",
+      "last_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0201.webp"
+    },
+    {
+      "chunk_index": 51,
+      "filename": "webp_scans_batch_051.zip",
+      "size_bytes": 7193996,
+      "file_count": 37,
+      "books": [
+        "31_muslim_mamalik_me_islamiyat_aur_magribiyat"
+      ],
+      "first_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0202.webp",
+      "last_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0238.webp"
+    },
+    {
+      "chunk_index": 52,
+      "filename": "webp_scans_batch_052.zip",
+      "size_bytes": 7199944,
+      "file_count": 40,
+      "books": [
+        "31_muslim_mamalik_me_islamiyat_aur_magribiyat"
+      ],
+      "first_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0239.webp",
+      "last_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0278.webp"
+    },
+    {
+      "chunk_index": 53,
+      "filename": "webp_scans_batch_053.zip",
+      "size_bytes": 7326510,
+      "file_count": 43,
+      "books": [
+        "31_muslim_mamalik_me_islamiyat_aur_magribiyat",
+        "32_muasharti_aadaab_w_akhlaaq"
+      ],
+      "first_entry": "books/31_muslim_mamalik_me_islamiyat_aur_magribiyat/pages/page-0279.webp",
+      "last_entry": "books/32_muasharti_aadaab_w_akhlaaq/pages/page-0004.webp"
+    },
+    {
+      "chunk_index": 54,
+      "filename": "webp_scans_batch_054.zip",
+      "size_bytes": 7281948,
+      "file_count": 68,
+      "books": [
+        "32_muasharti_aadaab_w_akhlaaq"
+      ],
+      "first_entry": "books/32_muasharti_aadaab_w_akhlaaq/pages/page-0005.webp",
+      "last_entry": "books/32_muasharti_aadaab_w_akhlaaq/pages/page-0072.webp"
+    },
+    {
+      "chunk_index": 55,
+      "filename": "webp_scans_batch_055.zip",
+      "size_bytes": 7243326,
+      "file_count": 61,
+      "books": [
+        "32_muasharti_aadaab_w_akhlaaq"
+      ],
+      "first_entry": "books/32_muasharti_aadaab_w_akhlaaq/pages/page-0073.webp",
+      "last_entry": "books/32_muasharti_aadaab_w_akhlaaq/pages/page-0133.webp"
+    },
+    {
+      "chunk_index": 56,
+      "filename": "webp_scans_batch_056.zip",
+      "size_bytes": 7244588,
+      "file_count": 60,
+      "books": [
+        "32_muasharti_aadaab_w_akhlaaq"
+      ],
+      "first_entry": "books/32_muasharti_aadaab_w_akhlaaq/pages/page-0134.webp",
+      "last_entry": "books/32_muasharti_aadaab_w_akhlaaq/pages/page-0193.webp"
+    },
+    {
+      "chunk_index": 57,
+      "filename": "webp_scans_batch_057.zip",
+      "size_bytes": 7337512,
+      "file_count": 65,
+      "books": [
+        "32_muasharti_aadaab_w_akhlaaq"
+      ],
+      "first_entry": "books/32_muasharti_aadaab_w_akhlaaq/pages/page-0194.webp",
+      "last_entry": "books/32_muasharti_aadaab_w_akhlaaq/pages/page-0258.webp"
+    },
+    {
+      "chunk_index": 58,
+      "filename": "webp_scans_batch_058.zip",
+      "size_bytes": 7238360,
+      "file_count": 45,
+      "books": [
+        "32_muasharti_aadaab_w_akhlaaq",
+        "33_maqam_e_ikhlas"
+      ],
+      "first_entry": "books/32_muasharti_aadaab_w_akhlaaq/pages/page-0259.webp",
+      "last_entry": "books/33_maqam_e_ikhlas/pages/page-0030.webp"
+    },
+    {
+      "chunk_index": 59,
+      "filename": "webp_scans_batch_059.zip",
+      "size_bytes": 7297532,
+      "file_count": 41,
+      "books": [
+        "33_maqam_e_ikhlas",
+        "34_maqam_e_aoliya_e_sidiqen"
+      ],
+      "first_entry": "books/33_maqam_e_ikhlas/pages/page-0031.webp",
+      "last_entry": "books/34_maqam_e_aoliya_e_sidiqen/pages/page-0020.webp"
+    },
+    {
+      "chunk_index": 60,
+      "filename": "webp_scans_batch_060.zip",
+      "size_bytes": 7307827,
+      "file_count": 47,
+      "books": [
+        "34_maqam_e_aoliya_e_sidiqen",
+        "35_maqsad_e_takhleeq_e_hayat"
+      ],
+      "first_entry": "books/34_maqam_e_aoliya_e_sidiqen/pages/page-0021.webp",
+      "last_entry": "books/35_maqsad_e_takhleeq_e_hayat/pages/page-0032.webp"
+    },
+    {
+      "chunk_index": 61,
+      "filename": "webp_scans_batch_061.zip",
+      "size_bytes": 7235960,
+      "file_count": 46,
+      "books": [
+        "35_maqsad_e_takhleeq_e_hayat",
+        "36_maqsad_e_hayyat",
+        "37_manazil_e_sulook"
+      ],
+      "first_entry": "books/35_maqsad_e_takhleeq_e_hayat/pages/page-0033.webp",
+      "last_entry": "books/37_manazil_e_sulook/pages/page-0008.webp"
+    },
+    {
+      "chunk_index": 62,
+      "filename": "webp_scans_batch_062.zip",
+      "size_bytes": 7220558,
+      "file_count": 40,
+      "books": [
+        "37_manazil_e_sulook"
+      ],
+      "first_entry": "books/37_manazil_e_sulook/pages/page-0009.webp",
+      "last_entry": "books/37_manazil_e_sulook/pages/page-0048.webp"
+    },
+    {
+      "chunk_index": 63,
+      "filename": "webp_scans_batch_063.zip",
+      "size_bytes": 7304565,
+      "file_count": 47,
+      "books": [
+        "37_manazil_e_sulook",
+        "39_muntakhab_taqareer"
+      ],
+      "first_entry": "books/37_manazil_e_sulook/pages/page-0049.webp",
+      "last_entry": "books/39_muntakhab_taqareer/pages/page-0012.webp"
+    },
+    {
+      "chunk_index": 64,
+      "filename": "webp_scans_batch_064.zip",
+      "size_bytes": 7298772,
+      "file_count": 51,
+      "books": [
+        "39_muntakhab_taqareer"
+      ],
+      "first_entry": "books/39_muntakhab_taqareer/pages/page-0013.webp",
+      "last_entry": "books/39_muntakhab_taqareer/pages/page-0063.webp"
+    },
+    {
+      "chunk_index": 65,
+      "filename": "webp_scans_batch_065.zip",
+      "size_bytes": 7324080,
+      "file_count": 51,
+      "books": [
+        "39_muntakhab_taqareer"
+      ],
+      "first_entry": "books/39_muntakhab_taqareer/pages/page-0064.webp",
+      "last_entry": "books/39_muntakhab_taqareer/pages/page-0114.webp"
+    },
+    {
+      "chunk_index": 66,
+      "filename": "webp_scans_batch_066.zip",
+      "size_bytes": 7191496,
+      "file_count": 49,
+      "books": [
+        "39_muntakhab_taqareer"
+      ],
+      "first_entry": "books/39_muntakhab_taqareer/pages/page-0115.webp",
+      "last_entry": "books/39_muntakhab_taqareer/pages/page-0163.webp"
+    },
+    {
+      "chunk_index": 67,
+      "filename": "webp_scans_batch_067.zip",
+      "size_bytes": 7258604,
+      "file_count": 51,
+      "books": [
+        "39_muntakhab_taqareer"
+      ],
+      "first_entry": "books/39_muntakhab_taqareer/pages/page-0164.webp",
+      "last_entry": "books/39_muntakhab_taqareer/pages/page-0214.webp"
+    },
+    {
+      "chunk_index": 68,
+      "filename": "webp_scans_batch_068.zip",
+      "size_bytes": 7349794,
+      "file_count": 66,
+      "books": [
+        "39_muntakhab_taqareer",
+        "40_munzil_e_qurb_e_illahi_ka_qareeb_tareen_raasta",
+        "41_manshiyaat_aur_sharaab"
+      ],
+      "first_entry": "books/39_muntakhab_taqareer/pages/page-0215.webp",
+      "last_entry": "books/41_manshiyaat_aur_sharaab/pages/page-0016.webp"
+    },
+    {
+      "chunk_index": 69,
+      "filename": "webp_scans_batch_069.zip",
+      "size_bytes": 7332842,
+      "file_count": 55,
+      "books": [
+        "41_manshiyaat_aur_sharaab"
+      ],
+      "first_entry": "books/41_manshiyaat_aur_sharaab/pages/page-0017.webp",
+      "last_entry": "books/41_manshiyaat_aur_sharaab/pages/page-0071.webp"
+    },
+    {
+      "chunk_index": 70,
+      "filename": "webp_scans_batch_070.zip",
+      "size_bytes": 7142508,
+      "file_count": 43,
+      "books": [
+        "41_manshiyaat_aur_sharaab",
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/41_manshiyaat_aur_sharaab/pages/page-0072.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0040.webp"
+    },
+    {
+      "chunk_index": 71,
+      "filename": "webp_scans_batch_071.zip",
+      "size_bytes": 7190224,
+      "file_count": 37,
+      "books": [
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0041.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0077.webp"
+    },
+    {
+      "chunk_index": 72,
+      "filename": "webp_scans_batch_072.zip",
+      "size_bytes": 7223874,
+      "file_count": 39,
+      "books": [
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0078.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0116.webp"
+    },
+    {
+      "chunk_index": 73,
+      "filename": "webp_scans_batch_073.zip",
+      "size_bytes": 7279694,
+      "file_count": 38,
+      "books": [
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0117.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0154.webp"
+    },
+    {
+      "chunk_index": 74,
+      "filename": "webp_scans_batch_074.zip",
+      "size_bytes": 7269512,
+      "file_count": 38,
+      "books": [
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0155.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0192.webp"
+    },
+    {
+      "chunk_index": 75,
+      "filename": "webp_scans_batch_075.zip",
+      "size_bytes": 7306544,
+      "file_count": 36,
+      "books": [
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0193.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0228.webp"
+    },
+    {
+      "chunk_index": 76,
+      "filename": "webp_scans_batch_076.zip",
+      "size_bytes": 7247732,
+      "file_count": 37,
+      "books": [
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0229.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0265.webp"
+    },
+    {
+      "chunk_index": 77,
+      "filename": "webp_scans_batch_077.zip",
+      "size_bytes": 7199406,
+      "file_count": 36,
+      "books": [
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0266.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0301.webp"
+    },
+    {
+      "chunk_index": 78,
+      "filename": "webp_scans_batch_078.zip",
+      "size_bytes": 7237754,
+      "file_count": 36,
+      "books": [
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0302.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0337.webp"
+    },
+    {
+      "chunk_index": 79,
+      "filename": "webp_scans_batch_079.zip",
+      "size_bytes": 7282564,
+      "file_count": 37,
+      "books": [
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0338.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0374.webp"
+    },
+    {
+      "chunk_index": 80,
+      "filename": "webp_scans_batch_080.zip",
+      "size_bytes": 7301986,
+      "file_count": 37,
+      "books": [
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0375.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0411.webp"
+    },
+    {
+      "chunk_index": 81,
+      "filename": "webp_scans_batch_081.zip",
+      "size_bytes": 7300724,
+      "file_count": 38,
+      "books": [
+        "42_mowahib_e_rabbaniya"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0412.webp",
+      "last_entry": "books/42_mowahib_e_rabbaniya/pages/page-0449.webp"
+    },
+    {
+      "chunk_index": 82,
+      "filename": "webp_scans_batch_082.zip",
+      "size_bytes": 7172778,
+      "file_count": 42,
+      "books": [
+        "42_mowahib_e_rabbaniya",
+        "43_nazool_e_sakeena"
+      ],
+      "first_entry": "books/42_mowahib_e_rabbaniya/pages/page-0450.webp",
+      "last_entry": "books/43_nazool_e_sakeena/pages/page-0016.webp"
+    },
+    {
+      "chunk_index": 83,
+      "filename": "webp_scans_batch_083.zip",
+      "size_bytes": 7306474,
+      "file_count": 50,
+      "books": [
+        "43_nazool_e_sakeena",
+        "44_nisbat_ma_allah_ki_shan_wa_shaukat",
+        "45_nisbat_ma_allah_ki_azeem_us_shan_daulat"
+      ],
+      "first_entry": "books/43_nazool_e_sakeena/pages/page-0017.webp",
+      "last_entry": "books/45_nisbat_ma_allah_ki_azeem_us_shan_daulat/pages/page-0004.webp"
+    },
+    {
+      "chunk_index": 84,
+      "filename": "webp_scans_batch_084.zip",
+      "size_bytes": 7209936,
+      "file_count": 49,
+      "books": [
+        "45_nisbat_ma_allah_ki_azeem_us_shan_daulat",
+        "46_nisbat_ma_allah_kay_aasar"
+      ],
+      "first_entry": "books/45_nisbat_ma_allah_ki_azeem_us_shan_daulat/pages/page-0005.webp",
+      "last_entry": "books/46_nisbat_ma_allah_kay_aasar/pages/page-0018.webp"
+    },
+    {
+      "chunk_index": 85,
+      "filename": "webp_scans_batch_085.zip",
+      "size_bytes": 7251138,
+      "file_count": 49,
+      "books": [
+        "46_nisbat_ma_allah_kay_aasar",
+        "47_naseehatul_ulamaa"
+      ],
+      "first_entry": "books/46_nisbat_ma_allah_kay_aasar/pages/page-0019.webp",
+      "last_entry": "books/47_naseehatul_ulamaa/pages/page-0023.webp"
+    },
+    {
+      "chunk_index": 86,
+      "filename": "webp_scans_batch_086.zip",
+      "size_bytes": 7276390,
+      "file_count": 44,
+      "books": [
+        "47_naseehatul_ulamaa"
+      ],
+      "first_entry": "books/47_naseehatul_ulamaa/pages/page-0024.webp",
+      "last_entry": "books/47_naseehatul_ulamaa/pages/page-0067.webp"
+    },
+    {
+      "chunk_index": 87,
+      "filename": "webp_scans_batch_087.zip",
+      "size_bytes": 7238722,
+      "file_count": 44,
+      "books": [
+        "47_naseehatul_ulamaa"
+      ],
+      "first_entry": "books/47_naseehatul_ulamaa/pages/page-0068.webp",
+      "last_entry": "books/47_naseehatul_ulamaa/pages/page-0111.webp"
+    },
+    {
+      "chunk_index": 88,
+      "filename": "webp_scans_batch_088.zip",
+      "size_bytes": 7282907,
+      "file_count": 53,
+      "books": [
+        "47_naseehatul_ulamaa",
+        "48_nizam_e_taleem_magribi"
+      ],
+      "first_entry": "books/47_naseehatul_ulamaa/pages/page-0112.webp",
+      "last_entry": "books/48_nizam_e_taleem_magribi/pages/page-0034.webp"
+    },
+    {
+      "chunk_index": 89,
+      "filename": "webp_scans_batch_089.zip",
+      "size_bytes": 7278940,
+      "file_count": 50,
+      "books": [
+        "48_nizam_e_taleem_magribi"
+      ],
+      "first_entry": "books/48_nizam_e_taleem_magribi/pages/page-0035.webp",
+      "last_entry": "books/48_nizam_e_taleem_magribi/pages/page-0084.webp"
+    },
+    {
+      "chunk_index": 90,
+      "filename": "webp_scans_batch_090.zip",
+      "size_bytes": 7217970,
+      "file_count": 44,
+      "books": [
+        "48_nizam_e_taleem_magribi",
+        "49_nafs_ke_hamlo_se_bachao_ke_tareeqe"
+      ],
+      "first_entry": "books/48_nizam_e_taleem_magribi/pages/page-0085.webp",
+      "last_entry": "books/49_nafs_ke_hamlo_se_bachao_ke_tareeqe/pages/page-0023.webp"
+    },
+    {
+      "chunk_index": 91,
+      "filename": "webp_scans_batch_091.zip",
+      "size_bytes": 7340030,
+      "file_count": 62,
+      "books": [
+        "49_nafs_ke_hamlo_se_bachao_ke_tareeqe",
+        "50_noorani_mahfilain"
+      ],
+      "first_entry": "books/49_nafs_ke_hamlo_se_bachao_ke_tareeqe/pages/page-0024.webp",
+      "last_entry": "books/50_noorani_mahfilain/pages/page-0042.webp"
+    },
+    {
+      "chunk_index": 92,
+      "filename": "webp_scans_batch_092.zip",
+      "size_bytes": 7326446,
+      "file_count": 56,
+      "books": [
+        "50_noorani_mahfilain"
+      ],
+      "first_entry": "books/50_noorani_mahfilain/pages/page-0043.webp",
+      "last_entry": "books/50_noorani_mahfilain/pages/page-0098.webp"
+    },
+    {
+      "chunk_index": 93,
+      "filename": "webp_scans_batch_093.zip",
+      "size_bytes": 7301662,
+      "file_count": 58,
+      "books": [
+        "50_noorani_mahfilain"
+      ],
+      "first_entry": "books/50_noorani_mahfilain/pages/page-0099.webp",
+      "last_entry": "books/50_noorani_mahfilain/pages/page-0156.webp"
+    },
+    {
+      "chunk_index": 94,
+      "filename": "webp_scans_batch_094.zip",
+      "size_bytes": 7277932,
+      "file_count": 57,
+      "books": [
+        "50_noorani_mahfilain"
+      ],
+      "first_entry": "books/50_noorani_mahfilain/pages/page-0157.webp",
+      "last_entry": "books/50_noorani_mahfilain/pages/page-0213.webp"
+    },
+    {
+      "chunk_index": 95,
+      "filename": "webp_scans_batch_095.zip",
+      "size_bytes": 7324730,
+      "file_count": 56,
+      "books": [
+        "50_noorani_mahfilain"
+      ],
+      "first_entry": "books/50_noorani_mahfilain/pages/page-0214.webp",
+      "last_entry": "books/50_noorani_mahfilain/pages/page-0269.webp"
+    },
+    {
+      "chunk_index": 96,
+      "filename": "webp_scans_batch_096.zip",
+      "size_bytes": 7334074,
+      "file_count": 59,
+      "books": [
+        "50_noorani_mahfilain"
+      ],
+      "first_entry": "books/50_noorani_mahfilain/pages/page-0270.webp",
+      "last_entry": "books/50_noorani_mahfilain/pages/page-0328.webp"
+    },
+    {
+      "chunk_index": 97,
+      "filename": "webp_scans_batch_097.zip",
+      "size_bytes": 7216260,
+      "file_count": 58,
+      "books": [
+        "50_noorani_mahfilain"
+      ],
+      "first_entry": "books/50_noorani_mahfilain/pages/page-0329.webp",
+      "last_entry": "books/50_noorani_mahfilain/pages/page-0386.webp"
+    },
+    {
+      "chunk_index": 98,
+      "filename": "webp_scans_batch_098.zip",
+      "size_bytes": 7314047,
+      "file_count": 49,
+      "books": [
+        "50_noorani_mahfilain",
+        "51_nigah_e_nabuwat"
+      ],
+      "first_entry": "books/50_noorani_mahfilain/pages/page-0387.webp",
+      "last_entry": "books/51_nigah_e_nabuwat/pages/page-0028.webp"
+    },
+    {
+      "chunk_index": 99,
+      "filename": "webp_scans_batch_099.zip",
+      "size_bytes": 7177550,
+      "file_count": 47,
+      "books": [
+        "51_nigah_e_nabuwat",
+        "52_waqieaat_e_siddeq"
+      ],
+      "first_entry": "books/51_nigah_e_nabuwat/pages/page-0029.webp",
+      "last_entry": "books/52_waqieaat_e_siddeq/pages/page-0032.webp"
+    },
+    {
+      "chunk_index": 100,
+      "filename": "webp_scans_batch_100.zip",
+      "size_bytes": 7258144,
+      "file_count": 33,
+      "books": [
+        "52_waqieaat_e_siddeq"
+      ],
+      "first_entry": "books/52_waqieaat_e_siddeq/pages/page-0033.webp",
+      "last_entry": "books/52_waqieaat_e_siddeq/pages/page-0065.webp"
+    },
+    {
+      "chunk_index": 101,
+      "filename": "webp_scans_batch_101.zip",
+      "size_bytes": 7308596,
+      "file_count": 34,
+      "books": [
+        "52_waqieaat_e_siddeq"
+      ],
+      "first_entry": "books/52_waqieaat_e_siddeq/pages/page-0066.webp",
+      "last_entry": "books/52_waqieaat_e_siddeq/pages/page-0099.webp"
+    },
+    {
+      "chunk_index": 102,
+      "filename": "webp_scans_batch_102.zip",
+      "size_bytes": 7263192,
+      "file_count": 34,
+      "books": [
+        "52_waqieaat_e_siddeq"
+      ],
+      "first_entry": "books/52_waqieaat_e_siddeq/pages/page-0100.webp",
+      "last_entry": "books/52_waqieaat_e_siddeq/pages/page-0133.webp"
+    },
+    {
+      "chunk_index": 103,
+      "filename": "webp_scans_batch_103.zip",
+      "size_bytes": 7172500,
+      "file_count": 34,
+      "books": [
+        "52_waqieaat_e_siddeq"
+      ],
+      "first_entry": "books/52_waqieaat_e_siddeq/pages/page-0134.webp",
+      "last_entry": "books/52_waqieaat_e_siddeq/pages/page-0167.webp"
+    },
+    {
+      "chunk_index": 104,
+      "filename": "webp_scans_batch_104.zip",
+      "size_bytes": 7219852,
+      "file_count": 34,
+      "books": [
+        "52_waqieaat_e_siddeq"
+      ],
+      "first_entry": "books/52_waqieaat_e_siddeq/pages/page-0168.webp",
+      "last_entry": "books/52_waqieaat_e_siddeq/pages/page-0201.webp"
+    },
+    {
+      "chunk_index": 105,
+      "filename": "webp_scans_batch_105.zip",
+      "size_bytes": 7340740,
+      "file_count": 35,
+      "books": [
+        "52_waqieaat_e_siddeq"
+      ],
+      "first_entry": "books/52_waqieaat_e_siddeq/pages/page-0202.webp",
+      "last_entry": "books/52_waqieaat_e_siddeq/pages/page-0236.webp"
+    },
+    {
+      "chunk_index": 106,
+      "filename": "webp_scans_batch_106.zip",
+      "size_bytes": 7312594,
+      "file_count": 35,
+      "books": [
+        "52_waqieaat_e_siddeq"
+      ],
+      "first_entry": "books/52_waqieaat_e_siddeq/pages/page-0237.webp",
+      "last_entry": "books/52_waqieaat_e_siddeq/pages/page-0271.webp"
+    },
+    {
+      "chunk_index": 107,
+      "filename": "webp_scans_batch_107.zip",
+      "size_bytes": 7299493,
+      "file_count": 59,
+      "books": [
+        "52_waqieaat_e_siddeq",
+        "53_wali_allah_bannay_walay_4_aamaal"
+      ],
+      "first_entry": "books/52_waqieaat_e_siddeq/pages/page-0272.webp",
+      "last_entry": "books/53_wali_allah_bannay_walay_4_aamaal/pages/page-0046.webp"
+    },
+    {
+      "chunk_index": 108,
+      "filename": "webp_scans_batch_108.zip",
+      "size_bytes": 7252446,
+      "file_count": 77,
+      "books": [
+        "53_wali_allah_bannay_walay_4_aamaal",
+        "54_wali_allah_bananay_kay_5_nuskhay",
+        "56_pa_ja_suragh_e_zindagi"
+      ],
+      "first_entry": "books/53_wali_allah_bannay_walay_4_aamaal/pages/page-0047.webp",
+      "last_entry": "books/56_pa_ja_suragh_e_zindagi/pages/page-0011.webp"
+    },
+    {
+      "chunk_index": 109,
+      "filename": "webp_scans_batch_109.zip",
+      "size_bytes": 7227850,
+      "file_count": 51,
+      "books": [
+        "56_pa_ja_suragh_e_zindagi"
+      ],
+      "first_entry": "books/56_pa_ja_suragh_e_zindagi/pages/page-0012.webp",
+      "last_entry": "books/56_pa_ja_suragh_e_zindagi/pages/page-0062.webp"
+    },
+    {
+      "chunk_index": 110,
+      "filename": "webp_scans_batch_110.zip",
+      "size_bytes": 7196544,
+      "file_count": 47,
+      "books": [
+        "56_pa_ja_suragh_e_zindagi"
+      ],
+      "first_entry": "books/56_pa_ja_suragh_e_zindagi/pages/page-0063.webp",
+      "last_entry": "books/56_pa_ja_suragh_e_zindagi/pages/page-0109.webp"
+    },
+    {
+      "chunk_index": 111,
+      "filename": "webp_scans_batch_111.zip",
+      "size_bytes": 7211114,
+      "file_count": 43,
+      "books": [
+        "56_pa_ja_suragh_e_zindagi"
+      ],
+      "first_entry": "books/56_pa_ja_suragh_e_zindagi/pages/page-0110.webp",
+      "last_entry": "books/56_pa_ja_suragh_e_zindagi/pages/page-0152.webp"
+    },
+    {
+      "chunk_index": 112,
+      "filename": "webp_scans_batch_112.zip",
+      "size_bytes": 7278062,
+      "file_count": 46,
+      "books": [
+        "56_pa_ja_suragh_e_zindagi",
+        "57_pardais_main_tazkira_e_watan"
+      ],
+      "first_entry": "books/56_pa_ja_suragh_e_zindagi/pages/page-0153.webp",
+      "last_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0012.webp"
+    },
+    {
+      "chunk_index": 113,
+      "filename": "webp_scans_batch_113.zip",
+      "size_bytes": 7235854,
+      "file_count": 37,
+      "books": [
+        "57_pardais_main_tazkira_e_watan"
+      ],
+      "first_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0013.webp",
+      "last_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0049.webp"
+    },
+    {
+      "chunk_index": 114,
+      "filename": "webp_scans_batch_114.zip",
+      "size_bytes": 7280220,
+      "file_count": 38,
+      "books": [
+        "57_pardais_main_tazkira_e_watan"
+      ],
+      "first_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0050.webp",
+      "last_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0087.webp"
+    },
+    {
+      "chunk_index": 115,
+      "filename": "webp_scans_batch_115.zip",
+      "size_bytes": 7295292,
+      "file_count": 37,
+      "books": [
+        "57_pardais_main_tazkira_e_watan"
+      ],
+      "first_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0088.webp",
+      "last_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0124.webp"
+    },
+    {
+      "chunk_index": 116,
+      "filename": "webp_scans_batch_116.zip",
+      "size_bytes": 7188026,
+      "file_count": 35,
+      "books": [
+        "57_pardais_main_tazkira_e_watan"
+      ],
+      "first_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0125.webp",
+      "last_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0159.webp"
+    },
+    {
+      "chunk_index": 117,
+      "filename": "webp_scans_batch_117.zip",
+      "size_bytes": 7239600,
+      "file_count": 36,
+      "books": [
+        "57_pardais_main_tazkira_e_watan"
+      ],
+      "first_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0160.webp",
+      "last_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0195.webp"
+    },
+    {
+      "chunk_index": 118,
+      "filename": "webp_scans_batch_118.zip",
+      "size_bytes": 7217628,
+      "file_count": 36,
+      "books": [
+        "57_pardais_main_tazkira_e_watan"
+      ],
+      "first_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0196.webp",
+      "last_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0231.webp"
+    },
+    {
+      "chunk_index": 119,
+      "filename": "webp_scans_batch_119.zip",
+      "size_bytes": 7236306,
+      "file_count": 36,
+      "books": [
+        "57_pardais_main_tazkira_e_watan"
+      ],
+      "first_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0232.webp",
+      "last_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0267.webp"
+    },
+    {
+      "chunk_index": 120,
+      "filename": "webp_scans_batch_120.zip",
+      "size_bytes": 7193868,
+      "file_count": 37,
+      "books": [
+        "57_pardais_main_tazkira_e_watan"
+      ],
+      "first_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0268.webp",
+      "last_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0304.webp"
+    },
+    {
+      "chunk_index": 121,
+      "filename": "webp_scans_batch_121.zip",
+      "size_bytes": 7304230,
+      "file_count": 47,
+      "books": [
+        "57_pardais_main_tazkira_e_watan",
+        "58_pinay_k_islami_aadaab"
+      ],
+      "first_entry": "books/57_pardais_main_tazkira_e_watan/pages/page-0305.webp",
+      "last_entry": "books/58_pinay_k_islami_aadaab/pages/page-0012.webp"
+    },
+    {
+      "chunk_index": 122,
+      "filename": "webp_scans_batch_122.zip",
+      "size_bytes": 7342420,
+      "file_count": 66,
+      "books": [
+        "58_pinay_k_islami_aadaab",
+        "59_kaarkunaan_e_tableegh"
+      ],
+      "first_entry": "books/58_pinay_k_islami_aadaab/pages/page-0013.webp",
+      "last_entry": "books/59_kaarkunaan_e_tableegh/pages/page-0041.webp"
+    },
+    {
+      "chunk_index": 123,
+      "filename": "webp_scans_batch_123.zip",
+      "size_bytes": 7315348,
+      "file_count": 56,
+      "books": [
+        "59_kaarkunaan_e_tableegh"
+      ],
+      "first_entry": "books/59_kaarkunaan_e_tableegh/pages/page-0042.webp",
+      "last_entry": "books/59_kaarkunaan_e_tableegh/pages/page-0097.webp"
+    },
+    {
+      "chunk_index": 124,
+      "filename": "webp_scans_batch_124.zip",
+      "size_bytes": 7336046,
+      "file_count": 52,
+      "books": [
+        "59_kaarkunaan_e_tableegh"
+      ],
+      "first_entry": "books/59_kaarkunaan_e_tableegh/pages/page-0098.webp",
+      "last_entry": "books/59_kaarkunaan_e_tableegh/pages/page-0149.webp"
+    },
+    {
+      "chunk_index": 125,
+      "filename": "webp_scans_batch_125.zip",
+      "size_bytes": 7315298,
+      "file_count": 54,
+      "books": [
+        "59_kaarkunaan_e_tableegh"
+      ],
+      "first_entry": "books/59_kaarkunaan_e_tableegh/pages/page-0150.webp",
+      "last_entry": "books/59_kaarkunaan_e_tableegh/pages/page-0203.webp"
+    },
+    {
+      "chunk_index": 126,
+      "filename": "webp_scans_batch_126.zip",
+      "size_bytes": 7290129,
+      "file_count": 62,
+      "books": [
+        "59_kaarkunaan_e_tableegh",
+        "60_kitabul_tib"
+      ],
+      "first_entry": "books/59_kaarkunaan_e_tableegh/pages/page-0204.webp",
+      "last_entry": "books/60_kitabul_tib/pages/page-0032.webp"
+    },
+    {
+      "chunk_index": 127,
+      "filename": "webp_scans_batch_127.zip",
+      "size_bytes": 7334091,
+      "file_count": 78,
+      "books": [
+        "60_kitabul_tib",
+        "61_kitabul_etaaq"
+      ],
+      "first_entry": "books/60_kitabul_tib/pages/page-0033.webp",
+      "last_entry": "books/61_kitabul_etaaq/pages/page-0005.webp"
+    },
+    {
+      "chunk_index": 128,
+      "filename": "webp_scans_batch_128.zip",
+      "size_bytes": 7313210,
+      "file_count": 58,
+      "books": [
+        "61_kitabul_etaaq",
+        "62_karamaat_e_taqwa"
+      ],
+      "first_entry": "books/61_kitabul_etaaq/pages/page-0006.webp",
+      "last_entry": "books/62_karamaat_e_taqwa/pages/page-0034.webp"
+    },
+    {
+      "chunk_index": 129,
+      "filename": "webp_scans_batch_129.zip",
+      "size_bytes": 7285276,
+      "file_count": 68,
+      "books": [
+        "62_karamaat_e_taqwa",
+        "64_kulliyaat_e_rahbar"
+      ],
+      "first_entry": "books/62_karamaat_e_taqwa/pages/page-0035.webp",
+      "last_entry": "books/64_kulliyaat_e_rahbar/pages/page-0051.webp"
+    },
+    {
+      "chunk_index": 130,
+      "filename": "webp_scans_batch_130.zip",
+      "size_bytes": 7218925,
+      "file_count": 68,
+      "books": [
+        "64_kulliyaat_e_rahbar",
+        "65_kanzul_khutab"
+      ],
+      "first_entry": "books/64_kulliyaat_e_rahbar/pages/page-0052.webp",
+      "last_entry": "books/65_kanzul_khutab/pages/page-0020.webp"
+    },
+    {
+      "chunk_index": 131,
+      "filename": "webp_scans_batch_131.zip",
+      "size_bytes": 7315786,
+      "file_count": 58,
+      "books": [
+        "65_kanzul_khutab"
+      ],
+      "first_entry": "books/65_kanzul_khutab/pages/page-0021.webp",
+      "last_entry": "books/65_kanzul_khutab/pages/page-0078.webp"
+    },
+    {
+      "chunk_index": 132,
+      "filename": "webp_scans_batch_132.zip",
+      "size_bytes": 7318701,
+      "file_count": 90,
+      "books": [
+        "65_kanzul_khutab",
+        "67_khanay_k_aadaab",
+        "68_kaif_e_rohani_kaisay_hasil_ho"
+      ],
+      "first_entry": "books/65_kanzul_khutab/pages/page-0079.webp",
+      "last_entry": "books/68_kaif_e_rohani_kaisay_hasil_ho/pages/page-0001.webp"
+    },
+    {
+      "chunk_index": 133,
+      "filename": "webp_scans_batch_133.zip",
+      "size_bytes": 7240144,
+      "file_count": 50,
+      "books": [
+        "68_kaif_e_rohani_kaisay_hasil_ho",
+        "69_garmi_ka_mosam_aur_sharae_aadaab"
+      ],
+      "first_entry": "books/68_kaif_e_rohani_kaisay_hasil_ho/pages/page-0002.webp",
+      "last_entry": "books/69_garmi_ka_mosam_aur_sharae_aadaab/pages/page-0016.webp"
+    },
+    {
+      "chunk_index": 134,
+      "filename": "webp_scans_batch_134.zip",
+      "size_bytes": 7242172,
+      "file_count": 57,
+      "books": [
+        "69_garmi_ka_mosam_aur_sharae_aadaab",
+        "70_gunahon_se_bachney_ka_rasta",
+        "71_gunahon_se_pak_karne_wale_aamaal"
+      ],
+      "first_entry": "books/69_garmi_ka_mosam_aur_sharae_aadaab/pages/page-0017.webp",
+      "last_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0010.webp"
+    },
+    {
+      "chunk_index": 135,
+      "filename": "webp_scans_batch_135.zip",
+      "size_bytes": 7326372,
+      "file_count": 52,
+      "books": [
+        "71_gunahon_se_pak_karne_wale_aamaal"
+      ],
+      "first_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0011.webp",
+      "last_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0062.webp"
+    },
+    {
+      "chunk_index": 136,
+      "filename": "webp_scans_batch_136.zip",
+      "size_bytes": 7274796,
+      "file_count": 47,
+      "books": [
+        "71_gunahon_se_pak_karne_wale_aamaal"
+      ],
+      "first_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0063.webp",
+      "last_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0109.webp"
+    },
+    {
+      "chunk_index": 137,
+      "filename": "webp_scans_batch_137.zip",
+      "size_bytes": 7235882,
+      "file_count": 47,
+      "books": [
+        "71_gunahon_se_pak_karne_wale_aamaal"
+      ],
+      "first_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0110.webp",
+      "last_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0156.webp"
+    },
+    {
+      "chunk_index": 138,
+      "filename": "webp_scans_batch_138.zip",
+      "size_bytes": 7282626,
+      "file_count": 48,
+      "books": [
+        "71_gunahon_se_pak_karne_wale_aamaal"
+      ],
+      "first_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0157.webp",
+      "last_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0204.webp"
+    },
+    {
+      "chunk_index": 139,
+      "filename": "webp_scans_batch_139.zip",
+      "size_bytes": 7311952,
+      "file_count": 50,
+      "books": [
+        "71_gunahon_se_pak_karne_wale_aamaal"
+      ],
+      "first_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0205.webp",
+      "last_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0254.webp"
+    },
+    {
+      "chunk_index": 140,
+      "filename": "webp_scans_batch_140.zip",
+      "size_bytes": 7336348,
+      "file_count": 57,
+      "books": [
+        "71_gunahon_se_pak_karne_wale_aamaal",
+        "72_ghunahoon_ki_maafi"
+      ],
+      "first_entry": "books/71_gunahon_se_pak_karne_wale_aamaal/pages/page-0255.webp",
+      "last_entry": "books/72_ghunahoon_ki_maafi/pages/page-0029.webp"
+    },
+    {
+      "chunk_index": 141,
+      "filename": "webp_scans_batch_141.zip",
+      "size_bytes": 7338331,
+      "file_count": 61,
+      "books": [
+        "72_ghunahoon_ki_maafi",
+        "74_hum_kis_ko_miltay_hain"
+      ],
+      "first_entry": "books/72_ghunahoon_ki_maafi/pages/page-0030.webp",
+      "last_entry": "books/74_hum_kis_ko_miltay_hain/pages/page-0012.webp"
+    },
+    {
+      "chunk_index": 142,
+      "filename": "webp_scans_batch_142.zip",
+      "size_bytes": 7325934,
+      "file_count": 68,
+      "books": [
+        "74_hum_kis_ko_miltay_hain",
+        "75_hum_gunahoon_say_kaisay_bachain"
+      ],
+      "first_entry": "books/74_hum_kis_ko_miltay_hain/pages/page-0013.webp",
+      "last_entry": "books/75_hum_gunahoon_say_kaisay_bachain/pages/page-0038.webp"
+    },
+    {
+      "chunk_index": 143,
+      "filename": "webp_scans_batch_143.zip",
+      "size_bytes": 7292858,
+      "file_count": 49,
+      "books": [
+        "75_hum_gunahoon_say_kaisay_bachain"
+      ],
+      "first_entry": "books/75_hum_gunahoon_say_kaisay_bachain/pages/page-0039.webp",
+      "last_entry": "books/75_hum_gunahoon_say_kaisay_bachain/pages/page-0087.webp"
+    },
+    {
+      "chunk_index": 144,
+      "filename": "webp_scans_batch_144.zip",
+      "size_bytes": 7222580,
+      "file_count": 48,
+      "books": [
+        "75_hum_gunahoon_say_kaisay_bachain"
+      ],
+      "first_entry": "books/75_hum_gunahoon_say_kaisay_bachain/pages/page-0088.webp",
+      "last_entry": "books/75_hum_gunahoon_say_kaisay_bachain/pages/page-0135.webp"
+    },
+    {
+      "chunk_index": 145,
+      "filename": "webp_scans_batch_145.zip",
+      "size_bytes": 3886221,
+      "file_count": 47,
+      "books": [
+        "75_hum_gunahoon_say_kaisay_bachain",
+        "76_ya_ar_rahm_ur_rahemeen"
+      ],
+      "first_entry": "books/75_hum_gunahoon_say_kaisay_bachain/pages/page-0136.webp",
+      "last_entry": "books/76_ya_ar_rahm_ur_rahemeen/pages/page-0041.webp"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+================================================================================
+TASK: BIBLIOGRAPHIC SOURCE LOOKUP & CATALOG VERIFICATION (NO TRANSCRIPTION)
+Batch ID: REMAIN_ACC5A_SOURCE_LOOKUP
+Scope: Verify public availability & metadata for 47 missing titles
+================================================================================
+
+### INSTRUCTIONS
+This is a **cataloging and bibliographic verification task only** — do NOT download,
+scrape, or transcribe book text.
+
+For each Urdu/Arabic title listed below, search public Islamic book catalogs:
+- https://archive.org/
+- https://deobandi-books.aislam.org/
+- https://khanqah.org/books/hazrat-molana-hakeem-muhammad-akhtar-rh/tasnefaat/
+- https://besturdubooks.net/
+- http://marfat.com/
+
+Return a single clean JSON file (`remain_acc5a_sources.json`) plus a concise Markdown
+summary table with one entry per title:
+{
+  "index": 1,
+  "batch_id": "wave04_account_1",
+  "slug": "...",
+  "title_urdu": "...",
+  "status": "pdf_found" | "unicode_only" | "not_found" | "server_error",
+  "author_urdu": "...",
+  "author_english": "...",
+  "honorific_status": "deceased" | "living" | "unknown",
+  "edition_pages": null,
+  "public_page_url": "...",
+  "direct_pdf_url": "...",
+  "notes": "..."
+}
+
+Strict accuracy rule: Never guess URLs or mix up similarly named books by different authors.
+If no valid public PDF exists, set `status` to `unicode_only` or `not_found`.
+
+### TITLES TO CHECK (47 total)
+ 1. (wave04_account_3) [b27_excluded] شھادۃ الاقوام علی صدق الاسلام - یونیکوڈ - غیر موافق للمطبوع | Previous note: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+ 2. (wave04_account_3) [b28_excluded] شیخ العالم حضرت جی مولانا الیاس علیہ الرحمۃ کی منتخب نصیحتیں | Previous note: Source PDF download failed PDFium format check (corrupt/HTML error page).
+ 3. (wave04_account_3) [b34_safaaiy_e_muamlaatbyshaykhashrafalithanvir_a] صفائی معاملات - یونیکوڈ - غیر موافق للمطبوع | Previous note: Corrupt source PDF (blank/black body scans).
+ 4. (wave04_account_3) [b48_excluded] عشق مجازی عذاب دو جہاں | Previous note: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+ 5. (wave04_account_3) [b66_excluded] فضائل آب زمزم - یونیکوڈ - غیر موافق للمطبوع | Previous note: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+ 6. (wave04_account_3) [b68_excluded] فضائل حج و عمرہ - یونیکوڈ - غیر موافق للمطبوع | Previous note: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+ 7. (wave04_account_3) [b71_excluded] فضائل مدینہ منورہ - یونیکوڈ - غیر موافق للمطبوع | Previous note: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+ 8. (wave04_account_3) [b72_excluded] فضائل مسواک - یونیکوڈ - غیر موافق للمطبوع | Previous note: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+ 9. (wave04_account_3) [b73_excluded] فضل العلم و العمل - یونیکوڈ - غیر موافق للمطبوع | Previous note: Unicode-only listing with no hosted PDF available on deobandi-books.aislam.org.
+10. (wave03_account_4) [aansuon-ka-samandar] aansuon-ka-samandar | Previous note: No verified downloadable PDF for the Hakeem Akhtar edition found on Archive.org or deobandi-books.aislam.org (other editions on web are by Allama Ibn al-Jawzi / Mufti Imdadullah Anwar).
+11. (wave04_account_1) آخری نبی کے دربار میں | Previous note: No verified downloadable PDF located on Archive.org Maktaba collections or deobandi-books mirror
+12. (wave04_account_1) اخلاق العلماء مترجم اردو | Previous note: No verified downloadable Urdu PDF located
+13. (wave04_account_1) ارشادات حضرت شاہ عبد القادر رائے پوری | Previous note: No verified downloadable standalone PDF located
+14. (wave04_account_1) اسلام دین فطرت | Previous note: No verified downloadable PDF located
+15. (wave04_account_1) اسلام میں عفت و عصمت کا مقام | Previous note: No verified downloadable PDF located
+16. (wave04_account_1) اشاعتی بیت بازی | Previous note: No verified downloadable PDF located
+17. (wave04_account_1) اصلاح معاشرہ اور تعمیر سیرت و اخلاق | Previous note: No verified downloadable PDF located
+18. (wave04_account_1) اصلاح معاشرہ ۔ سورہ حجرات کی روشنی میں | Previous note: No verified downloadable PDF located
+19. (wave04_account_1) افادات ابرار | Previous note: No verified downloadable PDF located
+20. (wave04_account_1) افادات حکیم الامت | Previous note: No verified downloadable standalone PDF located (generic phrase matches dozens of Thanvi works)
+21. (wave04_account_1) افادات محمود - یونیکوڈ | Previous note: No verified downloadable PDF located
+22. (wave04_account_1) افتتاح بخاری و ختم بخاری | Previous note: No verified downloadable PDF located
+23. (wave04_account_1) العلم و الخشیۃ - یونیکوڈ | Previous note: No verified downloadable PDF located
+24. (wave04_account_1) اللہ کی باتیں - یونیکوڈ | Previous note: No verified downloadable PDF located
+25. (wave04_account_1) المختصر في فضائل المساجد وفي اعمال المساجد | Previous note: No verified downloadable PDF located
+26. (wave04_account_1) الوقت وقت کے حقوق | Previous note: No verified downloadable PDF located
+27. (wave04_account_1) امت کے باہمی اختلافات اور ان کا حل (1) | Previous note: No verified downloadable PDF located
+28. (wave04_account_1) انسانیت کا امتیاز | Previous note: No verified downloadable PDF located
+29. (wave04_account_1) انسانیت کی مسیحائی | Previous note: No verified downloadable PDF located
+30. (wave04_account_1) انفاس عیسی - یونیکوڈ | Previous note: No verified downloadable PDF located
+31. (wave04_account_1) انوار الصلوۃ | Previous note: No verified downloadable PDF located
+32. (wave04_account_1) انوار المجید - یونیکوڈ | Previous note: No verified downloadable PDF located
+33. (wave04_account_1) اپنے ایمان کی حفاظت کریں | Previous note: No verified downloadable PDF located
+34. (wave04_account_1) اکرام المسلمین مع حقوق العباد کی فکر کیجیے | Previous note: No verified downloadable PDF located
+35. (wave04_account_1) ایمان اور اس کے تقاضے | Previous note: No verified downloadable PDF located
+36. (wave04_account_1) بد نظری ایک سنگین اور خطرناک گناہ | Previous note: No verified downloadable PDF located
+37. (wave04_account_1) تاریک فتنے اور قیامت کی علامات | Previous note: No verified downloadable PDF located
+38. (wave04_account_1) تبلیغ دین مترجم اردو (یونیکوڈ) | Previous note: No verified downloadable PDF located
+39. (wave04_account_1) تبلیغی چھ نمبروں کی اہمیت و ضرورت | Previous note: No verified downloadable PDF located
+40. (wave04_account_2) [tameem-ut-taleem] تعمیم التعلیم - یونیکوڈ - غیر موافق للمطبوع | Previous note: Unicode-only listing on deobandi-books.aislam.org; no downloadable PDF edition available on source portal or Archive.org.
+41. (wave04_account_2) [heele-bahane] حیلے بہانے | Previous note: Unicode-only listing on deobandi-books.aislam.org (book-3961); no downloadable PDF available on source portal or Archive.org.
+42. (wave04_account_2) [khutab-e-qaseera-khutbat-e-gangoh] خطب قصيرة المعروف خطبات گنگوه | Previous note: Source PDF endpoint (/pdf/KHUTAB_QASEERATUN_AL_MAROOF_KHUTBAAT_E_GHANGHOOH.pdf) returned HTTP 500 server error.
+43. (wave04_account_2) [khawateen-ke-liye-islahi-taqareer] خواتین کے لئے اصلاحی تقاریر | Previous note: No downloadable PDF match available on deobandi-books.aislam.org or Archive.org.
+44. (wave04_account_4) مستورات کے لئے انقلابی تقاریر | Previous note: No downloadable PDF URL resolved on deobandi-books.aislam.org or Archive.org collections.
+45. (wave04_account_4) منازل علم و علم نافع | Previous note: Marked 'فائل دستیاب نہیں' (File unavailable, 8p) on deobandi-books.aislam.org with no PDF mirror found.
+46. (wave04_account_4) ٹی وی اور عذاب قبر نیز قبر کی تاریکی اور روشنی - یونیکوڈ - غیر موافق للمطبوع | Previous note: Unicode text-only entry on deobandi-books.aislam.org (بغیر پی ڈی ایف); no downloadable PDF found on Archive.org.
+47. (wave04_account_4) کوثر العلوم - یونیکوڈ - غیر موافق للمطبوع | Previous note: Unicode text-only entry on deobandi-books.aislam.org (بغیر پی ڈی ایف); no downloadable PDF found on Archive.org.

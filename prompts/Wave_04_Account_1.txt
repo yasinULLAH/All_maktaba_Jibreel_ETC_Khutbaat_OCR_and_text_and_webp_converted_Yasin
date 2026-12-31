@@ -1,0 +1,196 @@
+================================================================================
+MAKTABA v2.0 — LONG-RUNNING AUTONOMOUS MULTIMODAL PDF DIGITIZATION MEGA-TASK
+Batch ID: WAVE04_ACCOUNT_1 | Wave 04 of 04 | Account 1 of 4
+Scope: standalone-books-and-booklets-part-1 (77 volumes)
+================================================================================
+
+### MANDATORY AUTONOMOUS LONG-RUN EXECUTION DIRECTIVE (READ FIRST)
+1. START IMMEDIATELY IN TURN 1 AND RUN AUTONOMOUSLY UNTIL 100% COMPLETE. Do NOT ask me any clarifying questions, do NOT ask for permission or confirmation, do NOT stop after downloading/rendering, and do NOT stop early with partial summaries.
+2. USE ALL 10 PARALLEL MULTIMODAL VISION SUBAGENTS AT FULL CAPACITY (`invoke_subagent`, then continuously reuse completed workers via `send_message` across internal sub-waves of 4–6 books at a time). Keep all 10 workers busy until EVERY SINGLE ONE of your assigned volumes is 100% transcribed and verified.
+3. CHECKPOINT EVERY COMPLETED BOOK TO DISK (`clean_ocr_wave04_account_1/`, `maktaba_wave04_account_1/books/<slug>/book.json`) as you finish each internal sub-wave so progress is permanently saved and resumable across long multi-hour runs.
+4. STRICT HONESTY & ZERO SHORTCUTS: NEVER use Tesseract or PDF text extraction (`pypdf`/`pdftotext`). NEVER fabricate, summarize, or skip pages. If a specific book genuinely has no downloadable PDF anywhere or is in Hindi/Devanagari script, log it cleanly under `excluded` in the master catalog JSON and keep going until 100% of all remaining books are done.
+5. DELIVER COMPLETE FINAL ARCHIVES: When ALL assigned volumes are finished and audited with 0 errors, package the lightweight `books_wave04_account_1_text_and_json.zip` AND the full WebP archive `books_wave04_account_1_full_with_webps.zip` (automatically splitting WebPs into ~400 MB parts `part1.zip`, `part2.zip`, ... if total WebP size exceeds 450 MB so every file chip downloads cleanly) and display ALL ZIPs via `google:show_file`.
+
+### ASSIGNED VOLUMES & VERIFIED SOURCES
+
+Primary Verified Bulk Repositories for Standalone Books (check in this order):
+1. Exact Master Index (mirrors books_list.txt titles & page counts):
+   - https://deobandi-books.aislam.org/categories.php?c=10
+   - Hakeem Muhammad Akhtar (RA) author catalog: https://deobandi-books.aislam.org/author.php?a=61
+   - Kutab Khana Mazhari (Hakeem Akhtar PDFs): https://deobandi-books.aislam.org/publisher.php?p=87
+   - Elmedeen Unicode mirror: https://deobandi-books.aislam.org/publisher.php?p=23
+   - Khanqah Imdadia Ashrafia: https://deobandi-books.aislam.org/publisher.php?p=194
+2. Archive.org Master Bulk Collections (query /metadata/<id> politely — NEVER burst >2 parallel Archive.org requests):
+   - Hakeem Muhammad Akhtar (RA): https://archive.org/details/UrduBooksCollection (276 files)
+   - Official Hakeem Akhtar portal: https://khanqah.org/books/hazrat-molana-hakeem-muhammad-akhtar-rh/tasnefaat/
+   - Maulana Ashraf Ali Thanvi (RA): https://archive.org/details/Maktaba-Hakeem-ul-Ummat-Maulana-Ashraf-Ali-Thanvi-ra (345 files) | https://archive.org/details/bomaat (106 files) | https://archive.org/details/UrduBooksCollection_201803
+   - Maulana Zakariyya Kandhlawi (RA): https://archive.org/details/Maktaba-Maulana-Zakariyya-Kandhalvi-ra
+   - Mufti Taqi Usmani (Hafizahullah): https://archive.org/details/Maktaba-Mufti-Taqi-Usmani-Sahib
+   - Mufti Muhammad Shafi (RA): https://archive.org/details/Maktaba-Mufti-Shafi-Usmani-ra
+   - Maulana Shah Abrar-ul-Haq (RA): https://archive.org/details/Maktaba-Maulana-Shah-Abrar-ul-Haq-ra
+   - Maulana Manzoor Nomani (RA): https://archive.org/details/Maktaba-Maulana-Manzoor-Nomani-ra
+   - Maulana Ilyas Kandhlawi (RA): https://archive.org/details/Maktaba-Maulana-Ilyas-Kandhalvi-ra
+   - Dr. Abdul Hai Arifi (RA): https://archive.org/details/Maktaba-Dr-Abdul-Hai-Arifi-ra
+   - Maulana Ashiq Ilahi Bulandshahri (RA): https://archive.org/details/Maktaba-Maulana-Ashiq-Ilahi-Bulandshahri-ra
+   - Marfat Online Library (HQ & compact PDFs): http://marfat.com/
+   - NOTE: On deobandi-books.aislam.org, a few Unicode-tagged titles are text-only without a hosted PDF — use the Archive.org PDF above instead.
+
+- Exact Standalone Books to Process (77 books):
+   1. آئینہ ارشادات | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+   2. آثار محبت الہیہ | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+   3. آخری نبی کے دربار میں | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+   4. آداب راہ وفا | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+   5. آداب زندگی - یونیکوڈ - غیر موافق للمطبوع | Author: Maulana Ashraf Ali Thanvi (RA) | Size: 115p | Verified URL: https://deobandi-books.aislam.org/book-3143 | https://archive.org/details/20221204_20221204_0902
+   6. آداب عشق رسول صلی اللہ علیہ و سلم | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+   7. آداب محبت | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+   8. آرام دو جہاں کا طریقہ حصول | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+   9. اختلاف رحمت ہے ۔ فرقہ بندی حرام | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  10. اخلاق العلماء مترجم اردو | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  11. ارشاد السالکین | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  12. ارشادات اکابر | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  13. ارشادات حضرت شاہ عبد القادر رائے پوری | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  14. ارشادات درد دل | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  15. استحضار عظمت الہیہ | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  16. استغفار کے ثمرات | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  17. اسلام دین فطرت | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  18. اسلام میں عفت و عصمت کا مقام | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  19. اسلامی شادی - یونیکوڈ - غیر موافق للمطبوع | Author: Mufti Zaid Mazahiri / Thanvi (verify cover) | Size: 202p | Verified URL: https://archive.org/details/islami-shadi-by-maulana-ashraf-ali-thanvi | https://deobandi-books.aislam.org/book-3121
+  20. اسلامی مملکت کی قدر و قیمت | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  21. اشاعتی بیت بازی | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  22. اصلاح اخلاق | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  23. اصلاح الخیال - یونیکوڈ - غیر موافق للمطبوع | Author: Maulana Ashraf Ali Thanvi (RA) | Size: 40p | Verified URL: https://archive.org/details/Islah-al-Khayal | https://deobandi-books.aislam.org/book.php?b=3965
+  24. اصلاح معاشرہ اور تعمیر سیرت و اخلاق | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  25. اصلاح معاشرہ ۔ سورہ حجرات کی روشنی میں | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  26. اصلی پیر کی پہچان | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  27. اصلی پیری مریدی کیا ہے ؟ | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  28. اغلاط العوام - یونیکوڈ - غیر موافق للمطبوع | Author: Maulana Ashraf Ali Thanvi (RA) | Size: 108p | Verified URL: https://deobandi-books.aislam.org/bookv.php?f=/pdf/AGHLAT_UL_AWAAM.PDF&p=1 | https://archive.org/details/20210302_20210302_1251
+  29. افادات ابرار | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  30. افادات حکیم الامت | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  31. افادات محمود - یونیکوڈ - غیر موافق للمطبوع | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  32. افتتاح بخاری و ختم بخاری ۔ حدیث پڑہنے اور فارغ ہونے والے طلبا کے لئے چند اہم نصیحتیں | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  33. العلم و الخشیۃ - یونیکوڈ - غیر موافق للمطبوع | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  34. اللہ تعالی کا پیغام دوستی | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  35. اللہ تعالی کے ساتھ اشد محبت کی بنیاد | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  36. اللہ کی باتیں - یونیکوڈ - غیر موافق للمطبوع | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  37. اللہ کی دوستی کیسے حاصل ہو ؟ | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  38. اللہ کے با وفا بندے | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  39. المختصر في فضائل المساجد وفي اعمال المساجد | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  40. الوقت وقت کے حقوق | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  41. امت کے باہمی اختلافات اور ان کا حل (1) | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  42. امید مغفرت و رحمت | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  43. انسانیت کا امتیاز | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  44. انسانیت کی مسیحائی | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  45. انعامات الہیہ | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  46. انفاس عیسی - یونیکوڈ - غیر موافق للمطبوع | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  47. انوار الصلوۃ ۔ حضرت مولانا سید احمد بریلوی رحمہ اللہ تعالی کی تقریر دلپذیر | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  48. انوار المجید - یونیکوڈ - غیر موافق للمطبوع | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  49. انوار حرم | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  50. اولاد کی تربیت کیسے کریں - یونیکوڈ - غیر موافق للمطبوع | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  51. اولیاء اللہ کی پہچان | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  52. اپنے ایمان کی حفاظت کریں | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  53. اکرام المسلمین مع حقوق العباد کی فکر کیجیے - یونیکوڈ - غیر موافق للمطبوع | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  54. اہل اللہ اور صراط مستقیم | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  55. اہل اللہ کی شان استغناء | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  56. اہل علم پر غلبہ ذکر کی اہمیت | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  57. اہل محبت کی شان | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  58. ایمان اور اس کے تقاضے | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  59. ایمان اور اعمال حسنہ | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  60. ایمان اور عمل صالح کا ربط | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  61. ایک منٹ کا مدرسہ | Author: Maulana Shah Abrar-ul-Haq (RA) | Size: ~100p | Verified URL: https://archive.org/details/Maktaba-Maulana-Shah-Abrar-ul-Haq-ra (Aik-Minute-Ka-Madrassa)
+  62. ایک منٹ کا مدرسہ ۔ اضافہ شدہ ایڈیشن | Author: Maulana Shah Abrar-ul-Haq (RA) | Size: 130p | Verified URL: https://deobandi-books.aislam.org/book.php?b=5048 | https://archive.org/details/Maktaba-Maulana-Shah-Abrar-ul-Haq-ra
+  63. باتیں ان کی یاد رہیں گی | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  64. بارہ مہینوں کے فضائل و مسائل - یونیکوڈ - غیر موافق للمطبوع | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  65. بد نظری اور عشق مجازی کی تباہ کاریاں اور اس کا علاج | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  66. بد نظری ایک سنگین اور خطرناک گناہ | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  67. بد نظری کے چودہ نقصانات | Author: Maulana Shah Hakeem Muhammad Akhtar (RA) | Size: 26p | Verified URL: https://deobandi-books.aislam.org/book-337-badnuzri-kay-14-nuqsanat
+  68. بد گمانی اور اس کا علاج | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  69. بعثت نبوت کے مقاصد | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  70. بے پردگی کی تباہ کاریاں | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  71. تاریک فتنے اور قیامت کی علامات | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  72. تبلیغ دین مترجم اردو ( یونیکوڈ ) | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  73. تبلیغی چھ نمبروں کی اہمیت و ضرورت | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  74. تجلیات الہیہ کی غیر فانی لذت | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  75. تجلیات جذب | Locate PDF via deobandi-books.aislam.org / Archive.org Maktaba collections / khanqah.org listed above; verify author & honorific on cover page.
+  76. تحفہ دلہن - یونیکوڈ - غیر موافق للمطبوع | Author: Maulana Abdul Naseer Alwi / Haneef Abdul Majeed | Size: 227p | Verified URL: https://archive.org/details/tohfa-dolha-dulhan | https://deobandi-books.aislam.org/book-3120
+  77. تحفہ زوجین - یونیکوڈ - غیر موافق للمطبوع | Author: Thanvi / Deobandi Books | Size: ~100p | Verified URL: https://archive.org/details/bomaat (Tohfa-e-Zaojain) | https://deobandi-books.aislam.org/book.php?b=3899
+
+- Honorific Rule: Verify each book's title page & preface — ALWAYS use `رحمۃ اللہ علیہ` / `Rahmatullahi Alayh` for deceased scholars (Thanvi, Hakeem Akhtar, Zakariyya Kandhlawi, Abrar-ul-Haq, Nadwi, Ludhianvi, Shafi, Rafi Usmani, Peer Zulfiqar) and `حفظہ اللہ` / `Hafizahullah` for living scholars (Mufti Taqi Usmani, Mufti Shuaibullah Khan Miftahi, Maulana Khalid Saifullah Rahmani).
+
+### COMPLETE 7-PHASE LONG-RUN PIPELINE (FOLLOW EXACTLY)
+
+#### Phase 1 — Throttled, Reliable PDF Acquisition
+- Create isolated directories: `work_wave04_account_1/pdfs`, `work_wave04_account_1/tocs`, `clean_ocr_wave04_account_1`, `maktaba_wave04_account_1/books`.
+- Download PDFs in internal sub-waves (5–8 books per sub-wave) using `curl -fsSL --retry 5 --retry-delay 2 -A 'Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)'`.
+- NEVER use Python `urllib` for large PDFs (it silently truncates Archive.org downloads).
+- NEVER burst Archive.org with >2 concurrent requests (avoids IP rate-limit timeouts; space requests by 0.5–1s; use `google:search`/`google:browse` to resolve exact PDF filenames if needed).
+- Verify every downloaded PDF opens cleanly via `pypdfium2.PdfDocument(path)` and log page counts in `work_wave04_account_1/account_manifest.json`.
+
+#### Phase 2 — Deterministic WebP Rendering (`pypdfium2` + Pillow)
+- Render EVERY page of EVERY PDF to WebP:
+  * Scale to ~1200px wide (`scale = max(1.0, min(1200.0 / max(w_pt, 1.0), 3.0))`; resize with `LANCZOS` if width <1150 or >1250).
+  * Save `maktaba_wave04_account_1/books/<slug>/pages/page-XXXX.webp` (`quality=80, method=4`).
+  * Save `maktaba_wave04_account_1/books/<slug>/cover.webp` (`quality=82, method=4`) from page 1.
+  * Generate 180px-wide base64 WebP thumbnail (`quality=60, method=4`, prefixed `data:image/webp;base64,`) in `cover_thumbs.json`.
+  * **Safe Margin Auto-Crop (WebP pages only, do NOT aggressively crop `cover.webp`):** Before saving each `pages/page-XXXX.webp`, check all 4 sides (left, right, top, bottom) for extra white/empty margins: convert to grayscale, lightly despeckle (e.g., 5x5 median filter so scanner dust never blocks cropping), detect actual content bounds (`gray < 185`, ignoring thin outer scan bars/edge shadows), and trim ONLY excess empty margin while keeping a safe padding buffer (~1.5–2% or 14–20px on every side) so zero letters, diacritics (harakaat), page numbers, running headers, footnotes, or frames are ever clipped. Skip cropping on blank pages (`0` content pixels) or if a crop would remove >68% of total area (safety guard for sparse title/chapter-opener pages). Record the final cropped `width`, `height`, and `size_bytes` in `pages_meta.json`.
+  * Record per-page dimensions & byte sizes in `pages_meta.json`.
+  * **Utmost Web-Ready WebP Optimization (visually lossless for web apps & websites):** After safe margin auto-crop, encode with Pillow's best web flags: `pages/*.webp` max edge `<=1280px` (`~1200px` wide), `quality=70`, `method=6`, `smart_subsampling=True`, `use_sharp_yuv=True`, strip EXIF/ICC/XMP metadata; `cover.webp` max edge `<=700px`, `quality=78`, `method=6`, `smart_subsampling=True`, `use_sharp_yuv=True`; 180px base64 thumbnail `quality=60`, `method=6`. Keep grayscale scans clean in grayscale/RGB without chroma bloat, always preserve crisp Urdu/Arabic diacritics and fine ink edges, replace an existing file ONLY when strictly smaller, and store final `width`, `height`, and `size_bytes` in `pages_meta.json`.
+
+#### Phase 3 — Pre-Flight Cover, Language & Authorship Triage
+- Visually inspect pages 1–5 of each book via `view_file` BEFORE dispatching OCR workers:
+  * Immediately exclude any Hindi/Devanagari translation PDF (`0 Devanagari` rule).
+  * Verify exact author, compiler, and living/deceased honorific from the title page.
+  * Record exact `page_offset = pdf_page - printed_page`.
+
+#### Phase 4 — 10-Worker Parallel Multimodal Vision Pool (Sub-Wave Loop)
+- Launch **10 parallel multimodal vision subagents** (`invoke_subagent`) once, and continuously reuse all 10 completed workers via `send_message` across internal sub-waves until EVERY assigned volume is 100% done.
+- **TOC Extraction (Worker 01)**: Extract 4-language TOC JSON (`work_wave04_account_1/tocs/<slug>_toc.json`) for every included book with fields: `title_urdu`, `title_english`, `title_arabic`, `title_roman_urdu`, `level` (1/2/3), `type`, `printed_page`, `pdf_page`, `image`, plus verified `page_offset`.
+- **100% Verbatim OCR (All 10 Workers)**: Split each sub-wave's pages into ~60–120 page chunks across all 10 workers.
+  * Each worker inspects 6–10 WebPs in parallel per turn using `view_file` (NO Tesseract, NO PDF text extraction).
+  * Each worker writes ONLY to its own unique UTF-8 JSONL file (`clean_ocr_wave04_account_1/wNN_<slug>_<start>_<end>.jsonl`, 1 JSON object/line: `{"slug": "...", "page": <int>, "text": "..."}`). Never share a JSONL file between two workers.
+  * Preserve clean Unicode Urdu Nastaliq, Arabic script with diacritics (harakaat/tashkeel), and exact footnotes.
+  * Strip recurring scan/website watermarks (`besturdubooks.wordpress.com`, `kitabosunnat`, `islamicbookshub.wordpress.com`, `elmedeen.com`, `deobandi-books.aislam.org`, etc.).
+  * For genuinely blank pages, still emit `{"slug": "...", "page": <int>, "text": ""}` so `missing_pages` stays 0.
+
+#### Phase 5 — Automated Audit, Blank-Page Pixel Verification & Build
+- Run `work_wave04_account_1/audit_build_package.py` to:
+  1. Deduplicate JSONL entries by `(slug, page)` keeping the longest clean text.
+  2. Apply honorific normalization matching each book's verified living/deceased status.
+  3. Strip any remaining scan watermarks via regex.
+  4. Assert ALL hard thresholds equal `0`:
+     - `missing_pages == 0`
+     - `invalid_json_lines == 0`
+     - `ufffd (�) == 0`
+     - `devanagari (ऀ-ॿ) == 0`
+     - `markdown_code_fences (\`\`\`) == 0`
+     - `watermarks_remaining == 0`
+  5. For ANY page with `text == ""`, run a Pillow/NumPy pixel check on the top 94% of the image (above any footer watermark):
+     - If `non_white_pixels == 0`, tag that page entry with `"is_blank": true` and `"blank_reason": "Publisher blank page (0 body pixels)"`, and add it to `"blank_pages": [...]` in `book.json`.
+     - If `non_white_pixels > 0`, DO NOT mark blank — inspect and re-transcribe that page before packaging!
+  6. Build `books/<slug>/book.json` (schema_version `2.0`), `books/<slug>/full_text.txt`, `wave04_account_1_catalog.json` (including `excluded`, `covers`, and 5 `samples` per book), and `wave04_account_1_toc.json`.
+
+#### Phase 6 — Dual-ZIP Packaging (Auto-Split WebPs if >450 MB)
+- Write to `/working_dir/<conversation_id>/artifacts/file_generation/ttl=63d/output/`:
+  1. `books_wave04_account_1_text_and_json.zip` (`ZIP_DEFLATED`): catalog JSON, TOC JSON, and per-book `book.json`, `full_text.txt`, `cover.webp`.
+  2. `books_wave04_account_1_full_with_webps.zip` (`ZIP_STORED` for `pages/*.webp` and `cover.webp` for maximum speed): if total WebP size exceeds 450 MB, split cleanly by complete books into `books_wave04_account_1_webps_part1.zip`, `part2.zip`, etc. (each <=450 MB) so every download chip works reliably.
+
+#### Phase 7 — Final Delivery
+- Call `google:show_file` on EVERY generated ZIP archive.
+- Output a concise final verification table (`Book | Lang | Pages | Text Pages | Chars | TOC | Offset`), audit metrics (all `0`), and brief notes on any verified blank pages, authorship notes, or exclusions.
+
+================================================================================
+### MANDATORY 40-MINUTE PROGRESS & ETA + GOOGLE DRIVE DELIVERY RULE
+================================================================================
+1. **40-MINUTE PROGRESS & ETA UPDATES (DO NOT STOP WORK):**
+   - Every **40 minutes** while running, post a **short, clear, easy-to-understand** progress update covering:
+     * Books & pages completed / total (`%`), current phase/sub-wave, and any blocked/excluded items so far.
+     * Elapsed time, current pace (pages/min or books/hr), and realistic **ETA** to completion.
+   - Immediately continue working after posting the update — **never pause or ask permission**.
+2. **UNSTOPPABLE FINAL COMPLETION & GOOGLE DRIVE UPLOAD (CHAT FILE-SIZE LIMIT WORKAROUND):**
+   - Keep running autonomously until **100%** of assigned volumes are finished, audited, and packaged — **do not ask me again**.
+   - When all done, create a **properly named, detailed, professional folder** on **Google Drive** (format: `Maktaba v2.0 - <BATCH_ID> (<N> Books, <P> Pages) - <Scope>`).
+   - Push **ALL — each and every single generated file** (ZERO files skipped or left behind!) to that Google Drive folder:
+     every `*_text_and_json.zip`, every `*_webps_partN.zip`, every catalog/TOC JSON, `account_manifest.json`,
+     `cover_thumbs.json`, audit reports, and any `partial_recovered/` archive/files.
+   - Verify that the uploaded file count and filenames on Google Drive match the local output directory **100%**.
+   - If pushing any large file fails due to size or timeout limits, **split it into smaller parts (choose a reliable part size that uploads cleanly without timing out, split by complete books/files)** and upload **each and every part one by one** until **100%** of all files are safely uploaded and verified on Google Drive — **keep working without asking again** until every single file is done.
+   - Share the Google Drive folder link in the final message AND still call `google:show_file` on every smaller ZIP/manifest that fits inside Gemini's chat display limit.

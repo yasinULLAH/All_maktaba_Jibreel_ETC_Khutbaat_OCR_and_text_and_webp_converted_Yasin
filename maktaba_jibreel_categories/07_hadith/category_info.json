@@ -1,0 +1,43 @@
+{
+  "category_slug": "07_hadith",
+  "category_prefix": "HADITH",
+  "priority": "P1",
+  "title_english": "Hadith Texts, Translations & Commentaries",
+  "title_urdu": "حدیث شریف",
+  "generated_at": "2026-12-30T10:46:26.151168+00:00",
+  "totals": {
+    "total_books": 96,
+    "unicode_local_books": 28,
+    "unicode_local_pages": 9604,
+    "unicode_local_with_pdf": 26,
+    "unicode_local_no_pdf": 2,
+    "ocr_needed_books": 68,
+    "ocr_needed_pages": 29028,
+    "ocr_needed_with_pdf": 68,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 0,
+    "prompt_files_count": 4
+  },
+  "prompts": [
+    {
+      "file": "HADITH_BATCH_01_OF_04.txt",
+      "books": 18,
+      "est_pages": 7668
+    },
+    {
+      "file": "HADITH_BATCH_02_OF_04.txt",
+      "books": 23,
+      "est_pages": 7248
+    },
+    {
+      "file": "HADITH_BATCH_03_OF_04.txt",
+      "books": 18,
+      "est_pages": 7822
+    },
+    {
+      "file": "HADITH_BATCH_04_OF_04.txt",
+      "books": 9,
+      "est_pages": 6290
+    }
+  ]
+}

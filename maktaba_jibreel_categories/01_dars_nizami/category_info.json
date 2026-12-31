@@ -1,0 +1,268 @@
+{
+  "category_slug": "01_dars_nizami",
+  "category_prefix": "DARS_NIZAMI",
+  "priority": "P3",
+  "title_english": "Dars-e-Nizami Curriculum (Texts & Commentaries)",
+  "title_urdu": "درس نظامی",
+  "generated_at": "2026-12-30T10:46:26.002532+00:00",
+  "totals": {
+    "total_books": 1075,
+    "unicode_local_books": 156,
+    "unicode_local_pages": 154552,
+    "unicode_local_with_pdf": 143,
+    "unicode_local_no_pdf": 13,
+    "ocr_needed_books": 919,
+    "ocr_needed_pages": 361737,
+    "ocr_needed_with_pdf": 919,
+    "ocr_needed_no_pdf": 0,
+    "partial_triaged": 66,
+    "prompt_files_count": 49
+  },
+  "prompts": [
+    {
+      "file": "DARS_NIZAMI_BATCH_01_OF_49.txt",
+      "books": 28,
+      "est_pages": 7304
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_02_OF_49.txt",
+      "books": 30,
+      "est_pages": 7331
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_03_OF_49.txt",
+      "books": 15,
+      "est_pages": 7601
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_04_OF_49.txt",
+      "books": 17,
+      "est_pages": 7676
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_05_OF_49.txt",
+      "books": 17,
+      "est_pages": 7547
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_06_OF_49.txt",
+      "books": 13,
+      "est_pages": 7512
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_07_OF_49.txt",
+      "books": 13,
+      "est_pages": 7719
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_08_OF_49.txt",
+      "books": 11,
+      "est_pages": 7647
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_09_OF_49.txt",
+      "books": 15,
+      "est_pages": 7466
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_10_OF_49.txt",
+      "books": 14,
+      "est_pages": 7609
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_11_OF_49.txt",
+      "books": 12,
+      "est_pages": 7822
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_12_OF_49.txt",
+      "books": 11,
+      "est_pages": 7707
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_13_OF_49.txt",
+      "books": 9,
+      "est_pages": 7540
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_14_OF_49.txt",
+      "books": 11,
+      "est_pages": 7905
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_15_OF_49.txt",
+      "books": 11,
+      "est_pages": 7819
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_16_OF_49.txt",
+      "books": 11,
+      "est_pages": 7536
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_17_OF_49.txt",
+      "books": 25,
+      "est_pages": 7448
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_18_OF_49.txt",
+      "books": 17,
+      "est_pages": 7918
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_19_OF_49.txt",
+      "books": 14,
+      "est_pages": 7324
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_20_OF_49.txt",
+      "books": 26,
+      "est_pages": 7619
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_21_OF_49.txt",
+      "books": 20,
+      "est_pages": 7207
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_22_OF_49.txt",
+      "books": 22,
+      "est_pages": 7460
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_23_OF_49.txt",
+      "books": 17,
+      "est_pages": 7562
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_24_OF_49.txt",
+      "books": 16,
+      "est_pages": 7400
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_25_OF_49.txt",
+      "books": 15,
+      "est_pages": 7204
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_26_OF_49.txt",
+      "books": 13,
+      "est_pages": 7670
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_27_OF_49.txt",
+      "books": 15,
+      "est_pages": 7411
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_28_OF_49.txt",
+      "books": 19,
+      "est_pages": 7386
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_29_OF_49.txt",
+      "books": 29,
+      "est_pages": 7441
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_30_OF_49.txt",
+      "books": 13,
+      "est_pages": 7291
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_31_OF_49.txt",
+      "books": 18,
+      "est_pages": 7334
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_32_OF_49.txt",
+      "books": 17,
+      "est_pages": 7320
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_33_OF_49.txt",
+      "books": 23,
+      "est_pages": 7362
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_34_OF_49.txt",
+      "books": 50,
+      "est_pages": 7025
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_35_OF_49.txt",
+      "books": 50,
+      "est_pages": 6757
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_36_OF_49.txt",
+      "books": 19,
+      "est_pages": 7499
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_37_OF_49.txt",
+      "books": 40,
+      "est_pages": 7265
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_38_OF_49.txt",
+      "books": 21,
+      "est_pages": 7333
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_39_OF_49.txt",
+      "books": 20,
+      "est_pages": 7758
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_40_OF_49.txt",
+      "books": 17,
+      "est_pages": 7355
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_41_OF_49.txt",
+      "books": 30,
+      "est_pages": 7762
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_42_OF_49.txt",
+      "books": 16,
+      "est_pages": 7277
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_43_OF_49.txt",
+      "books": 15,
+      "est_pages": 7443
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_44_OF_49.txt",
+      "books": 15,
+      "est_pages": 7768
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_45_OF_49.txt",
+      "books": 13,
+      "est_pages": 7317
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_46_OF_49.txt",
+      "books": 12,
+      "est_pages": 7706
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_47_OF_49.txt",
+      "books": 23,
+      "est_pages": 7371
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_48_OF_49.txt",
+      "books": 15,
+      "est_pages": 7399
+    },
+    {
+      "file": "DARS_NIZAMI_BATCH_49_OF_49.txt",
+      "books": 6,
+      "est_pages": 2604
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+================================================================================
+MAKTABA v2.0 — REMAINING WEBP PAGE SCANS ONLY (20 BOOKS — NO OCR REQUIRED!)
+Batch ID: REMAIN_ACC4_MISSING_WEBPS | Remaining Account 4 of 5
+Scope: Render WebP page scans ONLY for 20 already-transcribed volumes
+================================================================================
+
+### MANDATORY AUTONOMOUS EXECUTION DIRECTIVE
+1. START IMMEDIATELY IN TURN 1 AND RUN AUTONOMOUSLY UNTIL ALL 20 BOOKS ARE RENDERED AND PACKAGED.
+2. **NO OCR AND NO TOC EXTRACTION NEEDED** — all 20 volumes already have 100% text, `book.json`, `full_text.txt`, `cover.webp`, and TOCs locally!
+3. CRITICAL DISK-LIMIT RULE: Sandbox storage is limited (~19 GB). Process in sub-waves of 2–3 books at a time:
+   - Download PDF via `curl -fsSL --retry 5 --retry-delay 2 -A 'Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)'` (NEVER Python `urllib`; max 2 concurrent Archive.org requests).
+   - Render every page with `pypdfium2` + Pillow to ~1200px wide WebP (`quality=80, method=4`, `pages/page-XXXX.webp`) + `pages_meta.json`.
+   - **Safe Margin Auto-Crop (pages only, NOT `cover.webp`):** Check left/right/top/bottom for extra white/empty margins (grayscale + 5x5 despeckle + `gray < 185` ink bounds, ignoring outer scan bars/edge shadows), trim safely to actual content with ~1.5–2% (14–20px) padding so zero diacritics, headers, footnotes, or page numbers are ever clipped, skip blank pages or crops removing >68% area, and record final cropped `width`/`height`/`size_bytes` in `pages_meta.json`.
+   - **Utmost Web-Ready WebP Optimization:** Encode cropped `pages/*.webp` with max edge `<=1280px` (`~1200px` wide), `quality=70`, `method=6`, `smart_subsampling=True`, `use_sharp_yuv=True`, strip EXIF/ICC/XMP metadata (keep crisp Urdu/Arabic diacritics, replace only when strictly smaller), and record final `width`/`height`/`size_bytes` in `pages_meta.json`.
+   - **VERIFY EXACT PDF PAGE COUNT MATCHES `expected_pages` BELOW** before packaging! If a PDF has a different page count (different edition), search for the matching edition first; if unavailable, log the mismatch clearly in `missing_webps_manifest.json`.
+   - Pack each completed book (or group of books <=400 MB) with `ZIP_STORED` into `missing_webps_partN.zip`, verify the ZIP opens cleanly, then **DELETE the raw PDF and rendered WebP folder immediately** before starting the next sub-wave!
+4. At the end, write `missing_webps_manifest.json` listing each book's `slug`, `expected_pages`, `rendered_pages`, `matched_edition` (`true`/`false`), `source_pdf_url`, and `zip_part`, then display ALL ZIPs + manifest via `google:show_file`.
+
+### EXACT 20 BOOKS MISSING WEBP PAGE SCANS
+
+#### Group A — wave01_account_2 (1 book)
+  1. `malfoozat-e-hakeem-ul-ummat-vol-30` | expected_pages=305 | Locate matching 305p PDF via Archive.org (`Maktaba-Hakeem-ul-Ummat-Maulana-Ashraf-Ali-Thanvi-ra` or `UrduBooksCollection_201803`) / `deobandi-books.aislam.org`.
+
+#### Group B — wave01_account_4 (4 books — EXACT EDITION MATCH REQUIRED!)
+  CRITICAL: Previous remediation rendered a 330p edition for `kaleed-e-masnavi-vol-01` and a 254p standalone `vol-04`. Those did NOT match our existing OCR! Locate the EXACT page-count editions below:
+  2. `kaleed-e-masnavi-vol-01` | expected_pages=481 | Search `archive.org` / `deobandi-books.aislam.org` / `besturdubooks.net` / `marfat.com` for the 481p edition.
+  3. `kaleed-e-masnavi-vol-02` | expected_pages=433 | Locate the 433p edition.
+  4. `kaleed-e-masnavi-3-4`    | expected_pages=714 | Combined Vols 3–4 (714p).
+  5. `kaleed-e-masnavi-5-6`    | expected_pages=545 | Combined Vols 5–6 (545p).
+
+#### Group C — wave03_account_4 (15 books — ALL VERIFIED DIRECT PDF URLS)
+   6. `101-sabaq-amooz-waqiat` | expected_pages=417 | URL: https://archive.org/download/101SabaqAmozWaqiat/101%20Sabaq%20Amoz%20Waqiat%20By%20Maulana%20Haroon%20Muavia.pdf
+   7. `faghan-e-roomi` | expected_pages=438 | URL: https://archive.org/download/UrduBooksCollection/1%20Fughaan-e-Roomee%20%28R%27A%29.pdf
+   8. `fazail-e-sadaqaat` | expected_pages=596 | URL: https://archive.org/download/20230421_20230421_0407/%D9%81%D8%B6%D8%A7%D8%A6%D9%84%20%D8%B5%D8%AF%D9%82%D8%A7%D8%AA%20%D8%A7%D8%B2%20%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B2%DA%A9%D8%B1%DB%8C%D8%A7.pdf
+   9. `hayat-ul-muslimeen` | expected_pages=190 | URL: https://archive.org/download/hayat-ul-muslimeen_202107/Hayat-ul-Muslimeen.pdf
+  10. `islah-e-inqilab-e-ummat-vol-01` | expected_pages=309 | URL: https://archive.org/download/Islah-e-inqilab-e-UmmatByShaykhAshrafAliThanvir.a/Islah-e-inqilab-e-Ummat-Volume1-ByShaykhAshrafAliThanvir.a.pdf
+  11. `islah-e-inqilab-e-ummat-vol-02` | expected_pages=232 | URL: https://archive.org/download/Islah-e-inqilab-e-UmmatByShaykhAshrafAliThanvir.a/Islah-e-inqilab-e-Ummat-Volume2-ByShaykhAshrafAliThanvir.a.pdf
+  12. `islah-un-nisa` | expected_pages=310 | URL: https://deobandi-books.aislam.org/pdf/ISLAHUN_NISA_BUSHRA.pdf
+  13. `kashkol-e-maarifat` | expected_pages=538 | URL: https://archive.org/download/UrduBooksCollection/Kashkool-e-Ma%27arifat.pdf
+  14. `khazain-e-maarifat-o-muhabbat` | expected_pages=456 | URL: https://archive.org/download/UrduBooksCollection/Khazain-e-Ma%27arifat%20o%20Muhabbat.pdf
+  15. `maarif-e-masnavi` | expected_pages=771 | URL: https://archive.org/download/UrduBooksCollection/3%20Ma%27arif-e-Mathnawee-i-Maanawee.pdf
+  16. `maarif-e-shams-tabraiz` | expected_pages=426 | URL: https://archive.org/download/UrduBooksCollection/4Maarif-e-shamsTabbreezeera.pdf
+  17. `maarifat-e-ilahiya` | expected_pages=522 | URL: https://archive.org/download/UrduBooksCollection/Maarifat-e-Ilaahiyah.pdf
+  18. `majalis-e-abrar` | expected_pages=562 | URL: https://archive.org/download/UrduBooksCollection/Majalis-e-Abbrawr.pdf
+  19. `maktoobat-imam-rabbani-vol-2` | expected_pages=674 | URL: https://archive.org/download/maktoobateimamerabbanijild1/Maktobaat%20imam%20e%20Rabbani%20Jild%202.pdf
+  20. `tohfa-e-khawateen` | expected_pages=969 | URL: https://archive.org/download/TohfaEKhawateenByShaykhAshiqIlahiMadnira/Tohfa%20e%20Khawateen%20By%20Shaykh%20Ashiq%20Ilahi%20Madni%20%28ra%29.pdf
+
+### OUTPUT NAMING
+- `remain_acc4_missing_webps_part01.zip`, `part02.zip`, ... (<=400 MB each, `ZIP_STORED`, paths: `books/<slug>/pages/page-XXXX.webp` and `books/<slug>/pages_meta.json`).
+- `remain_acc4_missing_webps_manifest.json`
+- Call `google:show_file` on EVERY generated archive and manifest.
+
+### NOTE ON 1-LINE LOCAL WATERMARK
+Not assigned here — `quran-majeed-ke-adbi-asrar-o-ramooz` p.2 (`www.KitaboSunnat.com`) can be stripped locally in 1 second without spending Gemini compute.
+
+================================================================================
+### MANDATORY 40-MINUTE PROGRESS & ETA + GOOGLE DRIVE DELIVERY RULE
+================================================================================
+1. **40-MINUTE PROGRESS & ETA UPDATES (DO NOT STOP WORK):**
+   - Every **40 minutes** while running, post a **short, clear, easy-to-understand** progress update covering:
+     * Books & pages completed / total (`%`), current phase/sub-wave, and any blocked/excluded items so far.
+     * Elapsed time, current pace (pages/min or books/hr), and realistic **ETA** to completion.
+   - Immediately continue working after posting the update — **never pause or ask permission**.
+2. **UNSTOPPABLE FINAL COMPLETION & GOOGLE DRIVE UPLOAD (CHAT FILE-SIZE LIMIT WORKAROUND):**
+   - Keep running autonomously until **100%** of assigned volumes are finished, audited, and packaged — **do not ask me again**.
+   - When all done, create a **properly named, detailed, professional folder** on **Google Drive** (format: `Maktaba v2.0 - <BATCH_ID> (<N> Books, <P> Pages) - <Scope>`).
+   - Push **ALL — each and every single generated file** (ZERO files skipped or left behind!) to that Google Drive folder:
+     every `*_text_and_json.zip`, every `*_webps_partN.zip`, every catalog/TOC JSON, `account_manifest.json`,
+     `cover_thumbs.json`, audit reports, and any `partial_recovered/` archive/files.
+   - Verify that the uploaded file count and filenames on Google Drive match the local output directory **100%**.
+   - If pushing any large file fails due to size or timeout limits, **split it into smaller parts (choose a reliable part size that uploads cleanly without timing out, split by complete books/files)** and upload **each and every part one by one** until **100%** of all files are safely uploaded and verified on Google Drive — **keep working without asking again** until every single file is done.
+   - Share the Google Drive folder link in the final message AND still call `google:show_file` on every smaller ZIP/manifest that fits inside Gemini's chat display limit.
