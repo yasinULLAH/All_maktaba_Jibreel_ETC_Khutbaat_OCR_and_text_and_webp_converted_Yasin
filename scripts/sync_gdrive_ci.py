@@ -136,6 +136,53 @@ def rclone_copyto_with_progress(local_path, remote_path):
     if proc.returncode != 0:
         raise RuntimeError(f"rclone copyto failed (rc={proc.returncode}) for {remote_path}")
 
+def rclone_mirror_repo(remote_root):
+    cmd = [
+        "rclone", "copy", str(BASE), f"{remote_root}/repo",
+        "--transfers", "16",
+        "--checkers", "32",
+        "--fast-list",
+        "--checksum",
+        "--drive-chunk-size", "64M",
+        "--retries", "5",
+        "--low-level-retries", "10",
+        "--stats", "10s",
+        "--stats-one-line",
+        "--stats-log-level", "NOTICE",
+        "--exclude", ".git/**",
+        "--exclude", ".github/**",
+        "--exclude", "**/__pycache__/**",
+        "--exclude", "**/*.pyc",
+        "--exclude", "**/*.pyo",
+        "--exclude", "results/**",
+        "--exclude", "**/results/**",
+        "--exclude", "**/*.tmp",
+        "--exclude", "**/*.crdownload",
+        "--exclude", "**/*.part",
+        "--exclude", "**/*.log",
+        "--exclude", "**/*.sqlite",
+        "--exclude", "**/*.sqlite-wal",
+        "--exclude", "**/*.sqlite-shm",
+        "--exclude", "**/Thumbs.db",
+        "--exclude", "**/.DS_Store",
+    ]
+    proc = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, bufsize=0)
+    buf = bytearray()
+    while True:
+        chunk = proc.stdout.read(1)
+        if not chunk:
+            break
+        if chunk in (b"\r", b"\n"):
+            line = buf.decode("utf-8", errors="replace").strip()
+            if line:
+                print(f"    {line}", flush=True)
+            buf.clear()
+        else:
+            buf.extend(chunk)
+    proc.wait()
+    if proc.returncode != 0:
+        raise RuntimeError(f"rclone mirror failed (rc={proc.returncode})")
+
 def format_curl_progress(line):
     parts = line.split()
     if len(parts) < 12 or not parts[0].isdigit():
@@ -241,6 +288,7 @@ def main():
     parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", "yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin"))
     parser.add_argument("--mode", choices=["incremental", "full"], default="incremental")
     parser.add_argument("--include-releases", action="store_true")
+    parser.add_argument("--mirror-repo", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     args = parser.parse_args()
 
@@ -283,6 +331,11 @@ def main():
                     "synced_at": now_iso(),
                 }
                 rclone_write_state(state, state_path, stage)
+
+        if args.mirror_repo:
+            print(f"\n=== Mirroring browsable repo files to {remote_root}/repo ===", flush=True)
+            if not args.dry_run:
+                rclone_mirror_repo(remote_root)
 
         if args.include_releases:
             print(f"\n=== Checking GitHub Releases for {args.repo} ===", flush=True)

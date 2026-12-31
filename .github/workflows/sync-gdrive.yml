@@ -16,6 +16,11 @@ on:
         type: boolean
         required: true
         default: true
+      mirror_repo:
+        description: Also mirror browsable repo files & folders under repo/
+        type: boolean
+        required: true
+        default: true
       dry_run:
         description: List what would be synced without uploading
         type: boolean
@@ -74,6 +79,9 @@ jobs:
           EXTRA=""
           if [ "${{ inputs.include_releases }}" = "true" ]; then
             EXTRA="$EXTRA --include-releases"
+          fi
+          if [ "${{ inputs.mirror_repo }}" = "true" ]; then
+            EXTRA="$EXTRA --mirror-repo"
           fi
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             EXTRA="$EXTRA --dry-run"
