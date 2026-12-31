@@ -40,6 +40,7 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 │   └── maktaba.sqlite                     # Normalized 3NF SQLite+FTS5 DB (1.77 GB; ignored by Git, via Releases)
 ├── reports/
 │   ├── audit_report.json                  # Full integrity/quality audit output
+│   ├── github_releases_progress.json      # Live tracker of uploaded/held/pending GitHub Release WebP assets & SHA-256
 │   ├── empty_pages_ranges.json            # Exact PDF page ranges of unmarked empty pages
 │   ├── new_batches_issues_2026-12-30.txt  # Supplemental issues from wave03_acc2 / wave04_acc3 / wave04_acc4
 │   ├── REMAIN_ACC5A_Summary_Report.md     # Bibliographic lookup summary (Acc5A)
@@ -48,7 +49,8 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 │   ├── extract_and_organize.py            # Extracts standard & nested ZIPs from results/ into maktaba/
 │   ├── apply_remediation.py               # Applies targeted remediation patches & WebP merges
 │   ├── audit_library.py                   # Validates JSON/WebPs/OCR/watermarks & rebuilds unified JSONs
-│   └── build_sqlite.py                    # Rebuilds db/maktaba.sqlite with FTS5 indexes & views
+│   ├── build_sqlite.py                    # Rebuilds db/maktaba.sqlite with FTS5 indexes & views
+│   └── upload_webp_releases.py            # Packs ZIP_STORED WebPs, uploads Releases via curl.exe & tracks JSON progress
 └── app.py                                 # Zero-dependency local reader & FTS5 search app (python app.py)
 ```
 
@@ -165,7 +167,11 @@ SELECT slug, title_urdu, title_english FROM toc_fts WHERE toc_fts MATCH 'sabr' L
   ```powershell
   git -c http.version=HTTP/1.1 -c http.postBuffer=1048576 push origin main
   ```
-- **GitHub Releases (`>150 MB` assets):** Upload `db/maktaba.sqlite` and split WebP/ZIP archives via Release tags + `curl.exe` with `gh auth token` and `-o NUL` for live progress/ETA (never with `gh release upload` for files `>150 MB`).
+- **GitHub Releases (`>150 MB` assets) & Progress Tracker:**
+  - Every uploaded WebP release asset is tracked in **`reports/github_releases_progress.json`** (tag, batch_id, books, WebP count, exact bytes, SHA-256, `uploaded_at`, `download_url`, `held_batches`, and `status`).
+  - Use `scripts/upload_webp_releases.py` to pack `ZIP_STORED` WebP archives (`<=1.95 GiB`/asset, path template `books/<slug>/pages/page-XXXX.webp`), upload assets `>150 MB` with `curl.exe` + `gh auth token` + `-o NUL`, verify HTTP 201 + exact remote size, delete temp zips immediately, attach `<tag>_manifest.json` + `<tag>_sha256sums.txt`, and update `reports/github_releases_progress.json`. Run `python -u scripts\upload_webp_releases.py --sync` anytime to reconcile local JSON with GitHub Releases.
+  - **Tag scheme:** `maktaba-webps-peerzulfiqar`, `maktaba-webps-remain-acc5c`, `maktaba-webps-wave01`..`wave04` (and future `mj-<cat>-webps`).
+  - **Deferred until complete:** `db/maktaba.sqlite` (currently `2,052.39 MiB`, slightly over GitHub's 2 GiB single-asset limit — compress when library stabilizes), the **4 held main batches** (`wave01_account_2`, `wave01_account_4`, `wave03_account_3`, `wave03_account_4` awaiting re-download of corrupt ZIPs), and `02_quran_tafsir` (awaiting Batches 06–09 + Batch 05's 2 corrupt chunks).
 - **GitHub Actions:** Keep any future sync/release workflows `workflow_dispatch:` (manual approval only); never auto-run on `push`.
 
 ## 9. Quick Resume Prompt for Future AI Sessions
