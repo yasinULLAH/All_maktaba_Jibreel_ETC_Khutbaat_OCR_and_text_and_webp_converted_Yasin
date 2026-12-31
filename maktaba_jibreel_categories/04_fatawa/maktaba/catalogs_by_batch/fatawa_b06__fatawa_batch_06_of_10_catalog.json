@@ -1,0 +1,821 @@
+{
+  "schema_version": "2.0",
+  "batch": "FATAWA_BATCH_06_OF_10",
+  "category": "04_fatawa",
+  "language": "ur",
+  "direction": "rtl",
+  "drive_folder_id": "11qk1dsW-7ITE0Hdos2WKTy90uWePNqbo",
+  "drive_folder_url": "https://drive.google.com/drive/folders/11qk1dsW-7ITE0Hdos2WKTy90uWePNqbo",
+  "webp_folder_id": "1g0PQaKZSav83hAv6OQfX1maZtEi1h1PF",
+  "webp_folder_url": "https://drive.google.com/drive/folders/1g0PQaKZSav83hAv6OQfX1maZtEi1h1PF",
+  "totals": {
+    "books": 14,
+    "pages": 7481,
+    "text_pages": 7434,
+    "blank_pages": 42,
+    "blocked_pages": 5,
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "watermarks_stripped": 0,
+    "honorifics_normalized": 115,
+    "total_chars": 17367092,
+    "total_toc_entries": 936,
+    "duplicate_slugs": 0
+  },
+  "books": [
+    {
+      "slug": "mj-932-fatawa-alamgeeri-vol-03",
+      "mjbz_id": 932,
+      "series": "Fatawa Alamgeeri",
+      "volume": 3,
+      "title_urdu": "فتاویٰ عالمگیری جلد 3",
+      "title_english": "Fatawa Alamgeeri Vol. 3",
+      "title_arabic": "الفتاوى العالمكيرية (المجلد الثالث)",
+      "author_urdu": "مولانا سید امیر علی رحمۃ اللہ علیہ (مترجم)",
+      "author_english": "Maulana Sayyid Amir Ali (RH) (Translator)",
+      "publisher_urdu": "مکتبہ رحمانیہ، اردو بازار لاہور",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 497,
+      "text_pages": 497,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 1627837,
+      "toc_entries": 61,
+      "page_offset": 1,
+      "webp_part_count": 14,
+      "status": "complete",
+      "source_pdf": "FATAWA_ALAMGEERI_VOL_03.pdf",
+      "source_url": "https://drive.google.com/file/d/1jBoq2irq1EkZekEhCF6xwRAEHNJO3IU6/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فَقِيهٌ وَاحِدٌ أَشَدُّ عَلَى الشَّيْطَانِ مِنْ أَلْفِ عَابِدٍ\nفتاویٰ عالمگیری\nجدید اردو\nمترجم\nمولانا سید امیر علی رحمہ اللہ تعالیٰ\nتسہیل و عنوانات\nمولانا ابو عبید اللہ\nمکتبہ رحمانیہ\nاقرا سنٹر۔ غزنی سٹریٹ۔ اُردو بازار۔ ل"
+        },
+        {
+          "pdf_page": 101,
+          "printed_page": 100,
+          "snippet": "فتاویٰ عالمگیری ........ جلد ۳ | ۱۰۰ | کتاب الایمان\n\nیہ بدائع میں ہے اور اگر کہا کہ واللہ والرحمن ایسا نہ کروں گا پھر کیا اس پر بالاتفاق سب کے نزدیک دو کفارے لازم آئیں گے یہ فتاویٰ قاضی خان میں ہے اور اگر کسی نے ایک امر "
+        },
+        {
+          "pdf_page": 200,
+          "printed_page": 199,
+          "snippet": "فتاویٰ عالمگیری ....... جلد ۳ | ۱۹۹ | کتاب الایمان\nزکوٰۃ ہوتا ہے یہ وجیز کر دری میں ہے۔\nایک نے قسم کھائی کہ سونا یا چاندی نہ خریدوں گا تو اس میں سونے و چاندی کے پتر اور ڈھلی ہوئی چیزیں برتن و زیور وغیرہ و درہم و دینار سب"
+        },
+        {
+          "pdf_page": 299,
+          "printed_page": 298,
+          "snippet": "فتاویٰ عالمگیری ....... جلد ۳ | ۲۹۸ | کتاب السرقه\nاور اگر گواہوں نے ایک غلام ماذون ۱ پر دس درہم یا زیادہ کے سرقہ کی گواہی دی اور غلام منکر ہے پس اگر اُس کا مولیٰ حاضر ہو تو بالا تفاق سب اماموں کے نزدیک غلام کا ہاتھ کاٹا "
+        },
+        {
+          "pdf_page": 398,
+          "printed_page": 397,
+          "snippet": "فتاویٰ عالمگیری ....... جلد ۳ | ۳۹۷ | کتاب السیر\nمستاجر کو اس امر کے گواہ قائم کرنے ضرور ہوں گے کہ یہ اس کے پاس اجارہ سے انکار کیا میں تھا اور جب حاکم نے گواہ قبول کر کے مال مذکورہ اس کو دے دیا پھر اجارہ دینے والا آیا او"
+        }
+      ]
+    },
+    {
+      "slug": "mj-933-fatawa-alamgeeri-vol-04",
+      "mjbz_id": 933,
+      "series": "Fatawa Alamgeeri",
+      "volume": 4,
+      "title_urdu": "فتاویٰ عالمگیری جلد 4",
+      "title_english": "Fatawa Alamgeeri Vol. 4",
+      "title_arabic": "الفتاوى العالمكيرية (المجلد الرابع)",
+      "author_urdu": "مولانا سید امیر علی رحمۃ اللہ علیہ (مترجم)",
+      "author_english": "Maulana Sayyid Amir Ali (RH) (Translator)",
+      "publisher_urdu": "مکتبہ رحمانیہ، اردو بازار لاہور",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 489,
+      "text_pages": 488,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 1665802,
+      "toc_entries": 116,
+      "page_offset": 1,
+      "webp_part_count": 15,
+      "status": "complete",
+      "source_pdf": "FATAWA_ALAMGEERI_VOL_04.pdf",
+      "source_url": "https://drive.google.com/file/d/10ix4Vu58u2O39Mc4-RRmwDhGXHoY2qiJ/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فَقِيهٌ وَّاحِدٌ أَشَدُّ عَلَى الشَّيْطَانِ مِنْ أَلْفِ عَابِدٍ\nفتاویٰ عالمگیری جدید اردو\nمترجم: مولانا سید امیر علی رحمہ اللہ تعالیٰ\nتسہیل و عنوانات: مولانا ابو عبید اللہ\nمکتبہ رحمانیہ\nاقرا سنٹر ۔ غزنی سٹریٹ ۔ اردو بازا"
+        },
+        {
+          "pdf_page": 99,
+          "printed_page": 98,
+          "snippet": "جس نے اُس کے نام حکم دیا ہے یا کسی دوسرے قاضی کے پاس لائے اور یہی استحسان ہے کہ جس کی طرف شیخ ہلال گئے ہیں یہ ذخیرہ میں\nہے اور اگر اقرباؤں میں سے کسی نے اپنی قرابت وقف کنندہ سے ثابت کرائی پھر دوسرے نے گواہ دیئے کہ یہ اُس"
+        },
+        {
+          "pdf_page": 196,
+          "printed_page": 195,
+          "snippet": "کرنے والے نے وصی سے یہ بھی کہہ دیا تھا کہ جو تیری رائے میں بھلا معلوم ہو وہ کرنا تو ایسی صورت میں جن لوگوں کا وقف کنندہ نے نام لیا ہے ان کو دینے سے اس کے محتاج بیٹے کو دینا افضل ہے اور جب وقف میں اُس نے یہ شرط لگائی کہ ج"
+        },
+        {
+          "pdf_page": 293,
+          "printed_page": 292,
+          "snippet": "فتاویٰ عالمگیری ...... جلد ۴ ۲۹۲ کتاب البیوع\nمیں ہو تو اُس کو خیار نہ ہو گا لیکن اگر باقی کو دیکھے ہوئے کے موافق نہ پائے تو اُس کو خیار ثابت ہو گا لیکن خیار عیب ثابت ہو گا خیار رویت ثابت نہ ہو گا اور اگر ناپ یا تول کی چی"
+        },
+        {
+          "pdf_page": 390,
+          "printed_page": 389,
+          "snippet": "فتاویٰ عالمگیریہ ....... جلد ۴ | ۳۸۹ | کتاب البیوع\nپس اگر وہ دیکھ کر راضی ہو گیا تو باقی ادھیڑنے کے واسطے بائع پر جبر کیا جائے گا اور اسی طرح زمین کے اندر گاجر کی بیع کا بھی یہی حکم ہے یہ خلاصہ میں لکھا ہے۔ دکان کے اندر "
+        }
+      ]
+    },
+    {
+      "slug": "mj-934-fatawa-alamgeeri-vol-05",
+      "mjbz_id": 934,
+      "series": "Fatawa Alamgeeri",
+      "volume": 5,
+      "title_urdu": "فتاویٰ عالمگیری جلد 5",
+      "title_english": "Fatawa Alamgeeri Vol. 5",
+      "title_arabic": "الفتاوى العالمكيرية (المجلد الخامس)",
+      "author_urdu": "مولانا سید امیر علی رحمۃ اللہ علیہ (مترجم)",
+      "author_english": "Maulana Sayyid Amir Ali (RH) (Translator)",
+      "publisher_urdu": "مکتبہ رحمانیہ، اردو بازار لاہور",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 465,
+      "text_pages": 464,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 1532821,
+      "toc_entries": 127,
+      "page_offset": 1,
+      "webp_part_count": 14,
+      "status": "complete",
+      "source_pdf": "FATAWA_ALAMGEERI_VOL_05.pdf",
+      "source_url": "https://drive.google.com/file/d/1Q3cCWl7UOicgKqhsO5W_rho0p3YtnD9V/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فَقِيْهٌ وَّاحِدٌ أَشَدُّ عَلَى الشَّيْطَانِ مِنْ أَلْفِ عَابِدٍ\nفتاویٰ عالمگیری جدید اردو\nمترجم\nمولانا سید امیر علی رحمۃ اللہ تعالیٰ\nتسہیل و عنوانات\nمولانا ابو عبید اللہ\nمکتبہ رحمانیہ\nاقراء سنٹر، غزنی اسٹریٹ، اُردو بازا"
+        },
+        {
+          "pdf_page": 94,
+          "printed_page": 93,
+          "snippet": "فتاویٰ عالمگیری ...... جلد ۵ | ۹۳ | کتاب الکفالۃ\nپاس ایک رہن تلف ہو گیا پس امام ابو یوسفؒ نے فرمایا کہ اگر دوسرا رہن تلف ہوا اور دوسرا رہن کرنے والا رہن کے وقت پہلے رہن سے آگاہ تھا تو دوسرا رہن بعوض نصف قرضہ کے تلف ہوگا "
+        },
+        {
+          "pdf_page": 186,
+          "printed_page": 185,
+          "snippet": "فتاویٰ عالمگیری ....... جلد ۵ | ۱۸۵ | کتاب ادب القاضی\n\nجیسا کہ گواہی پر گواہی میں کہتے ہیں یہ نہایہ میں لکھا ہے۔\nمسافت سفر سے کم میں قاضی کا خط قاضی کے نام ظاہر روایت میں جائز نہیں ہے اور امام ابو یوسفؒ سے روایت ہے کہ اگ"
+        },
+        {
+          "pdf_page": 278,
+          "printed_page": 277,
+          "snippet": "فتاویٰ عالمگیری ...... جلد ۵ | ۲۷۷ | کتاب الشھادات\nدونوں مدعیوں کو ملے گا اور یہ حکم اس صورت میں ہے کہ دونوں نے دوسرے شخص کے واسطے وصیت کرنے کی گواہی ادا کی ہو اور اگر پہلے شخص کے واسطے غلام یا تہائی مال کی وصیت کا حکم ہ"
+        },
+        {
+          "pdf_page": 370,
+          "printed_page": 369,
+          "snippet": "کتاب الوکالت | ۳۶۹ | فتاویٰ عالمگیری ....... جلد ۵\nاور ذمی کی طرف سے وکیل کرنا مثل المسلمان کے جائز ہے کذافی البدائع۔ اگر کسی ذمی نے مسلمان کو اس واسطے وکیل کیا کہ جو شراب اس کی فلاں ذمی پر قرض ہے اس کو وصول کرے تو مسلما"
+        }
+      ]
+    },
+    {
+      "slug": "mj-935-fatawa-alamgeeri-vol-06",
+      "mjbz_id": 935,
+      "series": "Fatawa Alamgeeri",
+      "volume": 6,
+      "title_urdu": "فتاویٰ عالمگیری جلد 6",
+      "title_english": "Fatawa Alamgeeri Vol. 6",
+      "title_arabic": "الفتاوى العالمكيرية (المجلد السادس)",
+      "author_urdu": "مولانا سید امیر علی رحمۃ اللہ علیہ (مترجم)",
+      "author_english": "Maulana Sayyid Amir Ali (RH) (Translator)",
+      "publisher_urdu": "مکتبہ رحمانیہ، اردو بازار لاہور",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 489,
+      "text_pages": 489,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 1567245,
+      "toc_entries": 126,
+      "page_offset": 1,
+      "webp_part_count": 14,
+      "status": "complete",
+      "source_pdf": "FATAWA_ALAMGEERI_VOL_06.pdf",
+      "source_url": "https://drive.google.com/file/d/1mxvo_w2FgPvaeiOi3kzkN219I7K5_eE3/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فَقِيهٌ وَاحِدٌ أَشَدُّ عَلَى الشَّيْطَانِ مِنْ أَلْفِ عَابِدٍ\nفتاویٰ عالمگیری جدید اردو\nمترجم\nمولانا سید امیر علی رحمہ اللہ تعالیٰ\nتسهیل و عنوانات\nمولانا ابو عبید اللہ\nمکتبہ رحمانیہ\nاقرا سنٹر۔ غزنی سٹریٹ۔ اُردو بازار۔ ل"
+        },
+        {
+          "pdf_page": 98,
+          "printed_page": 97,
+          "snippet": "فتاویٰ عالمگیری ...... جلد ۶ | ۹۷ | کتاب الدعویٰ\n\nبعد چند روز کے دوکان میں کسی شے کا دعویٰ کیا کہ میں نے اس کو بعد اقرار کے دکان میں رکھ دیا ہے تو تصدیق کی جائے گی اور بعض روایت میں ہے کہ تصدیق نہ کی جائے گی ۔ مولانا نے "
+        },
+        {
+          "pdf_page": 195,
+          "printed_page": 194,
+          "snippet": "فتاویٰ عالمگیری ....... جلد ۶ | ۱۹۴ | کتاب الدعویٰ\nباندی نے شوہر کو اختیار کیا تو بچہ کا نسب ثابت ہوگا اور قطع نکاح کے واسطے دونوں سے لعان لیا جائے گا اور اگر اپنے نفس کو اختیار کیا پس اگر شوہر کے بچہ کے نفی کرنے سے پہلے"
+        },
+        {
+          "pdf_page": 292,
+          "printed_page": 291,
+          "snippet": "فتاویٰ عالمگیری ....... جلد ۶ | ۲۹۱ | کتاب الدعوی\nصرف مجھ پر ہے شریک پر نہیں ہے اور زید نے شرکت میں ہونے کا دعویٰ کیا تو مال اس پر اور اس کے شریک پر لازم ہوگا اور اگر باہم سب نے تصدیق کی کہ یہ قرضہ شرکت سے پہلے کا ہے تو "
+        },
+        {
+          "pdf_page": 389,
+          "printed_page": 388,
+          "snippet": "فتاویٰ عالمگیری ....... جلد ۶ | ۳۸۸ | کتاب الصلح\nاسی سے لے سکتا ہے یہ مبسوط میں ہے اور اگر وہ چیز جس پر مدعی نے دعویٰ کیا اور مدعا علیہ نے اس سے صلح کر لی تھی استحقاق ثابت کر کے لے لی گئی تو صلح کرنے والے کو اختیار ہے کہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-936-fatawa-alamgeeri-vol-07",
+      "mjbz_id": 936,
+      "series": "Fatawa Alamgeeri",
+      "volume": 7,
+      "title_urdu": "فتاویٰ عالمگیری جلد 7",
+      "title_english": "Fatawa Alamgeeri Vol. 7",
+      "title_arabic": "الفتاوى العالمكيرية (المجلد السابع)",
+      "author_urdu": "مولانا سید امیر علی رحمۃ اللہ علیہ (مترجم)",
+      "author_english": "Maulana Sayyid Amir Ali (RH) (Translator)",
+      "publisher_urdu": "مکتبہ رحمانیہ، اردو بازار لاہور",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 449,
+      "text_pages": 448,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 1472070,
+      "toc_entries": 106,
+      "page_offset": 1,
+      "webp_part_count": 13,
+      "status": "complete",
+      "source_pdf": "FATAWA_ALAMGEERI_VOL_07.pdf",
+      "source_url": "https://drive.google.com/file/d/1g0d6f7Rng6S70Tn2sR1s9NU0_t6ALP8x/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فَقِيهٌ وَاحِدٌ أَشَدُّ عَلَى الشَّيْطَانِ مِنْ أَلْفِ عَابِدٍ\nفتاویٰ عالمگیری جدید اردو\nمترجم\nمولانا سید امیر علی رحمۃ اللہ تعالیٰ\nتسہیل و عنوانات\nمولانا ابو عبید اللہ\nمکتبہ رحمانیہ\nاقراء سنٹر، غزنی سٹریٹ، اردو بازار، ل"
+        },
+        {
+          "pdf_page": 91,
+          "printed_page": 90,
+          "snippet": "نکال دیا تو واہب باقی میں رجوع کر سکتا ہے زائل میں نہیں کر سکتا ہے اور اگر موہوب لہ نے موہوب کسی دوسرے کو ہبہ کر دی پھر رجوع کر کے لے لی تو پہلے واہب کو رجوع کر لینے کا اختیار ہے یہ جوہرۃ النیرہ میں ہے اور ازاں جملہ موہو"
+        },
+        {
+          "pdf_page": 180,
+          "printed_page": 179,
+          "snippet": "فتاویٰ عالمگیری....... جلد ۷ ۱۷۹ کتاب الاجارۃ\nراستہ میں مرگیا تو ضامن ہوگا کیونکہ ٹٹو کو شہر سے باہر نکالنے کی وجہ سے غاصب ٹھہرا یہ محیط میں ہے۔\nامام ابو یوسفؒ سے روایت ہے کہ اگر ایک شخص نے ایک شہر سے دوسرے شہر تک جانے ک"
+        },
+        {
+          "pdf_page": 269,
+          "printed_page": 268,
+          "snippet": "فتاویٰ عالمگیری....... جلد ۷ ۲۶۸ کتاب الاجارة\nمضر ہوگی چنانچہ اگر عقد میں گیہوں یا جو لادنا قرار پایا اور مستاجر نے بجائے اس کے پتھر یا لوہا لادا حالانکہ وزن میں اسی قدر لادا ہو تو ضامن ہوگا اور اگر وہ چیز جو مستاجر نے ل"
+        },
+        {
+          "pdf_page": 358,
+          "printed_page": 357,
+          "snippet": "فتاویٰ عالمگیری ....... جلد ۷ | ۳۵۷ | کتاب المکاتب\n\nمال چھوڑا تو مولیٰ کتابت سے زیادہ ایک ہزار تک اپنے قرضہ میں لے لے گا پھر اگر قرض سے بھی کچھ فاضل رہا تو وارثوں کو ملے گا یہ\nمحیط میں لکھا ہے۔\n\nچھٹا باب:\nاجنبی کا کسی غل"
+        }
+      ]
+    },
+    {
+      "slug": "mj-937-fatawa-alamgeeri-vol-08",
+      "mjbz_id": 937,
+      "series": "Fatawa Alamgeeri",
+      "volume": 8,
+      "title_urdu": "فتاویٰ عالمگیری جلد 8",
+      "title_english": "Fatawa Alamgeeri Vol. 8",
+      "title_arabic": "الفتاوى العالمكيرية (المجلد الثامن)",
+      "author_urdu": "مولانا سید امیر علی رحمۃ اللہ علیہ (مترجم)",
+      "author_english": "Maulana Sayyid Amir Ali (RH) (Translator)",
+      "publisher_urdu": "مکتبہ رحمانیہ، اردو بازار لاہور",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 409,
+      "text_pages": 407,
+      "blank_pages": 2,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 1373303,
+      "toc_entries": 104,
+      "page_offset": 1,
+      "webp_part_count": 13,
+      "status": "complete",
+      "source_pdf": "FATAWA_ALAMGEERI_VOL_08.pdf",
+      "source_url": "https://drive.google.com/file/d/1btf53Q7AuFkoOFYIX8OxKq3FudaXvnc7/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فَقِيهٌ وَاحِدٌ أَشَدُّ عَلَى الشَّيْطَنِ مِنْ أَلْفِ عَابِدٍ\nفتاویٰ عالمگیری جدید اردو\nمترجم\nمولانا سید امیر علی رحمۃ اللہ تعالیٰ\nتسہیل و عنوانات\nمولانا ابو عبید اللہ\nمکتبہ رحمانیہ\nاقراء سنٹر ۔ غزنی سٹریٹ ۔ اردو بازار ۔"
+        },
+        {
+          "pdf_page": 85,
+          "printed_page": 84,
+          "snippet": "فتاویٰ عالمگیری ...... جلد ۸ | ۸۴ | کتاب المأذون\n\nہوگا مگر نافذ جب ہوگا کہ جب ولی اجازت دے دے اسی طرح جو نابالغ خرید و فروخت کو سمجھتا ہے اگر اس نے دوسرے شخص کی طرف سے خرید و فروخت کی وکالت قبول کی اور خرید یا فروخت کی ت"
+        },
+        {
+          "pdf_page": 166,
+          "printed_page": 165,
+          "snippet": "فتاویٰ عالمگیری ...... جلد ۸ | ۱۶۵ | کتاب الغصب\nصریحاً یا دلالتہً اُس کی اجازت سے لی ہو تو ضامن نہ ہوگا۔ ایک شخص دوسرے کے مکان میں باجازت داخل ہوا اور اُس کے بیت میں سے کوئی برتن دیکھنے کے واسطے لیا اور وہ اُس کے ہاتھ سے"
+        },
+        {
+          "pdf_page": 247,
+          "printed_page": 246,
+          "snippet": "فتاویٰ عالمگیری ...... جلد ۸ | ۲۴۶ | کتاب القسمۃ\nدرخواست کی تو میں اس کو دونوں میں تقسیم کر دوں گا کیونکہ یہ ایسی چیز ہے جس کا پیمانہ و وزن ہو سکتا ہے اور تقسیم اس میں یہ ہے کہ محض جدا کر کے ممیز کر دیا جائے اور ہر ایک ش"
+        },
+        {
+          "pdf_page": 328,
+          "printed_page": 327,
+          "snippet": "کتاب المزارعة | ۳۲۷ | فتاویٰ عالمگیری ....... جلد ۸\nاور پوری کھیتی دوسرے شخص کی ہوگی اور اگر مالک زمین کی کھیتی اگنے اور قیمت دار ہو جانے کے بعد دوسرے شخص نے اپنے بیج اس زمین میں ڈالے پھر یہ سب کھیتی ملی ہوئی جم کر تیار "
+        }
+      ]
+    },
+    {
+      "slug": "mj-938-fatawa-alamgeeri-vol-09",
+      "mjbz_id": 938,
+      "series": "Fatawa Alamgeeri",
+      "volume": 9,
+      "title_urdu": "فتاویٰ عالمگیری جلد 9",
+      "title_english": "Fatawa Alamgeeri Vol. 9",
+      "title_arabic": "الفتاوى العالمكيرية (المجلد التاسع)",
+      "author_urdu": "مولانا سید امیر علی رحمۃ اللہ علیہ (مترجم)",
+      "author_english": "Maulana Sayyid Amir Ali (RH) (Translator)",
+      "publisher_urdu": "مکتبہ رحمانیہ، اردو بازار لاہور",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 529,
+      "text_pages": 528,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 1773504,
+      "toc_entries": 107,
+      "page_offset": 1,
+      "webp_part_count": 16,
+      "status": "complete",
+      "source_pdf": "FATAWA_ALAMGEERI_VOL_09.pdf",
+      "source_url": "https://drive.google.com/file/d/1RSgQ3jqbKh9PbopKPmOpVHCDQhA2-5j_/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فَقِيْهٌ وَّاحِدٌ أَشَدُّ عَلَى الشَّيْطٰنِ مِنْ أَلْفِ عَابِدٍ\nفتاویٰ عالمگیری جدید اردو\nمترجم: مولانا سید امیر علی رحمۃ اللہ تعالیٰ علیہ\nتسهیل و عنوانات: مولانا ابو عبید اللہ\nمکتبہ رحمانیہ\nاقراء سنٹر، غزنی سٹریٹ، اردو "
+        },
+        {
+          "pdf_page": 107,
+          "printed_page": 106,
+          "snippet": "فتاویٰ عالمگیری ...... جلد ۹ | ۱۰۶ | کتاب الکراهیة\nانتیسواں باب ☆\nاشیائے مشترکہ سے نفع لینے کے بیان میں\nامام محمدؒ نے شروط اصل میں ذکر فرمایا کہ اگر ایک دار دو شخصوں میں مشترک ہو اور ایک شریک غائب ہو اور دوسرے نے چاہا کہ"
+        },
+        {
+          "pdf_page": 212,
+          "printed_page": 211,
+          "snippet": "فتاویٰ عالمگیری ....... جلد ۹ | ۲۱۱ | کتاب الرھن\nفروخت پر مختار کیا گیا ہے اگر اس نے بعض مرہون کو فروخت کیا تو باقی کا رہن باطل ہو جائے گا یہ سراجیہ میں ہے۔ اور اگر عادل نے مرہون فروخت کرنے کے واسطے اپنی طرف سے وکیل کر د"
+        },
+        {
+          "pdf_page": 317,
+          "printed_page": 316,
+          "snippet": "فتاویٰ عالمگیری ....... جلد ۹ | ۳۱۶ | کتاب الجنایات\nبھی اُس سے مواخذہ نہیں کر سکتا ہے اور اگر مامور آزاد صغیر ہو اور حکم دہندہ مجور ہو تو نابالغ کی مددگار برادری پر دیت واجب ہوگی اور مددگار برادری کے اس کو محجور کے مولیٰ"
+        },
+        {
+          "pdf_page": 422,
+          "printed_page": 421,
+          "snippet": "فتاویٰ عالمگیری ....... جلد ۹ | ۴۲۱ | کتاب الوصایا\nباطل ہے اور صاحبین کے نزدیک جائز ہے یہ تبیین میں ہے اور لڑکے کی وصیت اگر وہ مراہق نہ ہو یعنی قریبِ بلوغ نہ ہو تو ہمارے نزدیک جائز نہیں ہے اور نیز اگر مراہق ہو تو بھی ناج"
+        }
+      ]
+    },
+    {
+      "slug": "mj-942-fatawa-usmani-vol-3",
+      "mjbz_id": 942,
+      "series": "Fatawa Usmani",
+      "volume": 3,
+      "title_urdu": "فتاویٰ عثمانی جلد 3",
+      "title_english": "Fatawa Usmani Vol. 3",
+      "title_arabic": "فتاوى عثماني (المجلد الثالث)",
+      "author_urdu": "مفتی محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Taqi Usmani (HA)",
+      "publisher_urdu": "مکتبہ معارف القرآن، کراچی",
+      "scholar_status": "living",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 571,
+      "text_pages": 556,
+      "blank_pages": 15,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 1078161,
+      "toc_entries": 26,
+      "page_offset": 1,
+      "webp_part_count": 9,
+      "status": "complete",
+      "source_pdf": "FATAWA_USMANI_VOL_3.pdf",
+      "source_url": "https://drive.google.com/file/d/1Xcdl6ke8B6HgBqYPRr3Ojmg458mwrskO/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 2,
+          "printed_page": 1,
+          "snippet": "پینتالیس ۴۵ سالہ خود نوشت فتاویٰ کا مجموعہ\nفتاویٰ عثمانی\nجلد سوم\nكِتَابُ الشِّرْكَةِ وَالْمُضَارَبَة كِتَابُ الْبُيُوع كِتَابُ الرِّبَا وَالْقِمَارِ وَالتَّأْمِين كِتَابُ الْإِجَارَة كِتَابُ الرَّهْن كِتَابُ الْهِبَة\nكِت"
+        },
+        {
+          "pdf_page": 115,
+          "printed_page": 114,
+          "snippet": "اس لئے رکھی ہوتی ہے کہ ہر ماہ اس میں سے رقم لے کر رسالہ خریدار کو بھیج دیا جائے۔ اور پچاس روپے میں بارہ رسالے دینا ایک وعدہ ہے، جس کا حکم یہ ہے کہ اگر کوئی ناگزیر عذر پیش آ جائے تو خریدار کو اس عذر سے آگاہ کر کے اس وعدے "
+        },
+        {
+          "pdf_page": 223,
+          "printed_page": 222,
+          "snippet": "فصل في المسائل الجديدة والمتفرّقة المتعلّقة بالبيع\n(خرید و فروخت کے جدید اور متفرق مسائل)\n\n١- سی آئی ایف معاہدے کی شرعی حیثیت اور پورٹ تک پہنچنے سے پہلے مال بائع کی ملکیت ہے\n٢- ایف او بی معاہدہ اور اس کی شرائط کا شرعی حک"
+        },
+        {
+          "pdf_page": 333,
+          "printed_page": 332,
+          "snippet": "فتاویٰ عثمانی جلد سوم ۳۳۲ کتاب الربا والقمار والتأمين\nتجارتی مال بردار جہاز کے ڈوبنے کی صورت میں انشورنس کمپنی سے نقصان کی تلافی کرانے کا حکم\nسوال ۱:۔ قانون کے بموجب جب ہم مال باہر سے منگواتے ہیں تو لازمی طور پر ہم کو ان"
+        },
+        {
+          "pdf_page": 450,
+          "printed_page": 449,
+          "snippet": "فتاویٰ عثمانی جلد سوم | ۴۴۹ | کتاب الہبہ\n\nمرض الوفات سے قبل ہبہ کی گئی رقم موہوب لہٗ کی ملکیت ہے\n\nسوال:- (خلاصہ سوال) کمنا مرحوم نے اپنے مرتے وقت کوئی منقولہ یا غیر منقولہ جائیداد نہیں چھوڑی۔ نور محمد، کریم الدین دونوں ب"
+        }
+      ]
+    },
+    {
+      "slug": "mj-4025-fatawa-usmani-vol-4",
+      "mjbz_id": 4025,
+      "series": "Fatawa Usmani",
+      "volume": 4,
+      "title_urdu": "فتاویٰ عثمانی جلد 4",
+      "title_english": "Fatawa Usmani Vol. 4",
+      "title_arabic": "فتاوى عثماني (المجلد الرابع)",
+      "author_urdu": "مفتی محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Taqi Usmani (HA)",
+      "publisher_urdu": "مکتبہ معارف القرآن، کراچی",
+      "scholar_status": "living",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 554,
+      "text_pages": 532,
+      "blank_pages": 19,
+      "blocked_pages": 3,
+      "blocked_page_numbers": [
+        308,
+        309,
+        310
+      ],
+      "total_chars": 815664,
+      "toc_entries": 20,
+      "page_offset": 1,
+      "webp_part_count": 7,
+      "status": "partial_blocked",
+      "source_pdf": "FATAWA_USMANI_VOL_4.pdf",
+      "source_url": "https://drive.google.com/file/d/12melZyLPpB6pnl0gqVoGGeaLj6Hvay3h/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "پینتالیس ۴۵ سالہ خود نوشت فتاویٰ کا مجموعہ\n\nفتاویٰ عثمانی\nجلدِ چہارم\n\nمُفتی محمد تقی عُثمانی\n\nتَرتِیب وتَخرِیج\nمولانا محمد زبیر حق نواز\n\nمکتبہ معارف القرآن کراچی\n(Quranic Studies Publishers)\nKarachi - Pakistan"
+        },
+        {
+          "pdf_page": 117,
+          "printed_page": 116,
+          "snippet": "فتاویٰ عثمانی جلد چہارم | ۱۱۶\n\nالبعض لم يجز الباقي، وقال بعضهم: يجوز وبه أخذ الفقيه أبو الليث والصدر الشهيد لأنه لما جاز ثلاثة الأسباع جاز نصف السبع تبعاً، ووجه ذلك أن نصف السبع وإن لم يكن أضحية فهي قربة تبعاً للأضحية كم"
+        },
+        {
+          "pdf_page": 228,
+          "printed_page": 227,
+          "snippet": "کتاب الطب والتداوی | ۲۲۷\n(۸)... میڈیکل تعلیم میں مخلوط نظام کا حکم\n(۹)... آپریشن کے دوران پردہ کے شرعی احکام میں کوتاہیوں کا حکم\nمحترم مولانا صاحب! السلام علیکم!\nسب تعریفیں اس ذاتِ پاک کے لئے ہیں جس نے اس کائنات کو اور ا"
+        },
+        {
+          "pdf_page": 338,
+          "printed_page": 337,
+          "snippet": "کتاب الحظر والاباحة\n۳۳۷\nاب جیلٹین کی صورتِ حال یہ ہے کہ میری معلومات کی حد تک وہ اکثر و بیشتر جانوروں کی کھال سے بنائی جاتی ہے، البتہ کبھی ہڈیوں سے بھی بناتے ہیں، اگر وہ خنزیر کے علاوہ کسی حلال جانور کی ہڈی سے بنائی جائے"
+        },
+        {
+          "pdf_page": 443,
+          "printed_page": 442,
+          "snippet": "فتاویٰ عثمانی جلد چہارم | ۴۴۲\n\nوزارت آئی ٹی اینڈ ٹیلی کام (ایم او آئی ٹی) اسلام آباد سے این او سی / اجازت ملنے کے بعد ہی جیمر لگا سکتے ہیں۔\nلہٰذا تمام متعلقہ افراد / اداروں کو آگاہ کیا جاتا ہے کہ!\n☆ جام کرنے والے تمام آل"
+        }
+      ]
+    },
+    {
+      "slug": "mj-943-fatawa-farediyah-vol-1",
+      "mjbz_id": 943,
+      "series": "Fatawa Farediyah",
+      "volume": 1,
+      "title_urdu": "فتاویٰ فریدیہ جلد 1",
+      "title_english": "Fatawa Farediyah Vol. 1",
+      "title_arabic": "الفتاوى الفريدية (المجلد الأول)",
+      "author_urdu": "مفتی محمد فرید رحمۃ اللہ علیہ",
+      "author_english": "Mufti Muhammad Fareed (RH)",
+      "publisher_urdu": "دارالعلوم صدیقیہ زروبی، صوابی",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 617,
+      "text_pages": 617,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 1024551,
+      "toc_entries": 43,
+      "page_offset": 1,
+      "webp_part_count": 8,
+      "status": "complete",
+      "source_pdf": "FATAWA_FAREDIYAH_VOL_1.pdf",
+      "source_url": "https://drive.google.com/file/d/10xdc-yTxjNPOpohr3VnhMYmbiiWTAqOF/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فَسْئَلُوا أَهْلَ الذِّكْرِ إِنْ كُنْتُمْ لَا تَعْلَمُونَ\nفتاویٰ دیوبند پاکستان\nالمعروف به\nفتاویٰ فریدیه\nجلد اول\nاز افادات\nمحدث کبیر فقیہ العصر مفتی اعظم عارف باللہ مولانا مفتی محمد فرید رحمۃ اللہ علیہ جامعہ دارالعلوم حق"
+        },
+        {
+          "pdf_page": 118,
+          "printed_page": 117,
+          "snippet": "فصل فی کلمات الکفر | ۱۱۷\nالفاظ کو دعا سے کاٹنے والا حضور صلی اللہ علیہ وسلم کی درجات اور شفاعت کا منکر ہوتا ہے لہٰذا اس سے آدمی کافر ہو جاتا ہے کیا یہ صحیح ہے؟\nالمستفتی: فضل واحد سالار زئی باجوڑ ...... ۲۳؍ رمضان ۱۴۱۰ھ\nال"
+        },
+        {
+          "pdf_page": 245,
+          "printed_page": 244,
+          "snippet": "۲۴۴ | كتاب ما يتعلق بالقرآن والتفسير\nمعمول واحد پر عاملین کے آنے اور بعض جمع کے صیغوں کے ساتھ الف کے نہ ہونے کا اشکال\nسوال: جناب مفتی صاحب! مندرجہ ذیل آیات ملاحظہ کریں۔ کہ ایک فعل پر دو حروف عامل داخل ہیں۔ تو اس میں پہلے"
+        },
+        {
+          "pdf_page": 364,
+          "printed_page": 363,
+          "snippet": "۳۶۳ | كتاب التصوف والسلوك\nرسمی پیر کے رسمی طریقے اور اس پیر سے بیعت کرنا\nسوال: محترم المقام جناب مفتی محمد فرید صاحب مفتی اعظم دارالعلوم حقانیہ اکوڑہ خٹک\nگزارش یہ ہے کہ یہاں ایک پیر صاحب ہیں۔ لوگوں کو وظائف دیتے ہیں۔ اور"
+        },
+        {
+          "pdf_page": 490,
+          "printed_page": 489,
+          "snippet": "باب ما يتعلق بالانبياء عليهم السلام | ۴۸۹\n\nالجواب : نبوت کسی سے واپس نہیں لی جا سکتی ہے ۔ لہذا حضرت عیسیٰ علیہ السلام یقیناً نبی ہونگے۔\nالبتہ تابع شریعت محمدی صلی اللہ علیہ وسلم ہونگے كما صرحوا به ويشير اليه حديث لو كان "
+        }
+      ]
+    },
+    {
+      "slug": "mj-944-fatawa-farediyah-vol-2",
+      "mjbz_id": 944,
+      "series": "Fatawa Farediyah",
+      "volume": 2,
+      "title_urdu": "فتاویٰ فریدیہ جلد 2",
+      "title_english": "Fatawa Farediyah Vol. 2",
+      "title_arabic": "الفتاوى الفريدية (المجلد الثاني)",
+      "author_urdu": "مفتی محمد فرید رحمۃ اللہ علیہ",
+      "author_english": "Mufti Muhammad Fareed (RH)",
+      "publisher_urdu": "دارالعلوم صدیقیہ زروبی، صوابی",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 681,
+      "text_pages": 681,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 1012172,
+      "toc_entries": 37,
+      "page_offset": 1,
+      "webp_part_count": 8,
+      "status": "complete",
+      "source_pdf": "FATAWA_FAREDIYAH_VOL_2.pdf",
+      "source_url": "https://drive.google.com/file/d/1_1gUFG9lbflAhfiRuc5AmeF-x0BuwYE5/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فسئلوا اهل الذكر ان كنتم لا تعلمون\nفتاویٰ دیوبند پاکستان\nالمعروف به\nفتاویٰ فریدیه\nجلد دوم\nاز افادات\nمحدث کبیر فقیہ العصر مفتی اعظم عارف باللہ مولانا مفتی محمد فرید جامعہ دارالعلوم حقانیہ\nاکوڑہ خٹک\nتخریج و ترتیب\nمفتی محمد"
+        },
+        {
+          "pdf_page": 139,
+          "printed_page": 138,
+          "snippet": "كتاب الصلوٰة | ۱۳۸\n\nكتاب الصلوٰة\n(اہمیت و فضائل)\n\nنماز کا منکر اور استہزا کرنے والا زندیق اور کافر ہے\n\nسوال: کیا فرماتے ہیں علماء دین اس مسئلہ کے بارے میں کہ ایک شخص نماز نہیں پڑھتا ہے اور کہتا ہے کہ (۱) قرآن میں نماز کا"
+        },
+        {
+          "pdf_page": 274,
+          "printed_page": 273,
+          "snippet": "باب سنن الصلوٰة | ۲۷۳\nلفظ دبر کی تشریح: ...... دبر الصلاۃ کا دو مطلب پر اطلاق کیا جاتا ہے، ایک ماقبل سلام پر اور یہ مطلب واضح ہے، کیونکہ دبر شے کسی چیز کے پچھلے جز کو کہتے ہیں، اور دوسرا اطلاق مابعد اور خارج نماز پر بھی "
+        },
+        {
+          "pdf_page": 409,
+          "printed_page": 408,
+          "snippet": "فصل فی من تصح امامته ومن لا تصح | ۴۰۸\nزخمی کیا زخمی حالت میں لڑکے نے بیان دیا کہ مجھے والد نے زخمی کیا ہے، مگر اس پر دعویٰ قتل نہیں کرتا ہوں چودہ دن بعد لڑکا مر گیا، لڑکے کی ماں نے ملزم باپ کو عدالت میں بخش دیا اب یہی شخ"
+        },
+        {
+          "pdf_page": 544,
+          "printed_page": 543,
+          "snippet": "باب الوتر والقنوت\n۵۴۳\nقنوت نازلہ نماز فجر کی رکعت ثانیہ کے رکوع کے بعد پڑھی جائیگی\nسوال: کیا فرماتے ہیں علماء دین اس مسئلہ کے بارے میں کہ نماز فجر کی دوسری رکعت میں بعد\nالرکوع قنوت نازلہ پڑھی جائیگی یا قبل الرکوع؟ اور کی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-945-fatawa-farediyah-vol-3",
+      "mjbz_id": 945,
+      "series": "Fatawa Farediyah",
+      "volume": 3,
+      "title_urdu": "فتاویٰ فریدیہ جلد 3",
+      "title_english": "Fatawa Farediyah Vol. 3",
+      "title_arabic": "الفتاوى الفريدية (المجلد الثالث)",
+      "author_urdu": "مفتی محمد فرید رحمۃ اللہ علیہ",
+      "author_english": "Mufti Muhammad Fareed (RH)",
+      "publisher_urdu": "دارالعلوم صدیقیہ زروبی، صوابی",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 593,
+      "text_pages": 591,
+      "blank_pages": 0,
+      "blocked_pages": 2,
+      "blocked_page_numbers": [
+        386,
+        387
+      ],
+      "total_chars": 829785,
+      "toc_entries": 21,
+      "page_offset": 1,
+      "webp_part_count": 9,
+      "status": "partial_blocked",
+      "source_pdf": "FATAWA_FAREDIYAH_VOL_3.pdf",
+      "source_url": "https://drive.google.com/file/d/1PilslWA5jUZiDsgmUuUN2lLP46Fo-HC5/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فسئلوا اهل الذكر ان كنتم لا تعلمون\nفتاویٰ دیوبند پاکستان\nالمعروف به\nفتاویٰ فریدیہ\nجلد سوم\nاز افادات\nمحدث کبیر فقیہ العصر مفتی اعظم عارف باللہ مولانا مفتی محمد فرید رحمۃ اللہ علیہ جامعہ دارالعلوم حقانیہ اکوڑہ خٹک\nتخریج و "
+        },
+        {
+          "pdf_page": 119,
+          "printed_page": 118,
+          "snippet": "باب صلاة الجمعة ۱۱۸\nحكمها حكم سنة الظهر، نعم عدم التاكيد لا يستلزم عدم المشروعية فالاعادة اولى من الترك ﴿۱﴾۔ وهو الموفق\nجمعہ کی چار رکعت سنت قبلیہ کی قضا کا حکم\nسوال: کیا فرماتے ہیں علماء دین اس مسئلہ کے بارے میں کہ قبل "
+        },
+        {
+          "pdf_page": 236,
+          "printed_page": 235,
+          "snippet": "باب صلوٰۃ الجنازۃ | ۲۳۵\nوالدین کے قاتل، قطاع الطریق اور خودکشی کرنے والے کا جنازہ\nسوال: کیا فرماتے ہیں علماء دین مسائل ذیل کے بارے میں:\n(۱) ۔۔۔۔۔ جو شخص والد کا قاتل ہو اس قاتل کا جنازہ شرعاً جائز ہے یا نہیں؟\n(۲) ۔۔۔۔۔ ج"
+        },
+        {
+          "pdf_page": 353,
+          "printed_page": 352,
+          "snippet": "۳۵۲ فصل فی احكام الشهيد\nاقدام سے موجودہ شخص کو قاتل اور گنہگار سمجھا جائے گا یا وارث اور صاحب حق سمجھ کر عند اللہ بری الذمہ ہوگا، اور جو فی الحال مقتول ہوا اس کو شہید کہا جائے گا یا قصاص میں سمجھا جائے گا۔ (ب) اگر کسی شخ"
+        },
+        {
+          "pdf_page": 475,
+          "printed_page": 474,
+          "snippet": "۴۷۴\nباب زکوٰة الزروع والثمار (العشر)\nفعليه عشر ثمن العصير كذا فى محيط السرخسى ﴿١﴾. اور واضح رہے کہ عشر یا نصف عشر دینے کے بعد باقی رقم میں حولان حول قصداً یا تبعاً گزرنے کے بعد زکوٰۃ (ربع العشر) دینا ہوگا۔ وهو الموفق\nگنے"
+        }
+      ]
+    },
+    {
+      "slug": "mj-946-fatawa-farediyah-vol-4",
+      "mjbz_id": 946,
+      "series": "Fatawa Farediyah",
+      "volume": 4,
+      "title_urdu": "فتاویٰ فریدیہ جلد 4",
+      "title_english": "Fatawa Farediyah Vol. 4",
+      "title_arabic": "الفتاوى الفريدية (المجلد الرابع)",
+      "author_urdu": "مفتی محمد فرید رحمۃ اللہ علیہ",
+      "author_english": "Mufti Muhammad Fareed (RH)",
+      "publisher_urdu": "دارالعلوم صدیقیہ زروبی، صوابی",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 529,
+      "text_pages": 528,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 703608,
+      "toc_entries": 22,
+      "page_offset": 1,
+      "webp_part_count": 7,
+      "status": "complete",
+      "source_pdf": "FATAWA_FAREDIYAH_VOL_4.pdf",
+      "source_url": "https://drive.google.com/file/d/1umR-a8L7eOw3LHFmx4E6RvS2J_nilcuQ/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فتاویٰ دیوبند پاکستان\nالمعروف بہ\nفتاویٰ فریدیہ\nجلد چہارم\nافادات:\nمحدث کبیر فقیہ العصر مفتی اعظم عارف باللہ مولانا مفتی محمد فرید رحمۃ اللہ علیہ\nاکوڑہ خٹک\nتخریج و ترتیب:\nمفتی محمد وہاب منگلوری مہتمم دارالعلوم صدیقیہ\nاہتما"
+        },
+        {
+          "pdf_page": 105,
+          "printed_page": 104,
+          "snippet": "غروب شمس سے متصل افطار کا حکم\nسوال: کیا فرماتے ہیں علماء دین اس مسئلہ کے بارے میں کہ رمضان یا غیر رمضان میں سورج غروب ہونے سے متصل اذان کرنا چاہئے یا احتیاط بھی کرنا چاہئے؟ اگر ایک شخص نے سورج غروب ہونے سے متصل افطار کیا"
+        },
+        {
+          "pdf_page": 215,
+          "printed_page": 214,
+          "snippet": "ہوا ہے اور نہ اس پر اعادہ حج و عمرہ ہے ﴿١﴾. وهو الموفق\nدوسرے کے مال سے حج کرنے والا دوبارہ اپنے مال سے حج کرنے میں کیا نیت کرے؟\nسوال: کیا فرماتے ہیں علماء دین اس مسئلہ کے بارے میں کہ میں نے ایک بار حج اپنے والد کے ہمراہ "
+        },
+        {
+          "pdf_page": 320,
+          "printed_page": 319,
+          "snippet": "باب الحج عن الغیر\n۳۱۹\n\nوالدین میں سے کسی ایک کیلئے نفلی حج کا ارادہ ہے، میں نے کسی سے سنا ہے کہ والد کیلئے حج کرنے پر دس حجوں کا ثواب ملتا ہے لیکن میں نے خیال کیا کہ والدہ کا حق زیادہ ہے اب آپ صاحبان لکھدیں کہ والد یا وا"
+        },
+        {
+          "pdf_page": 424,
+          "printed_page": 423,
+          "snippet": "باب رسم النکاح وشرائطہ وآدابہ | ۴۲۳\nکے درمیان صلح کرتے ہیں مثلاً کہیں قتل ہوا ہو خواہ عمدا ہو یا خطاء، تو صلح میں قاتل کی بیٹی یا بہن خواہ کبیرہ ہو یا صغیرہ وہ مقتول کے گھر والوں میں سے ایک کو نکاح پر دی جاتی ہے تاکہ رشت"
+        }
+      ]
+    },
+    {
+      "slug": "mj-947-fatawa-farediyah-vol-5",
+      "mjbz_id": 947,
+      "series": "Fatawa Farediyah",
+      "volume": 5,
+      "title_urdu": "فتاویٰ فریدیہ جلد 5",
+      "title_english": "Fatawa Farediyah Vol. 5",
+      "title_arabic": "الفتاوى الفريدية (المجلد الخامس)",
+      "author_urdu": "مفتی محمد فرید رحمۃ اللہ علیہ",
+      "author_english": "Mufti Muhammad Fareed (RH)",
+      "publisher_urdu": "دارالعلوم صدیقیہ زروبی، صوابی",
+      "scholar_status": "deceased",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 609,
+      "text_pages": 608,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "total_chars": 890569,
+      "toc_entries": 20,
+      "page_offset": 1,
+      "webp_part_count": 9,
+      "status": "complete",
+      "source_pdf": "FATAWA_FAREDIYAH_VOL_5.pdf",
+      "source_url": "https://drive.google.com/file/d/1VAyrwW-HLttMnVbg0pqLYZV19QdfTa2o/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 1,
+          "printed_page": 0,
+          "snippet": "فَسْئَلُوْا اَهْلَ الذِّكْرِ اِنْ كُنْتُمْ لَا تَعْلَمُوْنَ\nفتاویٰ دیوبند پاکستان\nالمعروف به\nفَتاوىٰ فَرِيدِيَّه\nجلد پنجم\nاز افادات\nمحدث کبیر فقیہ العصر مفتی اعظم عارف باللہ مولانا مفتی محمد فرید زروبوی جامعہ دارالعلوم ح"
+        },
+        {
+          "pdf_page": 122,
+          "printed_page": 121,
+          "snippet": "باب فی الاکفاء | ۱۲۱\nلوہار کی بیٹی اور مولوی خاندان کے لڑکے میں کفاءت کا مسئلہ\nسوال: کیا فرماتے ہیں علماءِ دین اس مسئلہ کے بارے میں کہ کیا لوہار کی بیٹی کا مولوی خاندان\nکے بیٹے سے نکاح ہو سکتا ہے؟ کیا یہ دونوں ایک دوسرے "
+        },
+        {
+          "pdf_page": 243,
+          "printed_page": 242,
+          "snippet": "باب حقوق الزوجين | ۲۴۲\nوقال رسول الله صلى الله عليه وسلم: ملعون من اتى امرأته فى دبرها (رواه احمد وابوداؤد) ﴿۱﴾ لكن اس جریمہ سے نکاح نہیں ٹوٹتا ہے یہ کسی کا مذہب نہیں ہے جب تک مستحل نہ ہو ﴿۲﴾ اور فرج اور ذکر کو چومنا نہ "
+        },
+        {
+          "pdf_page": 364,
+          "printed_page": 363,
+          "snippet": "باب کنایات الطلاق\n۳۶۳\nالهندية ۱: ۴۰۰ وبابتغى الازواج تقع واحدة ان نواها الخ ﴿۱﴾ . وهو الموفق\n”طلاق دے تو تم فری ہو، جوابا کہا میں فری ہوں“ طلاق بائن ہے\nسوال: کیا فرماتے ہیں علماء دین اس مسئلہ کے بارے میں کہ مثلاً زید کا "
+        },
+        {
+          "pdf_page": 485,
+          "printed_page": 484,
+          "snippet": "فصل فی طلاق المکرہ والصبی والمجنون والسکران وغیرهم | ۴۸۴\n\nہے؟ (۲) غصہ کی حالت میں طلاق کا کیا حکم ہے؟ (۳) جبری طور پر طلاق لینے کا کیا حکم ہے؟ بینوا توجروا\nالمستفتی: مولانا شوکت علی اسماعیلہ مردان ...... ۲۹/ صفر ۱۴۰۲ھ\nال"
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": [],
+  "partial_recovered": [
+    {
+      "slug": "mj-4025-fatawa-usmani-vol-4",
+      "mjbz_id": 4025,
+      "total_pages": 554,
+      "recovered_pages": 551,
+      "blocked_pages": [
+        308,
+        309,
+        310
+      ],
+      "reason": "blocked_copyright_filter"
+    },
+    {
+      "slug": "mj-945-fatawa-farediyah-vol-3",
+      "mjbz_id": 945,
+      "total_pages": 593,
+      "recovered_pages": 591,
+      "blocked_pages": [
+        386,
+        387
+      ],
+      "reason": "blocked_copyright_filter"
+    }
+  ]
+}

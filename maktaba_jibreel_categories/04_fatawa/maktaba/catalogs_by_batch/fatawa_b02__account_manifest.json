@@ -1,0 +1,122 @@
+{
+  "batch_id": "FATAWA_BATCH_02_OF_10",
+  "books": {
+    "mj-864-ahsan-ul-fatawa-vol-07": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/AHSAN_UL_FATAWA_VOL_07.pdf",
+      "source_url": "https://drive.google.com/file/d/1WElFiU4alsoxZlYeof7Kd-RZ1EWxeqd2/view",
+      "page_count": 553,
+      "est_pages": 553,
+      "edition_mismatch": false,
+      "total_webp_bytes": 60018572,
+      "status": "rendered"
+    },
+    "mj-3276-ahsan-ul-fatawa-vol-08": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/AHSAN_UL_FATAWA_VOL_08.pdf",
+      "source_url": "https://drive.google.com/file/d/1ayOxs152LU6-lYRySTjE66sII3tU8yxt/view",
+      "page_count": 573,
+      "est_pages": 573,
+      "edition_mismatch": false,
+      "total_webp_bytes": 54922080,
+      "status": "rendered"
+    },
+    "mj-865-ahsan-ul-fatawa-vol-09": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/AHSAN_UL_FATAWA_VOL_09.pdf",
+      "source_url": "https://drive.google.com/file/d/15ffzNs8UEGJgE4Sojcyk0UYRssnDm2A-/view",
+      "page_count": 449,
+      "est_pages": 449,
+      "edition_mismatch": false,
+      "total_webp_bytes": 47473868,
+      "status": "rendered"
+    },
+    "mj-867-imdad-ul-ahkaam-vol-1-part1": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/IMDAD_UL_AHKAAM_VOL_1_Part1.pdf",
+      "source_url": "https://drive.google.com/file/d/1uTpx8HQo5i6JnQzIOH6kP60T2D-cG_U5/view",
+      "page_count": 500,
+      "est_pages": 500,
+      "edition_mismatch": false,
+      "total_webp_bytes": 65340764,
+      "status": "rendered"
+    },
+    "mj-868-imdad-ul-ahkaam-vol-1-part2": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/IMDAD_UL_AHKAAM_VOL_1_Part2.pdf",
+      "source_url": "https://drive.google.com/file/d/16ws9BmGHDGsP6Q-fWRPun5NBxjkG1kNc/view",
+      "page_count": 299,
+      "est_pages": 341,
+      "edition_mismatch": true,
+      "total_webp_bytes": 41115624,
+      "status": "rendered"
+    },
+    "mj-869-imdad-ul-ahkaam-vol-2-part1": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/IMDAD_UL_AHKAAM_VOL_2_Part1.pdf",
+      "source_url": "https://drive.google.com/file/d/10szzWTtWk5ci4cQoCiuW_ae6h22hX8qo/view",
+      "page_count": 500,
+      "est_pages": 497,
+      "edition_mismatch": false,
+      "total_webp_bytes": 66263636,
+      "status": "rendered"
+    },
+    "mj-870-imdad-ul-ahkaam-vol-2-part2": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/IMDAD_UL_AHKAAM_VOL_2_Part2.pdf",
+      "source_url": "https://drive.google.com/file/d/1mTgRiZQRxsctzysWG_9qDiD5VHPEkbbh/view",
+      "page_count": 422,
+      "est_pages": 422,
+      "edition_mismatch": false,
+      "total_webp_bytes": 52573706,
+      "status": "rendered"
+    },
+    "mj-871-imdad-ul-ahkaam-vol-3": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/IMDAD_UL_AHKAAM_VOL_3.pdf",
+      "source_url": "https://drive.google.com/file/d/1x4e9H_QciUjAQmihpugK2emWmaHkkpS_/view",
+      "page_count": 665,
+      "est_pages": 666,
+      "edition_mismatch": false,
+      "total_webp_bytes": 80728426,
+      "status": "rendered"
+    },
+    "mj-872-imdad-ul-ahkaam-vol-4": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/IMDAD_UL_AHKAAM_VOL_4.pdf",
+      "source_url": "https://drive.google.com/file/d/1AI7r-NODEBybh_dt79FUBa3Z9_DOofBM/view",
+      "page_count": 661,
+      "est_pages": 662,
+      "edition_mismatch": false,
+      "total_webp_bytes": 81065504,
+      "status": "rendered"
+    },
+    "mj-873-imdad-ul-fatawa-vol-1": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/IMDAD_UL_FATAWA_VOL_1.pdf",
+      "source_url": "https://drive.google.com/file/d/142krXpJIYDiiEvT7yLKntF1UgGcJCb2A/view",
+      "page_count": 705,
+      "est_pages": 705,
+      "edition_mismatch": false,
+      "total_webp_bytes": 72481936,
+      "status": "rendered"
+    },
+    "mj-874-imdad-ul-fatawa-vol-2": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/IMDAD_UL_FATAWA_VOL_2.pdf",
+      "source_url": "https://drive.google.com/file/d/1PgRnVNyz9FZ1jb508QovUGbS-3-cbBoa/view",
+      "page_count": 705,
+      "est_pages": 705,
+      "edition_mismatch": false,
+      "total_webp_bytes": 75321902,
+      "status": "rendered"
+    },
+    "mj-875-imdad-ul-fatawa-vol-3": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/IMDAD_UL_FATAWA_VOL_3.pdf",
+      "source_url": "https://drive.google.com/file/d/1jq65t9TZ1iOtJQE0jzO1efjVr6Ne3zfo/view",
+      "page_count": 625,
+      "est_pages": 625,
+      "edition_mismatch": false,
+      "total_webp_bytes": 77428448,
+      "status": "rendered"
+    },
+    "mj-876-imdad-ul-fatawa-vol-4": {
+      "pdf_path": "/tmp/maktaba_f02/work/pdfs/IMDAD_UL_FATAWA_VOL_4.pdf",
+      "source_url": "https://drive.google.com/file/d/1egiBqIZlbW0e56bsIL_XVLkeq-UfLSfo/view",
+      "page_count": 689,
+      "est_pages": 689,
+      "edition_mismatch": false,
+      "total_webp_bytes": 99575638,
+      "status": "rendered"
+    }
+  }
+}

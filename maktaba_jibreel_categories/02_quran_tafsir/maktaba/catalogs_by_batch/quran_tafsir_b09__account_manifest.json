@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "QURAN_TAFSIR_BATCH_09_OF_09",
+  "category": "02_quran_tafsir",
+  "generated_at": "2026-12-31T07:03:01Z",
+  "drive_folder_id": "1U1JKlD1X6AEzfnWubq1vImTU1Svn9RpB",
+  "drive_folder_url": "https://drive.google.com/drive/folders/1U1JKlD1X6AEzfnWubq1vImTU1Svn9RpB",
+  "summary": {
+    "total_books_target": 17,
+    "complete_books": 13,
+    "partial_recovered_books": 4,
+    "excluded_books": 4,
+    "deferred_disk_limit_books": 0,
+    "total_pages_rendered": 7424,
+    "total_text_pages": 7170,
+    "total_blank_pages": 49,
+    "total_blocked_pages": 205,
+    "total_chars": 12839367,
+    "total_webp_bytes": 695523734
+  },
+  "audit_metrics": {
+    "missing_pages_complete_books": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0,
+    "toc_hygiene_issues": 0
+  },
+  "complete_slugs": [
+    "mj-3969-qurani-arabic-sekhiya-khulasa-level-01",
+    "mj-3971-qurani-arabic-sekhiya-level-04",
+    "mj-3972-qurani-arabic-sekhiya-khulasa-level-02",
+    "mj-3973-qurani-arabic-sekhiya-khulasa-level-03",
+    "mj-744-lughaat-ul-quran-vol-2",
+    "mj-745-lughaat-ul-quran-vol-3",
+    "mj-746-lughaat-ul-quran-vol-4",
+    "mj-747-lughaat-ul-quran-vol-5",
+    "mj-748-lughaat-ul-quran-vol-6",
+    "mj-750-anwaar-ul-bayaan-vol-1",
+    "mj-751-anwaar-ul-bayaan-vol-2",
+    "mj-752-anwaar-ul-bayaan-vol-3",
+    "mj-753-anwaar-ul-bayaan-vol-4"
+  ],
+  "partial_recovered_slugs": [
+    "mj-1229-qasas-ul-quran-vol-1-2",
+    "mj-1230-qasas-ul-quran-vol-3-4",
+    "mj-1231-al-quran-15-lines-qudrat-ullah-company",
+    "mj-1232-al-quran-16-lines-tajwedi"
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "QURAN_TAFSIR_BATCH_06_OF_09",
+  "category": "02_quran_tafsir",
+  "generated_at": "2026-12-31T05:25:27Z",
+  "total_books": 12,
+  "total_pages": 7776,
+  "total_text_pages": 7522,
+  "total_blank_pages": 4,
+  "total_blocked_pages": 250,
+  "total_chars": 19220740,
+  "total_toc_entries": 3237,
+  "books": [
+    {
+      "slug": "mj-1199-malim-ul-irfan-08",
+      "mjbz_id": "1199",
+      "series": "Ma'alim-ul-Irfan fi Doroos-il-Quran",
+      "vol_num": 8,
+      "title_urdu": "تفسیر معالم العرفان جلد 8 (سورۃ الاعراف مکمل)",
+      "title_english": "Tafseer Ma'alim-ul-Irfan Vol. 8 (Surah Al-A'raf Complete)",
+      "title_arabic": "تفسير معالم العرفان في دروس القرآن المجلد 8 (سورة الأعراف)",
+      "title_roman_urdu": "Tafseer Ma'alim-ul-Irfan Jild 8 (Surah Al-A'raf Mukammal)",
+      "author_urdu": "حضرت مولانا صوفی عبد الحمید سواتی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Sufi Abdul Hameed Swati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دروس القرآن، فاروق گنج، گوجرانوالہ",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 681,
+      "text_pages_count": 521,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 159,
+      "text_char_count": 740030,
+      "toc_count": 659,
+      "page_offset": 0,
+      "total_webp_bytes": 75810656,
+      "source_url": "https://drive.google.com/file/d/1QOJ9EUvzdvU74kXsAtZJLXFeEe5At6YG/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "روزانہ درسِ قرآن پاک\nتفسیر\nسورۃ الاعراف\n(مکمل)\nجلد (۸)\nافادات\nحضرت مولانا صوفی عبد الحمید سواتی دام مجدہم\nخطیب جامع مسجد نور گوجرانوالہ"
+        },
+        {
+          "page_number": 127,
+          "excerpt": "۱۲۷\nپھر جب میرا آخری رسول آ جائے تو اُس پر ایمان لانا اور اُسکی مدد کرنا۔ یہ عالمِ ارواح کی بات ہے۔ اور اسی طرح اُس جہان میں ایک عہد تمام اولادِ آدم سے بھی لیا گیا تھا۔ جسے عہدِ الست کہا جاتا ہے۔ اللہ تعالیٰ نے حضرت آدم "
+        },
+        {
+          "page_number": 280,
+          "excerpt": "۲۸۰\n\nتم مردوں پر شہوت رانی کرتے ہوئے دوڑتے ہو عورتوں کو چھوڑ کر دوسری جگہ موجود ہے کہ اللہ نے تمہارے لیے عورتیں پیدا کی ہیں تا کہ نکاح کر کے اپنے طبعی تقاضے پورے کرو۔ فرمایا تم نے جائز ذریعہ چھوڑ کر غیر فطری طریقہ اختیار"
+        },
+        {
+          "page_number": 414,
+          "excerpt": "۴۱۴\nسے حکومت کرنے کا حق ادا نہیں ہو سکتا۔\n\nہارون علیہ السلام کو وصیت\nبہر حال موسیٰ علیہ السلام نے اپنے بھائی ہارون علیہ السلام سے کہا کہ آپ میرے جانشین بن جائیں وَاَصْلِحْ اور قوم کی اصلاح کی طرف توجہ دینا تاکہ کوئی بگاڑ"
+        },
+        {
+          "page_number": 548,
+          "excerpt": "۵۴۸\nپھر آئے اُن کے بعد نالائق لوگ عربی زبان میں خَلَفَ کا معنی پیچھے آنا ہے اور خَلْفٌ یا خَلُفٌ کا اطلاق نالائق پر ہوتا ہے اور اگر لام کی فتح کے ساتھ خَلَفٌ ہو تو اس کا معنی لائق ہو گا۔ بہرحال یہاں پر یہ لفظ نالائق جانش"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1200-malim-ul-irfan-09",
+      "mjbz_id": "1200",
+      "series": "Ma'alim-ul-Irfan fi Doroos-il-Quran",
+      "vol_num": 9,
+      "title_urdu": "تفسیر معالم العرفان جلد 9 (سورۃ الانفال و سورۃ التوبہ مکمل)",
+      "title_english": "Tafseer Ma'alim-ul-Irfan Vol. 9 (Surah Al-Anfal & At-Tawbah Complete)",
+      "title_arabic": "تفسير معالم العرفان في دروس القرآن المجلد 9 (سورة الأنفال والتوبة)",
+      "title_roman_urdu": "Tafseer Ma'alim-ul-Irfan Jild 9 (Surah Al-Anfal wa At-Tawbah Mukammal)",
+      "author_urdu": "حضرت مولانا صوفی عبد الحمید سواتی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Sufi Abdul Hameed Swati Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دروس القرآن، فاروق گنج، گوجرانوالہ",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 626,
+      "text_pages_count": 624,
+      "blank_pages_count": 2,
+      "blocked_pages_count": 0,
+      "text_char_count": 879179,
+      "toc_count": 678,
+      "page_offset": 0,
+      "total_webp_bytes": 58037878,
+      "source_url": "https://drive.google.com/file/d/1nGab-Sii3SDg4QHB54J56-b8nzMev6Sv/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "روزانہ درس قرآن پاک\n○\nتفسیر\n۱۔ سُورَةُ الْأَنْفَالِ (مکمل)\n۲۔ سُورَةُ التَّوْبَةِ (مکمل)\nجلد : ۹\nافادات\nحضرت مولانا صوفی عبد الحمید سواتی دم مجدہم\nخطیب جامع مسجد نُور\nگوجرانوالہ\nپاکستان"
+        },
+        {
+          "page_number": 126,
+          "excerpt": "۱۲۶\nدین سربلند ہو جائے اور اطاعت ساری کی ساری اللہ تعالیٰ کے لیے\nہو۔ جب تک اہلِ اسلام جہاد پر عمل پیرا رہیں گے، ان کو دنیا میں عزت و\nوقار حاصل رہے گا، جب جہاد کو ترک کر دیں گے تو ذلیل و خوار ہو کر رہ جائیں گے۔\n\nاچھی تعلی"
+        },
+        {
+          "page_number": 252,
+          "excerpt": "۲۵۲\nواعلموا ۱۰                                                                        التوبة ۹\nدرس چہارم ۴                                                                 آیت ۷ تا ۱۱\n\nكَيْفَ يَكُوْنُ لِلْمُشْرِكِيْنَ عَه"
+        },
+        {
+          "page_number": 376,
+          "excerpt": "۳۷۶\nواعلموا ۱۰                                التوبۃ ۹\nدرس ہجدہم ۱۸                             آیت ۴۱ تا ۴۲\n\nانْفِرُوا خِفَافًا وَثِقَالًا وَجَاهِدُوا بِأَمْوَالِكُمْ وَأَنْفُسِكُمْ فِي سَبِيلِ اللَّهِ ۚ ذَٰلِكُمْ خَيْر"
+        },
+        {
+          "page_number": 500,
+          "excerpt": "۵۰۰\nکر حج کے لیے جاتا ہے۔ اس کا مقصد نیکی ہے اور وہ جانور کی حسبِ استطاعت حفاظت بھی کرتا ہے۔ اب اگر وہ سواری ضائع ہو جاتی ہے تو حاجی پر اس کا تاوان نہیں ڈالا جائے گا۔ فرمایا وَاللهُ غَفُوْرٌ رَّحِيْمٌ اللہ تعالیٰ بہت بخش"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1259-tafseer-e-jamalain-vol-1",
+      "mjbz_id": "1259",
+      "series": "Jamalain fi Sharh Jalalain",
+      "vol_num": 1,
+      "title_urdu": "جمالین فی شرح جلالین جلد 1",
+      "title_english": "Jamalain fi Sharh Jalalain Vol. 1",
+      "title_arabic": "جمالين في شرح جلالين المجلد 1",
+      "title_roman_urdu": "Jamalain fi Sharh Jalalain Jild 1",
+      "author_urdu": "حضرت مولانا محمد جمال بلند شہری رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Jamal Bulandshahri Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "زمزم پبلشرز، اردو بازار، کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 649,
+      "text_pages_count": 639,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 10,
+      "text_char_count": 1588842,
+      "toc_count": 388,
+      "page_offset": 1,
+      "total_webp_bytes": 59831368,
+      "source_url": "https://drive.google.com/file/d/1V2cYMWslbT4oa4t4Y2BFCRi12w7sOTxz/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "جَمَالَيْن فِي شَرْح جَلَالَيْن\nجلد اول\nللشيخ عبد الرحمن بن أبي بكر جلال الدين السيوطي 911ھ\nشارح\nحضرت مولانا محمد جمال بلند شہری\nاستاذ دار العلوم دیوبند\nزمزم پبلشرز"
+        },
+        {
+          "page_number": 127,
+          "excerpt": "سُوْرَةُ الْبَقَرَةِ (۲) پارہ ۱ | ۱۲۶ | جَمَالَيْنِ فِيْ شَرْحِ جَلَالَيْنِ (جِلْد اَوَّل)\nجَوَابٌ: عالم سے اس زمانہ کے موجودین مراد ہیں، نہ کہ مطلق موجودین۔\nقَوْلُهٗ: عَدْلٌ، بمعنی، عوض، بدلہ، معاوضہ، انصاف، فدیہ، عِدل "
+        },
+        {
+          "page_number": 253,
+          "excerpt": "سُوْرَةُ الْبَقَرَةِ (۲) پاره ۱\n۲۵۲\nجَمَالَيْنِ فِي شَرْحِ جَلَالَيْنِ (جِلْدُ اَوَّلُ)\n\nنمٹ لیں گے اور یہ ایسا ہی ہے جیسا کہ دوسری آیت وَاللَّهُ يَعْصِمُكَ مِنَ النَّاسِ میں اس سے زیادہ وضاحت کے ساتھ فرما دیا، کہ آپ مخا"
+        },
+        {
+          "page_number": 379,
+          "excerpt": "سُوْرَةُ الْبَقَرَةِ (۲) پاره ۲ | ۳۷۸ | جَمَالَيْنِ فِيْ شَرْحِ جَلَالَيْنِ (جِلْد اَوَّل)\n\nتَحْقِيْقٌ وَ تَرْكِيْبٌ وَ تَسْهِيْلٌ وَ تَفْسِيْرِى فَوَائِدُ\n\nقَوْلُهُ: يُؤْلُوْنَ، (اِیْلَاءٌ) سے جمع مذکر غائب، جو عورتوں س"
+        },
+        {
+          "page_number": 505,
+          "excerpt": "سُوْرَۃُ اٰلِ عِمْرَانَ (۳) پارہ ۳        ۵۰۴        جَمَالِینْ فِی شَرْحِ جَلَالِینْ (جِلْدْ اوّل)\n\nقَوْلُہٗ: الکاف اسم مفعول، اس عبارت کے اضافہ کا مقصد ایک سوال کا جواب ہے۔\nسُؤَالٌ: فَاَنْفُخُ فِیْہِ، فِیْہِ کی ضمیر کَ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1260-tafseer-e-jamalain-vol-2",
+      "mjbz_id": "1260",
+      "series": "Jamalain fi Sharh Jalalain",
+      "vol_num": 2,
+      "title_urdu": "جمالین فی شرح جلالین جلد 2",
+      "title_english": "Jamalain fi Sharh Jalalain Vol. 2",
+      "title_arabic": "جمالين في شرح جلالين المجلد 2",
+      "title_roman_urdu": "Jamalain fi Sharh Jalalain Jild 2",
+      "author_urdu": "حضرت مولانا محمد جمال بلند شہری رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Jamal Bulandshahri Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "زمزم پبلشرز، اردو بازار، کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 522,
+      "text_pages_count": 511,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 10,
+      "text_char_count": 1283385,
+      "toc_count": 373,
+      "page_offset": 1,
+      "total_webp_bytes": 53234822,
+      "source_url": "https://drive.google.com/file/d/1vlVsuPnpt_UAZ_BkTesdh_oQAahcazHW/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "جمالین فی شرح جلالین\nجلد دوم\nللشیخ عبد الرحمٰن بن أبی بکر جلال الدین السیوطی ۹۱۱ھ\nشارح\nحضرت مولانا محمد جمال بلند شہری\nأستاذ دار العلوم دیوبند\nزمزم پبلشرز"
+        },
+        {
+          "page_number": 104,
+          "excerpt": "جَمَالَيْنِ فِيْ شَرْحِ جَلَالَيْنِ (جِلْد دُوَم) | ۱۰۳ | سورة النساء (۴) پاره ۵\n\nساتھ اپنی صنعت میں محمود ہے اور اللہ کے اختیار میں ہے زمین اور آسمان میں جو کچھ بھی ہے اس کو مکرر ذکر کیا ہے موجبات تقویٰ کی تاکید کے لئے،"
+        },
+        {
+          "page_number": 206,
+          "excerpt": "جمالین فی شرح جلالین (جلد دوم)\n۲۰۵\nسورۃ المائدہ ۵ پارہ ۶\nشان نزول:\n\nتفسیر ابن جریر اور تفسیر ابو الشیخ ابن حبان میں حضرت عبداللہ بن عباس رضی اللہ تعالیٰ عنہما سے روایت ہے کہ بعض یہودی ظاہر میں تو مسلمان ہو گئے تھے مگر با"
+        },
+        {
+          "page_number": 308,
+          "excerpt": "سورۂ انعام (۶) پارہ ۸ | ۳۰۷ | جَمَالَيْنِ فِيْ شَرْحِ جَلَالَيْنِ (جِلْد دَوُم)\nمومنین کو رویت باری ہوگی۔\nقَوْلُهٗ: وقيل المراد تحيط بِهٖ، اور اگر لا تدرکہ الابصار سے عدم احاطہ مراد ہو تو اس صورت میں مخصوص نہ ہوگا، بلکہ "
+        },
+        {
+          "page_number": 420,
+          "excerpt": "جَمَالَيْنِ فِيْ شَرْحِ جَلَالَيْنِ (جِلْدٌ دُوَمُ) ۴۱۹ سُوْرَةُ اعراف (۷) پاره ۹\n\nوغيره وَالَّذِيْنَ عَمِلُوا السَّيِّاٰتِ ثُمَّ تَابُوْا رجعُوا عنها مِنْ بَعْدِهَا وَاٰمَنُوْا باللهِ اِنَّ رَبَّكَ مِنْ بَعْدِهَا اى الت"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1261-tafseer-e-jamalain-vol-3",
+      "mjbz_id": "1261",
+      "series": "Jamalain fi Sharh Jalalain",
+      "vol_num": 3,
+      "title_urdu": "جمالین فی شرح جلالین جلد 3",
+      "title_english": "Jamalain fi Sharh Jalalain Vol. 3",
+      "title_arabic": "جمالين في شرح جلالين المجلد 3",
+      "title_roman_urdu": "Jamalain fi Sharh Jalalain Jild 3",
+      "author_urdu": "حضرت مولانا محمد جمال بلند شہری رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Jamal Bulandshahri Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "زمزم پبلشرز، اردو بازار، کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 553,
+      "text_pages_count": 553,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1366211,
+      "toc_count": 366,
+      "page_offset": -1,
+      "total_webp_bytes": 60545034,
+      "source_url": "https://drive.google.com/file/d/1yow067A_8Q5Wo-WOyHfPH5tWAG8haiEh/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "جَمَالَيْنِ\nفی شرح\nجَلَالَيْنِ\nجلد سوم\nللشيخ عبد الرحمن بن أبي بكر جلال الدين السيوطي - ٩١١ھ\nشارح\nحضرت مولانا محمد جمال بلند شہری\nأستاذ دار العلوم دیوبند\nزمزم پبلشرز"
+        },
+        {
+          "page_number": 111,
+          "excerpt": "جمالین فی شرح جلالین (جلد سوم) | ۱۱۲ | سُوْرَةُ التَّوْبَةِ (۹) پارہ ۱۱\n\nاللہ اپنی مخلوق کے حالات سے بخوبی واقف اور ان کے معاملات میں حکمت والا ہے۔\n\nتَحْقِیْقٌ وَّتَرْکِیْبٌ وَّتَسْہِیْلٌ وَّتَفْسِیْرِیْ فَوَائِدُ\n\nقَوْل"
+        },
+        {
+          "page_number": 221,
+          "excerpt": "سُوْرَةُ هُوْدٍ (١١) پاره ١٢ | ٢٢٢ | جَمَالَيْنِ فِيْ شَرْحِ جَلَالَيْنِ (جِلْدَ سُوْم)\n\nاس بوڑھے جوڑے کو دی۔\n\nاہلِ بیت میں بیوی بھی شامل ہے :\nحضرت ابراہیم علیہ الصلاۃ والسلام کی اہلیہ محترمہ حضرت سارہ کو فرشتوں نے اہلِ "
+        },
+        {
+          "page_number": 331,
+          "excerpt": "سُوْرَۃُ الرَّعْد (۱۳) پارہ ۱۳        ۳۳۲        جَمَالِینْ فِی شَرْحِ جَلَالِینْ (جِلْدْ سُوْم)\n\nتَحْقِیْق و تَرْکِیْب و تَسْہِیْل و تَفْسِیْرِی فَوَائِد\n\nقَوْلُہٗ: ھَلَّا، لَوْلَا کی تفسیر ھَلَّا سے کر کے اشارہ کر دیا "
+        },
+        {
+          "page_number": 441,
+          "excerpt": "۴۴۲\nسُوْرَةُ النَّحْلِ (۱۶) پاره ۱۴ | جمالین فی شرح جلالین (جلد سوم)\nفانه عبد الله تعالى لَا يَقْدِرُ عَلٰى شَيْءٍ لعدم ملكه وَمَنْ نكرة موصوفة اى حرًّا رَّزَقْنٰهُ مِنَّا رِزْقًا حَسَنًا فَهُوَ يُنْفِقُ مِنْهُ سِرًّا وّ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1262-tafseer-e-jamalain-vol-4",
+      "mjbz_id": "1262",
+      "series": "Jamalain fi Sharh Jalalain",
+      "vol_num": 4,
+      "title_urdu": "جمالین فی شرح جلالین جلد 4",
+      "title_english": "Jamalain fi Sharh Jalalain Vol. 4",
+      "title_arabic": "جمالين في شرح جلالين المجلد 4",
+      "title_roman_urdu": "Jamalain fi Sharh Jalalain Jild 4",
+      "author_urdu": "حضرت مولانا محمد جمال بلند شہری رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Jamal Bulandshahri Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "زمزم پبلشرز، اردو بازار، کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 643,
+      "text_pages_count": 613,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 30,
+      "text_char_count": 1579357,
+      "toc_count": 7,
+      "page_offset": 1,
+      "total_webp_bytes": 74607614,
+      "source_url": "https://drive.google.com/file/d/1XAXgMufi_a54MeZcWIORkqPfYgBYIDmC/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "جَمَالَيْن\nفي شرح\nجَلالَيْن\nجُلْد چَہَارُم\nللشيخ عبد الرحمن بن أبي بكر جلال الدين السيوطي م ۹۱۱ھ\nشارح\nحضرت مولانا محمد جمال بلند شہری\nأستاذ دار العلوم دیوبند\nزمزم پبلشرز"
+        },
+        {
+          "page_number": 133,
+          "excerpt": "جمالین شرح اردو جلالین | ۱۳۲ | سورة مريم (۱۹) پ ۱۶\n\nجعلنی کی تفسیر کرنے کا مقصد یہ بتانا ہے کہ جعلنی گو ماضی کا صیغہ ہے مگر مراد استقبال ہے۔\n\nتفسیر و تشریح\nفَكُلِیْ وَاشْرَبِیْ الخ یہاں یہ بات قابل لحاظ ہے کہ حضرت مریم ک"
+        },
+        {
+          "page_number": 255,
+          "excerpt": "جمالین شرح اردو جلالین | ۲۵۴ | سورۃ الأنبیاء (۲۱) پ ۱۷\nسکیں اصل بات یہ ہے کہ پشتہا پشت سے یہ لوگ بے فکری کی زندگی گزار رہے ہیں کوئی جھٹکا عذاب الٰہی کا نہیں لگا جس کی وجہ سے مغرور اور غفلت کے نشہ میں چور ہو کر حق تعالیٰ "
+        },
+        {
+          "page_number": 397,
+          "excerpt": "جمالین شرح اردو جلالین ۳۹۶ سورة النور (۲۴) ۱۸/پ\n\nآنحضرت صلی اللہ علیہ وسلم کو ان چرچوں سے بیحد صدمہ تھا، تقریباً ایک مہینہ تک یہی چرچا رہا، مگر حضرت عائشہ صدیقہ اس سے بالکل بے خبر تھیں، اسی دوران حضرت عائشہ بیمار ہو گئیں"
+        },
+        {
+          "page_number": 519,
+          "excerpt": "جمالین شرح اردو جلالین | ۵۱۸ | سورة الشعراء (۲۶) ۱۹ پ\n\nہے قوم کی تصغیر قُوَيْمَةٌ آتی ہے اس سے بھی معلوم ہوتا ہے کہ لفظ قوم معنی کے اعتبار سے مؤنث ہے، یہی حال ہر اس اسم جمع کا ہے جس کا واحد نہیں ہے جیسے رَهْطٌ اور نَفَرٌ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1263-tafseer-e-jamalain-vol-5",
+      "mjbz_id": "1263",
+      "series": "Jamalain fi Sharh Jalalain",
+      "vol_num": 5,
+      "title_urdu": "جمالین فی شرح جلالین جلد 5",
+      "title_english": "Jamalain fi Sharh Jalalain Vol. 5",
+      "title_arabic": "جمالين في شرح جلالين المجلد 5",
+      "title_roman_urdu": "Jamalain fi Sharh Jalalain Jild 5",
+      "author_urdu": "حضرت مولانا محمد جمال بلند شہری رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Jamal Bulandshahri Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "زمزم پبلشرز، اردو بازار، کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 601,
+      "text_pages_count": 591,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 10,
+      "text_char_count": 1541805,
+      "toc_count": 248,
+      "page_offset": 1,
+      "total_webp_bytes": 63488868,
+      "source_url": "https://drive.google.com/file/d/1c_Ro02R_SLDJVDVAemLAVhxhhxj2wm0P/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "جَمَالَيْنِ\nفی شرح\nجَلَالَيْنِ\nجِلْدِ پَنْجُم\nللشيخ عبد الرحمن بن أبي بكر جلال الدين السيوطي - ٩١١ھ\nشارح\nحضرت مولانا محمد جمال بلند شہری\nأستاذ دار العلوم دیوبند"
+        },
+        {
+          "page_number": 128,
+          "excerpt": "جَمَالَيْنِ فِي شَرْحِ جَلَالَيْنِ (جِلْدُ پَنْجُم) | ۱۲۷ | سُوْرَةُ الْأَحْزَابِ (٣٣) پاره ٢١\n\nلکڑی لیکر اس یہودی کے سر پر اس زور سے ماری کہ اس کا سر پھٹ گیا، اور حضرت حسان سے فرمایا یہ مرد ہے اور میں عورت ہوں اس لئے می"
+        },
+        {
+          "page_number": 245,
+          "excerpt": "سُوْرَةُ الْفَاطِر (۳۵) پاره ۲۲\n۲۴۴\nجَمَالِیْنْ فِیْ شَرْحِ جَلَالِیْنْ (جِلْدْ پَنْجُم)\n\nہی کیا اور یہ سب کچھ ایمان کے مقابلہ میں سرکشی اور بری تدبیروں کی وجہ سے ہوا، لوگ مکر و حیلہ کرتے ہیں مگر یہ نہیں جانتے کہ بری تدب"
+        },
+        {
+          "page_number": 362,
+          "excerpt": "۳۶۱\nجَمَالَيْنِ فِي شَرْحِ جَلَالَيْنِ (جِلْدٌ پَنْجُمْ) | سُوْرَةُ صٓ (۳۸) پاره ۲۳\n\nبیان کیا گیا ہے، اس تفسیر کا خلاصہ یہ ہے کہ حضرت سلیمان علیہ الصلوٰۃ والسلام کے سامنے جہادی گھوڑے معائنہ کے لئے پیش کئے گئے، حضرت سلیما"
+        },
+        {
+          "page_number": 479,
+          "excerpt": "۴۷۸\nسُوْرَةُ فُصِّلَتْ (۴۱) پاره ۲۴ | جَمَالَيْنِ فِي شَرْحِ جَلَالَيْنِ (جِلْدٌ پَنْجُمْ)\n\nکسی چیز میں نحوست کا مطلب:\nاصول اسلام اور احادیث سے ثابت ہے کہ دن ورات میں کوئی بھی منحوس نہیں، تو پھر قوم عاد پر طوفان باد کے ا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1264-tafseer-e-jamalain-vol-6",
+      "mjbz_id": "1264",
+      "series": "Jamalain fi Sharh Jalalain",
+      "vol_num": 6,
+      "title_urdu": "جمالین فی شرح جلالین جلد 6",
+      "title_english": "Jamalain fi Sharh Jalalain Vol. 6",
+      "title_arabic": "جمالين في شرح جلالين المجلد 6",
+      "title_roman_urdu": "Jamalain fi Sharh Jalalain Jild 6",
+      "author_urdu": "حضرت مولانا محمد جمال بلند شہری رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Jamal Bulandshahri Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "زمزم پبلشرز، اردو بازار، کراچی",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 737,
+      "text_pages_count": 706,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 31,
+      "text_char_count": 1743930,
+      "toc_count": 339,
+      "page_offset": 0,
+      "total_webp_bytes": 77245456,
+      "source_url": "https://drive.google.com/file/d/1PHnAele7mADiIJmgRKX8FHahz8ouIjX8/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "جمالین فی شرح جلالین\nجلد ششم\nللشیخ عبد الرحمن بن ابی بکر جلال الدین السیوطی - ۹۱۱ھ\nشارح: حضرت مولانا محمد جمال بلند شہری\nاستاذ دارالعلوم دیوبند\nزمزم پبلشرز"
+        },
+        {
+          "page_number": 142,
+          "excerpt": "جمالین فی شرح جلالین (جلد ششم) | ۱۴۲ | سُورَةُ ق (۵۰) پاره ۲۶\nتَفْسِيْرٌ وَتَشْرِيْح\nربط آیات:\nسابقہ آیات میں منکرین حشر و نشر اور مردوں کے زندہ ہونے کو بعید از عقل و امکان کہنے والوں کے شبہات کا ازالہ تھا، آیات مذکورہ م"
+        },
+        {
+          "page_number": 283,
+          "excerpt": "جمالین فی شرح جلالین (جلد ششم) | ۲۸۳ | سُوْرَةُ الْحَدِیْدِ (۵۷) پاره ۲۷\n[حاشیہ:] ع ۲ ۱۸\nفِی الصَّادِ اِی الَّذِیْنَ تَصَدَّقُوْا وَالْمُصَّدِّقٰتِ اللّٰاتِیْ تَصَدَّقْنَ وَفِی قِرَاءَةٍ بِتَخْفِیْفِ الصَّادِ فِیْهِمَا م"
+        },
+        {
+          "page_number": 434,
+          "excerpt": "سُوْرَةُ التَّحْرِيْمِ (۶۶) پاره ۲۸\n۴۳۴\nجَمَالَيْنِ فِي شَرْحِ جَلَالَيْنِ (جِلْدُ شَشُم)\nبعض روایات حدیث میں ہے کہ حضرت حفصہ رضی اللہ تعالیٰ عنہا کے راز فاش کرنے پر رسول اللہ صلی اللہ علیہ وسلم نے ان کو طلاق دینے کا ارا"
+        },
+        {
+          "page_number": 591,
+          "excerpt": "جمالین فی شرح جلالین (جلد ششم) | ۵۹۱ | سُوْرَةُ الْاِنْشِقَاقِ (۸۴) پاره ۳۰\nقَوْلُہٗ : یَدْعُوْا ثُبُوْرًا ای یَتَمَنَّاہ، موت کو پکارنے کا مطلب ہے موت کی تمنا کرنا اس لئے کہ لا یعقل کو نداء تمنا ہی ہوتی ہے۔\nقَوْلُہٗ : ف"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1265-dars-e-quraan-vol-1",
+      "mjbz_id": "1265",
+      "series": "Dars-e-Quraan",
+      "vol_num": 1,
+      "title_urdu": "درس قرآن جلد 1 (پارہ 1 تا 5)",
+      "title_english": "Dars-e-Quraan Vol. 1 (Juz 1-5)",
+      "title_arabic": "درس القرآن المجلد 1 (الجزء 1-5)",
+      "title_roman_urdu": "Dars-e-Quraan Jild 1 (Para 1-5)",
+      "author_urdu": "حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Hakeem-ul-Ummat Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارہ تالیفات اشرفیہ، چوک فوارہ، ملتان، پاکستان",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 669,
+      "text_pages_count": 669,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1939463,
+      "toc_count": 53,
+      "page_offset": 9,
+      "total_webp_bytes": 107602080,
+      "source_url": "https://drive.google.com/file/d/1a_eYRMQ5eeFFgIY3PxbPNZOymZtRb41_/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "جدید ایڈیشن\nقرآن کریم کے معانی و مطالب سے واقف کرانے کیلئے\nبامحاورہ اور لفظی ترجمہ کے ساتھ آسان تعلیمی\n\nدرسِ قرآن\nپارہ ۱ تا ۵\n\nسرکارِ دو عالم صلی اللہ علیہ وسلم نے ارشاد فرمایا\nحضرت ابوذر رضی اللہ عنہ سے فرمایا: اے ابوذر"
+        },
+        {
+          "page_number": 134,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۵۶ | ۱۲۵ | سورۃ البقرہ پارہ-۱\n\nاَعُوْذُ بِاللهِ مِنَ الشَّیْطٰنِ الرَّجِیْمِ بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِیْمِ\n\nوَاِذِ ابْتَلٰٓی اِبْرٰهٖمَ رَبُّهٗ بِکَلِمٰتٍ فَاَتَمَّهُنَّ ؕ قَالَ اِنِّیْ "
+        },
+        {
+          "page_number": 268,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۱۰۹ | ۲۵۹ | سورۃ بقرہ پارہ - ۲\nاَعُوْذُ بِاللّٰهِ مِنَ الشَّيْطٰنِ الرَّجِيْمِ بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ\n\nفَاِنْ خِفْتُمْ فَرِجَالًا اَوْ رُكْبَانًا ۚ فَاِذَآ اَمِنْتُمْ فَاذْكُرُ"
+        },
+        {
+          "page_number": 402,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۱۲۰ | ۳۹۳ | سُوْرَةُ آلِ عِمْرٰنَ : پاره ۳\n\nوَلٰكِنْ كُوْنُوْا رَبّٰنِيّٖنَ بِمَا كُنْتُمْ تُعَلِّمُوْنَ الْكِتٰبَ وَ بِمَا كُنْتُمْ تَدْرُسُوْنَ ۝ وَ لَا يَاْمُرُكُمْ\nولیکن کہے گا کہ تم لوگ ال"
+        },
+        {
+          "page_number": 536,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۵۷ | ۵۲۷ | سورة النساء پارہ - ۴\n\nسے کام لے کر معافی فرما دے تو یہ اس کا احسان ہے مگر وعدہ اور ذمہ داری صرف پہلی ہی صورت میں ہے باقی میں نہیں۔ تو اس قبولیت توبہ کی بشارت سن لینے کے بعد ہم پر لاز"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1266-dars-e-quraan-vol-4",
+      "mjbz_id": "1266",
+      "series": "Dars-e-Quraan",
+      "vol_num": 4,
+      "title_urdu": "درس قرآن جلد 4 (پارہ 16 تا 20)",
+      "title_english": "Dars-e-Quraan Vol. 4 (Juz 16-20)",
+      "title_arabic": "درس القرآن المجلد 4 (الجزء 16-20)",
+      "title_roman_urdu": "Dars-e-Quraan Jild 4 (Para 16-20)",
+      "author_urdu": "حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Hakeem-ul-Ummat Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارہ تالیفات اشرفیہ، چوک فوارہ، ملتان، پاکستان",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 681,
+      "text_pages_count": 681,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 2112741,
+      "toc_count": 59,
+      "page_offset": 1,
+      "total_webp_bytes": 107631334,
+      "source_url": "https://drive.google.com/file/d/1VdrYo11w_AtsxDY7i0gbfMaGy5WwBDq9/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "جدید ایڈیشن\nقرآن کریم کے معانی و مطالب سے واقف کرانے کیلئے\nبامحاورہ اور لفظی ترجمہ کے ساتھ آسان تعلیمی\n\nدرسِ قرآن\nپارہ ۱۶ تا ۲۰\n\nسرکارِ دو عالم صلی اللہ علیہ وسلم نے ارشاد فرمایا\nحضرت ابوذر رضی اللہ عنہ سے فرمایا: اے ابو"
+        },
+        {
+          "page_number": 136,
+          "excerpt": "تعلیمی درس قرآن.... سبق - ۵۴ | ۱۳۵ | سورۃ طٰہٰ پاره - ۱۶\nوَلَوْلَا كَلِمَةٌ سَبَقَتْ مِنْ رَّبِّكَ لَكَانَ لِزَامًا وَّاَجَلٌ مُّسَمًّى ﴿۱۲۹﴾ فَاصْبِرْ عَلٰى مَا يَقُوْلُوْنَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوْعِ ال"
+        },
+        {
+          "page_number": 272,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۵۲ | ۲۷۱ | سورۃ الحج پاره - ۱۷\n\nيٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوا ارْكَعُوْا وَاسْجُدُوْا وَاعْبُدُوْا رَبَّكُمْ وَافْعَلُوا الْخَيْرَ لَعَلَّكُمْ\nاے ایمان والو تم رکوع کیا کرو اور سجدہ کیا کرو ا"
+        },
+        {
+          "page_number": 408,
+          "excerpt": "تعلیمی درس قرآن .... سبق ۔ ۴۷ | ۴۰۷ | سورة الفرقان پارہ ۔ ۱۸\n\nفرشتہ خصلت ہونا چاہئے کہ جو نہ کھائے پئے اور نہ کسی ضرورت کے لئے بازاروں میں آئے جائے۔ رسول کے ساتھ کوئی آسمانی خزانہ ہونا چاہئے یا کوئی ایسا باغ ہو کہ طرح طر"
+        },
+        {
+          "page_number": 544,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۴۵ | ۵۴۳ | سورۃ النمل پارہ-۱۹\n\nحضرت سلیمان علیہ السلام نے اپنی شان نبوت اور قدرت الٰہی دکھانے کی غرض سے بلقیس ملکہ سبا کا تخت شاہی اپنے دربار میں منگوا لیا اور بلقیس کی عقل آزمانے کے لئے کہ صحت"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1267-dars-e-quraan-vol-5",
+      "mjbz_id": "1267",
+      "series": "Dars-e-Quraan",
+      "vol_num": 5,
+      "title_urdu": "درس قرآن جلد 5 (پارہ 21 تا 25)",
+      "title_english": "Dars-e-Quraan Vol. 5 (Juz 21-25)",
+      "title_arabic": "درس القرآن المجلد 5 (الجزء 21-25)",
+      "title_roman_urdu": "Dars-e-Quraan Jild 5 (Para 21-25)",
+      "author_urdu": "حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Hakeem-ul-Ummat Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارہ تالیفات اشرفیہ، چوک فوارہ، ملتان، پاکستان",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 673,
+      "text_pages_count": 673,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 2114315,
+      "toc_count": 9,
+      "page_offset": 1,
+      "total_webp_bytes": 113482474,
+      "source_url": "https://drive.google.com/file/d/1luE8-gOs5swIhVHCvoaioJfuAlZgqpwo/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "جدید ایڈیشن\nقرآن کریم کے معانی و مطالب سے واقف کرانے کیلئے\nبا محاورہ اور لفظی ترجمہ کے ساتھ آسان تعلیمی\nدرس قرآن\nپارہ ۲۱ تا ۲۵\nسرکار دو عالم صلی اللہ علیہ وسلم نے ارشاد فرمایا\nحضرت ابوذر رضی اللہ عنہ سے فرمایا: اے ابوذر!"
+        },
+        {
+          "page_number": 134,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۴۴ | ۱۳۳ | سورۃ الاحزاب پارہ - ۲۱\n\nتفسیر و تشریح:۔ گذشتہ آیات میں مومنین مخلصین کے مقابلہ میں منافقین کی حالت جنگ احزاب کے موقع پر بیان کی گئی تھی۔ اسلام اور مسلمانوں کے بڑھتے ہوئے غلبہ و اثرات"
+        },
+        {
+          "page_number": 268,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۳۹ | ۲۶۷ | سورۃ فاطر پارہ - ۲۲\n\nتھا) یہ خطاب اگرچہ کفار کو ہے مگر مقصود سب کو سنانا ہے اس لئے کہ اصل علت غفلت ہے جس میں دوسرے بھی شریک ہیں اگرچہ مراتب غفلت میں فرق ہے تا کہ سب سن لیں اور متنبہ "
+        },
+        {
+          "page_number": 402,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۳۸ | ۴۰۱ | سورة الزمر پاره-۲۳\n\nاِنْ تَكْفُرُوْا فَاِنَّ اللّٰهَ غَنِيٌّ عَنْكُمْ وَلَا يَرْضٰى لِعِبَادِهِ الْكُفْرَ ۚ وَاِنْ تَشْكُرُوْا يَرْضَهُ لَكُمْ ۭ\nاگر تم کفر کرو گے تو خدا تعالیٰ تمہار"
+        },
+        {
+          "page_number": 537,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۱ | ۵۳۶ | سورة حٰمٓ السجده پارہ-۲۵\n\nمیری تدبیر لیاقت اور فضیلت سے یونہی ہونا چاہئے تھا اور اب عیش و آرام کے نشہ میں ایسا مخمور ہوتا ہے کہ آئندہ بھی کسی مصیبت اور تکلیف پیش آنے کا خطرہ نہیں رہتا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1268-dars-e-quraan-vol-6",
+      "mjbz_id": "1268",
+      "series": "Dars-e-Quraan",
+      "vol_num": 6,
+      "title_urdu": "درس قرآن جلد 6 (پارہ 26 تا 30)",
+      "title_english": "Dars-e-Quraan Vol. 6 (Juz 26-30)",
+      "title_arabic": "درس القرآن المجلد 6 (الجزء 26-30)",
+      "title_roman_urdu": "Dars-e-Quraan Jild 6 (Para 26-30)",
+      "author_urdu": "حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Hakeem-ul-Ummat Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارہ تالیفات اشرفیہ، چوک فوارہ، ملتان، پاکستان",
+      "category": "02_quran_tafsir",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 741,
+      "text_pages_count": 741,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 2331482,
+      "toc_count": 58,
+      "page_offset": 1,
+      "total_webp_bytes": 114413482,
+      "source_url": "https://drive.google.com/file/d/1KnjfEX87-Xg5bal9iyxcER51gSqu-F3j/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "جدید ایڈیشن\nقرآن کریم کے معانی و مطالب سے واقف کرانے کیلئے با محاورہ اور لفظی ترجمہ کے ساتھ آسان تعلیمی\nدرسِ قرآن\nپارہ ۲۶ تا ۳۰\nسرکار دو عالم صلی اللہ علیہ وسلم نے ارشاد فرمایا\nحضرت ابوذر رضی اللہ عنہ سے فرمایا: اے ابوذر"
+        },
+        {
+          "page_number": 149,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۸ | ۱۴۸ | سورۃ الطّور پارہ-۲۷\n\nکلام میں تمیز بھی نہیں کر سکتے۔ تو کیسے عقلمند ہیں۔ حقیقت یہ ہے کہ دل میں سمجھتے سب کچھ ہیں محض شرارت اور ضد و عناد سے باتیں بناتے ہیں۔ ان منکرین کا کیا یہ خیال ہ"
+        },
+        {
+          "page_number": 297,
+          "excerpt": "تعلیمی درس قرآن.... سبق - ۱۶ | ۲۹۶ | سورة الحشر پاره-۲۸\n\nفرماتا ہے۔\nآٹھویں صفت بیان فرمائی گئی العزیز زبردست ہے یعنی وہ ایسی زبردست ہستی ہے جس کے مقابلہ میں کوئی سر نہ اٹھا سکتا ہو۔ جس کے آگے سب بے بس اور بے زور ہوں۔\nنوی"
+        },
+        {
+          "page_number": 445,
+          "excerpt": "تعلیمی درس قرآن ۔۔۔ سبق - ۲۸ | ۴۴۴ | سورة الجن پاره - ۲۹\n\nاللہ بن مسعودؓ کا بیان ہے کہ میرے سوا اور کوئی ساتھ نہیں گیا۔ ہم چل دیئے۔ رسول اللہ صلی اللہ علیہ وسلم ایک گھاٹی میں داخل ہو گئے اور میرے گردا گرد ہاتھ سے ایک لکی"
+        },
+        {
+          "page_number": 593,
+          "excerpt": "تعلیمی درس قرآن .... سبق - ۲۹ | ۵۹۲ | سورۃ البروج پارہ-۳۰\n\nاِنَّ بَطْشَ رَبِّكَ لَشَدِيْدٌؕ اِنَّهٗ هُوَ يُبْدِئُ وَيُعِيْدُۚ وَهُوَ الْغَفُوْرُ الْوَدُوْدُۙ ذُو الْعَرْشِ\nآپ کے رب کی داروگیر بڑی سخت ہے۔ وہی پہلی بار بھی"
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": [],
+  "partial_recovered": []
+}

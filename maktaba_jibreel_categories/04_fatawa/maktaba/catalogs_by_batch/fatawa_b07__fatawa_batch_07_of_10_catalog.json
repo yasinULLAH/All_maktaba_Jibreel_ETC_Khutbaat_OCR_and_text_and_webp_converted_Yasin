@@ -1,0 +1,708 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "FATAWA_BATCH_07_OF_10",
+  "category": "04_fatawa",
+  "generated_at": "2026-12-31T08:23:24Z",
+  "drive_folder_id": "1wVO_t_cC14Fjzmpf6A2O9qbZ9p_DLl3c",
+  "drive_folder_url": "https://drive.google.com/drive/folders/1wVO_t_cC14Fjzmpf6A2O9qbZ9p_DLl3c",
+  "summary": {
+    "total_books": 12,
+    "total_pages": 7741,
+    "total_text_pages": 7740,
+    "total_blank_pages": 1,
+    "total_blocked_pages": 0,
+    "total_text_chars": 12588517,
+    "total_toc_entries": 4229,
+    "total_webp_bytes": 635152976,
+    "total_webp_mb": 605.73
+  },
+  "books": [
+    {
+      "slug": "mj-4688-fatawa-qasmiyah-vol-26",
+      "mjbz_id": "4688",
+      "series": "فتاوی قاسمیہ",
+      "vol_num": 26,
+      "title_urdu": "فتاوی قاسمیہ جلد 26",
+      "title_english": "Fatawa Qasmiyah Volume 26 (Master Index)",
+      "title_arabic": "فتاوى قاسمية المجلد السادس والعشرون (فهارس مسائل)",
+      "title_roman_urdu": "Fatawa Qasmiyah Jild 26",
+      "author_urdu": "حضرت مولانا مفتی شبیر احمد القاسمی حفظہ اللہ",
+      "author_english": "Hazrat Maulana Mufti Shabbir Ahmad Qasmi Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "مکتبہ اشرفیہ، دیوبند، ضلع سہارنپور، الہند (Ashrafi Book Depot, Deoband, India)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی قاسمیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 650,
+      "text_pages_count": 650,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 797825,
+      "toc_count": 129,
+      "page_offset": 0,
+      "total_webp_bytes": 46581650,
+      "total_webp_mb": 44.42,
+      "source_url": "https://drive.google.com/file/d/1nTPgecyMO0bbARJRf4e-hMXnXw1ii6Ay/view?usp=drivesdk",
+      "book_json": "books/mj-4688-fatawa-qasmiyah-vol-26/book.json",
+      "full_text": "books/mj-4688-fatawa-qasmiyah-vol-26/full_text.txt",
+      "cover_image": "books/mj-4688-fatawa-qasmiyah-vol-26/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": 1,
+          "snippet": "فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَآئِفَةٌ لِيَتَفَقَّهُوا فِيْ الدِّيْنِ فتاویٰ قاسمیہ منتخب فتاویٰ حضرت مولانا مفتی شبیر احمد القاسمی خادم الافتاء و الحدیث جامعہ قاسمیہ مدرسہ شاہی مرادآباد، الہند (جلد ۲۶) المجلد السادس و العش"
+        },
+        {
+          "page_number": 163,
+          "printed_page": 163,
+          "snippet": "فتاویٰ قاسمیہ\t۱۶۳\tجلد-۲۵ ۲۵۶۴ ظہر اور عصر میں سری قرأت کی حکمت ... ۱۸۵ ۲۵۶۵ جمعہ میں جہراً اور ظہر میں سراً قرأت کرنے کی وجہ؟ ... ۱۸۶ ۲۵۶۶ ایک رکعت میں مختلف روایتوں میں قرأت کرنا ... ۱۸۷ ۲۵۶۷ فرض نماز میں قرأت سبعہ کرنا ... ۱۸۸ ۲۵۶۸ فرض کی"
+        },
+        {
+          "page_number": 325,
+          "printed_page": 325,
+          "snippet": "فتاویٰ قاسمیہ    ۳۲۵    جلد-۲۵ ۵۵۸۱    بہو سے زنا بالجبر پر کوئی گواہ نہ ہو تو کیا حکم ہے؟ ....... ۳۳۲ ۵۵۸۲    خسر منکر اور عورت کے پاس شرعی گواہ نہیں ہے تو کیا حکم ہے؟ .. ۳۳۳ ۵۵۸۳    عورت کے دعویٰ اور خسر و اہل محلّہ کے انکار سے حرمت مصاہر"
+        },
+        {
+          "page_number": 488,
+          "printed_page": 488,
+          "snippet": "فتاویٰ قاسمیہ | ۴۸۸ | جلد- ۲۵ ۸۷۲۷ | پھل آنے سے پہلے فروخت کئے گئے باغوں کے پھلوں کا حکم | ۴۷۷ ۸۷۲۸ | پھلوں کی فروختگی میں پہلا عقد فاسد ہونے کے بعد دیگر عقود کا صحیح ہو جانا | ۴۷۹ ۸۷۲۹ | ”بیع عرایا“ کی تفسیر میں ائمہ حدیث اور فقہاء کا اختل"
+        },
+        {
+          "page_number": 650,
+          "printed_page": 650,
+          "snippet": "فتاویٰ قاسمیہ    ۶۵۰    جلد-۲۵ ۱۱۵۹۲    مرحوم کے ترکہ کی تقسیم اور اس کے زیورات وغیرہ میں زکوٰۃ کا حکم ... ۶۱۹ ۱۱۵۹۳    تقسیم ترکہ سے متعلق چند سوالات کے جوابات ... ۶۲۰ ۱۱۵۹۴    تقسیم ترکہ کے ایک مسئلہ کی وضاحت ... ۶۲۴ ۱۱۵۹۵    مرحوم کی بیو"
+        }
+      ]
+    },
+    {
+      "slug": "mj-948-fatawa-mahmoodiah-vol-01",
+      "mjbz_id": "948",
+      "series": "فتاوی محمودیہ",
+      "vol_num": 1,
+      "title_urdu": "فتاوی محمودیہ جلد 1",
+      "title_english": "Fatawa Mahmoodiah Volume 1",
+      "title_arabic": "فتاوى محمودية المجلد الأول",
+      "title_roman_urdu": "Fatawa Mahmoodiah Jild 1",
+      "author_urdu": "فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Faqih-ul-Ummat Hazrat Maulana Mufti Mahmood Hasan Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دارالافتاء جامعہ فاروقیہ کراچی (Darul Ifta Jamia Farooqia, Karachi)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی محمودیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 713,
+      "text_pages_count": 713,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1229528,
+      "toc_count": 355,
+      "page_offset": 1,
+      "total_webp_bytes": 57308332,
+      "total_webp_mb": 54.65,
+      "source_url": "https://drive.google.com/file/d/1yW3ol4XIQs-GeyMj7N3DDEB85XK3AHIF/view?usp=drivesdk",
+      "book_json": "books/mj-948-fatawa-mahmoodiah-vol-01/book.json",
+      "full_text": "books/mj-948-fatawa-mahmoodiah-vol-01/full_text.txt",
+      "cover_image": "books/mj-948-fatawa-mahmoodiah-vol-01/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "کتب خانہ الجامعة الفاروقية كراتشي JAMIA FAROOQIA KARACHI  فتاویٰ محمودیہ  فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی نور اللہ مرقدہ  تبویب، تخریج اور تعلیق  زیر سرپرستی شیخ الحدیث حضرت مولانا سلیم اللہ خان صاحب رحمۃ اللہ علیہ  زیر نگرانی "
+        },
+        {
+          "page_number": 179,
+          "printed_page": 178,
+          "snippet": "فتاویٰ محمودیہ جلد اول | ۱۷۸ | ما يتعلق بالإیمان  على ما بيناه“. (شرح فقه أكبر للإمام أبي المنصور الماتريدي، ص: ۱۰)(۱)۔ ”إيمان الملائكة وإيمان الإنس والجن لا يزيد ولا ينقص في الدنيا والآخرة من جهة المؤمَن به إلخ“. (شرح فقه أكبر، ص: ۳۴، للشي"
+        },
+        {
+          "page_number": 357,
+          "printed_page": 356,
+          "snippet": "فتاویٰ محمودیہ جلد اول | ۳۵۶ | ما يتعلق بالاستمداد بغير الله  تعلیمات اسلام کے خلاف ہے(۱)، سخت خطرناک ہے: \"إن ظن أن الميت يتصرف في الأمور دون الله تعالى، فاعتقاده ذلك كفر اه\". درمختار(۲)۔ فقط واللہ سبحانہ تعالیٰ اعلم۔  غیر اللہ سے مدد طلب ک"
+        },
+        {
+          "page_number": 535,
+          "printed_page": 534,
+          "snippet": "فتاویٰ محمودیہ جلد اول | ۵۳۴ | ما يتعلق بحياة الأنبياء وسماع الموتى  امامت کا ذکر آیا ہے، آنحضور صلی اللہ تعالیٰ علیہ وسلم کی اقتداء میں انبیاء علیہم السلام کے اجسامِ مبارکہ مقتدی ہوئے یا صرف روحِ انبیاء علیہم السلام کے؟ ۴...... حضرت عیسیٰ "
+        },
+        {
+          "page_number": 713,
+          "printed_page": 712,
+          "snippet": "فتاویٰ محمودیہ جلد اول | ۷۱۲ | متفرقات الإيمان والعقائد  میں مبتلا ہے، ایسے آدمی پر فتویٰ لگا کر تعلق منقطع کر دینا عامۃً مفید نہیں ہوتا، بلکہ مضر ہوتا ہے کہ ضد قائم ہو جاتی ہے، پھر حق کے ماننے اور سننے کی صلاحیت ہی ختم ہو جاتی ہے، اس لئے ن"
+        }
+      ]
+    },
+    {
+      "slug": "mj-957-fatawa-mahmoodiah-vol-10",
+      "mjbz_id": "957",
+      "series": "فتاوی محمودیہ",
+      "vol_num": 10,
+      "title_urdu": "فتاوی محمودیہ جلد 10",
+      "title_english": "Fatawa Mahmoodiah Volume 10",
+      "title_arabic": "فتاوى محمودية المجلد العاشر",
+      "title_roman_urdu": "Fatawa Mahmoodiah Jild 10",
+      "author_urdu": "فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Faqih-ul-Ummat Hazrat Maulana Mufti Mahmood Hasan Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دارالافتاء جامعہ فاروقیہ کراچی (Darul Ifta Jamia Farooqia, Karachi)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی محمودیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 685,
+      "text_pages_count": 685,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1126259,
+      "toc_count": 135,
+      "page_offset": 1,
+      "total_webp_bytes": 56288080,
+      "total_webp_mb": 53.68,
+      "source_url": "https://drive.google.com/file/d/1b6TXHI6EJJ37eqAz9KkHXNq9OLCfkdHx/view?usp=drivesdk",
+      "book_json": "books/mj-957-fatawa-mahmoodiah-vol-10/book.json",
+      "full_text": "books/mj-957-fatawa-mahmoodiah-vol-10/full_text.txt",
+      "cover_image": "books/mj-957-fatawa-mahmoodiah-vol-10/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "فتاویٰ محمودیہ  فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی نور اللہ مرقدہ  تبویب، تخریج اور تعلیق  زیر سرپرستی شیخ الحدیث حضرت مولانا سلیم اللہ خان صاحب رحمۃ اللہ علیہ  زیر نگرانی دار الافتاء جامعہ فاروقیہ کراچی"
+        },
+        {
+          "page_number": 172,
+          "printed_page": 171,
+          "snippet": "فتاویٰ محمودیہ جلد دہم | ۱۷۱ | باب قضاء الصوم وكفارته وفديته دے تب ادا ہوگا(۱)۔ فقط واللہ تعالیٰ اعلم۔ حرره العبد محمود غفرلہ، دارالعلوم دیوبند، ۹۰/۱/۱۳ھ۔ الجواب صحیح: بندہ نظام الدین عفی عنہ، دارالعلوم دیوبند، ۹۰/۱/۱۳ھ۔  کسی اَور کا تھوک ن"
+        },
+        {
+          "page_number": 343,
+          "printed_page": 342,
+          "snippet": "فتاویٰ محمودیہ جلد دہم | ۳۴۲ | باب في واجبات الحج وسننه  متمتع اور قارن پر کیا دو دم ہیں؟  سوال [۵۰۷۷]: قارن و متمتع کو ایک ہی قربانی واجب ہے یا دو؟  الجواب حامداً و مصلياً :  ایک قربانی تو دمِ قران، یا دمِ تمتع واجب ہے (۱)، پھر اگر وہاں پہ"
+        },
+        {
+          "page_number": 514,
+          "printed_page": 513,
+          "snippet": "فتاویٰ محمودیہ جلد دہم | ۵۱۳ | باب النكاح الصحيح  بغیر عورت کی اجازت کے نکاح جب کہ وہ رضامند نہ ہو اور سہیلی کا انگوٹھا لگانا سوال [۵۲۲۴]: ایک لڑکی کا نکاح ہونے لگا، نکاح کے وقت لڑکی سے اجازت نہیں لی گئی، بلکہ اس کی والدہ نے اجازت دے دی اور"
+        },
+        {
+          "page_number": 685,
+          "printed_page": 684,
+          "snippet": "دار الإفتاء جامعہ فاروقیہ کراچی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-958-fatawa-mahmoodiah-vol-11",
+      "mjbz_id": "958",
+      "series": "فتاوی محمودیہ",
+      "vol_num": 11,
+      "title_urdu": "فتاوی محمودیہ جلد 11",
+      "title_english": "Fatawa Mahmoodiah Volume 11",
+      "title_arabic": "فتاوى محمودية المجلد الحادي عشر",
+      "title_roman_urdu": "Fatawa Mahmoodiah Jild 11",
+      "author_urdu": "فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Faqih-ul-Ummat Hazrat Maulana Mufti Mahmood Hasan Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دارالافتاء جامعہ فاروقیہ کراچی (Darul Ifta Jamia Farooqia, Karachi)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی محمودیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 657,
+      "text_pages_count": 657,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1091027,
+      "toc_count": 187,
+      "page_offset": 1,
+      "total_webp_bytes": 52584246,
+      "total_webp_mb": 50.15,
+      "source_url": "https://drive.google.com/file/d/11dLa2aWYxXCG8TmNjboAkEAzS1bLH8WU/view?usp=drivesdk",
+      "book_json": "books/mj-958-fatawa-mahmoodiah-vol-11/book.json",
+      "full_text": "books/mj-958-fatawa-mahmoodiah-vol-11/full_text.txt",
+      "cover_image": "books/mj-958-fatawa-mahmoodiah-vol-11/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "فتاویٰ محمودیہ فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ تبویب، تخریج اور تعلیق زیرِ سرپرستی شیخ الحدیث حضرت مولانا سلیم اللہ خان صاحب رحمۃ اللہ علیہ زیرِ نگرانی دار الافتاء جامعہ فاروقیہ کراچی"
+        },
+        {
+          "page_number": 165,
+          "printed_page": 164,
+          "snippet": "فتاویٰ محمودیہ جلد یازدہم | ۱۶۴ | باب وعد النکاح  پیغامِ نکاح، نکاح نہیں  سوال [۵۲۴۴]: زید نے اپنے لڑکے کا عمر کی لڑکی کے لئے شادی کا پیغام دیا، عمر نے بعد مشورہ عزیزان، زید کے لڑکے کے لئے قبول کر لیا۔ دین مہر کے شرائط بھی طے ہو گئے۔ زید نے"
+        },
+        {
+          "page_number": 329,
+          "printed_page": 328,
+          "snippet": "فتاویٰ محمودیہ جلد یازدہم | ۳۲۸ | باب المحرمات  وائمہ اربعہ - رضی اللہ تعالیٰ عنہم أجمعین - کا مذہب اور دلیل کیا ہے۔ فقط واللہ سبحانہ تعالیٰ اعلم۔ حرّرہ العبد محمود گنگوہی عفا اللہ عنہ، معین مفتی مدرسہ مظاہر علوم سہارنپور، ۵۸/۶/۲۲ھ۔ الجواب "
+        },
+        {
+          "page_number": 493,
+          "printed_page": 492,
+          "snippet": "فتاویٰ محمودیه جلد یازدہم | ۴۹۲ | باب ولاية النكاح الجواب حامداً ومصلياً : اتنا تو آپ کو بھی معلوم ہے کہ حضرت امام شافعی رحمہ اللہ تعالیٰ کے نزدیک بغیر ولی کے نکاح درست نہیں ہوتا (۱)، پھر ایسے نکاح اور ایسے نکاح سے اولاد کا حکم جو کچھ دریاف"
+        },
+        {
+          "page_number": 657,
+          "printed_page": 656,
+          "snippet": "دار الافتاء جامعہ فاروقیہ کراچی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-959-fatawa-mahmoodiah-vol-12",
+      "mjbz_id": "959",
+      "series": "فتاوی محمودیہ",
+      "vol_num": 12,
+      "title_urdu": "فتاوی محمودیہ جلد 12",
+      "title_english": "Fatawa Mahmoodiah Volume 12",
+      "title_arabic": "فتاوى محمودية المجلد الثاني عشر",
+      "title_roman_urdu": "Fatawa Mahmoodiah Jild 12",
+      "author_urdu": "فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Faqih-ul-Ummat Hazrat Maulana Mufti Mahmood Hasan Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دارالافتاء جامعہ فاروقیہ کراچی (Darul Ifta Jamia Farooqia, Karachi)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی محمودیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 669,
+      "text_pages_count": 669,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1162578,
+      "toc_count": 149,
+      "page_offset": 1,
+      "total_webp_bytes": 59564386,
+      "total_webp_mb": 56.81,
+      "source_url": "https://drive.google.com/file/d/1uqfCGv0hMVdF2CGub_PJB2j7DRWPd3QE/view?usp=drivesdk",
+      "book_json": "books/mj-959-fatawa-mahmoodiah-vol-12/book.json",
+      "full_text": "books/mj-959-fatawa-mahmoodiah-vol-12/full_text.txt",
+      "cover_image": "books/mj-959-fatawa-mahmoodiah-vol-12/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "فتاویٰ محمودیہ فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی نور اللہ مرقدہ تبویب، تخریج اور تعلیق زیرِ سرپرستی شیخ الحدیث حضرت مولانا سلیم اللہ خان صاحب رحمۃ اللہ علیہ زیرِ نگرانی دار الافتاء جامعہ فاروقیہ کراچی"
+        },
+        {
+          "page_number": 168,
+          "printed_page": 167,
+          "snippet": "فتاویٰ محمودیہ جلد دوازدہم | ۱۶۷ | باب وقوع الطلاق وعدم وقوعه  باب وقوع الطلاق وعدم وقوعه الفصل الأول فی وقوعِ الطلاق (وقوعِ طلاق کا بیان)  بے اختیار لفظِ طلاق زبان سے نکل گیا سوال[۵۹۷۷]: اگر کوئی شخص اِدھر اُدھر کی خیالی باتیں کر رہا ہو، ا"
+        },
+        {
+          "page_number": 335,
+          "printed_page": 334,
+          "snippet": "فتاویٰ محمودیہ جلد دوازدہم | ۳۳۴ | باب الطلاق الصریح نیت کی حاجت نہیں ہے (۱)۔ فقط۔ حرره العبد محمود گنگوہی، مفتی مدرسہ مظاہر علوم سہارنپور، ۵۷/۱۰/۸ھ۔  طلاقِ رجعی، بائن اور مغلظہ میں فرق سوال [۶۰۸۵]: ایک شوہر نے رمضان شریف میں شام کے وقت روز"
+        },
+        {
+          "page_number": 502,
+          "printed_page": 501,
+          "snippet": "فتاویٰ محمودیہ جلد دوازدہم | ۵۰۱ | باب الطلاق بألفاظ الكناية  ضروری ہے۔ اگر بیوی کی شکایت شہادتِ شرعیہ سے ثابت ہو جن کی بناء پر حقِ تفریق حاصل ہو اور عدالت کے طلب کرنے پر بھی شوہر حاضر نہ ہو تو ثبوتِ شرعی پر اس کی عدم حاضری کی صورت میں بھی "
+        },
+        {
+          "page_number": 669,
+          "printed_page": 668,
+          "snippet": "فتاویٰ محمودیہ جلد دوازدہم | ۶۶۸ | باب الطلاق بالكتابة  عقد کرایا تھا، محمد سعید اَن پڑھ کو اس شرط نامہ کا علم نہیں ہوا، اس نے صرف طلاقنامہ سمجھ کر انگوٹھا لگایا تھا، حالانکہ ایک ہی کاغذ میں طلاقنامہ اور شرط نامہ ہے جس میں محمد سعید نے انگو"
+        }
+      ]
+    },
+    {
+      "slug": "mj-960-fatawa-mahmoodiah-vol-13",
+      "mjbz_id": "960",
+      "series": "فتاوی محمودیہ",
+      "vol_num": 13,
+      "title_urdu": "فتاوی محمودیہ جلد 13",
+      "title_english": "Fatawa Mahmoodiah Volume 13",
+      "title_arabic": "فتاوى محمودية المجلد الثالث عشر",
+      "title_roman_urdu": "Fatawa Mahmoodiah Jild 13",
+      "author_urdu": "فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Faqih-ul-Ummat Hazrat Maulana Mufti Mahmood Hasan Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دارالافتاء جامعہ فاروقیہ کراچی (Darul Ifta Jamia Farooqia, Karachi)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی محمودیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 629,
+      "text_pages_count": 629,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1082053,
+      "toc_count": 172,
+      "page_offset": 1,
+      "total_webp_bytes": 52405768,
+      "total_webp_mb": 49.98,
+      "source_url": "https://drive.google.com/file/d/1c1T_tGs31NlPPTYcFUvBBAkskmx1kDwW/view?usp=drivesdk",
+      "book_json": "books/mj-960-fatawa-mahmoodiah-vol-13/book.json",
+      "full_text": "books/mj-960-fatawa-mahmoodiah-vol-13/full_text.txt",
+      "cover_image": "books/mj-960-fatawa-mahmoodiah-vol-13/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "فتاویٰ محمودیہ  فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ  تبویب، تخریج اور تعلیق  زیر سرپرستی شیخ الحدیث حضرت مولانا سلیم اللہ خان صاحب رحمۃ اللہ علیہ  زیر نگرانی دار الافتاء جامعہ فاروقیہ کراچی"
+        },
+        {
+          "page_number": 158,
+          "printed_page": 157,
+          "snippet": "فتاویٰ محمودیہ جلد سیزدہم\t۱۵۷\tباب الفسخ والتفریق  باب الفسخ والتفریق (فسخ اور تفریقِ نکاح کا بیان)  قانونی فسخِ نکاح سوال[۶۳۵۲]: ۱...... حال میں (جدید قانونی) ایکٹ ۱۹۳۹ء منسوخی یا تنسیخِ نکاح کا ہندوستان کے لئے گورنمنٹ سے باقاعدہ پاس ہو رہا"
+        },
+        {
+          "page_number": 315,
+          "printed_page": 314,
+          "snippet": "فتاویٰ محمودیہ جلد سیزدہم | ۳۱۴ | باب الشہود فی الطلاق  الحسبة إذا أخر شهادته لغير عذر، لا يقبل لفسقه، كما فی القنية\". أشباه، ص: ۳۱۳ (۱)۔ نیز ان کی شہادت قابلِ قبول نہیں، نیز مسلمان کے فعل کو حتی الوسع صحیح و حلال محمل پر حمل کرنے کی شریعت "
+        },
+        {
+          "page_number": 472,
+          "printed_page": 471,
+          "snippet": "فتاویٰ محمودیہ جلد سیزدہم | ۴۷۱ | باب النفقات  جاسکتی ہے۔ فقط واللہ سبحانہ تعالیٰ اعلم۔ حررہ العبد محمود غفرلہ، دارالعلوم دیوبند، ۹۱/۳/۳ھ۔  منکوحۂ غیر کو طلاق دلوا کر اس کی کفالت کرنا سوال [۶۵۹۵]: کیا فرماتے ہیں علمائے دین اس مسئلہ میں کہ "
+        },
+        {
+          "page_number": 629,
+          "printed_page": 628,
+          "snippet": "فتاویٰ محمودیہ جلد سیزدہم | ۶۲۸ | کتاب الرضاع  الجواب حامداً ومصلیاً: حق تعالیٰ نے انسان کو کرامت بخشی ہے، اس نے ہی دودھ پلانے کا حکم بچے کی ماں کو دیا ہے: ﴿والوالدات یرضعن أولادہن﴾(۱) ﴿وأوحینا إلیٰ أم موسیٰ أن أرضعیہ﴾ الآیة(۲)۔ فقط واللہ ا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-961-fatawa-mahmoodiah-vol-14",
+      "mjbz_id": "961",
+      "series": "فتاوی محمودیہ",
+      "vol_num": 14,
+      "title_urdu": "فتاوی محمودیہ جلد 14",
+      "title_english": "Fatawa Mahmoodiah Volume 14",
+      "title_arabic": "فتاوى محمودية المجلد الرابع عشر",
+      "title_roman_urdu": "Fatawa Mahmoodiah Jild 14",
+      "author_urdu": "فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Faqih-ul-Ummat Hazrat Maulana Mufti Mahmood Hasan Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دارالافتاء جامعہ فاروقیہ کراچی (Darul Ifta Jamia Farooqia, Karachi)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی محمودیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 661,
+      "text_pages_count": 660,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 1089053,
+      "toc_count": 524,
+      "page_offset": 1,
+      "total_webp_bytes": 56543714,
+      "total_webp_mb": 53.92,
+      "source_url": "https://drive.google.com/file/d/198fyWov5vOhAot2optDjHba17S_i211n/view?usp=drivesdk",
+      "book_json": "books/mj-961-fatawa-mahmoodiah-vol-14/book.json",
+      "full_text": "books/mj-961-fatawa-mahmoodiah-vol-14/full_text.txt",
+      "cover_image": "books/mj-961-fatawa-mahmoodiah-vol-14/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "فتاویٰ محمودیہ  فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی نور اللہ مرقدہ  تبویب، تخریج اور تعلیق  زیرِ سرپرستی شیخ الحدیث حضرت مولانا سلیم اللہ خان صاحب رحمۃ اللہ علیہ  زیرِ نگرانی دارالافتاء جامعہ فاروقیہ کراچی"
+        },
+        {
+          "page_number": 166,
+          "printed_page": 165,
+          "snippet": "فتاویٰ محمودیہ جلد چہاردہم | ۱۶۵ | كتاب اللقطة اور وہ مطالبہ کرے تو ضمان لازم ہوگا(۱)۔ ۲…… جس شخص کو کوئی چیز پڑی ہوئی ملی اور اس نے اٹھائی تو اس کے ذمہ لازم ہے کہ مالک کو تلاش کرے، جب پوری جستجو کے بعد مالک نہ ملے تو پھر صدقہ کر دے۔ اگر وہ"
+        },
+        {
+          "page_number": 331,
+          "printed_page": 330,
+          "snippet": "فتاویٰ محمودیہ جلد چہاردہم | ۳۳۰ | بابٌ فی استبدال الوقف وبیعہ  ۴...... ان کے لئے ایسا کرنا قطعاً ناجائز ہے، ان سے زبردستی مسجد کا وہ حصہ واپس لیا جائے گا۔ ۵...... جو جگہ پہلے سے مسجد تھی وہ تو بہر صورت مسجد ہے(۱) اور جو دوسری جگہ دی ہے، اگ"
+        },
+        {
+          "page_number": 495,
+          "printed_page": 494,
+          "snippet": "فتاویٰ محمودیہ جلد چہاردہم | ۴۹۴ | باب أحكام المساجد  شد، واحترامِ مسجدِ قدیم نیز علی حالہ خواہد ماند (۱)۔ ومسجد جدید نماز گزاردن، وجائے کہ آں وقف شدہ با ضابطہ حکمِ مسجدِ شرعی یافت بے دغدغہ روا خواہد شد، والأدلة فی ردالمحتار: ۵۷۴/۲ (۲)۔ فقط"
+        },
+        {
+          "page_number": 661,
+          "printed_page": 660,
+          "snippet": "دَارُ الْإِفْتَاءِ جَامِعَہ فَارُوقِيَہ کَرَاچِی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-962-fatawa-mahmoodiah-vol-15",
+      "mjbz_id": "962",
+      "series": "فتاوی محمودیہ",
+      "vol_num": 15,
+      "title_urdu": "فتاوی محمودیہ جلد 15",
+      "title_english": "Fatawa Mahmoodiah Volume 15",
+      "title_arabic": "فتاوى محمودية المجلد الخامس عشر",
+      "title_roman_urdu": "Fatawa Mahmoodiah Jild 15",
+      "author_urdu": "فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Faqih-ul-Ummat Hazrat Maulana Mufti Mahmood Hasan Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دارالافتاء جامعہ فاروقیہ کراچی (Darul Ifta Jamia Farooqia, Karachi)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی محمودیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 649,
+      "text_pages_count": 649,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1078498,
+      "toc_count": 578,
+      "page_offset": 1,
+      "total_webp_bytes": 55454728,
+      "total_webp_mb": 52.89,
+      "source_url": "https://drive.google.com/file/d/1q5M-6qXbll0ogYP4Pf5Mro0gmObGV2OC/view?usp=drivesdk",
+      "book_json": "books/mj-962-fatawa-mahmoodiah-vol-15/book.json",
+      "full_text": "books/mj-962-fatawa-mahmoodiah-vol-15/full_text.txt",
+      "cover_image": "books/mj-962-fatawa-mahmoodiah-vol-15/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "فتاویٰ محمودیہ  فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی نور اللہ مرقدہ  تبویب، تخریج اور تعلیق  زیر سرپرستی شیخ الحدیث حضرت مولانا سلیم اللہ خان صاحب رحمۃ اللہ علیہ  زیر نگرانی دار الافتاء جامعہ فاروقیہ کراچی"
+        },
+        {
+          "page_number": 163,
+          "printed_page": 162,
+          "snippet": "فتاویٰ محمودیہ جلد پانزدہم | ۱۶۲ | باب أحكام المساجد  قوالی کے لئے جمع کیا گیا روپیہ مسجد میں لگانا  سوال [۷۳۲۹]: کچھ حضرات نے چندہ جمع کیا ایک مزار پر قوالی وغیرہ کرانے کے لئے، اس میں ہندوؤں کا بھی چندہ شامل ہے۔ تاریخِ مقررہ پر جب قوالی کا"
+        },
+        {
+          "page_number": 325,
+          "printed_page": 324,
+          "snippet": "فتاویٰ محمودیہ جلد پانزدہم | ۳۲۴ | باب المصلی  معلوم نہیں کہ یہ حاصل کردہ زمین وہی ہے جس پر عید گاہ تھی تو پھر زید کو اس کی آمدنی حاصل کرنا اور استعمال کرنا درست ہے۔ فقط واللہ تعالیٰ اعلم۔ حرّره العبد محمود غفر له، دار العلوم دیوبند۔  کیا ع"
+        },
+        {
+          "page_number": 487,
+          "printed_page": 486,
+          "snippet": "فتاویٰ محمودیہ جلد پانزدہم | ۴۸۶ | باب مايتعلق بالمدارس جائز نہیں: ”فإذا تم (أى الوقف) ولزم، لا يملك ولا يملّك، ولا يعار ولا يرهن“. در مختار۔ ”(قوله: لا يملك): أى لا يكون مملوكاً لصاحبه. (ولا يملّك): أى لا يقبل التمليك لغيره بالبيع ونحوه، ل"
+        },
+        {
+          "page_number": 649,
+          "printed_page": 648,
+          "snippet": "دارالافتاء جامعہ فاروقیہ کراچی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-963-fatawa-mahmoodiah-vol-16",
+      "mjbz_id": "963",
+      "series": "فتاوی محمودیہ",
+      "vol_num": 16,
+      "title_urdu": "فتاوی محمودیہ جلد 16",
+      "title_english": "Fatawa Mahmoodiah Volume 16",
+      "title_arabic": "فتاوى محمودية المجلد السادس عشر",
+      "title_roman_urdu": "Fatawa Mahmoodiah Jild 16",
+      "author_urdu": "فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Faqih-ul-Ummat Hazrat Maulana Mufti Mahmood Hasan Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دارالافتاء جامعہ فاروقیہ کراچی (Darul Ifta Jamia Farooqia, Karachi)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی محمودیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 649,
+      "text_pages_count": 649,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1069178,
+      "toc_count": 474,
+      "page_offset": 1,
+      "total_webp_bytes": 54577294,
+      "total_webp_mb": 52.05,
+      "source_url": "https://drive.google.com/file/d/1bJzXlEK_aqm9tJqBcx0gPeEgZXgEKS64/view?usp=drivesdk",
+      "book_json": "books/mj-963-fatawa-mahmoodiah-vol-16/book.json",
+      "full_text": "books/mj-963-fatawa-mahmoodiah-vol-16/full_text.txt",
+      "cover_image": "books/mj-963-fatawa-mahmoodiah-vol-16/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "فتاویٰ محمودیہ فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی نور اللہ مرقدہ تبویب، تخریج اور تعلیق زیرِ سرپرستی شیخ الحدیث حضرت مولانا سلیم اللہ خان صاحب رحمۃ اللہ علیہ زیرِ نگرانی دار الافتاء جامعہ فاروقیہ کراچی"
+        },
+        {
+          "page_number": 163,
+          "printed_page": 162,
+          "snippet": "فتاویٰ محمودیہ جلد شانزدہم | ۱۶۲ | باب حطّ الثمن وزيادته نقداً ونسيئةً پر رضامند نہ ہوں بلکہ اپنا مکان وغیرہ خالی کرانا چاہیں تو اپنا قبضہ اٹھانا اور مکان کو خالی کرنا واجب ہے، بلکہ پہلے اپنا قبضہ اٹھا کر مالک کے قبضہ میں دیدیا جاوے، اس کے "
+        },
+        {
+          "page_number": 325,
+          "printed_page": 324,
+          "snippet": "فتاویٰ محمودیہ جلد شانزدہم | ۳۲۴ | باب الربوا  ۴....... فارم قرض معاہدہ نامہ قیمت دے کر مستقل خریدا جائے تاکہ وہ معاملہ مستقل رہے۔ ۵....... فارم و معاہدہ نامہ کی قیمت سے حاصل شدہ رقم جو دفتری خرچ اور ضروری مصارف سے بچ جائے اس کو فنڈ کی توسی"
+        },
+        {
+          "page_number": 487,
+          "printed_page": 486,
+          "snippet": "فتاویٰ محمودیہ جلد شانزدہم | ۴۸۶ | كتاب الهبة  خدمت کی امید پر ہبہ کر دیا، پھر خدمت نہیں کی  سوال [۸۰۳۵]: میں نے اپنی زمین جو کہ رہائش کی تھی اس کو اپنے حقیقی بھتیجے کے نام ہبہ کر دیا، اس لئے کہ میری عمر کافی ہوگئی ہے، کمزوری کا زمانہ ہے کہ"
+        },
+        {
+          "page_number": 649,
+          "printed_page": 648,
+          "snippet": "دار الافتاء جامعہ فاروقیہ کراچی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-964-fatawa-mahmoodiah-vol-17",
+      "mjbz_id": "964",
+      "series": "فتاوی محمودیہ",
+      "vol_num": 17,
+      "title_urdu": "فتاوی محمودیہ جلد 17",
+      "title_english": "Fatawa Mahmoodiah Volume 17",
+      "title_arabic": "فتاوى محمودية المجلد السابع عشر",
+      "title_roman_urdu": "Fatawa Mahmoodiah Jild 17",
+      "author_urdu": "فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Faqih-ul-Ummat Hazrat Maulana Mufti Mahmood Hasan Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دارالافتاء جامعہ فاروقیہ کراچی (Darul Ifta Jamia Farooqia, Karachi)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی محمودیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 535,
+      "text_pages_count": 535,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 854477,
+      "toc_count": 441,
+      "page_offset": 1,
+      "total_webp_bytes": 40433226,
+      "total_webp_mb": 38.56,
+      "source_url": "https://drive.google.com/file/d/1Lm1m0L5vYIUCvDY9F1c--M67CncNCs3_/view?usp=drivesdk",
+      "book_json": "books/mj-964-fatawa-mahmoodiah-vol-17/book.json",
+      "full_text": "books/mj-964-fatawa-mahmoodiah-vol-17/full_text.txt",
+      "cover_image": "books/mj-964-fatawa-mahmoodiah-vol-17/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "فتاویٰ محمودیہ فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی نور اللہ مرقدہ تبویب، تخریج اور تعلیق زیرِ سرپرستی: شیخ الحدیث حضرت مولانا سلیم اللہ خان صاحب رحمۃ اللہ علیہ زیرِ نگرانی: دار الافتاء جامعہ فاروقیہ کراچی"
+        },
+        {
+          "page_number": 135,
+          "printed_page": 134,
+          "snippet": "فتاویٰ محمودیہ جلد ہفت دہم | ۱۳۴ | باب المتفرقات الجواب حامداً ومصلياً: ۱...... یہ شرط تو صحیح ہے کہ حامد علی صاحب اپنا مال حاجی غنی احمد کی دوکان پر نہیں رکھیں گے، لیکن اپنے نام سے کتابیں طبع نہ کرانے کا مطلب اگر یہ ہے کہ وہ اپنے روپیہ سے "
+        },
+        {
+          "page_number": 268,
+          "printed_page": 267,
+          "snippet": "فتاویٰ محمودیہ جلد ہفت دہم  ۲۶۷  باب الذبائح  میں کسی حکمت سے روک رکھیں اور پھر جب کمزور ہو جائیں تو ذبح کریں یا ایسا نہ کریں اور ذبح سے پہلے ثقل یا جرح یا عقر کریں، کونسی بات پر عمل کریں، ذبح اختیاری تو ممکن نہیں؟ ۲۲...... مدارِ حلّتِ گوشت"
+        },
+        {
+          "page_number": 401,
+          "printed_page": 400,
+          "snippet": "فتاویٰ محمودیہ جلد ہفت دہم | ۴۰۰ | باب الشرکۃ فی الأضحیۃ  ایسا ہی مسوّیٰ میں ہے: ”وتأویل الحدیث عندھم أن الأضحیۃ لا تجب إلا علی غنی، ولم یکن الغنی فی ذلک الزمان غالباً إلا صاحب البیت، ونسبت إلی أھل بیتہ علی معنی أنہم یساعدونہ فی التضحیۃ ویأ"
+        },
+        {
+          "page_number": 535,
+          "printed_page": 534,
+          "snippet": "أُجِيبُ دَعْوَةَ الدَّاعِ إِذَا دَعَانِ هُوَ اللَّهُ الَّذِي لَا إِلَٰهَ إِلَّا هُوَ الرَّحْمٰنُ الرَّحِيمُ الْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ الْمُهَيْمِنُ الْعَزِيزُ الْجَبَّارُ الْمُتَكَبِّرُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ "
+        }
+      ]
+    },
+    {
+      "slug": "mj-965-fatawa-mahmoodiah-vol-18",
+      "mjbz_id": "965",
+      "series": "فتاوی محمودیہ",
+      "vol_num": 18,
+      "title_urdu": "فتاوی محمودیہ جلد 18",
+      "title_english": "Fatawa Mahmoodiah Volume 18",
+      "title_arabic": "فتاوى محمودية المجلد الثامن عشر",
+      "title_roman_urdu": "Fatawa Mahmoodiah Jild 18",
+      "author_urdu": "فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Faqih-ul-Ummat Hazrat Maulana Mufti Mahmood Hasan Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دارالافتاء جامعہ فاروقیہ کراچی (Darul Ifta Jamia Farooqia, Karachi)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی محمودیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 639,
+      "text_pages_count": 639,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1043844,
+      "toc_count": 563,
+      "page_offset": 1,
+      "total_webp_bytes": 54410206,
+      "total_webp_mb": 51.89,
+      "source_url": "https://drive.google.com/file/d/1OtoJjSd6NKYLQvHgHqn2kcWfglciHIz3/view?usp=drivesdk",
+      "book_json": "books/mj-965-fatawa-mahmoodiah-vol-18/book.json",
+      "full_text": "books/mj-965-fatawa-mahmoodiah-vol-18/full_text.txt",
+      "cover_image": "books/mj-965-fatawa-mahmoodiah-vol-18/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "فتاویٰ محمودیہ فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی نور اللہ مرقدہ تبویب، تخریج اور تعلیق زیر سرپرستی شیخ الحدیث حضرت مولانا سلیم اللہ خان صاحب رحمۃ اللہ علیہ زیر نگرانی دار الافتاء جامعہ فاروقیہ کراچی"
+        },
+        {
+          "page_number": 161,
+          "printed_page": 160,
+          "snippet": "فتاویٰ محمودیہ جلد ہژدہم | ۱۶۰ | باب الضیافات والہدایا  جس کا استعمال بلا تکلف درست ہے (۱)۔ پیٹی کمر پر باندھنا درست ہے (۲)۔ فقط واللہ سبحانہ تعالیٰ اعلم۔ حرره محمود غفرلہ۔  مریدوں سے ہدیہ لینا  سوال [۸۶۸۵]: مرید سے روپیہ پیسہ وغیرہ لینا پی"
+        },
+        {
+          "page_number": 320,
+          "printed_page": 319,
+          "snippet": "فتاویٰ محمودیہ جلد ہژدہم | ۳۱۹ | باب التداوى والمعالجة  غیر مسلم کو مانعِ حمل دوا دینا  سوال [۸۸۲۷]: زید ایک طبیب ہے، زید سے غیر مسلم عدمِ استقرارِ حمل کے لئے دوائیں طلب کرنے آتے ہیں۔ تو زید ایسی دوا دے سکتا ہے یا نہیں؟ الجواب حامداً ومصليا"
+        },
+        {
+          "page_number": 479,
+          "printed_page": 478,
+          "snippet": "فتاویٰ محمودیہ جلد ہژدہم | ۴۷۸ | باب المعاشرة والأخلاق  تحفظِ جائیداد کیلئے جھوٹ بولنا  سوال [۸۹۶۰]: زید ایک صاحبِ جائیداد شخص تھا، اس نے اپنی زوجہ ہندہ کے افعالِ قبیحہ اور حرکاتِ ناشائستہ سے تنگ آ کر ۔ اس لئے کہ ہندہ اس کی جائیداد سے متمتع"
+        },
+        {
+          "page_number": 639,
+          "printed_page": 638,
+          "snippet": "فتاویٰ محمودیه جلد هژدهم ۶۳۸ باب أحكام الزوجين حرره العبد محمود عفی عنہ، ۸۷/۸/۱۵ھ۔  = (وكذا في البحر الرائق، كتاب الطهارة، باب التيمم: ۲۴۶/۱، رشيديه) ترجمه سوال و جواب: زوجین میں سے جب کوئی بیمار ہو کہ پانی ٹھنڈا ہو یا گرم، نقصان دیتا ہو تو"
+        }
+      ]
+    },
+    {
+      "slug": "mj-966-fatawa-mahmoodiah-vol-19",
+      "mjbz_id": "966",
+      "series": "فتاوی محمودیہ",
+      "vol_num": 19,
+      "title_urdu": "فتاوی محمودیہ جلد 19",
+      "title_english": "Fatawa Mahmoodiah Volume 19",
+      "title_arabic": "فتاوى محمودية المجلد التاسع عشر",
+      "title_roman_urdu": "Fatawa Mahmoodiah Jild 19",
+      "author_urdu": "فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Faqih-ul-Ummat Hazrat Maulana Mufti Mahmood Hasan Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دارالافتاء جامعہ فاروقیہ کراچی (Darul Ifta Jamia Farooqia, Karachi)",
+      "category": "فتاوی - عکسی - موافق للمطبوع/فتاوی محمودیہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 605,
+      "text_pages_count": 605,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 964197,
+      "toc_count": 522,
+      "page_offset": 1,
+      "total_webp_bytes": 49001346,
+      "total_webp_mb": 46.73,
+      "source_url": "https://drive.google.com/file/d/1rQ7MnAmQ6X5_dM1wlCLPXpUhE-VHuTPH/view?usp=drivesdk",
+      "book_json": "books/mj-966-fatawa-mahmoodiah-vol-19/book.json",
+      "full_text": "books/mj-966-fatawa-mahmoodiah-vol-19/full_text.txt",
+      "cover_image": "books/mj-966-fatawa-mahmoodiah-vol-19/cover.webp",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "فتاویٰ محمودیہ فقیہ الامت حضرت مولانا مفتی محمود حسن گنگوہی نور اللہ مرقدہ تبویب، تخریج اور تعلیق زیر سرپرستی شیخ الحدیث حضرت مولانا سلیم اللہ خان صاحب رحمۃ اللہ علیہ زیر نگرانی دارالافتاء جامعہ فاروقیہ کراچی"
+        },
+        {
+          "page_number": 152,
+          "printed_page": 151,
+          "snippet": "فتاویٰ محمودیہ جلد نوزدہم | ۱۵۱ | باب الترضي والترحم  = بالفرض ويأتي بالنفل؛ لأن الفرض الذي أمر الله تعالى به هو الصلوة على محمد نفسه، وهذا مثل قوله صلى الله تعالى عليه وسلم: \"لقد أوتي مزماراً من مزامير آل داؤد\". يريد من مزامير داؤد. وفي حد"
+        },
+        {
+          "page_number": 303,
+          "printed_page": 302,
+          "snippet": "فتاویٰ محمودیہ جلد نوزدہم | ۳۰۲ | باب اللباس  الترمذی (۱) اور مشکوٰة (۲) میں ہے کہ: نبی کریم صلی اللہ علیہ وسلم وصحابہ کرام گول ٹوپی پہنتے تھے، محبانِ سنت کو ضروری ہے کہ لمبی کے بجائے گول ٹوپی استعمال کریں اور حدیث: ”من أحب سنتى فقد أحبنى، "
+        },
+        {
+          "page_number": 454,
+          "printed_page": 453,
+          "snippet": "فتاویٰ محمودیہ جلد نوزدہم | ۴۵۳ | باب خصال الفطرة  لیکن بالوں کو ٹکڑے ٹکڑے کر دے۔ فقط واللہ سبحانہ تعالیٰ اعلم۔ حرره العبد محمود گنگوہی عفا اللہ عنہ، معین مفتی مدرسہ مظاہر علوم سہارنپور۔  ☆......☆......☆......☆......☆  ---  = (وكذا في الفتا"
+        },
+        {
+          "page_number": 605,
+          "printed_page": 604,
+          "snippet": "دارالافتاء جامعہ فاروقیہ کراچی"
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": [],
+  "partial_recovered": []
+}

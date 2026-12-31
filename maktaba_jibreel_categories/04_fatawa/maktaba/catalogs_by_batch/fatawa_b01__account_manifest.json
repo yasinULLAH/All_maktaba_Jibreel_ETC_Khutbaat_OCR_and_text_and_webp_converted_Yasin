@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "FATAWA_BATCH_01_OF_10",
+  "category_id": "04_fatawa",
+  "generated_at": "2026-12-31T05:41:19.937400+00:00",
+  "drive_folders": {
+    "root": "https://drive.google.com/drive/folders/1P3vZGZD--J1vOGl2ArUYCSDPe7KZo7K2",
+    "text_json_covers": "https://drive.google.com/drive/folders/16itJlQwXqjU-lBP-4ATczq6uDnNrwf5r",
+    "webp_page_scans": "https://drive.google.com/drive/folders/1qffDrXWXBnazzFQygBjrHUxy0XTTtWqU"
+  },
+  "totals": {
+    "books": 13,
+    "complete_books": 10,
+    "partial_books": 3,
+    "pages": 7408,
+    "text_pages": 7375,
+    "blank_pages": 5,
+    "blocked_pages": 28,
+    "chars": 14290438,
+    "toc_entries": 819,
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "text_json_archives": [
+    {
+      "filename": "books_fatawa_batch_01_of_10_text_and_json_part01_of_03.zip",
+      "bytes": 6051640,
+      "mb": 5.77
+    },
+    {
+      "filename": "books_fatawa_batch_01_of_10_text_and_json_part02_of_03.zip",
+      "bytes": 5730613,
+      "mb": 5.47
+    },
+    {
+      "filename": "books_fatawa_batch_01_of_10_text_and_json_part03_of_03.zip",
+      "bytes": 1594244,
+      "mb": 1.52
+    }
+  ],
+  "total_webp_chunks": 128
+}

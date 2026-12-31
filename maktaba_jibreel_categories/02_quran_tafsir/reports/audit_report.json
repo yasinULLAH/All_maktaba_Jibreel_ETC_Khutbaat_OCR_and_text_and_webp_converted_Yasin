@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-31T04:58:30.677130+00:00",
+  "generated_at": "2026-12-31T09:39:04.446830+00:00",
   "category_slug": "02_quran_tafsir",
   "totals": {
-    "books": 51,
-    "pages": 28464,
-    "text_pages": 28362,
-    "blank_pages": 65,
-    "blocked_pages": 37,
-    "chars": 61373002,
-    "toc_entries": 4735,
-    "webp_files": 22419,
-    "webp_bytes": 2567539394
+    "books": 103,
+    "pages": 54069,
+    "text_pages": 53671,
+    "blank_pages": 111,
+    "blocked_pages": 287,
+    "chars": 120063642,
+    "toc_entries": 12673,
+    "webp_files": 48024,
+    "webp_bytes": 5686053020
   },
   "issues": {
     "missing_all_webps": 11,
-    "missing_book_json": 9,
+    "missing_book_json": 10,
     "books_missing_toc": 2
   },
   "issue_samples": [
@@ -32,6 +32,10 @@
     },
     {
       "slug": "mj-1204-malim-ul-irfan-13",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1222-tafseer-e-kamalain-vol-3",
       "issue": "missing_book_json"
     },
     {

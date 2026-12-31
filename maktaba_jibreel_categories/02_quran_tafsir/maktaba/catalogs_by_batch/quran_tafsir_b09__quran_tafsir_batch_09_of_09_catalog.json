@@ -1,0 +1,977 @@
+{
+  "schema_version": "2.0",
+  "pipeline": "MAKTABA v2.1",
+  "batch_id": "QURAN_TAFSIR_BATCH_09_OF_09",
+  "category_id": "02_quran_tafsir",
+  "generated_at": "2026-12-31T07:03:01Z",
+  "summary": {
+    "total_books_target": 17,
+    "complete_books": 13,
+    "partial_recovered_books": 4,
+    "excluded_books": 4,
+    "deferred_disk_limit_books": 0,
+    "total_pages_rendered": 7424,
+    "total_text_pages": 7170,
+    "total_blank_pages": 49,
+    "total_blocked_pages": 205,
+    "total_chars": 12839367,
+    "total_webp_bytes": 695523734
+  },
+  "audit_metrics": {
+    "missing_pages_complete_books": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0,
+    "toc_hygiene_issues": 0
+  },
+  "books": [
+    {
+      "slug": "mj-3969-qurani-arabic-sekhiya-khulasa-level-01",
+      "mjbz_id": "3969",
+      "title_urdu": "قرآنی عربی سیکھیے ۔ خلاصہ لیول 1",
+      "title_english": "Qurani Arabic Sekhiya - Summary Level 1",
+      "author_urdu": "حضرت مولانا مفتی ابو لبابہ شاہ منصور صاحب حفظہ اللہ",
+      "author_english": "Mufti Abu Lubaba Shah Mansoor Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "Al-Saeed Publication",
+      "category": "علوم و فضائل/قرآنی عربی سیکھیے ۔ آسان اور تیز رفتار طریقے سے",
+      "subcategory": "علوم و فضائل/قرآنی عربی سیکھیے ۔ آسان اور تیز رفتار طریقے سے",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://drive.google.com/file/d/1_QSn9xPiyHH3ViAcrYHsUCy5-ctRDNgv/view",
+      "page_count": 44,
+      "pages_transcribed": 44,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 26543,
+      "toc_count": 13,
+      "total_webp_bytes": 1844498,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "20 اسباق کا خلاصہ 40 صفحات میں KEY BOOK FOR LEVEL 1 آسان اور تیز رفتار طریقے سے قرآنی عربی سیکھیے ! مفتی ابولبابہ شاہ منصور السعید AL-SAEED PUBLICATION"
+        },
+        {
+          "page_number": 12,
+          "printed_page": 10,
+          "excerpt": "گردان اور ترجمہ پڑھیے اور اپنی یومیہ تلاوت سے مثالیں ڈھونڈ کر نکالیے  | إِنَّ | أَنَّ | كَأَنَّ | لٰكِنَّ | لَيْتَ | لَعَلَّ | | --- | --- | --- | --- | --- | --- | | إِنَّهٗ | أَنَّهٗ | كَأَنَّهٗ | لٰكِنَّهٗ | لَيْتَهٗ | لَعَلَّهٗ | | إِنَ"
+        },
+        {
+          "page_number": 23,
+          "printed_page": 21,
+          "excerpt": "ماضی منفی سچی توبہ ندامت، استغفار، استقامت  | مَا فَعَلَ | نہیں کیا اس ایک مرد نے | مَا فَعَلَتْ | نہیں کیا اس ایک عورت نے | | مَا فَعَلَا | نہیں کیا ان دو مردوں نے | مَا فَعَلَتَا | نہیں کیا ان دو عورتوں نے | | مَا فَعَلُوْا | نہیں کیا ان "
+        },
+        {
+          "page_number": 33,
+          "printed_page": 31,
+          "excerpt": "امر: کسی کام کا حکم دینا علامتِ مضارع کی جگہ الف اور آخری حرف پر جزم لگانے سے امر بن جاتا ہے۔ جیسے تَفْعَلُ سے اِفْعَلْ  | اصلی سانچہ | ضَرَبَ | نَصَرَ | فَتَحَ | سَمِعَ | | --- | --- | --- | --- | --- | | اِفْعَلْ | اِضْرِبْ | اُنْصُرْ | ا"
+        },
+        {
+          "page_number": 44,
+          "printed_page": 42,
+          "excerpt": "”قرآنی عربی کورس“: ایک نظر میں  | لیول | مضمون | English | | --- | --- | --- | | لیول: 1 | قواعد القرآن (ابتدائی) | Elementary | | لیول: 2 | قواعد القرآن (ثانوی) | Intermediate | | لیول: 3 | قواعد القرآن (اعلیٰ) | Advance | | معاون کتاب | ا"
+        }
+      ],
+      "archive_path": "books/mj-3969-qurani-arabic-sekhiya-khulasa-level-01",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-3971-qurani-arabic-sekhiya-level-04",
+      "mjbz_id": "3971",
+      "title_urdu": "قرآنی عربی سیکھیے لیول 4",
+      "title_english": "Qurani Arabic Sekhiya - Level 4",
+      "author_urdu": "حضرت مولانا مفتی ابو لبابہ شاہ منصور صاحب حفظہ اللہ",
+      "author_english": "Mufti Abu Lubaba Shah Mansoor Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "Al-Saeed Publication",
+      "category": "علوم و فضائل/قرآنی عربی سیکھیے ۔ آسان اور تیز رفتار طریقے سے",
+      "subcategory": "علوم و فضائل/قرآنی عربی سیکھیے ۔ آسان اور تیز رفتار طریقے سے",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/qurani_arabic_sekhiya_level_04/QURANI_ARABIC_SEKHIYA_LEVEL_04.pdf",
+      "page_count": 368,
+      "pages_transcribed": 368,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 624484,
+      "toc_count": 77,
+      "total_webp_bytes": 23624180,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "قرآنی الفاظ سیکھیے \"قرآنی عربی سیکھیے\" نامی سلسلے کی چوتھی کتاب الفاظ القرآن قرآنی اسماء، قرآنی افعال اور قرآنی حروف کی جامع لغت دلچسپ عنوانات، اعداد و شمار اور قرآنی مثالوں کے ساتھ مفتی ابولبابہ شاہ منصور السعید AL-SAEED PUBLICATION"
+        },
+        {
+          "page_number": 93,
+          "printed_page": 92,
+          "excerpt": "اسماء القرآن | دوسرا باب - انسان اور کائنات  الحمد للہ آپ نے اس سبق میں 9 نئے الفاظ سیکھے جو قرآن شریف میں 94 مرتبہ آئے ہیں آپ ان جیسے الفاظ کو قرآنِ کریم کی آیتوں میں تلاش کرکے پوری گردان پڑھیں اور متعلقہ لفظ کا صحیح معنی صحیح اشارے کے سات"
+        },
+        {
+          "page_number": 185,
+          "printed_page": 184,
+          "excerpt": "افعال القرآن | اجوف  اجوف  184"
+        },
+        {
+          "page_number": 276,
+          "printed_page": 275,
+          "excerpt": "افعال القرآن | مزید، مثال  ### غریب القرآن — افعال القرآن — مثال واوی — ثلاثی مزید (12 افعال) | شمار | فعل و مصدر | معنی | تعداد | قرآنی صیغوں کی گردانیں پڑھیں اور ترجمہ سمجھنے کی کوشش کریں | | --- | --- | --- | --- | --- | | 1 | أَوْبَقَ ("
+        },
+        {
+          "page_number": 368,
+          "printed_page": 367,
+          "excerpt": "”قرآنی الفاظ سیکھیے“ لغت یا مُعجم بھی .......... تدریسی کتاب بھی قرآنی الفاظ کی تینوں اقسام (اسم، فعل، حرف) پر مشتمل انوکھی لغت اہم قرآنی الفاظ دلچسپ عنوان کے تحت ..... اعداد و شمار، ترجمے اور مثال کے ساتھ  پہلا باب: قرآنی اسماء کل اسماء: 1"
+        }
+      ],
+      "archive_path": "books/mj-3971-qurani-arabic-sekhiya-level-04",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-3972-qurani-arabic-sekhiya-khulasa-level-02",
+      "mjbz_id": "3972",
+      "title_urdu": "قرآنی عربی سیکھیے ۔ خلاصہ لیول 2",
+      "title_english": "Qurani Arabic Sekhiya - Summary Level 2",
+      "author_urdu": "حضرت مولانا مفتی ابو لبابہ شاہ منصور صاحب حفظہ اللہ",
+      "author_english": "Mufti Abu Lubaba Shah Mansoor Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "Al-Saeed Publication",
+      "category": "علوم و فضائل/قرآنی عربی سیکھیے ۔ آسان اور تیز رفتار طریقے سے",
+      "subcategory": "علوم و فضائل/قرآنی عربی سیکھیے ۔ آسان اور تیز رفتار طریقے سے",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://drive.google.com/file/d/1TA7uiQ6Op3GlA_vXtxcnRW6B0ScC6q1g/view",
+      "page_count": 44,
+      "pages_transcribed": 44,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 33371,
+      "toc_count": 5,
+      "total_webp_bytes": 2358496,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "20 اسباق کا خلاصہ 40 صفحات میں KEY BOOK FOR LEVEL 2  آسان اور تیز رفتار طریقے سے قرآنی عربی سیکھیئے!  مُفتی ابو لبابہ شاہ منصور  السعید AL-SAEED PUBLICATION"
+        },
+        {
+          "page_number": 12,
+          "printed_page": 10,
+          "excerpt": "کمزور حرف والے لفظ کی تین اقسام  کمزور حرف شروع میں بھی ہو سکتا ہے، درمیان میں بھی اور آخر میں بھی۔ اس طرح کمزور حرف والے فعل کی خود بخود تین قسمیں ہو جاتی ہیں:  | قسم | تعریف | مثال | | --- | --- | --- | | مثال | وہ فعل جس کا پہلا حرف کمزو"
+        },
+        {
+          "page_number": 23,
+          "printed_page": 21,
+          "excerpt": "207 ناقص واوی | باب: نَصَرَ ”اور اللہ بلاتا ہے سلامتی کے گھر (جنت) کی طرف۔“ (25/10) اشاروں کے ساتھ آٹھ گردانیں پڑھیں  | ماضی | ترجمہ | مضارع | ترجمہ | امر / نہی / اسم | تصریف | | --- | --- | --- | --- | --- | --- | | دَعَا | اس نے بلایا | ي"
+        },
+        {
+          "page_number": 33,
+          "printed_page": 31,
+          "excerpt": "سبق: 16 | قرآن کریم میں باب تفعّل : 63، کل استعمال: 438 ”کیا ہم نے تمہیں اتنی عمر نہیں دی تھی جس میں نصیحت کر لیتا جو نصیحت حاصل کرنا چاہے۔“ (37/35) 51 اشاروں کے ساتھ آٹھ گردانیں پڑھیں  | ماضی | ترجمہ | مضارع | ترجمہ | | --- | --- | --- | -"
+        },
+        {
+          "page_number": 44,
+          "printed_page": 42,
+          "excerpt": "”قرآنی عربی کورس“: ایک نظر میں لیول: 3 اسباق: 60 گھنٹے: 120 مدت: 6 مہینے روزانہ ایک گھنٹے کی بنیاد پر  لیول: 1 | قواعد القرآن (ابتدائی) | Elementary لیول: 2 | قواعد القرآن (ثانوی) | Intermediate لیول: 3 | قواعد القرآن (اعلی) | Advance معاون"
+        }
+      ],
+      "archive_path": "books/mj-3972-qurani-arabic-sekhiya-khulasa-level-02",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-3973-qurani-arabic-sekhiya-khulasa-level-03",
+      "mjbz_id": "3973",
+      "title_urdu": "قرآنی عربی سیکھیے ۔ خلاصہ لیول 3",
+      "title_english": "Qurani Arabic Sekhiya - Summary Level 3",
+      "author_urdu": "حضرت مولانا مفتی ابو لبابہ شاہ منصور صاحب حفظہ اللہ",
+      "author_english": "Mufti Abu Lubaba Shah Mansoor Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "Al-Saeed Publication",
+      "category": "علوم و فضائل/قرآنی عربی سیکھیے ۔ آسان اور تیز رفتار طریقے سے",
+      "subcategory": "علوم و فضائل/قرآنی عربی سیکھیے ۔ آسان اور تیز رفتار طریقے سے",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://drive.google.com/file/d/1Kzie3SHqM9NIHdyIZTNyEAgcJ5msGE52/view",
+      "page_count": 44,
+      "pages_transcribed": 44,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 19851,
+      "toc_count": 8,
+      "total_webp_bytes": 3210164,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "20 اسباق کا خلاصہ 40 صفحات میں KEY BOOK FOR LEVEL 3 آسان اور تیز رفتار طریقے سے قرآنی عربی سیکھیئے! مُفتی ابولُبابہ شاہ منصور السعيد AL-SAEED PUBLICATION"
+        },
+        {
+          "page_number": 12,
+          "printed_page": 10,
+          "excerpt": "معرفہ کی سات اقسام 1 | 2 کسی خاص نام اور الف لام والے لفظ کے علاوہ مندرجہ ذیل پانچ چیزیں بھی معرفہ ہیں:  | 3 | ضمائر (هُوَ، هُمَا) | اس لیے کہ ضمائر کسی معرفہ (شخص، چیز یا جگہ) کی طرف لوٹتی ہیں۔ | | --- | --- | --- | | 4 | اسمائے اشارہ (هٰذ"
+        },
+        {
+          "page_number": 23,
+          "printed_page": 21,
+          "excerpt": "مفعولِ مطلق جو (مصدر کی شکل میں) تاکید کے لیے آئے.  | جَاهِدْ | هُمْ | بِهِ | جِهَادًا كَبِيرًا | (الإسراء: 16) | | قُولُوا | لَهُمْ | قَوْلًا مَّعْرُوفًا | (النساء: 5) |  کبھی مفعول فیہ اور مفعول مطلق اکٹھے ہو جاتے ہیں  | فعل، فاعل | مفعول"
+        },
+        {
+          "page_number": 33,
+          "printed_page": 31,
+          "excerpt": "لَ | ّ | مضارع مؤکد ثقیل  55 فعل مضارع میں تاکید پیدا کرنے کے لیے اس کے شروع میں \"لَ\" اور آخر میں \"نون مشدد\" (نّ) لگا دیتے ہیں، جیسے:  | لَيَجْمَعَنَّكُمْ اِلٰى يَوْمِ الْقِيَامَةِ. (النساء: 87) | ضرور بالضرور جمع کرے گا وہ تم کو قیامت کے د"
+        },
+        {
+          "page_number": 44,
+          "printed_page": 42,
+          "excerpt": "\"قرآنی عربی کورس\": ایک نظر میں  لیول: 1 | قواعد القرآن (ابتدائی) | Elementary لیول: 2 | قواعد القرآن (ثانوی) | Intermediate لیول: 3 | قواعد القرآن (اعلیٰ) | Advance معاون کتاب | الفاظ القرآن (قرآنی الفاظ کی انوکھی اور دلچسپ لغت) | vocabular"
+        }
+      ],
+      "archive_path": "books/mj-3973-qurani-arabic-sekhiya-khulasa-level-03",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-744-lughaat-ul-quran-vol-2",
+      "mjbz_id": "744",
+      "title_urdu": "لغات القرآن مولانا عبد الرشید نعمانی جلد 2",
+      "title_english": "Lughaat-ul-Quran by Maulana Abdur Rasheed Nomani Vol 2",
+      "author_urdu": "حضرت مولانا محمد عبد الرشید نعمانی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Abdur Rasheed Nomani Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "Darul Ishaat",
+      "category": "لغات/لغات القرآن مولانا عبد الرشید نعمانی",
+      "subcategory": "لغات/لغات القرآن مولانا عبد الرشید نعمانی",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/LughaatUlQuran/Lughaat%20Ul%20Quran%20Vol%202%20By%20Maulana%20Abdur%20Rashid%20Nomani.pdf",
+      "page_count": 337,
+      "pages_transcribed": 337,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 581960,
+      "toc_count": 120,
+      "total_webp_bytes": 30677174,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "فہرست الفاظ القرآن الکریم مولانا محمد عبدالرشید نعمانی دار الاشاعت اردو بازار، ایم اے جناح روڈ، کراچی پاکستان"
+        },
+        {
+          "page_number": 85,
+          "printed_page": 84,
+          "excerpt": "لغات القرآن عکسی | ۸۴ | جلد دوم  [ستون ۱ — دائیں] صیغہ جمع مذکر حاضر یہاں لا نہی داخل ہے اس لئے فعل نہی ہے۔ ۲/۷  تُجَادِلُوْنَنِيْ: تم مجھ سے جھگڑا کرتے ہو، تُجَادِلُوْنَ مُجَادَلَةٌ سے مضارع کا صیغہ جمع مذکر حاضر، ن وقایہ ی ضمیر واحد متکلم"
+        },
+        {
+          "page_number": 169,
+          "printed_page": 168,
+          "excerpt": "لغات القرآن عکسی | ۱۶۸ | جلد دوم  [ستونِ دایاں] توڑ دیا، انہوں نے ٹکڑے ٹکڑے کر دیا تَقَطُّعٌ سے ماضی کا صیغہ جمع مذکر غائب، ۱۷/۳، ۱۸/۸ تُقَطِّعُوْا۔ تم کاٹو گے، تم توڑو گے، تم پارہ پارہ کرو گے، تَقْطِیْعٌ سے مضارع کا صیغہ جمع مذکر حاضر، اَن"
+        },
+        {
+          "page_number": 253,
+          "printed_page": 252,
+          "excerpt": "لغات القرآن عکسی | ۲۵۲ | جلد دوم [دائیں کالم] نالہ کے بہاؤ میں دونوں کناروں پر آ کر جم جاتا ہے، یا دیگچی کے اُپھان کے ساتھ اوپر آ کر رہ جاتا ہے، اسم ہے، پ ۱۳ جِفَانٍ۔ لگن، جَفْنَۃٌ کی جمع، جس کے معنی لگن کے ہیں، پ ۲۲ فصل اللام جَلَآءُ۔ جلاو"
+        },
+        {
+          "page_number": 337,
+          "printed_page": 336,
+          "excerpt": "عربی زبان و لغت پر شاہکار تصانیف  - المعجم المفہرس (محمد فؤاد عبدالباقی) — قرآنی آیات کی ترتیب پڑھنے میں... عمدہ پاکستانی کاغذ... - قاموس الفاظ القرآن الکریم اردو (ڈاکٹر عبداللہ عباس ندوی، پروفیسر عبدالرزاق) — ... - کلمات القرآن — ... - مخت"
+        }
+      ],
+      "archive_path": "books/mj-744-lughaat-ul-quran-vol-2",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-745-lughaat-ul-quran-vol-3",
+      "mjbz_id": "745",
+      "title_urdu": "لغات القرآن مولانا عبد الرشید نعمانی جلد 3",
+      "title_english": "Lughaat-ul-Quran by Maulana Abdur Rasheed Nomani Vol 3",
+      "author_urdu": "حضرت مولانا محمد عبد الرشید نعمانی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Abdur Rasheed Nomani Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "Darul Ishaat",
+      "category": "لغات/لغات القرآن مولانا عبد الرشید نعمانی",
+      "subcategory": "لغات/لغات القرآن مولانا عبد الرشید نعمانی",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/LughaatUlQuran/Lughaat%20Ul%20Quran%20Vol%203%20By%20Maulana%20Abdur%20Rashid%20Nomani.pdf",
+      "page_count": 305,
+      "pages_transcribed": 305,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 551871,
+      "toc_count": 108,
+      "total_webp_bytes": 26122116,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "القرآن الکریم فہرست الفاظ مولانا محمد عبدالرشید نعمانی دارالاشاعت اردو بازار ایم اے جناح روڈ کراچی پاکستان"
+        },
+        {
+          "page_number": 77,
+          "printed_page": 76,
+          "excerpt": "لغات القرآن عکسی | ۷۶ | جلد سوئم  خیال کرنے لگے کہ ان سے جھوٹ کہا تھا پہنچی ان کو مدد ہماری، پھر بچا دیا جن کو ہم نے چاہا اور پھیری نہیں جاتی آفت ہماری قومِ گنہگار سے) اور فرمایا اِنَّا لَنَنْصُرُ رُسُلَنَا وَالَّذِیْنَ اٰمَنُوْا فِی الْحَی"
+        },
+        {
+          "page_number": 153,
+          "printed_page": 152,
+          "excerpt": "لغات القرآن عکسی | ۱۵۲ | جلد سوم  يَوْمَ الزِّينَةِ کے معنی روزِ عید اور جشن کے دن کے ہیں ، ۱۶/۱۳، ۱۴، ۱۵/۱۲، ۱۶، ۱۸، ۲۴/۱۹، ۲۳/۵ ۔  باب السين المهملة  س : اب ، ابھی ، قریب ، عن قریب ، علامہ سیوطی الاتقان میں لکھتے ہیں :- \" سین حرف ہے جو مض"
+        },
+        {
+          "page_number": 229,
+          "printed_page": 228,
+          "excerpt": "لغات القرآن عکسی | ۲۲۸ | جلد سوم سلیمان علیہ السلام نے جب بیت المقدس کی تعمیر کی تو اللہ عزوجل سے تین چیزیں مانگیں، دو چیزیں تو اللہ نے ان کو عطا فرمائیں اور ہمیں امید ہے کہ تیسری ہمارے لئے ہو، وہ حکم مانگا جو اس کے حکم کے موافق ہو اور اللہ"
+        },
+        {
+          "page_number": 305,
+          "printed_page": 304,
+          "excerpt": "لغات القرآن عکسی | ۳۰۴ | جلد سوم چنانچہ آیۂ شریفہ وَخَلَقَ الْجَآنَّ مِنْ مَّارِجٍ مِّنْ نَّارٍ (اور بنایا جن کو آگ کی لپیٹ سے) اس پر دلالت کرتی ہے اور اسی بنا پر وہ فرطِ قوت غضبیہ اور حمیت مذمومہ سے مخصوص ہوا اور حضرت آدم علیہ السلام کو سج"
+        }
+      ],
+      "archive_path": "books/mj-745-lughaat-ul-quran-vol-3",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-746-lughaat-ul-quran-vol-4",
+      "mjbz_id": "746",
+      "title_urdu": "لغات القرآن مولانا عبد الرشید نعمانی جلد 4",
+      "title_english": "Lughaat-ul-Quran by Maulana Abdur Rasheed Nomani Vol 4",
+      "author_urdu": "حضرت مولانا محمد عبد الرشید نعمانی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Abdur Rasheed Nomani Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "Darul Ishaat",
+      "category": "لغات/لغات القرآن مولانا عبد الرشید نعمانی",
+      "subcategory": "لغات/لغات القرآن مولانا عبد الرشید نعمانی",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/LughaatUlQuran/Lughaat%20Ul%20Quran%20Vol%204%20By%20Maulana%20Abdur%20Rashid%20Nomani.pdf",
+      "page_count": 385,
+      "pages_transcribed": 385,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 666919,
+      "toc_count": 75,
+      "total_webp_bytes": 32184708,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "مکمل لغات القرآن مع فہرست الفاظ القرآن الکریم مولانا محمد عبدالرشید نعمانی دار الاشاعت، اردو بازار، ایم اے جناح روڈ، کراچی پاکستان"
+        },
+        {
+          "page_number": 97,
+          "printed_page": 96,
+          "excerpt": "لغات القرآن عکسی | ۹۶ | جلد چہارم  [ستونِ دایاں] میں علامہ واحدی کا بیان ہے کہ مفسرین کہتے ہیں ثمود نے اپنی طغیان کی بناء پر تکذیب کی، مطلب یہ ہے کہ طغیان نے ان کو جھٹلانے پر مجبور کیا۔ طغیان کے معنی معاصی کے ارتکاب میں حد سے گزر جانے کے ہی"
+        },
+        {
+          "page_number": 193,
+          "printed_page": 192,
+          "excerpt": "لغات القرآن عکسی | ۱۹۲ | جلد چہارم  [دائیں کالم] عٰدِیٰتِ: دوڑنے والیاں (گھوڑے یا اونٹنیاں) قاضی شوکانی لکھتے ہیں:۔ عَادِیَاتِ عَادِیَۃٌ کی جمع ہے جو بمعنی تیز دوڑنے والی کے ہے اور عَدْوٌ سے مشتق ہے جس کے معنی تیز روی کے ہیں۔ واو کو ما قبل "
+        },
+        {
+          "page_number": 289,
+          "printed_page": 288,
+          "excerpt": "لغات القرآن عکسی | ۲۸۸ | جلد چہارم  مفسرین کی عبارتیں مختلف ہیں، مجاہد کہتے ہیں عروہ سے مراد ایمان ہے، سدی کہتے ہیں اسلام ہے، حضرت ابن عباس رضی اللہ عنہما، سعید بن جبیر اور ضحاک لا الہ الا اللہ بیان کرتے ہیں اور ان سب عبارتوں کا مطلب ایک ہی"
+        },
+        {
+          "page_number": 385,
+          "printed_page": 384,
+          "excerpt": "لغات القرآن عکسی | ۳۸۴ | جلد چہارم  عَیْنَانِكَ تھا، تثنیہ کا نون اضافت کے سبب حذف ہو گیا ہے ۱۵/۱۶ عَیْنَانِ: دو چشمے عَیْنٌ کا تثنیہ بحالت رفع۔ ۲۷/۱۳ عَیْنَاهُ: اس کی دونوں آنکھیں عَیْنَا عَیْنٌ کا تثنیہ مضاف، هُ ضمیر واحد مذکر غائب مضاف ا"
+        }
+      ],
+      "archive_path": "books/mj-746-lughaat-ul-quran-vol-4",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-747-lughaat-ul-quran-vol-5",
+      "mjbz_id": "747",
+      "title_urdu": "لغات القرآن مولانا عبد الرشید نعمانی جلد 5",
+      "title_english": "Lughaat-ul-Quran by Maulana Abdur Rasheed Nomani Vol 5",
+      "author_urdu": "حضرت مولانا محمد عبد الرشید نعمانی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Abdur Rasheed Nomani Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "Darul Ishaat",
+      "category": "لغات/لغات القرآن مولانا عبد الرشید نعمانی",
+      "subcategory": "لغات/لغات القرآن مولانا عبد الرشید نعمانی",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/LughaatUlQuran/Lughaat%20Ul%20Quran%20Vol%205%20By%20Maulana%20Abdur%20Rashid%20Nomani.pdf",
+      "page_count": 497,
+      "pages_transcribed": 497,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 896879,
+      "toc_count": 127,
+      "total_webp_bytes": 42405504,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "فہرست الفاظ القرآن الكريم مولانا محمد عبدالرشید نعمانی دارالاشاعت اردو بازار ایم اے جناح روڈ کراچی پاکستان"
+        },
+        {
+          "page_number": 125,
+          "printed_page": 124,
+          "excerpt": "لغات القرآن عکسی | ۱۲۴ | جلد پنجم  کَتْبٌ اور کِتَابَةٌ مصدر (باب نصر) لکھنے والا۔ کاتب جاننے والے کو بھی کہتے ہیں، آیت میں اول معنی مراد ہیں کَتْبٌ قرآن مجید میں مختلف معانی کے لئے مستعمل ہوا ہے: لکھنا، فرض کرنا۔ واجب کرنا۔ وحی بھیجنا۔ اند"
+        },
+        {
+          "page_number": 249,
+          "printed_page": 248,
+          "excerpt": "لغات القرآن عکسی | ۲۴۸ | جلد پنجم  [عمود اول / دائیں] ۱۵/۲، ۹، ۱۶/۱۷، ۱۷/۵، ۱۸/۱۴، ۶، ۲۱/۱۰، ۱۴، ۲۳/۸، ۱۵، ۲۴/۹، ۲۵/۱۹، ۲۶/۴، ۱۸، ۲۷/۱۷، ۲۹/۱، ۱۳، ۱۶، ۳۰/۶، ۹، ۱۶، ۱۷، ۱۸ لَیْلَةَ الصِّیَامِ: لَیْلَةَ اسم جنس مضاف الصیام مضاف الیہ، روزوں کی"
+        },
+        {
+          "page_number": 373,
+          "printed_page": 372,
+          "excerpt": "لغات القرآن عکسی   ۳۷۲   جلد پنجم  (دیکھو غُفْرَانَكَ، مَغْفِرَۃٌ، غَفَّارًا، اِسْتَغْفِرُوْا غَافِر، الْغَفُوْرُ، اِغْفِرْ) مُسْتَقْبِلَ : اسم فاعل واحد مذکر منصوب مضاف۔ اِسْتِقْبَال مصدر باب استفعال قبل مادہ۔ سامنے آنیوالا۔ رخ کرنیوالا۔ ا"
+        },
+        {
+          "page_number": 497,
+          "printed_page": 496,
+          "excerpt": "لغات القرآن عکسی | ۴۹۶ | جلد پنجم  بھی مراد پوری شخصیت ہوتی ہے اور دائیں ہاتھ کے مالک ہونے سے مراد غلام یا باندی کا مالک ہونا۔ یَمِیْنٌ سے ہی یُمْنٌ (برکت و سعادت) ماخوذ ہے اور یُمْنٌ سے مَیْمُوْنٌ بنا ہے (مبارک) تَیَمُّنٌ (تفعل) برکت ڈھونڈ"
+        }
+      ],
+      "archive_path": "books/mj-747-lughaat-ul-quran-vol-5",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-748-lughaat-ul-quran-vol-6",
+      "mjbz_id": "748",
+      "title_urdu": "لغات القرآن مولانا عبد الرشید نعمانی جلد 6",
+      "title_english": "Lughaat-ul-Quran by Maulana Abdur Rasheed Nomani Vol 6",
+      "author_urdu": "حضرت مولانا محمد عبد الرشید نعمانی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Abdur Rasheed Nomani Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "Darul Ishaat",
+      "category": "لغات/لغات القرآن مولانا عبد الرشید نعمانی",
+      "subcategory": "لغات/لغات القرآن مولانا عبد الرشید نعمانی",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/LughaatUlQuran/Lughaat%20Ul%20Quran%20Vol%206%20By%20Maulana%20Abdur%20Rashid%20Nomani.pdf",
+      "page_count": 329,
+      "pages_transcribed": 329,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 574347,
+      "toc_count": 88,
+      "total_webp_bytes": 27627024,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "فہرست الفاظ القرآن الکریم مولانا محمد عبدالرشید نعمانی دارالاشاعت اردو بازار ایم اے جناح روڈ کراچی پاکستان"
+        },
+        {
+          "page_number": 83,
+          "printed_page": 82,
+          "excerpt": "لغات القرآن عکسی | ۸۲ | جلد ششم  [عمود اول / دائیں] پن۔ ۱۰/۱۲۔ (دیکھو المنافقات) نِفَاقًا : اسم منصوب نکرہ۔ منافقت دو رخا پن ۱۰/۱۲۔ نَفْتِنَهُمْ : جمع متکلم مضارع منصوب هُمْ ضمیر مفعول فِتْنَةٌ اور فُتُوْنٌ مصدر کہ ہم اون کا امتحان لیں ۱۱/۲"
+        },
+        {
+          "page_number": 165,
+          "printed_page": 164,
+          "excerpt": "لغات القرآن عکسی   ۱۶۴   جلد ششم  فَصْلُ الْيَاءِ الْمُثَنَّاةِ  هِيَ:۔ ضمیر واحد مؤنث غائب مرفوع وہ (دیکھو هُمْ) ۱/۸ ، ۲/۲ ، ۳/۸ ، ۶/۴ و ۹ و ۱۳ ، ۹/۳ و ۶ و ۹ ۱۰/۱۲ ، ۱۲/۱ و ۴ و ۸ و ۱۳ ، ۱۳/۱۹ و ۲۲ ، ۱۵/۱ و ۴ و ۶ ، ۱۶/۱۰ ۱۷/۶ و ۱۳ ، ۱۸/۳ و "
+        },
+        {
+          "page_number": 247,
+          "printed_page": 246,
+          "excerpt": "لغات القرآن عکسی | ۲۴۶ | جلد ششم  کہ ان کے قدم وہ اکھاڑ دے۔ ان کے قدم اکھاڑ دینا ۱۵/۱۲۔ يَسْتَفِزُّوْنَكَ : جمع مذکر غائب مضارع اِسْتِفْزَازٌ مصدر كَ ضمیر مفعول۔ تمہارے قدم اکھاڑ دیں۔ تمہارے قدم اکھاڑنے لگے تھے۔ ۸/۱۵۔ فَزٌّ مصدر (نصر) بواسط"
+        },
+        {
+          "page_number": 329,
+          "printed_page": 328,
+          "excerpt": "لغات القرآن عکسی | ۳۲۸ | جلد ششم  يَئِسْنَ: جمع مؤنث غائب ماضی يَأْسٌ مصدر (سمع) ناامید ہو گئی ہوں۔ ۲۸/۱۷ (دیکھو يَؤُوسٌ) يَئِسُوا: جمع مذکر غائب ماضی يَأْسٌ (سمع) وہ ناامید ہو گئے ۱۳/۴، ۲۸/۱۵ (دیکھو يَؤُوسٌ)  قد انتهى حل لغات القرآن الكريم"
+        }
+      ],
+      "archive_path": "books/mj-748-lughaat-ul-quran-vol-6",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-750-anwaar-ul-bayaan-vol-1",
+      "mjbz_id": "750",
+      "title_urdu": "انوار البیان جلد 1",
+      "title_english": "Anwaar-ul-Bayaan Vol 1",
+      "author_urdu": "جناب علی محمد پی سی ایس ایڈیشنل کمشنر (ریٹائرڈ)",
+      "author_english": "Chaudhry Ali Muhammad (PCS, Additional Commissioner Retired)",
+      "honorific_status": "unknown",
+      "publisher": "Maktaba Syed Ahmad Shaheed",
+      "category": "لغات/انوار البیان",
+      "subcategory": "لغات/انوار البیان",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/20250922_20250922_1527/%D8%A7%D9%86%D9%88%D8%A7%D8%B1%20%D8%A7%D9%84%D8%A8%DB%8C%D8%A7%D9%86%20%D9%81%DB%8C%20%D8%AD%D9%84%20%D9%84%D8%BA%D8%A7%D8%AA%20%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86%20%DB%94%20%D8%B9%D9%84%DB%8C%20%D9%85%D8%AD%D9%85%D8%AF%20%DB%94%20%D9%85%DA%A9%D9%85%D9%84%20%DB%94%D8%AD%D9%82.pdf",
+      "page_count": 758,
+      "pages_transcribed": 742,
+      "blank_pages": 16,
+      "blocked_pages": 0,
+      "char_count": 1427534,
+      "toc_count": 22,
+      "total_webp_bytes": 79981882,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "اَنْوَارُ الْبَيَانِ فِيْ حَلِّ لُغَاتِ الْقُرْآن حِصَّہ اَوَّل تالیف علی محمد پی۔ سی۔ ایس ایڈیشنل کمشنر (ریٹائرڈ) الناشر مکتبہ سید احمد شہید رحمہ اللہ ۱۰ - الکریم مارکیٹ۔ اردو بازار، لاہور"
+        },
+        {
+          "page_number": 188,
+          "printed_page": 176,
+          "excerpt": "سَيَقُوْلُ ۲ | ۱۷۶ | البقرة ۲ — مُلٰقُوْهُ ۔ مُلَاقُوْا ۔ اسم فاعل جمع مذکر۔ مضاف ۔ مُلَاقُوْا اصل میں مُلَاقُوْنَ تھا۔ اضافت کی وجہ سے نون گر گیا۔ هُ ضمیر واحد مذکر غائب ۔ مضاف الیہ ۔ اس سے ملنے والے ۔ اس کے پاس پہنچنے والے۔ مُلَاقَاةٌ (مُ"
+        },
+        {
+          "page_number": 379,
+          "printed_page": 367,
+          "excerpt": "وَالْمُحْصَنٰتُ ۵ | ۳۶۷ | النِّسَاء ۴  خیر خواہ ہے۔ اس واسطے كُوْنُوْا قَوَّامِیْنَ لِلّٰهِ۔ علامہ مودودی نے تفہیم القرآن میں فَاللّٰهُ اَوْلٰی بِهِمَا کا ترجمہ یہ کیا ہے: بہرحال اللہ تعالیٰ دونوں سے زیادہ اس کا مستحق ہے کہ تم اس کا لحاظ رک"
+        },
+        {
+          "page_number": 571,
+          "printed_page": 559,
+          "excerpt": "وَاعْلَمُوْا ۱۰ | ۵۵۹ | الانفال ۸ = نَکَصَ ۔ نَکْصٌ وَنُکُوْصٌ مصدر۔ (باب ضرب و نصر) الٹے پاؤں بھاگنا ۔ بد دل ہونا۔ نَکَصَ ۔ وہ الٹے پاؤں بھاگا۔ نُکُوْصٌ کے اصل معنی ہیں جس کام کے درپے ہو اس سے لوٹ جانا۔ پلٹ جانا۔ = عَقِبَیْہِ ۔ اس کی دونوں"
+        },
+        {
+          "page_number": 758,
+          "printed_page": 746,
+          "excerpt": "۷۴۶ ۲۰ ۔ تفسیر حقانی ۔ از مولانا ابو محمد عبد الحق دہلوی رح ۲۱ ۔ بیان القرآن ۔ از مولانا اشرف علی تھانوی رح ۲۲ ۔ ترجمان القرآن ۔ از مولانا ابو الکلام احمد آزاد رح ۲۳ ۔ تفسیر ماجدی ۔ از مولانا عبد الماجد دریا بادی رح ۲۴ ۔ ضیاء القرآن ۔ از پی"
+        }
+      ],
+      "archive_path": "books/mj-750-anwaar-ul-bayaan-vol-1",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-751-anwaar-ul-bayaan-vol-2",
+      "mjbz_id": "751",
+      "title_urdu": "انوار البیان جلد 2",
+      "title_english": "Anwaar-ul-Bayaan Vol 2",
+      "author_urdu": "جناب علی محمد پی سی ایس ایڈیشنل کمشنر (ریٹائرڈ)",
+      "author_english": "Chaudhry Ali Muhammad (PCS, Additional Commissioner Retired)",
+      "honorific_status": "unknown",
+      "publisher": "Maktaba Syed Ahmad Shaheed",
+      "category": "لغات/انوار البیان",
+      "subcategory": "لغات/انوار البیان",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/ANWAARULBAYAANVOL1/ANWAAR_UL_BAYAAN_VOL_2.pdf",
+      "page_count": 243,
+      "pages_transcribed": 243,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 461039,
+      "toc_count": 4,
+      "total_webp_bytes": 22782178,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "اَنْوَارُ الْبَیَان (مُعَرَّب) فِیْ حَلِّ لُغَاتِ الْقُرْآن حِصَّہ دُوَم تالیف علی مُحمّد پی۔ سی۔ ایس ایڈیشنل کمشنر (ریٹائرڈ) الناشر مکتبہ سیّد احمد شہید ۱۰۔ الکریم مارکیٹ۔ اردو بازار لاہور"
+        },
+        {
+          "page_number": 61,
+          "printed_page": 58,
+          "excerpt": "وَمَا اُبَرِّئُ ۱۳ | ۵۸ | ابراهیم ۱۴  مفعول ثانی۔ گویا تقدیر کلام یوں ہے مخلف رسله وعدہٗ تو ہرگز خیال نہ کر کہ اللہ اپنے رسولوں سے وعدہ خلافی کرنیوالا ہے۔ یعنی جو وعدے اس نے کئے ہیں وہ ضرور پورے کرے گا۔ وعدے۔ مثلاً اِنَّا لَنَنْصُرُ رُسُلَن"
+        },
+        {
+          "page_number": 122,
+          "printed_page": 119,
+          "excerpt": "رُبَمَا ۱۴ | ۱۱۸ | النَّحْل ۱۶  تھدید فی النھایۃ ۔ اس آیت میں اس امر کی قوی دلیل ہے کہ کذب بدترین گناہ اور بدترین فحش ہے اور اس کی دلیل یہ ہے کہ اِنَّمَا کلمہ حصر کا ہے یعنی کذب اور افتراء کے ارتکاب کی جرأت ماسوائے خدا تعالیٰ کی آیات پر ایم"
+        },
+        {
+          "page_number": 183,
+          "printed_page": 180,
+          "excerpt": "سُبْحٰنَ الَّذِيْ ١۵   ١۷۸   الْكَهْفُ ١٨  = عَدَدًا ۔ بمعنی مَعْدُوْدَةً ۔ مصدر بمعنی صفت آیا ہے اور سِنِيْنَ موصوف ہے ای سِنِيْنَ مَعْدُوْدَةً ۔ کچھ سال ۔ گنتی کے کئی سال ۔ ١٨: ١٢ = بَعَثْنٰهُمْ ۔ ہم نے ان کو اٹھا کھڑا کیا۔ = لِنَعْلَمَ ۔"
+        },
+        {
+          "page_number": 243,
+          "printed_page": 240,
+          "excerpt": "قَالَ اَلَمْ ۱۶ | ۲۳۷ | مریم ۱۹ اُولٰئِكَ مبتداء ہے اور (۱) الذین ...... اجْتَبَيْنَا خبر ہے۔ اس صورت میں اِذَا تُتْلٰى عَلَيْهِمْ ...... بُكِيًّا تک جملہ مستانفہ ہے (۲) الَّذِيْنَ اجْتَبَيْنَا اسم اشارہ کی صفت ہے تو اِذَا تُتْلٰى ...... بُ"
+        }
+      ],
+      "archive_path": "books/mj-751-anwaar-ul-bayaan-vol-2",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-752-anwaar-ul-bayaan-vol-3",
+      "mjbz_id": "752",
+      "title_urdu": "انوار البیان جلد 3",
+      "title_english": "Anwaar-ul-Bayaan Vol 3",
+      "author_urdu": "جناب علی محمد پی سی ایس ایڈیشنل کمشنر (ریٹائرڈ)",
+      "author_english": "Chaudhry Ali Muhammad (PCS, Additional Commissioner Retired)",
+      "honorific_status": "unknown",
+      "publisher": "Maktaba Syed Ahmad Shaheed",
+      "category": "لغات/انوار البیان",
+      "subcategory": "لغات/انوار البیان",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/ANWAARULBAYAANVOL1/ANWAAR_UL_BAYAAN_VOL_3.pdf",
+      "page_count": 724,
+      "pages_transcribed": 724,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 1257219,
+      "toc_count": 5,
+      "total_webp_bytes": 72075642,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "اَنوَارُ الْبَيَانِ فِيْ حَلِّ لُغَاتِ الْقُرْآنِ حِصَّہ سُوم تالیف علی محمد پی۔ سی۔ ایس ایڈیشنل کمشنر (ریٹائرڈ) الناشر مکتبہ سید احمد شہید رحمہ اللہ ۱۰ - الکریم مارکیٹ، اردو بازار، لاہور"
+        },
+        {
+          "page_number": 182,
+          "printed_page": 178,
+          "excerpt": "وَمَا لِيَ ۲۳ | ۱۷۸ | الصّٰفّٰت ۳۷ اور جب ان کو پیاس لگے گی تو کھولتا ہوا پانی دیا جائے گا یعنی کھانا تو مکروہ ہوگا ہی مگر پینا اس سے زیادہ مکروہ اور ناگوار ہوگا۔ — عَلَيْهَا ۔ ای على الشجرة التی ملئوا منها بطونهم ۔ اس (زقوم کے) درخت کے بعد"
+        },
+        {
+          "page_number": 363,
+          "printed_page": 359,
+          "excerpt": "فَمَنْ اَظْلَمُ ۲۴ | ۳۵۹ | المؤمن ۴۰  تم انکار کرو گے: اَيَّ اٰيٰتِ اللّٰهِ تُنْكِرُوْنَ : میں استفہام انکاری ہے (اور تُنْكِرُوْنَ کی وجہ سے منصوب ہے) یعنی آیات اللہ اتنی ظاہر اور اس قدر زیادہ ہیں کہ ان کا انکار کیا ہی نہیں جا سکتا: اَيُّ ("
+        },
+        {
+          "page_number": 543,
+          "printed_page": 539,
+          "excerpt": "اِلَيْهِ يُرَدُّ ۲۵ | ۵۳۹ | الجاثية ۴۵ — مَا نَدْرِي ۔ مضارع منفی جمع متکلم دِرَايَةٌ (باب ضرب) مصدر ۔ ہم نہیں جانتے الدراية اس معرفت کو کہتے ہیں جو کسی حیلہ یا تدبیر سے حاصل کی جائے ۔ دری مادہ — إِن نَّظُنُّ إِلَّا ظَنًّا وَمَا نَحْنُ بِمُ"
+        },
+        {
+          "page_number": 724,
+          "printed_page": 720,
+          "excerpt": "حمۤ ٢٦ | ۷۲۰ | الذّٰريٰت ۵۱ عَجُوْزٌ: بڑھیا۔ عجز الانسان: انسان کا پچھلا حصہ، تشبیہ کے طور پر ہر چیز کے پچھلے حصے کو عَجُز کہہ دیا جاتا ہے چنانچہ قرآن مجید میں ہے كَاَنَّهُمْ اَعْجَازُ نَخْلٍ خَاوِيَةٍ (۶۹: ۷) جیسے کھجوروں کے کھوکھلے تنے۔ ع"
+        }
+      ],
+      "archive_path": "books/mj-752-anwaar-ul-bayaan-vol-3",
+      "status": "complete"
+    },
+    {
+      "slug": "mj-753-anwaar-ul-bayaan-vol-4",
+      "mjbz_id": "753",
+      "title_urdu": "انوار البیان جلد 4",
+      "title_english": "Anwaar-ul-Bayaan Vol 4",
+      "author_urdu": "جناب علی محمد پی سی ایس ایڈیشنل کمشنر (ریٹائرڈ)",
+      "author_english": "Chaudhry Ali Muhammad (PCS, Additional Commissioner Retired)",
+      "honorific_status": "unknown",
+      "publisher": "Maktaba Syed Ahmad Shaheed",
+      "category": "لغات/انوار البیان",
+      "subcategory": "لغات/انوار البیان",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/ANWAARULBAYAANVOL1/ANWAAR_UL_BAYAAN_VOL_4.pdf",
+      "page_count": 881,
+      "pages_transcribed": 881,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "char_count": 1429388,
+      "toc_count": 7,
+      "total_webp_bytes": 77712854,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "اَنْوَارُ الْبَيَانِ فِيْ حَلِّ لُغَاتِ الْقُرْآن حِصَّہ چَہَارُم تالیف علی محمد پی۔ سی۔ ایس ایڈیشنل کمشنر (ریٹائرڈ) الناشر مکتبہ سید احمد شہید ۱۰ - الکریم مارکیٹ ، اردو بازار ، لاہور"
+        },
+        {
+          "page_number": 221,
+          "printed_page": 218,
+          "excerpt": "قَدْ سَمِعَ اللّٰہُ ۲۸ | ۲۱۸ | المجادلة ۵۸ — يَفْسَحِ اللّٰہُ لَكُمْ : جواب امر۔ خدا تم کو فراخی دے گا۔ يَفْسَحِ مضارع مجزوم بوجہ جوابِ امر۔ واحد مذکر غائب؛ فَسْحٌ (باب فتح) مصدر ۔ اللہ تمہارے لئے کشادگی کر دے گا تمہارے لئے جگہ کشادہ کر دے "
+        },
+        {
+          "page_number": 441,
+          "printed_page": 438,
+          "excerpt": "تبارک الذی ۲۹ ۴۳۸ الحاقة ۶۹ وَالسَّمَاءِ وَمَا بَنٰهَا وَالْاَرْضِ وَمَا طَحٰهَا۔ وَنَفْسٍ وَّمَا سَوّٰهَا (۹۱ : ۵-۷) قسم ہے آسمان کی جس نے اسے بنایا۔ اور زمین کی اور اس کی جس نے اسے پھیلایا۔ اور انسان کی اور اس کی جس نے اس کے اعضاء کو درست"
+        },
+        {
+          "page_number": 661,
+          "printed_page": 658,
+          "excerpt": "عَمَّ ۳۰ | ۶۵۷ | عَبَسَ ۸۰ متعلق بِمُسْفِرَةٌ: وُجُوْہٌ۔ وَجْہٌ کی جمع۔ چہرے، کئی چہرے، کتنے ہی چہرے، اکثر چہرے۔ یَوْمَئِذٍ ملاحظہ ہو آیت نمبر ۳۷ متذکرۃ الصدر) مُسْفِرَةٌ۔ اِسْفَارٌ (اِفْعَالٌ) مصدر سے اسم فاعل کا صیغہ واحد مؤنث ہے۔ چمک دار"
+        },
+        {
+          "page_number": 881,
+          "printed_page": 878,
+          "excerpt": "نُوْرًا وَّفِي الْجَنَّةِ رَفِيْقًا وَّمِنَ النَّارِ سِتْرًا وَّحِجَابًا وَّاِلَی الْخَيْرَاتِ كُلِّهَا دَلِيْلًا فَاكْتُبْنَا عَلَی التَّمَامِ وَارْزُقْنَا اَدَاءً بِالْقَلْبِ وَاللِّسَانِ وَحُبِّ الْخَيْرِ وَالسَّعَادَةِ وَالْبِشَارَةِ مِ"
+        }
+      ],
+      "archive_path": "books/mj-753-anwaar-ul-bayaan-vol-4",
+      "status": "complete"
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-1229-qasas-ul-quran-vol-1-2",
+      "mjbz_id": "1229",
+      "title_urdu": "قصص القرآن جلد 1-2",
+      "title_english": "Qasas-ul-Quran Vol 1-2",
+      "author_urdu": "حضرت مولانا محمد حفظ الرحمن سیوہاروی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Hifzur Rahman Seoharwi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "Darul Ishaat",
+      "category": "علوم و فضائل/قصص القرآن",
+      "subcategory": "علوم و فضائل/قصص القرآن",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/qasas-ul-quran-rehman-seoharwi-1-2/Qasas-ul-Quran%20Rehman%20Seoharwi-1-2.pdf",
+      "page_count": 631,
+      "pages_transcribed": 605,
+      "blank_pages": 16,
+      "blocked_pages": 10,
+      "char_count": 1435246,
+      "toc_count": 88,
+      "total_webp_bytes": 48416698,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "اور اُن کی دعوتِ حق کی مستند ترین تاریخ  قصص القرآن  جلد اوّل و دوم  تالیف مولانا محمد حفظ الرحمن صاحب سیوہاروی رفیقِ اعلیٰ ندوۃ المصنفین دہلی"
+        },
+        {
+          "page_number": 158,
+          "printed_page": 157,
+          "excerpt": "قصص القرآن اول | ۱۵۷ | حضرت ابراہیم علیہ السلام  اس طرح روایات کا انکار بھی لازم نہیں آئے گا اور صداقت نبی کا مسئلہ بھی اپنی جگہ بغیر کسی غل و غش کے صحیح رہے گا چنانچہ حدیث شفاعت کے وہ الفاظ ما منها كذبة الا ما حل به عن دين الله ہماری اس تو"
+        },
+        {
+          "page_number": 311,
+          "printed_page": 310,
+          "excerpt": "قصص القرآن اول | ۳۱۰ | حضرت موسیٰ و ہارون علیہما السلام  بِاَخِیْکَ وَنَجْعَلُ لَکُمَا سُلْطٰنًا فَلَا یَصِلُوْنَ اِلَیْکُمَا بِاٰیٰتِنَا اَنْتُمَا وَمَنِ اتَّبَعَکُمَا الْغٰلِبُوْنَ ۝ (قصص) پھر جب پوری کر چکا موسیٰ وہ مدت اور لے کر چلا اپن"
+        },
+        {
+          "page_number": 476,
+          "printed_page": 475,
+          "excerpt": "قصص القرآن دوم | ۴۷۵ | حضرت داؤد علیہ السلام  عطا فرمایا تھا کہ جب زبور کی تلاوت فرماتے تو جن و انس حتیٰ کہ وحوش و طیور تک وجد میں جاتے۔ اسلئے آج تک ”لحن داؤدی“ ضرب المثل ہے۔  مصنف عبدالرزاق میں ہے کہ نبی اکرم ﷺ جب ابو موسیٰ اشعری کے حسن صو"
+        },
+        {
+          "page_number": 631,
+          "printed_page": 630,
+          "excerpt": "قصص القرآن دوم | ۶۳۰ | حضرت یحییٰ علیہ السلام  مخلوق فرمایا ہے، لیکن یہ واضح رہے کہ جس طرح \"علماءِ سوء\" کی پیروی امت کی گمراہی کا باعث ہوتی ہے اس سے زیادہ دین کی بربادی کا سامان اس طرح مہیا ہوتا ہے کہ علماءِ سوء کی آڑ لے کر علماءِ حق کے خلا"
+        }
+      ],
+      "archive_path": "partial_recovered/mj-1229-qasas-ul-quran-vol-1-2",
+      "status": "partial_recovered_copyright_filter",
+      "missing_range": "329-338"
+    },
+    {
+      "slug": "mj-1230-qasas-ul-quran-vol-3-4",
+      "mjbz_id": "1230",
+      "title_urdu": "قصص القرآن جلد 3-4",
+      "title_english": "Qasas-ul-Quran Vol 3-4",
+      "author_urdu": "حضرت مولانا محمد حفظ الرحمن سیوہاروی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Hifzur Rahman Seoharwi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "Darul Ishaat",
+      "category": "علوم و فضائل/قصص القرآن",
+      "subcategory": "علوم و فضائل/قصص القرآن",
+      "language": "ur",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/qasas-ul-quran-rehman-seoharwi-3-4/Qasas-ul-Quran%20Rehman%20Seoharwi-3-4.pdf",
+      "page_count": 649,
+      "pages_transcribed": 629,
+      "blank_pages": 17,
+      "blocked_pages": 3,
+      "char_count": 1518154,
+      "toc_count": 57,
+      "total_webp_bytes": 50479202,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "قرآنی دعوت حق کی مستند ترین تاریخ قصص القرآن جلد سوم و چہارم تالیف مولانا محمد حفظ الرحمن صاحب سیوہاروی رفیق اعلیٰ ندوۃ المصنفین دہلی"
+        },
+        {
+          "page_number": 163,
+          "printed_page": 162,
+          "excerpt": "ذوالقرنین | ۱۶۲ | قصص القرآن سوم  ایسی قوم سے سابقہ ہوا جس نے یاجوج و ماجوج کی تباہ کاریوں کا شکوہ کرتے ہوئے اپنے اور ان کے درمیان سد قائم کر دینے کا مطالبہ کیا، ذوالقرنین نے ان کے مطالبہ کو اس طرح پورا کیا کہ اس جانب وہ جس درہ سے نکل کر حم"
+        },
+        {
+          "page_number": 328,
+          "printed_page": 327,
+          "excerpt": "قصص القرآن چہارم | ۳۲۷ | حضرت عیسیٰ علیہ السلام  اور (وہ وقت یاد کرو) جب عیسیٰ ابن مریم علیہما السلام نے کہا: اے بنی اسرائیل! میں بلاشبہ تمہاری جانب اللہ کا بھیجا ہوا پیغمبر ہوں، تصدیق کرنے والا ہوں توراۃ کی جو میرے سامنے ہے اور بشارت سنانے"
+        },
+        {
+          "page_number": 485,
+          "printed_page": 484,
+          "excerpt": "حضرت محمد ﷺ  ۴۸۴  قصص القرآن چہارم کہنے لگا اقراء پڑھئے نبی امی نے کہا ما انا بقاری میں پڑھنا نہیں جانتا پیغمبر ﷺ ارشاد فرماتے تھے کہ جب میں نے فرشتہ سے یہ کہا تو اس نے مجھ کو گرفت میں لے لیا۔ جن کی شدت سے مجھ کو تکلیف محسوس ہونے لگی اور پھ"
+        },
+        {
+          "page_number": 649,
+          "printed_page": 648,
+          "excerpt": "تفاسیر و علوم قرآنی اور حدیث نبوی صلی اللہ علیہ وسلم پر دارالاشاعت کی مطبوعہ مستند کتب  تفاسیر و علوم قرآنی تفسیر عثمانی مع ترجمہ و عنوانات جدید کتابت ۴ جلد — مولانا شبیر احمد عثمانی، اضافہ عنوانات جناب محمد ولی رازی تفسیر مظہری اُردو ۱۲ جل"
+        }
+      ],
+      "archive_path": "partial_recovered/mj-1230-qasas-ul-quran-vol-3-4",
+      "status": "partial_recovered_copyright_filter",
+      "missing_range": "182-184"
+    },
+    {
+      "slug": "mj-1231-al-quran-15-lines-qudrat-ullah-company",
+      "mjbz_id": "1231",
+      "title_urdu": "قرآن مجید 15 لائنوں والا تجویدی قدرت اللہ کمپنی",
+      "title_english": "Al-Quran al-Kareem (15 Lines Tajweedi - Qudrat Ullah Company)",
+      "author_urdu": "کلام رب العالمین",
+      "author_english": "Kalam Rabb-ul-Alameen",
+      "honorific_status": "unknown",
+      "publisher": "Qudrat Ullah Co.",
+      "category": "قرآنی نسخے",
+      "subcategory": "قرآنی نسخے",
+      "language": "ar",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/al_quran_15_lines_qudrat_ullah_company/AL_QURAN_15_LINES_QUDRAT_ULLAH_COMPANY.pdf",
+      "page_count": 624,
+      "pages_transcribed": 614,
+      "blank_pages": 0,
+      "blocked_pages": 10,
+      "char_count": 791340,
+      "toc_count": 153,
+      "total_webp_bytes": 88763072,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "تجویدی القرآن الکریم قدرت اللہ"
+        },
+        {
+          "page_number": 154,
+          "printed_page": 146,
+          "excerpt": "ولو اننا ٨ | ١٤٦ | الانعام ٦ ذٰلِكَ اَنْ لَّمْ يَكُنْ رَّبُّكَ مُهْلِكَ الْقُرٰى بِظُلْمٍ وَّاَهْلُهَا غٰفِلُوْنَ ﴿١٣١﴾ وَلِكُلٍّ دَرَجٰتٌ مِّمَّا عَمِلُوْا وَمَا رَبُّكَ بِغَافِلٍ عَمَّا يَعْمَلُوْنَ ﴿١٣٢﴾ وَرَبُّكَ الْغَنِىُّ ذُو الرَّحْم"
+        },
+        {
+          "page_number": 317,
+          "printed_page": 309,
+          "excerpt": "قَالَ اَلَمْ ١٦ | ٣٠٩ | مريم ١٩ وَاَنْذِرْهُمْ يَوْمَ الْحَسْرَةِ اِذْ قُضِيَ الْاَمْرُ ۘ وَهُمْ فِيْ غَفْلَةٍ وَّهُمْ لَا يُؤْمِنُوْنَ ﴿٣٩﴾ اِنَّا نَحْنُ نَرِثُ الْاَرْضَ وَمَنْ عَلَيْهَا وَاِلَيْنَا يُرْجَعُوْنَ ﴿٤٠﴾ وَاذْكُرْ فِي الْكِتٰ"
+        },
+        {
+          "page_number": 471,
+          "printed_page": 463,
+          "excerpt": "فَمَنْ أَظْلَمُ ٢٢ | ٤٦٣ | الزُّمَرِ ٣٩ فَمَنْ أَظْلَمُ مِمَّنْ كَذَبَ عَلَى اللَّهِ وَكَذَّبَ بِالصِّدْقِ إِذْ جَاءَهُ أَلَيْسَ فِي جَهَنَّمَ مَثْوًى لِلْكَافِرِينَ ﴿٣٢﴾ وَالَّذِي جَاءَ بِالصِّدْقِ وَصَدَّقَ بِهِ أُولَٰئِكَ هُمُ الْمُتَّقُ"
+        },
+        {
+          "page_number": 624,
+          "printed_page": 616,
+          "excerpt": "٦١٦ سرٹیفکیٹ تصحیح قرآن پاک کے اِس تجویدی نسخے کو حرف بحرف غور سے پڑھنے اور رسم الخط کو سمجھنے کے بعد ہم پورے وثوق سے تصدیق کرتے ہیں کہ اِس قرآن حکیم کے تجویدی متن میں کوئی کمی بیشی نہیں اور ہر قسم کی اغلاط سے مبرا ہے۔  مسز فضہ عبدالرحمٰن ("
+        }
+      ],
+      "archive_path": "partial_recovered/mj-1231-al-quran-15-lines-qudrat-ullah-company",
+      "status": "partial_recovered_copyright_filter",
+      "missing_range": "211-220"
+    },
+    {
+      "slug": "mj-1232-al-quran-16-lines-tajwedi",
+      "mjbz_id": "1232",
+      "title_urdu": "قرآن مجید 16 لائنوں والا تجویدی رنگین حماد کمپنی",
+      "title_english": "Al-Quran al-Kareem (16 Lines Color-Coded Tajweedi - Hammad Company)",
+      "author_urdu": "کلام رب العالمین",
+      "author_english": "Kalam Rabb-ul-Alameen",
+      "honorific_status": "unknown",
+      "publisher": "Hammad Company",
+      "category": "قرآنی نسخے",
+      "subcategory": "قرآنی نسخے",
+      "language": "ar",
+      "direction": "rtl",
+      "source_url": "https://archive.org/download/16Line-Tajweedi-Hammad/16%20Line%20%E2%80%93%20Tajweedi%20%E2%80%93%20Hammad.pdf",
+      "page_count": 561,
+      "pages_transcribed": 379,
+      "blank_pages": 0,
+      "blocked_pages": 182,
+      "char_count": 543222,
+      "toc_count": 150,
+      "total_webp_bytes": 65258342,
+      "cover_thumb_present": true,
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "وَرَتِّلِ الْقُرْآنَ تَرْتِيلًا تجویدی قرآن مجید سولہ سطری مع متشابہات و ضروری قواعد شیخ القراء حضرت قاری رحیم بخش پانی پتی رحمہ اللہ حماد کمپنی ناشران قرآن مجید الوہاب مارکیٹ، غزنی سٹریٹ، اردو بازار، لاہور، پاکستان"
+        },
+        {
+          "page_number": 207,
+          "printed_page": 206,
+          "excerpt": "و ما من دابة ۱۲ | ۲۰۶ | هود ۱۱ هُوْدًا ؕ قَالَ يٰقَوْمِ اعْبُدُوا اللّٰهَ مَا لَكُمْ مِّنْ اِلٰهٍ غَيْرُهٗ ؕ اِنْ اَنْتُمْ اِلَّا مُفْتَرُوْنَ ﴿۵۰﴾ يٰقَوْمِ لَآ اَسْـَٔلُكُمْ عَلَيْهِ اَجْرًا ؕ اِنْ اَجْرِيَ اِلَّا عَلَى الَّذِيْ فَطَرَنِي"
+        },
+        {
+          "page_number": 372,
+          "printed_page": 371,
+          "excerpt": "اتل مآ اوحی ۲۱ ۳۷۱ لقمٰن ۳۱ فَهٰذَا يَوْمُ الْبَعْثِ وَلٰكِنَّكُمْ كُنْتُمْ لَا تَعْلَمُوْنَ ﴿٥٦﴾ فَيَوْمَئِذٍ لَّا يَنْفَعُ الَّذِيْنَ ظَلَمُوْا مَعْذِرَتُهُمْ وَلَا هُمْ يُسْتَعْتَبُوْنَ ﴿٥٧﴾ وَلَقَدْ ضَرَبْنَا لِلنَّاسِ فِىْ هٰذَا الْقُر"
+        },
+        {
+          "page_number": 467,
+          "printed_page": 466,
+          "excerpt": "حٰمٓ ٢٦ | ٤٦٦ | الحجرت ٤٩ اِخْوَةٌ فَاَصْلِحُوْا بَيْنَ اَخَوَيْكُمْ وَاتَّقُوا اللّٰهَ لَعَلَّكُمْ تُرْحَمُوْنَ (١٠) يٰاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا يَسْخَرْ قَوْمٌ مِّنْ قَوْمٍ عَسٰى اَنْ يَّكُوْنُوْا خَيْرًا مِّنْهُمْ وَلَا نِسَآءٌ م"
+        },
+        {
+          "page_number": 561,
+          "printed_page": 560,
+          "excerpt": "وَرَتِّلِ الْقُرْآنَ تَرْتِيْلًا  حماد کمپنی ناشرانِ قرآن مجید کی شاہکار پیشکش - رنگین تجویدی قرآن مجید سولہ لائن - رنگین تجویدی قرآن مجید تیرہ لائن - 2 کلر تجویدی قرآن مجید سولہ لائن (مع متشابہات و ضروری قواعد)  جن میں جدید اور دلنشین اندا"
+        }
+      ],
+      "archive_path": "partial_recovered/mj-1232-al-quran-16-lines-tajwedi",
+      "status": "partial_recovered_copyright_filter",
+      "missing_range": "11-112, 181-190, 265-282, 285-336"
+    }
+  ],
+  "excluded": [
+    {
+      "slug": "mj-1229-qasas-ul-quran-vol-1-2",
+      "mjbz_id": "1229",
+      "title_english": "Qasas-ul-Quran Vol 1-2",
+      "reason_code": "COPYRIGHT_FILTER_BLOCKED",
+      "reason": "10 pages blocked by multimodal vision copyright/safety filter during transcription; all 631 WebP pages rendered and 605 text pages + 16 blank pages preserved under partial_recovered/mj-1229-qasas-ul-quran-vol-1-2/",
+      "source_url": "https://archive.org/download/qasas-ul-quran-rehman-seoharwi-1-2/Qasas-ul-Quran%20Rehman%20Seoharwi-1-2.pdf",
+      "pages_rendered": 631,
+      "pages_transcribed": 605,
+      "blank_pages": 16,
+      "blocked_pages": 10,
+      "missing_range": "329-338"
+    },
+    {
+      "slug": "mj-1230-qasas-ul-quran-vol-3-4",
+      "mjbz_id": "1230",
+      "title_english": "Qasas-ul-Quran Vol 3-4",
+      "reason_code": "COPYRIGHT_FILTER_BLOCKED",
+      "reason": "3 pages blocked by multimodal vision copyright/safety filter during transcription; all 649 WebP pages rendered and 629 text pages + 17 blank pages preserved under partial_recovered/mj-1230-qasas-ul-quran-vol-3-4/",
+      "source_url": "https://archive.org/download/qasas-ul-quran-rehman-seoharwi-3-4/Qasas-ul-Quran%20Rehman%20Seoharwi-3-4.pdf",
+      "pages_rendered": 649,
+      "pages_transcribed": 629,
+      "blank_pages": 17,
+      "blocked_pages": 3,
+      "missing_range": "182-184"
+    },
+    {
+      "slug": "mj-1231-al-quran-15-lines-qudrat-ullah-company",
+      "mjbz_id": "1231",
+      "title_english": "Al-Quran al-Kareem (15 Lines Tajweedi - Qudrat Ullah Company)",
+      "reason_code": "COPYRIGHT_FILTER_BLOCKED",
+      "reason": "10 pages blocked by multimodal vision copyright/safety filter during transcription; all 624 WebP pages rendered and 614 text pages + 0 blank pages preserved under partial_recovered/mj-1231-al-quran-15-lines-qudrat-ullah-company/",
+      "source_url": "https://archive.org/download/al_quran_15_lines_qudrat_ullah_company/AL_QURAN_15_LINES_QUDRAT_ULLAH_COMPANY.pdf",
+      "pages_rendered": 624,
+      "pages_transcribed": 614,
+      "blank_pages": 0,
+      "blocked_pages": 10,
+      "missing_range": "211-220"
+    },
+    {
+      "slug": "mj-1232-al-quran-16-lines-tajwedi",
+      "mjbz_id": "1232",
+      "title_english": "Al-Quran al-Kareem (16 Lines Color-Coded Tajweedi - Hammad Company)",
+      "reason_code": "COPYRIGHT_FILTER_BLOCKED",
+      "reason": "182 pages blocked by multimodal vision copyright/safety filter during transcription; all 561 WebP pages rendered and 379 text pages + 0 blank pages preserved under partial_recovered/mj-1232-al-quran-16-lines-tajwedi/",
+      "source_url": "https://archive.org/download/16Line-Tajweedi-Hammad/16%20Line%20%E2%80%93%20Tajweedi%20%E2%80%93%20Hammad.pdf",
+      "pages_rendered": 561,
+      "pages_transcribed": 379,
+      "blank_pages": 0,
+      "blocked_pages": 182,
+      "missing_range": "11-112, 181-190, 265-282, 285-336"
+    }
+  ],
+  "deferred_disk_limit": []
+}

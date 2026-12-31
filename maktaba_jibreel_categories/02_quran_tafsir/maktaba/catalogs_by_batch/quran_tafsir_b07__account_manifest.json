@@ -1,0 +1,123 @@
+{
+  "batch_id": "QURAN_TAFSIR_BATCH_07_OF_09",
+  "books": {
+    "mj-1212-maarif-ul-quran-kandhelvi-vol-1": {
+      "mjbz_id": 1212,
+      "pdf_filename": "MAARIF_UL_QURAN_KANDHELVI_VOL_1.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MAARIF_UL_QURAN_KANDHELVI_VOL_1.pdf",
+      "est_pages": 705,
+      "actual_pages": 705,
+      "pdf_bytes": 83164500,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1213-maarif-ul-quran-kandhelvi-vol-2": {
+      "mjbz_id": 1213,
+      "pdf_filename": "MAARIF_UL_QURAN_KANDHELVI_VOL_2.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MAARIF_UL_QURAN_KANDHELVI_VOL_2.pdf",
+      "est_pages": 731,
+      "actual_pages": 731,
+      "pdf_bytes": 86227827,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1214-maarif-ul-quran-kandhelvi-vol-3": {
+      "mjbz_id": 1214,
+      "pdf_filename": "MAARIF_UL_QURAN_KANDHELVI_VOL_3.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MAARIF_UL_QURAN_KANDHELVI_VOL_3.pdf",
+      "est_pages": 663,
+      "actual_pages": 663,
+      "pdf_bytes": 78220130,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1215-maarif-ul-quran-kandhelvi-vol-4": {
+      "mjbz_id": 1215,
+      "pdf_filename": "MAARIF_UL_QURAN_KANDHELVI_VOL_4.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MAARIF_UL_QURAN_KANDHELVI_VOL_4.pdf",
+      "est_pages": 643,
+      "actual_pages": 643,
+      "pdf_bytes": 75948750,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1216-maarif-ul-quran-kandhelvi-vol-5": {
+      "mjbz_id": 1216,
+      "pdf_filename": "MAARIF_UL_QURAN_KANDHELVI_VOL_5.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MAARIF_UL_QURAN_KANDHELVI_VOL_5.pdf",
+      "est_pages": 635,
+      "actual_pages": 635,
+      "pdf_bytes": 74902385,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1217-maarif-ul-quran-kandhelvi-vol-6": {
+      "mjbz_id": 1217,
+      "pdf_filename": "MAARIF_UL_QURAN_KANDHELVI_VOL_6.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MAARIF_UL_QURAN_KANDHELVI_VOL_6.pdf",
+      "est_pages": 549,
+      "actual_pages": 549,
+      "pdf_bytes": 64851903,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1218-maarif-ul-quran-kandhelvi-vol-7": {
+      "mjbz_id": 1218,
+      "pdf_filename": "MAARIF_UL_QURAN_KANDHELVI_VOL_7.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MAARIF_UL_QURAN_KANDHELVI_VOL_7.pdf",
+      "est_pages": 703,
+      "actual_pages": 703,
+      "pdf_bytes": 83068857,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1219-maarif-ul-quran-kandhelvi-vol-8": {
+      "mjbz_id": 1219,
+      "pdf_filename": "MAARIF_UL_QURAN_KANDHELVI_VOL_8.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/MAARIF_UL_QURAN_KANDHELVI_VOL_8.pdf",
+      "est_pages": 621,
+      "actual_pages": 621,
+      "pdf_bytes": 72797130,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1220-tafseer-e-kamalain-vol-1": {
+      "mjbz_id": 1220,
+      "pdf_filename": "TAFSEER_E_KAMALAIN_VOL_1.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/TAFSEER_E_KAMALAIN_VOL_1.pdf",
+      "est_pages": 639,
+      "actual_pages": 639,
+      "pdf_bytes": 49848374,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    }
+  },
+  "mj-1221-tafseer-e-kamalain-vol-2": {
+    "pdf": "TAFSEER_E_KAMALAIN_VOL_2.pdf",
+    "pages": 433,
+    "expected_pages": 433,
+    "bytes": 33445949,
+    "verified": true
+  },
+  "mj-1222-tafseer-e-kamalain-vol-3": {
+    "pdf": "TAFSEER_E_KAMALAIN_VOL_3.pdf",
+    "pages": 361,
+    "expected_pages": 361,
+    "bytes": 28039987,
+    "verified": true
+  },
+  "mj-1223-tafseer-e-kamalain-vol-4": {
+    "pdf": "TAFSEER_E_KAMALAIN_VOL_4.pdf",
+    "pages": 481,
+    "expected_pages": 481,
+    "bytes": 37160006,
+    "verified": true
+  },
+  "mj-1224-tafseer-e-kamalain-vol-5": {
+    "pdf": "TAFSEER_E_KAMALAIN_VOL_5.pdf",
+    "pages": 457,
+    "expected_pages": 457,
+    "bytes": 35302585,
+    "verified": true
+  }
+}

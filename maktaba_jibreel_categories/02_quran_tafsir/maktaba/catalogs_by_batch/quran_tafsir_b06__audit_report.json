@@ -1,0 +1,162 @@
+{
+  "missing_pages": 0,
+  "invalid_json_lines": 0,
+  "ufffd": 0,
+  "devanagari": 0,
+  "markdown_code_fences": 0,
+  "watermarks_remaining": 0,
+  "duplicate_slugs": 0,
+  "non_blank_empty_pages": [
+    {
+      "slug": "mj-1200-malim-ul-irfan-09",
+      "page": 626,
+      "non_white_pixels": 14161
+    }
+  ],
+  "per_book": [
+    {
+      "slug": "mj-1199-malim-ul-irfan-08",
+      "mjbz_id": "1199",
+      "pages": 681,
+      "text": 521,
+      "blank": 1,
+      "blocked": 159,
+      "chars": 740030,
+      "toc": 659,
+      "offset": 0,
+      "webp_mb": 72.3
+    },
+    {
+      "slug": "mj-1200-malim-ul-irfan-09",
+      "mjbz_id": "1200",
+      "pages": 626,
+      "text": 624,
+      "blank": 2,
+      "blocked": 0,
+      "chars": 879179,
+      "toc": 678,
+      "offset": 0,
+      "webp_mb": 55.35
+    },
+    {
+      "slug": "mj-1259-tafseer-e-jamalain-vol-1",
+      "mjbz_id": "1259",
+      "pages": 649,
+      "text": 639,
+      "blank": 0,
+      "blocked": 10,
+      "chars": 1588842,
+      "toc": 388,
+      "offset": 1,
+      "webp_mb": 57.06
+    },
+    {
+      "slug": "mj-1260-tafseer-e-jamalain-vol-2",
+      "mjbz_id": "1260",
+      "pages": 522,
+      "text": 511,
+      "blank": 1,
+      "blocked": 10,
+      "chars": 1283385,
+      "toc": 373,
+      "offset": 1,
+      "webp_mb": 50.77
+    },
+    {
+      "slug": "mj-1261-tafseer-e-jamalain-vol-3",
+      "mjbz_id": "1261",
+      "pages": 553,
+      "text": 553,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 1366211,
+      "toc": 366,
+      "offset": -1,
+      "webp_mb": 57.74
+    },
+    {
+      "slug": "mj-1262-tafseer-e-jamalain-vol-4",
+      "mjbz_id": "1262",
+      "pages": 643,
+      "text": 613,
+      "blank": 0,
+      "blocked": 30,
+      "chars": 1579357,
+      "toc": 7,
+      "offset": 1,
+      "webp_mb": 71.15
+    },
+    {
+      "slug": "mj-1263-tafseer-e-jamalain-vol-5",
+      "mjbz_id": "1263",
+      "pages": 601,
+      "text": 591,
+      "blank": 0,
+      "blocked": 10,
+      "chars": 1541805,
+      "toc": 248,
+      "offset": 1,
+      "webp_mb": 60.55
+    },
+    {
+      "slug": "mj-1264-tafseer-e-jamalain-vol-6",
+      "mjbz_id": "1264",
+      "pages": 737,
+      "text": 706,
+      "blank": 0,
+      "blocked": 31,
+      "chars": 1743930,
+      "toc": 339,
+      "offset": 0,
+      "webp_mb": 73.67
+    },
+    {
+      "slug": "mj-1265-dars-e-quraan-vol-1",
+      "mjbz_id": "1265",
+      "pages": 669,
+      "text": 669,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 1939463,
+      "toc": 53,
+      "offset": 9,
+      "webp_mb": 102.62
+    },
+    {
+      "slug": "mj-1266-dars-e-quraan-vol-4",
+      "mjbz_id": "1266",
+      "pages": 681,
+      "text": 681,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 2112741,
+      "toc": 59,
+      "offset": 1,
+      "webp_mb": 102.65
+    },
+    {
+      "slug": "mj-1267-dars-e-quraan-vol-5",
+      "mjbz_id": "1267",
+      "pages": 673,
+      "text": 673,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 2114315,
+      "toc": 9,
+      "offset": 1,
+      "webp_mb": 108.23
+    },
+    {
+      "slug": "mj-1268-dars-e-quraan-vol-6",
+      "mjbz_id": "1268",
+      "pages": 741,
+      "text": 741,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 2331482,
+      "toc": 58,
+      "offset": 1,
+      "webp_mb": 109.11
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "batch_id": "FATAWA_BATCH_03_OF_10",
+  "generated_at": "2026-12-31T06:48:36Z",
+  "volumes": [
+    {
+      "slug": "mj-877-imdad-ul-fatawa-vol-5",
+      "mjbz_id": "877",
+      "pdf_hint": "IMDAD_UL_FATAWA_VOL_5.pdf",
+      "source_url": "https://drive.google.com/file/d/1wda2AjCQBaYZnPDki5o_V584lu0Ua5aZ/view",
+      "est_pages": 461,
+      "verified_pages": 465,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-878-imdad-ul-fatawa-vol-6",
+      "mjbz_id": "878",
+      "pdf_hint": "IMDAD_UL_FATAWA_VOL_6.pdf",
+      "source_url": "https://drive.google.com/file/d/19PTpiEGVIlWT2Xj02S1s5WJHZduXCCyt/view",
+      "est_pages": 321,
+      "verified_pages": 321,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-880-jame-ul-fatawa-vol-01",
+      "mjbz_id": "880",
+      "pdf_hint": "JAME_UL_FATAWA_VOL_01.pdf",
+      "source_url": "https://drive.google.com/file/d/1S8vDHVVxkZfifSLsmYheOCU-CZEbJ44l/view",
+      "est_pages": 489,
+      "verified_pages": 489,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-881-jame-ul-fatawa-vol-02",
+      "mjbz_id": "881",
+      "pdf_hint": "JAME_UL_FATAWA_VOL_02.pdf",
+      "source_url": "https://drive.google.com/file/d/194FNDmjzbW-45-36WIsJBP8BgZcPW2OA/view",
+      "est_pages": 505,
+      "verified_pages": 505,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-882-jame-ul-fatawa-vol-03",
+      "mjbz_id": "882",
+      "pdf_hint": "JAME_UL_FATAWA_VOL_03.pdf",
+      "source_url": "https://drive.google.com/file/d/1JEtyToTAA0sf-0VDURmGDU5UOz4vJnxm/view",
+      "est_pages": 441,
+      "verified_pages": 441,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-883-jame-ul-fatawa-vol-04",
+      "mjbz_id": "883",
+      "pdf_hint": "JAME_UL_FATAWA_VOL_04.pdf",
+      "source_url": "https://drive.google.com/file/d/18gzekevcCW3a3ApLjrSSR2mS_g7rDzzH/view",
+      "est_pages": 417,
+      "verified_pages": 417,
+      "edition_mismatch": false,
+      "status": "partial_recovered",
+      "blocked_pages": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70
+      ]
+    },
+    {
+      "slug": "mj-884-jame-ul-fatawa-vol-05",
+      "mjbz_id": "884",
+      "pdf_hint": "JAME_UL_FATAWA_VOL_05.pdf",
+      "source_url": "https://drive.google.com/file/d/19CDN0uJWGXrpI_l2Bu5GWd59VonTSLrE/view",
+      "est_pages": 401,
+      "verified_pages": 401,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-885-jame-ul-fatawa-vol-06",
+      "mjbz_id": "885",
+      "pdf_hint": "JAME_UL_FATAWA_VOL_06.pdf",
+      "source_url": "https://drive.google.com/file/d/1DvoMCm8xwUGjDekNnV15RmvqtSdrG60u/view",
+      "est_pages": 513,
+      "verified_pages": 513,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-886-jame-ul-fatawa-vol-07",
+      "mjbz_id": "886",
+      "pdf_hint": "JAME_UL_FATAWA_VOL_07.pdf",
+      "source_url": "https://drive.google.com/file/d/15cmO4cAld4EC1DIzEJiju5PqlPhDqsSm/view",
+      "est_pages": 463,
+      "verified_pages": 463,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-887-jame-ul-fatawa-vol-08",
+      "mjbz_id": "887",
+      "pdf_hint": "JAME_UL_FATAWA_VOL_08.pdf",
+      "source_url": "https://drive.google.com/file/d/19fnp4UUe3LBKWEx0olYiMoGt182CDItC/view",
+      "est_pages": 417,
+      "verified_pages": 417,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-888-jame-ul-fatawa-vol-09",
+      "mjbz_id": "888",
+      "pdf_hint": "JAME_UL_FATAWA_VOL_09.pdf",
+      "source_url": "https://drive.google.com/file/d/1C7VdyGCgxLGtYUH4xbjXT7cTEgI2A-SD/view",
+      "est_pages": 583,
+      "verified_pages": 583,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-889-jame-ul-fatawa-vol-10",
+      "mjbz_id": "889",
+      "pdf_hint": "JAME_UL_FATAWA_VOL_10.pdf",
+      "source_url": "https://drive.google.com/file/d/1aUW8xLm0AidH4SALYW1DfwGbuRJlAZ_1/view",
+      "est_pages": 399,
+      "verified_pages": 399,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-879-jame-ul-fatawa-vol-11",
+      "mjbz_id": "879",
+      "pdf_hint": "JAME_UL_FATAWA_VOL_11.pdf",
+      "source_url": "https://drive.google.com/file/d/1Jmo3Jq8niQooR5n79_KUJACv1Q5shDJW/view",
+      "est_pages": 297,
+      "verified_pages": 297,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-890-khair-ul-fatawa-vol-1",
+      "mjbz_id": "890",
+      "pdf_hint": "KHAIR_UL_FATAWA_VOL_1.pdf",
+      "source_url": "https://drive.google.com/file/d/1sYaF-VuhIOj2C1YPWc5gvCUcjSn7ah9K/view",
+      "est_pages": 617,
+      "verified_pages": 617,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-891-khair-ul-fatawa-vol-2",
+      "mjbz_id": "891",
+      "pdf_hint": "KHAIR_UL_FATAWA_VOL_2.pdf",
+      "source_url": "https://drive.google.com/file/d/1KCF4jLSTfz4BkFazYv4vwkNKJ9bWVGiO/view",
+      "est_pages": 803,
+      "verified_pages": 803,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    },
+    {
+      "slug": "mj-892-khair-ul-fatawa-vol-3",
+      "mjbz_id": "892",
+      "pdf_hint": "KHAIR_UL_FATAWA_VOL_3.pdf",
+      "source_url": "https://drive.google.com/file/d/1UI9Xzq0lEQ2Ktk8O9OgDTaWpA3J0GGEu/view",
+      "est_pages": 609,
+      "verified_pages": 609,
+      "edition_mismatch": false,
+      "status": "complete",
+      "blocked_pages": []
+    }
+  ]
+}

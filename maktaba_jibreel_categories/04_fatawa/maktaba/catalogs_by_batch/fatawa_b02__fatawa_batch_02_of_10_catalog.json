@@ -1,0 +1,773 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "FATAWA_BATCH_02_OF_10",
+  "category": "04_fatawa",
+  "generated_at": "2026-12-31T06:56:06Z",
+  "total_books": 13,
+  "total_pages": 7346,
+  "total_text_pages": 7327,
+  "total_blank_pages": 3,
+  "total_blocked_pages": 16,
+  "total_chars": 12901465,
+  "total_toc_entries": 403,
+  "excluded": [],
+  "deferred_disk_limit": [],
+  "partial_recovered": [
+    {
+      "slug": "mj-3276-ahsan-ul-fatawa-vol-08",
+      "mjbz_id": "3276",
+      "page_count": 573,
+      "text_pages_count": 557,
+      "blocked_pages_count": 16,
+      "blocked_pages": [
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        379,
+        380,
+        381,
+        382,
+        383,
+        384,
+        385,
+        386
+      ],
+      "reason": "blocked_copyright_filter"
+    }
+  ],
+  "books": [
+    {
+      "slug": "mj-864-ahsan-ul-fatawa-vol-07",
+      "mjbz_id": "864",
+      "series": "Ahsan-ul-Fatawa",
+      "vol_num": 7,
+      "title_urdu": "احسن الفتاویٰ (جلد ۷)",
+      "title_english": "Ahsan-ul-Fatawa (Volume 7)",
+      "title_arabic": "أحسن الفتاوى (المجلد السابع)",
+      "title_roman_urdu": "Ahsan-ul-Fatawa (Jild 7)",
+      "author_urdu": "فقیہ العصر مفتی اعظم حضرت مولانا مفتی رشید احمد لدھیانوی رحمۃ اللہ علیہ",
+      "author_english": "Mufti Rashid Ahmad Ludhianvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ایچ ایم سعید کمپنی، کراچی (H. M. Saeed Company, Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 553,
+      "text_pages_count": 553,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 844571,
+      "toc_count": 42,
+      "page_offset": 1,
+      "edition_mismatch": false,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/1WElFiU4alsoxZlYeof7Kd-RZ1EWxeqd2/view",
+      "total_webp_bytes": 60018572,
+      "webp_part_range": "part001-part011",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "جلد ہفتم\nاحسن الفتاویٰ\nتالیف\nفقیہ العصر مفتی اعظم مفتی رشید احمد صاحب رحمۃ اللہ علیہ\nایچ ایم سعید کمپنی\nادب منزل پاکستان چوک، کراچی"
+        },
+        {
+          "page_number": 139,
+          "printed_page": null,
+          "excerpt": "احسن الفتاویٰ جلد ۷ | ۱۳۸ | باب الربا والقمار\n\n”جو لوگ سود کھاتے ہیں نہیں کھڑے ہوں گے مگر جس طرح کھڑا ہوتا ہے ایسا شخص جس کو شیطان خبطی بنا دے لپٹ کر، یہ سزا اس لئے ہو گی کہ ان لوگوں نے کہا تھا کہ بیع بھی تو مثل سود کے ہے، حالانکہ اللہ تعالیٰ نے بیع کو حلال فرمایا ہے اور سود کو ح"
+        },
+        {
+          "page_number": 277,
+          "printed_page": null,
+          "excerpt": "احسن الفتاویٰ جلد ۷ | ۲۷۶ | كتاب الاجارة\n\nوايضا فيها فى اوائل كتاب الاجارة تحت (قوله ولو غصب فى بعض المدة فبحسابه) ويسقط الاجر بغرق الارض قبل زرعها وان اصطلمه آفة سماوية لزمه الاجر تاما فى رواية عن محمد رحمه الله تعالى لانه قد زرعها والفتوى على انه يلزمه اجر ما مضى فقط ان لم يتمك"
+        },
+        {
+          "page_number": 415,
+          "printed_page": null,
+          "excerpt": "احسن الفتاویٰ جلد ۷ | ۴۱۴ | کتاب الصید والذبائح\nالباہلی والعرباض بن ساریة والقاسم بن مخیمرة وحمزة بن حبیب وابو مسلم الخولانی وعمر بن الاسود ومکحول وجبر بن نفیل واللیث بن سعد وکرہہ میمون بن مہران وحماد والنخعی ومالک والثوری واللیث وابو حنیفة واسحق وجمہور العلماء ومذہبنا تحریمہ وقد"
+        },
+        {
+          "page_number": 553,
+          "printed_page": null,
+          "excerpt": "ارشادُ القارِی الیٰ صَحیحِ البُخارِی\nتألیف: مفتی اعظم حضرت مولانا مفتی رشید احمد صاحب لدھیانوی\nیہ حضرت مؤلف رحمۃ اللہ علیہ کے درس بخاری کی تقاریر کا مجموعہ ہے۔ مؤلف موصوف نے کئی سال مسلسل دارالعلوم کراچی میں صحیح بخاری کا درس دیا ہے۔ زیرِ نظر کتاب میں شروع کے پچاس صفحات علم حدیث "
+        }
+      ]
+    },
+    {
+      "slug": "mj-3276-ahsan-ul-fatawa-vol-08",
+      "mjbz_id": "3276",
+      "series": "Ahsan-ul-Fatawa",
+      "vol_num": 8,
+      "title_urdu": "احسن الفتاویٰ (جلد ۸)",
+      "title_english": "Ahsan-ul-Fatawa (Volume 8)",
+      "title_arabic": "أحسن الفتاوى (المجلد الثامن)",
+      "title_roman_urdu": "Ahsan-ul-Fatawa (Jild 8)",
+      "author_urdu": "فقیہ العصر مفتی اعظم حضرت مولانا مفتی رشید احمد لدھیانوی رحمۃ اللہ علیہ",
+      "author_english": "Mufti Rashid Ahmad Ludhianvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ایچ ایم سعید کمپنی، کراچی (H. M. Saeed Company, Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 573,
+      "text_pages_count": 557,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 16,
+      "text_char_count": 804816,
+      "toc_count": 31,
+      "page_offset": 1,
+      "edition_mismatch": false,
+      "partial_recovered": true,
+      "source_url": "https://drive.google.com/file/d/1ayOxs152LU6-lYRySTjE66sII3tU8yxt/view",
+      "total_webp_bytes": 54922080,
+      "webp_part_range": "part012-part021",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "احسن الفتاویٰ\nتالیف\nفقیہ العصر حضرت مولانا مفتی رشید احمد صاحب رحمۃ اللہ علیہ\nایچ ایم سعید کمپنی\nادب منزل، کراچی"
+        },
+        {
+          "page_number": 139,
+          "printed_page": null,
+          "excerpt": "احسن الفتاویٰ جلد ۸ | ۱۳۸ | کتاب الحظر والاباحۃ\n\nقال شارحہ المناوی ای اذا کتب لک رجل بالسلام فی کتاب ووصل الیک وجب علیک الرد باللفظ او بالمراسلۃ وبہ صرح جمع شافعیۃ وھو مذھب ابن عباس رضی اللہ تعالیٰ عنھما (رد المحتار ص ۲۶۶ ج ۵) واللہ سبحانہ و تعالیٰ اعلم\n۲۰؍ ربیع الاول ۹۸ھ\n\nریڈیو "
+        },
+        {
+          "page_number": 286,
+          "printed_page": null,
+          "excerpt": "احسن الفتاوی جلد ۸\n۲۸۵\nکتاب الحظر والاباحة\n\nبالنجس قبل استتارہ بالجلد وعدم صحۃ غسل عضوہ المذکور عن الطہارۃ لنجاسۃ الماء المماس للنجس المتصل بہ بخلاف ما اذا لم یجب النزع فینبغی م ر عدم نجاسۃ الماء القلیل بملاقاتہ وصحۃ غسلہ عن الطہارۃ للعفو عن النجس حینئذ وتنزیلہ منزلۃ جزئہ الطاہر "
+        },
+        {
+          "page_number": 433,
+          "printed_page": null,
+          "excerpt": "احسن الفتاوی جلد ۸        ۴۳۲        کتاب الحظر والاباحۃ\n\nاس کے برعکس تصویر کے جواز کی کوئی روایت نہیں ملتی، اگر ہو تو مجوزین پیش کریں، ودونہ خرط القتاد۔ ہاں! اس کے شواہد ضرور ملتے ہیں کہ آپ صلی اللہ علیہ وسلم آخر وقت تک تصویر پر نکیر فرماتے رہے، صحیح بخاری ہی کی ایک روایت ملاحظہ"
+        },
+        {
+          "page_number": 573,
+          "printed_page": null,
+          "excerpt": "اِرشَادُ القَارِی اِلٰی صَحِیحِ البُخَارِی\nتالیف: مفتی اعظم حضرت مولانا مفتی رشید احمد صاحب لدھیانوی\nیہ حضرت مؤلف رحمۃ اللہ علیہ کے درسِ بخاری کی تقاریر کا مجموعہ ہے۔ مؤلف موصوف نے کئی سال مسلسل دارُ العُلوم کراچی میں صحیح بخاری کا درس دیا ہے۔ زیرِ نظر کتاب میں شروع کے پچاس صفحات"
+        }
+      ]
+    },
+    {
+      "slug": "mj-865-ahsan-ul-fatawa-vol-09",
+      "mjbz_id": "865",
+      "series": "Ahsan-ul-Fatawa",
+      "vol_num": 9,
+      "title_urdu": "احسن الفتاویٰ (جلد ۹)",
+      "title_english": "Ahsan-ul-Fatawa (Volume 9)",
+      "title_arabic": "أحسن الفتاوى (المجلد التاسع)",
+      "title_roman_urdu": "Ahsan-ul-Fatawa (Jild 9)",
+      "author_urdu": "فقیہ العصر مفتی اعظم حضرت مولانا مفتی رشید احمد لدھیانوی رحمۃ اللہ علیہ",
+      "author_english": "Mufti Rashid Ahmad Ludhianvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ایچ ایم سعید کمپنی، کراچی (H. M. Saeed Company, Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 449,
+      "text_pages_count": 449,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 696153,
+      "toc_count": 16,
+      "page_offset": 1,
+      "edition_mismatch": false,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/15ffzNs8UEGJgE4Sojcyk0UYRssnDm2A-/view",
+      "total_webp_bytes": 47473868,
+      "webp_part_range": "part022-part030",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "جلد نہم\nاحسن الفتاویٰ\nتالیف\nفقیہ العصر مفتی اعظم مفتی رشید احمد صاحب رحمۃ اللہ علیہ\nایچ ایم سعید کمپنی\nادب منزل پاکستان چوک، کراچی"
+        },
+        {
+          "page_number": 113,
+          "printed_page": null,
+          "excerpt": "احسن الفتاویٰ جلد ۹ | ۱۱۲ | مسائل شتیٰ\n\nدل میں دین کی تھوڑی سی عظمت ہونے کی وجہ سے زبان سے وہ کچھ نہیں کہے گا مگر اس کے دل سے دینداروں کی وقعت جاتی رہے گی اور وہ آئندہ دینداروں سے بچنے کی کوشش کریگا کہ یہ لوگ تو بات بات پر ٹوکتے رہتے ہیں۔\nاور اگر کوئی شخص ایسا بے دین ہے کہ اس کے "
+        },
+        {
+          "page_number": 225,
+          "printed_page": null,
+          "excerpt": "احسن الفتاویٰ جلد ۹ | ۲۲۴ | مسائل شتّی\n\nالاحکام المستفادة\n\n○ ذکر خفی بلا شبہ افضل ہے (۱ تا ۸، ۲۳، ۲۵)\n○ روایات جہر کو حضرت امام مالک و دیگر بعض فقہاء رحمہم اللہ تعالیٰ نے ”ما ورد بہ الشرع“ کے ساتھ مختص قرار دیا ہے، دوسرے حالات میں جہر حرام ہے، (۱ تا ۳، ۵، ۹، ۲۴ تا ۳۲، ۷۷ تا ۷۹)\n○"
+        },
+        {
+          "page_number": 337,
+          "printed_page": null,
+          "excerpt": "احسن الفتاویٰ جلد ۹ | ۳۳۶ | کتاب الوصیة والفرائض\nجواب یہ ہے کہ ام ایمن رضی اللہ تعالیٰ عنہا حضور اکرم صلی اللہ علیہ وسلم کے والد ماجد کے انتقال کے بعد آپ کے دادا اور والدہ کی مملوک ہوگئی تھیں، ان دونوں حضرات نے بوجہ شفقت آپ کو ہبہ کردی تھیں، پھر آپ نے اسے آزاد کردیا۔\nعلاوہ ازیں ی"
+        },
+        {
+          "page_number": 449,
+          "printed_page": null,
+          "excerpt": "احسن الفتاویٰ جلد ۹ | ۴۴۸ | کتاب الوصیة والفرائض\n\nلکھی گئی ہے وہ فضول ہو جاتی ہے، سب کتب میں جو طویل عبارت موجود ہے اس کی بجائے صرف اتنی عبارت کافی تھی:\nوان استوت منازلهم وليس فيهم من يدلى بوارث او كان كلهم يدلون بوارث واتفقت صفة من يدلون بهم فالقسمة حينئذ على ابدانهم وان اختلفت "
+        }
+      ]
+    },
+    {
+      "slug": "mj-867-imdad-ul-ahkaam-vol-1-part1",
+      "mjbz_id": "867",
+      "series": "Imdad-ul-Ahkaam",
+      "vol_num": 1,
+      "title_urdu": "امداد الاحکام (جلد اول - حصہ اول)",
+      "title_english": "Imdad-ul-Ahkaam (Volume 1, Part 1)",
+      "title_arabic": "إمداد الأحكام (المجلد الأول - القسم الأول)",
+      "title_roman_urdu": "Imdad-ul-Ahkaam (Jild 1, Hissa 1)",
+      "author_urdu": "حضرت مولانا ظفر احمد عثمانی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Zafar Ahmad Usmani Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دارالعلوم کراچی (Maktaba Darul Uloom Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 500,
+      "text_pages_count": 500,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 948708,
+      "toc_count": 43,
+      "page_offset": 1,
+      "edition_mismatch": false,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/1uTpx8HQo5i6JnQzIOH6kP60T2D-cG_U5/view",
+      "total_webp_bytes": 65340764,
+      "webp_part_range": "part031-part042",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "اِمدادُ الاَحکام\nامداد الفتاویٰ کا تکملہ جو سنہ ۱۳۴۰ھ کے بعد کے فتاویٰ پر مشتمل ہے\nتالیف\nحضرت مولانا ظفر احمد صاحب عثمانی رحمۃ اللہ علیہ\nزیر نگرانی\nحکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ\nمکتبہ دار العلوم کراچی"
+        },
+        {
+          "page_number": 125,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد اول | ۱۲۴ | کتاب الایمان والعقائد\nعلى التعاقب تین دلیلیں ذہن اور نظر میں گذریں جن کا مجموعہ دونوں دعووں میں تردّد کے لئے بالکل نافی ہے،\nدلیلِ اوّل عقلی بر اصولِ میزانیین: جو اپنی جزئیت کے سبب کلیات سے زیادہ کافی ہے، وہ یہ ہے کہ مسئلہ توحید اللہ واجبِ عقلی ہے، خو"
+        },
+        {
+          "page_number": 250,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد اول | ۲۴۹ | کتاب العلم\n\nقلت اخرج البیہقی فی الشعب عن ابن عمر مرفوعاً قال رسول اللہ صلی اللہ علیہ وسلم من حج عن والدیہ بعد وفاتہما کتب اللہ لہ عتقا من النار وکان للمحجوج عنہما اجر حجۃ تامۃ من غیر ان ینقص من اجورہما شیء واخرج ابو علی السمرقندی عن علی مرفوعاً من مر"
+        },
+        {
+          "page_number": 375,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد اول | ۳۷۴ | کتاب الطہارۃ\n\nہو، اور پیشاب کے روکنے میں ضرر طبی کا اندیشہ ہو تو پیشاب کو روکنا نہ چاہئے، بلکہ پیشاب کر کے رفع قطرہ کی تدبیر کی جاوے، اور کچھ دیر ٹہلنے چلنے پھرنے کے بعد وضو کر لیا جائے پھر نماز شروع کر دیں، اس کے بعد اگر قطرہ کا شبہ ہو تو ہاتھ سے دی"
+        },
+        {
+          "page_number": 500,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد اول | ۴۹۹ | کتاب الصلوٰۃ\n\nہندہ پر رافضی ہونے کا شبہ ہے اور بدکار و فاسق ہونے میں تو شبہ بھی نہیں، اگر ہندہ کے شوہر کو یہ سب حالات معلوم ہیں اور وہ پھر بھی اس پر تنبیہ نہیں کرتا نہ اس کو علیحدہ کرتا ہے تو وہ بھی فاسق و دیوث ہے، اہلِ سنت کو ایسے شخص کے گھر میں اپن"
+        }
+      ]
+    },
+    {
+      "slug": "mj-868-imdad-ul-ahkaam-vol-1-part2",
+      "mjbz_id": "868",
+      "series": "Imdad-ul-Ahkaam",
+      "vol_num": 1,
+      "title_urdu": "امداد الاحکام (جلد اول - حصہ دوم)",
+      "title_english": "Imdad-ul-Ahkaam (Volume 1, Part 2)",
+      "title_arabic": "إمداد الأحكام (المجلد الأول - القسم الثاني)",
+      "title_roman_urdu": "Imdad-ul-Ahkaam (Jild 1, Hissa 2)",
+      "author_urdu": "حضرت مولانا ظفر احمد عثمانی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Zafar Ahmad Usmani Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دارالعلوم کراچی (Maktaba Darul Uloom Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 299,
+      "text_pages_count": 299,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 566553,
+      "toc_count": 14,
+      "page_offset": -499,
+      "edition_mismatch": true,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/16ws9BmGHDGsP6Q-fWRPun5NBxjkG1kNc/view",
+      "total_webp_bytes": 41115624,
+      "webp_part_range": "part043-part050",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد اول | ۵۰۰ | کتاب الصلوٰۃ\nکرنا چاہئے، کما فی الحدیث لیؤمکم اقرأکم، واللہ اعلم، ۶ جمادی الاولیٰ سنہ ۱۳۴۲ھ\nمحلہ کی مسجد میں اگر جماعت فوت ہو جائے تو کیا کریں\nسوال (۵) اگر مسجد میں جماعت فوت ہوگئی ہو تو تنہا مسجد میں نماز ادا کرنا بہتر ہے، یا مکان پر اور فضیلت مسجد "
+        },
+        {
+          "page_number": 75,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد اول | ۵۷۴ | کتاب الصلوٰۃ\nقربتِ مخرج کے آپس میں ایک دوسرے کی جگہ پڑھے جاویں جیسے ح کی جگہ ہ اور ع کی جگہ خ اور ث کی جگہ ذ اور ت کی جگہ د ہرگز جائز نہیں،\nصاحبا! سچی بات یہ ہے کہ غیر ماہرینِ فنِ تجوید کو ذال ظاء، زاء اور س، ص، ث اور ت ط کے تشابہ سے تو کیا بلکہ عمدا"
+        },
+        {
+          "page_number": 150,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد اول | ۶۴۹ | کتاب الصلوٰۃ\n\nشیخ کبیر سے بھی بہتر ہو وہ کیا کچھ ہوگا، پھر ابراہیم بن عثمان کی عدالت وغیرہ کی تعریف امام یزید بن ہارون محدث حنفی نے کی ہے جو ابراہیم مذکور کے کاتب و منشی زمانۂ قضاء میں رہ چکے ہیں، اس لئے ہم اس کو ضعیف ماننے کے لئے تیار نہیں، کیونکہ ا"
+        },
+        {
+          "page_number": 224,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد اول\t۷۲۳\tکتاب الصلوٰۃ\nتب تو مقتدی کو دو رکعت پر سلام پھیر کر مطمئن رہنا چاہئے، اور اگر امام کے متعلق سہواً دو\nرکعت پر سلام پھیرنے کا شبہ ہوا تو مقتدی کو امام کے ساتھ نماز ختم کر کے اگر تحقیق سے مسافر\nیا مقیم ہونا معلوم ہو گیا تو مسافر ہونے کی صورت میں نماز صحیح ہ"
+        },
+        {
+          "page_number": 299,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد اول ۷۹۸ کتاب الصلوٰۃ\nچھوڑ دیا ہے، مگر بخیالِ فتنہ دوسروں کو پڑھنے سے منع نہیں کرتا ہے، اور وہ لوگ برابر پڑھا کرتے ہیں، مگر ان کو یہ امر ناگوار گزرتا ہے کہ زید سا شخص جو علمِ دین سے نسبتاً زیادہ واقفیت رکھتا ہے نمازِ جمعہ و عیدین کیوں نہیں پڑھتا و پڑھاتا ہے، بعض "
+        }
+      ]
+    },
+    {
+      "slug": "mj-869-imdad-ul-ahkaam-vol-2-part1",
+      "mjbz_id": "869",
+      "series": "Imdad-ul-Ahkaam",
+      "vol_num": 2,
+      "title_urdu": "امداد الاحکام (جلد دوم - حصہ اول)",
+      "title_english": "Imdad-ul-Ahkaam (Volume 2, Part 1)",
+      "title_arabic": "إمداد الأحكام (المجلد الثاني - القسم الأول)",
+      "title_roman_urdu": "Imdad-ul-Ahkaam (Jild 2, Hissa 1)",
+      "author_urdu": "حضرت مولانا ظفر احمد عثمانی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Zafar Ahmad Usmani Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دارالعلوم کراچی (Maktaba Darul Uloom Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 500,
+      "text_pages_count": 500,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 929820,
+      "toc_count": 31,
+      "page_offset": 22,
+      "edition_mismatch": false,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/10szzWTtWk5ci4cQoCiuW_ae6h22hX8qo/view",
+      "total_webp_bytes": 66263636,
+      "webp_part_range": "part051-part062",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "اِمدادُ الاحکام\nامداد الفتاویٰ کا تکملہ جو سنہ ۱۳۴۰ھ کے بعد کے فتاویٰ پر مشتمل ہے\n\nتالیف\nحضرت مولانا ظفر احمد صاحب عثمانی رحمۃ اللہ علیہ\n\nزیرِ نگرانی\nحکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ\n\nمکتبہ دار العلوم کراچی"
+        },
+        {
+          "page_number": 125,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد دوم | ۱۰۳ | کتاب الزکوٰۃ\n\nبشرط الاخفاء ايضاً خلاف الافضل عندی وبه قال محمد بن سلمةؒ من اصحابنا وكفى به لی قدوة اذا تأيّد قوله بالحديث ولقوى روايةً ودرايةً هذا والله تعالى اعلم وعلمه اتم واحكم، ۳۰ شعبان ۱۳۴۴ھ۔\n\nمسجد میں افطار کرنا جائز ہے یا نہیں؟ | سوال (۳) مسجد"
+        },
+        {
+          "page_number": 250,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد دوم | ۲۲۸ | کتاب النکاح\nالجواب ؛ ہاں اس طرح نکاح صحیح ہو جاتا ہے جبکہ خط سنا کر اپنا قبول شاہدین کے سامنے بیان کر دے ۔ وسماع الشاهدين كلام المتعاقدين شرط انعقاد النكاح فلو قرأت الكتاب على الشهود وقالت ان فلاناً كتب اليّ يخطبني فاشهدوا اني قد زوجت نفسي منه صح الن"
+        },
+        {
+          "page_number": 375,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد دوم | ۳۵۳ | کتاب النکاح\nما یدل علی کون ھذا الاجنبی وکیلاً کما قلنا فی الجواب الاول وان سلمنا ان الامر فیہ یدل علی التوکیل فھو وکیل من جانب الملتمس ای من جھۃ طالب التملک وقد عرفت ان التوکیل بطلب التملک لا یصح بل ھو رسالۃ وقد تقدم ان الرسول لا بد لہ من اخراج الکلا"
+        },
+        {
+          "page_number": 500,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد دوم | ۴۷۸ | کتاب الطلاق\nکوئی وکیل درمیان میں نہ ہو صرف ایک عالم اور ایک جاہل کے موجود رہنے سے بلا واسطہ نکاح صحیح نہیں ہوا ناکح وکیل یا گواہ نہیں بن سکتا، واللہ اعلم۔\nمفصلاً نکاح کی کیفیت مکرر عرض کرتا ہوں۔ زبیدہ نے زید سے کہا کہ میں تجھ سے راضی ہو چکی تو میرا ن"
+        }
+      ]
+    },
+    {
+      "slug": "mj-870-imdad-ul-ahkaam-vol-2-part2",
+      "mjbz_id": "870",
+      "series": "Imdad-ul-Ahkaam",
+      "vol_num": 2,
+      "title_urdu": "امداد الاحکام (جلد دوم - حصہ دوم)",
+      "title_english": "Imdad-ul-Ahkaam (Volume 2, Part 2)",
+      "title_arabic": "إمداد الأحكام (المجلد الثاني - القسم الثاني)",
+      "title_roman_urdu": "Imdad-ul-Ahkaam (Jild 2, Hissa 2)",
+      "author_urdu": "حضرت مولانا ظفر احمد عثمانی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Zafar Ahmad Usmani Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دارالعلوم کراچی (Maktaba Darul Uloom Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 422,
+      "text_pages_count": 422,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 734230,
+      "toc_count": 19,
+      "page_offset": -478,
+      "edition_mismatch": false,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/1mTgRiZQRxsctzysWG_9qDiD5VHPEkbbh/view",
+      "total_webp_bytes": 52573706,
+      "webp_part_range": "part063-part072",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد دوم | ۴۷۹ | کتابُ الطَّلاق\n\nدو طلاق صریح دینے کے بعد شوہر نے کہا \"فضل کی لڑکی کو طلاق بائن دیا\" تو قول ثانی اول کا بیان سمجھا جائیگا یا مستقل طلاق ہو کر حرمت مغلظہ ہو گئی\n\n(سوال) کیا فرماتے ہیں علمائے دین اس مسئلہ میں کہ ایک شخص نے اپنی بی بی کے ساتھ جھگڑا کر کے"
+        },
+        {
+          "page_number": 106,
+          "printed_page": null,
+          "excerpt": "فصل ۵۸۴ فی طلاق الثلاث واحکامہ\nمعلوم ہے کہ زمانۂ رسول اللہ صلی اللہ علیہ وسلم اور ابوبکرؓ و شروع خلافت عمرؓ میں طلاق ”البتۃ“\nکو (جو آجکل تین طلاق شمار ہوتے ہیں) ایک طلاق شمار کیا جاتا تھا، ابن عباس نے کہا ہاں اھ۔\nسو بات یہ ہے کہ لفظ ”البتۃ“ اصل میں کنایہ ہے اور کنایات کا قاعدہ یہ"
+        },
+        {
+          "page_number": 211,
+          "printed_page": null,
+          "excerpt": "فصل | ۶۸۹ | فی الخلع واحکامہ والطلاق علی مال\nمداخلت فی الدین وتضییق علی المسلمین فیما وسع اللہ لہم میں داخل ھے۔ اسی طرح ہر نکاح کا محکمہ قضاء کی اجازت کا محتاج ہونا اور جو بدون قاضی کی اجازت کے نکاح پڑھ دے اسکو مع فریقین کے ملزم قرار دینا بھی صریح مداخلت فی الدین ھے۔\nحضور صلی الل"
+        },
+        {
+          "page_number": 316,
+          "printed_page": null,
+          "excerpt": "۲۹۴\nاور غلطی سے عرصہ ہوا سرزد ہوگئی تھیں کہ جس کے باعث اس نکاح سے تامل کر رہا ہے تا وقتیکہ کوئی شرعی حکم صادر نہ ہو اور اطمینان نہ ہو جائے۔\nپہلی غلطی یہ سرزد ہوئی کہ ایک مرتبہ زید کے سینہ میں درد ہونے لگا زید کی پھوپھی مذکورہ نے (جو زید کی بیوہ بھاوج کی ماں ہیں) از راہِ شفقت فرما"
+        },
+        {
+          "page_number": 422,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام\nامداد الفتاویٰ کا تکملہ جو ۱۳۳۶ھ کے بعد کے فتاویٰ پر مشتمل ہے\nتالیف\nحضرت مولانا ظفر احمد صاحب عثمانی رحمۃ اللہ علیہ\nزیر نگرانی\nحکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ\nمکتبہ دارالعلوم کراچی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-871-imdad-ul-ahkaam-vol-3",
+      "mjbz_id": "871",
+      "series": "Imdad-ul-Ahkaam",
+      "vol_num": 3,
+      "title_urdu": "امداد الاحکام (جلد سوم)",
+      "title_english": "Imdad-ul-Ahkaam (Volume 3)",
+      "title_arabic": "إمداد الأحكام (المجلد الثالث)",
+      "title_roman_urdu": "Imdad-ul-Ahkaam (Jild 3)",
+      "author_urdu": "حضرت مولانا ظفر احمد عثمانی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Zafar Ahmad Usmani Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دارالعلوم کراچی (Maktaba Darul Uloom Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 665,
+      "text_pages_count": 664,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 1034899,
+      "toc_count": 23,
+      "page_offset": 1,
+      "edition_mismatch": false,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/1x4e9H_QciUjAQmihpugK2emWmaHkkpS_/view",
+      "total_webp_bytes": 80728426,
+      "webp_part_range": "part073-part087",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "امدادُ الاحکام\nامداد الفتاویٰ کا تکملہ جو ۱۳۴۰ھ کے بعد کے فتاویٰ پر مشتمل ہے\nتالیف\nحضرت مولانا ظفر احمد صاحب عثمانی رحمۃ اللہ علیہ\nزیر نگرانی\nحکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ\nمکتبہ دارالعلوم کراچی"
+        },
+        {
+          "page_number": 167,
+          "printed_page": null,
+          "excerpt": "احکام المساجد والمدارس | ۱۶۶\nبعد کا جواب\nپس اس تحقیق کی بناء پر اب جواب یہ ہے کہ جو مسجد ہندو نے بنوا دی ہے اور مسلمانوں کو اس میں نماز پڑھنے کی اجازت دیدی ہے اور اسکو مسلمانوں کیلئے وقف کر دیا ہے اس میں نماز پڑھنا جائز ہے اور اس میں نماز پڑھنے سے مسجد کا ثواب بھی ملیگا اور اس کے"
+        },
+        {
+          "page_number": 333,
+          "printed_page": null,
+          "excerpt": "۳۳۲\n\nقلمبند فرما دیں کہ صورتِ مسئولہ میں، اگر کاروبار کسی فرزند کے ہاتھ میں ہو تو کیا حکم ہے۔\nبینوا بالکتاب توجروا اجراً جزیلاً عند الوہاب۔\n\nالجواب\nزید نے جو اپنے لڑکوں کو کاروبار میں اپنے ساتھ شریک کیا ہے تو اس کی صورت کیا تھی۔ آیا زید نے ہر بیٹے کو کچھ رقم یا سرمایہ ہبتہً دے دی"
+        },
+        {
+          "page_number": 499,
+          "printed_page": null,
+          "excerpt": "کتاب الرّبوا | ۴۹۸ | والقمار\n\nاگر کسی نے ایسا کیا ہو تو وہ بعد میں اس رقم کو صدقہ کر دے۔\n(۴) اس صورت میں جتنی تنخواہ وضع ہوتی ہے اس پر ابھی زکوٰۃ نہیں۔ بلکہ جب وصول ہو جائے، اور وصول کے بعد اس پر سال گذرے تب زکوٰۃ واجب ہوگی، مگر یہ کہ وصول کے وقت اسکے پاس پہلے سے نصاب موجود ہو۔ ت"
+        },
+        {
+          "page_number": 665,
+          "printed_page": null,
+          "excerpt": "کتاب الضمان | ۶۶۴\nکسی بات پر خفا ہو رہا تھا، گھر میں زبان چلانے لگی، میں نے ان کے ہاتھ پر ایک تھپڑ ماری اس وقت ان کے اسی ہاتھ میں لونگ تھی، وہ لونگ ہاتھ سے چھوٹ کر گر پڑی، اور کہیں گم ہو گئی تو اب مجھ کو اس کا تاوان دینا ہوگا یا نہیں؟\nیکے از مقیمین خانقاہ امدادیہ\n\nالجواب\nقال فى ا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-872-imdad-ul-ahkaam-vol-4",
+      "mjbz_id": "872",
+      "series": "Imdad-ul-Ahkaam",
+      "vol_num": 4,
+      "title_urdu": "امداد الاحکام (جلد چہارم)",
+      "title_english": "Imdad-ul-Ahkaam (Volume 4)",
+      "title_arabic": "إمداد الأحكام (المجلد الرابع)",
+      "title_roman_urdu": "Imdad-ul-Ahkaam (Jild 4)",
+      "author_urdu": "حضرت مولانا ظفر احمد عثمانی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Zafar Ahmad Usmani Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دارالعلوم کراچی (Maktaba Darul Uloom Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 661,
+      "text_pages_count": 660,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 993890,
+      "toc_count": 22,
+      "page_offset": 1,
+      "edition_mismatch": false,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/1AI7r-NODEBybh_dt79FUBa3Z9_DOofBM/view",
+      "total_webp_bytes": 81065504,
+      "webp_part_range": "part088-part102",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "اِمدادُ الاَحکام\nامداد الفتاویٰ کا تکملہ جو ۱۳۴۰ھ کے بعد کے فتاویٰ پر مشتمل ہے\nتالیف\nحضرت مولانا ظفر احمد صاحب عثمانی رحمۃ اللہ علیہ\nزیرِ نگرانی\nحکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ\nمکتبہ دارالعلوم کراچی"
+        },
+        {
+          "page_number": 167,
+          "printed_page": null,
+          "excerpt": "کتاب | ۱۶۶ | الشفعة\n\nنے اپنی بہو کے نام بیع کر دیا تھا جب اس کی بہو کا انتقال ہونے کے قریب ہوا تو اس نے مکان اپنی بیوی کے نام منتقل کرا دیا یعنی بہو نے اپنی ساس کے نام لکھ دیا اور مبلغ چار سو روپیہ کا بیعانہ بھی لکھ دیا ہے اور سبط علی کی بہو کا تپ دق میں انتقال ہو گیا ہے۔ اب وکیل"
+        },
+        {
+          "page_number": 332,
+          "printed_page": null,
+          "excerpt": "۳۳۱\n\nلوگ حرام کر رہے ہیں اور شریعت نے کفار کی وضع قطع ہیئت کو منع کیا ہے اس کو یہ لوگ اختیار کر رہے ہیں کہ اگر گاڑھے کا کپڑا ہی پہنیں گے تو اس کو کوٹ پتلون کی وضع پر سلوائیں گے ۔ نعوذ باللہ من هذه المعانده للشريعة المطهرة .\nپس ہمارے نزدیک دلائل شریعت سے ولایتی کپڑا کا استعمال بال"
+        },
+        {
+          "page_number": 496,
+          "printed_page": null,
+          "excerpt": "۴۹۵\nرسالہ التدقیق\nالخ۔ کامل ابن الاثیر ج۲، ص۱۶۵۔\nاس واقعہ سے فقہاء کے اس قول کی تائید ہو گئی کہ خلاف واحد بھی قادح اجماع ہے کیونکہ اس وقت بجز صدیق اکبرؓ کے اور تمام صحابہ کی رائے تھی کہ مانعین زکوٰۃ سے قتال نہ کرنا چاہیئے۔ مگر سب کی رائے غلط تھی اور حضرت صدیق ہی کی رائے صواب تھی۔"
+        },
+        {
+          "page_number": 661,
+          "printed_page": null,
+          "excerpt": "امداد الاحکام جلد چہارم\n۶۶۰\nابواب | صفحہ\nفصل فی بیع السلم | ۴۲۴\nفصل فی بیع الوفاء | ۴۲۷\nباب الحقوق | ۴۳۵\nمسائل جدیدہ متعلقہ بیوع | ۴۴۱\nکتاب الربوا والقمار | ۴۵۱\nمسائل جدیدہ متعلقہ ربوا وقمار | ۴۷۰\nباب القرض والدین | ۴۸۲\nکتاب الرہن | ۴۹۲\nکتاب الاجارۃ | ۵۰۴\nکتاب الودیعۃ والعاریتہ |"
+        }
+      ]
+    },
+    {
+      "slug": "mj-873-imdad-ul-fatawa-vol-1",
+      "mjbz_id": "873",
+      "series": "Imdad-ul-Fatawa",
+      "vol_num": 1,
+      "title_urdu": "امداد الفتاویٰ (جلد اول)",
+      "title_english": "Imdad-ul-Fatawa (Volume 1)",
+      "title_arabic": "إمداد الفتاوى (المجلد الأول)",
+      "title_roman_urdu": "Imdad-ul-Fatawa (Jild 1)",
+      "author_urdu": "حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دارالعلوم کراچی (Maktaba Darul Uloom Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 705,
+      "text_pages_count": 704,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 1267526,
+      "toc_count": 39,
+      "page_offset": 1,
+      "edition_mismatch": false,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/142krXpJIYDiiEvT7yLKntF1UgGcJCb2A/view",
+      "total_webp_bytes": 72481936,
+      "webp_part_range": "part103-part115",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "امدادُ الفتاوٰی\n\nحکیم الامت مجدّد الملت حضرت مولانا اشرف علی تھانوی قدس سرہ\n\nبَتَرْتِیبِ جَدِید\nحضرت مولانا مفتی محمد شفیع صاحب رحمۃ اللہ علیہ\nبانی جامعہ دارالعلوم کراچی و مفتی اعظم پاکستان\n\nمکتبہ دارالعلوم کراچی"
+        },
+        {
+          "page_number": 177,
+          "printed_page": null,
+          "excerpt": "امداد الفتاویٰ جلد اول | ۱۷۶ | کتاب الصلوة\n\nبعض فقہاء ثقات نے ان سب اقوال پر توقیت کا محمل یہ کہا ہے کہ اس سے تاخیر نہ کرے یہ مراد نہیں کہ اس سے تقدیم نہ کرے۔ چنانچہ کتاب مذکور میں ہے۔ وقال العلامة الطحطاوي والظاهر انه احتراز عن التاخير لا التقدم حتى لو قام اول الإقامة لا باس وجا"
+        },
+        {
+          "page_number": 353,
+          "printed_page": null,
+          "excerpt": "امداد الفتاویٰ جلد اول | ۳۵۲ | باب ما يفسد الصلوة وما يكره فيها\n\nالجواب۔ ایک توجیہ یہ خیال میں آئی تھی مگر اس احتمال پر کہ شاید کسی نے اس سے اچھی توجیہ لکھی ہو کتابوں کا مطالعہ کیا بحمد اللہ تعالیٰ فتح الباری میں بتغیر الفاظ وہی توجیہ نکلی جو خیال میں آئی تھی اس میں شبہ مذکورہ فی"
+        },
+        {
+          "page_number": 528,
+          "printed_page": null,
+          "excerpt": "۵۲۷\nآیا اس اثناء میں قصداً جا کر بعض دیہات کو دیکھا اور نیز وہاں کے فہیم اور ذی علم باشندوں سے بھی تحقیق کیا بعض دیہات کو اسٹیمر پر سے دیکھا اور بعض احباب اہل ملک سے جو کہ ہم سفر تھے اس کی حالت بھی سنی۔ اس مجموعہ سے جو مستفاد ہوا اس کو بطور کلیہ کے لکھتا ہوں تاکہ اس سے قریٰ بنگال"
+        },
+        {
+          "page_number": 705,
+          "printed_page": null,
+          "excerpt": "امداد الفتاویٰ جلد اول  ۷۰۴  ضمیمہ\n\nلاحق بھی ہے اور مسبوق بھی ہے۔ یہاں مفتی بہ قول کی بناء پر یہ ترتیب واجب ہے کہ مالحق فیہ کی قضاء کو مقدم کرے اور ماسبق بہ کی قضاء کو مؤخر کرے۔ واللہ سبحانہ و تعالیٰ اعلم۔\nمحمد تقی عثمانی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-874-imdad-ul-fatawa-vol-2",
+      "mjbz_id": "874",
+      "series": "Imdad-ul-Fatawa",
+      "vol_num": 2,
+      "title_urdu": "امداد الفتاویٰ (جلد دوم)",
+      "title_english": "Imdad-ul-Fatawa (Volume 2)",
+      "title_arabic": "إمداد الفتاوى (المجلد الثاني)",
+      "title_roman_urdu": "Imdad-ul-Fatawa (Jild 2)",
+      "author_urdu": "حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دارالعلوم کراچی (Maktaba Darul Uloom Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 705,
+      "text_pages_count": 705,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1426994,
+      "toc_count": 49,
+      "page_offset": 1,
+      "edition_mismatch": false,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/1PgRnVNyz9FZ1jb508QovUGbS-3-cbBoa/view",
+      "total_webp_bytes": 75321902,
+      "webp_part_range": "part116-part129",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "امدادُ الفتاویٰ\nحکیمُ الامّت مجدّدُ الملّت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ\nبَترتیبِ جَدِید\nحضرت مولانا مفتی محمد شفیع صاحب رحمۃ اللہ علیہ\nبانی جامعہ دارالعلوم کراچی و مفتی اعظم پاکستان\nمکتبہ دارالعلوم کراچی"
+        },
+        {
+          "page_number": 177,
+          "printed_page": null,
+          "excerpt": "امداد الفتاویٰ جلد دوم | ۱۷۶ | کتاب الصوم والاعتکاف\n\nبدن میں تو پہونچ گئی، لیکن چونکہ جوف دماغ یا جوف بطن میں نہیں پہونچی، اس لئے اس کو مفطر و مفسد صوم نہیں قرار دیا، جیسے مرد کی پیشاب گاہ کے اندر دواء یا تیل وغیرہ چڑھانے سے باتفاق ائمہ ثلاثہ روزہ فاسد نہیں ہوتا، کما صرح بہ الشام"
+        },
+        {
+          "page_number": 353,
+          "printed_page": null,
+          "excerpt": "امداد الفتاویٰ جلد دوم | ۳۵۲ | کتاب النکاح\n\nالجواب۔ فی الدرالمختار وشرط العدالۃ فی الدیانات کالخبر عن نجاسۃ الماء فیتیمم ان اخبر بھا مسلم عدل فی ردالمحتار فی الدیانات ای المحضۃ درر احتراز عما اذا تضمنت زوال الملک کما اذا اخبر عدل ان الزوجین ارتضعا من امراۃ واحدۃ لا تثبت الحرمۃ لا"
+        },
+        {
+          "page_number": 529,
+          "printed_page": null,
+          "excerpt": "امداد الفتاویٰ جلد دوم | ۵۲۸ | کتاب الحدود\n\nسزائے کافی تجویز نہ شد موجب بے وقعتی شعائر اسلام وموجب کسر قلوب و مہیج غیظ اہل اسلام ومورث مفاسد و فتن عظیمہ در زمان مستقبل خواہد بود۔ ۱۵؍ رمضان ۱۳۴۰ھ\n\n(اس کے ساتھ سائل کے پاس ایک خط بھی روانہ کیا گیا جو درج ذیل ہے)۔\n\nالسلام علیکم۔ از ق"
+        },
+        {
+          "page_number": 705,
+          "printed_page": null,
+          "excerpt": "امداد الفتاویٰ جلد دوم | ۷۰۴\nقوله: صدّقت الخ قوله: ولا ينتفي النّسب لأنه إنّما ينتفي باللّعان ولم يوجد وبه ظهر أن ما في شرح الوقاية والنّقاية من أنّها إذا صدّقته ينتفي غير صحيح\n(ص ۴۸۵ ص ۴۸۶ ج ۳ ایچ، ایم، سعید)\nوفی ”الفتاوی الهندیة“\nرجل تزوّج امرأة، فجاءت بولد لتمام ستة أشهر من وق"
+        }
+      ]
+    },
+    {
+      "slug": "mj-875-imdad-ul-fatawa-vol-3",
+      "mjbz_id": "875",
+      "series": "Imdad-ul-Fatawa",
+      "vol_num": 3,
+      "title_urdu": "امداد الفتاویٰ (جلد سوم)",
+      "title_english": "Imdad-ul-Fatawa (Volume 3)",
+      "title_arabic": "إمداد الفتاوى (المجلد الثالث)",
+      "title_roman_urdu": "Imdad-ul-Fatawa (Jild 3)",
+      "author_urdu": "حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دارالعلوم کراچی (Maktaba Darul Uloom Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 625,
+      "text_pages_count": 625,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1225382,
+      "toc_count": 38,
+      "page_offset": 1,
+      "edition_mismatch": false,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/1jq65t9TZ1iOtJQE0jzO1efjVr6Ne3zfo/view",
+      "total_webp_bytes": 77428448,
+      "webp_part_range": "part130-part143",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "امداد الفتاویٰ\nحکیم الامت مجدد الملت حضرت مولانا اشرف علی تھانوی قدس سرہ\nبترتیب جدید\nحضرت مولانا مفتی محمد شفیع صاحب رحمۃ اللہ علیہ\nبانی جامعہ دار العلوم کراچی و مفتی اعظم پاکستان\nمکتبہ دار العلوم کراچی"
+        },
+        {
+          "page_number": 157,
+          "printed_page": null,
+          "excerpt": "امداد الفتاویٰ جلد سوم | ۱۵۶ | کتاب الربوا\n\nسیونگ بنک اور بنگال بنک اور لندن بنک کہ جس کی شاخیں اکثر مقامات پر ہندوستان میں ہیں کہ جو خالص گورنمنٹ انگلشیہ کے سرمایہ سے ہیں، اس میں روپیہ داخل کر کے اس کا سود لینا شرعاً جائز ہے یا نہیں، گورنمنٹ انگلشیہ کو ملک ہندوستان میں کسی قسم ک"
+        },
+        {
+          "page_number": 313,
+          "printed_page": null,
+          "excerpt": "امداد الفتاویٰ جلد ۳ | ۳۱۲ | کتاب الربوا\nبیمہ نہ کریں اور نہ کمپنی اپنا آدمی جہاز میں رکھے تو جن صورتوں میں جہاز والوں پر شرعاً ضمان ہے ان میں بیمہ کمپنی کا جائز ہے اور جن صورتوں میں جہاز والوں پر ضمان نہیں ہے ان میں بیمہ کمپنی کا جائز نہیں اور ان صورتوں کی تفصیل اوپر لکھی جاچکی "
+        },
+        {
+          "page_number": 469,
+          "printed_page": "۴۶۸",
+          "excerpt": "کر دینے سے وہ نفع نہیں رہ سکتا، لہٰذا یہ بھی غیر منقسم ہوئے لیکن اگر چاندی گراں ہو جائے تو کیا اس وقت حکم بدل جاوے گا؟\nالجواب۔ روپیہ اشیاء منقسمہ میں سے ہے خواہ چاندی ارزاں ہو یا گراں کیونکہ اس کا نفع موضوع لہ باقی نہیں رہتا، وہو المراد ببقاء نفعہ وعدمہ، در مختار میں جزئیہ مذکور "
+        },
+        {
+          "page_number": 625,
+          "printed_page": "624",
+          "excerpt": "حیاتِ عثمانی\nبحمد اللہ نہایت ہی حسین و دلکش کتابت و طباعت کے ساتھ منظر عام پر آچکی ہے\n\nتالیف\nپروفیسر محمد انوار الحسن صاحب شیرکوٹی\n\nشیخ الاسلام علامہ شبیر احمد عثمانی بانیان پاکستان میں سے تھے۔ آپ کے حالات زندگی اور علمی و عملی کارناموں پر از پیدائش تا وفات مفصل بحث کی گئی ہے جو "
+        }
+      ]
+    },
+    {
+      "slug": "mj-876-imdad-ul-fatawa-vol-4",
+      "mjbz_id": "876",
+      "series": "Imdad-ul-Fatawa",
+      "vol_num": 4,
+      "title_urdu": "امداد الفتاویٰ (جلد چہارم)",
+      "title_english": "Imdad-ul-Fatawa (Volume 4)",
+      "title_arabic": "إمداد الفتاوى (المجلد الرابع)",
+      "title_roman_urdu": "Imdad-ul-Fatawa (Jild 4)",
+      "author_urdu": "حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دارالعلوم کراچی (Maktaba Darul Uloom Karachi)",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 689,
+      "text_pages_count": 689,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1427923,
+      "toc_count": 36,
+      "page_offset": 1,
+      "edition_mismatch": false,
+      "partial_recovered": false,
+      "source_url": "https://drive.google.com/file/d/1egiBqIZlbW0e56bsIL_XVLkeq-UfLSfo/view",
+      "total_webp_bytes": 99575638,
+      "webp_part_range": "part144-part161",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "امداد الفتاویٰ\nحکیم الامت مجدد الملت حضرت مولانا اشرف علی تھانوی قدس سرہ\nبترتیب جدید\nحضرت مولانا مفتی محمد شفیع صاحب رحمۃ اللہ علیہ\nبانی جامعہ دارالعلوم کراچی و مفتی اعظم پاکستان\nمکتبہ دارالعلوم کراچی"
+        },
+        {
+          "page_number": 173,
+          "printed_page": "۱۷۲",
+          "excerpt": "امداد الفتاویٰ جلد چہارم | ۱۷۲ | جائز و ناجائز یا مکروہ افعال و استعمال\n\nبينهما فارق لكن مع هذا لا ارى قولى هذا خاتمة التحقيقات،\nشوال ۱۳۳۸ھ (تتمہ خامسہ ص ۱۵۶)\n\nبچہ کے مرنے کے بعد اسکی آنول نال کاٹنا | سوال (۲۱۹) فرزند پیدا ہو کے ناف بریدہ کے پیشتر مر جائے تب مرنے کے بعد اُس مردہ "
+        },
+        {
+          "page_number": 345,
+          "printed_page": "344",
+          "excerpt": "مراتب میں جد سے خاص اب الاب مراد ہے، پس جو شخص میت کے اب الاب کے عم کی اولاد سے بھی نہ ہو وہ عصبہ نہیں ہے، اور یہ بہت ہی ظاہر ہے لیکن قدرے فہم درکار ہے، فبای حدیث بعدہ یؤمنون، واللہ تعالیٰ اعلم وعلمہ اتم، ۳۰؍ ذیقعدہ ۱۳۲۲ھ (امداد، ج ۳ ص ۱۱۸)\n\nوضع ترکہ در بیت المال و مصارف آں\nسوال "
+        },
+        {
+          "page_number": 517,
+          "printed_page": "۵۱۶",
+          "excerpt": "امداد الفتاویٰ جلد چہارم | ۵۱۶ | مسائل شتیٰ\n\nالجواب، مطلب یہ ہے کہ گو نفی رویتہ فی الحیوٰۃ الدنیا جو حدیث میں وارد ہے عام ہے، اس کے خلاف کبھی نہیں ہوتا، مگر رسالت کے مقامات میں کوئی مقام ایسا ہے (گو وہ بعض ہی رسل کو عطا ہوتا ہے) جس میں رویت کا تقاضا ہوتا ہے، (نہ بالمعنی المنفی فی"
+        },
+        {
+          "page_number": 689,
+          "printed_page": "۶۸۸",
+          "excerpt": "۶۸۸\n\nامداد الاحکام مکمل مبوب\n\nتالیف:۔ حضرت مولانا ظفر احمد عثمانی رحمۃ اللہ علیہ\nزیر نگرانی:۔ حکیم الامت حضرت مولانا اشرف علی تھانوی قدس سرہ العزیز\n\nحکیم الامت رحمۃ اللہ علیہ نے تبلیغی و علمی مشاغل کی کثرت کے پیش نظر ۱۳۴۰ھ میں مولانا ظفر احمد عثمانی رح کو فتاویٰ لکھنے پر مامور فر"
+        }
+      ]
+    }
+  ]
+}
