@@ -62,7 +62,7 @@ RELEASES = [
         "tag": "maktaba-webps-wave04",
         "title": "Maktaba v2.0 WebPs — Wave 04 (All 4 Complete Accounts)",
         "notes": "Complete page WebP scans (ZIP_STORED, paths: books/<slug>/pages/page-XXXX.webp) for wave04_account_1..4 (249 books, 28,242 pages, 0 missing).",
-        "batches": [("wave04_account_1", 1), ("wave04_account_2", 1), ("wave04_account_3", 1), ("wave04_account_4", 1)],
+        "batches": [("wave04_account_1", 1), ("wave04_account_2", 2), ("wave04_account_3", 1), ("wave04_account_4", 1)],
         "held_batches": {},
     },
 ]
@@ -182,6 +182,8 @@ def upload_asset_curl(rid, asset_path, token):
         print(f"  UPLOAD {name} (attempt {attempt}/3)...", flush=True)
         proc = subprocess.Popen([
             "curl.exe", "-o", "NUL",
+            "--http1.1",
+            "--keepalive-time", "30",
             "-w", "%{http_code}",
             "-X", "POST",
             "-H", f"Authorization: Bearer {token}",
@@ -219,7 +221,8 @@ def upload_asset_curl(rid, asset_path, token):
             print(f"  HTTP 201 OK: {name} ({mb:.1f} MiB in {el:.1f}s, {mb/el:.2f} MiB/s)", flush=True)
             return True
         print(f"  WARN attempt {attempt} failed: rc={proc.returncode} http={code}", flush=True)
-        time.sleep(5)
+        if attempt < 3:
+            time.sleep(15 * (3 ** (attempt - 1)))
     raise RuntimeError(f"Failed to upload {name}")
 
 def verify_asset(tag, name, expected_size):
