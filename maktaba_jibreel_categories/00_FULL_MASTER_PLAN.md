@@ -1,9 +1,10 @@
 # Maktaba Jibreel Full-Library Expansion — Complete Master Plan & Handover Guide
 
-> **Last Updated:** 2026-12-30  
+> **Last Updated:** 2026-12-31  
 > **Owner:** Yasin Ullah  
 > **Workspace:** `C:\phpserver\www\All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin\maktaba_jibreel_categories\`  
 > *(Moved on 2026-12-31 from `C:\phpserver\www\0Khutbat\maktaba_remaining_663_books_112_prompts_4accounts\maktaba_jibreel_categories\`.)*  
+> **GitHub Repo (Public):** `https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin` (`main`; tracks scaffolds, prompts, scripts, JSON/TXT, covers — ignores `results/`, ZIPs, SQLite DBs, and `pages/*.webp` for Releases)  
 > **Source Library (READ-ONLY — NEVER MODIFY):** `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books and info\`  
 > **External PDF Archive (Google Drive):** https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR  
 > **Companion Workspace Guide:** `..\GEMINI.md`
@@ -222,12 +223,15 @@ When categories are completed (either individually or all together):
 - [x] Write & `py_compile`-verify all **6** shared pipeline scripts in `00_SHARED_SCRIPTS/`
 - [x] Smoke-test `extract_local_unicode.py` + `audit_category.py` on `16_lughat_dictionaries` (`5` books, `5,170p`, `12,405,907` chars, `21,227` TOC, **0** text/encoding errors)
 - [x] Update `..\GEMINI.md` Section 7 with final post-triage counts
+- [x] Initialize Git + `.gitignore`, create public GitHub repo, and push initial 2,439 `<100 MB` files (`31e504a9`, 2026-12-31)
+- [ ] Move incoming `02_quran_tafsir` ZIPs currently in root `..\results\` (Batches 01, 03, 04, 05 of 09 downloaded as of 2026-12-31) into `02_quran_tafsir\results\` and run `extract_and_organize_cat.py` + `audit_category.py`
 - [ ] Run `extract_local_unicode.py --all` for the remaining 15 categories (**2,159** books)
 - [ ] Download Google Drive PDFs locally & run `download_and_render_webps.py` for Track 1 (**1,292** PDFs)
-- [ ] Execute P1 Gemini OCR prompts (**41** prompts) → extract → audit → clean `results/`
+- [ ] Execute P1 Gemini OCR prompts (**41** prompts; 4 ZIPs already downloaded) → extract → audit → clean `results/`
 - [ ] Execute P2 Gemini OCR prompts (**19** prompts) → extract → audit → clean `results/`
 - [ ] Execute P3 Gemini OCR prompts (**59** prompts) → extract → audit → clean `results/`
 - [ ] Build unified SQLite+FTS5 DB & hook into `app.py`
+- [ ] Publish big artifacts (`db/maktaba.sqlite`, ZIPs, page WebP archives) via GitHub Releases (`curl.exe` for `>150 MB` assets)
 
 ---
 
@@ -235,4 +239,4 @@ When categories are completed (either individually or all together):
 
 Paste this in any future chat to resume cleanly with zero wasted exploration:
 
-> Read `GEMINI.md` and `maktaba_jibreel_categories/00_FULL_MASTER_PLAN.md` first. Keep `Maktaba Jibreel Andriod Version With Books and info` and `PeerZulfiqarSB` strictly read-only. Check `maktaba_jibreel_categories/*/results/` (and `results/` for Khutbat) and tell me the next pending step from Section 8.
+> Read `GEMINI.md` and `maktaba_jibreel_categories/00_FULL_MASTER_PLAN.md` first. Keep `Maktaba Jibreel Andriod Version With Books and info`, `0Khutbat`, and `PeerZulfiqarSB` strictly read-only. Check root `results/` (leaving any active `*.crdownload` untouched), `maktaba_jibreel_categories/*/results/`, and `git status -sb`, then tell me the next pending step from Section 8. When pushing large updates to GitHub, commit/push in small batches (~15–20 MB packed) with `-c http.version=HTTP/1.1 -c http.postBuffer=1048576` to avoid HTTP 408 timeouts.

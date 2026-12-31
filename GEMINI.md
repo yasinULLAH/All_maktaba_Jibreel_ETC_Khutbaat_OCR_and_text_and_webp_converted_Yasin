@@ -10,14 +10,17 @@ Unified local repository, extraction pipeline, quality auditor, remediation trac
 ## 2. Folder Layout
 ```text
 All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
+├── .gitignore                             # Ignores results/, ZIPs, DBs, pages/*.webp, PDFs, .mjbz, caches
 ├── GEMINI.md                              # This guide
 ├── 00_EXCLUDED_AND_DUPLICATES.txt         # 49 already-done + 6 internal duplicate entries from books_list.txt
 ├── 00_MASTER_EXECUTION_SCHEDULE.md        # 4×4 wave/account execution table
 ├── 00_VERIFIED_SOURCES_AND_CATALOG.json   # Master list of 663 assigned volumes & wave assignments
 ├── books_list.txt                         # Raw 718-line source list
 ├── MISSING_AND_ISSUES_GEMINI_PROMPT.txt   # Ready-to-paste Gemini prompt for gaps/exclusions/issues
+├── REUSABLE_MASTER_TEMPLATE_MULTIMODAL_PDF_DIGITIZATION_PROMPT_FOR_GEMINI_TASKS.txt
 ├── prompts/                               # 16 wave/account Gemini mega-prompts
-├── results/                               # Incoming ZIP drop folder (deleted after verified extraction)
+├── remaining_5_prompts/                   # 7 follow-up prompts (W03A3 P1–P3, missing WebPs, Acc5A/5B/5C)
+├── results/                               # Incoming ZIP drop folder (ignored by Git; delete after verified extraction)
 ├── maktaba/                               # Canonical extracted library
 │   ├── catalog.json                       # Unified master catalog of all extracted volumes
 │   ├── toc_index.json                     # Unified core 4-language TOC index
@@ -25,19 +28,25 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 │   ├── batch_registry.json                # Maps every book slug -> source batch_id
 │   ├── catalogs_by_batch/                 # Original per-batch catalog/toc/manifest JSONs
 │   ├── extra_sources/                     # extra_toc_index.json & search_synonyms.json (from PeerZulfiqarSB)
+│   ├── remediation_archive/               # Recovered patches, edition-mismatch WebPs (ignored), manifests
 │   └── books/<slug>/
 │       ├── book.json                      # Schema v2.0 metadata, TOC, and per-page Unicode OCR text
 │       ├── full_text.txt                  # Plain UTF-8 page-marked text
-│       ├── cover.webp                     # Cover image
+│       ├── cover.webp                     # Cover image (tracked in Git)
 │       ├── pages_meta.json                # Per-page dimensions/sizes (when supplied)
-│       └── pages/page-0001.webp ...       # Rendered page scans (~1200px wide WebP)
+│       └── pages/page-0001.webp ...       # Rendered page scans (ignored by Git; distributed via Releases)
+├── maktaba_jibreel_categories/            # 16-category Maktaba Jibreel expansion (see 00_FULL_MASTER_PLAN.md)
 ├── db/
-│   └── maktaba.sqlite                     # Normalized 3NF SQLite database with FTS5 full-text search
+│   └── maktaba.sqlite                     # Normalized 3NF SQLite+FTS5 DB (1.77 GB; ignored by Git, via Releases)
 ├── reports/
 │   ├── audit_report.json                  # Full integrity/quality audit output
-│   └── empty_pages_ranges.json            # Exact PDF page ranges of unmarked empty pages
+│   ├── empty_pages_ranges.json            # Exact PDF page ranges of unmarked empty pages
+│   ├── new_batches_issues_2026-12-30.txt  # Supplemental issues from wave03_acc2 / wave04_acc3 / wave04_acc4
+│   ├── REMAIN_ACC5A_Summary_Report.md     # Bibliographic lookup summary (Acc5A)
+│   └── remain_acc5a_sources.json          # Structured bibliographic lookup sources (Acc5A)
 ├── scripts/
 │   ├── extract_and_organize.py            # Extracts standard & nested ZIPs from results/ into maktaba/
+│   ├── apply_remediation.py               # Applies targeted remediation patches & WebP merges
 │   ├── audit_library.py                   # Validates JSON/WebPs/OCR/watermarks & rebuilds unified JSONs
 │   └── build_sqlite.py                    # Rebuilds db/maktaba.sqlite with FTS5 indexes & views
 └── app.py                                 # Zero-dependency local reader & FTS5 search app (python app.py)
@@ -68,6 +77,11 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 **Totals currently extracted:** **637 books**, **153,501 pages** (`151,722` text + `593` marked blank), **143,613 WebP files (18.64 GB)**, **230.35M Unicode chars**, **67,265 core 4-language TOC entries**, **76 logged exclusions**.
 
 **Remediation archive:** Recovered partial patches (`section_a_recovered/`), mismatched-edition WebPs (`webps_edition_mismatch/`), and manifests are stored in `maktaba/remediation_archive/`. Supplemental issues from `wave03_account_2`/`wave04_account_3`/`wave04_account_4` are tracked in `reports/new_batches_issues_2026-12-30.txt`.
+
+**Queued incoming ZIPs in `results/` (snapshot: 2026-12-31, NOT yet extracted):**
+- **Khutbat / remaining 5 accounts (5 ZIPs):** `REMAIN_ACC1_W03A3_P1` (18 vols, 8,456p), `Wave 03 Account 3 Part 2` / `REMAIN_ACC2` (15 vols, 7,692p), `REMAIN_ACC3_W03A3_P3` (12 books, 3,372p), `REMAIN_ACC4_Missing_WebPs_20_Books`, and `REMAIN_ACC5C_23_FOUND_PDFS` (22 books, 3,284p).
+- **Maktaba Jibreel `02_quran_tafsir` (4 ZIPs downloaded so far):** Batch 01 of 09 (14 vols, 7,441p), Batch 03 of 09 (11 vols, 7,261p), Batch 04 of 09 (16 vols), and Batch 05 of 09 (`Tafsir Maalim ul Irfan`, 12 vols). Move these to `maktaba_jibreel_categories/02_quran_tafsir/results/` before running `extract_and_organize_cat.py`.
+- Leave any active `*.crdownload` untouched until finished downloading.
 
 ## 4. Workflow When New Waves or Remediation ZIPs Arrive
 1. Drop the new ZIP files into `results/`.
@@ -139,3 +153,18 @@ SELECT slug, title_urdu, title_english FROM toc_fts WHERE toc_fts MATCH 'sabr' L
   `01_dars_nizami` (`1,075: 156 / 919 / 49p`), `02_quran_tafsir` (`208: 81 / 127 / 9p`), `03_fiqh_usul` (`404: 189 / 215 / 11p`), `04_fatawa` (`409: 283 / 126 / 10p`), `05_seerah` (`231: 129 / 102 / 7p`), `06_periodicals` (`1,234: 758 / 476 / 10p`), `07_hadith` (`96: 28 / 68 / 4p`), `08_adab_language` (`53: 20 / 33 / 4p`), `09_khatm_nubuwwat` (`134: 90 / 44 / 3p`), `10_arabic_books` (`329: 311 / 18 / 2p`), `11_history_travel` (`57: 22 / 35 / 3p`), `12_islahi_remaining` (`127: 50 / 77 / 3p`), `13_duas_wazaif` (`21: 13 / 8 / 1p`), `14_contemporary` (`11: 4 / 7 / 1p`), `15_aqeedah_kalam` (`34: 25 / 9 / 1p`), `16_lughat_dictionaries` (`7: 5 / 2 / 1p`).
 - **Disk estimate:** `C:\` has **564.87 GB free**. Web-optimized WebPs (~55–75 KB/page avg) ≈ **~107 GB** total across both tracks.
 - **Shared Scripts (`maktaba_jibreel_categories/00_SHARED_SCRIPTS/`):** `triage_partials.py`, `build_category_scaffolds.py`, `extract_local_unicode.py`, `download_and_render_webps.py`, `extract_and_organize_cat.py`, `audit_category.py`.
+
+## 8. GitHub Repository, `.gitignore` & Release Policy
+- **Public Repo:** `https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin`
+- **Branch:** `main` (initialized & pushed on 2026-12-31 at `31e504a9` — **2,439 tracked files**, `1,063.37 MB` raw; largest file `maktaba/toc_index.json` at `27.33 MB`).
+- **Tracked in Git:** Code, scripts, prompts, `remaining_5_prompts/`, reports, catalogs, TOC indexes, `maktaba/books/*/book.json`, `full_text.txt`, `pages_meta.json`, `cover.webp` (637 covers), and `maktaba_jibreel_categories/` scaffolds/plans/prompts/scripts.
+- **Ignored in `.gitignore` (local or GitHub Releases only):** `results/`, `*.zip`, `*.7z`, `*.rar`, `*.tar`, `*.tar.gz`, `*.crdownload`, `*.part`, `*.tmp`, `*.pdf`, `*.mjbz`, `*.sqlite*`, `*.db*` (`db/maktaba.sqlite` = `1.77 GB`), `**/pages/*.webp`, `**/pages/*.jpg`, `**/pages/*.jpeg`, `**/pages/*.png` (`144,197` page WebPs = `19.18 GB`), `__pycache__/`, `*.pyc`, `*.pyo`, `.DS_Store`, `Thumbs.db`.
+- **Small-Batch Push Lesson (HTTP 408 avoidance):** Large single pushes (`>70 MB` packed) can hit HTTP 408 timeouts on this connection (especially when setting a huge `http.postBuffer`). Commit & push large updates in smaller batches (`~18 MB` raw images or `~65 MB` raw text ≈ `15–20 MB` packed) using:
+  ```powershell
+  git -c http.version=HTTP/1.1 -c http.postBuffer=1048576 push origin main
+  ```
+- **GitHub Releases (`>150 MB` assets):** Upload `db/maktaba.sqlite` and split WebP/ZIP archives via Release tags + `curl.exe` with `gh auth token` and `-o NUL` for live progress/ETA (never with `gh release upload` for files `>150 MB`).
+- **GitHub Actions:** Keep any future sync/release workflows `workflow_dispatch:` (manual approval only); never auto-run on `push`.
+
+## 9. Quick Resume Prompt for Future AI Sessions
+> Read `GEMINI.md` and `maktaba_jibreel_categories/00_FULL_MASTER_PLAN.md` first. Keep `PeerZulfiqarSB`, `0Khutbat`, and `Maktaba Jibreel Andriod Version With Books and info` strictly read-only. Check `results/` (including any active `*.crdownload`) and `maktaba_jibreel_categories/*/results/` plus `git status -sb`, and tell me the next pending extraction/audit/commit step.
