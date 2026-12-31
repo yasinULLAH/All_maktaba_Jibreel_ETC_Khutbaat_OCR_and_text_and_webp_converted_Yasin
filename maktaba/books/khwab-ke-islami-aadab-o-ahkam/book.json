@@ -1,0 +1,1140 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "WAVE04_ACCOUNT_2",
+  "slug": "khwab-ke-islami-aadab-o-ahkam",
+  "target_index": 56,
+  "title_urdu": "خواب کے اسلامی آداب و احکام",
+  "title_english": "Islamic Etiquette and Rulings of Dreams",
+  "title_arabic": "آداب الرؤيا وأحكامها في الإسلام",
+  "title_roman_urdu": "Khwab ke Islami Aadab-o-Ahkam",
+  "author_urdu": "مولانا محمد سلمان حفظہ اللہ",
+  "author_english": "Maulana Muhammad Salman (Hafizahullah)",
+  "category": "Fiqh & Ethics",
+  "language": "ur",
+  "page_count": 50,
+  "page_offset": 1,
+  "cover": "cover.webp",
+  "toc_count": 65,
+  "toc": [
+    {
+      "title_urdu": "رویا کا لفظ",
+      "title_english": "The Word Ru'ya",
+      "title_arabic": "لفظ الرؤيا",
+      "title_roman_urdu": "Ru'ya Ka Lafz",
+      "level": 2,
+      "type": "section",
+      "printed_page": 6,
+      "pdf_page": 7,
+      "image": "pages/page-0007.webp"
+    },
+    {
+      "title_urdu": "رویا کا معنی",
+      "title_english": "Meaning of Ru'ya",
+      "title_arabic": "معنى الرؤيا",
+      "title_roman_urdu": "Ru'ya Ka Ma'ni",
+      "level": 2,
+      "type": "section",
+      "printed_page": 6,
+      "pdf_page": 7,
+      "image": "pages/page-0007.webp"
+    },
+    {
+      "title_urdu": "رویا کی حقیقت",
+      "title_english": "Reality of Ru'ya",
+      "title_arabic": "حقيقة الرؤيا",
+      "title_roman_urdu": "Ru'ya Ki Haqeeqat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 6,
+      "pdf_page": 7,
+      "image": "pages/page-0007.webp"
+    },
+    {
+      "title_urdu": "حقیقت کے اعتبار سے خواب کی اقسام",
+      "title_english": "Types of Dreams by Reality",
+      "title_arabic": "أقسام الرؤيا باعتبار الحقيقة",
+      "title_roman_urdu": "Haqeeqat Ke E'tibar Se Khwab Ki Aqsam",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 7,
+      "pdf_page": 8,
+      "image": "pages/page-0008.webp"
+    },
+    {
+      "title_urdu": "محمود و مذموم ہونے کے اعتبار سے خواب کی اقسام",
+      "title_english": "Types of Dreams: Praiseworthy and Blameworthy",
+      "title_arabic": "أقسام الرؤيا باعتبار المحمود والمذموم",
+      "title_roman_urdu": "Mahmood-o-Mazmoom Hone Ke E'tibar Se Khwab Ki Aqsam",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 8,
+      "pdf_page": 9,
+      "image": "pages/page-0009.webp"
+    },
+    {
+      "title_urdu": "بُرا خواب دیکھیں تو کیا کریں",
+      "title_english": "What to Do Upon Seeing a Bad Dream",
+      "title_arabic": "ماذا تفعل إذا رأيت حلماً سيئاً",
+      "title_roman_urdu": "Bura Khwab Dekhein To Kya Karein",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 9,
+      "pdf_page": 10,
+      "image": "pages/page-0010.webp"
+    },
+    {
+      "title_urdu": "بُرے خواب اور اُس کے بد اثرات سے بچنے کے لئے چند دعائیں",
+      "title_english": "Supplications for Protection from Bad Dreams and Their Effects",
+      "title_arabic": "أدعية للوقاية من الأحلام السيئة وآثارها",
+      "title_roman_urdu": "Bure Khwab Aur Us Ke Bad Asarat Se Bachne Ke Liye Chand Duain",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 12,
+      "pdf_page": 13,
+      "image": "pages/page-0013.webp"
+    },
+    {
+      "title_urdu": "اچھا خواب دیکھیں تو کیا کریں",
+      "title_english": "What to Do Upon Seeing a Good Dream",
+      "title_arabic": "ماذا تفعل إذا رأيت رؤيا حسنة",
+      "title_roman_urdu": "Achha Khwab Dekhein To Kya Karein",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 13,
+      "pdf_page": 14,
+      "image": "pages/page-0014.webp"
+    },
+    {
+      "title_urdu": "خواب بیان کرنے والے کے لئے آداب",
+      "title_english": "Etiquettes for the One Narrating a Dream",
+      "title_arabic": "آداب من يقص الرؤيا",
+      "title_roman_urdu": "Khwab Bayan Karne Wale Ke Liye Aadab",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 14,
+      "pdf_page": 15,
+      "image": "pages/page-0015.webp"
+    },
+    {
+      "title_urdu": "پہلا ادب: ہر خواب بیان نہ کرنا",
+      "title_english": "First Etiquette: Not Narrating Every Dream",
+      "title_arabic": "الأدب الأول: عدم قص كل رؤيا",
+      "title_roman_urdu": "Pehla Adab: Har Khwab Bayan Na Karna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 14,
+      "pdf_page": 15,
+      "image": "pages/page-0015.webp"
+    },
+    {
+      "title_urdu": "دوسرا ادب: ہر شخص سے بیان نہ کرنا",
+      "title_english": "Second Etiquette: Not Narrating to Everyone",
+      "title_arabic": "الأدب الثاني: عدم قصها على كل أحد",
+      "title_roman_urdu": "Doosra Adab: Har Shakhs Se Bayan Na Karna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 14,
+      "pdf_page": 15,
+      "image": "pages/page-0015.webp"
+    },
+    {
+      "title_urdu": "ہر شخص کے سامنے خواب بیان کرنے کے نقصانات",
+      "title_english": "Harms of Narrating a Dream to Everyone",
+      "title_arabic": "مضار قص الرؤيا على كل أحد",
+      "title_roman_urdu": "Har Shakhs Ke Samne Khwab Bayan Karne Ke Nuqsanat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 15,
+      "pdf_page": 16,
+      "image": "pages/page-0016.webp"
+    },
+    {
+      "title_urdu": "خواب کس کے سامنے بیان کرنا چاہیئے",
+      "title_english": "To Whom Should a Dream Be Narrated",
+      "title_arabic": "على من ينبغي قص الرؤيا",
+      "title_roman_urdu": "Khwab Kis Ke Samne Bayan Karna Chahiye",
+      "level": 2,
+      "type": "section",
+      "printed_page": 15,
+      "pdf_page": 16,
+      "image": "pages/page-0016.webp"
+    },
+    {
+      "title_urdu": "تیسرا ادب: خواب کو بیان کرنے میں جھوٹ سے بچنا",
+      "title_english": "Third Etiquette: Avoiding Lying When Narrating a Dream",
+      "title_arabic": "الأدب الثالث: تجنب الكذب في قص الرؤيا",
+      "title_roman_urdu": "Teesra Adab: Khwab Ko Bayan Karne Mein Jhoot Se Bachna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 16,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "title_urdu": "جھوٹا خواب بیان کرنے کی وعیدیں",
+      "title_english": "Warnings Against Fabricating a Dream",
+      "title_arabic": "وعيد الكذب في الرؤيا",
+      "title_roman_urdu": "Jhoota Khwab Bayan Karne Ki Waeedain",
+      "level": 2,
+      "type": "section",
+      "printed_page": 17,
+      "pdf_page": 18,
+      "image": "pages/page-0018.webp"
+    },
+    {
+      "title_urdu": "چوتھا ادب: خواب بیان کرنے میں ریاکاری سے بچنا",
+      "title_english": "Fourth Etiquette: Avoiding Show-Off When Narrating a Dream",
+      "title_arabic": "الأدب الرابع: تجنب الرياء في قص الرؤيا",
+      "title_roman_urdu": "Chautha Adab: Khwab Bayan Karne Mein Riyakari Se Bachna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 18,
+      "pdf_page": 19,
+      "image": "pages/page-0019.webp"
+    },
+    {
+      "title_urdu": "خواب سننے اور تعبیر بتانے والے کے لئے آداب",
+      "title_english": "Etiquettes for the Listener and Dream Interpreter",
+      "title_arabic": "آداب سامع الرؤيا وعابرها",
+      "title_roman_urdu": "Khwab Sunne Aur Tabeer Batane Wale Ke Liye Aadab",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 19,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "title_urdu": "پہلا ادب: خواب سنانے والے کو دعاء دینا",
+      "title_english": "First Etiquette: Praying for the Dream Narrator",
+      "title_arabic": "الأدب الأول: الدعاء لقاص الرؤيا",
+      "title_roman_urdu": "Pehla Adab: Khwab Sunane Wale Ko Dua Dena",
+      "level": 2,
+      "type": "section",
+      "printed_page": 19,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "title_urdu": "دوسرا ادب: اگر تعبیر نہ جانتا ہو تو خاموش رہنا",
+      "title_english": "Second Etiquette: Remaining Silent If Unaware of Interpretation",
+      "title_arabic": "الأدب الثاني: السكوت عند الجهل بالتعبير",
+      "title_roman_urdu": "Doosra Adab: Agar Tabeer Na Janta Ho To Khamosh Rehna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 19,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "title_urdu": "تیسرا ادب: تعبیر دینے میں جلدی نہ کرنا",
+      "title_english": "Third Etiquette: Not Rushing in Interpreting",
+      "title_arabic": "الأدب الثالث: عدم الاستعجال في التعبير",
+      "title_roman_urdu": "Teesra Adab: Tabeer Dene Mein Jaldi Na Karna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 20,
+      "pdf_page": 21,
+      "image": "pages/page-0021.webp"
+    },
+    {
+      "title_urdu": "چوتھا ادب: خواب دیکھنے والے کے بارے میں معلومات لینا",
+      "title_english": "Fourth Etiquette: Gathering Context About the Dreamer",
+      "title_arabic": "الأدب الرابع: الاستفسار عن حال الرائي",
+      "title_roman_urdu": "Chautha Adab: Khwab Dekhne Wale Ke Bare Mein Maloomat Lena",
+      "level": 2,
+      "type": "section",
+      "printed_page": 21,
+      "pdf_page": 22,
+      "image": "pages/page-0022.webp"
+    },
+    {
+      "title_urdu": "پانچواں ادب: پردہ پوشی سے کام لینا",
+      "title_english": "Fifth Etiquette: Observing Confidentiality",
+      "title_arabic": "الأدب الخامس: الستر",
+      "title_roman_urdu": "Panchwan Adab: Parda Poshi Se Kaam Lena",
+      "level": 2,
+      "type": "section",
+      "printed_page": 21,
+      "pdf_page": 22,
+      "image": "pages/page-0022.webp"
+    },
+    {
+      "title_urdu": "چھٹا ادب: اچھی تعبیر دینا",
+      "title_english": "Sixth Etiquette: Giving a Good Interpretation",
+      "title_arabic": "الأدب السادس: التعبير بالخير",
+      "title_roman_urdu": "Chhata Adab: Achhi Tabeer Dena",
+      "level": 2,
+      "type": "section",
+      "printed_page": 22,
+      "pdf_page": 23,
+      "image": "pages/page-0023.webp"
+    },
+    {
+      "title_urdu": "ساتواں ادب: تعبیر کے درست ہونے پر اللہ تعالیٰ کا شکر اداء کرنا",
+      "title_english": "Seventh Etiquette: Thanking Allah When an Interpretation Comes True",
+      "title_arabic": "الأدب السابع: شكر الله عند تحقق التعبير",
+      "title_roman_urdu": "Satwan Adab: Tabeer Ke Durust Hone Par Allah Ta'ala Ka Shukr Ada Karna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 22,
+      "pdf_page": 23,
+      "image": "pages/page-0023.webp"
+    },
+    {
+      "title_urdu": "اچھے خواب ایک نعمت ہے",
+      "title_english": "Good Dreams Are a Blessing",
+      "title_arabic": "الرؤيا الصالحة نعمة",
+      "title_roman_urdu": "Achhe Khwab Ek Naimat Hai",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 23,
+      "pdf_page": 24,
+      "image": "pages/page-0024.webp"
+    },
+    {
+      "title_urdu": "اچھے خواب کیسے دیکھے جائیں",
+      "title_english": "How to See Good Dreams",
+      "title_arabic": "كيف ترى رؤيا صالحة",
+      "title_roman_urdu": "Achhe Khwab Kaise Dekhe Jayein",
+      "level": 2,
+      "type": "section",
+      "printed_page": 24,
+      "pdf_page": 25,
+      "image": "pages/page-0025.webp"
+    },
+    {
+      "title_urdu": "اچھے خواب دیکھنے کی ایک دعاء",
+      "title_english": "A Supplication for Seeing Good Dreams",
+      "title_arabic": "دعاء لرؤية الأحلام الصالحة",
+      "title_roman_urdu": "Achhe Khwab Dekhne Ki Ek Dua",
+      "level": 2,
+      "type": "section",
+      "printed_page": 25,
+      "pdf_page": 26,
+      "image": "pages/page-0026.webp"
+    },
+    {
+      "title_urdu": "سچے خواب کی چند صورتیں",
+      "title_english": "Forms of True Dreams",
+      "title_arabic": "صور الرؤيا الصادقة",
+      "title_roman_urdu": "Sache Khwab Ki Chand Sooratein",
+      "level": 2,
+      "type": "section",
+      "printed_page": 25,
+      "pdf_page": 26,
+      "image": "pages/page-0026.webp"
+    },
+    {
+      "title_urdu": "سچے لوگوں کا خواب بھی اکثر سچا ہوتا ہے",
+      "title_english": "Dreams of Truthful People Are Usually True",
+      "title_arabic": "رؤيا الصادقين غالباً صادقة",
+      "title_roman_urdu": "Sache Logon Ka Khwab Bhi Aksar Sacha Hota Hai",
+      "level": 2,
+      "type": "section",
+      "printed_page": 25,
+      "pdf_page": 26,
+      "image": "pages/page-0026.webp"
+    },
+    {
+      "title_urdu": "صبح صادق کے وقت کا خواب سچا ہوتا ہے",
+      "title_english": "Dreams at True Dawn Are True",
+      "title_arabic": "رؤيا وقت السحر صادقة",
+      "title_roman_urdu": "Subh-e-Sadiq Ke Waqt Ka Khwab Sacha Hota Hai",
+      "level": 2,
+      "type": "section",
+      "printed_page": 26,
+      "pdf_page": 27,
+      "image": "pages/page-0027.webp"
+    },
+    {
+      "title_urdu": "قیامت کے قریب خواب سچے ہوں گے",
+      "title_english": "Near the Hour, Dreams Will Be True",
+      "title_arabic": "تصدق الرؤيا في آخر الزمان",
+      "title_roman_urdu": "Qayamat Ke Qareeb Khwab Sache Honge",
+      "level": 2,
+      "type": "section",
+      "printed_page": 26,
+      "pdf_page": 27,
+      "image": "pages/page-0027.webp"
+    },
+    {
+      "title_urdu": "دن و رات برابر ہوں تو خواب سچے ہوتے ہیں",
+      "title_english": "Dreams Are True When Day and Night Are Equal",
+      "title_arabic": "صدق الرؤيا عند اعتدال الليل والنهار",
+      "title_roman_urdu": "Din-o-Raat Barabar Hon To Khwab Sache Hote Hain",
+      "level": 2,
+      "type": "section",
+      "printed_page": 26,
+      "pdf_page": 27,
+      "image": "pages/page-0027.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا خواب میں دودھ پینا",
+      "title_english": "The Prophet (SAW) Drinking Milk in a Dream",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم شرب اللبن",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Khwab Mein Doodh Peena",
+      "level": 2,
+      "type": "section",
+      "printed_page": 26,
+      "pdf_page": 27,
+      "image": "pages/page-0027.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا خواب میں گرتے دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing a Fall in a Dream",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم السقوط",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Khwab Mein Girte Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 27,
+      "pdf_page": 28,
+      "image": "pages/page-0028.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا خواب میں ورقہ بن نوفل کو دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing Waraqah ibn Nawfal in a Dream",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم ورقة بن نوفل",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Khwab Mein Waraqah Bin Nawfal Ko Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 27,
+      "pdf_page": 28,
+      "image": "pages/page-0028.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا خواب میں ڈول نکالتے ہوئے دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing Buckets Drawn in a Dream",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم نزع الدلاء",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Khwab Mein Dol Nikalte Hue Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 28,
+      "pdf_page": 29,
+      "image": "pages/page-0029.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا خواب میں سیاہ فام عورت دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing a Black Woman in a Dream",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم امرأة سوداء",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Khwab Mein Siyah Faam Aurat Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 28,
+      "pdf_page": 29,
+      "image": "pages/page-0029.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا خواب میں سونے کے کنگن دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing Gold Bracelets in a Dream",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم سوارين من ذهب",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Khwab Mein Sone Ke Kangan Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 28,
+      "pdf_page": 29,
+      "image": "pages/page-0029.webp"
+    },
+    {
+      "title_urdu": "زمین کے خزانوں کی چابیاں ملنا",
+      "title_english": "Receiving the Keys to the Treasures of the Earth",
+      "title_arabic": "إعطاء مفاتيح خزائن الأرض",
+      "title_roman_urdu": "Zameen Ke Khazanon Ki Chabiyan Milna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 29,
+      "pdf_page": 30,
+      "image": "pages/page-0030.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا خواب میں حضرت مسیح صادق علیہ السلام اور مسیح کاذب کو دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing the True Messiah and the False Messiah",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم المسيح والمسيح الدجال",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Khwab Mein Hazrat Masih Sadiq AS Aur Masih Kazib Ko Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 29,
+      "pdf_page": 30,
+      "image": "pages/page-0030.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا جنت میں حضرت عمر رضی اللہ عنہ کا محل دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing Hazrat Umar's (RA) Palace in Paradise",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم قصر عمر في الجنة",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Jannat Mein Hazrat Umar RA Ka Mahal Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 30,
+      "pdf_page": 31,
+      "image": "pages/page-0031.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا خواب میں سمندری جہاد دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing Naval Jihad in a Dream",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم غزو البحر",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Khwab Mein Samandari Jihad Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 30,
+      "pdf_page": 31,
+      "image": "pages/page-0031.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا حضرت عائشہ صدیقہ رضی اللہ عنہا کو خواب میں دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing Hazrat Aisha (RA) in a Dream",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم السيدة عائشة رضي الله عنها",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Hazrat Aisha Siddiqa RA Ko Khwab Mein Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 31,
+      "pdf_page": 32,
+      "image": "pages/page-0032.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا خواب میں اپنا دار الہجرۃ دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing His Land of Migration in a Dream",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم دار هجرته",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Khwab Mein Apna Dar-ul-Hijrah Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 32,
+      "pdf_page": 33,
+      "image": "pages/page-0033.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا خواب میں تلوار کے ٹوٹنے اور جڑنے کو دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing a Sword Break and Be Repaired",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم انكسار السيف وعودته",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Khwab Mein Talwar Ke Tootne Aur Judne Ko Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 32,
+      "pdf_page": 33,
+      "image": "pages/page-0033.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا اسماءِ حسنہ سے اچھی تعبیر لینا",
+      "title_english": "The Prophet (SAW) Taking Good Omens from Good Names",
+      "title_arabic": "تفاؤل النبي صلى الله عليه وسلم بالأسماء الحسنة",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Asma-e-Hasna Se Achhi Tabeer Lena",
+      "level": 2,
+      "type": "section",
+      "printed_page": 32,
+      "pdf_page": 33,
+      "image": "pages/page-0033.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کا اللہ تعالیٰ کو خواب میں دیکھنا",
+      "title_english": "The Prophet (SAW) Seeing Allah Almighty in a Dream",
+      "title_arabic": "رؤيا النبي صلى الله عليه وسلم ربه في المنام",
+      "title_roman_urdu": "Nabi Kareem SAW Ka Allah Ta'ala Ko Khwab Mein Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 33,
+      "pdf_page": 34,
+      "image": "pages/page-0034.webp"
+    },
+    {
+      "title_urdu": "ایک صحابی کا آسمان سے ترازو اُترتے ہوئے دیکھنا",
+      "title_english": "A Companion Seeing a Scale Descending from Heaven",
+      "title_arabic": "رؤيا صحابي ميزاناً ينزل من السماء",
+      "title_roman_urdu": "Ek Sahabi Ka Aasman Se Tarazu Utarte Hue Dekhna",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 36,
+      "pdf_page": 37,
+      "image": "pages/page-0037.webp"
+    },
+    {
+      "title_urdu": "ایک خواب جس کی تعبیر حضرت ابو بکر صدیق رضی اللہ عنہ نے بیان کی",
+      "title_english": "A Dream Interpreted by Hazrat Abu Bakr (RA)",
+      "title_arabic": "رؤيا عبّرها أبو بكر الصديق رضي الله عنه",
+      "title_roman_urdu": "Ek Khwab Jis Ki Tabeer Hazrat Abu Bakr Siddiq RA Ne Bayan Ki",
+      "level": 2,
+      "type": "section",
+      "printed_page": 36,
+      "pdf_page": 37,
+      "image": "pages/page-0037.webp"
+    },
+    {
+      "title_urdu": "حضرت ابو بکر صدیق رضی اللہ عنہ سے خواب کی تعبیر میں کیا غلطی واقع ہوئی تھی",
+      "title_english": "What Mistake Occurred in Hazrat Abu Bakr's (RA) Interpretation",
+      "title_arabic": "ما الخطأ الذي وقع فيه أبو بكر رضي الله عنه في التعبير",
+      "title_roman_urdu": "Hazrat Abu Bakr Siddiq RA Se Khwab Ki Tabeer Mein Kya Ghalati Waqe Hui Thi",
+      "level": 2,
+      "type": "section",
+      "printed_page": 37,
+      "pdf_page": 38,
+      "image": "pages/page-0038.webp"
+    },
+    {
+      "title_urdu": "حضرت عبد اللہ بن سلام رضی اللہ عنہ کا خواب",
+      "title_english": "Dream of Hazrat Abdullah ibn Salam (RA)",
+      "title_arabic": "رؤيا عبد الله بن سلام رضي الله عنه",
+      "title_roman_urdu": "Hazrat Abdullah Bin Salam RA Ka Khwab",
+      "level": 2,
+      "type": "section",
+      "printed_page": 38,
+      "pdf_page": 39,
+      "image": "pages/page-0039.webp"
+    },
+    {
+      "title_urdu": "حضرت اُمّ الفضل رضی اللہ عنہا کا خواب",
+      "title_english": "Dream of Hazrat Umm al-Fadl (RA)",
+      "title_arabic": "رؤيا أم الفضل رضي الله عنها",
+      "title_roman_urdu": "Hazrat Umm-ul-Fadl RA Ka Khwab",
+      "level": 2,
+      "type": "section",
+      "printed_page": 39,
+      "pdf_page": 40,
+      "image": "pages/page-0040.webp"
+    },
+    {
+      "title_urdu": "حضرت عثمان بن مظعون رضی اللہ عنہ کی شان میں ایک خواب",
+      "title_english": "A Dream Concerning Hazrat Uthman ibn Maz'un (RA)",
+      "title_arabic": "رؤيا في شأن عثمان بن مظعون رضي الله عنه",
+      "title_roman_urdu": "Hazrat Uthman Bin Maz'un RA Ki Shan Mein Ek Khwab",
+      "level": 2,
+      "type": "section",
+      "printed_page": 40,
+      "pdf_page": 41,
+      "image": "pages/page-0041.webp"
+    },
+    {
+      "title_urdu": "ایک صحابی کا قلم اور دوات کو سجدہ کرتے ہوئے دیکھنا",
+      "title_english": "A Companion Seeing a Pen and Inkwell Prostrating",
+      "title_arabic": "رؤيا صحابي القلم والدواة يسجدان",
+      "title_roman_urdu": "Ek Sahabi Ka Qalam Aur Dawat Ko Sajda Karte Hue Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 40,
+      "pdf_page": 41,
+      "image": "pages/page-0041.webp"
+    },
+    {
+      "title_urdu": "خواب نبوت کے اجزاء میں سے ایک جزء ہے",
+      "title_english": "A True Dream Is a Part of Prophethood",
+      "title_arabic": "الرؤيا جزء من أجزاء النبوة",
+      "title_roman_urdu": "Khwab Nubuwwat Ke Ajza Mein Se Ek Juz Hai",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 41,
+      "pdf_page": 42,
+      "image": "pages/page-0042.webp"
+    },
+    {
+      "title_urdu": "نبوّت کا جزء ہونے کا مطلب",
+      "title_english": "Meaning of Being a Part of Prophethood",
+      "title_arabic": "معنى كونها جزءاً من النبوة",
+      "title_roman_urdu": "Nubuwwat Ka Juz Hone Ka Matlab",
+      "level": 2,
+      "type": "section",
+      "printed_page": 41,
+      "pdf_page": 42,
+      "image": "pages/page-0042.webp"
+    },
+    {
+      "title_urdu": "کون سا خواب نبوّت کا جزء ہے",
+      "title_english": "Which Dream Is a Part of Prophethood",
+      "title_arabic": "أي رؤيا هي جزء من النبوة",
+      "title_roman_urdu": "Kaun Sa Khwab Nubuwwat Ka Juz Hai",
+      "level": 2,
+      "type": "section",
+      "printed_page": 43,
+      "pdf_page": 44,
+      "image": "pages/page-0044.webp"
+    },
+    {
+      "title_urdu": "خواب نبوّت کے اجزاء میں سے کون سا جزء ہے",
+      "title_english": "Which Fraction of Prophethood Is a Dream",
+      "title_arabic": "أي جزء من أجزاء النبوة هي الرؤيا",
+      "title_roman_urdu": "Khwab Nubuwwat Ke Ajza Mein Se Kaun Sa Juz Hai",
+      "level": 2,
+      "type": "section",
+      "printed_page": 43,
+      "pdf_page": 44,
+      "image": "pages/page-0044.webp"
+    },
+    {
+      "title_urdu": "اختلافِ عدد سے متعلّق چند روایات",
+      "title_english": "Narrations Regarding Differing Numbers",
+      "title_arabic": "روايات حول اختلاف العدد",
+      "title_roman_urdu": "Ikhtilaf-e-Adad Se Muta'alliq Chand Riwayat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 44,
+      "pdf_page": 45,
+      "image": "pages/page-0045.webp"
+    },
+    {
+      "title_urdu": "اختلافِ عدد کی توجیہ",
+      "title_english": "Explanation of the Differing Numbers",
+      "title_arabic": "توجيه اختلاف العدد",
+      "title_roman_urdu": "Ikhtilaf-e-Adad Ki Tawjeeh",
+      "level": 2,
+      "type": "section",
+      "printed_page": 45,
+      "pdf_page": 46,
+      "image": "pages/page-0046.webp"
+    },
+    {
+      "title_urdu": "چھیالیس کے عدد کی توجیہ",
+      "title_english": "Explanation of the Number Forty-Six",
+      "title_arabic": "توجيه عدد الستة والأربعين",
+      "title_roman_urdu": "Chhiyalis Ke Adad Ki Tawjeeh",
+      "level": 2,
+      "type": "section",
+      "printed_page": 46,
+      "pdf_page": 47,
+      "image": "pages/page-0047.webp"
+    },
+    {
+      "title_urdu": "اِقترابِ زمان کا مطلب",
+      "title_english": "Meaning of the Approach of Time",
+      "title_arabic": "معنى اقتراب الزمان",
+      "title_roman_urdu": "Iqtirab-e-Zaman Ka Matlab",
+      "level": 2,
+      "type": "section",
+      "printed_page": 47,
+      "pdf_page": 48,
+      "image": "pages/page-0048.webp"
+    },
+    {
+      "title_urdu": "نبی کریم صلی اللہ علیہ وسلم کو خواب میں دیکھنا",
+      "title_english": "Seeing the Prophet (SAW) in a Dream",
+      "title_arabic": "رؤية النبي صلى الله عليه وسلم في المنام",
+      "title_roman_urdu": "Nabi Kareem SAW Ko Khwab Mein Dekhna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 48,
+      "pdf_page": 49,
+      "image": "pages/page-0049.webp"
+    },
+    {
+      "title_urdu": "زیارتِ نبی صلی اللہ علیہ وسلم سے متعلّق دو طرح کی روایات",
+      "title_english": "Two Types of Narrations on Seeing the Prophet (SAW)",
+      "title_arabic": "نوعان من الروايات في رؤية النبي صلى الله عليه وسلم",
+      "title_roman_urdu": "Ziyarat-e-Nabi SAW Se Muta'alliq Do Tarah Ki Riwayat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 48,
+      "pdf_page": 49,
+      "image": "pages/page-0049.webp"
+    },
+    {
+      "title_urdu": "آپ صلی اللہ علیہ وسلم کو خواب میں دیکھنے کا مطلب",
+      "title_english": "Meaning of Seeing the Prophet (SAW) in a Dream",
+      "title_arabic": "معنى رؤيته صلى الله عليه وسلم في المنام",
+      "title_roman_urdu": "Aap SAW Ko Khwab Mein Dekhne Ka Matlab",
+      "level": 2,
+      "type": "section",
+      "printed_page": 49,
+      "pdf_page": 50,
+      "image": "pages/page-0050.webp"
+    }
+  ],
+  "char_count": 76496,
+  "webp_bytes": 5193706,
+  "generated_at": "2026-12-30T05:50:21Z",
+  "pages": [
+    {
+      "page": 1,
+      "image": "pages/page-0001.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 148670,
+      "text": "کتاب الرؤیا\nخواب کے اسلامی آداب و احکام\n\n• خواب کا معنی و مطلب اور اُس کی حقیقت\n• خواب کی اقسام\n• اچھے یا بُرے خواب دیکھیں تو شرعاً کیا کرنا چاہیے\n• بُرے خواب اور اُس کے بد اثرات سے بچنے کی دعائیں\n• خواب بیان کرنے والے اور سننے والے کے لئے آداب\n• اچھے خواب کیسے دیکھے جائیں؟\n\nبندہ محمد سلمان غفر لہ"
+    },
+    {
+      "page": 2,
+      "image": "pages/page-0002.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 67952,
+      "text": "کتاب الرؤیا | 1 | خواب کے اسلامی آداب و احکام\n\nبِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ\n\nمضامین\n\nخواب کا معنی و مطلب اور اُس کی حقیقت\n\nرؤیا کا لفظ: ... 6\nرؤیا کا معنی: ... 6\nرؤیا کی حقیقت: ... 6\n\nخواب کی اقسام اور اُس کے آداب\n\nحقیقت کے اعتبار سے خواب کی اقسام: ... 7\nمحمود و مذموم ہونے کے اعتبار سے خواب کی اقسام: ... 8\nبُرا خواب دیکھیں تو کیا کریں: ... 9\nبُرے خواب اور اُس کے بد اثرات سے بچنے کے لئے چند دعائیں: ... 12\nاچھا خواب دیکھیں تو کیا کریں: ... 13\nخواب بیان کرنے والے کے لئے آداب: ... 14\nپہلا ادب: ہر خواب بیان نہ کرنا: ... 14"
+    },
+    {
+      "page": 3,
+      "image": "pages/page-0003.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 75584,
+      "text": "کتاب الرؤیا | 2 | خواب کے اسلامی آداب و احکام\n\nدوسرا ادب: ہر شخص سے بیان نہ کرنا: ... 14\nہر شخص کے سامنے خواب بیان کرنے کے نقصانات: ... 15\nخواب کس کے سامنے بیان کرنا چاہیے: ... 15\nتیسرا ادب: خواب کو بیان کرنے میں جھوٹ سے بچنا: ... 16\nجھوٹا خواب بیان کرنے کی وعیدیں: ... 17\nچوتھا ادب: خواب بیان کرنے میں ریاکاری سے بچنا: ... 18\nخواب سننے اور تعبیر بتانے والے کے لئے آداب: ... 19\nپہلا ادب: خواب سنانے والے کو دعاء دینا: ... 19\nدوسرا ادب: اگر تعبیر نہ جانتا ہو تو خاموش رہنا: ... 19\nتیسرا ادب: تعبیر دینے میں جلدی نہ کرنا: ... 20\nچوتھا ادب: خواب دیکھنے والے کے بارے میں معلومات لینا: ... 21\nپانچواں ادب: پردہ پوشی سے کام لینا: ... 21\nچھٹا ادب: اچھی تعبیر دینا: ... 22\nساتواں ادب: تعبیر کے درست ہونے پر اللہ تعالیٰ کا شکر اداء کرنا: ... 22\n\nاچھے اور سچے خواب\n\nاچھے خواب ایک نعمت ہے: ... 23\nاچھے خواب کیسے دیکھے جائیں: ... 24"
+    },
+    {
+      "page": 4,
+      "image": "pages/page-0004.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 84406,
+      "text": "کتاب الرؤیا | 3 | خواب کے اسلامی آداب و احکام\n\nاچھے خواب دیکھنے کی ایک دعاء: ... 25\nسچے خواب کی چند صورتیں: ... 25\nسچے لوگوں کا خواب بھی اکثر سچا ہوتا ہے: ... 25\nصبح صادق کے وقت کا خواب سچا ہوتا ہے: ... 26\nقیامت کے قریب خواب سچے ہوں گے: ... 26\nدن و رات برابر ہوں تو خواب سچے ہوتے ہیں: ... 26\n\nنبی کریم صلی اللہ علیہ وسلم کے مبارک خواب\n\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں دودھ پینا: ... 26\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں گرتے دیکھنا: ... 27\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں ورقہ بن نوفل کو دیکھنا: ... 27\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں ڈول نکالتے ہوئے دیکھنا: ... 28\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں سیاہ فام عورت دیکھنا: ... 28\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں سونے کے کنگن دیکھنا: ... 28\nزمین کے خزانوں کی چابیاں ملنا: ... 29\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں حضرت مسیح صادق علیہ السلام اور مسیح کاذب کو دیکھنا: ... 29\nنبی کریم صلی اللہ علیہ وسلم کا جنت میں حضرت عمر رضی اللہ عنہ کا محل دیکھنا: ... 30\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں سمندری جہاد دیکھنا: ... 30"
+    },
+    {
+      "page": 5,
+      "image": "pages/page-0005.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 84222,
+      "text": "کتاب الرؤیا | 4 | خواب کے اسلامی آداب و احکام\n\nنبی کریم صلی اللہ علیہ وسلم کا حضرت عائشہ صدیقہ رضی اللہ عنہا کو خواب میں دیکھنا: ... 31\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں اپنا دار الہجرۃ دیکھنا: ... 32\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں تلوار کے ٹوٹنے اور جڑنے کو دیکھنا: ... 32\nنبی کریم صلی اللہ علیہ وسلم کا اسماء حسنہ سے اچھی تعبیر لینا: ... 32\nنبی کریم صلی اللہ علیہ وسلم کا اللہ تعالیٰ کو خوب میں دیکھنا: ... 33\n\nحضرات صحابہ کرام رضی اللہ عنہم کے مبارک خواب\n\nایک صحابی کا آسمان سے ترازو اُترتے ہوئے دیکھنا: ... 36\nایک خواب جس کی تعبیر حضرت ابو بکر صدیق رضی اللہ عنہ نے بیان کی: ... 36\nحضرت ابو بکر صدیق رضی اللہ عنہ سے خواب کی تعبیر میں کیا غلطی واقع ہوئی تھی: ... 37\nحضرت عبد اللہ بن سلام رضی اللہ عنہ کا خواب: ... 38\nحضرت اُمّ الفضل رضی اللہ عنہا کا خواب: ... 39\nحضرت عثمان بن مظعون رضی اللہ عنہ کی شان میں ایک خواب: ... 40\nایک صحابی کا قلم اور دوات کو سجدہ کرتے ہوئے دیکھنا: ... 40\n\nخواب سے متعلق چند اہم ابحاث اور تشریحات\n\nخواب نبوت کے اجزاء میں سے ایک جزء ہے: ... 41\nنبوّت کا جزء ہونے کا مطلب: ... 41\nکون سا خواب نبوّت کا جزء ہے: ... 43"
+    },
+    {
+      "page": 6,
+      "image": "pages/page-0006.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 50656,
+      "text": "کتاب الرؤیا | 5 | خواب کے اسلامی آداب و احکام\n\nخواب نبوّت کے اجزاء میں سے کون سا جزء ہے: ... 43\nاختلافِ عدد سے متعلق چند روایات: ... 44\nاختلافِ عدد کی توجیہ: ... 45\nچھیالیس کے عدد کی توجیہ: ... 46\nاِقترابِ زمان کا مطلب: ... 47\nنبی کریم صلی اللہ علیہ وسلم کو خواب میں دیکھنا: ... 48\nزیارتِ نبی صلی اللہ علیہ وسلم سے متعلق دو طرح کی روایات: ... 48\nآپ صلی اللہ علیہ وسلم کو خواب میں دیکھنے کا مطلب: ... 49\n\nیَااَللهُ یَااَللهُ یَااَللهُ یَااَللهُ"
+    },
+    {
+      "page": 7,
+      "image": "pages/page-0007.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 76244,
+      "text": "کتاب الرؤیا | 6 | خواب کے اسلامی آداب و احکام\n\nخواب کا معنی و مطلب اور اُس کی حقیقت\n\nرؤیا کا لفظ:\nرؤیا ہمزے کے ساتھ ہے اور اسے تخفیف کے ساتھ \"رویا\" بھی پڑھا جاتا ہے۔ اِس کا معنی \"رؤیت\" یعنی دیکھنے کے آتے ہیں۔\nرؤیا اور رؤیت میں فرق یہ ہے کہ \"رؤیا\" سوتے ہوئے دیکھنے کو اور \"رؤیت\" جاگتے ہوئے دیکھنے کو کہا جاتا ہے۔ اور لفظی اعتبار سے تاء کا فرق ہے، بایں طور کہ بیداری کی حالت میں دیکھنے کو \"رؤیت\" اور نوم کی حالت میں دیکھنے کو \"رؤیا\" کہتے ہیں۔ علّامہ واحدی رحمۃ اللہ علیہ فرماتے ہیں کہ رؤیا اپنی اصل کے اعتبار سے \"بُشریٰ، سُقیا، شُوریٰ\" کی طرح ایک مصدر ہے، لیکن اسم کے طور پر استعمال ہونے لگا ہے۔ (مرقاۃ المفاتیح: 4606)\n\nرؤیا کا معنی:\nانسان جو کچھ نیند کی حالت میں دیکھے اُس کو رؤیا کہتے ہیں۔ (مرقاۃ المفاتیح: 4606)\n\nرؤیا کی حقیقت:\nعلّامہ مازری رحمۃ اللہ علیہ فرماتے ہیں کہ خواب دراصل اُن خیالات کا نام ہے جو اللہ تعالیٰ بحالتِ نوم انسان کے قلب پر پیدا کرتے ہیں اور یہ ایسا ہی ہے جیسا کہ ایک جاگتا ہوا انسان کچھ سوچتا اور خیال کرتا ہے۔ اور اللہ تعالیٰ کے لئے نوم"
+    },
+    {
+      "page": 8,
+      "image": "pages/page-0008.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 81920,
+      "text": "کتاب الرؤیا | 7 | خواب کے اسلامی آداب و احکام\n\nاور یقظہ (سونا اور جاگنا) دونوں حالتوں میں سے کسی بھی حالت میں خیالات پیدا کرنا کوئی مشکل نہیں، وہ ہر چیز پر قادر ہے۔ (مرقاۃ المفاتیح: 4606)\n\nخواب کی اقسام اور اُس کے آداب\n\nحقیقت کے اعتبار سے خواب کی اقسام:\nخواب اپنی حقیقت کے اعتبار سے تین قسموں کا ہوتا ہے:\n1. بشاراتِ الٰہیہ: وہ خواب جو اللہ تعالیٰ کی جانب سے بشارت ہوتے ہیں۔\n2. تسویلاتِ شیطانیہ: جو شیطان کی جانب سے ڈرانے اور غمگین کرنے کے لئے ہوتے ہیں۔\n3. خیالاتِ نفسانیہ: دل میں آنے والے وہ خیالات و افکار جو خواب کی شکل اختیار کرلیتے ہیں۔\n\nمذکورہ تینوں قسمیں احادیثِ صحیحہ سے ثابت ہیں، چند احادیث ملاحظہ فرمائیں:\n1. نبی کریم صلی اللہ علیہ وسلم کا ارشاد ہے: خواب تین قسم کے ہوتے ہیں پس ایک تو اچھے خواب جو اللہ تعالیٰ کی طرف سے بشارت ہوتے ہیں دوسرے وہ جو شیطان کی طرف سے غم میں مبتلا کرنے کے لئے ہوتے ہیں اور تیسرے وہ خواب جو انسان اپنے آپ سے باتیں کرتا ہے (سوچتا ہے) وہی نیند میں متصور ہو جاتے ہیں۔ وَالرُّؤْيَا ثَلَاثٌ: فَالرُّؤْيَا الصَّالِحَةُ بُشْرَى مِنَ اللّٰهِ، وَالرُّؤْيَا مِنْ تَحْزِيْنِ الشَّيْطَانِ، وَالرُّؤْيَا مِمَّا يُحَدِّثُ بِهَا الرَّجُلُ نَفْسَهُ۔ (ترمذی: 2270)"
+    },
+    {
+      "page": 9,
+      "image": "pages/page-0009.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 101714,
+      "text": "کتاب الرؤیا | 8 | خواب کے اسلامی آداب و احکام\n\n2. ایک اور روایت میں ہے کہ خواب تین قسم کے ہیں: دل میں آنے والی باتیں، شیطان کی جانب سے ڈرانا اور تیسری چیز اللہ تعالیٰ کی جانب سے بشارت۔ الرُّؤْيَا ثَلَاثٌ: حَدِيْثُ النَّفْسِ، وَتَخْوِيْفُ الشَّيْطَانِ، وَبُشْرَى مِنَ اللّٰهِ۔ (بخاری: 7017)\n3. خواب تین قسم کے ہیں: ایک سچا خواب ہوتا ہے ایک خواب انسانی خیالات ہوتے ہیں اور ایک خواب شیطان کی طرف سے غمگین اور پریشان کرنا ہوتا ہے۔ الرُّؤْيَا ثَلَاثٌ، فَرُؤْيَا حَقٌّ، وَرُؤْيَا يُحَدِّثُ بِهَا الرَّجُلُ نَفْسَهُ، وَرُؤْيَا تَحْزِيْنٌ مِنَ الشَّيْطَانِ۔ (ترمذی: 2280)\n\nمحمود و مذموم ہونے کے اعتبار سے خواب کی اقسام:\nخواب اپنے محمود اور مذموم یعنی اچھا اور بُرا ہونے کے اعتبار سے چار قسموں کا ہوتا ہے:\n1. محمود ظاہراً و باطناً۔ جو ظاہری اور باطنی دونوں اعتبار سے اچھا اور بہتر ہو۔\n2. مذموم ظاہراً و باطناً۔ جو ظاہری اور باطنی دونوں اعتبار سے بُرا ہو۔\n3. محمود ظاہراً مذموم باطناً۔ جو ظاہری طور پر اچھا لگے لیکن باطنی طور پر اچھا نہ ہو۔\n4. مذموم ظاہراً محمود باطناً۔ جو ظاہری طور پر بُرا لگے لیکن باطنی طور پر اچھا ہو۔\n\nجو خواب دیکھنے میں بھی اچھا ہو، اُسے دیکھ کر سرور اور خوشی حاصل ہو اور اپنی تعبیر کے اعتبار سے بھی مفید اور بہتر ثابت ہو تو وہ پہلی قسم ہے، دونوں میں بُرا ہو تو دوسری قسم ہے اور ایک میں اچھا اور دوسرے میں بُرا ہو تو تیسری اور چوتھی قسم ہے۔ والمنام قد يكون مَحْمُودًا ظاهرا وَبَاطنا كرؤية الْمَلَائِكَة والأنبياء ومعاشرتهم وَقد يكون مذموما فيهما كرؤية الْأَشْيَاء المخوفة المفزعة كمن رأى أنه حبس أَو سقط من مَحل عَال أو مرض وَقد يكون مذموما فِي الظَّاهِر مَحْمُودًا فِي الْبَاطِن كمن يرى الصاعقة فَإِن كَانَ عبدا أعتق أَو فَقِيرا تمول أَو فِي الْبَحْر خرج مِنْهُ سالما ومحاربا مَعَ عَدو ظفر بِهِ وَقد يكون مَحْمُودًا فِي الظَّاهِر"
+    },
+    {
+      "page": 10,
+      "image": "pages/page-0010.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 79576,
+      "text": "کتاب الرؤیا | 9 | خواب کے اسلامی آداب و احکام\n\nمذموما فِي الْبَاطِن كمن رأى أنه أَخذ من الشَّمْس عشرة أَقْرَاص فَأكلهَا فَعَاشَ عشرة أَيَّام وَمَات لِأن تِلْكَ الأقراص قوت الْعشْرَة أَيَّام فَلَمَّا نفدت مَاتَ۔ (جامع تفاسير الأعلام: 10/1)\n\nبُرا خواب دیکھیں تو کیا کریں:\nجب کوئی بُرا اور پریشان کُن خواب نظر آئے تو مندرجہ ذیل آٹھ کام کرنے چاہیے:\n\n(1)... بائیں طرف تین مرتبہ تھتکار دینا۔ | (2)... تین مرتبہ شیطان سے اللہ تعالیٰ کی پناہ مانگنا۔\n(3)... خواب کے شر سے اللہ تعالیٰ پناہ مانگنا۔ | (4)... اللہ تعالیٰ سے خواب کی خیر و بھلائی کا سوال کرنا۔\n(5)... پہلو یعنی کروٹ بدل لینا۔ | (6)... نماز پڑھنا۔\n(7)... کسی سے ذکر نہ کرنا۔ | (8)... تین مرتبہ آیت الکرسی پڑھنا۔\n\nاب اِن کاموں کی تفصیل احادیث میں ملاحظہ فرمائیں:\n\n(1)...... بائیں طرف تین مرتبہ تھتکار دینا:\nاگر تم میں سے کوئی ایسی چیز دیکھے جسے وہ ناپسند کرتا ہو تو اپنے بائیں طرف تین مرتبہ تھوکے اور اللہ تعالیٰ سے اس خواب کے شر سے پناہ مانگے تو اسے نقصان نہیں پہنچے گا۔ فَإِذَا رَأَى أَحَدُكُمْ شَيْئًا يَكْرَهُهُ فَلْيَنْفُثْ عَنْ يَسَارِهِ ثَلَاثَ مَرَّاتٍ، وَلْيَسْتَعِذْ بِاللَّهِ مِنْ شَرِّهَا فَإِنَّهَا لَا تَضُرُّهُ۔ (ترمذی: 2270)۔ وَمَنْ رَأَى سِوَى ذَلِكَ فَإِنَّمَا هُوَ مِنَ الشَّيْطَانِ لِيُحْزِنَهُ فَلْيَنْفُثْ عَنْ يَسَارِهِ ثَلَاثًا، وَلْيَسْكُتْ وَلَا يُخْبِرْ بِهَا أَحَدًا۔ (شعب الایمان: 4432)"
+    },
+    {
+      "page": 11,
+      "image": "pages/page-0011.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 95600,
+      "text": "کتاب الرؤیا | 10 | خواب کے اسلامی آداب و احکام\n\n(2)...... تین مرتبہ شیطان سے اللہ تعالیٰ کی پناہ مانگنا:\nاگر تم میں سے کوئی ایسی چیز دیکھے جسے وہ ناپسند کرتا ہو تو اپنے بائیں طرف تھوکے اور تین مرتبہ شیطان سے اللہ تعالیٰ کی پناہ مانگے اور اپنے اُس پہلو کو بدل دے جس پر وہ پہلے تھا۔ إِذَا رَأَى أَحَدُكُمُ الرُّؤْيَا يَكْرَهُهَا فَلْيَبْصُقْ عَنْ يَسَارِهِ، وَلْيَتَعَوَّذْ بِاللَّهِ مِنَ الشَّيْطَانِ ثَلَاثًا، وَلْيَتَحَوَّلْ عَنْ جَنْبِهِ الَّذِي كَانَ عَلَيْهِ۔ (ابوداؤد: 5022)\n\n(3)...... خواب کے شر سے اللہ تعالیٰ کی پناہ مانگنا\nنبی کریم صلی اللہ علیہ وسلم کا ارشاد ہے: اگر تم میں سے کوئی خواب میں ایسی چیز دیکھے جسے وہ پسند نہ کرتا ہو تو کھڑا ہو کر تھوک دے اور لوگوں کے سامنے بیان نہ کرے۔ فَإِذَا رَأَى أَحَدُكُمْ مَا يَكْرَهُ فَلْيَقُمْ فَلْيَتْفُلْ وَلَا يُحَدِّثْ بِهَا النَّاسَ۔ (ترمذی: 2270) وَلْيَتَعَوَّذْ بِاللَّهِ مِنَ الشَّيْطَانِ، وَمِنْ شَرِّ مَا رَأَى۔ (مسند ابن الجعد: 1567) فَإِذَا رَأَى أَحَدُكُمُ الشَّيْءَ يَكْرَهُهُ، فَلْيَنْفُثْ عَنْ يَسَارِهِ ثَلَاثَ مَرَّاتٍ إِذَا اسْتَيْقَظَ، وَلْيَتَعَوَّذْ بِاللَّهِ مِنْ شَرِّهَا، فَإِنَّهَا لَنْ تَضُرَّهُ إِنْ شَاءَ اللّٰهُ۔ (صحیح ابن حبان: 6059)\n\n(4)...... اللہ تعالیٰ سے خواب کی خیر و بھلائی کا سوال کرنا:\nایک روایت میں ہے آپ صلی اللہ علیہ وسلم نے ارشاد فرمایا: جب تم میں سے کوئی ناپسندیدہ خواب دیکھے تو اُسے چاہیے کہ کروٹ بدل لے، اپنے بائیں جانب تین مرتبہ تھتکار دے اور اللہ تعالیٰ سے اُس خواب کی بھلائی کا سوال کرے اور شر سے پناہ مانگے۔ إِذَا رَأَى أَحَدُكُمْ رُؤْيَا يَكْرَهُهَا، فَلْيَتَحَوَّلْ وَلْيَتْفُلْ عَنْ يَسَارِهِ ثَلَاثًا، وَلْيَسْأَلِ اللّٰهَ مِنْ خَيْرِهَا، وَلْيَتَعَوَّذْ بِاللَّهِ مِنْ شَرِّهَا۔ (ابن ماجہ: 3910)"
+    },
+    {
+      "page": 12,
+      "image": "pages/page-0012.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 90778,
+      "text": "کتاب الرؤیا | 11 | خواب کے اسلامی آداب و احکام\n\n(5)...... پہلو یعنی کروٹ بدل لینا۔\nبُرا خواب دیکھنے والے کو چاہیے کہ اپنے اُس پہلو کو بدل دے جس پر وہ پہلے تھا۔ وَيَتَحَوَّلْ عَنْ جَنْبِهِ الَّذِي كَانَ عَلَيْهِ۔ (ابوداؤد: 5022) إِذَا رَأَى أَحَدُكُمْ رُؤْيَا يَكْرَهُهَا، فَلْيَتَحَوَّلْ وَلْيَتْفُلْ عَنْ يَسَارِهِ ثَلَاثًا، وَلْيَسْأَلِ اللّٰهَ مِنْ خَيْرِهَا، وَلْيَتَعَوَّذْ بِاللَّهِ مِنْ شَرِّهَا۔ (ابن ماجہ: 3910)\n\n(6)...... کسی سے ذکر نہ کرنا۔\nجب تم میں سے کسی کے ساتھ شیطان خواب میں کھیلے (یعنی اُسے ڈرائے اور پریشان کرے) تو اُسے لوگوں کو بیان نہیں کرنا چاہیے۔ إِذَا لَعِبَ الشَّيْطَانُ بِأَحَدِكُمْ فِي مَنَامِهِ، فَلَا يُحَدِّثْ بِهِ النَّاسَ۔ (مسلم: 2268)\n\nایک دیہاتی رسول اللہ صلی اللہ علیہ وسلم کے پاس آیا اور کہنے لگا کہ یا رسول اللہ صلی اللہ علیہ وسلم! میں نے خواب میں دیکھا کہ میرا سر کاٹا گیا، وہ ڈھلکتا جا رہا ہے اور میں اس کے پیچھے دوڑ رہا ہوں۔ آپ صلی اللہ علیہ وسلم نے فرمایا کہ وہ (خواب) لوگوں سے مت بیان کر کہ جو شیطان تجھ سے خواب میں کھیلتا ہے۔ عَنْ جَابِرٍ، عَنْ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ لِأَعْرَابِيٍّ جَاءَهُ فَقَالَ: إِنِّي حَلَمْتُ أَنَّ رَأْسِي قُطِعَ فَأَنَا أَتْبَعُهُ، فَزَجَرَهُ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَقَالَ: لَا تُخْبِرْ بِتَلَعُّبِ الشَّيْطَانِ بِكَ فِي الْمَنَامِ۔ (مسلم: 2268) يَعْمِدُ الشَّيْطَانُ إِلَى أَحَدِكُمْ فَيَتَهَوَّلُ لَهُ، ثُمَّ يَغْدُو يُخْبِرُ النَّاسَ۔ (ابن ماجہ: 3911)\n\n(7)...... نماز پڑھنا۔\nنبی کریم صلی اللہ علیہ وسلم کا ارشاد ہے کہ جو شخص ناپسندیدہ خواب دیکھے اُسے چاہیے کہ اٹھے اور نماز پڑھے۔ فَمَنْ رَأَى مَا يَكْرَهُ فَلْيَقُمْ فَلْيُصَلِّ۔ (ترمذی: 2280)"
+    },
+    {
+      "page": 13,
+      "image": "pages/page-0013.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 112518,
+      "text": "کتاب الرؤیا | 12 | خواب کے اسلامی آداب و احکام\n\n(8)...... تین مرتبہ آیت الکرسی پڑھنا۔\nآیت الکرسی کے پڑھنے کے بارے میں کوئی روایت تو نہیں ہے، البتہ علمِ تعبیر کے ماہرین نے ذکر کیا ہے کہ بُرا خواب دیکھنے پر تین مرتبہ آیت الکرسی پڑھ کر اپنے اوپر دم کر لینا چاہیے، فتح الباری میں بھی آیت الکرسی کے بارے میں یہی ذکر کیا گیا ہے، ابن حجر رحمۃ اللہ علیہ فرماتے ہیں کہ مناسب یہ ہے کہ اس کو اُس نماز میں پڑھ لیا جائے جو بُرے خواب میں پڑھنا ذکر کیا گیا ہے۔ (فتح الباری: 12/371)\n\nبُرے خواب اور اُس کے بد اثرات سے بچنے کے لئے چند دعائیں:\nحضرت ابراہیم نخعی رحمۃ اللہ علیہ فرماتے ہیں: جب کوئی شخص ناپسندیدہ خواب دیکھے تو اُسے یہ دعاء پڑھنی چاہیے: أَعُوذُ بِمَا عَاذَتْ بِهِ مَلَائِكَةُ اللّٰهِ وَرُسُلُهُ مِنْ شَرِّ رُؤْيَايَ اللَّيْلَةَ أَنْ تَضُرَّنِي فِي دِينِي أَوْ دُنْيَايَ يَارَحْمٰنُ۔ (شعب الایمان: 4437)\n\nحضرت خالد بن ولید رضی اللہ عنہ خواب میں ڈر جایا کرتے تھے، اُنہوں نے نبی کریم صلی اللہ علیہ وسلم سے ذکر کیا، آپ صلی اللہ علیہ وسلم نے اُنہیں یہ عمل بتلایا: جب تم بستر پر لیٹنے کے لئے جایا کرو تو یہ دعاء پڑھا کرو: بِاسْمِ اللَّهِ، أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّةِ، مِنْ غَضَبِهِ وَعِقَابِهِ، وَشَرِّ عِبَادِهِ، وَمِنْ هَمَزَاتِ الشَّيَاطِينِ، وَأَنْ يَحْضُرُونِ۔ حضرت خالد بن ولید رضی اللہ عنہ نے یہ دعاء پڑھی تو اُن کی یہ پریشانی رفع ہوگئی۔ (سنن کبری نسائی: 10534) (مؤطا مالک: 2/950)\n\nحضرت ابو ہریرہ رضی اللہ عنہ فرماتے ہیں کہ نبی کریم صلی اللہ علیہ وسلم نے ارشاد فرمایا: جب تم میں سے کوئی ناپسندیدہ خواب دیکھے تو اُسے چاہیے کہ اپنے بائیں طرف تین مرتبہ تھتکار دے اور پھر یہ دعاء پڑھے: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَمَلِ الشَّيْطَانِ، وَسَيِّئَاتِ الْأَحْلَامِ، فَإِنَّهَا لَا تَكُونُ شَيْئًا۔ اے اللہ! میں شیطان کے عمل اور بُرے خوابوں سے آپ کی پناہ چاہتا ہوں، بے شک یہ خواب (ان شاء اللہ) کسی بھی ضرر کا باعث نہیں ہوں گے۔ (ابن السنی: 693)"
+    },
+    {
+      "page": 14,
+      "image": "pages/page-0014.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 99008,
+      "text": "کتاب الرؤیا | 13 | خواب کے اسلامی آداب و احکام\n\nأَعُوذُ بِرَبِّ مُوسَى وَإِبْرَاهِيمَ مِنْ شَرِّ الرُّؤْيَا الَّتِي رَأَيْتُهَا مِنْ مَنَامِي أَنْ يَضُرَّنِي فِي دِينِي وَدُنْيَايَ وَمَعِيشَتِي، عَزَّ جَاهُكَ وَجَلَّ ثَنَاءُكَ وَلَا إِلٰهَ غَيْرُكَ۔ میں حضرت موسیٰ اور ابراہیم علیہما السلام کے رب کی پناہ مانگتا ہوں اس خواب کی برائی سے جو میں نے اپنے سونے کی حالت میں دیکھا ہے، مبادا یہ مجھ کو میرے دینی اور دنیاوی امور اور روز گار میں ضرر اور نقصان پہنچائے، الٰہی! تیرا مرتبہ سب سے بڑھ کر ہے اور تیری تعریف جلیل الشان ہے اور تیرے سوا اور کوئی عبادت کے لائق نہیں۔ (مقدمہ کامل التعبیر مترجم: 20)\n\nاچھا خواب دیکھیں تو کیا کریں:\nکوئی اچھا خواب نظر آئے تو تین کام کرنے چاہیے:\n\n(1) خوش ہونا۔ | (2) اللہ تعالیٰ کا شکر اداء کرنا۔ | (3) کسی سمجھدار اور خیر خواہ سے بیان کرنا۔\n\nاب اِن تینوں کی تفصیل احادیث میں ملاحظہ فرمائیں:\n\n(1)...... خوش ہونا:\nنبی کریم صلی اللہ علیہ وسلم کا ارشاد ہے: اگر کوئی اچھا خواب دیکھے تو اُسے چاہیے کہ خوش ہو اور کسی محبت کرنے والے سے بیان کرے۔ فَإِنْ رَأَى رُؤْيَا حَسَنَةً، فَلْيُبْشِرْ وَلَا يُخْبِرْ إِلَّا مَنْ يُحِبُّ۔ (مسلم: 2261) وَإِذَا رَأَى رُؤْيَا حَسَنَةً فَلْيَسْتَبْشِرْ وَلَا يُحَدِّثْ بِهَا إِلَّا مَنْ أَحَبَّ۔ (الدعاء للطبرانی: 1290)\n\n(2)...... اللہ تعالیٰ کا شکر اداء کرنا:\nاچھے خواب اللہ تعالیٰ کی طرف سے ہوتے ہیں، پس جب تم میں سے کوئی شخص اچھا خواب دیکھے تو اُسے چاہیے کہ اللہ تعالیٰ کی حمد و ثناء بیان کرے۔ الرُّؤْيَا الصَّالِحَةُ مِنَ اللَّهِ، فَإِذَا رَأَى أَحَدُكُمْ مَا يُحِبُّ فَلْيَحْمَدِ اللَّهَ، وَلَا يُحَدِّثْ بِهَا إِلَّا مَنْ يُحِبُّ، وَإِذَا رَأَى مَا يَكْرَهُهُ فَلْيَتْفُلْ عَنْ يَسَارِهِ ثَلَاثًا وَلْيَتَعَوَّذْ بِاللَّهِ مِنْ شَرِّهَا، وَلَا"
+    },
+    {
+      "page": 15,
+      "image": "pages/page-0015.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 99430,
+      "text": "کتاب الرؤیا | 14 | خواب کے اسلامی آداب و احکام\n\nيُحَدِّثْ بِهَا أَحَدًا فَإِنَّهَا لَنْ تَضُرَّهُ۔ (سنن الدارمی: 2188) إِذَا رَأَى أَحَدُكُمُ الرُّؤْيَا يُحِبُّهَا فَإِنَّمَا هِيَ مِنَ اللّٰهِ تَعَالٰى فَلْيَحْمَدِ اللّٰهَ عَلَيْهَا وَلْيُحَدِّثْ بِمَا رَأَى۔ (مستدرک حاکم: 8181)\n\n(3)...... کسی سمجھدار اور خیر خواہ سے بیان کرنا:\nجب تم میں سے کوئی پسندیدہ چیز خواب میں دیکھے تو اُسے چاہیے کہ کسی سمجھ دار خیر خواہ سے بیان کرے، اور اُس تعبیر بتانے والے کو اچھی بات اور اچھی تعبیر دینی چاہیے۔ فَإِذَا رَأَى أَحَدُكُمُ الشَّيْءَ يُعْجِبُهُ، فَلْيَقُصَّهَا عَلَى ذِي رَأْيٍ نَاصِحٍ، وَلْيَقُلْ خَيْرًا، أَوْ لِيَتَأَوَّلْ خَيْرًا۔ (شعب الایمان: 4428)\n\nخواب بیان کرنے والے کے لئے آداب:\n\nپہلا ادب: ہر خواب بیان نہ کرنا:\nعموماً یہ دیکھا جاتا ہے کہ لوگ ہر طرح کے خواب کو بیان کر دیتے ہیں، حالانکہ احادیثِ طیبہ سے معلوم ہوتا ہے کہ ہر خواب بیان کرنے کا نہیں ہوتا، نبی کریم صلی اللہ علیہ وسلم کا ارشاد ہے: جب تم میں سے کسی کے ساتھ شیطان خواب میں کھیلے (یعنی اُسے ڈرائے اور پریشان کرے) تو اُسے لوگوں کو بیان نہیں کرنا چاہیے۔ إِذَا لَعِبَ الشَّيْطَانُ بِأَحَدِكُمْ فِي مَنَامِهِ، فَلَا يُحَدِّثْ بِهِ النَّاسَ۔ (مسلم: 2268)\n\nخواب وہ بیان کرنا چاہیے جو اچھا ہو، جسے دیکھ کر انسان کو خوشی ہو جیسا کہ ایک حدیث ابھی گزری ہے: جب تم میں سے کوئی پسندیدہ چیز خواب میں دیکھے تو اُسے چاہیے کہ کسی سمجھ دار خیر خواہ سے بیان کرے۔ (شعب الایمان)\n\nدوسرا ادب: ہر شخص سے بیان نہ کرنا:\nیہ دوسری کوتاہی بھی اکثر دیکھنے میں آتی ہے جو پہلی کوتاہی سے بھی بڑی اور سنگین ہے کہ ہر شخص کے سامنے خواب بیان کر دیا جاتا ہے، بعض اوقات مجلس میں دوست احباب کے سامنے سنایا جاتا ہے اور پھر ہر شخص اُس"
+    },
+    {
+      "page": 16,
+      "image": "pages/page-0016.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 98132,
+      "text": "کتاب الرؤیا | 15 | خواب کے اسلامی آداب و احکام\n\nخواب پر جملے کستا ہے، اپنی جانب سے مطلب اور تعبیر بیان کرنے لگ جاتا ہے اور اُس کے نتیجے میں وہ خواب ایک لطیفہ اور مذاق بن کر رہ جاتا ہے۔\n\nہر شخص کے سامنے خواب بیان کرنے کے نقصانات:\nہر شخص کے سامنے خواب بیان کرنے سے یہ نقصان ہو سکتا ہے کہ بعض اوقات کوئی شخص ناسمجھی یا دشمنی میں خواب کا مذاق اُڑا دیتا ہے یا اُس کی غلط تعبیر اپنی طرف سے بیان کرنے لگ جاتا ہے جس سے خواب دیکھنے والے کو نقصان پہنچ سکتا ہے، چنانچہ ایک روایت میں ہے: خواب معلّق رہتا ہے جب تک کسی کے سامنے بیان نہ کیا جائے، جب بیان کر دیا گیا اور سننے والے نے کوئی تعبیر دیدی تو وہ خواب تعبیر کے مطابق واقع ہو جاتا ہے۔ وَهِيَ عَلَى رِجْلِ طَائِرٍ مَا لَمْ يَتَحَدَّثْ بِهَا، فَإِذَا تَحَدَّثَ بِهَا سَقَطَتْ۔ (ترمذی: 2278) الرُّؤْيَا عَلَى رِجْلِ طَائِرٍ، مَا لَمْ تُعَبَّرْ فَإِذَا عُبِّرَتْ وَقَعَتْ۔ (ابوداؤد: 5020)\n\nایک اور روایت میں نبی کریم صلی اللہ علیہ وسلم کا یہ ارشاد منقول ہے کہ خواب پہلی تعبیر دینے والے کے مطابق واقع ہوتا ہے وَالرُّؤْيَا لِأَوَّلِ عَابِرٍ۔ (ابن ماجہ: 3915) لہٰذا سوچ سمجھ کر پہلی مرتبہ خواب کسی کے سامنے بیان کرنا چاہیے۔\n\nنیز بعض اوقات کسی دشمن اور حاسد کے سامنے بیان کرنے سے انسان دشمن کی سازشوں کا شکار ہو جاتا ہے۔ حضرت یعقوب علیہ السلام نے اپنے بیٹے حضرت یوسف علیہ السلام کو اُن کے خواب سنانے پر فرمایا تھا: ﴿يٰبُنَيَّ لَا تَقْصُصْ رُؤْيَاكَ عَلٰى إِخْوَتِكَ فَيَكِيدُوا لَكَ كَيْدًا﴾ یعنی اے میرے بیٹے! اپنا خواب بھائیوں کو مت بتانا ورنہ وہ تمہارے خلاف سازش کر کے لگیں گے۔ (یوسف: 5)\n\nخواب کس کے سامنے بیان کرنا چاہیے:\nاحادیثِ طیبہ سے معلوم ہوتا ہے کہ مندرجہ ذیل لوگوں کے سامنے خواب بیان کرنا چاہیے:"
+    },
+    {
+      "page": 17,
+      "image": "pages/page-0017.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 72056,
+      "text": "کتاب الرؤیا | 16 | خواب کے اسلامی آداب و احکام\n\n(1)...... عالم یعنی علمِ تعبیر جاننے والے سے۔\n(2)...... صاحبِ رائے اور سمجھ دار شخص سے۔\n(3)...... دوست اور خیر خواہ شخص سے۔\n\n1. نبی کریم صلی اللہ علیہ وسلم کا ارشاد ہے: خواب کسی سے بیان مت کرو مگر صرف محبت کرنے والے اور صاحبِ رائے یعنی سمجھ بوجھ رکھنے والے سے۔ وَلَا تَقُصَّهَا إِلَّا عَلَى وَادٍّ، أَوْ ذِي رَأْيٍ۔ (ابوداؤد: 5020)\n2. ایک روایت میں ہے: اپنا خواب کسی عقلمند یا دوست کے سامنے ہی بیان کیا کرو۔ وَلَا يُحَدَّثُ بِهَا إِلَّا لَبِيبًا أَوْ حَبِيبًا۔ (ترمذی: 2278)\n3. ایک روایت میں ہے: خواب صرف کسی عالم یا خیر خواہ کے سامنے ہی بیان کیا کرو۔ لَا تُقَصُّ الرُّؤْيَا إِلَّا عَلَى عَالِمٍ أَوْ نَاصِحٍ۔ (ترمذی: 2280)\n\nتیسرا ادب: خواب کو بیان کرنے میں جھوٹ سے بچنا:\nجھوٹ ایک گناہِ کبیرہ ہے جس کی جتنی بھی مذمّت کی جائے کم ہے، اور یہ جھوٹ اُس وقت اور بھی بُرا ہو جاتا ہے جب حدیثِ رسول صلی اللہ علیہ وسلم پر بولا جائے، اور چونکہ اچھے خواب بھی نبوّت کا جزء ہوتے ہیں اس لئے خواب کے بیان کرنے میں بھی جھوٹ بولنے کو سخت گناہ بلکہ عام جھوٹ سے بھی زیادہ سخت گناہ بتلایا گیا ہے۔\n\nجھوٹے خواب کی دو صورتیں ہیں:\n1. مکمل گھڑا ہوا خود ساختہ خواب بیان کرنا۔\n2. خواب میں ترمیم اور اضافہ کرنا۔"
+    },
+    {
+      "page": 18,
+      "image": "pages/page-0018.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 102874,
+      "text": "کتاب الرؤیا | 17 | خواب کے اسلامی آداب و احکام\n\nترمیم اور اضافہ کا مطلب یہ ہے کہ کبھی خواب کو دلچسپ بنانے اور واقعات کو ایک دوسرے سے ملانے کے لئے اپنی جانب سے ایسی باتیں خواب میں داخل اور شامل کر دی جاتی ہیں جو انسان نے دیکھی نہیں ہوتیں، یاد رکھیں! یہ بھی جھوٹ ہے، جس سے احتراز کرنا بہت ضروری ہے۔\n\nجھوٹا خواب بیان کرنے کی وعیدیں:\nجھوٹا خواب بیان کرنا گناہِ کبیرہ ہے، نبی کریم صلی اللہ علیہ وسلم نے اس پر سخت وعیدیں ذکر فرمائی ہیں:\n\n1. ارشادِ نبوی ہے: بے شک سب سے زیادہ سخت جھوٹ یہ ہے کہ انسان اپنی آنکھ سے وہ (خواب) دیکھنا بیان کرے جو اُس نے نہیں دیکھا۔ إِنَّ مِنْ أَفْرَى الْفِرَى أَنْ يُرِيَ عَيْنَيْهِ مَا لَمْ تَرَ۔ (بخاری: 7043)\n2. بڑا بہتان (اور سخت جھوٹ) یہ ہے کہ آدمی اپنے باپ کے سوا اور کسی کو اپنا باپ کہے یا وہ بات کہے جو اس کی آنکھ نے خواب میں نہیں دیکھی یا اللہ کے رسول صلی اللہ علیہ وسلم پر وہ (جھوٹی) بات لگائے جو آپ صلی اللہ علیہ وسلم نے نہیں فرمائی۔ إِنَّ مِنْ أَعْظَمِ الْفِرَى أَنْ يَدَّعِيَ الرَّجُلُ إِلَى غَيْرِ أَبِيهِ، أَوْ يُرِيَ عَيْنَهُ مَا لَمْ تَرَ، أَوْ يَقُولُ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَا لَمْ يَقُلْ۔ (بخاری: 3509)\n3. ایک روایت میں ہے: جس نے جان بوجھ کر خواب بیان کرنے میں جھوٹ سے کام لیا اُسے چاہیے کہ اپنا ٹھکانہ جہنم میں بنالے۔ مَنْ كَذَبَ فِي الرُّؤْيَا مُتَعَمِّدًا فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ۔ (مسند احمد: 1089)\n4. ایک اور روایت میں ہے: جو شخص جھوٹا خواب بیان کرے گا اسے قیامت کے دن دو جَو کے دانوں میں گرہ لگانے کا حکم دیا جائے گا اور وہ ہرگز ان میں گرہ نہیں لگا سکے گا۔ مَنْ تَحَلَّمَ كَاذِبًا كُلِّفَ يَوْمَ الْقِيَامَةِ أَنْ يَعْقِدَ بَيْنَ شَعِيرَتَيْنِ وَلَنْ يَعْقِدَ بَيْنَهُمَا۔ (ترمذی: 2283) ابن ماجہ کی روایت میں اِس کے ساتھ یہ الفاظ بھی ہیں \"وَيُعَذَّبُ عَلَى ذَلِكَ\" یعنی اِس پر اُسے عذاب دیا جائے گا۔ (ابن ماجہ: 3916)"
+    },
+    {
+      "page": 19,
+      "image": "pages/page-0019.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 118134,
+      "text": "کتاب الرؤیا | 18 | خواب کے اسلامی آداب و احکام\n\n5. ایک روایت میں ہے: جس نے اپنی آنکھوں سے جھوٹا خواب دیکھنا بیان کیا اُسے قیامت کے دن جو کے دانے کے دونوں طرف میں گرہ لگانے کا حکم دیا جائے گا۔ مَنْ كَذَبَ عَلَى عَيْنَيْهِ كُلِّفَ يَوْمَ الْقِيَامَةِ عَقْدًا بَيْنَ طَرَفَيْ شَعِيرَةٍ۔ (مسند احمد: 1070)\n6. ایک روایت میں ہے، نبی کریم صلی اللہ علیہ وسلم نے ارشاد فرمایا: جس نے کوئی (جاندار) تصویر بنائی اللہ تعالیٰ اُسے قیامت کے دن اُس وقت تک عذاب دیتے رہیں گے جب تک وہ اُس بنائی ہوئی تصویر میں روح نہ ڈال دے اور کبھی نہیں ڈال سکے گا۔ جو شخص جھوٹا خواب بیان کرے اُسے جو کے دانے میں گرا لگانے کا حکم دیا جائے گا۔ جو شخص ایسے لوگوں کی باتوں کو کان لگا کر سنے جو اس کو سنانا نہیں چاہتے ہوں تو اُس کے کانوں میں قیامت کے دن پگھلا ہوا سیسہ ڈالا جائے گا۔ مَنْ صَوَّرَ صُورَةً عَذَّبَهُ اللَّهُ بِهَا يَوْمَ الْقِيَامَةِ، حَتَّى يَنْفُخَ فِيهَا، وَلَيْسَ بِنَافِخٍ، وَمَنْ تَحَلَّمَ كُلِّفَ أَنْ يَعْقِدَ شَعِيرَةً، وَمَنِ اسْتَمَعَ إِلَى حَدِيثِ قَوْمٍ يَفِرُّونَ بِهِ مِنْهُ صُبَّ فِي أُذُنِهِ الْآنُكُ يَوْمَ الْقِيَامَةِ۔ (ابوداؤد: 5024)\n7. جس نے اپنی آنکھوں سے (خواب میں) وہ چیز دیکھنا بیان کی جو اُس نے نہیں دیکھی اللہ تعالیٰ اُس پر جنت کو حرام کر دیتے ہیں۔ مَنْ أَرَى عَيْنَيْهِ مَا لَمْ تَرَيَا حَرَّمَ اللَّهُ تَعَالَى عَلَيْهِ الْجَنَّةَ۔ (کنز العمال: 41440)\n8. إِنَّ أَعْظَمَ الْفِرْيَةِ ثَلَاثٌ: أَنْ يَفْتَرِيَ الرَّجُلُ عَلَى عَيْنَيْهِ، يَقُولُ: رَأَيْتُ وَلَمْ يَرَ، وَأَنْ يَفْتَرِيَ عَلَى وَالِدَيْهِ، يُدْعَى إِلَى غَيْرِ أَبِيهِ، وَأَنْ يَقُولَ: قَدْ سَمِعْتُ وَلَمْ يَسْمَعْ۔ (مسند احمد: 16015)\n\nچوتھا ادب: خواب بیان کرنے میں ریاکاری سے بچنا:\nانسان جب اچھا خواب دیکھتا ہے، مثلاً خواب میں کوئی بشارت دیکھ لی یا نبی کریم صلی اللہ علیہ وسلم کا دیدار نصیب ہو گیا یا کوئی بزرگ اور مبارک ہستی کی زیارت نصیب ہوگئی تو شیطان انسان کو تکبّر اور غرور میں مبتلاء کر کے اُس کے سارے اجر اور خواب کی تمام برکتوں کو ضائع اور برباد کرنے کی کوشش میں لگ جاتا ہے، اور پھر انسان اُس کے دھوکہ میں آ کر فخریہ اور ریاکاری کے طور پر لوگوں کے سامنے بیان کرنے لگ جاتا ہے اور اُس خواب کی ساری برکتوں سے"
+    },
+    {
+      "page": 20,
+      "image": "pages/page-0020.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 97560,
+      "text": "کتاب الرؤیا | 19 | خواب کے اسلامی آداب و احکام\n\nمحروم اور تہی دست ہو جاتا ہے۔ حدیث میں آتا ہے: بے شک تھوڑی سی ریاکاری بھی شرک ہے۔ إِنَّ يَسِيرَ الرِّيَاءِ شِرْكٌ۔ (ابن ماجہ: 3989) اِس لئے اخلاصِ نیّت کو مدِّ نظر رکھنا بہت ضروری ہے۔\n\nخواب سننے اور تعبیر بتانے والے کے لئے آداب:\n\nپہلا ادب: خواب سنانے والے کو دعاء دینا:\nحضرت ابنِ زمل رضی اللہ عنہ فرماتے ہیں کہ نبی کریم صلی اللہ علیہ وسلم جب صبح کی نماز سے فارغ ہوتے تو ارشاد فرماتے کیا تم میں سے کسی نے خواب دیکھا ہے؟ ایک دفعہ پوچھنے پر میں نے کہا کہ میں نے دیکھا ہے، آپ صلی اللہ علیہ وسلم نے یہ دعاء دی: خَيْرًا تَلْقَاهُ وَشَرًّا تَتَوَقَّاهُ وَخَيْرٌ لَنَا وَشَرٌّ عَلَى أَعْدَائِنَا وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ۔ یعنی اللہ کرے کہ تم بھلائی حاصل کرو، شر سے بچو، یہ خواب ہمارے لئے بہتر اور ہمارے دشمنوں کے اوپر بُرا ثابت ہو اور تمام تعریفیں اللہ کے لئے ہیں جو تمام جہانوں کا پالنہار ہے۔ اُس کے بعد آپ صلی اللہ علیہ وسلم نے فرمایا کہ اپنا خواب بیان کرو۔ (فتح الباری: 12/432) (طبرانی کبیر: 8146)\n\nحضرت عمر رضی اللہ عنہ کا یہ قول منقول ہے کہ جب کوئی شخص اپنے بھائی سے خواب بیان کرے تو سننے والے کو چاہیے کہ وہ یوں کہے: خَيْرٌ لَنَا، وَشَرٌّ لِأَعْدَائِنَا۔ (شعب الایمان: 4437)\n\nدوسرا ادب: اگر تعبیر نہ جانتا ہو تو خاموش رہنا:\nاگر خواب سننے والے کو اُس کی تعبیر آتی ہے تو بیان کرے، ورنہ اپنی طرف سے دل میں آنے والے خیالات کو تعبیر کے طور پر پیش نہ کرے۔ امام المعبرین حضرت محمد ابنِ سیرین رحمۃ اللہ علیہ کے بارے میں آتا ہے کہ جب اُن سے کوئی خواب پوچھتا اور آپ کو اُس کی تعبیر نہ آتی تو اُس کی تعبیر ہرگز نہیں بتاتے تھے۔ (مقدمہ کامل التعبیر، مترجم)"
+    },
+    {
+      "page": 21,
+      "image": "pages/page-0021.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 95338,
+      "text": "کتاب الرؤیا | 20 | خواب کے اسلامی آداب و احکام\n\nیہ بڑی کوتاہی عام طور پر دیکھنے میں آتی ہے کہ لوگ خواب سُن کر ضرور کوئی نہ کوئی تعبیر پیش کرنے لگ جاتے ہیں اگرچہ اُن کو علمِ تعبیر کی الف باء بھی نہ آتی ہو۔ یاد رکھیں! غلط تعبیر دینے سے بعض اوقات خواب بھی تعبیر کے مطابق واقع ہو جاتا ہے۔ جیسا کہ حدیث پیچھے گزر چکی ہے:\n\nخواب معلّق رہتا ہے جب تک کسی کے سامنے بیان نہ کیا جائے، جب بیان کر دیا گیا اور سننے والے نے کوئی تعبیر دیدی تو وہ خواب تعبیر کے مطابق واقع ہو جاتا ہے۔ وَهِيَ عَلَى رِجْلِ طَائِرٍ مَا لَمْ يَتَحَدَّثْ بِهَا، فَإِذَا تَحَدَّثَ بِهَا سَقَطَتْ۔ (ترمذی: 2278) الرُّؤْيَا عَلَى رِجْلِ طَائِرٍ، مَا لَمْ تُعَبَّرْ فَإِذَا عُبِّرَتْ وَقَعَتْ۔ (ابوداؤد: 5020)\n\nایک اور روایت میں نبی کریم صلی اللہ علیہ وسلم کا یہ ارشاد منقول ہے کہ خواب پہلی تعبیر دینے والے کے مطابق واقع ہوتا ہے وَالرُّؤْيَا لِأَوَّلِ عَابِرٍ۔ (ابن ماجہ: 3915)\n\nمذکورہ بالا دونوں حدیثوں میں جس طرح خواب دیکھنے والے کو احتیاط کی تعلیم دی گئی ہے کہ ہر کسی سامنے خواب بیان کرتا مت پھرے اسی طرح خواب کی تعبیر بیان کرنے والے کو بھی حزم و احتیاط سے تعبیر بیان کرنے کی تعلیم دی گئی ہے، اس لئے تعبیر بیان کرنے والے کو خوب سوچ سمجھ کر تعبیر دینی چاہیے۔\n\nتیسرا ادب: تعبیر دینے میں جلدی نہ کرنا:\nتعبیر دینے سے پہلے خواب کو مکمل اور اچھی طرح سے سننا چاہیے۔ چنانچہ علمِ تعبیر کے ماہرین فرماتے ہیں: جواب دینے میں جلد بازی سے کام نہ لے، بلکہ پہلے سوال یعنی خواب کو اچھی طرح مکمل سُن لے اور پھر کافی دیر تک غور و فکر اور تدبّر کرتا رہے۔ وَلَا يشرع فِي الْجَوَاب حَتَّى يَسْتَوْفِي السُّؤَال بِتَمَامِهِ ويطيل التأمُّل والتدبر وَلَا يعجل۔ (جامع تفاسير الأعلام: 13/1)"
+    },
+    {
+      "page": 22,
+      "image": "pages/page-0022.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 111722,
+      "text": "کتاب الرؤیا | 21 | خواب کے اسلامی آداب و احکام\n\nچوتھا ادب: خواب دیکھنے والے کے بارے میں معلومات لینا:\nکبھی خواب دیکھنے والا خود آ کر خواب بیان کرتا ہے اور کبھی کسی دوسرے کے واسطے سے خواب بیان کرواتا ہے، کبھی خط کے ذریعہ لکھ کر تعبیر دریافت کرتا ہے، اِس لئے بعض اوقات خواب دیکھنے والے کی ذات اور اُس کی شخصیت واضح نہیں ہوتی، اِس لئے تعبیر بتانے والے کو چاہیے کہ وہ تعبیر سے قبل خواب دیکھنے والے کے بارے میں سوالات کرے۔ مثلاً: خواب دیکھنے والا کون ہے؟ اُس کا نام کیا ہے؟ وہ مرد ہے یا عورت؟ بچہ ہے یا بالغ؟ معزز اور شریف آدمی ہے یا عامی؟ اِسی طرح اُس کا پیشہ کیا ہے، کیا کام کرتا ہے۔ وَلَا يعبر حَتَّى يعلم من الرَّائِي واسْمه وَهل هُوَ ذكر أَو أُنْثَى طِفْل أَو بَالِغ حر شَرِيف أَو وضيع وحرفته۔ (جامع تفاسير الأعلام: 13/1)\n\nاِن سوالات کی وجہ یہ ہے کہ خوب دیکھنے والے کی شخصیت، اُس کے نام اور سیرت و کردار کا تعبیر کے ساتھ بڑا گہرا تعلّق ہوتا ہے، ایسا ہو سکتا ہے کہ ایک ہی خواب ایک شخص کے لئے کچھ تعبیر رکھتا ہو اور وہی خواب کسی دوسرے شخص کے لئے دوسری تعبیر کا حامل ہو۔ علمِ تعبیر کی کتابوں میں اس کی ہزاروں مثالیں ملتی ہیں۔\n\nپانچواں ادب: پردہ پوشی سے کام لینا:\nاگر خواب ایسا ہو جس کو سُن کر خواب دیکھنے والے کا کوئی عیب یا گناہ معلوم ہو تو اُس کو چھپانا چاہیے، لوگوں کے سامنے اُس کو بیان نہیں کرنا چاہیے، اِس لئے کہ حدیث میں آتا ہے: جو کسی مسلمان کے عیوب کی پردہ پوشی کرے اللہ تعالیٰ دنیا اور آخرت میں اُس کی پردہ پوشی فرمائیں گے۔ مَنْ سَتَرَ مُسْلِمًا سَتَرَهُ اللّٰهُ فِي الدُّنْيَا وَالْآخِرَةِ۔ (ابن ماجہ: 2544) لہٰذا جب کوئی گناہ انسان کا اُس کے خواب سے معلوم ہو تو اُس کو چھپانا چاہیے اور اُسے نیکی اور تقویٰ کی تلقین کرنی چاہیے۔\n\nپردہ پوشی میں یہ بھی داخل ہے کہ اگر مُعَبِّر کو خواب میں کوئی مصیبت اور غم نازل ہوتا ہوا معلوم ہو تو اُسے بھی خواب دیکھنے والے سے چھپائے، کیونکہ اُس کے سامنے ذکر کر دینے کی صورت میں وہ پریشان ہو جائے گا، پس بہتر"
+    },
+    {
+      "page": 23,
+      "image": "pages/page-0023.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 110518,
+      "text": "کتاب الرؤیا | 22 | خواب کے اسلامی آداب و احکام\n\nیہ ہے کہ اُس کو صدقہ کی تلقین کرے، صدقہ بلاؤں کو ٹالتا ہے۔ وَإِذَا ظهر لَهُ من الرُّؤْيَا عَورَة لِكَون الرَّائِي مكبا على معصة كتم ذَلِك وَلَا يذكرهُ لَهُ بل يَأْمُرهُ بالتقوى ويعظه وَإِن دلّت على حُصُول غم أَو كرب أَو مُصِيبَة كتم ذَلِك أَيْضا ويأمره بِالصَّدَقَةِ۔ (جامع تفاسير الأعلام: 13/1)\n\nچھٹا ادب: اچھی تعبیر دینا:\nجب تم میں سے کوئی پسندیدہ چیز خواب میں دیکھے تو اُسے چاہیے کہ کسی سمجھ دار خیر خواہ سے بیان کرے، اور اُس تعبیر بتانے والے کو چاہیے کہ اچھی بات کہے یا اچھی تعبیر دے۔ فَإِذَا رَأَى أَحَدُكُمُ الشَّيْءَ يُعْجِبُهُ، فَلْيَقُصَّهَا عَلَى ذِي رَأْيٍ نَاصِحٍ، وَلْيَقُلْ خَيْرًا، أَوْ لِيَتَأَوَّلْ خَيْرًا۔ (شعب الایمان: 4428)\n\nنبی کریم صلی اللہ علیہ وسلم کا ارشاد ہے: جب تم کسی مسلمان کو خواب کی تعبیر بتایا کرو تو خیر و بھلائی کی تعبیر بتایا کرو، اس لئے کہ خواب اُسی طرح واقع ہو جاتے ہیں جس طرح اُن کی تعبیر دی جاتی ہے۔ إِذَا عَبَرْتُمْ لِلْمُسْلِمِ الرُّؤْيَا فَاعْبُرُوهَا عَلَى الْخَيْرِ، فَإِنَّ الرُّؤْيَا تَكُونُ عَلَى مَا يَعْبُرُهَا صَاحِبُهَا۔ (سنن دارمی: 2209)\n\nساتواں ادب: تعبیر کے درست ہونے پر اللہ تعالیٰ کا شکر اداء کرنا:\nتعبیر اگر درست ہو جائے تو معبّر کو اللہ تعالیٰ کا شکر اداء کرنا چاہیے، اپنا ذاتی کمال نہیں سمجھنا چاہیے، اِس لئے کہ اللہ تعالیٰ ہی توفیق دینے والے ہیں۔ وَإِذَا أَصَابَ فِي تَعْبِيره فَلَا يعجب بِنَفْسِهِ بل يشكر الله الَّذِي هداه ووفقه لإصابة الصَّوَاب۔ (جامع تفاسير الأعلام: 13/1)\n\nحضرت یوسف علیہ السلام نے جیل کے اندر دو قیدیوں کو اُن کے خواب کی تعبیر بتلائی تھی اور اُس موقع پر یہی کہا تھا کہ یہ میرا کمال نہیں، اللہ تعالیٰ کا عطاء کردہ ہے۔ ﴿ذٰلِكُمَا مِمَّا عَلَّمَنِي رَبِّي﴾۔ (یوسف: 37)\n\nخود جب حضرت یوسف علیہ السلام کا خواب جو اُنہوں نے بچپن میں دیکھا تھا کہ گیارہ ستارے اور سورج اور چاند حضرت یوسف علیہ السلام کو سجدہ کر رہے ہیں، جب وہ خواب پورا ہوا تو اُس کو اپنی جانب منسوب نہیں کیا بلکہ یہی کہا تھا کہ یہ"
+    },
+    {
+      "page": 24,
+      "image": "pages/page-0024.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 75200,
+      "text": "کتاب الرؤیا | 23 | خواب کے اسلامی آداب و احکام\n\nمیرے خواب کی تعبیر ہے جسے میرے ربّ نے سچ کر دکھایا۔ ﴿هٰذَا تَأْوِيلُ رُؤْيَايَ مِنْ قَبْلُ قَدْ جَعَلَهَا رَبِّي حَقًّا﴾۔ (یوسف: 100)\n\nاچھے اور سچے خواب\n\nاچھے خواب ایک نعمت ہے:\nاچھے اور سچے خواب جس کو \"الرُّؤْيَا الصَّادِقَةُ\" اور \"الرُّؤْيَا الصَّالِحَةُ\" کہا جاتا ہے، اللہ تعالیٰ کی طرف سے ملنے والی ایک نعمت ہیں، نبوّت کے اجزاء میں سے ایک جزء ہیں، یہی وجہ ہے کہ ان پر اللہ تعالیٰ کا شکر کرنے کی تعلیم دی گئی ہے، چنانچہ حدیث میں ہے:\n\nنبی کریم صلی اللہ علیہ وسلم کا ارشاد ہے: اچھے خواب اللہ تعالیٰ کی طرف سے ہوتے ہیں، پس جب تم میں سے کوئی شخص اچھا خواب دیکھے تو اُسے چاہیے کہ اللہ تعالیٰ کی حمد و ثناء بیان کرے۔ الرُّؤْيَا الصَّالِحَةُ مِنَ اللّٰهِ، فَإِذَا رَأَى أَحَدُكُمْ مَا يُحِبُّ فَلْيَحْمَدِ اللّٰهَ۔ (سنن الدارمی: 2188)\n\nایک حدیث میں اچھے خواب دیکھنے پر خوشی کا حکم دیتے ہوئے آپ صلی اللہ علیہ وسلم نے ارشاد فرمایا: اگر کوئی اچھا خواب دیکھے تو اُسے چاہیے کہ خوش ہو اور کسی محبت کرنے والے سے بیان کرے۔ فَإِنْ رَأَى رُؤْيَا حَسَنَةً، فَلْيُبْشِرْ وَلَا يُخْبِرْ إِلَّا مَنْ يُحِبُّ۔ (مسلم: 2261)"
+    },
+    {
+      "page": 25,
+      "image": "pages/page-0025.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 113148,
+      "text": "کتاب الرؤیا | 24 | خواب کے اسلامی آداب و احکام\n\nاچھے خواب کیسے دیکھے جائیں:\nاچھے خواب کے حصول کے لئے عموماً وظائف اور اوراد تلقین کیے جاتے ہیں، لیکن احادیثِ طیبہ میں اِس کا سب سے بہتر اور اچھا طریقہ جس کی طرف عموماً لوگوں کی توجہ نہیں ہوتی وہ یہ ذکر کیا گیا ہے کہ انسان کو صدق و اخلاص کا حامل ہونا چاہیے، نیکی اور تقویٰ کے راستے پر گامزن ہونا چاہیے، گناہوں کی گندگی کو اپنے سے دور کرنا چاہیے، شیطان سے دور اور رحمان کے قریب تر ہونا چاہیے، یہ ایسا مؤثر اور کارآمد نسخہ ہے جس پر عمل کرنے سے انسان کے اندر ملکوتی صفات پیدا ہوتی ہیں جس کی وجہ سے اُسے مبارک اور سچے خواب بکثرت نظر آنے لگتے ہیں۔\n\nنبی کریم صلی اللہ علیہ وسلم کا ارشاد ہے: لوگوں میں سب سے زیادہ سچا خواب اس کا ہوتا ہے جو سب سے زیادہ سچا ہو۔ وَأَصْدَقُهُمْ رُؤْيَا أَصْدَقُهُمْ حَدِيثًا۔ (ترمذی: 2270) اِس سے معلوم ہوا کہ سچے لوگوں کا خواب بھی سچا ہوتا ہے، اِس لئے قول و فعل میں سچائی کو اپنا کر اِس نعمت کو حاصل کیا جا سکتا ہے۔\n\nایک روایت میں ہے: نیک آدمی کے اچھے خواب نبوت کے چھیالیس حصوں میں سے ایک حصہ ہیں۔ الرُّؤْيَا الْحَسَنَةُ، مِنَ الرَّجُلِ الصَّالِحِ، جُزْءٌ مِنْ سِتَّةٍ وَأَرْبَعِينَ جُزْءًا مِنَ النُّبُوَّةِ۔ (بخاری: 6983) اِس سے معلوم ہوا کہ جن خوابوں کو نبوّت کے اجزاء میں سے ایک جزء ہونے کی حیثیت حاصل ہوتی ہے وہ بھی نیک آدمی کے ہونا ضروری ہیں، فاسق کے خواب نبوّت کا جزء کہلانے کے قابل نہیں۔ فتح الباری میں ہے: فاسق و فاجر شخص کے خواب نبوّت کے اجزاء میں شمار نہیں کیے جاتے۔ رُؤْيَا الْفَاسِقِ لَا تُعَدُّ فِي أَجْزَاءِ النُّبُوَّةِ۔ (فتح الباری: 12/362)\n\nتفسیر قرطبی میں علامہ ابن عبد البر رحمۃ اللہ علیہ کا یہ قول نقل کیا گیا ہے: جس شخص کی نیّت اپنے ربّ کی عبادت میں خالص ہو، یقین کامل ہو اور بات کا سچا ہو اُس کا خواب زیادہ سچا اور نبوّت کے زیادہ قریب ہوتا ہے۔ فَمَنْ خَلَصَتْ نِيَّتُهُ فِي عِبَادَةِ رَبِّهِ وَيَقِينُهُ وَصَدَقَ حَدِيثُهُ، كَانَتْ رُؤْيَاهُ أَصْدَقَ، وَإِلَى النُّبُوَّةِ أَقْرَبَ۔ (قرطبی: 9/123)"
+    },
+    {
+      "page": 26,
+      "image": "pages/page-0026.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 71676,
+      "text": "کتاب الرؤیا | 25 | خواب کے اسلامی آداب و احکام\n\nاچھے خواب دیکھنے کا اصل طریقہ تو وہی ہے جو ابھی ذکر کیا گیا ہے، البتہ ظاہری طور پر بھی علماء نے اچھے خواب دیکھنے کے چند طریقے اور آداب بتلائے ہیں۔\n\n1. راست گوئی (سچائی) کو اپنایا جائے۔\n2. وضو کی حالت میں سویا جائے۔\n3. دائیں کروٹ پر سویا جائے۔\n4. سورۃ الشمس، سورۃ اللیل، سورۃ التّین، سورۃ الاخلاص اور معوّذتین (سورۃ الفلق اور سورۃ النّاس) پڑھ کر سونا۔\n5. اللہ تعالیٰ سے اچھے خواب کی دعاء مانگی جائے۔ (فتح الباری: 12/433)\n\nاور وہ دعاء یہ ہے:\n\nاچھے خواب دیکھنے کی ایک دعاء:\nیہ دعاء پڑھ کر سویا جائے: اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ سَيِّءِ الْأَحْلَامِ وَأَسْتَجِيرُ بِكَ مِنْ تَلَاعُبِ الشَّيْطَانِ فِي الْيَقَظَةِ وَالْمَنَامِ اللَّهُمَّ إِنِّي أَسْأَلُكَ رُؤْيَا صَالِحَةً صَادِقَةً نَافِعَةً حَافِظَةً غَيْرَ مُنْسِيَةٍ اللَّهُمَّ أَرِنِي فِي مَنَامِي مَا أُحِبُّ۔ (فتح الباری: 12/433)\n\nسچے خواب کی چند صورتیں:\n\nسچے لوگوں کا خواب بھی اکثر سچا ہوتا ہے:\nلوگوں میں سب سے زیادہ سچا خواب اس کا ہوتا ہے جو سب سے زیادہ سچا ہو۔ وَأَصْدَقُهُمْ رُؤْيَا أَصْدَقُهُمْ حَدِيثًا۔ (ترمذی: 2270)"
+    },
+    {
+      "page": 27,
+      "image": "pages/page-0027.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 89486,
+      "text": "کتاب الرؤیا | 26 | خواب کے اسلامی آداب و احکام\n\nصبح صادق کے وقت کا خواب سچا ہوتا ہے:\nسب سے زیادہ سچا خواب سحری (صبح صادق) کے وقت کا ہوتا ہے۔ أَصْدَقُ الرُّؤْيَا بِالْأَسْحَارِ۔ (ترمذی: 2274)\n\nقیامت کے قریب خواب سچے ہوں گے:\nنبی کریم صلی اللہ علیہ وسلم کا ارشاد ہے: جب زمانہ قریب ہو جائے گا تو مومن کا خواب جھوٹا نہیں ہوگا۔ إِذَا اقْتَرَبَ الزَّمَانُ لَمْ تَكَدْ رُؤْيَا الْمُؤْمِنِ تَكْذِبُ۔ (ترمذی: 2270) ایک اور روایت میں ہے: آخری زمانے میں مومن کا خواب جھوٹا نہیں ہوگا۔ فِي آخِرِ الزَّمَانِ لَا تَكَادُ رُؤْيَا الْمُؤْمِنِ تَكْذِبُ۔ (ترمذی: 2291)\n\nدن و رات برابر ہوں تو خواب سچے ہوتے ہیں:\nاِقترابِ زمان کی ایک تفسیر کے مطابق دن اور رات کا ایک دوسرے کے قریب ہونا ہے، یعنی جب دن اور رات دونوں برابر ہوں تو خواب سچے ہوتے ہیں۔ قَالَ أَبُو دَاوُدَ: إِذَا اقْتَرَبَ الزَّمَانُ يَعْنِي إِذَا اقْتَرَبَ اللَّيْلُ وَالنَّهَارُ يَعْنِي يَسْتَوِيَانِ۔ (ابوداؤد: 5019)\n\nنبی کریم صلی اللہ علیہ وسلم کے مبارک خواب\n\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں دودھ پینا:\nنبی کریم صلی اللہ علیہ وسلم نے ارشاد فرمایا: میں سو رہا تھا کہ ایک دودھ کا پیالہ لایا گیا، میں نے اس میں سے پیا (اور اتنا پیا کہ سیراب ہو گیا، ایسا لگ رہا تھا کہ سیرابی میرے ہاتھ پاؤں سے نکل رہی ہے) اور جو باقی بچا وہ عمر بن خطاب رضی اللہ عنہ کو"
+    },
+    {
+      "page": 28,
+      "image": "pages/page-0028.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 116590,
+      "text": "کتاب الرؤیا | 27 | خواب کے اسلامی آداب و احکام\n\nدے دیا، حضرات صحابہ کرام رضی اللہ عنہم نے پوچھا یا رسول اللہ صلی اللہ علیہ وسلم! آپ نے اس کی کیا تعبیر لی؟ آپ صلی اللہ علیہ وسلم نے فرمایا: \"علم\"۔ بَيْنَا أَنَا نَائِمٌ إِذْ أُتِيتُ بِقَدَحِ لَبَنٍ فَشَرِبْتُ مِنْهُ، ثُمَّ أَعْطَيْتُ فَضْلِي عُمَرَ بْنَ الْخَطَّابِ، قَالُوا: فَمَا أَوَّلْتَهُ يَا رَسُولَ اللَّهِ؟ قَالَ: «العِلْمَ»۔ (ترمذی: 2284) فَشَرِبْتُ مِنْهُ، حَتَّى إِنِّي لَأَرَى الرِّيَّ يَخْرُجُ مِنْ أَطْرَافِي۔ (بخاری: 7007)\n\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں کُرتے دیکھنا:\nنبی کریم صلی اللہ علیہ وسلم نے ارشاد فرمایا: میں نے خواب میں دیکھا کہ لوگ میرے سامنے پیش کئے جا رہے ہیں انہوں نے کرتے پہن رکھے ہیں، کسی کا کرتہ چھاتیوں تک اور کسی کا اس سے نیچے تک ہے۔ پھر حضرت عمر رضی اللہ عنہ میرے سامنے پیش کیے گئے تو میں نے دیکھا کہ ان پر ایک قمیص ہے جسے وہ گھسیٹ رہے ہیں، صحابہ کرام نے پوچھا یا رسول اللہ صلی اللہ علیہ وسلم: آپ اس کی کیا تعبیر فرماتے ہیں آپ صلی اللہ علیہ وسلم نے فرمایا: \"دین\"۔ بَيْنَا أَنَا نَائِمٌ رَأَيْتُ النَّاسَ يُعْرَضُونَ عَلَيَّ وَعَلَيْهِمْ قُمُصٌ مِنْهَا مَا يَبْلُغُ الثُّدِيَّ، وَمِنْهَا مَا يَبْلُغُ أَسْفَلَ مِنْ ذَلِكَ فَعُرِضَ عَلَيَّ عُمَرُ وَعَلَيْهِ قَمِيصٌ يَجُرُّهُ، قَالُوا: فَمَا أَوَّلْتَهُ يَا رَسُولَ اللَّهِ؟ قَالَ: «الدِّينَ»۔ (ترمذی: 2285)\n\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں ورقہ بن نوفل کو دیکھنا:\nایک دفعہ نبی کریم صلی اللہ علیہ وسلم سے ورقہ بن نوفل کے متعلق پوچھا گیا (کہ وہ کس حال میں ہیں، جنت میں یا دوزخ میں) حضرت خدیجہ رضی اللہ عنہا نے عرض کیا کہ انہوں نے آپ صلی اللہ علیہ وسلم کی رسالت کی تصدیق کی تھی پھر آپ صلی اللہ علیہ وسلم کے اعلان سے پہلے وہ انتقال کر گئے، آپ صلی اللہ علیہ وسلم نے فرمایا: مجھے وہ خواب میں دکھائے گئے تو ان کے بدن پر سفید رنگ کے کپڑے تھے اگر وہ دوزخی ہوتے تو کسی اور رنگ کے کپڑے ہوتے۔ سُئِلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَنْ وَرَقَةَ، فَقَالَتْ لَهُ خَدِيجَةُ: إِنَّهُ كَانَ صَدَّقَكَ وَلَكِنَّهُ مَاتَ قَبْلَ أَنْ تَظْهَرَ، فَقَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ"
+    },
+    {
+      "page": 29,
+      "image": "pages/page-0029.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 119004,
+      "text": "کتاب الرؤیا | 28 | خواب کے اسلامی آداب و احکام\n\nعَلَيْهِ وَسَلَّمَ: «أُرِيتُهُ فِي الْمَنَامِ وَعَلَيْهِ ثِيَابٌ بَيَاضٌ، وَلَوْ كَانَ مِنْ أَهْلِ النَّارِ لَكَانَ عَلَيْهِ لِبَاسٌ غَيْرُ ذَلِكَ۔ (ترمذی: 2288)\n\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں ڈول نکالتے ہوئے دیکھنا:\nایک دفعہ نبی کریم صلی اللہ علیہ وسلم نے اپنا خواب بیان فرمایا کہ میں نے بہت سے لوگوں کو ایک کنوئیں پر جمع ہوتے ہوئے دیکھا، پھر ابو بکر نے ایک دو ڈول پانی کھینچا اور ان کے کھینچنے میں کمزوری تھی جس پر اللہ تعالیٰ انہیں معاف کریں گے، پھر عمر کھڑے ہوئے تو وہ ڈول بہت بڑا ہو گیا، میں نے کسی پہلوان کو ان کی طرح حیرت انگیز کام کرتے ہوئے نہیں دیکھا یہاں تک کہ لوگ سیراب ہو کر اپنی آرام گاہوں میں چلے گئے۔ رَأَيْتُ النَّاسَ اجْتَمَعُوا فَنَزَعَ أَبُو بَكْرٍ ذَنُوبًا أَوْ ذَنُوبَيْنِ فِيهِ ضَعْفٌ وَاللَّهُ يَغْفِرُ لَهُ، ثُمَّ قَامَ عُمَرُ فَنَزَعَ فَاسْتَحَالَتْ غَرْبًا فَلَمْ أَرَ عَبْقَرِيًّا يَفْرِي فَرِيَّهُ حَتَّى ضَرَبَ النَّاسُ بِعَطَنٍ۔ (ترمذی: 2289)\n\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں سیاہ فام عورت دیکھنا:\nایک دفعہ نبی کریم صلی اللہ علیہ وسلم نے اپنا خواب بیان فرمایا کہ میں نے خواب میں ایک سیاہ فام عورت کو دیکھا جس کے سر کے بال بکھرے ہوئے تھے وہ مدینہ سے نکلی اور \"مَہْیَعَۃ\" یعنی \"جُحْفَۃ\" کے مقام پر جا کر ٹھہر گئی اس کی تعبیر یہ ہے کہ ایک وباء مدینہ طیبہ میں آئے گی جو جُحْفَۃ منتقل ہو جائے گی۔ رَأَيْتُ امْرَأَةً سَوْدَاءَ ثَائِرَةَ الرَّأْسِ خَرَجَتْ مِنَ الْمَدِينَةِ حَتَّى قَامَتْ بِمَهْيَعَةَ وَهِيَ الْجُحْفَةُ وَأَوَّلْتُهَا وَبَاءَ الْمَدِينَةِ يُنْقَلُ إِلَى الْجُحْفَةِ۔ (ترمذی: 2290)\n\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں سونے کے کنگن دیکھنا:\nایک خواب آپ صلی اللہ علیہ وسلم نے یہ ارشاد فرمایا: میں نے خواب میں اپنے دونوں ہاتھوں میں سونے کے دو کنگن دیکھے، مجھے انہوں نے فکر میں ڈال دیا، پھر مجھ پر وحی کی گئی کہ ان دونوں کو پھونک ماروں پس میں نے پھونک ماری تو وہ دونوں اڑ گئے۔ میں نے ان کی تعبیر یہ کی ہے کہ میرے بعد دو جھوٹے (نبوّت کے دعوے دار) نکلیں گے ایک کا"
+    },
+    {
+      "page": 30,
+      "image": "pages/page-0030.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 122592,
+      "text": "کتاب الرؤیا | 29 | خواب کے اسلامی آداب و احکام\n\nنام مسیلمہ ہو گا جو یمامہ سے نکلے گا اور دوسرا عنسی جو صنعاء سے نکلے گا۔ رَأَيْتُ فِي الْمَنَامِ كَأَنَّ فِي يَدَيَّ سِوَارَيْنِ مِنْ ذَهَبٍ فَهَمَّنِي شَأْنُهُمَا فَأُوحِيَ إِلَيَّ أَنْ أَنْفُخَهُمَا فَنَفَخْتُهُمَا فَطَارَا فَأَوَّلْتُهُمَا كَاذِبَيْنِ يَخْرُجَانِ مِنْ بَعْدِي يُقَالُ لِأَحَدِهِمَا: مَسْلَمَةُ صَاحِبُ الْيَمَامَةِ وَالْعَنْسِيُّ صَاحِبُ صَنْعَاءَ۔ (ترمذی: 2292)\n\nزمین کے خزانوں کی چابیاں ملنا:\nایک موقع پر آپ صلی اللہ علیہ وسلم نے ارشاد فرمایا: میں جامع باتیں دے کر بھیجا گیا ہوں اور رعب کے ذریعے میری مدد کی گئی ہے۔ پس (ایک دن) اس حال میں کہ میں سو رہا تھا میرے پاس زمین کے تمام خزانوں کی چابیاں لا کر میرے ہاتھ میں رکھ دی گئیں۔ سیدنا ابو ہریرہ رضی اللہ عنہ نے (اس حدیث کو بیان کر کے) کہا کہ رسول اللہ صلی اللہ علیہ وسلم تو (دنیا سے) تشریف لے گئے اور اب تم ان خزانوں کو نکال رہے ہو۔ أُعْطِيتُ مَفَاتِيحَ الْكَلِمِ، وَنُصِرْتُ بِالرُّعْبِ، وَبَيْنَمَا أَنَا نَائِمٌ الْبَارِحَةَ إِذْ أُتِيتُ بِمَفَاتِيحِ خَزَائِنِ الْأَرْضِ حَتَّى وُضِعَتْ فِي يَدِي قَالَ أَبُو هُرَيْرَةَ: فَذَهَبَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَنْتُمْ تَنْتَقِلُونَهَا۔ (بخاری: 6998)\n\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں حضرت مسیح صادق علیہ السلام اور مسیح کاذب کو دیکھنا:\nنبی کریم صلی اللہ علیہ وسلم نے ایک دفعہ خواب میں حضرت عیسیٰ علیہ السلام کو اور دجال کذاب کو دیکھا، چنانچہ ارشاد فرمایا:\nمیں نے رات خواب میں خود کو کعبہ کے پاس دیکھا (اور دیکھا کہ) ایک شخص بہت اچھا گندمی رنگ والا جس کے بال کندھوں تک (کنگھی کی وجہ سے) صاف سیدھے تھے، اس کے سر سے پانی ٹپک رہا تھا، وہ اپنے دونوں ہاتھ دو شخصوں کے کندھوں پر رکھے ہوئے کعبے کا طواف کر رہا ہے۔ میں نے کہا کہ یہ کون ہے؟ لوگوں نے کہا کہ مسیح ابن مریم علیہا السلام ہیں۔ پھر ان کے پیچھے میں نے ایک اور شخص کو دیکھا جو سخت گھونگھریالے بال اور داہنی آنکھ سے کانا تھا، جن لوگوں کو میں نے دیکھا ہے کہ ان سب میں وہ عبدالعزیٰ بن قطن کے بہت مشابہ ہے، (جو جاہلیت کے دور میں مر گیا تھا) وہ اپنے دونوں ہاتھ ایک شخص کے کندھوں پر رکھے کعبے کا طواف کر رہا ہے تو میں نے کہا کہ یہ"
+    },
+    {
+      "page": 31,
+      "image": "pages/page-0031.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 125494,
+      "text": "کتاب الرّؤیا | 30 | خواب کے اسلامی آداب و احکام\n\nکون ہے؟ لوگوں نے کہا کہ مسیح دجال ہے۔ أَرَانِي اللَّيْلَةَ عِنْدَ الْكَعْبَةِ، فَرَأَيْتُ رَجُلًا آدَمَ، كَأَحْسَنِ مَا أَنْتَ رَاءٍ مِنْ أُدْمِ الرِّجَالِ، لَهُ لِمَّةٌ كَأَحْسَنِ مَا أَنْتَ رَاءٍ مِنَ اللِّمَمِ، قَدْ رَجَّلَهَا، تَقْطُرُ مَاءً، مُتَّكِئًا عَلَى رَجُلَيْنِ أَوْ عَلَى عَوَاتِقِ رَجُلَيْنِ، يَطُوفُ بِالْبَيْتِ، فَسَأَلْتُ: مَنْ هَذَا؟ فَقِيلَ: الْمَسِيحُ ابْنُ مَرْيَمَ، ثُمَّ إِذَا أَنَا بِرَجُلٍ جَعْدٍ قَطَطٍ، أَعْوَرِ الْعَيْنِ الْيُمْنَى، كَأَنَّهَا عِنَبَةٌ طَافِيَةٌ، فَسَأَلْتُ: مَنْ هَذَا؟ فَقِيلَ: الْمَسِيحُ الدَّجَّالُ۔(بخاری:6999)\n\nنبی کریم صلی اللہ علیہ وسلم کا جنت میں حضرت عمر رضی اللہ عنہ کا محل دیکھنا:\n\nمیں نے خواب میں دیکھا کہ میں جنت میں ہوں، ایک عورت کسی محل کے کنارے وضو کر رہی تھی، میں نے پوچھا کہ یہ کس کا محل ہے؟ اُس نے کہا حضرت عمر بن الخطاب رضی اللہ عنہ کا، پس (میں نے چاہا کہ اندر داخل ہو جاؤں لیکن) مجھے عمر کی غیرت یاد آ گئی، پس میں وہاں سے چلا گیا۔ حضرت عمر بن الخطاب رضی اللہ عنہ یہ سُن کر رونے لگے، پھر فرمایا: یا رسول اللہ! میرے ماں باپ آپ پر فدا ہوں، کیا میں آپ پر بھی غیرت کروں گا؟ بَيْنَا أَنَا نَائِمٌ، رَأَيْتُنِي فِي الْجَنَّةِ، فَإِذَا امْرَأَةٌ تَتَوَضَّأُ إِلَى جَانِبِ قَصْرٍ، قُلْتُ: لِمَنْ هَذَا الْقَصْرُ؟ قَالُوا: لِعُمَرَ بْنِ الْخَطَّابِ، فَذَكَرْتُ غَيْرَتَهُ فَوَلَّيْتُ مُدْبِرًا۔ قَالَ أَبُو هُرَيْرَةَ: فَبَكَى عُمَرُ بْنُ الْخَطَّابِ ثُمَّ قَالَ: أَعَلَيْكَ بِأَبِي أَنْتَ وَأُمِّي يَا رَسُولَ اللَّهِ، أَغَارُ؟۔(بخاری:7023)\n\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں سمندری جہاد دیکھنا:\n\nانس بن مالک کہتے ہیں کہ رسول اللہ صلی اللہ علیہ وسلم نے ام حرام بنت ملحان رضی اللہ عنہا کے پاس تشریف لے جایا کرتے تھے اور یہ عبادہ بن صامت رضی اللہ عنہ کی بیوی تھیں۔ ایک دن آپ صلی اللہ علیہ وسلم ان کے پاس تشریف لے گئے تو انھوں نے آپ صلی اللہ علیہ وسلم کو کھانا کھلایا اور آپ صلی اللہ علیہ وسلم کے سر کو اس طرح دیکھنے لگیں جیسے جوئیں دیکھتے ہیں۔ آپ صلی اللہ علیہ وسلم سو گئے اور پھر جب اٹھتے تو ہنستے ہوئے اٹھے۔ حضرت ام حرام رضی اللہ عنہا نے عرض کیا یا رسول اللہ! کس سبب سے آپ ہنس رہے ہیں؟ آپ صلی اللہ علیہ وسلم نے فرمایا: میری امت کے چند لوگ اللہ کی راہ میں لڑتے ہوئے مجھ کو دکھائے گئے، سمندر کے درمیان"
+    },
+    {
+      "page": 32,
+      "image": "pages/page-0032.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 122348,
+      "text": "کتاب الرّؤیا | 31 | خواب کے اسلامی آداب و احکام\n\n(جہازوں پر) سوار بادشاہوں کی طرح یا مثل بادشاہوں کے تختوں پر بیٹھے ہوئے۔ یہ شک اسحاق راوی کو ہوا ہے۔ ام حرام کہتی ہیں کہ میں نے عرض کی یا رسول اللہ! اللہ سے دعا کیجیے کہ اللہ تعالیٰ مجھ کو ان لوگوں میں سے کرے۔ آپ صلی اللہ علیہ وسلم نے ان کے لیے دعا مانگی اور پھر سر رکھ کر سو گئے۔ پھر ہنستے ہوئے جاگے۔ ام حرام کہتی ہیں کہ میں نے عرض کیا یا رسول اللہ! (اب) کس وجہ سے آپ ہنس رہے ہیں؟ فرمایا: ”میری امت کے چند لوگ اللہ کی راہ میں جہاد کرتے ہوئے میرے سامنے پیش کیے گئے۔“ جیسا کہ پہلی مرتبہ آپ صلی اللہ علیہ وسلم نے فرمایا تھا۔ یہ کہتی ہیں کہ میں نے عرض کیا کہ آپ اللہ سے دعا کیجیے کہ اللہ تعالیٰ مجھ کو ان لوگوں میں سے کر دے۔ آپ صلی اللہ علیہ وسلم نے فرمایا: ”تم پہلوں میں سے ہو۔“ چنانچہ ام حرام رضی اللہ عنہا سیدنا معاویہ بن ابو سفیان رضی اللہ عنہ کے دور حکومت میں (پہلی اسلامی) سمندر میں کشتی پر سوار ہوئیں اور سمندر سے نکلنے کے وقت اپنی سواری کے جانور سے گر کر فوت ہو گئیں۔ كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَدْخُلُ عَلَى أُمِّ حَرَامٍ بِنْتِ مِلْحَانَ وَكَانَتْ تَحْتَ عُبَادَةَ بْنِ الصَّامِتِ، فَدَخَلَ عَلَيْهَا يَوْمًا فَأَطْعَمَتْهُ، وَجَعَلَتْ تَفْلِي رَأْسَهُ، فَنَامَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ ثُمَّ اسْتَيْقَظَ وَهُوَ يَضْحَكُ، قَالَتْ: فَقُلْتُ: مَا يُضْحِكُكَ يَا رَسُولَ اللَّهِ؟ قَالَ: \"نَاسٌ مِنْ أُمَّتِي عُرِضُوا عَلَيَّ غُزَاةً فِي سَبِيلِ اللَّهِ، يَرْكَبُونَ ثَبَجَ هَذَا الْبَحْرِ............(بخاری:7001)\n\nنبی کریم صلی اللہ علیہ وسلم کا حضرت عائشہ صدیقہ رضی اللہ عنہا کو خواب میں دیکھنا:\n\nنبی کریم صلی اللہ علیہ وسلم نے حضرت عائشہ صدیقہ رضی اللہ عنہا سے فرمایا: میں نے تمہیں دو دفعہ خواب میں دیکھا کہ تم ایک ریشمی کپڑے کے ٹکڑے میں (لپٹی ہوئی) ہو اور (مجھ سے) کہا جاتا ہے کہ یہ تمہاری بیوی ہے۔ میں نے جو کھول کر دیکھا تو اندر تم ہی تھیں، میں نے (اپنے دل میں) کہا کہ اگر یہ اللہ کی طرف سے ہے تو اللہ اس کو ضرور پورا کرے گا۔ أُرِيتُكِ فِي الْمَنَامِ مَرَّتَيْنِ، أَرَى أَنَّكِ فِي سَرَقَةٍ مِنْ حَرِيرٍ، وَيَقُولُ: هَذِهِ امْرَأَتُكَ، فَاكْشِفْ عَنْهَا، فَإِذَا هِيَ أَنْتِ، فَأَقُولُ: إِنْ يَكُ هَذَا مِنْ عِنْدِ اللَّهِ يُمْضِهِ۔(بخاری:3895)"
+    },
+    {
+      "page": 33,
+      "image": "pages/page-0033.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 113274,
+      "text": "کتاب الرّؤیا | 32 | خواب کے اسلامی آداب و احکام\n\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں اپنا دارالہجرۃ دیکھنا:\n\nمیں نے خواب میں دیکھا کہ میں کھجوروں والی زمین کی طرف ہجرت کر رہا ہوں تو مجھے یہ خیال ہوا کہ یہ یمامہ ہجر ہے لیکن وہ تو مدینہ تھا۔ رَأَيْتُ فِي الْمَنَامِ أَنِّي أُهَاجِرُ مِنْ مَكَّةَ إِلَى أَرْضٍ بِهَا نَخْلٌ، فَذَهَبَ وَهَلِي إِلَى أَنَّهَا الْيَمَامَةُ أَوْ هَجَرُ، فَإِذَا هِيَ الْمَدِينَةُ يَثْرِبُ۔(بخاری:3622)\n\nنبی کریم صلی اللہ علیہ وسلم کا خواب میں تلوار کے ٹوٹنے اور جڑنے کو دیکھنا:\n\nاور میں نے اسی خواب میں (جس میں آپ صلی اللہ علیہ وسلم کو دارالہجرۃ دکھایا گیا تھا) دیکھا کہ میں نے تلوار ہلائی تو اس کا سر الگ ہو گیا معلوم ہو گیا کہ یہ وہ نقصان تھا جو احد کے دن اہل ایمان کو ہوا پھر میں نے دوبارہ تلوار کو حرکت دی تو وہ پہلے سے بھی اچھی ہو گئی یہ وہ فتح ہے جو اللہ نے تعالیٰ نے عطا فرمائی۔ وَرَأَيْتُ فِي رُؤْيَايَ هَذِهِ أَنِّي هَزَزْتُ سَيْفًا، فَانْقَطَعَ صَدْرُهُ فَإِذَا هُوَ مَا أُصِيبَ مِنَ الْمُؤْمِنِينَ يَوْمَ أُحُدٍ، ثُمَّ هَزَزْتُهُ بِأُخْرَى فَعَادَ أَحْسَنَ مَا كَانَ فَإِذَا هُوَ مَا جَاءَ اللَّهُ بِهِ مِنَ الْفَتْحِ، وَاجْتِمَاعِ الْمُؤْمِنِينَ وَرَأَيْتُ فِيهَا بَقَرًا، وَاللَّهُ خَيْرٌ فَإِذَا هُمُ الْمُؤْمِنُونَ يَوْمَ أُحُدٍ، وَإِذَا الْخَيْرُ مَا جَاءَ اللَّهُ بِهِ مِنَ الْخَيْرِ وَثَوَابِ الصِّدْقِ، الَّذِي آتَانَا اللَّهُ بَعْدَ يَوْمِ بَدْرٍ۔(بخاری:3622)\n\nنبی کریم صلی اللہ علیہ وسلم کا اسماءِ حسنہ سے اچھی تعبیر لینا:\n\nحضرت انس بن مالک رضی اللہ عنہ فرماتے ہیں کہ رسول اللہ صلی اللہ علیہ وسلم نے فرمایا: میں نے ایک رات کو نیند کی حالت میں دیکھنے والے کی طرح یعنی خواب دیکھا کہ جیسے ہم عقبہ بن رافع کے گھر میں ہیں، پس ہمارے آگے تر کھجوریں لائی گئیں، جس کو ”ابن طاب“ کی کھجور کا نام دیا جاتا ہے۔ میں نے اس کی تعبیر یہ کی کہ ہمارا درجہ دنیا میں بلند ہو گا، آخرت میں نیک انجام ہو گا اور یقیناً ہمارا دین بہتر اور عمدہ ہے۔ رَأَيْتُ ذَاتَ لَيْلَةٍ، فِيمَا يَرَى النَّائِمُ، كَأَنَّا فِي"
+    },
+    {
+      "page": 34,
+      "image": "pages/page-0034.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 107018,
+      "text": "کتاب الرّؤیا | 33 | خواب کے اسلامی آداب و احکام\n\nدَارِ عُقْبَةَ بْنِ رَافِعٍ، فَأُتِينَا بِرُطَبٍ مِنْ رُطَبِ ابْنِ طَابٍ، فَأَوَّلْتُ الرِّفْعَةَ لَنَا فِي الدُّنْيَا، وَالْعَاقِبَةَ فِي الْآخِرَةِ، وَأَنَّ دِينَنَا قَدْ طَابَ۔(مسلم:2270)\n\nفائدہ: ...... نبی کریم صلی اللہ علیہ وسلم نے مذکورہ خواب میں دراصل ”اسماءِ حسنہ“ سے اچھی تعبیر لی ہے، کیونکہ اسمیں آپ صلی اللہ علیہ وسلم نے ”عُقبہ“ کے لفظ سے عاقبت (آخرت) کو لیا، ”رافع“ کے لفظ سے رفعت (بلندی) کو لیا اور ”ابن طاب“ کے لفظ سے طِیبُ الدِّین (دین کی پاکیزگی اور عمدگی) کو لیا۔ اس سے معلوم ہوا کہ تعبیر لیتے ہوئے اسمائے حسنہ کو اور اچھی کنیتوں کو بھی مدِّ نظر رکھنا چاہیے۔(مرقاۃ المفاتیح: 7/ 2922)\n\nنبی کریم صلی اللہ علیہ وسلم کا اللہ تعالیٰ کو خوب میں دیکھنا:\n\nنبی کریم صلی اللہ علیہ وسلم نے اپنا خواب بیان فرمایا: میں نے اپنے پروردگار بزرگ و برتر کو (خواب میں) بہت ہی اچھی صورت میں دیکھا۔ اللہ تعالیٰ نے مجھ سے پوچھا کہ مقربین فرشتے کس معاملے میں بحث کر رہے ہیں؟ میں نے عرض کیا: پروردگار! تو ہی بہتر جانتا ہے۔ رسول اللہ صلی اللہ علیہ وسلم فرماتے ہیں کہ (یہ سن کر) اللہ تعالیٰ نے (اپنی شان کے مطابق) میرے کندھوں کے درمیان اپنا ہاتھ رکھا جس کے ٹھنڈک مجھے اپنے سینہ پر محسوس ہوئی (اور اس کی وجہ سے) میں زمین و آسمان کی تمام چیزوں کو جان گیا، پھر آپ صلی اللہ علیہ وسلم نے یہ آیت پڑھی:\n\n﴿وَكَذٰلِكَ نُرِيْٓ اِبْرٰهِيْمَ مَلَكُوْتَ السَّمٰوٰتِ وَالْاَرْضِ وَلِيَكُوْنَ مِنَ الْمُوْقِنِيْنَ﴾۔(الانعام:75)\n\nترجمہ: ...... اور اس طرح ہم نے ابراہیم کو زمین و آسمانوں کا تصرف دکھایا تاکہ وہ یقین کرنے والے لوگوں میں شامل ہو جائے۔\n\nاللہ تعالیٰ نے فرمایا (یعنی آپ کو زمین و آسمانوں کا علم دینے کے بعد سوال فرمایا، کہ اے محمد! صلی اللہ علیہ وسلم) آپ کو معلوم ہے کہ مقربین فرشتے کس معاملے میں بحث کر رہے ہیں؟ (آپ صلی اللہ علیہ وسلم فرماتے ہیں کہ) میں نے عرض کیا،"
+    },
+    {
+      "page": 35,
+      "image": "pages/page-0035.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 132162,
+      "text": "کتاب الرّؤیا | 34 | خواب کے اسلامی آداب و احکام\n\nہاں! میں جانتا ہوں کفارات (یعنی گناہوں کو ختم کرنے والی چیزوں) کے بارے میں گفتگو کر رہے ہیں اور وہ کفارات (یہ) ہیں کہ نمازوں کے بعد مسجدوں میں (دوسرے وقت کی نماز کے انتظار میں یا ذکر و تسبیح کے لیے) بیٹھا جائے اور جماعت کے ساتھ نماز پڑھنے کے لیے پیدل چلا جائے اور سختی کے وقت (مثلاً بیماری یا سردی میں اعضائے وضو پر) وضو کا پانی اچھی طرح پہنچایا جائے (لہٰذا) جس نے یہ کیا (یعنی مذکورہ اعمال کئے) وہ بھلائی پر زندہ رہے گا اور بھلائی ہی پر مرے گا اور گناہوں سے ایسا پاک ہو جائے گا گویا اس کی ماں نے آج ہی اس کو جنا ہے اور اللہ تعالیٰ نے فرمایا۔ اے محمد! جب آپ (صلی اللہ علیہ وسلم) نماز سے فارغ ہو لیں تو یہ دعا پڑھ لیا کیجیے:\n\nاَللّٰهُمَّ إِنِّي أَسْأَلُكَ فِعْلَ الْخَيْرَاتِ، وَتَرْكَ الْمُنْكَرَاتِ، وَحُبَّ الْمَسَاكِينِ، وَإِذَا أَرَدْتَ بِعِبَادِكَ فِتْنَةً فَاقْبِضْنِي إِلَيْكَ غَيْرَ مَفْتُونٍ۔ یعنی اے اللہ! میں تجھ سے نیکیوں کے کرنے اور برائیوں کے چھوڑنے اور مسکینوں کی دوستی کا سوال کرتا ہوں اور جب تو بندوں میں گمراہی ڈالنے (یا انہیں سزا دینے) کا ارادہ کرے تو مجھے بغیر گمراہی کے اٹھا لیجیے۔ اور اللہ تعالیٰ (رسول اللہ صلی اللہ علیہ وسلم کی تعلیم میں زیادتی کے لیے) فرماتا ہے (یا خود رسول اللہ صلی اللہ علیہ وسلم فرماتے ہیں) کہ درجات (یعنی وہ اعمال جن سے بندے کے درجات بارگاہِ حق میں بلند ہوتے ہیں) یہ ہیں کہ (ہر مسلمان کو خواہ وہ آشنا ہو یا نا آشنا) سلام کیا جائے۔ (اللہ کی راہ میں مسکینوں کو) کھانا کھلایا جائے اور رات کو اس وقت جب کہ لوگ سو رہے ہوں نماز پڑھی جائے۔ أَتَانِي اللَّيْلَةَ رَبِّي تَبَارَكَ وَتَعَالَى فِي أَحْسَنِ صُورَةٍ، - قَالَ أَحْسَبُهُ فِي الْمَنَامِ - فَقَالَ: يَا مُحَمَّدُ هَلْ تَدْرِي فِيمَ يَخْتَصِمُ الْمَلَأُ الْأَعْلَى؟\" قَالَ: \"قُلْتُ: لَا\"، قَالَ: «فَوَضَعَ يَدَهُ بَيْنَ كَتِفَيَّ حَتَّى وَجَدْتُ بَرْدَهَا بَيْنَ ثَدْيَيَّ» أَوْ قَالَ: \"فِي نَحْرِي، فَعَلِمْتُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ، قَالَ: يَا مُحَمَّدُ، هَلْ تَدْرِي فِيمَ يَخْتَصِمُ الْمَلَأُ الْأَعْلَى؟ قُلْتُ: نَعَمْ، فِي الْكَفَّارَاتِ، وَالْكَفَّارَاتُ الْمُكْثُ فِي الْمَسَاجِدِ بَعْدَ الصَّلَاةِ، وَالْمَشْيُ عَلَى الْأَقْدَامِ إِلَى الْجَمَاعَاتِ، وَإِسْبَاغُ الْوُضُوءِ فِي الْمَكَارِهِ، وَمَنْ فَعَلَ ذَلِكَ عَاشَ بِخَيْرٍ وَمَاتَ بِخَيْرٍ، وَكَانَ مِنْ خَطِيئَتِهِ كَيَوْمِ وَلَدَتْهُ أُمُّهُ، وَقَالَ: يَا مُحَمَّدُ، إِذَا صَلَّيْتَ فَقُلْ: اللَّهُمَّ إِنِّي أَسْأَلُكَ فِعْلَ الْخَيْرَاتِ، وَتَرْكَ الْمُنْكَرَاتِ، وَحُبَّ"
+    },
+    {
+      "page": 36,
+      "image": "pages/page-0036.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 101010,
+      "text": "کتاب الرّؤیا | 35 | خواب کے اسلامی آداب و احکام\n\nالْمَسَاكِينِ، وَإِذَا أَرَدْتَ بِعِبَادِكَ فِتْنَةً فَاقْبِضْنِي إِلَيْكَ غَيْرَ مَفْتُونٍ، قَالَ: وَالدَّرَجَاتُ إِفْشَاءُ السَّلَامِ، وَإِطْعَامُ الطَّعَامِ، وَالصَّلَاةُ بِاللَّيْلِ وَالنَّاسُ نِيَامٌ۔(ترمذی:3233)\n\nرَأَيْتُ كَأَنِّي أُتِيتُ بِكُتْلَةِ تَمْرٍ فَعَجَمْتُهَا فِي فَمِي، فَوَجَدْتُ فِيهَا نَوَاةً آذَتْنِي، فَلَفَظْتُهَا، ثُمَّ أَخَذْتُ أُخْرَى فَعَجَمْتُهَا فَوَجَدْتُ فِيهَا نَوَاةً، فَلَفَظْتُهَا، ثُمَّ أَخَذْتُ أُخْرَى فَعَجَمْتُهَا، فَوَجَدْتُ فِيهَا نَوَاةً فَلَفَظْتُهَا، فَقَالَ أَبُو بَكْرٍ: دَعْنِي فَلْأَعْبُرْهَا، قَالَ: قَالَ: اعْبُرْهَا، قَالَ: هُوَ جَيْشُكَ الَّذِي بَعَثْتَ يَسْلَمُ، وَيَغْنَمُ فَيَلْقَوْنَ رَجُلًا، فَيَنْشُدُهُمْ ذِمَّتَكَ فَيَدَعُونَهُ، ثُمَّ يَلْقَوْنَ رَجُلًا، فَيَنْشُدُهُمْ ذِمَّتَكَ، فَيَدَعُونَهُ، ثُمَّ يَلْقَوْنَ رَجُلًا فَيَنْشُدُهُمْ ذِمَّتَكَ فَيَدَعُونَهُ، قَالَ: كَذَلِكَ قَالَ الْمَلَكُ۔(مسند احمد:15288)\n\nرَأَيْتُ كَأَنِّي مُرْدِفٌ كَبْشًا، وَكَانَ ضَبَّةُ سَيْفِي انْكَسَرَتْ، فَأَوَّلْتُ أَنْ أَقْتُلَ كَبْشَ الْقَوْمِ، وَأَوَّلْتُ أَنَّ ضَبَّةَ سَيْفِي رَجُلٌ مِنْ عِتْرَتِي، فَقُتِلَ حَمْزَةُ، وَقَتَلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ طَلْحَةَ وَكَانَ صَاحِبَ لِوَاءِ الْمُشْرِكِينَ۔(مستدرک حاکم:4896)\n\nإِنِّي رَأَيْتُ أَنِّي فِي دِرْعٍ حَصِينَةٍ، فَأَوَّلْتُهَا الْمَدِينَةَ، وَأَنِّي مُرْدِفٌ كَبْشًا، فَأَوَّلْتُهُ كَبْشَ الْكَتِيبَةِ، وَرَأَيْتُ أَنَّ سَيْفِي ذَا الْفَقَارِ، فُلَّ فَأَوَّلْتُهُ فَلًّا فِيكُمْ، وَرَأَيْتُ بَقَرًا تُذْبَحُ، فَبَقَرٌ، وَاللَّهِ خَيْرٌ، فَبَقَرٌ وَاللَّهِ خَيْرٌ۔(مستدرک حاکم:2588)\n\nحضرات صحابہ کرام رضی اللہ عنہم کے مبارک خواب"
+    },
+    {
+      "page": 37,
+      "image": "pages/page-0037.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 132090,
+      "text": "کتاب الرّؤیا | 36 | خواب کے اسلامی آداب و احکام\n\nایک صحابی کا آسمان سے ترازو اترتے ہوئے دیکھنا:\n\nحضرت ابو بکرہ رضی اللہ عنہ کہتے ہیں کہ ایک مرتبہ رسول اللہ صلی اللہ علیہ وسلم نے پوچھا تم میں سے کسی نے خواب دیکھا ہے؟ ایک شخص نے عرض کیا: جی ہاں! میں نے دیکھا ہے کہ آسمان سے ایک ترازو اتارا گیا ہے پھر آپ کا اور حضرت ابو بکر کا وزن کیا گیا آپ زیادہ وزنی تھے، پھر حضرت ابو بکر اور عمر کا وزن کیا گیا تو عمر بھاری تھے، پھر حضرت عمر اور عثمان کا وزن کیا گیا تو عمر بھاری تھے، پھر ترازو اٹھا لیا گیا۔ راوی کہتے ہیں کہ یہ خواب سننے کے بعد ہم نے آپ صلی اللہ علیہ وسلم کے چہرے پر ناپسندیدگی کے آثار دیکھے۔ عَنْ أَبِي بَكْرَةَ، أَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ ذَاتَ يَوْمٍ: «مَنْ رَأَى مِنْكُمْ رُؤْيَا»؟ فَقَالَ رَجُلٌ: أَنَا رَأَيْتُ كَأَنَّ مِيزَانًا نَزَلَ مِنَ السَّمَاءِ فَوُزِنْتَ أَنْتَ وَأَبُو بَكْرٍ فَرَجَحْتَ أَنْتَ بِأَبِي بَكْرٍ، وَوُزِنَ أَبُو بَكْرٍ، وَعُمَرُ فَرَجَحَ أَبُو بَكْرٍ، وَوُزِنَ عُمَرُ وَعُثْمَانُ فَرَجَحَ عُمَرُ، ثُمَّ رُفِعَ الْمِيزَانُ، فَرَأَيْنَا الْكَرَاهِيَةَ فِي وَجْهِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ۔(ترمذی:2285)\n\nایک خواب جس کی تعبیر حضرت ابو بکر صدیق رضی اللہ عنہ نے بیان کی:\n\nایک شخص نبی صلی اللہ علیہ وسلم کی خدمت میں حاضر ہوا اور عرض کیا کہ میں نے آج کی رات خواب میں ایک سائبان دیکھا جس سے گھی اور شہد ٹپک رہا ہے، لوگ اُسے ہاتھوں سے لے کر پی رہے ہیں، کچھ زیادہ لیتے ہیں اور کچھ کم، اور ایک رسی دیکھی جو آسمان سے زمین تک متصل ہے، پھر میں نے آپ کو دیکھا کہ آپ اس کو پکڑ کر اوپر چڑھ گئے پھر ایک اور شخص نے اسے پکڑا اور اوپر چڑھ گیا پھر ایک اور شخص نے پکڑا تو وہ ٹوٹ گئی مگر وہ اس کے لئے جوڑ دی گئی اور وہ بھی چڑھ گیا حضرت ابو بکر صدیق رضی اللہ عنہ نے عرض کیا: اے اللہ کے رسول! میرے ماں باپ آپ پر قربان ہوں، اللہ کی قسم! مجھے اس کی تعبیر بتانے دیجئے آپ نے فرمایا: بتاؤ، حضرت ابو بکر صدیق رضی اللہ عنہ نے فرمایا: بادل سے مراد ”اسلام“ ہے اور اس سے برسنے والا گھی اور شہد ”قرآن مجید کی نرمی اور مٹھاس“ ہے، زیادہ اور کم حاصل کرنے والوں سے قرآن پاک سے زیادہ اور کم نفع حاصل کرنے والے لوگ مراد ہیں، آسمان سے زمین تک متصل رسی ”دین“ جس پر آپ ہیں، آپ نے اسے اختیار کیا تو اللہ تعالیٰ آپ کو اعلیٰ مرتبہ عطا فرما دیا، پھر آپ کے بعد"
+    },
+    {
+      "page": 38,
+      "image": "pages/page-0038.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 129356,
+      "text": "کتاب الرّؤیا | 37 | خواب کے اسلامی آداب و احکام\n\nایک شخص اسے اختیار کرے گا وہ بھی بلند ہو گا، پھر ایک اور شخص پکڑے گا وہ بھی بلند ہو گا، پھر ایک شخص اور پکڑے گا تو وہ ٹوٹ جائے گی پھر اس کے لئے رسی ملائی جائے گی اور وہ بھی بلند ہو جائے گا۔ یا رسول اللہ! بتائیے میں نے صحیح تعبیر کی یا غلط؟ نبی کریم صلی اللہ علیہ وسلم نے فرمایا: کچھ صحیح ہے اور کچھ میں خطا واقع ہوئی، حضرت ابو بکر رضی اللہ عنہ نے عرض کیا: میرے ماں باپ آپ پر قربان ہوں، میں آپ کو قسم دیتا ہوں کہ میری غلطی کی اصلاح کیجئے، آپ صلی اللہ علیہ وسلم نے فرمایا: قسم نہ دو۔ كَانَ أَبُو هُرَيْرَةَ، يُحَدِّثُ أَنَّ رَجُلًا جَاءَ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: إِنِّي رَأَيْتُ اللَّيْلَةَ ظُلَّةً يَنْطِفُ مِنْهَا السَّمْنُ وَالْعَسَلُ وَرَأَيْتُ النَّاسَ يَسْتَقُونَ بِأَيْدِيهِمْ فَالْمُسْتَكْثِرُ وَالْمُسْتَقِلُّ وَرَأَيْتُ سَبَبًا وَاصِلًا مِنَ السَّمَاءِ إِلَى الْأَرْضِ وَأَرَاكَ يَا رَسُولَ اللَّهِ أَخَذْتَ بِهِ فَعَلَوْتَ ثُمَّ أَخَذَ بِهِ رَجُلٌ بَعْدَكَ فَعَلَا ثُمَّ أَخَذَ بِهِ رَجُلٌ بَعْدَهُ فَعَلَا، ثُمَّ أَخَذَ بِهِ رَجُلٌ فَقُطِعَ بِهِ، ثُمَّ وُصِلَ لَهُ فَعَلَا بِهِ، فَقَالَ أَبُو بَكْرٍ: أَيْ رَسُولَ اللَّهِ بِأَبِي أَنْتَ وَأُمِّي وَاللَّهِ لَتَدَعَنِّي أَعْبُرُهَا فَقَالَ: «اعْبُرْهَا»، فَقَالَ: أَمَّا الظُّلَّةُ فَظُلَّةُ الْإِسْلَامِ، وَأَمَّا مَا يَنْطِفُ مِنَ السَّمْنِ وَالْعَسَلِ فَهُوَ الْقُرْآنُ لِينُهُ وَحَلَاوَتُهُ، وَأَمَّا الْمُسْتَكْثِرُ وَالْمُسْتَقِلُّ فَهُوَ الْمُسْتَكْثِرُ مِنَ الْقُرْآنِ وَالْمُسْتَقِلُّ مِنْهُ، وَأَمَّا السَّبَبُ الْوَاصِلُ مِنَ السَّمَاءِ إِلَى الْأَرْضِ فَهُوَ الْحَقُّ الَّذِي أَنْتَ عَلَيْهِ فَأَخَذْتَ بِهِ فَيُعْلِيكَ اللَّهُ ثُمَّ يَأْخُذُ بِهِ رَجُلٌ آخَرُ فَيَعْلُو بِهِ ثُمَّ يَأْخُذُ بَعْدَهُ رَجُلٌ آخَرُ فَيَعْلُو بِهِ ثُمَّ يَأْخُذُ رَجُلٌ آخَرُ فَيَنْقَطِعُ بِهِ ثُمَّ يُوصَلُ لَهُ فَيَعْلُو، أَيْ رَسُولَ اللَّهِ لَتُحَدِّثَنِّي أَصَبْتُ أَمْ أَخْطَأْتُ؟ فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «أَصَبْتَ بَعْضًا وَأَخْطَأْتَ بَعْضًا»، قَالَ: أَقْسَمْتُ بِأَبِي أَنْتَ وَأُمِّي لَتُخْبِرَنِّي مَا الَّذِي أَخْطَأْتُ؟ فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «لَا تُقْسِمْ»۔(ترمذی:2293)\n\nحضرت ابو بکر صدیق رضی اللہ عنہ سے خواب کی تعبیر میں کیا غلطی واقع ہوئی تھی:\n\nاِس غلطی کی تین توجیہات کی گئی ہیں:\n\n1. حضرت ابو بکر صدیق رضی اللہ عنہ نے گھی اور شہد کی تعبیر ”قرآن مجید کی نرمی اور مٹھاس“ سے کی ہے، حالانکہ اس کی تعبیر ”قرآن و حدیث“ سے کرنی چاہئے تھی۔"
+    },
+    {
+      "page": 39,
+      "image": "pages/page-0039.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 121890,
+      "text": "کتاب الرّؤیا | 38 | خواب کے اسلامی آداب و احکام\n\n2. حضرت ابو بکر صدیق رضی اللہ عنہ کا تعبیر بیان کرنے میں پیش قدمی کرنا اُن کی چوک تھی، اُنہیں نبی کریم صلی اللہ علیہ وسلم کو تعبیر بیان کرنے کا موقع دینا چاہئے تھا۔\n3. حضرت ابو بکر صدیق رضی اللہ عنہ نے تعبیر دینے میں رسّی پکڑنے والے والوں کی تعیین نہ کرنا اُن کی چوک تھی۔\n\nلیکن صحیح بات یہ ہے کہ یہ تینوں توجیہات درست نہیں ہیں، اِس لئے کہ قرآن و حدیث ایک ہی ہیں، لہٰذا ”قرآن مجید کی نرمی اور مٹھاس“ میں حدیث بھی داخل ہے۔ اور اُنہوں نے چونکہ نبی کریم صلی اللہ علیہ وسلم سے اجازت لے کر تعبیر دی تھی اِس لئے بھی حضرت ابو بکر صدیق رضی اللہ عنہ کی کوتاہی قرار نہیں دی جا سکتی۔ اور رسّی پکڑنے والوں کی تعیین نہ کرنا بھی کوتاہی نہیں، اِس لئے کہ یہ تو کلام میں اجمال ہے جس کو کوتاہی نہیں کہا جا سکتا۔ لہٰذا زیادہ سے زیادہ جس بات کو کوتاہی کہا جا سکتا ہے وہ یہ ہے کہ حضرت ابو بکر صدیق رضی اللہ عنہ نے تیسرے شخص (حضرت عثمان رضی اللہ عنہ) کے بارے میں یہ کہا تھا کہ پھر اُس کے لئے رسّی کو جوڑ دیا جائے گا اور وہ بھی اُس کے ذریعہ اوپر چڑھ جائے گا، حالانکہ یہ مراد نہیں تھی، اِس لئے کہ وہ تیسرا شخص جس کی رسّی ٹوٹ گئی وہ تو شہید ہو گیا، رسّی کو جوڑے جانے کے بعد چڑھنے والا شخص اُس کے بعد چوتھا شخص ہے یعنی حضرت علی کرّم اللہ وجہہ۔ (تحفۃ الالمعی: 6/ 75)\n\nحضرت عبداللہ بن سلام رضی اللہ عنہ کا خواب:\n\nسیدنا عبداللہ بن سلام رضی اللہ عنہ کہتے ہیں کہ میں نے نبی صلی اللہ علیہ وسلم کے عہد میں ایک خواب دیکھا جو آپ صلی اللہ علیہ وسلم سے بیان کیا۔ میں نے خواب میں دیکھا کہ گویا کہ میں ایک باغ میں ہوں اور اس کی کشادگی اور سرسبزی کی تعریف کی، اور اس کے درمیان میں ایک لوہے کا ستون ہے جس کا پایہ زمین میں ہے اور سر آسمان میں، اس کے اوپر کی طرف ایک کڑا لگا ہے۔ تو مجھے کہا گیا کہ اس کے اوپر چڑھ۔ میں نے کہا کہ میں اتنی طاقت نہیں رکھتا (نہیں چڑھ سکتا) پھر ایک خدمتگار آیا اور اس نے پیچھے کی طرف سے میرے کپڑے اٹھا دیے، پس میں چڑھنے لگا یہاں تک کہ چوٹی پر پہنچ گیا اور میں نے وہ کڑا پکڑ لیا تو مجھ سے کہا گیا کہ مضبوطی سے تھامے رکھ۔ جب تک میں نیند سے اٹھا یہ کڑا تھامے رہا۔"
+    },
+    {
+      "page": 40,
+      "image": "pages/page-0040.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 124508,
+      "text": "کتاب الرّؤیا | 39 | خواب کے اسلامی آداب و احکام\n\nمیں نے یہ خواب نبی صلی اللہ علیہ وسلم سے بیان کیا تو آپ صلی اللہ علیہ وسلم نے فرمایا: ”باغ سے دین اسلام مراد ہے اور ستون سے مراد اسلام کا ستون (کلمہ شہادت یا پانچوں ارکان) اور کڑا عروۃ الوثقیٰ ہے اور تو اپنی موت تک اسلام پر قائم رہے گا۔ رَأَيْتُ رُؤْيَا عَلَى عَهْدِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَصَصْتُهَا عَلَيْهِ، وَرَأَيْتُ كَأَنِّي فِي رَوْضَةٍ - ذَكَرَ مِنْ سَعَتِهَا وَخُضْرَتِهَا - وَسَطَهَا عَمُودٌ مِنْ حَدِيدٍ، أَسْفَلُهُ فِي الْأَرْضِ، وَأَعْلَاهُ فِي السَّمَاءِ، فِي أَعْلَاهُ عُرْوَةٌ، فَقِيلَ لِي: ارْقَ، قُلْتُ: لَا أَسْتَطِيعُ، فَأَتَانِي مِنْصَفٌ، فَرَفَعَ ثِيَابِي مِنْ خَلْفِي، فَرَقِيتُ حَتَّى كُنْتُ فِي أَعْلَاهَا، فَأَخَذْتُ بِالْعُرْوَةِ، فَقِيلَ لَهُ: اسْتَمْسِكْ فَاسْتَيْقَظْتُ، وَإِنَّهَا لَفِي يَدِي، فَقَصَصْتُهَا عَلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، قَالَ: تِلْكَ الرَّوْضَةُ الْإِسْلَامُ، وَذَلِكَ الْعَمُودُ عَمُودُ الْإِسْلَامِ، وَتِلْكَ الْعُرْوَةُ عُرْوَةُ الْوُثْقَى، فَأَنْتَ عَلَى الْإِسْلَامِ حَتَّى تَمُوتَ۔(بخاری:3813)\n\nحضرت اُمّ الفضل رضی اللہ عنہا کا خواب:\n\nحضرت ام الفضل رضی اللہ عنہا فرماتی ہیں کہ ایک دفعہ میں نے آپ صلی اللہ علیہ وسلم سے عرض کیا: اے اللہ کے رسول! میں نے خواب میں دیکھا ہے کہ میرے گھر میں آپ صلی اللہ علیہ وسلم کے اعضاء میں سے کوئی ٹکڑا ہے آپ صلی اللہ علیہ وسلم نے فرمایا: تم نے اچھا خواب دیکھا، فاطمہ کے یہاں لڑکا ہو گا، تم اس کو دودھ پلاؤ گی، چنانچہ حضرت فاطمہ رضی اللہ عنہا کے ہاں حضرت حسین یا حسن رضی اللہ عنہما ہوئے تو میں نے انہیں دودھ پلایا، اس وقت میں قثم کی زوجیت میں تھی، میں اس بچہ کو لے کر نبی صلی اللہ علیہ وسلم کی خدمت میں لائی اور آپ صلی اللہ علیہ وسلم کی گود میں بٹھا دیا، بچے نے پیشاب کر دیا تو میں نے اس کے کندھے پر مارا، اس پر نبی صلی اللہ علیہ وسلم نے فرمایا: تم نے میرے بچہ کو تکلیف دی، اللہ تم پر رحم فرمائے۔ قَالَتْ أُمُّ الْفَضْلِ: يَا رَسُولَ اللَّهِ رَأَيْتُ كَأَنَّ فِي بَيْتِي عُضْوًا مِنْ أَعْضَائِكَ، قَالَ: «خَيْرًا رَأَيْتِ، تَلِدُ فَاطِمَةُ غُلَامًا فَتُرْضِعِيهِ»، فَوَلَدَتْ حُسَيْنًا، أَوْ حَسَنًا، فَأَرْضَعَتْهُ بِلَبَنِ قُثَمَ، قَالَتْ: فَجِئْتُ بِهِ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَوَضَعْتُهُ فِي حَجْرِهِ، فَبَالَ، فَضَرَبْتُ كَتِفَهُ، فَقَالَ النَّبِيُّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «أَوْجَعْتِ ابْنِي، رَحِمَكِ اللَّهُ»۔(ابن ماجہ:3923)"
+    },
+    {
+      "page": 41,
+      "image": "pages/page-0041.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 120764,
+      "text": "کتاب الرّؤیا | 40 | خواب کے اسلامی آداب و احکام\n\nحضرت عثمان بن مظعون رضی اللہ عنہ کی شان میں ایک خواب:\n\nحضرت امّ علاء انصاریہ رضی اللہ عنہا فرماتی ہیں کہ میں نے حضرت عثمان بن مظعون رضی اللہ عنہ کو خواب میں دیکھا کہ اُن کے لئے ایک نہر ہے جس کا پانی جاری ہے (چل رہا ہے) میں نے نبی کریم صلی اللہ علیہ وسلم کو وہ خواب بتایا تو آپ صلی اللہ علیہ وسلم نے ارادہ فرمایا: یہ دراصل اُس کا عمل ہے جس کا ثواب اُس کے لئے جاری ہو گیا ہے۔ رَأَيْتُ لِعُثْمَانَ فِي النَّوْمِ عَيْنًا تَجْرِي، فَجِئْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَذَكَرْتُ ذَلِكَ لَهُ، فَقَالَ: «ذَاكِ عَمَلُهُ يَجْرِي لَهُ»۔(بخاری:7018)\n\nایک صحابی کا قلم اور دوات کو سجدہ کرتے ہوئے دیکھنا:\n\nحضرت ابو موسیٰ رضی اللہ عنہ فرماتے ہیں: میں نے خواب میں دیکھا (ایک) درخت کے سائے میں بیٹھا ہوں اور میرے پاس دوات (روشنائی۔ Ink) ہے، میں نے ”سورہ ص“ شروع سے لکھنا شروع کر دیا یہاں تک کہ سجدہ کی آیت تک پہنچا تو (میں نے دیکھا کہ) دوات، کاغذ اور درخت نے بھی سجدہ کیا، میں نے سنا کہ وہ سجدہ میں یہ پڑھ رہے تھے: اللَّهُمَّ احْطُطْ بِهَا وِزْرًا، وَأَحْرِزْ بِهَا شُكْرًا، وَأَعْظِمْ بِهَا أَجْرًا۔ اے اللہ! اس کی برکت سے (ہمارے) بوجھ کو کم کر دیجیے اور شکر کو محفوظ کر دیجیے اور اجر کو بڑھا دیجیے۔ اُس کے بعد وہ چیزیں اپنی اصلی حالت میں لوٹ آئیں اور ویسے ہی ہو گئیں جیسے پہلے تھیں۔ جب میں جاگا تو آپ صلی اللہ علیہ وسلم کو یہ خواب سنایا، آپ صلی اللہ علیہ وسلم نے ارشاد فرمایا: تم نے بھلائی دیکھی ہے اور بھلائی ہی واقع ہو گی۔ تم سو گئے، تمہاری آنکھ سو گئی تھی، تم نے ایک نبی (حضرت داؤد علیہ السلام) کی توبہ کا ذکر کیا ہے اور اس وقت تم مغفرت کی امید کرتے ہو اور جس چیز کی تم امید کرتے ہو ہم بھی اُسی کی امید کرتے ہیں۔ رَأَيْتُ فِي الْمَنَامِ كَأَنِّي جَالِسٌ فِي ظِلِّ شَجَرَةٍ، وَمَعِي دَوَاةٌ وَقِرْطَاسٌ، وَأَنَا أَكْتُبُ مِنْ أَوَّلِ ص، حَتَّى بَلَغْتُ السَّجْدَةَ، فَسَجَدَتِ الدَّوَاةُ وَالْقِرْطَاسُ وَالشَّجَرَةُ، وَسَمِعْتُهُنَّ يَقُلْنَ فِي سُجُودِهِنَّ: اللَّهُمَّ احْطُطْ بِهَا وِزْرًا، وَأَحْرِزْ بِهَا شُكْرًا، وَأَعْظِمْ بِهَا أَجْرًا. وَعُدْنَ كَمَا كُنَّ، فَلَمَّا"
+    },
+    {
+      "page": 42,
+      "image": "pages/page-0042.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 96934,
+      "text": "کتاب الرّؤیا | 41 | خواب کے اسلامی آداب و احکام\n\nاسْتَيْقَظْتُ أَتَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، فَأَخْبَرْتُهُ الْخَبَرَ، فَقَالَ: «خَيْرًا رَأَيْتَ، وَخَيْرًا يَكُونُ، نِمْتَ وَنَامَتْ عَيْنُكَ، تَوْبَةَ نَبِيٍّ ذَكَرْتَ، تَرَقَّبْ عِنْدَهَا مَغْفِرَةً۔(ابن السنی:694)\n\nخواب سے متعلّق چند اہم ابحاث اور تشریحات\n\nخواب نبوت کے اجزاء میں سے ایک جزء ہے:\n\nنبوّت کا جزء ہونے کا مطلب:\n\n1. علّامہ تور پشتی رحمۃ اللہ علیہ فرماتے ہیں کہ نبوّت کا جزء ہونے سے مراد ”علمِ نبوّت“ کا جزء ہونا ہے، اور مطلب یہ ہے کہ نبوّت تو باقی نہیں رہی لیکن نبوّت کا علم باقی ہے۔ (مرقاۃ المفاتیح: 7/ 2913)\n2. نبوّت کا جزء بطور مجاز کہا گیا ہے، اور اس کا مطلب یہ ہے کہ اگر خواب نبی کریم صلی اللہ علیہ وسلم کا ہو تو وہ نبوّت کے اجزاء میں سے حقیقی طور پر ایک جزء ہوتا ہے (کیونکہ وہ نبی کے لئے وحی کا ایک حصہ ہوتا ہے) اور اگر غیر نبی کا خواب ہو تو اُسے مجازی طور پر نبوّت کے اجزاء میں سے ایک جزء کہا جاتا ہے۔ إِنْ وَقَعَتِ الرُّؤْيَا مِنَ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَهِيَ جُزْءٌ مِنْ أَجْزَاءِ النُّبُوَّةِ حَقِيقَةً وَإِنْ وَقَعَتْ مِنْ غَيْرِ النَّبِيِّ فَهِيَ جُزْءٌ مِنْ أَجْزَاءِ النُّبُوَّةِ عَلَى سَبِيلِ الْمَجَازِ۔(تحفۃ الاحوذی: 6/ 453)\n3. حقیقی طور پر نبوّت کا جزء مراد ہے، اور اِس سے یہ لازم نہیں آتا کہ نبوّت باقی ہے، بلکہ زیادہ سے زیادہ یہ سمجھ آتا ہے کہ نبوّت کا ایک جزء باقی ہے اور نبوّت کے جزء کے باقی ہونے سے پوری نبوّت کا باقی ہونا لازم نہیں آتا۔"
+    },
+    {
+      "page": 43,
+      "image": "pages/page-0043.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 109424,
+      "text": "کتاب الرّؤیا | 42 | خواب کے اسلامی آداب و احکام\n\nچنانچہ ملّا علی قاری رحمۃ اللہ علیہ فرماتے ہیں کہ یہ کہنے میں کوئی حرج نہیں کہ نبوّت کے جزء ہونے سے مراد بغیر کسی تاویل کے نبوّت کا جزء ہی مراد ہے، کیونکہ اس سے یہ لازم نہیں آتا کہ نبوّت باقی ہے، کیونکہ نبوّت کا جزء نبوّت نہیں ہے، اور پھر اس کی تو خود صراحتاً ”ذَهَبَتِ النُّبُوَّةُ“ میں نفی کر دی گئی ہے کہ نبوّت ختم ہو چکی ہے۔ نیز کسی چیز کے جزء کے باقی رہنے سے یہ لازم نہیں آتا کہ وہ چیز بذاتِ خود باقی ہو، مثلاً: نماز کے جزء کو منفرداً نماز نہیں کہا جاتا، حج کے افعال میں سے کسی عمل کو حج نہیں کہا جاتا، ایمان کے شعبوں میں سے کسی ایک شعبہ ہی کو ایمان نہیں کہا جاتا۔\nوَأَرَى الذَّاهِبِينَ إِلَى التَّأْوِيلَاتِ الَّتِي ذَكَرْنَاهَا قَدْ هَالَهُمُ الْقَوْلُ بِأَنَّ الرُّؤْيَا جُزْءٌ مِنَ النُّبُوَّةِ، وَقَدْ قَالَ: ذَهَبَتِ النُّبُوَّةُ، وَلَا حَرَجَ عَلَى أَحَدٍ فِي الْأَخْذِ بِظَاهِرِ هَذَا الْقَوْلِ، فَإِنَّ جُزْءًا مِنَ النُّبُوَّةِ لَا يَكُونُ نُبُوَّةً، كَمَا أَنَّ جُزْءًا مِنَ الصَّلَاةِ عَلَى الِانْفِرَادِ لَا يَكُونُ صَلَاةً، وَكَذَلِكَ عَمَلٌ مِنْ أَعْمَالِ الْحَجِّ، وَشُعْبَةٌ مِنْ شُعَبِ الْإِيمَانِ۔(مرقاۃ المفاتیح: 7/ 2914)\n\nمفتی اعظم پاکستان حضرت مفتی محمد شفیع رحمۃ اللہ علیہ نبوّت کے جزء کی تشریح کرتے ہوئے فرماتے ہیں:\n\n”خواب میں انسان بعض اوقات ایسی چیزیں دیکھتا ہے جو اس کی قدرت میں نہیں، مثلاً یہ دیکھتا ہے کہ وہ آسمان پر اُڑ رہا ہے یا غیب کی ایسی چیزیں دیکھے جن کا علم اس کی قدرت میں نہیں تھا، تو اِس کا ذریعہ اللہ تعالیٰ کے الہام اور امداد کے اور کچھ نہیں ہو سکتا جو اصل میں نبوّت کا خاصّہ ہے، اِس لئے اس کو نبوّت کا ایک جزء قرار دیا گیا۔ واضح رہے کہ اچھے خواب جو کہ نبوّت کا جزء ہوتے ہیں اُن کے باقی رہنے سے یہ نتیجہ نکالنا کہ نبوّت باقی ہے جیسا کہ ”مرزا غلام احمد قادیانی“ نے سمجھا ہے، یہ ہرگز درست نہیں اور قرآن مجید کی نصوص قطعیہ اور بے شمار احادیث صحیحہ کے خلاف اور پوری امّت کے اجماعی عقیدہء ختم نبوّت کے سراسر منافی ہے“۔(معارف القرآن: 5/ 20)"
+    },
+    {
+      "page": 44,
+      "image": "pages/page-0044.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 80636,
+      "text": "کتاب الرّؤیا | 43 | خواب کے اسلامی آداب و احکام\n\nکون سا خواب نبوّت کا جزء ہے:\n\nاحادیث طیبہ سے معلوم ہوتا ہے کہ ہر خواب نبوّت کا جزء نہیں ہوتا، اِسی طرح ہر شخص کا خواب نبوّت کا جزء نہیں ہوتا، بلکہ وہ خواب جو اچھا ہو اور مسلمان نیک اور صالح شخص نے دیکھا ہو۔ گویا خواب کا نبوّت کے جزء ہونے کے لئے تین شرطیں ہیں:\n\n1. خواب دیکھنے والا مسلمان ہو۔ — أَمَّا رُؤْيَا الْكَافِرِ فَلَا تُعَدُّ أَصْلًا۔(فتح الباری: 12/ 362)\n2. خواب دیکھنے والا نیک ہو۔ — رُؤْيَا الْفَاسِقِ لَا تُعَدُّ فِي أَجْزَاءِ النُّبُوَّةِ۔(فتح الباری: 12/ 362)\n3. خواب اچھا ہو۔ — الرُّؤْيَا الصَّالِحَةُ إِنَّمَا كَانَتْ جُزْءًا مِنْ أَجْزَاءِ النُّبُوَّةِ لِكَوْنِهَا مِنَ اللَّهِ تَعَالَى بِخِلَافِ الَّتِي مِنَ الشَّيْطَانِ فَإِنَّهَا لَيْسَتْ مِنْ أَجْزَاءِ النُّبُوَّةِ۔(فتح الباری: 12/ 374)\n\nپس اس سے معلوم ہوا کہ کافر اور فاسق کا خواب یا کوئی بُرا خواب نبوّت کا جزء نہیں ہے۔\n\nخواب نبوّت کے اجزاء میں سے کون سا جزء ہے:\n\nبہت سی روایات میں مومن کے خواب کو نبوّت کے اجزاء میں سے ایک جزء قرار دیا گیا ہے، البتہ خواب نبوّت کا کون سا جزء ہے، اِس بارے میں روایات کے اندر مختلف اعداد نقل کیے گئے ہیں، تقریباً پندرہ اعداد منقول ہیں جن کو فتح الباری میں نقل کیا گیا ہے:\n\n76 — 72 — 70 — 50 — 49 — 47 — 46 — 45 — 44 — 42 — 40 — 27 — 25 — 24 — 16\n\nاِن سب میں مشہور چھیالیس کا قول ہے اور یہی اکثر روایات میں نقل کیا گیا ہے۔(فتح الباری: 12/ 363)"
+    },
+    {
+      "page": 45,
+      "image": "pages/page-0045.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 82940,
+      "text": "کتاب الرّؤیا | 44 | خواب کے اسلامی آداب و احکام\n\nاختلافِ عدد سے متعلّق چند روایات:\n\nبغیر عدد کے: .......... مسلمان کا خواب (اللہ تعالیٰ کی جانب سے بشارت ہے) اور یہ نبوت کا ایک حصہ ہے۔ رُؤْيَا الْمُسْلِمِ، وَهِيَ جُزْءٌ مِنْ أَجْزَاءِ النُّبُوَّةِ۔(ترمذی:2272)\n\nپچیس کی روایت: .......... اچھے خواب نبوّت کے پچیس اجزاء میں سے ایک جزء ہے۔ الرُّؤْيَا الصَّالِحَةُ جُزْءٌ مِنْ خَمْسَةٍ وَعِشْرِينَ جُزْءًا مِنَ النُّبُوَّةِ۔(کنز العمال:41401)\n\nچھبیس کی روایت: .......... مومن کا خواب نبوّت کے چھبیس اجزاء میں سے ایک جزء ہے۔ عَنْ أَنَسٍ قَالَ قَالَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ رُؤْيَا الْمُؤْمِنِ جُزْءٌ مِنْ سِتَّةٍ وَعِشْرِينَ جُزْءًا مِنَ النُّبُوَّةِ۔(الاستذکار لابن عبدالبر: 8/ 454)\n\nچالیس کی روایت: .......... مومن کے خواب نبوّت کے چالیس اجزاء میں سے ایک جزء ہے۔ رُؤْيَا الْمُؤْمِنِ جُزْءٌ مِنْ أَرْبَعِينَ جُزْءًا مِنَ النُّبُوَّةِ۔(ترمذی:2278)\n\nچوالیس کی روایت: .......... اچھا خواب خود بندہ دیکھتا ہے یا اُس کے لئے دیکھا جاتا ہے اور یہ نبوّت کے چوالیس یا ستر اجزاء میں سے ایک جزء ہے۔ الرُّؤْيَا الصَّالِحَةُ يَرَاهَا الْعَبْدُ أَوْ تُرَى لَهُ، وَهِيَ جُزْءٌ مِنْ أَرْبَعَةٍ وَأَرْبَعِينَ جُزْءًا، أَوْ سَبْعِينَ جُزْءًا مِنَ النُّبُوَّةِ۔(تفسیر طبری: 12/ 218)\n\nپینتالیس کی روایت: .......... اچھا خواب نبوّت کے پینتالیس اجزاء میں سے ایک جزء ہے۔ الرُّؤْيَا الصَّالِحَةُ جُزْءٌ مِنْ خَمْسَةٍ وَأَرْبَعِينَ جُزْءًا مِنَ النُّبُوَّةِ۔(الاستذکار لابن عبدالبر: 8/ 455)"
+    },
+    {
+      "page": 46,
+      "image": "pages/page-0046.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 99664,
+      "text": "کتاب الرّؤیا | 45 | خواب کے اسلامی آداب و احکام\n\nچھیالیس کی روایت: .......... نیک آدمی کے اچھے خواب نبوت کے چھیالیس حصوں میں سے ایک حصہ ہیں۔ الرُّؤْيَا الْحَسَنَةُ، مِنَ الرَّجُلِ الصَّالِحِ، جُزْءٌ مِنْ سِتَّةٍ وَأَرْبَعِينَ جُزْءًا مِنَ النُّبُوَّةِ۔(بخاری:6983) رُؤْيَا الْمُسْلِمِ جُزْءٌ مِنْ سِتَّةٍ وَأَرْبَعِينَ جُزْءًا مِنَ النُّبُوَّةِ۔(ترمذی:2270)\n\nانچاس کی روایت: .......... اچھے خواب کے ذریعہ بندے کو (اللہ تعالیٰ کی طرف سے) خوشخبری دی جاتی ہے اور یہ نبوّت کے انچاس اجزاء میں سے ایک جزء ہے۔ الرُّؤْيَا الصَّالِحَةُ يُبَشَّرُ بِهَا الْعَبْدُ، جُزْءٌ مِنْ تِسْعَةٍ وَأَرْبَعِينَ جُزْءًا مِنَ النُّبُوَّةِ۔(تفسیر طبری: 12/ 218)\n\nپچاس کی روایت: .......... حضرت عبداللہ بن عباس رضی اللہ عنہ سے مرفوعاً نقل کیا گیا ہے کہ خواب نبوّت کے پچاس اجزاء میں سے ایک جزء ہے۔ هِيَ جُزْءٌ مِنْ خَمْسِينَ جُزْءًا مِنَ النُّبُوَّةِ۔(طبرانی اوسط:5812)\n\nستر کی روایت: .......... اچھے خواب نبوّت کے ستر اجزاء میں سے ایک جزء ہے۔ الرُّؤْيَا الصَّالِحَةُ جُزْءٌ مِنْ سَبْعِينَ جُزْءًا مِنَ النُّبُوَّةِ۔(مسلم:2265)\n\nچھہتر کی روایت: .......... سچے اور اچھے خواب نبوّت کے چھہتر اجزاء میں سے ایک جزء ہے۔ الرُّؤْيَا الصَّادِقَةُ الصَّالِحَةُ جُزْءٌ مِنْ سِتَّةٍ وَسَبْعِينَ جُزْءًا مِنَ النُّبُوَّةِ۔(طبرانی کبیر:10540)\n\nاختلافِ عدد کی توجیہ:\n\nحضرت مولانا رشید احمد گنگوہی رحمۃ اللہ علیہ فرماتے ہیں: ووجه الجمع اختلاف أحوال الرِّجَال اخلاصهم و تفاوتهم فی صدق نیاتهم۔ لوگوں کے احوال چونکہ اُن کے مُخلص ہونے اور نیتوں میں سچے ہونے کے اعتبار سے مختلف ہوتے ہیں اس لئے اُن کے خواب بھی نبوّت کا جزء ہونے میں چھوٹے بڑے ہوں گے۔ مثلاً: جو شخص جس قدر متقی اور نیت کے اعتبار سے سچا ہو گا اس کا خواب اسی قدر سچا ہو گا اور نبوّت کا جزء ہونے کا عدد چھوٹا ہو گا"
+    },
+    {
+      "page": 47,
+      "image": "pages/page-0047.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 120676,
+      "text": "کتاب الرّؤیا | 46 | خواب کے اسلامی آداب و احکام\n\nاِسی طرح جو شخص جتنا اخلاص اور نیتِ صادقہ میں جس قدر کم ہو گا اُس کے خواب کا جزء ہونے کا عدد بھی بڑا ہو گا اور چھیالیس چونکہ ایک درمیانہ عدد ہے لہٰذا اکثر کی حالت کا اعتبار کرتے ہوئے اکثر روایات میں چھیالیس کا عدد ذکر کیا گیا ہے۔ واللہ اَعلَم۔(الکواکب الدری: 3/ 191)\n\nعلّامہ ابن عبدالبر رحمۃ اللہ علیہ نے بھی قریب قریب یہی توجیہ بیان کی ہے کہ یہ اختلافِ عدد لوگوں کے احوال کے مختلف ہونے کے اعتبار سے ہے۔ اخْتِلَافُ الْآثَارِ فِي هَذَا الْبَابِ فِي عَدَدِ أَجْزَاءِ الرُّؤْيَا لَيْسَ ذَلِكَ عندي اختلاف متضاد متدافع - وَاللَّهُ أَعْلَمُ - لِأَنَّهُ يَحْتَمِلُ أَنْ تَكُونَ الرُّؤْيَا الصَّالِحَةُ مِنْ بَعْضِ مَنْ يَرَاهَا عَلَى حَسَبِ مَا يَكُونُ مِنْ صِدْقِ الْحَدِيثِ، وَأَدَاءِ الْأَمَانَةِ، وَالدِّينِ الْمَتِينِ، وَحُسْنِ الْيَقِينِ، فَعَلَى قَدْرِ اخْتِلَافِ النَّاسِ فِيمَا وَصَفْنَاهُ تَكُونُ الرُّؤْيَا مِنْهُمْ عَلَى الْأَجْزَاءِ الْمُخْتَلِفَةِ الْعَدَدِ، فَمَنْ خَلَصَتْ نِيَّتُهُ فِي عِبَادَةِ رَبِّهِ وَيَقِينُهُ وَصَدَقَ حَدِيثُهُ، كَانَتْ رُؤْيَاهُ أَصْدَقَ، وَإِلَى النُّبُوَّةِ أَقْرَبَ۔(قرطبی: 9/ 123)\n\nچھیالیس کے عدد کی توجیہ:\n\nاس کی توجیہات میں مختلف اقوال ہیں، راجح یہ ہے کہ اِس کا علم اللہ تعالیٰ ہی کو ہے کہ چھیالیس اجزاء میں سے ایک جزء ہونے سے کیا مراد ہے، لہٰذا تاویل سے بچنا چاہیئے اور تسلیم (اللہ تعالیٰ کے علم کے سپرد کر دینے کی روِش) کو اختیار کرنا چاہیئے، اِس لئے کہ یہ بات علومِ نبوّت میں سے ہے ان میں کسی قسم کے استنباط اور قیاس سے گریز کرنا ہی زیادہ بہتر ہے۔(مرقاۃ المفاتیح: 7/ 2914)\n\nالبتہ اس کی ظاہری طور پر جو مشہور توجیہ کی گئی ہے وہ یہ ہے: وحی کا سلسلہ ”رُؤیائے صادقہ“ یعنی سچے خوابوں کے ذریعہ شروع ہوا تھا، تقریباً چھ مہینے تک سچے خوابوں کا سلسلہ چلتا رہا آپ صلی اللہ علیہ وسلم جو بھی دیکھتے وہ بعینہٖ پورا ہو جاتا۔ أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنَ الْوَحْيِ الرُّؤْيَا الصَّادِقَةُ فِي النَّوْمِ، فَكَانَ لَا يَرَى رُؤْيَا إِلَّا جَاءَتْ مِثْلَ فَلَقِ الصُّبْحِ۔(بخاری:6982) نبوّت کی کُل مدّت 23 سال ہے، اُس 23 سالوں کے ساتھ اگر ابتدائی چھ مہینے جو سچے خوابوں کا زمانہ ہے، اُن کی نسبت دیکھی جائے تو چھیالیسواں جزء بنتی ہے کیونکہ 23 سال"
+    },
+    {
+      "page": 48,
+      "image": "pages/page-0048.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 88414,
+      "text": "کتاب الرّؤیا | 47 | خواب کے اسلامی آداب و احکام\n\nکو 2 سے ضرب دیں تو چھیالیس اجزاء بنیں گے جن میں سے ایک جزء ”چھ مہینے“ بنتے ہیں۔ پس مومن کے خواب بھی گویا کہ نبوّت کا چھیالیسواں جزء ہے کیونکہ اس کی مناسبت ابتدائی چھ مہینوں کے ساتھ ہوتی ہے جو سچے خوابوں کا زمانہ تھا۔(فتح الباری: 12/ 364)\n\nاِقترابِ زمان کا مطلب:\n\nنبی کریم صلی اللہ علیہ وسلم کا ارشاد ہے: جب زمانہ قریب ہو جائے گا تو مومن کا خواب جھوٹا نہیں ہو گا۔ إِذَا اقْتَرَبَ الزَّمَانُ لَمْ تَكَدْ رُؤْيَا الْمُؤْمِنِ تَكْذِبُ۔(ترمذی:2270)\n\nایک اور روایت میں ہے: آخری زمانے میں مومن کا خواب جھوٹا نہیں ہو گا۔ فِي آخِرِ الزَّمَانِ لَا تَكَادُ رُؤْيَا الْمُؤْمِنِ تَكْذِبُ۔(ترمذی:2291)\n\nاِس حدیث میں ”اِقترابِ زمان“ کا کیا مطلب ہے، اِس میں چار قول ذکر کیے گئے ہیں:\n\n1. قیامت کا قرب مراد ہے، یعنی جب قیامت قریب ہو گی تو خواب سچے ہوں گے۔\n2. طیِّ زمان (زمانے کا لپٹ جانا) مراد ہے، یعنی جب وقت تنگ ہو جائے گا اور سال مہینے کی طرح، مہینہ ہفتہ کی طرح، ہفتہ دن کی طرح اور دن گھنٹہ کی طرح محسوس ہو گا، اُس وقت خواب سچے ہوں گے۔\n3. رات اور دن کا مساوی ہونا مراد ہے، یعنی جب رات اور دن برابر ہوں، نہ راتیں بہت زیادہ لمبی ہوں اور نہ دن، بلکہ اعتدال کا زمانہ ہو تو اُس وقت کے خواب اکثر سچے ہوتے ہیں۔\n4. صبح کی نزدیکی مراد ہے، یعنی جب صبح کا زمانہ قریب ہو جائے (صبح صادق کا وقت ہو) تو اکثر خواب سچے ہوتے ہیں، جیسا کہ حدیث میں آتا ہے ”أَصْدَقُ الرُّؤْيَا بِالْأَسْحَارِ“۔(تحفۃ الالمعی: 6/ 53) (تحفۃ الاحوذی: 6/ 452)"
+    },
+    {
+      "page": 49,
+      "image": "pages/page-0049.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 98922,
+      "text": "کتاب الرّؤیا | 48 | خواب کے اسلامی آداب و احکام\n\nنبی کریم صلی اللہ علیہ وسلم کو خواب میں دیکھنا:\n\nزیارتِ نبی صلی اللہ علیہ وسلم سے متعلّق دو طرح کی روایات:\n\nنبی کریم صلی اللہ علیہ وسلم کو خواب میں دیکھنے سے متعلّق دو طرح کی روایت پائی جاتی ہیں:\n\n(1) ...... آپ صلی اللہ علیہ وسلم کی حیاتِ مبارکہ سے متعلّق۔     (2) ...... دنیا سے پردہ فرما لینے کے بعد سے متعلّق۔\n\nحیاتِ مبارکہ سے متعلّق:\n\nجس نے مجھے خواب میں دیکھا وہ عنقریب مجھے بیداری کی حالت میں دیکھے گا اور شیطان میری صورت اختیار نہیں کر سکتا۔ مَنْ رَآنِي فِي الْمَنَامِ فَسَيَرَانِي فِي الْيَقَظَةِ، وَلَا يَتَمَثَّلُ الشَّيْطَانُ بِي۔(بخاری:6993) مَنْ رَآنِي فِي الْمَنَامِ فَكَأَنَّمَا رَآنِي فِي الْيَقَظَةِ، فَإِنَّ الشَّيْطَانَ لَا يَسْتَطِيعُ أَنْ يَتَمَثَّلَ بِي۔(طبرانی کبیر: 22/ 111، رقم:279)\n\nاِس کا مطلب یہ ہے کہ نبی کریم صلی اللہ علیہ وسلم کے دنیا میں موجود ہوتے ہوئے کوئی آپ صلی اللہ علیہ وسلم کو خواب میں دیکھتا تو اس کی تعبیر یہ تھی کہ وہ بیداری میں آپ صلی اللہ علیہ وسلم کو دیکھے گا، اور اُس وقت بھی جو آپ صلی اللہ علیہ وسلم کو دیکھتا تو وہ آپ ہی کو دیکھتا تھا، کیونکہ شیطان کو آپ صلی اللہ علیہ وسلم کی صورت اختیار کرنے کی قدرت نہیں دی گئی۔\n\nدنیا سے پردہ فرما لینے کے بعد سے متعلّق:\n\nجس نے مجھے خواب میں دیکھا اُس نے یقیناً مجھے ہی دیکھا، اِس لئے کہ شیطان میری صورت اختیار نہیں کر سکتا۔ مَنْ رَآنِي فِي الْمَنَامِ فَقَدْ رَآنِي فَإِنَّ الشَّيْطَانَ لَا يَتَمَثَّلُ بِي۔(ترمذی:2276)\n\nاِس کا مطلب یہ ہے کہ قیامت تک کے لئے یہ بات مقرر ہو چکی ہے کہ جو شخص آپ صلی اللہ علیہ وسلم کو خواب میں دیکھے تو وہ آپ ہی کو دیکھے گا، کیونکہ شیطان کو آپ صلی اللہ علیہ وسلم کی صورت اختیار کرنے کی قدرت نہیں دی گئی۔"
+    },
+    {
+      "page": 50,
+      "image": "pages/page-0050.webp",
+      "width": 1200,
+      "height": 1553,
+      "bytes": 59166,
+      "text": "کتاب الرّؤیا | 49 | خواب کے اسلامی آداب و احکام\n\nآپ صلی اللہ علیہ وسلم کو خواب میں دیکھنے کا مطلب:\n\n1. آپ صلی اللہ علیہ وسلم کو زندگی کے آخری حلیہ میں دیکھنا مراد ہے، پس جس نے اِس کے علاوہ کسی اور حلیہ میں دیکھا تو اُس نے آپ کو نہیں دیکھا۔\n2. آپ صلی اللہ علیہ وسلم کو آپ کے کسی بھی حلیہ میں دیکھنا مراد ہے، خواہ وہ آپ صلی اللہ علیہ وسلم کی زندگی کا آخری حلیہ ہو یا اس سے پہلے کا، لیکن حلیہ آپ صلی اللہ علیہ وسلم ہی کا ہونا چاہئیے۔ پس اِس صورت میں جس نے آپ صلی اللہ علیہ وسلم کو ایسے حلیہ میں دیکھا جو آپ کا کبھی نہ رہا ہو تو اُس نے آپ صلی اللہ علیہ وسلم کو نہیں دیکھا۔\n3. آپ صلی اللہ علیہ وسلم کو کسی بھی حلیہ میں دیکھنا مراد ہے، اگرچہ وہ حلیہ آپ صلی اللہ علیہ وسلم کا کبھی بھی نہ رہا ہو، حتیٰ کہ اگر کسی نامناسب حلیہ میں بھی آپ صلی اللہ علیہ وسلم کو دیکھا جائے تو اُس نے آپ صلی اللہ علیہ وسلم ہی کو دیکھا۔(تحفۃ الالمعی: 6/ 61)\n\nوالله الحمد أولاً و آخراً"
+    }
+  ]
+}
