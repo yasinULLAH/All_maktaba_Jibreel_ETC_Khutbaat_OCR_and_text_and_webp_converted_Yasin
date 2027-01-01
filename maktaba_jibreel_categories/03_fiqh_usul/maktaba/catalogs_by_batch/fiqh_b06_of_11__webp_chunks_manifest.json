@@ -1,0 +1,916 @@
+{
+  "total_chunks": 99,
+  "total_pages": 7246,
+  "total_covers": 19,
+  "total_bytes": 632344394,
+  "chunks": [
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part001.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part001.zip",
+      "size_bytes": 6424176,
+      "files_count": 76,
+      "books": [
+        "mj-1142-jadeed-fiqhi-masail-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part002.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part002.zip",
+      "size_bytes": 6475880,
+      "files_count": 73,
+      "books": [
+        "mj-1142-jadeed-fiqhi-masail-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part003.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part003.zip",
+      "size_bytes": 6397026,
+      "files_count": 77,
+      "books": [
+        "mj-1142-jadeed-fiqhi-masail-vol-2",
+        "mj-1143-jadeed-fiqhi-masail-vol-3"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part004.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part004.zip",
+      "size_bytes": 6445200,
+      "files_count": 68,
+      "books": [
+        "mj-1143-jadeed-fiqhi-masail-vol-3"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part005.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part005.zip",
+      "size_bytes": 6481204,
+      "files_count": 73,
+      "books": [
+        "mj-1143-jadeed-fiqhi-masail-vol-3",
+        "mj-1144-jadeed-fiqhi-masail-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part006.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part006.zip",
+      "size_bytes": 6405676,
+      "files_count": 67,
+      "books": [
+        "mj-1144-jadeed-fiqhi-masail-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part007.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part007.zip",
+      "size_bytes": 6442734,
+      "files_count": 70,
+      "books": [
+        "mj-1144-jadeed-fiqhi-masail-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part008.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part008.zip",
+      "size_bytes": 6445142,
+      "files_count": 76,
+      "books": [
+        "mj-1144-jadeed-fiqhi-masail-vol-4",
+        "mj-1145-jadeed-fiqhi-masail-vol-5"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part009.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part009.zip",
+      "size_bytes": 6393022,
+      "files_count": 70,
+      "books": [
+        "mj-1145-jadeed-fiqhi-masail-vol-5"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part010.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part010.zip",
+      "size_bytes": 6437678,
+      "files_count": 95,
+      "books": [
+        "mj-1063-jawahir-ul-fiqah-vol-1",
+        "mj-1145-jadeed-fiqhi-masail-vol-5"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part011.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part011.zip",
+      "size_bytes": 6457028,
+      "files_count": 95,
+      "books": [
+        "mj-1063-jawahir-ul-fiqah-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part012.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part012.zip",
+      "size_bytes": 6479300,
+      "files_count": 100,
+      "books": [
+        "mj-1063-jawahir-ul-fiqah-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part013.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part013.zip",
+      "size_bytes": 6462342,
+      "files_count": 84,
+      "books": [
+        "mj-1063-jawahir-ul-fiqah-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part014.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part014.zip",
+      "size_bytes": 6416798,
+      "files_count": 83,
+      "books": [
+        "mj-1063-jawahir-ul-fiqah-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part015.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part015.zip",
+      "size_bytes": 6432704,
+      "files_count": 93,
+      "books": [
+        "mj-1063-jawahir-ul-fiqah-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part016.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part016.zip",
+      "size_bytes": 6456330,
+      "files_count": 93,
+      "books": [
+        "mj-1063-jawahir-ul-fiqah-vol-1",
+        "mj-1064-jawahir-ul-fiqah-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part017.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part017.zip",
+      "size_bytes": 6418202,
+      "files_count": 97,
+      "books": [
+        "mj-1064-jawahir-ul-fiqah-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part018.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part018.zip",
+      "size_bytes": 6426774,
+      "files_count": 99,
+      "books": [
+        "mj-1064-jawahir-ul-fiqah-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part019.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part019.zip",
+      "size_bytes": 6490550,
+      "files_count": 93,
+      "books": [
+        "mj-1064-jawahir-ul-fiqah-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part020.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part020.zip",
+      "size_bytes": 6435844,
+      "files_count": 94,
+      "books": [
+        "mj-1064-jawahir-ul-fiqah-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part021.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part021.zip",
+      "size_bytes": 6443764,
+      "files_count": 86,
+      "books": [
+        "mj-1064-jawahir-ul-fiqah-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part022.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part022.zip",
+      "size_bytes": 6487710,
+      "files_count": 103,
+      "books": [
+        "mj-1064-jawahir-ul-fiqah-vol-2",
+        "mj-1065-jawahir-ul-fiqah-vol-3"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part023.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part023.zip",
+      "size_bytes": 6446292,
+      "files_count": 94,
+      "books": [
+        "mj-1065-jawahir-ul-fiqah-vol-3"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part024.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part024.zip",
+      "size_bytes": 6453964,
+      "files_count": 75,
+      "books": [
+        "mj-1065-jawahir-ul-fiqah-vol-3"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part025.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part025.zip",
+      "size_bytes": 6484924,
+      "files_count": 90,
+      "books": [
+        "mj-1065-jawahir-ul-fiqah-vol-3"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part026.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part026.zip",
+      "size_bytes": 6444654,
+      "files_count": 86,
+      "books": [
+        "mj-1065-jawahir-ul-fiqah-vol-3"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part027.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part027.zip",
+      "size_bytes": 6406438,
+      "files_count": 85,
+      "books": [
+        "mj-1065-jawahir-ul-fiqah-vol-3"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part028.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part028.zip",
+      "size_bytes": 6462176,
+      "files_count": 101,
+      "books": [
+        "mj-1065-jawahir-ul-fiqah-vol-3",
+        "mj-1066-jawahir-ul-fiqah-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part029.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part029.zip",
+      "size_bytes": 6453470,
+      "files_count": 92,
+      "books": [
+        "mj-1066-jawahir-ul-fiqah-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part030.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part030.zip",
+      "size_bytes": 6453028,
+      "files_count": 88,
+      "books": [
+        "mj-1066-jawahir-ul-fiqah-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part031.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part031.zip",
+      "size_bytes": 6454858,
+      "files_count": 88,
+      "books": [
+        "mj-1066-jawahir-ul-fiqah-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part032.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part032.zip",
+      "size_bytes": 6458882,
+      "files_count": 89,
+      "books": [
+        "mj-1066-jawahir-ul-fiqah-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part033.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part033.zip",
+      "size_bytes": 6428754,
+      "files_count": 86,
+      "books": [
+        "mj-1066-jawahir-ul-fiqah-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part034.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part034.zip",
+      "size_bytes": 6438234,
+      "files_count": 95,
+      "books": [
+        "mj-1066-jawahir-ul-fiqah-vol-4",
+        "mj-1067-jawahir-ul-fiqah-vol-6"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part035.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part035.zip",
+      "size_bytes": 6459364,
+      "files_count": 96,
+      "books": [
+        "mj-1067-jawahir-ul-fiqah-vol-6"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part036.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part036.zip",
+      "size_bytes": 6438260,
+      "files_count": 88,
+      "books": [
+        "mj-1067-jawahir-ul-fiqah-vol-6"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part037.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part037.zip",
+      "size_bytes": 6459272,
+      "files_count": 88,
+      "books": [
+        "mj-1067-jawahir-ul-fiqah-vol-6"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part038.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part038.zip",
+      "size_bytes": 6483460,
+      "files_count": 92,
+      "books": [
+        "mj-1067-jawahir-ul-fiqah-vol-6"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part039.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part039.zip",
+      "size_bytes": 6450056,
+      "files_count": 77,
+      "books": [
+        "mj-1067-jawahir-ul-fiqah-vol-6"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part040.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part040.zip",
+      "size_bytes": 6453666,
+      "files_count": 96,
+      "books": [
+        "mj-1067-jawahir-ul-fiqah-vol-6",
+        "mj-1068-jawahir-ul-fiqah-vol-7"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part041.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part041.zip",
+      "size_bytes": 6454572,
+      "files_count": 82,
+      "books": [
+        "mj-1068-jawahir-ul-fiqah-vol-7"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part042.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part042.zip",
+      "size_bytes": 6484086,
+      "files_count": 89,
+      "books": [
+        "mj-1068-jawahir-ul-fiqah-vol-7"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part043.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part043.zip",
+      "size_bytes": 6481538,
+      "files_count": 82,
+      "books": [
+        "mj-1068-jawahir-ul-fiqah-vol-7"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part044.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part044.zip",
+      "size_bytes": 6428782,
+      "files_count": 82,
+      "books": [
+        "mj-1068-jawahir-ul-fiqah-vol-7"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part045.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part045.zip",
+      "size_bytes": 6483004,
+      "files_count": 85,
+      "books": [
+        "mj-1068-jawahir-ul-fiqah-vol-7"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part046.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part046.zip",
+      "size_bytes": 6444628,
+      "files_count": 92,
+      "books": [
+        "mj-1068-jawahir-ul-fiqah-vol-7"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part047.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part047.zip",
+      "size_bytes": 6476684,
+      "files_count": 93,
+      "books": [
+        "mj-1068-jawahir-ul-fiqah-vol-7",
+        "mj-4352-khazinatul-fiqh-vol-02"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part048.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part048.zip",
+      "size_bytes": 6445476,
+      "files_count": 69,
+      "books": [
+        "mj-4352-khazinatul-fiqh-vol-02"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part049.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part049.zip",
+      "size_bytes": 6407576,
+      "files_count": 64,
+      "books": [
+        "mj-4352-khazinatul-fiqh-vol-02"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part050.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part050.zip",
+      "size_bytes": 6421206,
+      "files_count": 64,
+      "books": [
+        "mj-4352-khazinatul-fiqh-vol-02"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part051.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part051.zip",
+      "size_bytes": 6399032,
+      "files_count": 64,
+      "books": [
+        "mj-4352-khazinatul-fiqh-vol-02"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part052.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part052.zip",
+      "size_bytes": 6437832,
+      "files_count": 86,
+      "books": [
+        "mj-4344-khazinatul-fiqh-vol-01",
+        "mj-4352-khazinatul-fiqh-vol-02"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part053.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part053.zip",
+      "size_bytes": 6438450,
+      "files_count": 80,
+      "books": [
+        "mj-4344-khazinatul-fiqh-vol-01"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part054.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part054.zip",
+      "size_bytes": 6471698,
+      "files_count": 82,
+      "books": [
+        "mj-4344-khazinatul-fiqh-vol-01"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part055.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part055.zip",
+      "size_bytes": 6494344,
+      "files_count": 81,
+      "books": [
+        "mj-4344-khazinatul-fiqh-vol-01"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part056.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part056.zip",
+      "size_bytes": 6455446,
+      "files_count": 93,
+      "books": [
+        "mj-4344-khazinatul-fiqh-vol-01",
+        "mj-4353-khazinatul-fiqh-vol-03"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part057.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part057.zip",
+      "size_bytes": 6477934,
+      "files_count": 79,
+      "books": [
+        "mj-4353-khazinatul-fiqh-vol-03"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part058.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part058.zip",
+      "size_bytes": 6416172,
+      "files_count": 74,
+      "books": [
+        "mj-4353-khazinatul-fiqh-vol-03"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part059.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part059.zip",
+      "size_bytes": 6476342,
+      "files_count": 73,
+      "books": [
+        "mj-4353-khazinatul-fiqh-vol-03"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part060.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part060.zip",
+      "size_bytes": 6488570,
+      "files_count": 76,
+      "books": [
+        "mj-4353-khazinatul-fiqh-vol-03"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part061.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part061.zip",
+      "size_bytes": 6464402,
+      "files_count": 108,
+      "books": [
+        "mj-1146-sawal-o-jawab-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part062.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part062.zip",
+      "size_bytes": 6431834,
+      "files_count": 110,
+      "books": [
+        "mj-1146-sawal-o-jawab-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part063.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part063.zip",
+      "size_bytes": 6494240,
+      "files_count": 100,
+      "books": [
+        "mj-1146-sawal-o-jawab-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part064.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part064.zip",
+      "size_bytes": 6437094,
+      "files_count": 105,
+      "books": [
+        "mj-1146-sawal-o-jawab-vol-1",
+        "mj-1147-sawal-o-jawab-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part065.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part065.zip",
+      "size_bytes": 6439306,
+      "files_count": 105,
+      "books": [
+        "mj-1147-sawal-o-jawab-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part066.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part066.zip",
+      "size_bytes": 6432692,
+      "files_count": 101,
+      "books": [
+        "mj-1147-sawal-o-jawab-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part067.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part067.zip",
+      "size_bytes": 6466892,
+      "files_count": 110,
+      "books": [
+        "mj-1147-sawal-o-jawab-vol-2",
+        "mj-1148-sawal-o-jawab-vol-3"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part068.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part068.zip",
+      "size_bytes": 6489750,
+      "files_count": 98,
+      "books": [
+        "mj-1148-sawal-o-jawab-vol-3"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part069.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part069.zip",
+      "size_bytes": 6484956,
+      "files_count": 102,
+      "books": [
+        "mj-1148-sawal-o-jawab-vol-3"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part070.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part070.zip",
+      "size_bytes": 6406786,
+      "files_count": 96,
+      "books": [
+        "mj-1148-sawal-o-jawab-vol-3",
+        "mj-1149-sawal-o-jawab-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part071.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part071.zip",
+      "size_bytes": 6451462,
+      "files_count": 95,
+      "books": [
+        "mj-1149-sawal-o-jawab-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part072.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part072.zip",
+      "size_bytes": 6463222,
+      "files_count": 99,
+      "books": [
+        "mj-1149-sawal-o-jawab-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part073.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part073.zip",
+      "size_bytes": 6459028,
+      "files_count": 98,
+      "books": [
+        "mj-1149-sawal-o-jawab-vol-4"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part074.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part074.zip",
+      "size_bytes": 6367996,
+      "files_count": 66,
+      "books": [
+        "mj-1149-sawal-o-jawab-vol-4",
+        "mj-2974-umdatul-fiqh-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part075.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part075.zip",
+      "size_bytes": 6463462,
+      "files_count": 45,
+      "books": [
+        "mj-2974-umdatul-fiqh-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part076.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part076.zip",
+      "size_bytes": 6404154,
+      "files_count": 45,
+      "books": [
+        "mj-2974-umdatul-fiqh-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part077.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part077.zip",
+      "size_bytes": 6454856,
+      "files_count": 45,
+      "books": [
+        "mj-2974-umdatul-fiqh-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part078.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part078.zip",
+      "size_bytes": 6492714,
+      "files_count": 41,
+      "books": [
+        "mj-2974-umdatul-fiqh-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part079.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part079.zip",
+      "size_bytes": 6477814,
+      "files_count": 42,
+      "books": [
+        "mj-2974-umdatul-fiqh-vol-1"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part080.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part080.zip",
+      "size_bytes": 6343552,
+      "files_count": 45,
+      "books": [
+        "mj-2974-umdatul-fiqh-vol-1",
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part081.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part081.zip",
+      "size_bytes": 6323980,
+      "files_count": 31,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part082.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part082.zip",
+      "size_bytes": 6364624,
+      "files_count": 30,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part083.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part083.zip",
+      "size_bytes": 6349580,
+      "files_count": 30,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part084.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part084.zip",
+      "size_bytes": 6300690,
+      "files_count": 28,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part085.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part085.zip",
+      "size_bytes": 6403338,
+      "files_count": 30,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part086.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part086.zip",
+      "size_bytes": 6403636,
+      "files_count": 31,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part087.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part087.zip",
+      "size_bytes": 6345754,
+      "files_count": 29,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part088.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part088.zip",
+      "size_bytes": 6473978,
+      "files_count": 30,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part089.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part089.zip",
+      "size_bytes": 6478092,
+      "files_count": 30,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part090.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part090.zip",
+      "size_bytes": 6344438,
+      "files_count": 30,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part091.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part091.zip",
+      "size_bytes": 6485896,
+      "files_count": 31,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part092.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part092.zip",
+      "size_bytes": 6452922,
+      "files_count": 31,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part093.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part093.zip",
+      "size_bytes": 6418362,
+      "files_count": 31,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part094.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part094.zip",
+      "size_bytes": 6392392,
+      "files_count": 30,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part095.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part095.zip",
+      "size_bytes": 6431396,
+      "files_count": 30,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part096.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part096.zip",
+      "size_bytes": 6409690,
+      "files_count": 30,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part097.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part097.zip",
+      "size_bytes": 6286972,
+      "files_count": 30,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part098.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part098.zip",
+      "size_bytes": 6329706,
+      "files_count": 29,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_06_of_11_webps_part099.zip",
+      "path": "/dev/shm/maktaba_f6/webp_chunks/books_fiqh_usul_batch_06_of_11_webps_part099.zip",
+      "size_bytes": 1454528,
+      "files_count": 7,
+      "books": [
+        "mj-2975-umdatul-fiqh-vol-2"
+      ]
+    }
+  ]
+}

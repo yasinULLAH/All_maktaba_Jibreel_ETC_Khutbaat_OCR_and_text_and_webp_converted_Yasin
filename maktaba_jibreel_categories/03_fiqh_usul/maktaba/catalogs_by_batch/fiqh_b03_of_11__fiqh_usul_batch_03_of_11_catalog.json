@@ -1,0 +1,2307 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "FIQH_USUL_BATCH_03_OF_11",
+  "category": "03_fiqh_usul",
+  "category_urdu": "فقہ اور اصول فقہ",
+  "category_english": "Fiqh & Usul-ul-Fiqh",
+  "generated_at": "2027-01-01T06:10:31Z",
+  "summary": {
+    "total_books_assigned": 35,
+    "complete_books": 29,
+    "partial_recovered_books": 6,
+    "excluded_books": 0,
+    "deferred_disk_limit_books": 0,
+    "total_pages": 7220,
+    "recovered_pages": 7031,
+    "blocked_pages": 189,
+    "blank_pages": 117,
+    "total_chars": 10564354,
+    "total_words": 2312315,
+    "total_toc_entries": 3863
+  },
+  "webp_zip_parts": [
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "size_bytes": 46810392,
+      "size_mb": 44.64,
+      "file_count": 654,
+      "books": [
+        "mj-1103-islaami-bankari",
+        "mj-1105-islaami-bankari-or-gharar",
+        "mj-2821-nifaaz-e-shariat-k-masaail",
+        "mj-2830-falsafa-e-hajj-o-qurbani",
+        "mj-2833-libaas-ke-sharee-usool",
+        "mj-2834-maghribi-mumalik-k-chand-fiqhi-masail",
+        "mj-2835-murawwajah-mozon-socks-per-masah-ka-masla",
+        "mj-2838-zakat-kis-tarah-ada-karain",
+        "mj-2839-maghribi-mumalik-ke-jadeed-fiqhi-masail-aur-un-ka-hal",
+        "mj-2840-namazain-sunnat-ke-mutabiq-parhiye",
+        "mj-2865-masala-qurbani-with-saif-e-yazdani",
+        "mj-2961-saal-bhar-ke-masnoon-aamaal",
+        "mj-3275-masaal-e-safaar"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part02.zip",
+      "size_bytes": 38239382,
+      "size_mb": 36.47,
+      "file_count": 642,
+      "books": [
+        "mj-1014-amama-kay-fazail-or-masail",
+        "mj-1106-islaami-bankon-men-raij-murabaha-ka-tareeq-kaar",
+        "mj-1157-fazilat-e-miswak-or-haqiqat-e-tooth-past",
+        "mj-2815-hamara-maashi-nizam"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part03.zip",
+      "size_bytes": 54659666,
+      "size_mb": 52.13,
+      "file_count": 864,
+      "books": [
+        "mj-1155-digital-taswer-or-cd-ky-share-ahkam",
+        "mj-1156-farz-namazon-kay-bad-ijtemai-dua",
+        "mj-1158-ghalatiyan",
+        "mj-5181-mukammal-wa-mudallal-masaeil-e-muzaraeat"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part04.zip",
+      "size_bytes": 58221730,
+      "size_mb": 55.52,
+      "file_count": 836,
+      "books": [
+        "mj-1072-islaam-or-jadeed-muashi-masail-vol-4",
+        "mj-1104-islaami-bankari-ki-bunyaden",
+        "mj-2814-ghair-soodi-bankari"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part05.zip",
+      "size_bytes": 65148876,
+      "size_mb": 62.13,
+      "file_count": 896,
+      "books": [
+        "mj-1069-islaam-or-jadeed-muashi-masail-vol-1",
+        "mj-1070-islaam-or-jadeed-muashi-masail-vol-2",
+        "mj-1071-islaam-or-jadeed-muashi-masail-vol-3"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part06.zip",
+      "size_bytes": 70996322,
+      "size_mb": 67.71,
+      "file_count": 955,
+      "books": [
+        "mj-1073-islaam-or-jadeed-muashi-masail-vol-5",
+        "mj-1074-islaam-or-jadeed-muashi-masail-vol-6",
+        "mj-1075-islaam-or-jadeed-muashi-masail-vol-7"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part07.zip",
+      "size_bytes": 52772572,
+      "size_mb": 50.33,
+      "file_count": 811,
+      "books": [
+        "mj-1076-islaam-or-jadeed-muashi-masail-vol-8",
+        "mj-1159-gharar-ki-sorten"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part08.zip",
+      "size_bytes": 81981780,
+      "size_mb": 78.18,
+      "file_count": 868,
+      "books": [
+        "mj-1026-fiqhi-lataif",
+        "mj-1107-jadeed-fiqhi-mabahis-vol-01"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part09.zip",
+      "size_bytes": 47975976,
+      "size_mb": 45.75,
+      "file_count": 699,
+      "books": [
+        "mj-1024-darsi-bahishti-zewar"
+      ],
+      "testzip_ok": true
+    }
+  ],
+  "books": [
+    {
+      "slug": "mj-1024-darsi-bahishti-zewar",
+      "mjbz_id": "1024",
+      "title": {
+        "ur": "درسی بہشتی زیور (مردوں کے لیے)",
+        "en": "Darsi Bahishti Zewar (For Men)",
+        "ar": "درسي بهشتي زيور (للرجال)",
+        "ro": "Darsi Bahishti Zewar (Mardon Ke Liye)"
+      },
+      "author": {
+        "ur": "حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+        "en": "Hakim-ul-Ummat Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+        "ar": "حكيم الأمة العلامة أشرف علي التهانوي رحمه الله",
+        "ro": "Hakim-ul-Ummat Hazrat Maulana Ashraf Ali Thanvi Rahmatullahi Alayh"
+      },
+      "honorific_status": "deceased",
+      "publisher": "Maktaba Bait-ul-Ilm / Idarat-us-Saeed, Urdu Bazar, Karachi",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 698,
+      "recovered_pages": 698,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 109,
+      "page_offset": 36,
+      "total_chars": 996472,
+      "total_words": 226886,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1024-darsi-bahishti-zewar",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part09.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید اصلاح و اضافہ شدہ ایڈیشن ترتیب نو کے ساتھ زبان و بیان کے نئے اسلوب میں  دَرْسی بہشتی زیور (مَردوں کیلئے)  ○ فقہی ابواب پر مرتب کی گئی بہشتی زیور ○ مؤنث کے صیغوں کو مذکر کے صیغوں میں تبدیل کیا گیا نسخہ ○ نئے عنوانات اور تمام ابواب کے بع"
+        },
+        {
+          "page": 142,
+          "excerpt": "ایسی نجس چیز ہو جو اپنی جائے پیدائش میں ہو اور خارج میں اس کا کچھ اثر موجود نہ ہو تو کوئی حرج نہیں، مثلاً: نماز پڑھنے والے کے جسم پر کوئی کتا بیٹھ جائے اور اس کے منہ سے لعاب نہ نکلتا ہو تو کچھ مضائقہ نہیں، اس لیے کہ اس کا لعاب اس کے جسم کے"
+        },
+        {
+          "page": 281,
+          "excerpt": "کفنانے کا بیان[۱] مسنون کفن مسئلہ (۱): مرد کو تین کپڑوں میں کفنانا سنت ہے: (۱) کرتہ (۲) ازار (۳) چادر (اسے لفافہ بھی کہتے ہیں) ازار سر سے لے کر پاؤں تک ہونا چاہیے اور چادر اس سے ایک ہاتھ بڑی ہو اور کرتا گلے سے لے کر پاؤں تک ہو، لیکن اس میں"
+        },
+        {
+          "page": 420,
+          "excerpt": "درسی بہشتی زیور (مردوں کے لیے) ۳۸۴  ایک نماز کا وقت گزر گیا یعنی ایک نماز کی قضا اس کے ذمے واجب ہو گئی، ان دونوں صورتوں میں مرد کا اختیار جاتا رہا، اب بغیر نکاح کیے نہیں رکھ سکتا۔ مسئلہ (۷): جس عورت سے ابھی صحبت نہ کی ہو خواہ تنہائی ہو چکی"
+        },
+        {
+          "page": 559,
+          "excerpt": "درسی بہشتی زیور (مردوں کے لیے) | ۵۲۳  کتاب الصید والذبائح  ذبح کرنے کا بیان (۱)  مسئلہ (۱): ذبح کرنے کا طریقہ یہ ہے کہ جانور کا منہ قبلہ کی طرف کر کے تیز چھری ہاتھ میں لے کر ”بِسْمِ اللهِ، اَللهُ أَكْبَرُ“ کہہ کے اس کے گلے کو کاٹے یہاں تک ک"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2838-zakat-kis-tarah-ada-karain",
+      "mjbz_id": "2838",
+      "title": {
+        "ur": "زکوٰۃ کس طرح ادا کریں",
+        "en": "How to Pay Zakat",
+        "ar": "كيف نؤدي الزكاة",
+        "ro": "Zakat Kis Tarah Ada Karain"
+      },
+      "author": {
+        "ur": "مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Maulana Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "مولانا مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Maulana Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "Centre for Islamic Economics ( )",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 49,
+      "recovered_pages": 49,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 80,
+      "page_offset": 0,
+      "total_chars": 56423,
+      "total_words": 12889,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-2838-zakat-kis-tarah-ada-karain",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "زکوٰۃ کس طرح ادا کریں  مولانا مفتی محمد تقی عثمانی صاحب مدظلہم  مرکز الاقتصاد الاسلامی CENTRE FOR ISLAMIC ECONOMICS"
+        },
+        {
+          "page": 10,
+          "excerpt": "کے خلاف نہیں تھا کیونکہ یہ سارا مال اسی کا دیا ہوا ہے اور اسی کی ملکیت ہے، لیکن اس نے اپنے بندوں پر فضل فرمایا اور یہ فرمایا کہ میں جانتا ہوں کہ تم کمزور ہو اور تمہیں اس مال کی ضرورت ہے، میں جانتا ہوں کہ تمہاری طبیعت اس مال کی طرف راغب ہے،"
+        },
+        {
+          "page": 19,
+          "excerpt": "کوئی مکان خریدا یا گاڑی خریدی اور اس مقصد سے خریدی کہ اس کو بیچ کر نفع کماؤں گا تو یہ سب مال تجارت میں داخل ہیں، لہٰذا اگر کوئی پلاٹ، کوئی زمین، کوئی مکان خریدتے وقت شروع ہی میں یہ نیت تھی کہ میں اس کو فروخت کروں گا تو اس کی مالیت پر زکوٰۃ"
+        },
+        {
+          "page": 28,
+          "excerpt": "مستحق کون ہے، لیکن اگر کوئی یتیم ہے مگر وہ مستحق زکوٰۃ نہیں ہے بلکہ صاحب نصاب ہے تو یتیم ہونے کے باوجود اس کو زکوٰۃ نہیں دی جا سکتی، ان احکام کو مد نظر رکھتے ہوئے زکوٰۃ نکالنی چاہئے۔  بینکوں سے زکوٰۃ کی کٹوتی کا حکم  کچھ عرصہ سے ہمارے ملک م"
+        },
+        {
+          "page": 38,
+          "excerpt": "زکوٰۃ میں کتابیں دینا سوال: کتابوں کی اشاعت میں زکوٰۃ کی رقم لگ سکتی ہے یا نہیں؟ جواب: کتابوں کی اشاعت میں زکوٰۃ کی رقم نہیں لگ سکتی البتہ اگر وہ کتابیں زکوٰۃ کے طور پر مستحقین زکوٰۃ کو مالک بنا کر دی جائیں گی تو اس سے زکوٰۃ ادا ہو جائے گی۔"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2961-saal-bhar-ke-masnoon-aamaal",
+      "mjbz_id": "2961",
+      "title": {
+        "ur": "سال بھر کے مسنون اعمال (زوال السنۃ عن اعمال السنۃ)",
+        "en": "Sunnah Deeds Throughout the Year",
+        "ar": "زوال السنة عن أعمال السنة",
+        "ro": "Saal Bhar ke Masnoon Aamaal"
+      },
+      "author": {
+        "ur": "حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+        "en": "Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+        "ar": "حكيم الامت حضرت مولانا اشرف علي تهانوي رحمه الله",
+        "ro": "Maulana Ashraf Ali Thanvi Rahmatullahi Alayh"
+      },
+      "honorific_status": "deceased",
+      "publisher": "/",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 33,
+      "recovered_pages": 33,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 36,
+      "page_offset": 0,
+      "total_chars": 73535,
+      "total_words": 16547,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-2961-saal-bhar-ke-masnoon-aamaal",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "زَوَالُ السُّنَّةِ عَنْ اَعْمَالِ السَّنَةِ  سال بھر کے مَسنُون اَعمَال  حکیم الامت حضرت مولانا شاہ اشرف علی تھانوی رحمۃ اللہ علیہ"
+        },
+        {
+          "page": 7,
+          "excerpt": "کے پہلو میں نظر تھی۔ اب ہدیہ کے پہلو کو دیکھ لیا جاوے اگر حضرت قدس سرہ زندہ ہوتے اور آپ کی خدمت میں کوئی ہدیہ پیش کرتا تو کیا آپ سے دنیا کا کوئی کام نکالنے کی نیت سے ہوتا یا محض محبت اور حضرت کا دل خوش کرنے کے لیے ہوتا پھر اب اس نیت کو کیوں"
+        },
+        {
+          "page": 13,
+          "excerpt": "شبہ ہو جاتا ہے اس سے بھی احتراز بہت لازم ہے۔ نمبر ۱۷:۔ بعض لوگ سحر تو مناسب وقت کھاتے ہیں مگر فضول حقہ و پان میں اس قدر دیر کرتے ہیں کہ اشتباہ ہو جاتا ہے۔  افطار۔ نمبر ۱۸:۔ افطاری کھانے میں اس قدر مشغولی کہ مغرب کی جماعت فوت ہو جاوے بہت ہی"
+        },
+        {
+          "page": 19,
+          "excerpt": "حضور صلی اللہ علیہ وسلم نے فرمایا ہے کہ حج اور عمرہ گناہوں کو اس طرح دور کرتے ہیں جیسے بھٹی لوہے کے میل کو دور کرتی ہے اور جس کے ذمے حج فرض ہو اور وہ نہ کرے اس کے لیے بڑی دھمکی آئی ہے۔ چنانچہ رسول اللہ صلی اللہ علیہ وسلم نے فرمایا ہے کہ جس"
+        },
+        {
+          "page": 25,
+          "excerpt": "نہیں مگر اس کا درجہ اسباب اصلیہ کے سامنے ایسا ہے جیسے کسی باغی کو بحکم شاہی گولی سے ہلاک کیا گیا دوسرا دیکھنے والا اصلی سبب یعنی قہر سلطانی کو سبب نہ کہے اور طبعی سبب یعنی صرف گولی کو سبب کہے حالانکہ اس طبعی سبب کے استعمال کا سبب وہی سبب اص"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1014-amama-kay-fazail-or-masail",
+      "mjbz_id": "1014",
+      "title": {
+        "ur": "عمامہ کے فضائل اور مسائل",
+        "en": "Virtues and Rulings of the Turban",
+        "ar": "فضائل العمامة ومسائلها",
+        "ro": "Amama kay Fazail aur Masail"
+      },
+      "author": {
+        "ur": "مولانا محمد روح اللہ نقشبندی غفوری حفظہ اللہ",
+        "en": "Maulana Muhammad Roohullah Naqshbandi Ghafoori Hafizahullah",
+        "ar": "مولانا محمد روح الله نقشبندي غفوري حفظه الله",
+        "ro": "Maulana Muhammad Roohullah Naqshbandi Ghafoori Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "Darul Ishaat, Karachi",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 176,
+      "recovered_pages": 176,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 1,
+      "toc_entries": 20,
+      "page_offset": 1,
+      "total_chars": 216168,
+      "total_words": 46769,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1014-amama-kay-fazail-or-masail",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part02.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "عَمَامَہ شریف کے فَضَائِلْ اَور مَسَائِلْ  تَالِیْفُ مولانا رُوح اللہ نَقشبَندِی  دَارُ الاِشَاعَتْ اُردُو بازار کراچی۔ فون 2213768-021"
+        },
+        {
+          "page": 37,
+          "excerpt": "عمامہ کے فضائل اور مسائل        ۳۶ (خصائص کبریٰ ص ۲۰۹ ج ۲) حضرت عبداللہ بن عمر رضی اللہ عنہما سے روایت ہے وہ فرماتے ہیں کہ رسول اللہ ﷺ نے فرمایا کہ عمامے تم پر لازم ہیں اور عمامے کے شملے اپنی پشتوں کے پیچھے لٹکاؤ اس لئے کہ یہ فرشتوں کی نشان"
+        },
+        {
+          "page": 71,
+          "excerpt": "عمامہ کے فضائل اور مسائل ۷۰  آنحضرت صلی اللہ علیہ وسلم کا عمامہ مبارک: آنحضرت صلی اللہ علیہ وسلم عمامہ باندھتے تھے۔ اگر عمامہ نہ ہوتا تو سر اور پیشانی مبارک پر ایک پٹی باندھ لیا کرتے تھے۔ آنحضرت صلی اللہ علیہ وسلم کا عمامہ تقریباً سات گز کا"
+        },
+        {
+          "page": 105,
+          "excerpt": "۱۰۴ عمامہ کے فضائل اور مسائل  کرتا (قمیص) کرتا آنحضرت صلی اللہ علیہ وسلم کو سب سے زیادہ پسندیدہ تھا۔ (۱) حضرت ام سلمہ رضی اللہ عنہا فرماتی ہیں کہ کپڑوں میں آنحضرت صلی اللہ علیہ وسلم کو سب سے زیادہ محبوب کرتا تھا۔ (ترمذی ج ۱ ص ۳۰۶ وشمائل ترم"
+        },
+        {
+          "page": 139,
+          "excerpt": "عمامہ کے فضائل اور مسائل   ۱۳۸ المستحب للرجل ان يصلى فى ثوبين ازار ورداء لانه يحصل ستره العورة والزينة جميعا قلت وهو الموافق لما قدمناه عن ابى حنيفة رحمه الله من انه من اخلاق الكرام ثم يمكن ان يكون المراد بالنسبة الى ما عدا الرأس للعلم باست"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1159-gharar-ki-sorten",
+      "mjbz_id": "1159",
+      "title": {
+        "ur": "غرر کی صورتیں",
+        "en": "Kinds of Uncertainty (Gharar ki Soortein)",
+        "ar": "صور الغرر",
+        "ro": "Gharar ki Soortein"
+      },
+      "author": {
+        "ur": "ڈاکٹر مولانا اعجاز احمد صمدانی حفظہ اللہ",
+        "en": "Dr. Mufti Ijaz Ahmad Samdani (Hafizahullah)",
+        "ar": "داكتر مولانا اعجاز احمد صمداني حفظه الله",
+        "ro": "Dr. Mufti Ijaz Ahmad Samdani (Hafizahullah)"
+      },
+      "honorific_status": "living",
+      "publisher": "(Quranic Studies Publishers)",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 441,
+      "recovered_pages": 441,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 4,
+      "toc_entries": 166,
+      "page_offset": 1,
+      "total_chars": 584937,
+      "total_words": 122194,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1159-gharar-ki-sorten",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part07.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "Kinds of Uncertainty غَرَر کی صورتیں اس کتاب میں مشہور فقہی اصطلاح ”غرر“ کی حقیقت بیان کرنے کے بعد اسکی مختلف صورتوں پر تفصیلی بحث کی گئی ہے۔ ڈاکٹر مولانا اعجاز احمد صمدانی صاحب (پی ایچ ڈی) مکتبہ معارف القرآن کراچی (Quranic Studies Publishe"
+        },
+        {
+          "page": 91,
+          "excerpt": "غرر کی صورتیں | ۹۰ لأنّه اشترط عقدًا فى عقدٍ. (۱) ترجمہ:- کیونکہ اس نے ایک عقد کو دُوسرے عقد کے ساتھ مشروط قرار دیا ہے۔ لہٰذا اگر کوئی ایک عقد دُوسرے کے ساتھ مشروط نہیں نیز جس علاقے میں یہ عقد ہو رہے ہیں وہاں ان دونوں کو جمع کرنے کا عرف بھی"
+        },
+        {
+          "page": 178,
+          "excerpt": "غرر کی صورتیں | ۱۷۷  التعلیق کان فی الکلام تنجیزًا فی صورة التعلیق کقول القائل: إن کنت حیا فقد بعتک هذا الشئ ولو کان مستحیل الوجود کان التعلیق إبطالا۔ (۱) ترجمہ:- فقہاء کی اصطلاح کے مطابق تعلیق حقیقی پائے جانے کے لئے ضروری ہے کہ معلق علیہ ی"
+        },
+        {
+          "page": 266,
+          "excerpt": "ترجیح: احقر کے خیال میں اس مسئلے میں بلاشبہ احتیاط پر مبنی حکم تو وہی ہے جو حنفیہ، شافعیہ اور حنابلہ کی ایک روایت میں اختیار کیا گیا ہے جس کے مطابق جہالتِ یسیرہ بھی مفسدِ عقد ہے لیکن عصر حاضر میں چونکہ جہالتِ یسیرہ پر مبنی معاملات کا رواج ب"
+        },
+        {
+          "page": 354,
+          "excerpt": "غرر کی صورتیں ۳۵۳  امام ابوحنیفہ اور ابویوسف کا مذہب  امام ابوحنیفہ اور امام ابویوسف رحمہما اللہ(۱) کا مذہب یہ ہے کہ زمین کے علاوہ دیگر تمام اشیاء میں بیع قبل القبض مطلقاً ناجائز ہے اور زمین میں یہ تفصیل ہے کہ اگر زمین ایسی ہو کہ جس کی ہلاک"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1026-fiqhi-lataif",
+      "mjbz_id": "1026",
+      "title": {
+        "ur": "فقہی لطائف",
+        "en": "Fiqhi Lataif (Jurisprudential Anecdotes and Wit)",
+        "ar": "اللطائف الفقهية",
+        "ro": "Fiqhi Lataif"
+      },
+      "author": {
+        "ur": "مفتی محمد سلیم آلف حفظہ اللہ",
+        "en": "Mufti Muhammad Saleem Alif Hafizahullah",
+        "ar": "المفتي محمد سليم آلف حفظه الله",
+        "ro": "Mufti Muhammad Saleem Alif Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "4/501 ( : 2009 : 1100 : )",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 433,
+      "recovered_pages": 433,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 1,
+      "toc_entries": 850,
+      "page_offset": 1,
+      "total_chars": 899956,
+      "total_words": 200486,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1026-fiqhi-lataif",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part08.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اِنِّیْ لَا اَمْزَحُ وَلَا اَقُوْلُ اِلَّا حَقًّا میں مزاح کرتا ہوں مگر سچ کے سوا کچھ نہیں بولتا (الحدیث) مختلف طبقات کے لوگوں کیلئے کتابوں کے سمندرِ علم سے چُنا ہوا ایک انمول خزانہ فقہی لطائف مؤلف: مفتی محمد سلیم آلف فاضل جامعہ دارالعلوم ک"
+        },
+        {
+          "page": 88,
+          "excerpt": "فقہی لطائف ۸۷  رحمہ اللہ (مصنف تفسیر حقانی) نے استفتاء کے جواب کے لئے خاص وقت مقرر کر رکھا تھا اسکے علاوہ اگر کوئی شخص استفتاء لے کر آیا تو جھڑک دیا کرتے تھے اس پر مولانا محمد عرفان نے کہا کہ حافظ صاحب وہ زمانہ اور تھا اگر موجودہ دور میں ای"
+        },
+        {
+          "page": 174,
+          "excerpt": "فقہی لطائف ۱۷۳ امرتسری نے عبدالحفیظ نامی ایک ملازم کو اجازت دے دی تھی کہ وہ عصر کی نماز ظہر کے وقت میں پڑھ لیا کرے۔ (فتاویٰ ثنائیہ: ۶۱۵/۱) حدیث میں ائمہ کے نام نہیں ایک بار مسئلہ تقلید پر گفتگو کرتے ہوئے فرمایا: کہ غیر مقلدین کہتے ہیں کہ ائ"
+        },
+        {
+          "page": 260,
+          "excerpt": "سبقت کرنے کی کوشش کرتا تھا مگر کبھی کامیاب نہ ہوا، میرا انکا اکثر راہ میں سامنا ہوتا تھا میں اس انتظار میں رہتا کہ اب سلام کروں کہ اتنے میں وہ قریب پہنچ کر \"السلام علیکم\" کہہ دیتے۔\" (طبقات ابن سعد: 970/6) سلام کی حدیث میں بڑی تاکید آئی ہے ا"
+        },
+        {
+          "page": 346,
+          "excerpt": "فقہی لطائف ۳۴۵ چہرے پر پریشانی و پشیمانی کے آثار واضح دکھائی دے رہے تھے۔ دلائل کی بھر مار سن کر وہ یہ کہتے ہوئے کھسکنے لگا۔ کہ آپ نے مجھے بھولا ہوا سبق یاد دلا دیا ہے۔ میں پھر کبھی دوبارہ آپ کے پاس آؤں گا، یہ کہہ کر وہ چل دیا۔ اس کے بعد اس"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2830-falsafa-e-hajj-o-qurbani",
+      "mjbz_id": "2830",
+      "title": {
+        "ur": "فلسفہ حج و قربانی",
+        "en": "Philosophy of Hajj and Qurbani",
+        "ar": "فلسفة الحج والقرباني",
+        "ro": "Falsafa-e-Hajj o Qurbani"
+      },
+      "author": {
+        "ur": "مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+        "ar": "مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani (Hafizahullah)"
+      },
+      "honorific_status": "living",
+      "publisher": "بیت العلوم، لاہور",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 30,
+      "recovered_pages": 30,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 19,
+      "page_offset": 0,
+      "total_chars": 23644,
+      "total_words": 5296,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-2830-falsafa-e-hajj-o-qurbani",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اصلاحی مواعظ ۲۰  فلسفۂ حج و قربانی عشرہ ذی الحجہ کے احکام اور قربانی کا صحیح مفہوم  جسٹس مولانا محمد تقی عثمانی مدظلہم  بیت العلوم ۲۰۔ نابھہ روڈ، پرانی انارکلی لاہور۔ فون: ۷۳۵۲۴۸۳"
+        },
+        {
+          "page": 7,
+          "excerpt": "۷ امتیازات بخشے ہیں جن سے متعلق اسکے کچھ احکامات و تعلیمات موجود ہیں تو خیال آیا کہ ان سے متعلق کچھ گزارشات پیش کردی جائیں کیونکہ میرے شیخ حضرت ڈاکٹر عبدالحی عارفی قدس اللہ سرہ فرمایا کرتے تھے کہ دین وقت کے تقاضے پر عمل کرنے کا نام ہے کہ اس"
+        },
+        {
+          "page": 13,
+          "excerpt": "۱۳ ۸ ذی الحجہ کو مکہ مکرمہ سے روانہ ہو کر منٰی چلے جاتے ہیں اور منٰی میں جانے کے بعد کوئی کام نہیں نہ رمی ہے اور نہ مناسک حج میں سے کوئی رُکن ادا کرنا ہے، بلکہ حکم یہ ہے کہ ظہر سے لیکر اگلی فجر سمیت پانچ نمازیں منٰی میں ادا کرو۔ کتنی اچھی ب"
+        },
+        {
+          "page": 19,
+          "excerpt": "۱۹ زیادہ خصوصیات ہیں جس کے بارے میں نبی اکرم صلی اللہ علیہ وسلم نے فرمایا کہ ان دنوں میں ایک روزہ رکھنا ایک سال کے روزے رکھنے کے برابر ہے اور ایک رات کی عبادت لیلتہ القدر کی عبادت کے برابر ہے۔ (ابن ماجہ والترمذی)  شروع میں جو آیت میں نے تلا"
+        },
+        {
+          "page": 25,
+          "excerpt": "۲۵ روپے خرچ کرنے کا یا بیٹے کو قتل کرنے کا؟ ظاہر ہے کہ بیٹے کے آگے ڈھائی ہزار روپے خرچ کرنا کوئی حقیقت نہیں رکھتا لیکن جس کو بیٹا قتل کرنے کا حکم ملا اس نے پلٹ کر نہیں پوچھا کہ اسمیں میرا کیا نقصان ہے اور کیا فائدہ؟ اور جس کو قتل کرنے کیلئے"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2833-libaas-ke-sharee-usool",
+      "mjbz_id": "2833",
+      "title": {
+        "ur": "لباس کے شرعی اصول",
+        "en": "Islamic Principles of Dress",
+        "ar": "الأصول الشرعية للباس",
+        "ro": "Libaas Ke Sharee Usool"
+      },
+      "author": {
+        "ur": "جسٹس (ر) مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Justice (Retd.) Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "جستس (ر) مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Justice (Retd.) Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 26,
+      "recovered_pages": 26,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 64,
+      "page_offset": 0,
+      "total_chars": 59745,
+      "total_words": 13748,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-2833-libaas-ke-sharee-usool",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "لباس کے شرعی اصول جسٹس (ر) مفتی محمد تقی عثمانی فہرست مضامین! تمہید موجودہ دور کا پروپیگنڈہ ہر لباس اپنا اثر رکھتا ہے حضرت عمر رضی اللہ تعالیٰ عنہ پر جبہ کا اثر آج کل کا ایک اور پروپیگنڈہ ظاہر اور باطن دونوں مطلوب ہیں ایک خوبصورت مثال دنیاو"
+        },
+        {
+          "page": 6,
+          "excerpt": "دنیاوی کاموں میں ظاہر بھی مطلوب ہے! دنیا کے سارے کاموں میں تو ظاہر بھی مطلوب ہے اور باطن بھی مطلوب ہے ایک بیچارہ دین ہی ایسا رہ گیا ہے جس کے بارے میں یہ کہہ دیا جاتا ہے کہ ہمیں اس کا باطن چاہئے ظاہر نہیں چاہئے، مثلاً دنیا کے اندر جب آپ مکان"
+        },
+        {
+          "page": 11,
+          "excerpt": "یہ طعنے مسلمان کے لئے مبارک ہیں! حضرات انبیاء علیہم السلام کو بھی یہ طعنے دیئے گئے، صحابہ کرام رضی اللہ تعالیٰ عنہم اجمعین کو بھی یہ طعنے دیئے گئے اور جو شخص بھی دین پر چلنا چاہتا ہے اس کو یہ طعنے دیئے جاتے ہیں لیکن جب تک ان طعنوں کو اپنے ل"
+        },
+        {
+          "page": 16,
+          "excerpt": "یہ اچکن تیار کیا ہے میرا دل چاہ رہا ہے کہ آپ اس کو پہن کر عید گاہ جائیں اور عید کی نماز پڑھیں۔ اب کہاں حضرت والا کا مزاج اور کہاں وہ شوخ اچکن وہ تو حضرت والا کے مزاج کے بالکل خلاف تھا لیکن حضرت فرماتے ہیں کہ اگر میں پہننے سے انکار کروں تو ا"
+        },
+        {
+          "page": 21,
+          "excerpt": "ان کی عورتوں نے سر کے بال کاٹ کر پٹھے بنا لئے اور نہ اس وجہ سے ہے کہ انہوں نے اپنی پنڈلیاں ننگی کر لیں آگے کہتے ہیں کہ یعنی جو کچھ قوت ہے وہ ان کی محنت کی وجہ سے ہے علم و ہنر کی وجہ سے ہے اور اسی وجہ سے ترقی کر رہے ہیں پھر آخر میں کہا ہے کہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2835-murawwajah-mozon-socks-per-masah-ka-masla",
+      "mjbz_id": "2835",
+      "title": {
+        "ur": "مروجہ موزوں پر مسح کا مسئلہ",
+        "en": "Masah on Modern Socks",
+        "ar": "مسألة المسح على الجوارب المروجة",
+        "ro": "Murawwajah Mozon Per Masah Ka Masla"
+      },
+      "author": {
+        "ur": "مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "فتاوی عثمانی جلد اول",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 10,
+      "recovered_pages": 10,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 3,
+      "page_offset": -337,
+      "total_chars": 18965,
+      "total_words": 4213,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-2835-murawwajah-mozon-socks-per-masah-ka-masla",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "بسم اللہ الرحمن الرحیم استفتاء: مروجہ موزوں پر مسح کا مسئلہ کیا فرماتے ہیں علمائے کرام اس مسئلہ کے بارے میں کہ کن موزوں پر مسح کرنا درست ہے؟ الف — جہاں تک چمڑے کے موزوں پر مسح کا تعلق ہے اس کے جواز پر تقریباً تمام ہی علمائے کرام کا اتفاق ہے"
+        },
+        {
+          "page": 3,
+          "excerpt": "واقعہ یہ ہے کہ قرآن کریم نے سورہ مائدہ میں وضو کا جو طریقہ بیان فرمایا ہے اس میں پوری وضاحت کے ساتھ پاؤں کو دھونے کا حکم دیا ہے، نہ کہ ان پر مسح کرنے کا، لہٰذا قرآن کریم کی اس آیت کا تقاضا یہ ہے کہ وضو میں ہمیشہ پاؤں دھوئے جائیں، اور ان پر"
+        },
+        {
+          "page": 5,
+          "excerpt": "حقیقت مسئلہ کی اس وضاحت کے بعد اب ان روایات کو دیکھئے جن میں جوربین (جرابوں) پر مسح کا ذکر آیا ہے، سارے ذخیرہ احادیث میں یہ کل تین حدیثیں ہیں، ایک حضرت بلالؓ سے مروی ہے، ایک حضرت ابو موسیٰ اشعریؓ سے، اور ایک حضرت مغیرہ بن شعبہؓ سے۔ حضرت بلا"
+        },
+        {
+          "page": 7,
+          "excerpt": "وزنی طریقہ سے ”مسح علی الخفین“ کی احادیث مروی ہیں، اس لئے ہم نے وہاں آیت قرآنی کی اصل مراد یعنی پاؤں دھونے کے حکم کو برقرار رکھا ہے“۔ اب صرف یہ سوال رہ جاتا ہے کہ جن حضرات صحابہ کرامؓ سے منقول ہے کہ انہوں نے جوربین پر مسح کیا یا اس کی اجازت"
+        },
+        {
+          "page": 9,
+          "excerpt": "عمل کر کے پاؤں دھونے کے قرآنی حکم کو ترک کر دینا ایک سنگین جسارت ہے اور اس ”اجتہاد“ کا تو کوئی جواب ہی نہیں ہے کہ ”اگر پاؤں کپڑا لپیٹ کر بھی مسح کر لیا جائے تو اس پر بھی مسح جائز ہے“۔ سارے امت کے تمام فقہاء اور تمام محدثین اور تمام مجتہدین"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2865-masala-qurbani-with-saif-e-yazdani",
+      "mjbz_id": "2865",
+      "title": {
+        "ur": "مسئلہ قربانی مع رسالہ سیفِ یزدانی",
+        "en": "Masala Qurbani with Risala Saif-e-Yazdani",
+        "ar": "مسألة الأضحية مع رسالة سيف يزداني",
+        "ro": "Masala Qurbani maa Risala Saif-e-Yazdani"
+      },
+      "author": {
+        "ur": "مولانا محمد سرفراز خان صفدر رحمۃ اللہ علیہ",
+        "en": "Maulana Muhammad Sarfaraz Khan Safdar Rahmatullahi Alayh",
+        "ar": "مولانا محمد سرفراز خان صفدر رحمة الله عليه",
+        "ro": "Maulana Muhammad Sarfaraz Khan Safdar Rahmatullahi Alayh"
+      },
+      "honorific_status": "deceased",
+      "publisher": "Maktaba Safdariya, Gujranwala",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 74,
+      "recovered_pages": 74,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 29,
+      "page_offset": 1,
+      "total_chars": 104612,
+      "total_words": 22513,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-2865-masala-qurbani-with-saif-e-yazdani",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "مسئلہ قربانی مع رسالہ سیفِ یزدانی تالیف شیخ الحدیث حضرت مولانا محمد سرفراز خان صفدر دام مجدہم مکتبہ صفدریہ نزد مدرسہ نصرۃ العلوم گھنٹہ گھر گوجرانوالہ"
+        },
+        {
+          "page": 15,
+          "excerpt": "۱۴ تو آنحضرت صلی اللہ علیہ وآلہ وسلم نے اعلان کیا کہ تین دن سے زائد گوشت اپنے گھروں میں نہیں رکھنا بلکہ باقی سب ان قافلہ والوں میں تقسیم کر دو۔ (موطا امام مالک ص ۵۸۸) (۷) حضرت ابو زید انصاریؓ فرماتے ہیں، کہ آنحضرت صلی اللہ علیہ وآلہ وسلم ان"
+        },
+        {
+          "page": 29,
+          "excerpt": "۲۸ لیکن اس حدیث (بلکہ کسی بھی صحیح حدیث) میں چار دن کا ذکر تک نہیں، صرف ثَلَاثَةَ أَيَّامٍ تین دن کا ذکر آیا ہے۔ اگر واقعی چوتھے دن قربانی جائز ہوتی، تو یقیناً جناب رسول خدا صلی اللہ علیہ وسلم ہرگز یہ نہ فرماتے کہ چوتھے دن کی صبح تمہارے گھر"
+        },
+        {
+          "page": 43,
+          "excerpt": "۴۲ ان کی نسل پھیلی۔ تورات میں یہ بھی تصریح ہے کہ حضرت ابراہیم کو اکلوتے اور محبوب بیٹے کے ذبح کا حکم دیا گیا تھا اور مسلم ہے کہ حضرت اسمعیل، حضرت اسحاق سے عمر میں بڑے ہیں پھر حضرت اسحاق حضرت اسمعیل علیہ السلام کی موجودگی میں اکلوتے کیسے ہو"
+        },
+        {
+          "page": 57,
+          "excerpt": "۵۶ تو اس کے چمڑے نے کیا قصور کیا ہے اس کا مصلیٰ بنا لیجیے، اس پر کھڑے ہو کر حافظ صاحب شان و شوکت سے رمضان شریف میں قرآن سنائیے لطف آئے گا، حافظ صاحب آپ شیش محل میں رہ کر دوسروں پر پتھراؤ کرتے ہیں، ذرا ہوش میں آئیے۔ شیشے کے گھر میں بیٹھ کر پ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3275-masaal-e-safaar",
+      "mjbz_id": "3275",
+      "title": {
+        "ur": "مسائل سفر",
+        "en": "Issues of Travel (Masail-e-Safar)",
+        "ar": "مسائل السفر",
+        "ro": "Masail-e-Safar"
+      },
+      "author": {
+        "ur": "مفتی غلام قادر نعمانی حفظہ اللہ",
+        "en": "Mufti Ghulam Qadir Nomani Hafizahullah",
+        "ar": "مفتي غلام قادر نعماني حفظه الله",
+        "ro": "Mufti Ghulam Qadir Nomani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "مؤتمر المصنفین دارالعلوم حقانیہ اکوڑہ خٹک",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 74,
+      "recovered_pages": 74,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 69,
+      "page_offset": 8,
+      "total_chars": 74067,
+      "total_words": 16077,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-3275-masaal-e-safaar",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "مسائل سفر  تالیف مفتی غلام قادر نعمانی (رئیس التخصص فی الفقہ الاسلامی والافتاء دارالعلوم حقانیہ اکوڑہ خٹک)  مؤتمر المصنفین  دارالعلوم حقانیہ اکوڑہ خٹک"
+        },
+        {
+          "page": 15,
+          "excerpt": "مسائل سفر ﴿۷﴾  (۱) ۔ ﴿کس کو مسافر کہا جاسکتا ہے﴾  سوال: شریعت کی اصطلاح میں مسافر کی تعریف کیا ہے اور کس شخص کو مسافر کہا جاسکتا ہے؟ جواب: جو شخص اپنے علاقے (گاؤں) سے کسی دوسرے علاقے یا شہر جانے کا ارادہ کریں اس حال میں کہ اپنے علاقے سے دوس"
+        },
+        {
+          "page": 29,
+          "excerpt": "مسائل سفر ﴿۲۱﴾  جواب: اس صورت میں وہ مسافر ہیں، نماز قصر پڑھیں گے۔ قال فی شرح التنوير: فيقصر إن نوى الاقامة فی اقل منه أی من نصف شهر أو نوى فيه لكن فی غير صالح كبحر او جزيرة او لم يكن مستقلاً برأيه كعبدٍ و امرأة أو دخل بلدةً ولم ينوها أی مد"
+        },
+        {
+          "page": 43,
+          "excerpt": "مسائل سفر ﴿۳۵﴾  (۴۳) ﴿سفر میں عورت شوہر کے تابع ہے﴾  سوال: عورت کا وطن اصلی اس کی سسرال کا گھر ہے، یا والدین کا گھر اور سفر میں شوہر کی تابع ہے یا نہیں؟ جواب: عورت مرد کے تابع ہے، شوہر اس کو جہاں رکھے وہی اس کا وطن ہوگا، اور سفر میں بھی شوہ"
+        },
+        {
+          "page": 57,
+          "excerpt": "مسائل سفر ﴿۴۹﴾  قال العلامة ابن نجیم: كوطن الاقامة يبقى ببقاء الثقل وإن اقام بموضع آخر. (البحر الرائق، ج ۲، ص ۱۳۶)  (۶۱) ﴿سفر مع ترک اثقال سے وطن اقامت باطل نہیں ہوتا﴾  سوال: میں منڈی بہاء الدین میں خطیب ہوں اور مستقل طور پر ملازمت کر رہا ہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1158-ghalatiyan",
+      "mjbz_id": "1158",
+      "title": {
+        "ur": "مساجد، طہارت اور نماز میں عام طور پر پائی جانے والی غلطیاں",
+        "en": "Common Mistakes Found in Mosques, Purification, and Prayer",
+        "ar": "الأخطاء الشائعة في المساجد والطهارة والصلاة",
+        "ro": "Masajid, Taharat aur Namaz mein Aam Taur par Pai Jane Wali Ghalatiyan"
+      },
+      "author": {
+        "ur": "حضرت مولانا مفتی عاصم عبداللہ صاحب حفظہ اللہ",
+        "en": "Maulana Mufti Asim Abdullah Hafizahullah",
+        "ar": "حضرت مولانا مفتي عاصم عبدالله صاحب حفظه الله",
+        "ro": "Maulana Mufti Asim Abdullah Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "Maktaba Hammadia, Karachi",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 209,
+      "recovered_pages": 209,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 22,
+      "page_offset": 1,
+      "total_chars": 225348,
+      "total_words": 48349,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1158-ghalatiyan",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part03.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "مساجد، طہارت اور نماز میں عام طور پر پائی جانے والی غلطیاں تالیف و ترتیب حضرت مولانا مفتی عاصم عبداللہ صاحب اُستاذ و رئیس دارالافتاء جامعہ حمادیہ شاہ فیصل کالونی کراچی فاضل جامعۃ العلوم الاسلامیہ علامہ بنوری ٹاؤن کراچی مکتبہ حمادیہ کراچی"
+        },
+        {
+          "page": 43,
+          "excerpt": "۴۲        طہارت سے متعلق غلطیاں ہم ایسی عبادت کہاں کر سکتے ہیں، جو شرفِ قبولیت سے نوازی جائے؟ اس طرح کے خیال سے فرائض میں لاپرواہی کسی طرح درست نہیں اور یہ زیادہ موجبِ گناہ اور باعثِ وبال ہے، بلکہ ہونا یہ چاہئے کہ بندہ اپنی استطاعت کی حد تک"
+        },
+        {
+          "page": 86,
+          "excerpt": "نماز سے متعلق غلطیاں ۸۵  بسم اللہ الرحمن الرحیم نماز کے مسائل میں غلطیاں  نماز شروع کرتے وقت زبان سے نیت کے الفاظ دہرانا زبان سے نیت کے الفاظ ادا کرنا ضروری نہیں اور نہ ہی بدعت ہے اس لئے کہ زبان سے الفاظ کی ادائیگی کوئی مقصود نہیں ہے، بلکہ"
+        },
+        {
+          "page": 127,
+          "excerpt": "نماز سے متعلق غلطیاں ۱۲۶  زور سے الحمد لله رب العالمین پڑھتا ہے اور جب امام دعا ختم کرتا ہے تو برحمتک یا ارحم الراحمین پکار کر کہتا ہے اس کو ترک کرنا ضروری ہے، کیونکہ اس التزام کا نتیجہ یہ ہے مقتدی حضرات امام کی دعا کا انتظار کرتے رہتے ہیں،"
+        },
+        {
+          "page": 168,
+          "excerpt": "نماز سے متعلق غلطیاں    ۱۶۷ کھڑے ہو کر پڑھنے والے سے نصف ہوتا ہے۔“ عن عبدالله بن شقيق قالت سالت عائشه رضى الله تعالىٰ عنهما عن صلاة رسول الله صلى الله عليه وسلم من التطوع فقالت وكان يصلى ليلاً طويلاً قائما وليلاً طويلاً جالسًا. (مسلم: ج/۱،"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1156-farz-namazon-kay-bad-ijtemai-dua",
+      "mjbz_id": "1156",
+      "title": {
+        "ur": "مسلک السادات فی الدعاء بعد المکتوبات یعنی فرض نمازوں کے بعد اجتماعی دعا",
+        "en": "Maslak al-Sadat fi al-Dua ba'd al-Maktubat: Collective Supplication After Obligatory Prayers",
+        "ar": "مسلك السادات في الدعاء بعد المكتوبات",
+        "ro": "Maslak-us-Sadat fi al-Dua ba'd al-Maktubat yaani Farz Namazon ke Baad Ijtemai Dua"
+      },
+      "author": {
+        "ur": "مولانا محمد عبدالمعبود حفظہ اللہ",
+        "en": "Maulana Muhammad Abdul Mabood Hafizahullah",
+        "ar": "مولانا محمد عبدالمعبود حفظه الله",
+        "ro": "Maulana Muhammad Abdul Mabood Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "مکتبہ رحمانیہ، اقراء سنٹر، غزنی سٹریٹ، اردو بازار، لاہور",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 198,
+      "recovered_pages": 198,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 131,
+      "page_offset": 1,
+      "total_chars": 250698,
+      "total_words": 53277,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1156-farz-namazon-kay-bad-ijtemai-dua",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part03.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "مَسْلِکُ السَّادَاتِ فِی الدُّعَاءِ بَعْدَ الْمَکْتُوْبَاتِ یعنی فرض نمازوں کے بعد اجتماعی دُعا مؤلفہ: مولانا محمد عبدالمعبود مکتبہ رحمانیہ اقراء سنٹر، غزنی سٹریٹ، اردو بازار لاہور"
+        },
+        {
+          "page": 41,
+          "excerpt": "۴۰ | مسلک السادات فی الدعاء بعد المکتوبات  تفسیر مہائمی میں ہے: والافضل فی الدعاء الاخفاء فانّ الاخفاء دليل الاخلاص. | دعاء میں اخفاء افضل ہے۔ اس لئے کہ یہ طریقہ اخلاص سے قریب ہے۔  تفسیر روح البیان میں ہے: ادعوا ربكم الخ اى متضرعين متذللين"
+        },
+        {
+          "page": 80,
+          "excerpt": "مسلک السادات فی الدعاء بعد المکتوبات ۷۹  غلط نہیں ہے۔ قال الفراء حیک الله وابقاک الله. وَ حَیِّکَ اللّٰهُ اَیْ مَلَکَکَ اللّٰهُ وحَیَاکَ اللّٰهُ اَیْ سَلَّمه عَلَيْکَ (اللسان العرب) و فی موضع آخر یُقال احیاه اللّٰه وحَیَّاهُ بمعنی واحد. اس"
+        },
+        {
+          "page": 119,
+          "excerpt": "مسلک السادات فی الدعاء بعد المکتوبات ۱۱۸ حدیث: حضرت ام عطیہ انصاریہ رضی اللہ تعالیٰ عنہا بیان کرتی ہیں: کہ رسول اللہ ﷺ نے عورتوں کو حکم دیا کہ نماز عید کے لئے نکلیں اور یہ بھی فرمایا حائضہ عورتیں نماز میں شامل نہ ہو۔ دعا میں ضرور شامل ہوں۔"
+        },
+        {
+          "page": 158,
+          "excerpt": "مسلک السادات فی الدعاء بعد المکتوبات ۱۵۷ الکتاب الا انه لم یکن بین صلوتهم فصل، فقال النبی صلی الله علیه وسلم اصاب الله بک یا ابن الخطاب. (حجة الله البالغه ج ۲ ص ۳۲، طبع کراچی) سے معلوم ہو جائے اور یہی مطلب ہے حضرت عمرؓ کے اس فرمان کا جو انہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2834-maghribi-mumalik-k-chand-fiqhi-masail",
+      "mjbz_id": "2834",
+      "title": {
+        "ur": "مغربی ممالک کے چند جدید فقہی مسائل اور ان کا حل",
+        "en": "Some Modern Jurisprudential Issues of Western Countries and Their Solutions",
+        "ar": "بعض المسائل الفقهية الجديدة في الدول الغربية وحلها",
+        "ro": "Maghribi Mumalik Ke Chand Jadeed Fiqhi Masail Aur Un Ka Hal"
+      },
+      "author": {
+        "ur": "مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "Memon Islamic Publishers, Karachi, 1994 (Majmua Muqalaat Vol. 1)",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 18,
+      "recovered_pages": 18,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 23,
+      "page_offset": 0,
+      "total_chars": 50380,
+      "total_words": 11120,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-2834-maghribi-mumalik-k-chand-fiqhi-masail",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "مغربی ممالک کے چند جدید فقہی مسائل جسٹس مولانا محمد تقی عثمانی مدظلہم العالی مغربی ممالک کے چند جدید فقہی مسائل اور ان کا حل  بسم اللہ الرحمن الرحیم غیر مسلم ممالک میں رہائش اختیار کرنا سوال: کسی غیر مسلم ملک مثلاً امریکہ یا یورپ کی شہریت ا"
+        },
+        {
+          "page": 4,
+          "excerpt": "وہاں پر رہائش پذیر مسلمانوں کا یہ بھی کہنا ہے کہ ہماری اولاد کو ان مسلم ممالک میں رہائش باقی رکھنے میں وہاں پر موجود کمیونسٹ اور لادینی جماعتوں کے ساتھ میل جول سے ان کے کافر ہو جانے کا خطرہ بھی لاحق ہے خاص کر اگر ان لادینی جماعتوں اور ان کے"
+        },
+        {
+          "page": 7,
+          "excerpt": "چیز حقیقتاً اللہ کی ملکیت ہے اور اللہ تعالیٰ نے بندہ کو تصرف کا حق عطا فرمایا ہے۔ جب بندہ نے اپنا حق تصرف ساقط کر دیا تو وہ چیز ملکیت اصلی یعنی اللہ کی ملکیت میں داخل ہو جائے گی لہٰذا اب بندہ کا اس میں تصرف کرنے کا حق ختم ہو جائے گا۔ جیسا ک"
+        },
+        {
+          "page": 10,
+          "excerpt": "تحت بیع اس وقت جائز ہے جب کہ بیع کا مقصد بھی تحصیل مقصود ہو، لیکن اگر موجودہ حالت میں وقف کی بیع کے بغیر ہی اس سے نفع اٹھانا ممکن ہو اگرچہ وہ نفع قلیل مقدار میں ہو، تو اس صورت میں مقصود وقف بالکلیہ ختم ہونے کی وجہ سے اس وقف کی بیع جائز نہیں"
+        },
+        {
+          "page": 13,
+          "excerpt": "نزدیک اس دواء کا استعمال جائز ہے۔ بشرطیکہ وہ حد سکر تک نہ پہنچے اور علاج کی ضرورت کے لئے ان دونوں اماموں کے مسلک پر عمل کرنے کی گنجائش ہے۔ اور اگر وہ ”الکحل“ انگور اور کھجور ہی سے حاصل کیا گیا ہے تو پھر اس دواء کا استعمال نا جائز ہے۔ البتہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2839-maghribi-mumalik-ke-jadeed-fiqhi-masail-aur-un-ka-hal",
+      "mjbz_id": "2839",
+      "title": {
+        "ur": "مغربی ممالک کے چند جدید فقہی مسائل اور ان کا حل",
+        "en": "Some Contemporary Jurisprudential Issues of Western Countries and Their Solution",
+        "ar": "بعض المسائل الفقهية المعاصرة في الدول الغربية وحلها",
+        "ro": "Maghribi Mumalik ke Chand Jadeed Fiqhi Masail aur Un ka Hal"
+      },
+      "author": {
+        "ur": "مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+        "ar": "مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani (Hafizahullah)"
+      },
+      "honorific_status": "living",
+      "publisher": "فرید بک ڈپو پرائیویٹ لمیٹڈ، دہلی",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 31,
+      "recovered_pages": 31,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 23,
+      "page_offset": -3,
+      "total_chars": 55172,
+      "total_words": 11744,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-2839-maghribi-mumalik-ke-jadeed-fiqhi-masail-aur-un-ka-hal",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "سلسلہ فقہی مقالات ۵  مغربی ممالک کے چند جدید فقہی مسائل اور اُن کا حل  مغربی ممالک میں رہائش مسجد کو فروخت کرنا الکحل ملی ہوئی دوائیں غیر مسلم سے نکاح عیسائیوں کے نام رکھنا کچھ مدّت کے لئے نکاح اجنبی مردوں سے مصافحہ شوہر کی حرام آمدنی عورت"
+        },
+        {
+          "page": 7,
+          "excerpt": "۱۲ آگ ہے۔\" امام خطابی رحمۃ اللہ علیہ حضور اقدس صلی اللہ علیہ وسلم کے اس قول کی تشریح کرتے ہوئے تحریر فرماتے ہیں۔ کہ \"مختلف اہل علم نے اس قول کی شرح مختلف طریقوں سے کی ہے۔ چنانچہ بعض اہل علم کے نزدیک اس کے معنی یہ ہیں کہ مسلمان اور مشرک حکم"
+        },
+        {
+          "page": 13,
+          "excerpt": "۲۶ میں ہوں کہ ان کے لئے اس مسجد کی تعمیر اور مرمت کرنا ممکن نہ ہو تو اس صورت میں اس مسجد کے کچھ حصے کو فروخت کر کے اس کی رقم سے دوسرے حصے کی تعمیر کرنا جائز ہے اور اگر مسجد کے کسی بھی حصے میں انتفاع کا کوئی راستہ نہ ہو تو اس صورت میں پوری م"
+        },
+        {
+          "page": 19,
+          "excerpt": "۳۸ اللہ جل شانہ نے شراب پر اس کے پینے والے اس کے پلانے والے، اس کے بیچنے والے، اس کے خریدنے والے، اس کے نچوڑنے والے اور جس کے لئے وہ نچوڑی جائے اور اسکے اٹھانے والے اور جس کی طرف اٹھا کر لیجائے، ان سب پر لعنت فرمائی ہے۔ (ابو داؤد، کتاب الاش"
+        },
+        {
+          "page": 25,
+          "excerpt": "۵۰ دیں، بلکہ ان کے لئے یہ ضروری ہے کہ وہ بغیر کسی عذر کے طلاق کا اقدام نہ کریں اور چونکہ شریعت میں نکاح کا رشتہ قائم رکھنے کے لئے بنایا گیا ہے۔ اس لئے ان کا یہ دلی ارادہ کہ کچھ عرصے کے بعد طلاق دے دیں گے۔ شرعاً ایک مکروہ ارادہ ہے، لہٰذا اس"
+        }
+      ]
+    },
+    {
+      "slug": "mj-5181-mukammal-wa-mudallal-masaeil-e-muzaraeat",
+      "mjbz_id": "5181",
+      "title": {
+        "ur": "مکمل و مدلل مسائل مزارعت",
+        "en": "Complete and Evidenced Rulings of Muzaraah (Sharecropping)",
+        "ar": "المسائل الكاملة والمدللة للمزارعة",
+        "ro": "Mukammal wa Mudallal Masail-e-Muzaraat"
+      },
+      "author": {
+        "ur": "مفتی ساجد بورسدی حفظہ اللہ",
+        "en": "Mufti Sajid Borsadi Hafizahullah",
+        "ar": "مفتي ساجد بورسدي حفظه الله",
+        "ro": "Mufti Sajid Borsadi Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "جامعہ علوم القرآن، جمبوسر، ضلع بھروچ، گجرات، الہند",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 201,
+      "recovered_pages": 201,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 61,
+      "page_offset": 1,
+      "total_chars": 214575,
+      "total_words": 45125,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-5181-mukammal-wa-mudallal-masaeil-e-muzaraeat",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part03.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "مکمل و مدلل مسائل مزارعت  مرتب مفتی ساجد بورسدی، متعلّم تدریب الافتاء جامعہ جمبوسر  حسب ایماء و ارشاد حضرت اقدس مولانا مفتی احمد دیولوی صاحب دامت برکاتہم بانی و مہتمم جامعہ علوم القرآن جمبوسر  زیر نگرانی مفتی فرید احمد کاوی  ناشر جامعہ علوم"
+        },
+        {
+          "page": 41,
+          "excerpt": "مسائل مزارعت ۴۰  دراسةً ومقارنةً: ۱۲)  اور شوافع کے یہاں اس کی تعریف یہ ہے: هِىَ الْمُعَامَلَةُ عَلَى الْأَرْضِ بِبَعْضِ مَا يَخْرُجُ مِنْهَا وَالْبِذْرُ مِنَ الْمَالِكِ. زمین کی بعض پیداوار کے عوض زمین کا معاملہ کرنا اور بیج مالکِ زمین کے"
+        },
+        {
+          "page": 81,
+          "excerpt": "مسائل مزارعت ۸۰ مفتی محمد نافع عارفی ’اسلام کا نظامِ زراعت‘ میں تحریر فرماتے ہیں: ’ہندوستان اور اس جیسے دیگر ملکوں ۔ جہاں اسلامی قانون کے رُو سے مرتدین کو قتل کرنا ممکن نہیں ہے۔ کے تناظر میں غور کیا جائے تو خیال ہوتا ہے کہ یہاں (ہندوستان) ح"
+        },
+        {
+          "page": 121,
+          "excerpt": "جائز نہیں ہے اسی طرح یہاں دو کی طرف سے ہیں تو یہ بھی جائز نہیں۔ اسی طرح چاروں چیزیں مشترک ہو تو یہ بھی مزارعۃً درست نہیں، ان دونوں (بیج مشترک ہونے اور چاروں چیزیں مشترک ہونے کی) صورتوں میں پیداوار عاقدین کے درمیان اپنے دانوں کے بقدر ہوگی۔ ا"
+        },
+        {
+          "page": 161,
+          "excerpt": "أن يردها مكروبة ولا شبهة فى فساده ، وقيل أن يكربها مرتين وهذا فى موضع يخرج الأرض الريع بالكراب مرة والمدة سنة واحدة وإن كانت ثلث سنين لا يبقى منفعته . هدايه : ٦-٣٠٦) بیج کاشتکار کے ہونے کے صورت میں زمین جوتنا زمیندار پر شرط کرنا بھی مفسدِ ع"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2840-namazain-sunnat-ke-mutabiq-parhiye",
+      "mjbz_id": "2840",
+      "title": {
+        "ur": "نمازیں سنت کے مطابق پڑھیئے",
+        "en": "Offer Prayers According to the Sunnah",
+        "ar": "أقيموا الصلوات وفق السنة",
+        "ro": "Namazain Sunnat ke Mutabiq Parhiye"
+      },
+      "author": {
+        "ur": "مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "ادارۃ المعارف کراچی",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 32,
+      "recovered_pages": 32,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 15,
+      "page_offset": 1,
+      "total_chars": 18193,
+      "total_words": 3959,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-2840-namazain-sunnat-ke-mutabiq-parhiye",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "نمازیں سُنَّت کے مُطابق پڑھیئے  مُفتی مُحمَّد تقی عُثمانی  اِدَارَةُ الْمَعَارِفِ کَرَاجِی ۱۴"
+        },
+        {
+          "page": 7,
+          "excerpt": "۶ ان چند مختصر باتوں پر عمل کرنے سے انشاء اللہ نماز کی کم از کم ظاہری صورت سنت کے مطابق ہو جائے گی، اور ایک مسلمان اپنے پروردگار کے حضور کم از کم یہ عرضداشت پیش کر سکے گا کہ  ترے محبوب کی یارب! شباہت لے کے آیا ہوں حقیقت اس کو تو کر دے میں ص"
+        },
+        {
+          "page": 13,
+          "excerpt": "۱۲ خاموش ہو جائیں اور امام کی قراءت کو دھیان لگا کر سنیں، اگر امام زور سے نہ پڑھ رہا ہوں تو زبان ہلائے بغیر دل ہی دل میں سورہ فاتحہ کا دھیان کئے رکھیں۔  (۲) نماز میں قراءت کے لئے یہ ضروری ہے کہ زبان اور ہونٹوں کو حرکت دے کر قراءت کی جائے بل"
+        },
+        {
+          "page": 19,
+          "excerpt": "۱۸ سجدے میں  (۱) سجدے میں سر کو دونوں ہاتھوں کے درمیان اس طرح رکھیں کہ دونوں انگوٹھوں کے سرے کانوں کی لو کے سامنے ہو جائیں۔  (۲) سجدے میں دونوں ہاتھوں کی انگلیاں بند ہونی چاہئیں، یعنی انگلیاں بالکل ملی ملی ہوں، اور ان کے درمیان فاصلہ نہ ہو۔"
+        },
+        {
+          "page": 25,
+          "excerpt": "۲۴ (۲) سلام پھیرتے وقت نظریں کندھے کی طرف ہونی چاہئیں۔  (۳) جب دائیں طرف گردن پھیر کر \"السلام علیکم و رحمۃ اللہ\" کہیں تو یہ نیت کریں کہ دائیں طرف جو انسان اور فرشتے ہیں ان کو سلام کر رہے ہیں، اور بائیں طرف سلام پھیرتے وقت بائیں طرف موجود ان"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1155-digital-taswer-or-cd-ky-share-ahkam",
+      "mjbz_id": "1155",
+      "title": {
+        "ur": "ڈیجیٹل تصویر اور سی ڈی کے شرعی احکام مع گانا بجانا قرآن و حدیث کی روشنی میں",
+        "en": "Shariah Rulings on Digital Pictures and CDs with Singing and Music in the Light of Quran and Hadith",
+        "ar": "الاحكام الشرعية للصورة الرقمية والقرص المدمج مع الغناء والمعازف في ضوء القران والحديث",
+        "ro": "Digital Taswir Aur CD Ke Sharai Ahkam Ma Gana Bajana Quran Wa Hadith Ki Roshni Mein"
+      },
+      "author": {
+        "ur": "مفتی احسان اللہ شائق حفظہ اللہ",
+        "en": "Mufti Ehsanullah Shaiq Hafizahullah",
+        "ar": "مفتي احسان الله شائق حفظه الله",
+        "ro": "Mufti Ehsanullah Shaiq Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "دار الاشاعت کراچی",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 256,
+      "recovered_pages": 256,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 2,
+      "toc_entries": 173,
+      "page_offset": 0,
+      "total_chars": 325386,
+      "total_words": 71117,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1155-digital-taswer-or-cd-ky-share-ahkam",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part03.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 3,
+          "excerpt": "ڈیجیٹل تصویر اور سی ڈی کے شرعی احکام مع گانا بجانا قرآن و حدیث کی روشنی میں  تالیف جناب مولانا مفتی احسان اللہ شائق صاحب استاذ و معین مفتی جامعۃ الرشید احسن آباد، کراچی۔  دارالاشاعت اردو بازار ایم اے جناح روڈ کراچی پاکستان 2213768"
+        },
+        {
+          "page": 54,
+          "excerpt": "۵۴ تصویر اور سی ڈی کے شرعی احکام کی دشمنی میں اندھا ہوا جا رہا تھا۔ کہا جواں مرد تو وہ ہے جب رات میں بھی اس کو نیزہ بازی کے لیے بلایا جائے تو دیر نہ کرے، اس کے آنے کے بعد دونوں کچھ دیر آپس میں باتیں کرتے رہے اور ابو نائلہ نے کہا ہواؤں میں ک"
+        },
+        {
+          "page": 104,
+          "excerpt": "تصویر اور سی ڈی کے شرعی احکام        ۱۰۴ پلیٹ پر براہ راست کیا جاتا تھا۔ آج روایتی کیمروں میں حاصل شدہ شبیہ فوٹو گرافک فلم پر محفوظ کی جاتی ہے۔ کیمرے میں لگی فوٹو گرافک فلم (یا فوٹو گرافک پلیٹ) پر ایک مخصوص کیمیائی مادے کی تہہ بچھائی جاتی ہ"
+        },
+        {
+          "page": 154,
+          "excerpt": "تصویر اور سی ڈی کے شرعی احکام\t۱۵۴  ۱۰:۔۔۔۔۔ اگر بالفرض مسلمان اپنا ٹی وی چینل ایجاد کر لیں تو سب سے پہلی بات تو یہ ہے کہ جانداروں کی تصویر کے ہوتے ہوئے وہ کیونکر جائز ہو جائے گا؟ اور تصویر کے بارے میں حکمِ شرعی پہلے آ چکا ہے۔ چلو اگر ایک من"
+        },
+        {
+          "page": 204,
+          "excerpt": "صدقہ کر دینا واجب ہے۔ سوال: اداکار یا اداکارہ گلوکار وغیرہ کی کمائی کا کیا حکم ہے؟ جواب: ان کی کمائی حرام ہے اس کا استعمال جائز نہیں۔ جیسا کہ پہلے حدیث میں گزر چکی ہے۔  ویڈیو فلم بنانے کا پیشہ  سوال: ویڈیو فلم بنانے کا پیشہ اختیار کرنا کیسا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1070-islaam-or-jadeed-muashi-masail-vol-2",
+      "mjbz_id": "1070",
+      "title": {
+        "ur": "اسلام اور جدید معاشی مسائل جلد دوم: خرید و فروخت کی جائز و ناجائز صورتیں",
+        "en": "Islam and Modern Economic Issues Vol 2: Permissible and Impermissible Forms of Sale and Purchase",
+        "ar": "الإسلام والقضايا الاقتصادية المعاصرة المجلد الثاني",
+        "ro": "Islam aur Jadeed Muashi Masail Jild Duwum: Khareed-o-Farokht ki Jaiz-o-Najaiz Sooraten"
+      },
+      "author": {
+        "ur": "شیخ الاسلام جسٹس (ر) مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Shaykh-ul-Islam Justice (R) Maulana Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "شيخ الاسلام جستس (ر) مولانا مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Shaykh-ul-Islam Justice (R) Maulana Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "ادارہ اسلامیات پبلشرز، بک سیلرز، ایکسپورٹرز، لاہور، پاکستان",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلام اور جدید معاشی مسائل",
+      "series": "اسلام اور جدید معاشی مسائل",
+      "vol_num": 2,
+      "page_count": 246,
+      "recovered_pages": 246,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 2,
+      "toc_entries": 190,
+      "page_offset": 1,
+      "total_chars": 428934,
+      "total_words": 96910,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1070-islaam-or-jadeed-muashi-masail-vol-2",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part05.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اِسلام اور جدید معاشی مسائل جلد دوم خرید و فروخت کی جائز و ناجائز صورتیں ۲ شیخ الاسلام جسٹس (ر) مولانا محمد تقی عثمانی دامت برکاتہم ادارہ اسلامیات پبلشرز، بک سیلرز، ایکسپورٹرز"
+        },
+        {
+          "page": 51,
+          "excerpt": "عروض کی قیمت میں چونکہ اضافہ ہو سکتا ہے تو اس کی قیمت کے اضافہ میں اجل ضمناً داخل ہو سکتا ہے۔ اسی بات کو تیسرے طریقے سے اور سمجھ لیں، وہ یہ کہ کیا میں اس بات پر مجبور ہوں کہ اپنی چیز کو ہمیشہ مارکیٹ کی بازاری قیمت پر فروخت کروں؟ اگر آج یہ ک"
+        },
+        {
+          "page": 99,
+          "excerpt": "اب یہ سمجھ لینا چاہئے کہ شریعت کا یہ حکم \"بیع قبل القبض کا ناجائز ہونا\" حقیقت یہ ہے کہ یہ وہی احکام ہیں جو انسان محض اپنی عقل سے ادراک نہیں کر پاتا اور اللہ جل جلالہ جو خالق کائنات ہیں انہی کی قدرت کاملہ اور حکمت بالغہ نے یہ احکام انسان کو"
+        },
+        {
+          "page": 147,
+          "excerpt": "مجھے تو اس میں بھی شک ہے کہ ان کی طرف یہ نسبت صحیح بھی ہے یا نہیں، کیونکہ قاضی عیسیٰ بن ابان بڑے مشہور اور قابل احترام فقیہ ہیں ان سے یہ بات بعید معلوم ہوتی ہے کہ وہ حضرت ابو ہریرہ رضی اللہ عنہ کو غیر فقیہ قرار دیں، کیونکہ یہ بات غلط ہے کہ"
+        },
+        {
+          "page": 195,
+          "excerpt": "اسلام اور جدید معاشی مسائل ۱۹۴ جلد دوئم ۔ خرید و فروخت کی جائز و ناجائز صورتیں پراویڈنٹ کی تعریف و موجودہ شکل اس حدیث سے ہمارے دور کے ایک مسئلہ پر اگرچہ استدلال کامل نہ ہو البتہ استیناس کیا جا سکتا ہے۔ اور وہ ہے پراویڈنٹ فنڈ کا مسئلہ۔ پراوی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1071-islaam-or-jadeed-muashi-masail-vol-3",
+      "mjbz_id": "1071",
+      "title": {
+        "ur": "اسلام اور جدید معاشی مسائل جلد سوم (خرید و فروخت کے جدید طریقے اور اُن کے احکام)",
+        "en": "Islam and Modern Economic Issues, Vol. 3 (Modern Methods of Trade and Their Rulings)",
+        "ar": "الاسلام والمسائل الاقتصادية المعاصرة المجلد الثالث",
+        "ro": "Islam aur Jadeed Muashi Masail Jild 3 (Khareed o Farokht ke Jadeed Tareeqe)"
+      },
+      "author": {
+        "ur": "شیخ الاسلام جسٹس (ر) مولانا محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+        "ar": "شيخ الاسلام جستس (ر) مولانا محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani (Hafizahullah)"
+      },
+      "honorific_status": "living",
+      "publisher": "(Idara-e-Islamiyat)",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلام اور جدید معاشی مسائل",
+      "series": "اسلام اور جدید معاشی مسائل",
+      "vol_num": 3,
+      "page_count": 369,
+      "recovered_pages": 369,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 26,
+      "toc_entries": 157,
+      "page_offset": 1,
+      "total_chars": 610196,
+      "total_words": 134537,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1071-islaam-or-jadeed-muashi-masail-vol-3",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part05.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اسلام اور جدید معاشی مسائل جلد سوم خرید و فروخت کے جدید طریقے اور اُن کے احکام ۳ شیخ الاسلام جسٹس (ر) مولانا محمد تقی عثمانی دامت برکاتہم ادارہ اسلامیات پبلشرز، بک سیلرز، ایکسپورٹرز"
+        },
+        {
+          "page": 73,
+          "excerpt": "اسلام اور جدید معاشی مسائل\t۷۲\tجلد سوم - خرید و فروخت کے جدید طریقے  قرافی مالکی نے لکھا ہے کہ فقہاء کے کلام میں اس مسئلہ سے تعرض نہیں کیا گیا ہے، البتہ اس مسئلے میں علامہ ناصر الدین لقانی کا ایک فتویٰ ہے جس کی بنیاد عرف پر ہے، انہوں نے عرف"
+        },
+        {
+          "page": 144,
+          "excerpt": "اس کے بعد ایک اور نظام جاری ہوا، جسے \"زرِ بضاعتی نظام\" (Commodity money System) کہا جاتا ہے۔ اس نظام میں لوگوں نے مختلف مخصوص اشیاء کو بطور ثمن کے تبادلے کا ذریعہ بنایا اور عام طور پر ایسی اشیاء کو تبادلے کا ذریعہ بناتے جو کثیر الاستعمال ہو"
+        },
+        {
+          "page": 216,
+          "excerpt": "اسلام اور جدید معاشی مسائل 215 جلد سوم ۔ خرید و فروخت کے جدید طریقے  سوال و جواب  بیان کے بعد مختلف حضرات کی طرف سے مختلف سوالات کیے گئے، حضرت مولانا مدظلہم نے ان سوالات کے تسلی بخش جوابات دیئے، جو یہاں پیش کیے جا رہے ہیں۔ (ادارہ)  وعدہ بیع"
+        },
+        {
+          "page": 293,
+          "excerpt": "ہونے میں اختلاف ہے اور اس کے بارے میں چار اقوال ہیں۔ علامہ ابن رشدؒ نے اپنی کتاب جامع البیوع اور کتاب العاریہ اور کتاب العدۃ میں ان اقوال کو ذکر فرمایا ہے اور بہت سے فقہاء نے ان سے نقل کیا ہے۔ پہلا قول یہ ہے کہ اس وعدہ کے مطابق فیصلہ کر دیا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1072-islaam-or-jadeed-muashi-masail-vol-4",
+      "mjbz_id": "1072",
+      "title": {
+        "ur": "اسلام اور جدید معاشی مسائل (جلد چہارم: مخصوص اشیاء کی خرید و فروخت اور اُن کے احکام)",
+        "en": "Islam and Modern Economic Issues (Volume 4: Buying and Selling of Specific Items and Their Rulings)",
+        "ar": "الإسلام والقضايا الاقتصادية المعاصرة المجلد الرابع بيع أشياء مخصوصة وشراؤها وأحكامها",
+        "ro": "Islam aur Jadeed Muashi Masail (Jild Chaharum: Makhsoos Ashya ki Kharid o Farokht aur Un ke Ahkam)"
+      },
+      "author": {
+        "ur": "شیخ الاسلام جسٹس (ر) مولانا محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani",
+        "ar": "شيخ الاسلام جستس (ر) مولانا محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani"
+      },
+      "honorific_status": "living (حفظہ اللہ / Hafizahullah)",
+      "publisher": "ادارہ اسلامیات پبلشرز، بک سیلرز، ایکسپورٹرز",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلام اور جدید معاشی مسائل",
+      "series": "اسلام اور جدید معاشی مسائل",
+      "vol_num": 4,
+      "page_count": 185,
+      "recovered_pages": 185,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 3,
+      "toc_entries": 122,
+      "page_offset": 1,
+      "total_chars": 321212,
+      "total_words": 71459,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1072-islaam-or-jadeed-muashi-masail-vol-4",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part04.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اسلام اور جدید معاشی مسائل جلد چہارم مخصوص اشیاء کی خرید و فروخت اور اُن کے احکام ۴ شیخ الاسلام جسٹس (ر) مولانا محمد تقی عثمانی دامت برکاتہم ادارہ اسلامیات پبلشرز، بک سیلرز، ایکسپورٹرز"
+        },
+        {
+          "page": 39,
+          "excerpt": "اسلام اور جدید معاشی مسائل\t۳۸\tجلد چہارم - مخصوص اشیاء کی خرید و فروخت  يقول وهو بمكة عام الفتح: ((إن الله ورسوله حرم بيع الخمر والميتة والخنزير والأصنام))۔ فقيل: يا رسول الله صلى الله عليه وسلم، أرأيت شحوم الميتة فإنها يطلى بها السفن ويدهن"
+        },
+        {
+          "page": 75,
+          "excerpt": "اسلام اور جدید معاشی مسائل 74 جلد چہارم ۔ مخصوص اشیاء کی خرید و فروخت امام شافعی رحمہ اللہ کا مذہب امام شافعی فرماتے ہیں کہ ظافر یعنی خالد کو حق حاصل ہے کہ اپنا دَین ہر حالت میں وصول کرے اور یہ جواز شافعیہ کے نزدیک مطلق ہے، مطلق کے معنی یہ"
+        },
+        {
+          "page": 111,
+          "excerpt": "نقصان کی تلافی خود اسی کو کرنی چاہیے۔ اور اس کی ذمہ داری کسی دوسرے پر عائد نہیں ہونی چاہئے کیونکہ شرط تو وہ خود لگا رہا ہے؟  جواب  شریعت ہمیشہ جب کوئی حکم لگاتی ہے تو متعاقدین کے نفع کو دیکھتی ہے کہ کسی فریق کے ساتھ کوئی زیادتی تو نہیں ہو ر"
+        },
+        {
+          "page": 147,
+          "excerpt": "ساتھ اجازت دی ہے۔ امام شافعی کے بھی دو قول ہیں لیکن صحیح قول یہ ہے کہ جائز نہیں۔ امام احمد بن حنبل کے ہاں بھی بالکل جائز نہیں، البتہ دین کا حوالہ جائز ہے۔  حوالہ اور دین میں فرق  سوال یہ پیدا ہوتا ہے کہ دونوں میں فرق کیا ہے؟ مثلاً میرے پاس"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1073-islaam-or-jadeed-muashi-masail-vol-5",
+      "mjbz_id": "1073",
+      "title": {
+        "ur": "اسلام اور جدید معاشی مسائل (جلد پنجم: اسلامی بنکاری اور دورِ حاضر میں اِس کی عملی شکل)",
+        "en": "Islam and Modern Economic Issues, Vol. 5: Islamic Banking and Its Practical Form in the Modern Era",
+        "ar": "الإسلام والقضايا الاقتصادية المعاصرة (المجلد الخامس: المصرفية الإسلامية وتطبيقها العملي في العصر الحاضر)",
+        "ro": "Islam aur Jadeed Maashi Masail (Jild Panjum: Islami Bankari aur Daur-e-Hazir mein Is ki Amali Shakl)"
+      },
+      "author": {
+        "ur": "شیخ الاسلام جسٹس (ر) مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "شيخ الاسلام جستس (ر) مولانا مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "/",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلام اور جدید معاشی مسائل",
+      "series": "اسلام اور جدید معاشی مسائل",
+      "vol_num": 5,
+      "page_count": 273,
+      "recovered_pages": 273,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 16,
+      "toc_entries": 132,
+      "page_offset": 1,
+      "total_chars": 464257,
+      "total_words": 102305,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1073-islaam-or-jadeed-muashi-masail-vol-5",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part06.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اسلام اور جدید معاشی مسائل  جلد پنجم اِسلامی بنکاری اور دورِ حاضر میں اِس کی عملی شکل ۵  شیخ الاسلام جسٹس (ر) مولانا محمد تقی عثمانی دامت برکاتہم  ادارہ اسلامیات پبلشرز، بک سیلرز، ایکسپورٹرز"
+        },
+        {
+          "page": 56,
+          "excerpt": "اسلام اور جدید معاشی مسائل\t۵۵\tجلد پنجم ۔ اسلامی بینکاری اور دورِ حاضر ممانعت کا کوئی خاص حکم نہیں ہے۔ اس کا یہ مطلب بھی ہو سکتا ہے کہ عامل شریک (Working Partner) نے کاروبار کے اثاثوں میں تمویل کنندہ کے حصہ کو خرید لیا ہے، اور اس کے حصے کے ث"
+        },
+        {
+          "page": 108,
+          "excerpt": "اسلام اور جدید معاشی مسائل ۱۰۷ جلد پنجم۔ اسلامی بینکاری اور دورِ حاضر  معاوضہ ادا کرنے کی مذکورہ بالا تجویز اسی نقطۂ نظر کے مشابہ ہے۔ اس پر یہ کہا جا سکتا ہے کہ مذکورہ تجویز زمانۂ جاہلیت کے اس عمل سے اصولی طور پر مختلف ہے، اس لئے کہ معاوضے"
+        },
+        {
+          "page": 164,
+          "excerpt": "اسلام اور جدید معاشی مسائل ۱۶۳ جلد پنجم۔ اسلامی بینکاری اور دورِ حاضر  ہوئے اختیار کے تحت ہی کام کر رہی ہے۔ مزید برآں یہ کہ جب کسی کمپنی کی تمویل سودی بنیادوں پر کی جاتی ہے تو اس کے کاروبار میں لگائے گئے فنڈز خالص نہیں رہتے، اسی طرح کمپنی ا"
+        },
+        {
+          "page": 219,
+          "excerpt": "کر دی یا کرایہ پر دے دیا تو اس صورت میں بائع اور آجر حرام کام پر اعانت کرنے والے ہو جائیں گے۔ اور اگر وہ سبب قریب نہیں ہے بلکہ سبب بعید ہے کہ موجودہ صورت میں اس سے معصیت صادر نہیں ہو سکتی بلکہ اس کے ذریعہ معصیت کو انجام دینے کے لئے اس میں ت"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1105-islaami-bankari-or-gharar",
+      "mjbz_id": "1105",
+      "title": {
+        "ur": "اسلامی بینکاری اور غرر",
+        "en": "Islamic Banking and Gharar (Uncertainty)",
+        "ar": "المصرفية الإسلامية والغرر",
+        "ro": "Islami Bankari aur Gharar"
+      },
+      "author": {
+        "ur": "ڈاکٹر مولانا مفتی اعجاز احمد صمدانی",
+        "en": "Dr. Maulana Mufti Ijaz Ahmad Samdani",
+        "ar": "داكتر مولانا مفتي اعجاز احمد صمداني",
+        "ro": "Dr. Maulana Mufti Ijaz Ahmad Samdani"
+      },
+      "honorific_status": "living (حفظہ اللہ / Hafizahullah)",
+      "publisher": "-",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلامی بینکنگ",
+      "series": "",
+      "vol_num": null,
+      "page_count": 112,
+      "recovered_pages": 112,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 1,
+      "toc_entries": 92,
+      "page_offset": 1,
+      "total_chars": 130065,
+      "total_words": 28228,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1105-islaami-bankari-or-gharar",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَأْكُلُوا أَمْوَالَكُمْ بَيْنَكُمْ بِالْبَاطِلِ القرآن  اسلامی بینکاری اور غَرَر (Uncertainty)  تالیف ڈاکٹر مولانا اعجاز احمد صمدانی اُستاذ جامعہ دارالعلوم کراچی  ادارہ اسلامیات کراچی - لاہور"
+        },
+        {
+          "page": 24,
+          "excerpt": "اسلامی بینکاری اور غرر ۲۳  جس طرح حسی قبضے (Physical Possession) کے بعد سامان آگے فروخت کرنا جائز ہے، اسی طرح حکمی قبضے (Contructive Possession) کے بعد بھی سامان آگے فروخت کیا جا سکتا ہے۔  ۲) دوسری صورت: مبیع (Subject Matter) کی سپردگی غیر"
+        },
+        {
+          "page": 46,
+          "excerpt": "بیعانہ لینے کی اجازت دی ہے البتہ اس کے ساتھ یہ بھی کہا ہے کہ بہتر یہ ہے کہ عقد نہ ہونے پر بینک کو دوسری جگہ سامان بیچنے کی صورت میں اگر کوئی حقیقی نقصان ہوا ہو تو صرف اس حد تک بیعانہ کی رقم اپنے پاس رکھ لے، زائد رقم کلائنٹ کو واپس کر دے اور"
+        },
+        {
+          "page": 68,
+          "excerpt": "مکان کرائے پر دینا۔ جبکہ اجارہ تمویلیہ (Finanacial Lease) دراصل ایک قانونی حیلہ کے طور پر وجود میں آیا ہے جس میں بینک یا مالیاتی ادارے کے پیش نظر تمویل (Finance) ہوتی ہے اور اجارہ کو بطور ڈھال استعمال کیا جاتا ہے یہ اجارہ ایک مخصوص مدّت مثل"
+        },
+        {
+          "page": 90,
+          "excerpt": "مشارکہ کی اس صورت پر غور کرنے سے معلوم ہوتا ہے کہ اس میں دو عقد ساتھ ساتھ چل رہے ہوتے ہیں ایک اجارہ کا عقد جسکی وجہ سے کلائنٹ بینک کو کرایہ ادا کرتا ہے دوسرے بیع کا عقد جس کی وجہ سے کلائنٹ بینک سے اس کے مملوکہ حصے (Units) خریدتا رہتا ہے اور"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1103-islaami-bankari",
+      "mjbz_id": "1103",
+      "title": {
+        "ur": "اسلامی بینکاری: تاریخ و پس منظر اور غلط فہمیوں کا ازالہ",
+        "en": "Islamic Banking: History, Background, and Removal of Misconceptions",
+        "ar": "المصرفية الإسلامية التاريخ والخلفية وإزالة سوء الفهم",
+        "ro": "Islaami Bankari: Tarikh o Pas-e-Manzar aur Ghalat Fehmiyon ka Izala"
+      },
+      "author": {
+        "ur": "مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "الافنان، کراچی",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلامی بینکنگ",
+      "series": "",
+      "vol_num": null,
+      "page_count": 97,
+      "recovered_pages": 97,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 1,
+      "toc_entries": 61,
+      "page_offset": 1,
+      "total_chars": 132248,
+      "total_words": 28156,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1103-islaami-bankari",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اسلامی بینکاری تاریخ و پس منظر اور غلط فہمیوں کا ازالہ  خطاب شیخ الاسلام حضرت مولانا مفتی محمد تقی عثمانی صاحب مدظلہ  الافنان صفورہ چوک کرن ہسپتال روڈ بالمقابل پی ایس او پمپ اسکیم نمبر ۳۳ یونیورسٹی روڈ، کراچی"
+        },
+        {
+          "page": 20,
+          "excerpt": "۱۹ | اسلامی بینکاری  رہے۔ ان کے اندر کوئی تبدیلی رونما نہیں ہوئی۔  سرکاری سے نجی کی طرف: اسی دوران یہ آواز اُٹھی کہ اگر حکومتی سطح پر ادارے قائم نہیں ہو رہے تو کم از کم نجی اور پرائیویٹ سیکٹر میں اور غیر سرکاری سطح پر کچھ ادارے قائم کیے جائ"
+        },
+        {
+          "page": 38,
+          "excerpt": "۳۷ | اسلامی بینکاری  اس کا مطلب یہ ہے کہ صرف وہی [شرکت و مضاربت] جائز ہیں۔ باقی سب [مرابحہ، اجارہ وغیرہ] ناجائز ہیں۔ میرا مقصد کم از کم یہ نہیں ہے۔ میں دوسرے طریقوں کو بھی حدود و قیود کے ساتھ جائز سمجھتا ہوں اور اس سے بدرجہا بہتر سمجھتا ہوں"
+        },
+        {
+          "page": 56,
+          "excerpt": "اسلامی بینکاری ۵۵  شروع میں ہی لکھ دیا تھا کہ اس میں بعض مسائل ایسے ہیں جو نئے ہیں اور انہیں اہلِ علم کے غور و فکر کے لیے پیش کر رہا ہوں۔ میری جس کتاب کا ترجمہ مولانا زاہد صاحب نے کیا ہے [اسلامی بینکاری کی بنیادیں] اس کے شروع میں بھی میں نے"
+        },
+        {
+          "page": 76,
+          "excerpt": "اسلامی بینکاری ۷۵  رہا۔ کم از کم تین کتابیں اس موضوع پر لکھی ہیں اور تین مرتبہ علمائے کرام کے سامنے یہ مسائل پیش کرنے کے لیے دارالعلوم میں مفصل کورس منعقد کیے ہیں جن میں دارالعلوم سے باہر کے علمائے کرام کو بھی دعوت دی گئی اور کراچی وبیرون ک"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1106-islaami-bankon-men-raij-murabaha-ka-tareeq-kaar",
+      "mjbz_id": "1106",
+      "title": {
+        "ur": "اسلامی بینکوں میں رائج مرابحہ کا طریقِ کار",
+        "en": "Procedure of Murabaha Practiced in Islamic Banks",
+        "ar": "الاجراءات العملية للمرابحة في البنوك الاسلامية",
+        "ro": "Islami Bankon Mein Raij Murabaha Ka Tareeq-e-Kaar"
+      },
+      "author": {
+        "ur": "ڈاکٹر مولانا اعجاز احمد صمدانی حفظہ اللہ",
+        "en": "Dr. Maulana Ijaz Ahmad Samdani Hafizahullah",
+        "ar": "داكتر مولانا اعجاز احمد صمداني حفظه الله",
+        "ro": "Dr. Maulana Ijaz Ahmad Samdani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "ادارہ اسلامیات کراچی، لاہور",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلامی بینکنگ",
+      "series": "",
+      "vol_num": null,
+      "page_count": 145,
+      "recovered_pages": 145,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 9,
+      "toc_entries": 81,
+      "page_offset": 1,
+      "total_chars": 148177,
+      "total_words": 31506,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1106-islaami-bankon-men-raij-murabaha-ka-tareeq-kaar",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part02.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اسلامی بینکوں میں رائج مُرابَحہ کا طریقِ کار  تحریر ڈاکٹر مولانا اعجاز احمد صمدانی اُستاذ جامعہ دارالعلوم کراچی  ادارہ اسلامیات کراچی، لاہور"
+        },
+        {
+          "page": 30,
+          "excerpt": "۲۹ اسلامی بینکوں میں رائج مرابحہ کا طریقہ کار  تفصیلی جائزہ"
+        },
+        {
+          "page": 58,
+          "excerpt": "اسلامی بینکوں میں رائج مرابحہ کا طریقہ کار ۵۷  اور کلائنٹ باہمی رضامندی سے اس میں کوئی تبدیلی کرنا چاہیں تو اس کی بھی گنجائش ہے۔  اگر بینک کو سپلائر سے کوئی Rebate ملے تو وہ کلائنٹ کو بھی ملے گا، اس کے برعکس اگر کچھ حقیقی اخراجات بعد میں مع"
+        },
+        {
+          "page": 89,
+          "excerpt": "(Part-III) BANK'S ACCEPTANCE  We have accepted your offer and have sold the above-mentioned Goods to you on the following terms and conditions. 1) The Purchase Price is Pak Rs. ____________ (Rupees _______________ only) comprising cost incu"
+        },
+        {
+          "page": 119,
+          "excerpt": "بروقت ادائیگی نہ کی تو وہ اتنی رقم صدقہ کریگا“۔  یہ التزام بھی اس اعتبار سے لازمی ہے کہ اگر وہ اسلامی بینک سے معاملہ کرنا چاہتا ہے تو اس کے لئے ضروری ہے کہ وہ یہ التزام کرے لیکن اس اعتبار سے لازمی نہیں ہے کہ اسے اختیار ہے کہ وہ مذکورہ شرط ق"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1104-islaami-bankari-ki-bunyaden",
+      "mjbz_id": "1104",
+      "title": {
+        "ur": "اسلامی بینکاری کی بنیادیں: ایک تعارف",
+        "en": "Foundations of Islamic Banking: An Introduction",
+        "ar": "أسس المصرفية الإسلامية: مقدمة",
+        "ro": "Islami Bankari ki Bunyaden: Aik Taaruf"
+      },
+      "author": {
+        "ur": "جسٹس (ر) مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "جستس (ر) مولانا مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "مکتبہ العارفی، جامعہ اسلامیہ امدادیہ فیصل آباد",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلامی بینکنگ",
+      "series": "",
+      "vol_num": null,
+      "page_count": 271,
+      "recovered_pages": 271,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 103,
+      "page_offset": 1,
+      "total_chars": 330752,
+      "total_words": 73243,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1104-islaami-bankari-ki-bunyaden",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part04.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اسلامی بینکاری کی بنیادیں ایک تعارف  انگریزی تصنیف: شیخ الاسلام حضرت مولانا مفتی جسٹس محمد تقی عثمانی مدظلہ العالی  اردو ترجمہ: مولانا محمد زاہد نائب مہتمم جامعہ اسلامیہ امدادیہ فیصل آباد  مکتبہ العارفی جامعہ اسلامیہ امدادیہ فیصل آباد"
+        },
+        {
+          "page": 55,
+          "excerpt": "54 مشارکہ اور مضاربہ کا اجتماع : عام حالات میں یہی تصور کیا جاتا ہے کہ مضارب نے مضاربہ میں کوئی سرمایہ نہیں لگایا، وہ صرف مینجمنٹ کا ذمہ دار ہے جبکہ سرمایہ سارا رب المال کی طرف سے ہوتا ہے، لیکن ایسی صورت حال بھی ہو سکتی ہے کہ مضارب بھی اپنا"
+        },
+        {
+          "page": 109,
+          "excerpt": "108 بیچ سکتا ہے، لیکن وہ تنہا جوتے بطور مرابحہ نہیں بیچ سکتا، اس لئے کہ صرف جوتوں کی لاگت متعین نہیں کی جا سکتی، اگر وہ صرف جوتے ہی بیچنا چاہتا ہے تو انہیں لاگت اور اس پر نفع کے حوالے کے بغیر ایک لگی بندھی قیمت پر بیچنا ہوگا۔ مرابحہ بطور طر"
+        },
+        {
+          "page": 163,
+          "excerpt": "ملوث ہوتی ہیں لیکن ان کی فارورڈ سیل ہوتی ہے یعنی مستقبل کی طرف مضاف بیع، یا سودا خود حاصل کئے بغیر بیع (Short Sale) ہوتی ہے اور یہ دونوں شرعاً ناجائز ہیں، حتیٰ کہ اگر یہ معاملے حاضر سودوں تک بھی محدود رہیں تب بھی یہ مرابحہ کے اسلامی اصولوں"
+        },
+        {
+          "page": 217,
+          "excerpt": "معاہدے کی بھی مخالفت کرے گا اور نفع (Dividend) کے اتنے حصے کو وہ اپنے استعمال میں نہیں لائے گا تو یہ بات کیسے کہی جا سکتی ہے کہ اس نے سودی معاملے کی اجازت دی ہے اور اس معاملے کو اس کی طرف منسوب کیسے کیا جا سکتا ہے۔ اس طرح کی کمپنی کے معاملا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2814-ghair-soodi-bankari",
+      "mjbz_id": "2814",
+      "title": {
+        "ur": "غیر سودی بینکاری",
+        "en": "Interest-Free Banking (Ghair Soodi Bankari)",
+        "ar": "المصرفية اللاربوية",
+        "ro": "Ghair Soodi Bankari"
+      },
+      "author": {
+        "ur": "مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "Maktaba Ma'ariful Quran, Karachi",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلامی بینکنگ",
+      "series": "",
+      "vol_num": null,
+      "page_count": 380,
+      "recovered_pages": 380,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 57,
+      "page_offset": 0,
+      "total_chars": 492830,
+      "total_words": 105424,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-2814-ghair-soodi-bankari",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part04.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "غیر سُودی بینکاری مُتعلّقہ فقہی مسائل کی تحقیق اور اشکالات کا جائزہ  مُفتی محمد تقی عُثمانی  مکتبہ معارف القرآن کراچی (Quranic Studies Publishers)"
+        },
+        {
+          "page": 76,
+          "excerpt": "تسلیم نہیں، ان دونوں کا اپنا رواج پذیر ہونا اور کارآمد ہونا محض ”حیلہ“ ہے، اگر ہم حیلوں کے لئے بھی تصحیحِ عقد اور توسّع کا سہارا لیں تو یہ بھکاری سے بھیک مانگنے کے مترادف ہوگا۔ جس طرح یہ بات قابلِ تسلیم ہے کہ اِجارہ اور مرابحہ کو بطور ”حیلہ"
+        },
+        {
+          "page": 151,
+          "excerpt": "۱۵۱ غیر سودی بینکاری ”بیع کا معاہدہ کرنا یعنی بیچا نہیں، مگر بیچنے کا اقرار کر لیا، اور خریدا نہیں، مگر خریدنے کا اقرار کر لیا، اور دونوں اپنے اپنے قول و قرار کے پابند ہو گئے، نہ اس میں بیع ختم کی جاتی ہے کہ مبیع کا موجود و مقدار کا معلوم ہ"
+        },
+        {
+          "page": 226,
+          "excerpt": "غیر سودی بینکاری   ۲۲۶  ہوتی، بلکہ اگر گاہک کو بیچنے سے پہلے اُس کی تعدی کے بغیر وہ چیز ہلاک ہو گئی تو گاہک پر اُس کا کوئی تاوان نہیں آتا، کیونکہ آرڈر فارم کی عبارت میں صاف صاف مذکور ہے کہ گاہک صرف اُس صورت میں حقیقی نقصان کی ذمہ داری لے رہ"
+        },
+        {
+          "page": 301,
+          "excerpt": "میں نے اپنے ایک مقالے ”المضاربة المشتركة“ میں واضح کی ہے جو میری کتاب ”بحوث فى قضايا فقهية معاصرة“ کی دوسری جلد میں شائع ہوا ہے۔ چنانچہ غیر سودی بینکوں میں جہاں مضاربت کی بنیاد پر لوگوں کے پیسے رکھے جاتے ہیں، اسی اصول پر عمل ہوتا ہے کہ صرف"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2815-hamara-maashi-nizam",
+      "mjbz_id": "2815",
+      "title": {
+        "ur": "ہمارا معاشی نظام",
+        "en": "Our Economic System",
+        "ar": "نظامنا الاقتصادي",
+        "ro": "Hamara Maashi Nizam"
+      },
+      "author": {
+        "ur": "مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "مکتبہ دارالعلوم کراچی",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلامی بینکنگ",
+      "series": "",
+      "vol_num": null,
+      "page_count": 176,
+      "recovered_pages": 176,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 12,
+      "toc_entries": 18,
+      "page_offset": 1,
+      "total_chars": 273123,
+      "total_words": 60492,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-2815-hamara-maashi-nizam",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part02.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "ہمارا معاشی نظام  محمد تقی عثمانی  مکتبہ دارالعلوم کراچی"
+        },
+        {
+          "page": 38,
+          "excerpt": "۳۷ فقید المثال واقعات ملتے ہیں ان کا بنیادی سبب یہی خدا کا خوف اور آخرت کی فکر تھی جو قوم کے ہر ہر فرد کے رگ وپے میں سما گئی تھی، اگر آج پھر اس جذبے اور عقیدے کو نئی زندگی دی جائے تو حضرت عمر بن عبد العزیزؒ کا دور آج بھی لوٹ سکتا ہے۔  قلب و"
+        },
+        {
+          "page": 71,
+          "excerpt": "۷۰  غالباً اس تجویز کے بعض الفاظ سے غلط فہمی ہوئی ہے، ڈاکٹر صاحب کے علاوہ بھی بعض حضرات نے اس طرف توجہ دلائی ہے۔ اس لئے ہم حضرت مفتی صاحب مدظلہم کے صحیح منشاء کی تشریح کئے دیتے ہیں، دراصل اس تجویز میں جو بات کہی گئی ہے وہ صرف یہ ہے کہ اس وق"
+        },
+        {
+          "page": 105,
+          "excerpt": "۱۰۴  اس میں اپنا وقت اور روپیہ برباد کریں، خصوصاً جب کہ مقابلے پر کوئی بڑا زمیندار یا سرمایہ دار ہو تو ایک مظلوم عدالت تک پہنچنے کی ہمت بھی نہیں کر سکتا۔ اگر انصاف کے حصول میں یہ ناقابل برداشت دشواریاں بدستور برقرار رہیں تو بہتر سے بہتر قان"
+        },
+        {
+          "page": 140,
+          "excerpt": "میں اطلاعات ملی ہیں کہ ان کی رقموں کا ایک حصہ ان کھاتوں میں بھی جمع ہے۔ یہ بھی سننے میں آیا ہے کہ حکومت کو اسلامی نظریاتی کونسل کی تجاویز پر عملی نقطۂ نظر سے کچھ اشکالات ہیں، اس لئے ابھی تک ان پر عمل شروع نہیں کیا جا سکا، لیکن اس قسم کے اشک"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1107-jadeed-fiqhi-mabahis-vol-01",
+      "mjbz_id": "1107",
+      "title": {
+        "ur": "جدید فقہی مباحث (جلد اول)",
+        "en": "Jadeed Fiqhi Mabahis (Volume 1)",
+        "ar": "المباحث الفقهية المعاصرة (المجلد الاول)",
+        "ro": "Jadeed Fiqhi Mabahis (Jild Awwal)"
+      },
+      "author": {
+        "ur": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+        "en": "Maulana Mujahid-ul-Islam Qasmi Rahmatullahi Alayh",
+        "ar": "فضيلة الشيخ مجاهد الاسلام القاسمي رحمه الله",
+        "ro": "Maulana Mujahid-ul-Islam Qasmi Rahmatullahi Alayh"
+      },
+      "honorific_status": "deceased",
+      "publisher": "(Idaratul Quran wal Uloom al-Islamiya, Karachi)",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "series": "جدید فقہی مباحث",
+      "vol_num": 1,
+      "page_count": 433,
+      "recovered_pages": 433,
+      "blocked_pages": 0,
+      "blocked_page_numbers": [],
+      "blank_pages": 0,
+      "toc_entries": 63,
+      "page_offset": 19,
+      "total_chars": 683734,
+      "total_words": 150306,
+      "status": "complete",
+      "path_in_text_zip": "books/mj-1107-jadeed-fiqhi-mabahis-vol-01",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part08.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جلد ۱ جدید فقہی مباحث  * پگڑی * اعضاء کی پیوند کاری * ضبط تولید  بحث و تحقیق اسلامک فقہ اکیڈمی انڈیا زیر سرپرستی مولانا مجاہد الاسلام قاسمی صاحب رحمۃ اللہ علیہ  تاثرات مفکر اسلام حضرت مولانا سید ابوالحسن علی ندوی رحمۃ اللہ علیہ مفتی اعظم پا"
+        },
+        {
+          "page": 88,
+          "excerpt": "کے حقیقی کرایہ اور مروج کرایہ کی شرحوں میں جو فرق ہے، پگڑی کی رقم اس کو پورا کرنے کا ایک ذریعہ ہے۔ ہمیں حقیقی کرایہ اور مروجہ کرایہ کی اصطلاحات کی وضاحت بھی کرنا چاہیے۔ حقیقی کرائے سے ہماری مراد وہ کرایہ ہے جو زمین یا عمارت کو معاشی شے تصور"
+        },
+        {
+          "page": 174,
+          "excerpt": "اس میں تفصیل یہ ہے کہ اگر مالک مکان اور کرایہ دار کے درمیان جو مدت متعین ہوئی تھی وہ مکمل ہو گئی تو اس صورت میں کرایہ دار کا کسی اور کو مکان کرایہ پر دینا اور اس سے صاحب مکان کی اجازت کے بغیر پگڑی وصول کرنا، یا اس صورت میں خود مالک مکان سے"
+        },
+        {
+          "page": 260,
+          "excerpt": "مولانا مجیب اللہ ندوی : میرا خیال ہے کہ جو جز ایسا ہے کہ وہ انسان کے جسم میں جا کر تحلیل ہو جائے تو اس کا استعمال درست ہے اور جو جز نا قابل تحلیل ہے اس کا استعمال درست نہیں ۔  ڈاکٹر فضل الرحمن گنوری : میرا خیال ہے کہ ایک سوالنامہ مرتب کر کے"
+        },
+        {
+          "page": 346,
+          "excerpt": "تو اگر منع حمل کی عارضی اور وقتی تدبیروں سے یہ تقاضہ پورا نہ ہو سکے تو پھر ان دونوں صورتوں میں الضرورات تبیح المحظورات اور اہون البلیتین کے طور پر ان تدبیروں کے اختیار کرنے کی بھی اجازت دی جا سکتی ہے جس کا اثر دائمی اور مستقل منع حمل ہو۔  د"
+        }
+      ]
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-1157-fazilat-e-miswak-or-haqiqat-e-tooth-past",
+      "mjbz_id": "1157",
+      "title": {
+        "ur": "فضیلت مسواک اور حقیقت ٹوتھ پیسٹ",
+        "en": "The Virtue of Miswak and the Reality of Toothpaste",
+        "ar": "فضيلة السواك وحقيقة معجون الأسنان",
+        "ro": "Fazilat-e-Miswak aur Haqiqat-e-Toothpaste"
+      },
+      "author": {
+        "ur": "مولانا روح اللہ نقشبندی غفوری",
+        "en": "Maulana Roohullah Naqshbandi Ghafoori",
+        "ar": "مولانا روح الله نقشبندي غفوري",
+        "ro": "Maulana Roohullah Naqshbandi Ghafoori"
+      },
+      "honorific_status": "unknown",
+      "publisher": "دار الاشاعت، اردو بازار، ایم اے جناح روڈ، کراچی پاکستان",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 145,
+      "recovered_pages": 140,
+      "blocked_pages": 5,
+      "blocked_page_numbers": [
+        108,
+        109,
+        110,
+        111,
+        112
+      ],
+      "blank_pages": 0,
+      "toc_entries": 131,
+      "page_offset": 1,
+      "total_chars": 157359,
+      "total_words": 34953,
+      "status": "partial_recovered",
+      "path_in_text_zip": "partial_recovered/mj-1157-fazilat-e-miswak-or-haqiqat-e-tooth-past",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part02.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "مسواک کی فضیلت اور ٹوتھ پیسٹ کی حقیقت پر ایک ایمان افروز اور ایک لاجواب تحریر فضیلت مسواک اور حقیقت ٹوتھ پیسٹ تالیف مولانا روح اللہ نقشبندی غفوری دار الاشاعت کراچی"
+        },
+        {
+          "page": 29,
+          "excerpt": "۲۸ | فضیلت مسواک اور حقیقت ٹوتھ پیسٹ الیبس لیحرج و لا رطب لا تنزیل اور عالمگیری میں ہے کہ مناسب ہے کہ ہو مسواک کڑوے درختوں میں سے کیونکہ اس سے منہ کی بو اچھی ہوتی ہے اور دانت سخت ہوتے ہیں اور معدہ مضبوط ہوتا ہے اور چاہئے کہ ہو تر اور امداد"
+        },
+        {
+          "page": 57,
+          "excerpt": "فضیلت مسواک اور حقیقت ٹوتھ پیسٹ | ۵۶  ملا علی قاری فرماتے ہیں: مسواک کرنا بالاتفاق سنّت ہے اور امام داؤد ظاہری اس کے وجوب کے قائل ہیں۔ (مرقاة المفاتیح، ج ۲، ص ۴)  اکثر فقہاء کے نزدیک وضو کے وقت مسواک کرنا سنت ہے جب کہ شیخ الاسلام ابی بکر بن"
+        },
+        {
+          "page": 85,
+          "excerpt": "۸۴ فضیلت مسواک اور حقیقت ٹوتھ پیسٹ  سلسلہ میں علماء کرام کے ارشادات ناظرین کی خدمت میں پیش کئے جاتے ہیں: مفتی اعظم مفتی محمد شفیع علیہ الرحمہ فرماتے ہیں: مسواک کے بارے میں نبی کریم ﷺ سے جو صورت علی المواظبۃ ثابت ہے وہ یہی ہے کہ لکڑی سے مسوا"
+        },
+        {
+          "page": 118,
+          "excerpt": "فضیلت مسواک اور حقیقت ٹوتھ پیسٹ ۱۱۷ کرتے۔ ۲۔ اپنے نرم ریشوں کی وجہ سے مسواک دانتوں کو زرد ہونے سے بچاتی ہے بعد ان کی قدرتی چمک برقرار رکھتی ہے۔ ۳۔ مسواک مصنوعی ٹوتھ برش کے مقابلے میں لمبائی اور چوڑائی میں چھوٹی ہوتی ہے، لہٰذا اگر اسے زور دا"
+        }
+      ],
+      "reason": "blocked_copyright_filter"
+    },
+    {
+      "slug": "mj-2821-nifaaz-e-shariat-k-masaail",
+      "mjbz_id": "2821",
+      "title": {
+        "ur": "نفاذ شریعت اور اس کے مسائل",
+        "en": "Implementation of Shariah and Its Issues",
+        "ar": "تطبيق الشريعة ومسائلها",
+        "ro": "Nifaaz-e-Shariat aur Us ke Masaail"
+      },
+      "author": {
+        "ur": "مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "Maktaba Darul Uloom Karachi",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع",
+      "series": "",
+      "vol_num": null,
+      "page_count": 68,
+      "recovered_pages": 52,
+      "blocked_pages": 16,
+      "blocked_page_numbers": [
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "blank_pages": 0,
+      "toc_entries": 15,
+      "page_offset": -3,
+      "total_chars": 158944,
+      "total_words": 35259,
+      "status": "partial_recovered",
+      "path_in_text_zip": "partial_recovered/mj-2821-nifaaz-e-shariat-k-masaail",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "نِفَاذِ شَرِیعَت اور اُس کے مسائل مُحمّد تقی عُثمانی مکتبہ دارالعلوم کراچی"
+        },
+        {
+          "page": 11,
+          "excerpt": "۲۰ اخوت کو قوی سے قوی تر کرنے اور ریاست کے مسلم باشندوں کے درمیان عصبیت جاہلیہ کی بنیادوں پر نسلی، لسانی، علاقائی یا دیگر مادی امتیازات کے ابھرنے کی راہیں مسدود کر کے ملت اسلامیہ کی وحدت کے تحفظ و استحکام کا انتظام کرے۔ (۶) مملکت بلا امتیاز"
+        },
+        {
+          "page": 29,
+          "excerpt": "۵۶ غرض ”حدود آرڈیننس“ کے نفاذ کے ساتھ دوسرے انگریزی قوانین کے نفاذ اور بحیثیت مجموعی اسی نظام قانون کی عملداری سے دو عملی اور دورنگی کے بہت سے مظاہر روز مرہ سامنے آتے رہتے ہیں۔ (۵) اسلامی قانون کو مدون شکل میں نافذ کرنے کے سلسلے میں پانچواں"
+        },
+        {
+          "page": 39,
+          "excerpt": "۷۶ یہ مستحکم اجتماعی شعور پیدا کرنے کے بعد عوام کو جو کام بھی دیا جائے گا، خواہ وہ ان کی سابقہ زندگی کی نسبت کتنا اجنبی کیوں نہ ہو، وہ اسے ذوق و شوق اور جوش و خروش سے انجام دیں گے سخت سے سخت حالات کا خندہ پیشانی کے ساتھ مقابلہ کریں گے، اور"
+        },
+        {
+          "page": 57,
+          "excerpt": "۱۱۲ ”جمہوری آزادیوں“ کا وظیفہ سمجھے بوجھے بغیر اتنی کثرت سے پڑھا ہے کہ ”جمہوریت“ بذات خود ”خیر مطلق“ بن کر رہ گئی ہے، وہی ہمارے فکر و عمل کا آخری ہدف بنی ہوئی ہے، اسی کے قیام اور بحالی کے لئے ہم نے تن من کی بازی لگا رکھی ہے، اسی کو ہم نے ای"
+        }
+      ],
+      "reason": "blocked_copyright_filter"
+    },
+    {
+      "slug": "mj-1069-islaam-or-jadeed-muashi-masail-vol-1",
+      "mjbz_id": "1069",
+      "title": {
+        "ur": "اسلام اور جدید معاشی مسائل (جلد اوّل: تجارت کے فضائل و مسائل)",
+        "en": "Islam and Modern Economic Issues, Vol. 1: Virtues and Rulings of Trade",
+        "ar": "الإسلام والقضايا الاقتصادية المعاصرة، المجلد الأول: فضائل التجارة ومسائلها",
+        "ro": "Islam Aur Jadeed Muashi Masail (Jild Awwal: Tijarat Ke Fazail-o-Masail)"
+      },
+      "author": {
+        "ur": "شیخ الاسلام جسٹس (ر) مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "شيخ الاسلام جستس (ر) مولانا مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "/",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلام اور جدید معاشی مسائل",
+      "series": "اسلام اور جدید معاشی مسائل",
+      "vol_num": 1,
+      "page_count": 281,
+      "recovered_pages": 242,
+      "blocked_pages": 39,
+      "blocked_page_numbers": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        82,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        94
+      ],
+      "blank_pages": 9,
+      "toc_entries": 315,
+      "page_offset": 1,
+      "total_chars": 385402,
+      "total_words": 85601,
+      "status": "partial_recovered",
+      "path_in_text_zip": "partial_recovered/mj-1069-islaam-or-jadeed-muashi-masail-vol-1",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part05.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اِسلام اور جدید معاشی مسائل جلد اوّل تجارت کے فضائل و مسائل ۱ شیخ الاسلام جسٹس (ر) مولانا مفتی محمد تقی عثمانی دامت برکاتہم ادارہ اسلامیات (پبلشرز، بک سیلرز، ایکسپورٹرز)"
+        },
+        {
+          "page": 49,
+          "excerpt": "اسلام اور جدید معاشی مسائل | ۴۸ | جلد اوّل۔ تجارت کے فضائل اور مسائل  اختیار کیا جا سکتا ہے اور کس حد تک اس سے اجتناب ضروری ہے، یہ بات ذہنوں میں پوری طرح واضح نہیں ہے۔  قرآن و حدیث میں دنیا کی مذمت  ذہنوں میں تھوڑی سی الجھن اس لئے بھی پیدا"
+        },
+        {
+          "page": 135,
+          "excerpt": "اسلام اور جدید معاشی مسائل ۱۳۴ جلد اوّل۔ تجارت کے فضائل اور مسائل  پاس پیغام بھیجا تھا۔ الی فلانۃ امرأۃ الخ۔ فلانہ سے مراد ایک عورت جن کا سہل بن سعد رضی اللہ عنہ نے نام لیا تھا لیکن شاید یہ بھول گئے، اس واسطے ان کا ذکر نہیں کیا۔ ان مری غلام"
+        },
+        {
+          "page": 181,
+          "excerpt": "اسلام اور جدید معاشی مسائل ۱۸۰ جلد اوّل۔ تجارت کے فضائل اور مسائل  اس طلبِ حلال کے نتیجے میں اگر نمازیں ضائع ہو رہی ہیں تو اُن کو اس کی پرواہ نہیں، روزے چھوٹ رہے ہیں تو اُن کو اس کی پرواہ نہیں، حلال و حرام ایک ہو رہا ہے تو اُن کو اس کی پروا"
+        },
+        {
+          "page": 232,
+          "excerpt": "حضرت عائشہ رضی اللہ عنہا فرماتی ہیں، ان قوما یأتوننا باللحم، یعنی ایک قوم ہے جو ہمارے پاس گوشت لاتے ہیں۔ لا ندری اذکروا اسم اللہ علیہ ام لا، ہمیں پتہ نہیں کہ ذبح کرتے وقت اس جانور پر اللہ کا نام لیا یا نہیں لیا، یعنی چونکہ ہمیں معلوم نہیں ک"
+        }
+      ],
+      "reason": "blocked_copyright_filter"
+    },
+    {
+      "slug": "mj-1074-islaam-or-jadeed-muashi-masail-vol-6",
+      "mjbz_id": "1074",
+      "title": {
+        "ur": "اسلام اور جدید معاشی مسائل جلد ششم: سود اور اُس کا متبادل",
+        "en": "Islam and Modern Economic Issues, Vol. 6: Interest and Its Alternative",
+        "ar": "الاسلام والقضايا الاقتصادية المعاصرة المجلد السادس الربا وبديله",
+        "ro": "Islam Aur Jadid Maashi Masail Jild Shashum: Sood Aur Us Ka Mutabadil"
+      },
+      "author": {
+        "ur": "شیخ الاسلام جسٹس (ر) مولانا محمد تقی عثمانی حفظہ اللہ",
+        "en": "Shaikhul Islam Justice (R) Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "شيخ الاسلام جستس (ر) مولانا محمد تقي عثماني حفظه الله",
+        "ro": "Shaikhul Islam Justice (R) Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "ادارہ اسلامیات پبلشرز، بک سیلرز، ایکسپورٹرز، لاہور، پاکستان",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلام اور جدید معاشی مسائل",
+      "series": "اسلام اور جدید معاشی مسائل",
+      "vol_num": 6,
+      "page_count": 377,
+      "recovered_pages": 367,
+      "blocked_pages": 10,
+      "blocked_page_numbers": [
+        333,
+        334,
+        335,
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342
+      ],
+      "blank_pages": 9,
+      "toc_entries": 140,
+      "page_offset": 1,
+      "total_chars": 681659,
+      "total_words": 146080,
+      "status": "partial_recovered",
+      "path_in_text_zip": "partial_recovered/mj-1074-islaam-or-jadeed-muashi-masail-vol-6",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part06.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اسلام اور جدید معاشی مسائل جلد ششم سود اور اُس کا متبادل ۶ شیخ الاسلام جسٹس (ر) مولانا محمد تقی عثمانی دامت برکاتہم ادارہ اسلامیات پبلشرز، بک سیلرز، ایکسپورٹرز"
+        },
+        {
+          "page": 75,
+          "excerpt": "ہے، وہ یہ ہے کہ ان قافلوں کا سرمایہ کبھی کسی تنہا فرد کا نہیں ہوتا تھا، بلکہ وہ مختلف خاندانوں کے تاجروں سے تعلق رکھتا تھا، یا ایسے افراد جو بذاتِ خود مال دار تھے، یا انہوں نے دوسروں سے سرمایہ قرض لیا تھا اور پھر اس سرمایہ کو ان قافلوں میں"
+        },
+        {
+          "page": 146,
+          "excerpt": "to retire debt, and is not applied towards the reduction of the PSBR.\" Perhaps, indeed, the Western world has been gravitating toward islamic principles of finance without knowing it over the last three decades.(1)  ترجمہ: اگرچہ تمسکات (بان"
+        },
+        {
+          "page": 219,
+          "excerpt": "اسلام اور جدید معاشی مسائل ۲۱۸ جلد ششم ۔ سود اور اُس کا متبادل کاری کے مطابق مرتب کرنے کی بھی بھرپور کوشش کی جائے۔ (10) حسبِ ذیل قوانین کو تعلیماتِ اسلامی کے منافی قرار دیا گیا ہے، اس لئے 31 مارچ 2000ء سے انہیں کالعدم قرار دیا جارہا ہے: (1)"
+        },
+        {
+          "page": 293,
+          "excerpt": "اسلام اور جدید معاشی مسائل\t۲۹۲\tجلد ششم - سود اور اُس کا متبادل  تھی اور اس کے بنانے کے جو طریقے رائج تھے وہ سب بدل گئے مگر چونکہ حقیقت نہیں بدلی اس لئے حکم بھی نہیں بدلا، وہ بدستور حرام رہی۔ ”اَلْفَحْشَاءُ“ (بدکاری) کی صورتیں اس زمانے میں ک"
+        }
+      ],
+      "reason": "blocked_copyright_filter"
+    },
+    {
+      "slug": "mj-1075-islaam-or-jadeed-muashi-masail-vol-7",
+      "mjbz_id": "1075",
+      "title": {
+        "ur": "اسلام اور جدید معاشی مسائل جلد ہفتم: اسلام کا معاشی نظام",
+        "en": "Islam and Modern Economic Issues, Vol. 7: The Economic System of Islam",
+        "ar": "الإسلام والقضايا الاقتصادية المعاصرة المجلد السابع: النظام الاقتصادي في الإسلام",
+        "ro": "Islam Aur Jadid Maashi Masail Jild Haftum: Islam Ka Maashi Nizam"
+      },
+      "author": {
+        "ur": "شیخ الاسلام جسٹس (ر) مولانا محمد تقی عثمانی حفظہ اللہ",
+        "en": "Shaikhul Islam Justice (R) Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "شيخ الاسلام جستس (ر) مولانا محمد تقي عثماني حفظه الله",
+        "ro": "Shaikhul Islam Justice (R) Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "ادارہ اسلامیات پبلشرز، بک سیلرز، ایکسپورٹرز، لاہور، پاکستان",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلام اور جدید معاشی مسائل",
+      "series": "اسلام اور جدید معاشی مسائل",
+      "vol_num": 7,
+      "page_count": 305,
+      "recovered_pages": 295,
+      "blocked_pages": 10,
+      "blocked_page_numbers": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100
+      ],
+      "blank_pages": 17,
+      "toc_entries": 232,
+      "page_offset": 1,
+      "total_chars": 480297,
+      "total_words": 104740,
+      "status": "partial_recovered",
+      "path_in_text_zip": "partial_recovered/mj-1075-islaam-or-jadeed-muashi-masail-vol-7",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part06.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اِسلام اور جدید معاشی مسائل جلد ہفتم اسلام کا معاشی نظام ۷ شیخ الاسلام جسٹس (ر) مولانا محمد تقی عثمانی دامت برکاتہم ادارہ اسلامیات پبلشرز، بک سیلرز، ایکسپورٹرز"
+        },
+        {
+          "page": 69,
+          "excerpt": "اجرتوں کا تعین تمام تر حکومت کرتی تھی، اس لئے اس تعین میں ایک عام مزدور کو کوئی دخل نہیں تھا اور اگر اس کو اجرت کا یہ تعین غیر منصفانہ محسوس ہوتا تو اس کے خلاف چارہ جوئی کی بھی کوئی گنجائش نہیں تھی۔ سرمایہ دارانہ نظام میں کم از کم یہ ہوتا ہ"
+        },
+        {
+          "page": 136,
+          "excerpt": "اسلام اور جدید معاشی مسائل ۱۳۵ جلد ہفتم ۔ اسلام کا معاشی نظام  شریعت کے خلاف ہے، کتاب و سنت اور امت کے چودہ سو سالہ تعامل میں اس کی کوئی نظیر نہیں ملتی، البتہ موجودہ حالات میں مندرجہ ذیل اقدامات ایسے ہیں جن کے ذریعہ بڑی بڑی زمینیں خود بخود"
+        },
+        {
+          "page": 190,
+          "excerpt": "اسلام اور جدید معاشی مسائل ۱۸۹ جلد ہفتم ۔ اسلام کا معاشی نظام  صافی مالیت  اثاثوں میں سے ذمہ داریاں منہا کر کے جو باقی بچے اس کو ”صافی مالیت“ ”المالية الصافية“ (Net Worth) کہتے ہیں۔ یہی مالیت دراصل حصہ داروں کی ملکیت ہوتی ہے۔  نفع، نقصان کا"
+        },
+        {
+          "page": 247,
+          "excerpt": "خریدے یا سرکاری اداروں کو قرضہ فراہم کرے، جیسے پی، آئی، اے، واپڈا، اسٹیل ملز وغیرہ۔ ”سقف الاعتماد“ مقرر کرنے میں کئی عوامل کا دخل ہوتا ہے۔ مثلاً کبھی کسی خاص شعبے مثلاً زراعت یا صنعت وغیرہ میں زیادہ تمویل مطلوب ہوتی ہے تو بینکوں کا رخ ادھر"
+        }
+      ],
+      "reason": "blocked_copyright_filter"
+    },
+    {
+      "slug": "mj-1076-islaam-or-jadeed-muashi-masail-vol-8",
+      "mjbz_id": "1076",
+      "title": {
+        "ur": "اسلام اور جدید معاشی مسائل (جلد ہشتم: اراضی کا اسلامی نظام)",
+        "en": "Islam and Modern Economic Issues, Vol. 8: Islamic Land Tenure System",
+        "ar": "الإسلام والقضايا الاقتصادية المعاصرة (المجلد الثامن: النظام الإسلامي للأراضي)",
+        "ro": "Islam aur Jadeed Maashi Masail (Jild Hashtum: Arazi ka Islami Nizam)"
+      },
+      "author": {
+        "ur": "شیخ الاسلام جسٹس (ر) مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+        "en": "Mufti Muhammad Taqi Usmani Hafizahullah",
+        "ar": "شيخ الاسلام جستس (ر) مولانا مفتي محمد تقي عثماني حفظه الله",
+        "ro": "Mufti Muhammad Taqi Usmani Hafizahullah"
+      },
+      "honorific_status": "living",
+      "publisher": "/",
+      "subcat": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/اسلام اور جدید معاشی مسائل",
+      "series": "اسلام اور جدید معاشی مسائل",
+      "vol_num": 8,
+      "page_count": 368,
+      "recovered_pages": 259,
+      "blocked_pages": 109,
+      "blocked_page_numbers": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        300
+      ],
+      "blank_pages": 4,
+      "toc_entries": 61,
+      "page_offset": 1,
+      "total_chars": 436889,
+      "total_words": 90807,
+      "status": "partial_recovered",
+      "path_in_text_zip": "partial_recovered/mj-1076-islaam-or-jadeed-muashi-masail-vol-8",
+      "webp_zip_part": "books_fiqh_usul_batch_03_of_11_webps_part07.zip",
+      "has_cover_thumb": true,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اِسلام اور جدید معاشی مسائل جلد ہشتم اراضی کا اسلامی نظام ۸ شیخ الاسلام جسٹس (ر) مولانا محمد تقی عثمانی دامت برکاتہم ادارہ اسلامیات پبلشرز، بک سیلرز، ایکسپورٹرز"
+        },
+        {
+          "page": 136,
+          "excerpt": "مطابق فائدہ اٹھاتا ہے، فائدہ اٹھانے کے طریقے مختلف ہیں کوئی کسی قطعہ زمین کا مالک بن کر اس سے فائدہ اٹھا رہا ہے، کوئی کرایہ دار یا کاشتکار کی حیثیت میں فائدہ اٹھا رہا ہے، کوئی زمین پر چل کر فائدہ اٹھا رہا ہے، غرض مخلوق کا ہر فرد، خواہ وہ ان"
+        },
+        {
+          "page": 199,
+          "excerpt": "”تقسیم رقبہ شاملات دیہہ کی حسب حصص جدی مندرجہ ذیل بندوبست کے ہوگی“۔ اس جملے کا مطلب یہ ہے کہ فی الحال تو شاملات کا پورا علاقہ ”مالکان دیہہ“ کی مشترک ملکیت ہے لیکن جب کبھی ”مالکان دیہہ“ اس علاقے کو تقسیم کر کے اپنا اپنا حصہ الگ کرنا چاہیں گے"
+        },
+        {
+          "page": 250,
+          "excerpt": "حقدارانِ شفعہ میں ترتیب ۷۵۔ دوسرا تنقیح طلب مسئلہ یہ تھا کہ شفعہ کے تین حقداروں کے درمیان اسلامی فقہ میں جو ترتیب رکھی گئی ہے، کہ پہلا حق شریک کا ہے، دوسرا اس شخص کا جو متعلقہ جائیداد کے حقوق میں شریک ہو، اور تیسرا اس شخص کا جو پڑوسی ہو، آی"
+        },
+        {
+          "page": 318,
+          "excerpt": "رأيت الليلة رجلين اتيانى... الخ (رواہ البخاری کتاب البيوع ۲۰۸۵): (۶)۲۶۶ رأيت الذين يشترون الطعام... الخ (رواہ البخاری کتاب البيوع ۲۱۳۱): (۴)۸۸ رأيت ليلة اسرى بى لما... الخ (رواہ احمد): (۶)۲۷۴ رأيت عبد اللہ بن ابی اوفیٰ فی السوق... الخ (رواہ"
+        }
+      ],
+      "reason": "blocked_copyright_filter"
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

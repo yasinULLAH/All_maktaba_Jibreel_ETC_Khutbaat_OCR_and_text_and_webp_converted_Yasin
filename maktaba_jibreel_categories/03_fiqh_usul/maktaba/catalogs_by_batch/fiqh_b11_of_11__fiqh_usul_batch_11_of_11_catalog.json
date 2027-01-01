@@ -1,0 +1,360 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "FIQH_USUL_BATCH_11_OF_11",
+  "category_id": "03_fiqh_usul",
+  "category_urdu": "فقہ اور اصول فقہ",
+  "category_english": "Fiqh & Usul-ul-Fiqh",
+  "total_books": 7,
+  "complete_books": 6,
+  "partial_recovered_books": 1,
+  "excluded_books": 0,
+  "total_pages": 2753,
+  "transcribed_pages": 2752,
+  "blank_pages": 0,
+  "blocked_pages": 1,
+  "total_chars": 5082056,
+  "total_toc_entries": 3897,
+  "hard_audit": {
+    "missing_pages": 0,
+    "devanagari_hits": 0,
+    "replacement_char_hits": 0,
+    "markdown_fence_hits": 0,
+    "watermark_hits": 0,
+    "empty_toc_lang_fields": 0,
+    "unverified_blank_pages": 0
+  },
+  "generated_at": "2027-01-01T07:36:44.514664+00:00",
+  "books": [
+    {
+      "slug": "mj-4367-mausua-fiqhiyyah-mutarjam-urdu-vol-07",
+      "mjbz_id": "4367",
+      "bucket": "books",
+      "status": "complete",
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 7",
+      "title_english": "Al-Mawsu'ah al-Fiqhiyyah (Urdu Translation) Vol. 7",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - الجزء السابع",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 7",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "publisher_urdu": "وزارتِ اوقاف و اسلامی امور، کویت / اسلامک فقہ اکیڈمی (انڈیا)",
+      "language": "ur",
+      "direction": "rtl",
+      "total_pages": 445,
+      "transcribed_pages": 445,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 1057636,
+      "toc_count": 681,
+      "page_offset": 0,
+      "source_url": "https://drive.google.com/file/d/1OyBmIITEnoLfuQikOV94OcRK5j-TuqVl/view",
+      "cover_thumb_b64": "data:image/webp;base64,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",
+      "samples": [
+        {
+          "page": 3,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگابائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 91-11-26981779, 26982583\nWebsite: http/www.ifa-india.org\nEmail: ifa@vsnl.net\n\nاشاعت اول "
+        },
+        {
+          "page": 92,
+          "excerpt": "انقضاء ۱۱-۱۲\n\n(پرورش) کا حق والدین کو ہے، اور یہ حق حضانت بچہ کے بالغ ہونے سے ختم ہو جاتا ہے، خواہ وہ لڑکا ہو یا لڑکی۔ یہ جمہور فقہاء (حنفیہ، شافعیہ اور حنابلہ) کے نزدیک ہے، جب کہ مالکیہ کے نزدیک لڑکے کی حضانت اس کے بلوغ تک اور لڑکی کی حضانت اس کی رخصتی تک ہے۔\nاگر بچہ کے والدین میں تفریق ہو جائے تو "
+        },
+        {
+          "page": 180,
+          "excerpt": "أهل ديوان ۶، أهل ذمة ۱ - ۲\n\nکی تو حضرت عمرؓ نے ان سے بحث کرتے ہوئے کہا: \"جس نے دونوں ہجرتیں کیں اور دونوں قبلوں کی طرف نماز پڑھی کیا آپ اس کو اس شخص کے برابر کر دیں گے جو فتح مکہ کے سال تلوار کے ڈر سے اسلام لایا؟ تو حضرت ابوبکرؓ نے فرمایا: انہوں نے اللہ کے لئے کیا اور ان کا اجر اللہ پر ہے، دنیا تو گ"
+        },
+        {
+          "page": 268,
+          "excerpt": "أولويت ۳–۵\n\nکرتے ہیں، اور کبھی کبھی کہتے ہیں: یہ حکم اولویت کے طریقہ پر ہے (۱)۔\n\nدوم: ترکِ مندوب کے لئے خلافِ اولیٰ کا استعمال:\n۳- کسی شئ کا حکم دینے سے فی الجملہ یہ سمجھا جاتا ہے کہ اس کی ضد ممنوع ہے، لہٰذا مندوبات کے کرنے کا حکم دینے سے یہ سمجھا جاتا ہے کہ اس کے چھوڑنے سے روکا جا رہا ہے، لیکن چونک"
+        },
+        {
+          "page": 356,
+          "excerpt": "أیمان ۶۰-۶۱\n\nیمین باللہ کے انعقاد کی شرط ہے۔\nاس کے شرط ہونے کی وجہ یہ ہے کہ یمین کا انعقاد محض اس کے پورا کرنے کو یقینی بنانے کے لئے ہے، چنانچہ کوئی شخص کوئی خبر دیتے وقت یا کوئی وعدہ کرتے وقت صدق کے پہلو کو یقینی بنانے کے لئے اس کو یمین کے ذریعہ مؤکد کرے، تو مقصود اس کو پورا کرنا ہے، پھر کفارہ وغیر"
+        }
+      ]
+    },
+    {
+      "slug": "mj-4364-mausua-fiqhiyyah-mutarjam-urdu-vol-08",
+      "mjbz_id": "4364",
+      "bucket": "books",
+      "status": "complete",
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 8",
+      "title_english": "Al-Mawsu'ah al-Fiqhiyyah (Urdu Translation) Vol. 8",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - الجزء الثامن",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 8",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "publisher_urdu": "وزارتِ اوقاف و اسلامی امور، کویت / اسلامک فقہ اکیڈمی (انڈیا)",
+      "language": "ur",
+      "direction": "rtl",
+      "total_pages": 326,
+      "transcribed_pages": 326,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 733776,
+      "toc_count": 558,
+      "page_offset": 0,
+      "source_url": "https://drive.google.com/file/d/1-4sQBYKTnKvgdgT3a86UzjZ0LD71yXZd/view",
+      "cover_thumb_b64": "data:image/webp;base64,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",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "وزارت اوقاف و اسلامی امور، کویت\nالأمانة العامة للأوقاف\nKuwait Awqaf Public Foundation\n\nموسوعہ فقہیہ\n\nجلد - ۸\nبئر - بيطرة"
+        },
+        {
+          "page": 67,
+          "excerpt": "بدعت ۲۶-۲۷\n\nکردہ اشیاء کو حرام کیا گیا ہے، باوجود یکہ وہ سابقہ شریعت میں بھی حلال تھیں۔\nجان سے متعلق بدعت کی مثال بعض ہندوستانی فرقوں کا بزعم خود مقام بلند حاصل کرنے کے لئے اپنی جانوں کو مختلف قسم کے عذاب میں مبتلا کرنا اور مرنے میں جلدی کرنا ہے۔\nنسل سے متعلق بدعت کی مثال عہد جاہلیت کے وہ نکاح ہیں ج"
+        },
+        {
+          "page": 131,
+          "excerpt": "بشارت ۱ - ۴\n\nبشارت\n\nتعریف:\n۱- بشارۃ (ب کے زیر کے ساتھ) انسان دوسرے کو جس چیز کے ذریعہ بشارت دے، اور (ب کے پیش کے ساتھ) کسی امر کی بشارت دینے والے شخص کو جو چیز دی جائے، جیسے کام کرنے والے کی اجرت کو عمالہ کہتے ہیں، ابن الاثیر فرماتے ہیں: بشارہ (پیش کے ساتھ) جو بشیر (بشارت دینے والے) کو دیا جائے، اور"
+        },
+        {
+          "page": 195,
+          "excerpt": "بُغاة ۳۶\n\nسارے برس بیت جائیں تو اپنے دعویٰ پر بینہ پیش کرنا ان کے لئے مشکل ہوگا، اور نتیجتاً ان کو دوبارہ جزیہ ادا کرنے پر مجبور ہونا پڑے گا۔\n\nجس پر خراج واجب ہے اگر وہ باغیوں کو خراج ادا کردینے کا دعویٰ کرے تو اس میں دو رائیں ہیں: ایک رائے یہ ہے کہ اس کا قول قبول کیا جائے گا اس لئے کہ وہ مسلم ہے، پ"
+        },
+        {
+          "page": 259,
+          "excerpt": "بیات، بیان ۱\n\nبیات\nدیکھئے: ”بیتوتہ“۔\n\nبیان\n\nتعریف:\n۱۔ بیان: لغت میں اظہار اور توضیح کو کہتے ہیں، اور پوشیدہ یا مبہم کی وضاحت کو کہتے ہیں، اللہ تعالیٰ فرماتا ہے: ”عَلَّمَهُ الْبَيَانَ“(۱) (اس کو گویائی سکھلائی) یعنی ایسا کلام سکھایا جس سے وہ اپنے مافی الضمیر اور اپنی بنیادی ضرورتوں کو بیان کرتا ہے، ا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-4366-mausua-fiqhiyyah-mutarjam-urdu-vol-09",
+      "mjbz_id": "4366",
+      "bucket": "books",
+      "status": "complete",
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 9",
+      "title_english": "Al-Mawsu'ah al-Fiqhiyyah (Urdu Translation) Vol. 9",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - الجزء التاسع",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 9",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "publisher_urdu": "وزارتِ اوقاف و اسلامی امور، کویت / اسلامک فقہ اکیڈمی (انڈیا)",
+      "language": "ur",
+      "direction": "rtl",
+      "total_pages": 322,
+      "transcribed_pages": 322,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 765047,
+      "toc_count": 348,
+      "page_offset": 0,
+      "source_url": "https://drive.google.com/file/d/1K9qPUeHEHCoOOMhiLXLsq_Ltq7fpZpOC/view",
+      "cover_thumb_b64": "data:image/webp;base64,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",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "وزارت اوقاف و اسلامی امور، کویت\nالأمانة العامة للأوقاف\nKuwait Awqaf Public Foundation\n\nموسوعہ فقہیہ\n\nجلد - ۹\nبیع - بَيِّنَة"
+        },
+        {
+          "page": 66,
+          "excerpt": "بیع استجرار ۱۴-۱۵\n\nسے اختلاف روایات کا ذکر کیا ہے اور دو ایسی صورتیں لکھی ہیں جن میں امام احمد کی رائے میں اختلاف ہے، ایک روایت میں انہوں نے بیع کو نا جائز، اور دوسری روایت میں جائز کہا ہے۔\n۱۴- خلال نے متعین ثمن کے بغیر فروختگی کے بارے میں حرب کے حوالہ سے کہا: میں نے امام احمد سے دریافت کیا کہ ایک ش"
+        },
+        {
+          "page": 129,
+          "excerpt": "بيع فاسد ٢٦ - ٢٧\n\nکے انجام دینے سے گریز کرے گا، جیسا کہ فقہاء نے اس کی علت بیان کی ہے (۱)۔\nبیع فاسد کے فسخ کے لئے قاضی کا فیصلہ شرط نہیں، اس لئے کہ جو چیز شرعاً واجب ہو اس میں قاضی کے فیصلہ کی ضرورت نہیں (۲)۔ لیکن اگر دونوں عقد کرنے والے بیع فاسد کی بیع کو برقرار رکھنے پر مصر ہوں اور قاضی کو اس کا ع"
+        },
+        {
+          "page": 192,
+          "excerpt": "بیع منہی عنہ ٣٧-٤٢\n\nیہاں سود کے احکام، شرائط اور مسائل کا تذکرہ مقصود نہیں، بلکہ اس کی تفصیل عنوان ”ربا“ کے تحت دیکھی جائے۔\nیہاں تو مقصود بعض سودی خرید و فروخت کے احکام کو معلوم کرنا ہے جن کی حدیث پاک میں ممانعت وارد ہے، اور وہ بیوع یہ ہیں:\n\nالف۔ بیع عینہ:\n٣٧۔ بیع عینہ: کسی چیز کو زائد ثمن کے ساتھ ا"
+        },
+        {
+          "page": 255,
+          "excerpt": "بیع منہی عنہ ۱۴۶ - ۱۴۷\n\nہونے دے گا)۔\nاس تعلیل کی اصل کا تعلق حضرت عبد اللہ بن عمرؓ کی اس روایت سے ہے: \"أن رسول الله ﷺ نهى أن يسافر بالقرآن إلى أرض العدو\"(۱) (رسول اللہ ﷺ نے قرآن کو سفر میں دشمن کے ملک میں لے جانے سے منع فرمایا)۔\nتاہم اس بیع کی صحت کے بارے میں فقہاء کا اختلاف ہے:\nالف - شافعیہ کے یہاں"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1160-namaz-kay-masail-ka-insiclopidia-vol-1",
+      "mjbz_id": "1160",
+      "bucket": "partial_recovered",
+      "status": "partial_recovered",
+      "title_urdu": "نماز کے مسائل کا انسائیکلوپیڈیا جلد 1",
+      "title_english": "Encyclopedia of Salah Rulings (Namaz ke Masail ka Encyclopedia) Vol. 1",
+      "title_arabic": "موسوعة مسائل الصلاة - الجزء الأول",
+      "title_roman_urdu": "Namaz ke Masail ka Encyclopedia Jild 1",
+      "author_urdu": "حضرت مولانا مفتی محمد انعام الحق قاسمی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Inamul Haq Qasmi Hafizahullah",
+      "honorific_status": "living",
+      "publisher_urdu": "بیت العمار، کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "total_pages": 417,
+      "transcribed_pages": 416,
+      "blank_pages": 0,
+      "blocked_pages": [
+        195
+      ],
+      "total_chars": 628112,
+      "toc_count": 579,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1iPSYMh5gjh9hUMPtmb7-cMt4y8zF1ATn/view",
+      "cover_thumb_b64": "data:image/webp;base64,UklGRuoMAABXRUJQVlA4IN4MAACwNgCdASpwALQAPrVOoEunJCMnq3TcSPAWiWIbauNgePkrWzD2V/Tc0r3vJP+SZq9k30gc170o+YDzrvSF/uN9g3ob/E0G7oh+STALjurfwR+UEvHbEbT/qfQO9s/pngMatawuaT5JPrr2EDW5VKRpSJ0DQMy10YXwqzIkZjRas50Al7Q13Co86ayxkgrfpg6FatEh3Mjk/xBtiQxZurPov8Lb+PGjXikYuEGUxrPfLs2zHV9qfbESlOSPQ8BQTD5OdQ6OsP+oVovi4rPh0n0hJG6ht+5mq0Vn/tHtoL+aL8Ri/mYvTBISNXOMyEBDJ1L86StdS5WrzMQGn75r/vntQI7m4Vb15EO0ipeSjk6jM1jZP1M2tp/zl+dh6NZJa+RZkXA+Yc5jfUJfs/IUwk9aPRa0MmpmtOJe2AzEbS4+c3zXj4G6fDCXN5OoFzAas3dLZqtaPY4FS3SOOU4GnfEyrFPbE7vhtnA9HIDpJvKGRSoGjZtcyk5Nv8m1E+mQNgHaiXQpme7xxP+vQKHzP4aEvEm67J1Yon3tFfIa3XdZ3Fo06I6r8RHdCvq2IO6aQyPedUC3Wr6Y1/4BSYweoAD+psJ1u6j7r3Nqz6vJPWhy9k+fgQDgVzhIof/nXPbCdnapfIf/x9nlK7TYyAJHu+OU/l7vS7xpg2fhcNWsrbJxfj6reBKAM9qqurD0dQuR9RldnpnK0x1nHCGVPuvve6qhkRZ+ihEzGWjxzG1LQ4ZnJti1UXfx25nPiihInPw2c4N3WqyyzNF5k/JTknURfOCwnUauOXvmLaAwXNd4vdUrbD3jy8k6o+b6uHfSW/Y1Qi3ks6i0wu/jPZpiYf7dtk0JqPnN6q/H288hovbUg6aMbMNLdUrkZ5uJyc8SToZTvz6R8STbhhdmluPHhoy/YyURYPklMyGkQIi4/AEetGxQGE5y6bVikkB3+B8iA855FRPWGxeEblFWHHviQWOP9TdyU7qFG8iyAL8BBcqOt9Uuz5X/Qt3AZ8UlYoCEqDY4s4C63D8Tzr+t265MMlGmfhnJdupobNaquFnICFYFIZiK5Ce6ZhtMLXNkrpCeeN9An3fWKsifxeqmzQ327U5ElMVy9xTLF9FuxKbJ4UC1N5c77k93//zHp8ZpTQ3KFetzF7/Op1hZ5SVR5HOays63i5JhSngNVitehxKHUscdLJrmdULjzKGn9khRca0QRoTOwsKbbQZD2NquvT2mVKMNH2fnn7upe0EYC8lq/sii5kr73rA3dyA9kSB0LcnWtah7EbuW5Csz/+GX/SWqtKs093M/875+WZdVr88GlXV1tL39Zre/HYLfunG7av07HkbvPP7hgYWM9adC56EMY/dl8D7KjErGIWU4Kc1NIf5jnFTXTLNMP0c4UIvmhegKJxmt7ifFkFBjdvctN7jrsSSAfFfc83P/SfodoOD8fkMV73O8uMV/nnW7/KP4dNNfET2wbOYDrjSxw5cGwr/cztgwKtS7TRbvptdTkWrKzQHLyyJjb5g2Pgiewqv7qi/VplsLTGWLaGbfa9wBvNrsfpom8lLaDhkLaJ2AriorlnRJHZ5AE7POwYQgQcHExskldz9KT6gBNlipJSzXsw+NcDr4tMWegm0V7vhdiUtiF4CNiJyLc46ME69amowrauJ8ATn9/k1ypBLWrd1Ca4kqb6n9js9rnTwLO/49MZ2Nhkr6a6FfeQ9/wnKut2HEnQbiQUjhlbY3rrggLLG/sgcmpfAoA6BZP6FBnUCeBVtF8YZQCcc8YXehxa9vjS7XuslqUnlzCcyFRb7K/H4WATz1+JFlLqQlmFFL0e+6VeCck1E95I3jM0R8mgc1gkgQSXS0oBG59GqDw2uUM7bwGBVkd4O6F+chOvREGpVCI3QFJpdLCYEf/6r6TTTklqZ5K4GKJo8pp1G94jnDwDN9ruFOPrshFvNvpvWROLGlEfauYJBpODdQtJu36/CYiRaobBOq5eHCg35GkeJYuXo5HsbOpXrkzK7MBIfd8xk1x7UWZP68+4h5J6T0QCONcyBKRuQSPV9WAic1AopqTpbSH4wrmUXZ17hfuISDiD6j3ZdJaP/QPOYUvM/QKZakgWeY6Wzz03VAHZ5h9NUgL/6Qhmo/nvupX9KvG2TlStPITUOmbr3hYI+qL7M4UkgZ5HaqB3JcG+9awanwSxTbZwR+Xvt+Q540Jiy+HjWlsgIr6A1GGu1YjkCWMVdL6/dE8kzSeact4GoSl7j2X3kAw2W7JCkIrjP7zIL6eIRQmuK3KvppAV54VclhkByK4EHzkxyc6EGJSa+baJOjLfge+F+sRlyMVsLBKMFI80Spbwf2iZz5mYppnxMspUx2HyfUyGTAU0eN4bdUpfx/Kl24F9XcMU8JJAUmqsbBK4R72OHHn2c5+Tq5FRyO+nbnv7EQrzrcuFP+Nj55IzGAL885P2ps6GOu/3vNH2WwdE5UL9zgGL03QdHS2g9XRSWpDAkNcrXbEn/KxRUw8t/5IvkQS4BHuCPuIcTLDYu0YHe26muT5SdxfouYf6WPFyb7Kk3P6ipHJwFG/9DROWGeEZgpjyhWJdZk1/+FhpdfA/76NjvqtBLJ1Ymdx2hkyg8gnw6PS6ekzaIiw8pJBcgz23kK+cxmkezB5wJUbB+7KeuvvXoNLllBJh45Lub5t72CuUhasHl90iDTS+kvvcbiNsYYFwKL3OYdHxIcG4TzQsN+mZKOmGHzn1x+qSBZRKvsc0Jqum0rMxN73RVixYG13wI9fC4kLJt2e3cWRsTXWFgUwoYslc4RxCnu85N8+yUvEk5CtMa3OwJo483BYJjSxWV3f/wqvTwvlD2BvPTar6s4XBBIdhh0eMfQ1imLQYkygq+Xp94Tf+KUXR+B+l7RJNA/HMMdfbgaCY0UBKSyrgSr7Qgk3O6tf0dex+JobMsBZkOocq/T7dB5vK1ocKmgSiLRbQjHoNbRdvujJ/QpAe9Ig96ekKIniLgbxo9B371IpsVuJ6d1gO3wMa0yzHmPnb03McrfBjygxaoFd2pYmkNELmxERxJ5v6xPzgzX5j2M2wvOzZJAj7KA+49erQ/Q4HndlgSgAylAsJ2jUAQhSHfYqCWbLGTgwkhrI7rgjWWECdvsecpqJL6Pw88JvJqR+yRhPajg1S0hQkio++ilCMkJCveZZ7Du4K/oNlJXfzLjwDzwMQDhkkvPq3hmTBOH0vfUCkjQsK7DJO/ry2KFlHx6U36+kQOGJGz6gB2lYsO2xkw7u+6IzpvMrFNraWKGrKKM/YS1iXH3eYRsx4WqFeT2UVWCa7KQPE9dVJRYk2hTO6lDA9vN3eISSIXMoIHWfrEgCEixrSg1h+OZRL6lDoiN5VyJzEpogkpH8fu6pGsQPLvgrpiyst5KKuw8Sq/t63Ua2aXGmy4YocBSURdNBr1PFud/iF+fY9zPUCnpvKuawW4iEhaTKqPHLFQzcdKc5ZkAr9IHedUclq21vEYo68mRq9NSD94dWcWEY/xrjVIqNBObHzkfhf//URRzO0K4xxgyVg2w6s8y3B6d3J73VTz58l08Cc8585TdGyTlMk6yk1kvcp3Jod/FKI7n/aLm53mVXzD3/fYjlGuayy4YU9u2cXDnSiFsio7tk9T+iKOWTB6og986eDoENCc+n0xBJRCSGphR9gPtPXwbyv5tYaOoAB3SVQZGLXn6c8lNT24wTdfewBe8Fbd3izKaRhKsChz+33WdKkHOeenc7bYwDYBnDKhg3q97Ma4Q1tTW1OFiVc1Q1aNLCstoqWjd1NlIaq7RTXnCfWXvU6YdMRaU8QDOzo9uE/jLfs8awoEOBqzr9W8miWAP2zigk+mLyvREpZprwVqzSOIJrFbZDpqig7MgVfntbvn86l9P5eBuUtIkBqR8mriMy/vk5IQhbeQc4icmDB03hKRBV28fsPrGk5SYkhm05g9WP8PWoc+eW17QEpkWQPtBr1c5kwhIowNdfg1qjz3vAkxV1Xkp0hnnRrU6PxDRKdX4jhQkUCZ7E2Tawl60Epi9BIfgEVm9Cj1pnl9khojkMk8pRfDNjtS+ZcqABJzRM6SsozmoBEBhKYPrsJwsJ2twL3h1P1/cgz8w17zzJUmT91BlHAWw01CwKomw7XI3bfG3InlKJnnyTYVtfhuL2GyAfyotGVlrQTCI3yKynF/M8LnUIDsfFQC9A7t5+pgDt3p+7WTDL2BM4NHH3yeTY3lwqwveqWeRCFgjAjM4Aq+tW2gr+ZP/9dYllTyPy01Cd1GW3eKOMUz8lcCM3dHEGU/EmbPa+WZW0DmhypVty+73I7nznWqDI/Q1i+YC4IwHQFA20FIam7fWe6OSiWIbyVgIYn6wEFWkEZxg3xxa9S3oBXYTPKE2+UIsEwwF5+XQnOUHANAAAAA=",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "نماز\nکے مسائل کا انسائیکلو پیڈیا\n(۱)\nحروفِ تہجی کی ترتیب کے مطابق\n\nمؤلف\nمفتی محمد انعام الحق صاحب قاسمی\nدار الافتاء جامعۃ العلوم الاسلامیہ علامہ بنوری ٹاؤن کراچی\n\nبیتُ العَمار کراچی\n0333 - 3136872"
+        },
+        {
+          "page": 84,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۸۳ | جلد ۱\n\nملاقات سے محروم ہو گیا ہوں تو حضرت عمرؓ کو میرا سلام کہہ دینا اور ان سے کہنا اے عمر! صحیح راستے پر چلتے رہیئے اور اس کے قریب رہیئے اس لئے کہ وقت قریب آگیا ہے اور انہیں یہ نشانیاں بتلا دینا جو ابھی میں تمہیں بتاؤں گا، جب یہ چیزیں امت محمدیہ میں ظاہر ہو جا"
+        },
+        {
+          "page": 167,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۱۶۶ | جلد ۱\n\nساتھ سلام پھیرنا چاہئے، لیکن اگر امام قعدہ اخیرہ کئے بغیر زائد رکعت کے لئے کھڑا ہو گیا، اور اس زائد رکعت کا سجدہ بھی کر لیا تو فرض ترک کرنے کی وجہ سے سب کی نماز باطل ہو جائے گی۔ اور سب پر لازم ہو گا کہ اس نماز کو دوبارہ پڑھیں۔(۱)\nواضح رہے کہ قعدہ اخیرہ "
+        },
+        {
+          "page": 251,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۲۵۰ | جلد ۱\n\nمعاف ہوتی ہے وہ وہ بے ہوشی ہے جس میں مریض کو نماز کے بارے میں اطلاع کرنے سے بھی اطلاع نہیں ہوتی اور مسلسل چھ نمازیں مکمل بے ہوشی میں گزر جائیں، ایسی شکل میں نماز معاف ہے، ہوش میں آنے کے بعد ان نمازوں کی قضاء بھی واجب نہیں ہے، اور اگر اس سے کم بے ہوشی ہے"
+        },
+        {
+          "page": 334,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا    ۳۳۳    جلد ۱\n\nمقدار خاموش بیٹھا رہا، یا درود شریف پڑھ لیا، یا کم سے کم \"اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ\" تک پڑھ لیا یا دعا مانگ لی، تو ان تمام صورتوں میں سہو سجدہ کرنا واجب ہوگا، کیونکہ اس میں تشہد پر اکتفاء کرنا اور درود شریف نہ پڑھنا اور تشہد کے بعد فوراً کھڑا ہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1161-namaz-kay-masail-ka-insiclopidia-vol-2",
+      "mjbz_id": "1161",
+      "bucket": "books",
+      "status": "complete",
+      "title_urdu": "نماز کے مسائل کا انسائیکلوپیڈیا جلد 2",
+      "title_english": "Encyclopedia of Salah Rulings (Namaz ke Masail ka Encyclopedia) Vol. 2",
+      "title_arabic": "موسوعة مسائل الصلاة - الجزء الثاني",
+      "title_roman_urdu": "Namaz ke Masail ka Encyclopedia Jild 2",
+      "author_urdu": "حضرت مولانا مفتی محمد انعام الحق قاسمی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Inamul Haq Qasmi Hafizahullah",
+      "honorific_status": "living",
+      "publisher_urdu": "بیت العمار، کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "total_pages": 473,
+      "transcribed_pages": 473,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 716891,
+      "toc_count": 676,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1i3Y7_0ST_Ld_rwZ3scKSBKdGvYRj9RmX/view",
+      "cover_thumb_b64": "data:image/webp;base64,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",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "نماز\nکے مسائل کا انسائیکلوپیڈیا\n۲\nحروفِ تہجی کی ترتیب کے مطابق\n\nمؤلف\nمفتی محمد انعام الحق صاحب قاسمی\nدارالافتاء جامعۃ العلوم الاسلامیہ علامہ بنوری ٹاؤن کراچی\n\nبیت العمار کراچی\n0333 - 3136872"
+        },
+        {
+          "page": 95,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۹۴ | جلد ۲\n\nافضل ہے، (۱) جنگل یا مکان میں اذان اور اقامت کہنا افضل ہے، صرف اقامت کہنا بھی کافی ہے مکان میں نماز پڑھیں تو اس محلہ کی مسجد میں جو اذان ہو گئی ہے وہی کافی ہے اگر جماعت کرنی ہے تو صرف اقامت کہہ لے۔ (۲)\n\nجمائی\n\n۱...... نماز کے دوران جہاں تک ممکن ہو جمائی "
+        },
+        {
+          "page": 189,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۱۸۸ | جلد ۲\n\nیہی دو چیزیں مطلوب ہیں یوگا میں ۔\nیہ سب مل کر علاج انسانی بن جاتا ہے ۔\nماہر نفسیات اس بات پر متفق ہیں کہ نماز مکمل سکون ہے ۔ اور اس وقت نفسیاتی مریضوں کو نماز دھیان سے پڑھنے کی تربیت دی جاتی ہے ۔\nایک ماہر نفسیات (Pcshycologist) کہنے لگے کہ اگر لوگوں کو "
+        },
+        {
+          "page": 283,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۲۸۲ | جلد ۲\n\nدو مثل سایہ ہونے کے بعد غروب آفتاب تک کا وقفہ\nدو مثل سایہ ہونے کے بعد آفتاب غروب ہونے تک کا وقفہ کم از کم ایک گھنٹہ پینتیس ۳۵ منٹ ہے، اور زیادہ سے زیادہ دو گھنٹے چھ ۶ منٹ ہے، موسم کے لحاظ سے وقفہ اس کے درمیان رہتا ہے، اس سے باہر نہیں ہوتا، البتہ بعض مقا"
+        },
+        {
+          "page": 377,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۳۷۶ | جلد ۲\nپھیر دیا جائے، ان سجدوں کو سجدہ سہو کہتے ہیں۔(۱) اگر سلام سے پہلے سجدہ سہو کرنا بھول گیا تو اس نماز کو وقت کے اندر اندر دوبارہ پڑھنا واجب ہوگا، وقت نکلنے کے بعد نہیں۔(۲)\n\nسجدہ سہو امام نے دونوں طرف سلام پھیر کر کیا تو مسبوق کیا کرے\n”امام نے سلام کے بعد س"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1162-namaz-kay-masail-ka-insiclopidia-vol-3",
+      "mjbz_id": "1162",
+      "bucket": "books",
+      "status": "complete",
+      "title_urdu": "نماز کے مسائل کا انسائیکلوپیڈیا جلد 3",
+      "title_english": "Encyclopedia of Salah Rulings (Namaz ke Masail ka Encyclopedia) Vol. 3",
+      "title_arabic": "موسوعة مسائل الصلاة - الجزء الثالث",
+      "title_roman_urdu": "Namaz ke Masail ka Encyclopedia Jild 3",
+      "author_urdu": "حضرت مولانا مفتی محمد انعام الحق قاسمی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Inamul Haq Qasmi Hafizahullah",
+      "honorific_status": "living",
+      "publisher_urdu": "بیت العمار، کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "total_pages": 401,
+      "transcribed_pages": 401,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 630428,
+      "toc_count": 584,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1boGIXCtTWnVStfSIwyh58M94oMR5paYY/view",
+      "cover_thumb_b64": "data:image/webp;base64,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",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "نماز\nکے مسائل کا انسائیکلوپیڈیا\n۳\nحروفِ تہجّی کی ترتیب کے مُطابق\n\nمؤلف\nمُفتی محمد انعام الحق صاحب قاسمی\nدار الافتاء جامعۃ العلوم الاسلامیہ علامہ بنوری ٹاؤن کراچی\n\nبَیْتُ العَمَّارِ کَرَاچِی\n0333 - 3136872"
+        },
+        {
+          "page": 81,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۸۰ | جلد ۳\n\nاگر صلوٰۃ التسبیح پوری پڑھ لینے کے بعد معلوم ہوا کہ تسبیحات تین سو سے کم پڑھی گئی ہیں، تو اس کی وجہ سے اس پر سجدہ سہو لازم نہیں آتا، کیونکہ واجب ترک ہونے سے سجدہ سہو لازم ہوتا ہے اور تسبیحات واجب نہیں بلکہ سنت ہیں، اور سنت ترک ہو جانے سے سہو سجدہ لازم نہ"
+        },
+        {
+          "page": 161,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا ۱۶۰ جلد ۳\nفاتحہ کے بعد خاموش رہا\nکسی نے سورۂ فاتحہ پڑھی، اور چپ ہو گیا، اور ایک لمبی آیت یا تین چھوٹی آیتیں پڑھنے کے برابر وقت تک خاموش کھڑا رہا، اس کے بعد کوئی سورت ملائی تو اس پر سجدہ سہو لازم ہے۔ (۱)\n\nفاتحہ کے بعد خاموش رہنا\nسورۂ فاتحہ کے بعد سورت ملانے سے پہلے دیر"
+        },
+        {
+          "page": 241,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا  ۲۴۰  جلد ۳\n\n☆...... اور اگر اس لفظ کو زیادہ کرنے سے معنی میں تغیر نہیں ہوا، لیکن یہ لفظ قرآن مجید میں کسی اور جگہ موجود ہے، تو نماز بالاتفاق درست ہے۔(۱)\n\nاور اگر وہ لفظ قرآن کریم میں کسی اور جگہ موجود نہیں تو اس میں اختلاف ہے، امام ابو یوسفؒ کے نزدیک نماز فاسد ہو جائ"
+        },
+        {
+          "page": 321,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۳۲۰ | جلد ۳\n\nسے اس کا کالا نظر آنا۔ (۱)\n☆…… کسوف کے وقت دو رکعت نماز پڑھنا مسنون ہے۔ (۲)\n☆…… نبی کریم صلی اللہ علیہ وسلم نے فرمایا کہ ”سورج گرہن اللہ تعالیٰ کی قدرت کی نشانی ہے، اس سے مقصود بندوں کو خوف دلانا ہے، پس جب تم اسے دیکھو تو نماز پڑھو“۔ (۳)\n\n(۱) قوله للشمس"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1163-namaz-kay-masail-ka-insiclopidia-vol-4",
+      "mjbz_id": "1163",
+      "bucket": "books",
+      "status": "complete",
+      "title_urdu": "نماز کے مسائل کا انسائیکلوپیڈیا جلد 4",
+      "title_english": "Encyclopedia of Salah Rulings (Namaz ke Masail ka Encyclopedia) Vol. 4",
+      "title_arabic": "موسوعة مسائل الصلاة - الجزء الرابع",
+      "title_roman_urdu": "Namaz ke Masail ka Encyclopedia Jild 4",
+      "author_urdu": "حضرت مولانا مفتی محمد انعام الحق قاسمی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Inamul Haq Qasmi Hafizahullah",
+      "honorific_status": "living",
+      "publisher_urdu": "بیت العمار، کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "total_pages": 369,
+      "transcribed_pages": 369,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 550166,
+      "toc_count": 471,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1-J2u-3SN2iRhp2S759sX1nv3s5WJF4zk/view",
+      "cover_thumb_b64": "data:image/webp;base64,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",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا\n۴\nحروفِ تہجی کی ترتیب کے مطابق\n\nمؤلف\nمفتی محمد انعام الحق صاحب قاسمی\nدار الافتاء جامعۃ العلوم الاسلامیہ علامہ بنوری ٹاؤن کراچی\n\nبیتُ العَمار کراچی\n0333-3136872"
+        },
+        {
+          "page": 74,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۷۳ | جلد ۴\n\nکرے تو مسبوق کھڑا ہو جائے، صرف دائیں طرف کا سلام پھیرنے پر کھڑا نہ ہو، کیونکہ ہو سکتا ہے کہ امام کے ذمہ سجدہ سہو ہو، اور امام نے سجدہ سہو کرنے کے لئے سلام کیا ہو، اس صورت میں کھڑے ہونے کی صورت میں امام کے ساتھ سہو سجدہ کرنے کے لئے دوبارہ لوٹنا پڑے گا، اس"
+        },
+        {
+          "page": 147,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۱۴۶ | جلد ۴\n\nمیں شامل ہو سکے گا تو سنت پڑھ لینا مکروہ نہیں۔\n۱۰...... عیدین کی نماز سے پہلے خواہ گھر میں ہو یا عید گاہ میں، سنت اور نفل پڑھنا مکروہ ہے۔\n۱۱...... عیدین کی نماز کے بعد عید گاہ میں نفل پڑھنا مکروہ ہے۔\n۱۲...... اگر حجاج کرام نویں ذی الحجہ کو میدان عرفہ می"
+        },
+        {
+          "page": 220,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۲۱۹ | جلد ۴\n\nرحمت کا امیدوار ہو۔ (۱)\n\nنماز احرام\n”احرام کی نماز“ کے عنوان کو دیکھیں۔\n\nنماز اور جسمانی صحت\nنماز ایک بہترین ورزش ہے سستی کاہلی اور بے عملی کے اس دور میں صرف نماز ہی ایک ایسی ورزش ہے کہ اگر اس کو صحیح طرز پر پڑھا جائے تو دنیا کے تمام دکھوں کا مداوا بن س"
+        },
+        {
+          "page": 293,
+          "excerpt": "نماز کے مسائل کا انسائیکلوپیڈیا | ۲۹۲ | جلد ۴\nرہے لیکن پڑھے کچھ نہیں، امام کے سلام کے بعد وضو کر کے اس نماز کو دوبارہ پڑھ لے۔ (۱)\n☆..... اگر نماز کے دوران امام کا وضو ٹوٹ جائے تو وہ اپنا نائب اور خلیفہ مقرر کر کے وضو کرنے چلے جائے، اور نائب بقیہ نماز پڑھاتا رہے اور نماز پوری کر کے سلام پھیر دے اور ا"
+        }
+      ]
+    }
+  ]
+}

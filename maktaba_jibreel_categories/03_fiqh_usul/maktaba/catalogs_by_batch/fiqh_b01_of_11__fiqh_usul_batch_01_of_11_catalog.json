@@ -1,0 +1,1041 @@
+{
+  "batch_id": "FIQH_USUL_BATCH_01_OF_11",
+  "category": "03_fiqh_usul",
+  "schema_version": "2.0",
+  "generated_at": "2027-01-01T05:37:12Z",
+  "audit_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0,
+    "total_books": 23,
+    "complete_books": 21,
+    "partial_recovered_books": 2,
+    "total_pages": 7402,
+    "total_text_pages": 7381,
+    "total_blank_pages": 14,
+    "total_blocked_pages": 7,
+    "total_chars": 10930394,
+    "total_toc_entries": 555
+  },
+  "books": [
+    {
+      "slug": "mj-1008-aaye-emaan-ki-fikar-kejiy",
+      "mjbz_id": "1008",
+      "title_urdu": "آئیے ایمان کی فکر کیجئے",
+      "title_english": "Let Us Worry About Our Faith (Aaye Emaan Ki Fikar Kejiye)",
+      "author_urdu": "مرتب: حضرت مولانا محمد اسحق ملتانی حفظہ اللہ",
+      "author_english": "Compiled by: Maulana Muhammad Ishaq Multani Hafizahullah (multi-author compilation incl. Ashraf Ali Thanvi, Qari Muhammad Tayyib, Badr Alam Muhajir Madani, Muhammad Yusuf Kandhlawi, Dr. Abdul Hayy Arifi Rahmatullahi Alayhim; Mufti Muhammad Taqi Usmani, Abdul Qayyum Muhajir Madani Hafizahumullah)",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 465,
+      "text_pages_count": 465,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 790101,
+      "toc_count": 18,
+      "page_offset": 1,
+      "total_webp_bytes": 34817012,
+      "source_url": "https://drive.usercontent.google.com/download?id=1iiRwwI4DVO1ox9BVvi1HVXcLLWOP-May&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "ایمان بچائیے، ایمان کی تکمیل و حفاظت کا دستورالعمل\nدُنیا کی سب سے بڑی دولت \"ایمان\" پر پہلی جامع کتاب\n\nآئیے\nایمان کی فکر کیجئے\n\nمجموعۂ افادات\nحکیمُ الامّت مجدّدُ الملّت حضرت تھانوی رحمۃ اللہ تعالیٰ\nحکیمُ الاسلام حضرت قاری"
+        },
+        {
+          "page_number": 117,
+          "excerpt": "۱۱۶\nابو موسیٰ رسول اللہ صلی اللہ علیہ وسلم سے روایت کرتے ہیں کہ رسول اللہ صلی اللہ علیہ وسلم نے فرمایا ایک مومن دوسرے مومن کے حق میں ایک عمارت کی طرح ہونا چاہئے اور ایک دوسرے کے لئے اس طرح مضبوطی اور قوت کا باعث ہونا چاہ"
+        },
+        {
+          "page_number": 233,
+          "excerpt": "۲۳۲\nلیجائیں اور تم خدا کے رسول کو لیجاؤ۔ انصار بولے بیشک ہم اس پر راضی ہیں اس کے بعد آپ نے فرمایا اگر لوگ ایک راستہ پر جائیں اور انصار دوسرے راستہ پر تو میں اسی راستہ کو اختیار کروں گا جس پر انصار جائیں گے۔ (بخاری)\nتشریح"
+        },
+        {
+          "page_number": 349,
+          "excerpt": "۳۴۸\nپکڑ کر کہا اے اللہ! اس کی زبان کو سچ بولنے والا اور اس کے دل کو شکر کرنے والا بنا دے اور اسے میری محبت نصیب فرما اور جو مجھ سے محبت کرے اس کی محبت بھی اسے نصیب فرما اور اس کے معاملے کو خیر کی طرف موڑ دے۔ حضرت حرملہ ر"
+        },
+        {
+          "page_number": 465,
+          "excerpt": "۴۶۴\nحضرت مولانا غلام غوث ہزاروی جیسے حضرات شامل تھے جو قادیانیت سے تحریری و تقریری مقابلے کرتے تھے۔ اللہ رب العزت سب پر اپنی رحمتیں نازل فرمائے۔ آمین\nاللہ رب العزت کا فضل و احسان ہے کہ ۱۹۷۴ء میں مولانا سید محمد انور شاہ "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1009-aaye-namaz-sekheiy",
+      "mjbz_id": "1009",
+      "title_urdu": "آئیے نماز سیکھئے",
+      "title_english": "Let Us Learn Salah (Aaye Namaz Seekhiye)",
+      "author_urdu": "مرتب: حضرت مولانا محمد اسحق ملتانی حفظہ اللہ",
+      "author_english": "Compiled by: Maulana Muhammad Ishaq Multani Hafizahullah (multi-author compilation incl. Ashraf Ali Thanvi, Qari Muhammad Tayyib, Muhammad Zakariya Kandhlawi, Dr. Abdul Hayy Arifi Rahmatullahi Alayhim; Mufti Muhammad Taqi Usmani Hafizahullah)",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 417,
+      "text_pages_count": 416,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 653640,
+      "toc_count": 27,
+      "page_offset": 1,
+      "total_webp_bytes": 35869714,
+      "source_url": "https://drive.usercontent.google.com/download?id=1OfZyiATcKTmtz39U-2nV-F-xE5j8zb39&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "ہر مسلمان مرد و عورت پر نماز کے ضروری احکام سیکھنا فرض ہے\n\nآئیے نماز سیکھیں\n\nمجموعہ از افادات\nحکیم الامت مجدد الملت حضرت تھانوی رحمہ اللہ\nحکیم الاسلام قاری محمد طیب صاحب رحمہ اللہ\nشیخ الحدیث مولانا محمد زکریا کاندھلوی رح"
+        },
+        {
+          "page_number": 105,
+          "excerpt": "۱۰۴\nوسلم کے پیچھے نماز پڑھتے تھے تو ہم اس بات کو پسند کرتے تھے کہ رسول اللہ صلی اللہ علیہ وسلم کے دائیں طرف (کھڑے ہوں) میں نے آپ صلی اللہ علیہ وسلم کو ہماری طرف (دہنی طرف) چہرہ مبارک کر کے یہ دعا پڑھتے سنا۔\n”رَبِّ قِنِیْ"
+        },
+        {
+          "page_number": 209,
+          "excerpt": "۲۰۸\nیہ ہے کہ بالکل خاموش بھی نہ رہیں کہ کچھ ہی نہ کہو۔ گونگے شیطان ہی بنے رہو۔ کہنا ہی چھوڑ دیں۔ ایسے بھی نہیں ایسے ذرا سی چلتی سی بات کہہ دیا کریں۔ جسے کہتے ہیں کہ ایسے ہی شوشہ چھوڑ دیا۔ پھر اگر وہ کہے کہ نہیں ایسے نہیں"
+        },
+        {
+          "page_number": 313,
+          "excerpt": "۳۱۲\nہونے پر اس کا اعلان کرا دے اور اس کو معیوب نہ سمجھے۔\n۱۰۔ اپنے آپ کو امامت کا اہل نہ سمجھے انکساری و تواضع طبیعت میں رکھے، حکیم الامت حضرت مولانا اشرف علی تھانویؒ سے ایک امام صاحب نے دریافت کیا کہ میں خود کو امامت کا "
+        },
+        {
+          "page_number": 417,
+          "excerpt": "۴۱۶\nپیچھے نماز پڑھنے کو فقہاء نے خلاف اولیٰ قرار دیا ہے لیکن یہ کراہت اسی وقت ہے جب اس سے بہتر دوسرا امام مل سکتا ہو اگر اس سے بہتر نہ مل سکے تو کوئی کراہت نہیں ہے۔ (شامی)\nیہ تمام اوصاف تو قانونی انداز کے تھے، ان کے علاو"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1015-asaan-fiqhi-masail",
+      "mjbz_id": "1015",
+      "title_urdu": "آسان فقہی مسائل",
+      "title_english": "Easy Fiqhi Rulings (Asaan Fiqhi Masail)",
+      "author_urdu": "مولانا عمر فاروق صاحب حفظہ اللہ",
+      "author_english": "Maulana Umar Farooq Hafizahullah",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 609,
+      "text_pages_count": 609,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 816516,
+      "toc_count": 49,
+      "page_offset": 1,
+      "total_webp_bytes": 43724954,
+      "source_url": "https://drive.usercontent.google.com/download?id=1Q3KFyHF6w6T6ksxlmjGrsEzipnJyDcQN&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "ہر مسلمان کی رہنمائی کے لیے تیار کی گئی آسان اور بنیادی کتاب\nآسان فقہی مسائل\n• جس میں ایمانیات اور نماز ...... روزہ، زکوٰۃ اور تجارت وغیرہ دینی ضروریات کے اکثر پیش آنے والے مسائل کو عام فہم اور آسان انداز میں بیان کیا گی"
+        },
+        {
+          "page_number": 153,
+          "excerpt": "آسان فقہی مسائل\n۱۵۲\nترجمہ: ”اے اللہ! میرے گناہ معاف فرما، مجھے کشادہ گھر عطا فرما اور میری روزی میں برکت عطا فرما۔“\n\nآداب و مستحبات کی رعایت کے ساتھ وضو کا مسنون طریقہ\n”بِسْمِ اللّٰهِ وَالْحَمْدُ لِلّٰهِ“ پڑھ کر وضو شروع"
+        },
+        {
+          "page_number": 305,
+          "excerpt": "۳۰۴ آسان فقہی مسائل\nترجمہ: ”اے اللہ! اس (لڑکے) کو ہمارے لیے آگے سامان کرنے والا بنا دے اور اس کو ہمارے لیے اجر کا موجب اور وقت پر کام آنے والا بنا دے اور اس کو ہماری سفارش کرنے والا بنا دے جس کی سفارش منظور ہو جائے۔“\nاور"
+        },
+        {
+          "page_number": 457,
+          "excerpt": "۴۵۶\nآسان فقہی مسائل\nبغیر عذر کے تراویح بیٹھ کر پڑھنا\nتراویح بغیر عذر کے بیٹھ کر نہیں پڑھنی چاہیے، یہ خلافِ استحباب ہے اور ثواب بھی آدھا ملے گا۔ ۱؎\n\nتراویح میں رکوع تک الگ بیٹھے رہنا\nتراویح میں ایک بار پورا قرآن مجید سننا"
+        },
+        {
+          "page_number": 609,
+          "excerpt": "@ کتاب کی قیمت کے بارے میں آپ کی کیا رائے ہے؟\nسستی ہے [ ]   مناسب ہے [ ]   مہنگی ہے [ ]\n@ کتاب کی تیاری میں مدد کرنے والے ناشر اور پڑھنے والوں کے لئے دعائیں تو کرتے ہوں گے......\nکتاب میں اگر کوئی غلطی آپ کی نظر سے گزری ہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2902-ijtehad-o-taqleed-ka-aakhri-faisla",
+      "mjbz_id": "2902",
+      "title_urdu": "اجتہاد و تقلید کا آخری فیصلہ",
+      "title_english": "The Final Verdict on Ijtihad and Taqlid",
+      "author_urdu": "حکیم الامت حضرت مولانا محمد اشرف علی تھانوی رحمۃ اللہ علیہ (ترتیب: مولانا محمد زید مظاہری ندوی)",
+      "author_english": "Hakim-ul-Ummat Hazrat Maulana Muhammad Ashraf Ali Thanvi Rahmatullahi Alayh (Compiled by Maulana Muhammad Zaid Mazahiri Nadwi)",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 110,
+      "text_pages_count": 110,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 133910,
+      "toc_count": 22,
+      "page_offset": 1,
+      "total_webp_bytes": 9474358,
+      "source_url": "https://drive.usercontent.google.com/download?id=1apF-HSqWZaanXEeMETLDK7PxZrUFqF7B&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "اجتہاد و تقلید کا آخری فیصلہ\n\nافادات\nحکیم الامت حضرت اقدس تھانوی نوّر اللہ مرقدہ\n\nترتیب\nحضرت مولانا محمد زید مظاہری ندوی\nخادم الافتاء والتدریس جامعہ عربیہ ہنوا بانڈہ\n\nزمزم پبلشرز"
+        },
+        {
+          "page_number": 28,
+          "excerpt": "اجتہاد و تقلید کا آخری فیصلہ\n۲۷\n\nہزاروں ایسی جزئیات نئی نئی پیش آتی ہیں جن کا کوئی حکم ائمہ مجتہدین سے منقول نہیں اور علماء خود اجتہاد کر کے ان کا جواب بتلاتے ہیں پس اگر اجتہاد کا باب بالکل بند ہو گیا ہے اور اب کسی کا دم"
+        },
+        {
+          "page_number": 55,
+          "excerpt": "اجتہاد و تقلید کا آخری فیصلہ\n۵۴\n\nبِالَّذِيْنَ مِنْ بَعْدِىْ وَاَشَارَ اِلٰى اَبِىْ بَكْرٍ وَعُمَرَ الحديث﴾ (ترمذی)\nمطلب یہ ہے کہ حضرت ابو بکر رضی اللہ تعالیٰ عنہ کی خلافت میں تو ان کا اتباع کیا کرنا اور حضرت عمر رضی اللہ"
+        },
+        {
+          "page_number": 82,
+          "excerpt": "اجتہاد و تقلید کا آخری فیصلہ\n۸۱\n\nدیں قیامت آ جائے گی اور احادیث سے وہ کبھی جواب نہ دے سکیں گے۔ اب یا تو وہ کسی امام کے قول سے جواب دیں گے تو یہ تقلید ہوئی یا یہ کہیں گے کہ شریعت میں ان مسائل کا کوئی حکم نہیں یہ ”الْیَوْم"
+        },
+        {
+          "page_number": 110,
+          "excerpt": "PUBLISHED BY:\nZAM ZAM PUBLISHERS\nShah Zeb Center Urdu Bazar Karachi-Pakistan\nPh: 9221-2760374 - 9221-2761671 Fax: 9221-2725673\nE-mail : zamzam01@cyber.net.pk"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1010-ahkaam-e-islaam-aqal-ki-nazar-men",
+      "mjbz_id": "1010",
+      "title_urdu": "احکامِ اسلام عقل کی نظر میں (المصالح العقلیۃ للاحکام النقلیۃ)",
+      "title_english": "Islamic Commandments in the Light of Reason (Al-Masalih al-Aqliyyah lil-Ahkam al-Naqliyyah)",
+      "author_urdu": "حکیم الامت حضرت مولانا محمد اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Hakim-ul-Ummat Maulana Muhammad Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 305,
+      "text_pages_count": 305,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 512399,
+      "toc_count": 27,
+      "page_offset": -1,
+      "total_webp_bytes": 28257972,
+      "source_url": "https://drive.usercontent.google.com/download?id=14jp0dpfVbN6S-FT8GDq5VYAYkz_781yM&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "کامل تین حصے\nاحکام اسلام عقل کی نظر میں\nجس میں تمام شرعی احکام کی عقلی حکمتیں مصلحتیں احکام الہیہ کے اسرار و فلاسفی ظاہر کی گئی ہے اور ثابت کیا ہے کہ تمام احکام شریعت عین عقل کے مطابق ہیں۔\nحکیم الامت مجدد الملت حضرت مولا"
+        },
+        {
+          "page_number": 77,
+          "excerpt": "احکام اسلام عقل کی نظر میں | 78 | حصہ اول\nاونٹوں کے مقام میں منع نماز کی وجہ: جہاں اونٹ باندھے ہوں ان مواضع میں نماز سے ممانعت کی وجہ یہ ہے کہ اونٹ ایک عظیم الجثہ جانور ہے اور جس کو پکڑ لیتا ہے پھر چھوڑتا نہیں اور اسکی ع"
+        },
+        {
+          "page_number": 153,
+          "excerpt": "احکام اسلام عقل کی نظر میں (154) حصہ دوم\nآنحضرت صلی اللہ علیہ وسلم کے روبرو بیان کیا اور یہ بھی بیان کیا کہ میں اپنے قوم کے سردار کی لڑکی ہوں۔ پس آنحضرت صلی اللہ علیہ وسلم نے مناسب نہ سمجھا کہ وہ اپنی قوم میں واپس جائے ت"
+        },
+        {
+          "page_number": 229,
+          "excerpt": "احکام اسلام عقل کی نظر میں 230 حصہ سوم\nخرچ ہوتی ہے فی کس 3 1/3 پونڈ اور فی خاندان پندرہ پونڈ سالانہ کا حساب بالاوسط ہے اس شراب خوری و اسراف کا نتیجہ یہ ہے کہ تعداد جرائم بہت بڑھی ہوئی ہے مجرموں میں فی صدی اسی خود کشی کرت"
+        },
+        {
+          "page_number": 305,
+          "excerpt": "احکام اسلام عقل کی نظر میں | 306 | حصہ سوم\nتمت\nرساله بتمامها تمت الجلد الثالث الذي بتمامه ثم اصل الكتاب و نحمده الله الذي عنده ام الكتاب والله عنده حسن الثواب وزمان الختام. اول شهر الله محرم الحرام ۱۳۳۵ ه سيد الانام صلى "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1012-ahkam-e-mayyat",
+      "mjbz_id": "1012",
+      "title_urdu": "احکامِ میت",
+      "title_english": "Rulings Concerning the Deceased (Ahkam-e-Mayyat)",
+      "author_urdu": "حضرت مولانا ڈاکٹر محمد عبدالحی صاحب عارفی رحمۃ اللہ علیہ (خلیفہ مجاز حکیم الامت حضرت مولانا محمد اشرف علی تھانوی رحمۃ اللہ علیہ)",
+      "author_english": "Maulana Dr. Muhammad Abdul Hayy Arifi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 258,
+      "text_pages_count": 256,
+      "blank_pages_count": 2,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": true,
+      "text_char_count": 337815,
+      "toc_count": 13,
+      "page_offset": 2,
+      "total_webp_bytes": 19391960,
+      "source_url": "https://drive.usercontent.google.com/download?id=1W6gpemmXFFYifXqhggOm6ARFLozREm9u&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "ہر جاندار موت کا مزہ چکھے گا — القرآن\nاحکامِ میّت\nموت سے پہلے، موت کے وقت اور موت کے بعد کے ضروری مسائل\nتالیف\nحضرت مولانا ڈاکٹر محمد عبدالحئی صاحب عارفی رحمۃ اللہ علیہ\nخلیفہ مجاز حکیم الامت حضرت مولانا محمد اشرف علی تھان"
+        },
+        {
+          "page_number": 66,
+          "excerpt": "۶۴\nضرورت نہیں۔ (بہشتی گوہر و شامی)\nمسئلہ:۔ اگر کوئی میت نجاستِ حکمیہ سے طاہر نہ ہو، یعنی اس کو غسل نہ دیا گیا ہو، اور درصورت ناممکن ہونے غسل کے تیمم بھی نہ کرایا گیا ہو، اس پر نماز دُرست نہیں، ہاں! اگر اس کا طاہر ہونا مم"
+        },
+        {
+          "page_number": 130,
+          "excerpt": "۱۲۸\nعدت میں زیب و زینت کی اشیاء استعمال کرنا\nبعض عورتیں عدت میں بناؤ سنگھار کی اشیاء استعمال کرتی ہیں اور کچھ خیال نہیں کرتیں کہ ایسا کرنا جائز ہے یا نہیں؟ حالانکہ عدت میں میک اپ، تیل، خوشبو، بناؤ سنگھار، کنگھی، سرمہ، سر"
+        },
+        {
+          "page_number": 194,
+          "excerpt": "۱۹۲\nاس کو اُس پر ترجیح دینے لگیں جو اُن کو سنتِ رسول اللہ صلی اللہ علیہ وسلم سے معلوم ہو، دُوسرے یہ کہ وہ غیر شعوری طور پر گمراہ ہو جائیں۔ (سنت و بدعت ص:۲۶)\n۸:۔ اور حضرت حذیفہ رضی اللہ عنہ نے فرمایا کہ:۔\nخدا کی قسم! آئند"
+        },
+        {
+          "page_number": 258,
+          "excerpt": "ہماری دیگر مطبوعات\nمحبوبِ اعظم / احزابِ اعظم\nاقبال حب آلِ اسحق\nفی الحقیقت ... رنگ لائے گی\nمرنے کے بعد کیا ہوگا؟\nخطباتِ نعمانی\nانتخابِ مطالعہ\nیقین ... کا ثبوت ہے\nتبلیغی جماعت ...\nتعبیر الرؤیا\nآداب المعاشرۃ (جلد)\nجنتی عورت"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2832-istikhara-ka-masnoon-tariqa",
+      "mjbz_id": "2832",
+      "title_urdu": "استخارہ کا مسنون طریقہ",
+      "title_english": "The Sunnah Method of Istikhara",
+      "author_urdu": "شیخ الاسلام حضرت مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Shaykh-ul-Islam Maulana Mufti Muhammad Taqi Usmani Hafizahullah",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 20,
+      "text_pages_count": 18,
+      "blank_pages_count": 2,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 17629,
+      "toc_count": 18,
+      "page_offset": 0,
+      "total_webp_bytes": 717986,
+      "source_url": "https://drive.usercontent.google.com/download?id=1gLLWc7R9OXdXFgvYxTPW317Y_n9rJIXi&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "سلسلہ اصلاحی خطبات ۱۰۳/۱۰۲/۱۰۴\nاستخارہ کا مسنون طریقہ\nحضرت مولانا\nمفتی محمد تقی عثمانی\nمدظلہم\nمیمن اسلامک پبلشرز"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "۷\nاستخارہ کا طریقہ اور اس کی دعا\n”استخارہ“ کا مسنون طریقہ یہ ہے کہ آدمی دو رکعت نفل استخارہ کی نیت سے پڑھے۔ نیت یہ کرے کہ میرے سامنے دو راستے ہیں، ان میں سے جو راستہ میرے حق میں بہتر ہو، اللہ تعالیٰ اس کا فیصلہ فرما دیں۔"
+        },
+        {
+          "page_number": 11,
+          "excerpt": "۱۱\nجا کر پتہ چلے گا کہ واقعۃً یہی میرے لئے بہتر تھا۔\nتم بچے کی طرح ہو\nاس کی مثال یوں سمجھیں جیسے ایک بچہ ہے جو ماں باپ کے سامنے مچل رہا ہے کہ فلاں چیز کھاؤں گا اور ماں باپ جانتے ہیں کہ اس وقت بچے کا یہ چیز کھانا بچے کے ل"
+        },
+        {
+          "page_number": 15,
+          "excerpt": "۱۵\nاستخارہ کرنے والا ناکام نہیں ہوگا\nایک اور حدیث میں حضور اقدس صلی اللہ علیہ وسلم نے ارشاد فرمایا۔\nمَا خَابَ مَنِ اسْتَخَارَ وَلَا نَدِمَ مَنِ اسْتَشَارَ\n(مجمع الزوائد: جلد ۸ صفحہ ۹۶)\nیعنی جو آدمی اپنے معاملات میں استخا"
+        },
+        {
+          "page_number": 20,
+          "excerpt": "۲۰\nہمارے حضرت فرمایا کرتے تھے کہ کہاں کرو گے وہ مجاہدات اور ریاضتیں جو پچھلے صوفیاء کرام اور اولیاء کرام کر کے چلے گئے، لیکن میں تمہیں ایسے چٹکلے بتا دیتا ہوں کہ اگر تم ان پر عمل کر لو گے تو انشاء اللہ جو مقصود اصلی ہے ی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1030-islaam-or-siyasat",
+      "mjbz_id": "1030",
+      "title_urdu": "اسلام اور سیاست (مجموعہ افادات حکیم الامت حضرت مولانا محمد اشرف علی تھانوی رحمۃ اللہ علیہ و دیگر اکابرین، مع رسالہ حکیم الامت کے سیاسی افکار از شیخ الاسلام مفتی محمد تقی عثمانی حفظہ اللہ)",
+      "title_english": "Islam and Politics (Selected Discourses of Hakeem-ul-Ummat Maulana Ashraf Ali Thanvi Rahmatullahi Alayh & Other Elders, with Political Thought of Hakeem-ul-Ummat by Mufti Muhammad Taqi Usmani Hafizahullah)",
+      "author_urdu": "مفتی محمد تقی عثمانی حفظہ اللہ / حضرت مولانا محمد اشرف علی تھانوی حفظہ اللہ (ترتیب جدید: مولانا محمد اسحق ملتانی)",
+      "author_english": "Mufti Muhammad Taqi Usmani Hafizahullah / Maulana Muhammad Ashraf Ali Thanvi Hafizahullah (Compiled by Maulana Muhammad Ishaq Multani)",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 305,
+      "text_pages_count": 305,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 497479,
+      "toc_count": 24,
+      "page_offset": 1,
+      "total_webp_bytes": 24887126,
+      "source_url": "https://drive.usercontent.google.com/download?id=1DqTLZ2W29qdxHD6G4I9xFkJnC0X9eRsU&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "ع جدا ہو دین سیاست سے تو رہ جاتی ہے چنگیزی\nاسلام اور سیاست\nمجموعہ افادات\nحکیم الامت مجدد الملت\nحضرت مولانا محمد اشرف علی تھانوی نور اللہ مرقدہ\nمع رسالہ: حکیم الامت کے سیاسی افکار\nاز شیخ الاسلام مفتی محمد تقی عثمانی مدظلہ"
+        },
+        {
+          "page_number": 77,
+          "excerpt": "۷۶\nبیروت بھیجا جائے۔ تا کہ وہاں کے ماہرین سیاست سے وہ سیاست سیکھ کر آئیں۔ اور یہاں کے مدارس دینیہ میں طلبہ کو سیاست کا باقاعدہ نصاب تجویز کر کے سیاست کا درس دیا کریں۔\nمیں نے کہا کہ اس کے بجائے کہ یہاں سے علماء وہاں سیاست"
+        },
+        {
+          "page_number": 153,
+          "excerpt": "۱۵۲\nان کو نوکر رکھنا، ان سے قرض لینا، ان کے پاس رہن (گروی) رکھنا، ہدیہ دینا، ان سے کچھ خریدنا، ان کے ہاتھ کوئی چیز بیچنا اور ان معاملات کو غیر کی مناصرت و معاونت کہنا بلا دلیل ہے ورنہ فقہا ان کو جائز نہ فرماتے۔\nاور وجہ ا"
+        },
+        {
+          "page_number": 229,
+          "excerpt": "۲۲۸\nمیں ربا بھی نہیں یہ حاصل ہے ان قائلین جواز کے قول کا۔\n\nجواز کے شرائط\n\nجن حضرات کے نزدیک (دارالحرب میں حربیوں سے سود لینا) جائز ہے ان کے نزدیک بھی اس میں اتنی قیدیں ہیں۔\n۱:۔ وہ محل دارالحرب ہو۔\n۲:۔ ربا کا معاملہ حربی "
+        },
+        {
+          "page_number": 305,
+          "excerpt": "۳۰۴\nاسلام نے جمہوریت کا جو مزاج بنایا ہے وہ آج بھی دنیا کی قوموں کے لئے نمونہ اور نشان راہ کی حیثیت رکھتا ہے۔ آج مدتوں کے بعد دنیائے اسلام میں اسلامی نظام کو اپنانے اور غیر اسلامی نظاموں کو رد کرنے کی خوش آئند اور خوشگوا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1031-islaam-or-siyasi-nazariyaat",
+      "mjbz_id": "1031",
+      "title_urdu": "اسلام اور سیاسی نظریات (عہد یونان سے موجودہ دور تک کے سیاسی نظریات اور نظاموں کا جائزہ، اسلامی اصول سیاست کی مدلل تشریح اور ان کے عملی نفاذ کا طریق کار)",
+      "title_english": "Islam and Political Theories (Review of Political Theories and Systems from Ancient Greece to the Modern Era, Reasoned Exposition of Islamic Political Principles and Practical Implementation)",
+      "author_urdu": "مفتی محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Taqi Usmani Hafizahullah",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 441,
+      "text_pages_count": 439,
+      "blank_pages_count": 2,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 654950,
+      "toc_count": 26,
+      "page_offset": 15,
+      "total_webp_bytes": 26134020,
+      "source_url": "https://drive.usercontent.google.com/download?id=13u5TWKOViTMvOxV3LKUHcMIz4WgJOi6O&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "اسلام اور سیاسی نظریات\nعہد یونان سے موجودہ دور تک کے سیاسی نظریات اور نظاموں کا جائزہ\nاسلامی اصول سیاست کی مدلل تشریح اور ان کے عملی نفاذ کا طریق کار\n\nمُفتی محمد تقی عُثمانی\n\nمکتبہ معارف القرآن کراچی\n(Quranic Studies Pub"
+        },
+        {
+          "page_number": 111,
+          "excerpt": "96\nبادشاہت آگئی۔ لیکن نیپولین کو یہ کریڈٹ جاتا ہے کہ عوام نے خود اس کے سر پر تاج رکھا، اس کو بادشاہ بنایا، اور اُسے تمام اختیارات بھی دے دیے، اس کے باوجود نیپولین نے کہا کہ جو کچھ ماضی میں ہوا ہے، یہ انقلابیوں کی فکر کا "
+        },
+        {
+          "page_number": 221,
+          "excerpt": "206\nنہیں ہے، بلکہ ان میں ہوتا یہ ہے کہ جب امیدوار کے نام رجسٹرڈ ہو گئے تو ریڈیو اور ٹی وی پر ان کو بلا کر ان سے انٹرویو کرائے جاتے ہیں اور بس! اور اس سے آگے جلسے جلوس نہیں ہوتے، اور نہ اس قسم کی اشتہار بازی ہوتی ہے کہ دی"
+        },
+        {
+          "page_number": 330,
+          "excerpt": "315\nکہ ”یہ جزیہ ہی ہے، آپ اس کا جو نام بھی رکھ لیں۔“ ۱\nاسی طرح ایک روایت یہ ہے کہ جبلہ بن ایہم غسانی عرب کا عیسائی سردار تھا حضرت عمرؓ نے اُسے یہ پیشکش کی کہ وہ جزیہ ادا کرکے دارالاسلام میں غیر مسلم شہری کی طرح رہے، اس ن"
+        },
+        {
+          "page_number": 441,
+          "excerpt": "غیر سودی بینکاری\nمتعلقہ فقہی مسائل کی تحقیق\nاور اشکالات کا جائزہ\n\nمُفتی مُحمّد تقی عُثمانی\n\nمکتبہ معارف القرآن کراچی\n(Quranic Studies Publishers)"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1029-islaam-or-mausiqi",
+      "mjbz_id": "1029",
+      "title_urdu": "اسلام اور موسیقی",
+      "title_english": "Islam and Music",
+      "author_urdu": "حضرت مولانا مفتی محمد شفیع رحمۃ اللہ علیہ (مفتی اعظم پاکستان؛ شرح و تحقیق: محمد عبد المعز)",
+      "author_english": "Mufti Muhammad Shafi Rahmatullahi Alayh (Grand Mufti of Pakistan; Commentary & Research by Muhammad Abdul Muizz)",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 449,
+      "text_pages_count": 444,
+      "blank_pages_count": 5,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 526820,
+      "toc_count": 26,
+      "page_offset": 1,
+      "total_webp_bytes": 27117882,
+      "source_url": "https://drive.usercontent.google.com/download?id=1SFblEnVaWm_e1irLLpYeWhleoBREkVLN&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "اسلام اور موسیقی\nرشید شاہد\nتالیف حضرت مولانا مفتی محمد شفیع رحمۃ اللہ علیہ مفتی اعظم پاکستان\nشرح وتحقیق\nمحمد عبدالمعز\nاستاد و رفیق شعبہ تصنیف و تالیف دارالعلوم کراچی\nمکتبہ دارالعلوم کراچی"
+        },
+        {
+          "page_number": 114,
+          "excerpt": "۱۱۳\nــــــــــ\n(گذشتہ سے پیوستہ) عذاب اس وجہ سے ہوگا کہ وہ حقوق اللہ اور حقوق العباد دونوں ادا نہ کرتا تھا۔ حقوق اللہ تو اس طرح کہ اللہ پر ایمان ہی نہ رکھتا تھا اور حقوق العباد اس طرح کہ کسی غریب، مسکین کی مدد کرنا اور ا"
+        },
+        {
+          "page_number": 225,
+          "excerpt": "۲۲۴\n(۳) حضرت خوات بن جبیر کہتے ہیں، کہ ہم حضرت عمر رض کی معیت میں حج کے ارادے سے نکلے، ہمارے قافلے میں حضرت ابو عبیدہ بن جراح رض اور حضرت عبد الرحمن بن عوف رض بھی شامل تھے، کچھ لوگوں نے مجھ سے گانا سنانے کی فرمائش کی، چن"
+        },
+        {
+          "page_number": 338,
+          "excerpt": "۳۳۷\nباب پنجم\nمعتدل فیصلہ"
+        },
+        {
+          "page_number": 449,
+          "excerpt": "مطبوعات مکتبہ دار العلوم کراچی ۱۴\n۱ | امداد الفتاویٰ | کامل ۶ جلدیں | حکیم الامت حضرت مولانا اشرف علی تھانوی رح\n۲ | امداد الاحکام | جلد اول | حضرت مولانا ظفر احمد عثمانی رح\n۳ | امداد الاحکام | جلد دوم | ایضاً\n۴ | اعلاء ا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2831-islam-mein-khula-ki-haqeeqat",
+      "mjbz_id": "2831",
+      "title_urdu": "اسلام میں خلع کی حقیقت",
+      "title_english": "The Reality of Khula in Islam",
+      "author_urdu": "جسٹس مولانا محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Justice Maulana Mufti Muhammad Taqi Usmani Hafizahullah",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 31,
+      "text_pages_count": 31,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 70518,
+      "toc_count": 16,
+      "page_offset": 0,
+      "total_webp_bytes": 3698986,
+      "source_url": "https://drive.usercontent.google.com/download?id=1lUfEMQa81d26mq83PAXjJR1cjYhS3xCS&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "اسلام میں خلع کی حقیقت\n\nجسٹس مولانا محمد تقی عثمانی مدظلہم العالی\n\nضبط و ترتیب\nمحمد عبداللہ میمن\n\nمیمن اسلامک پبلشرز\n۱۸۸/۱۔ لیاقت آباد، کراچی۔"
+        },
+        {
+          "page_number": 8,
+          "excerpt": "حاصل ہے اور عورت معاوضہ ادا کئے بغیر طلاق حاصل نہیں کر سکتی۔ حالانکہ زوجین کی مساوات کا اگر یہ مفہوم لیا جائے کہ رشتۂ نکاح کو قطع کرنے میں بھی دونوں برابر ہیں تو عورت کو بھی مرد کی طرح طلاق کا اختیار ملنا چاہئے۔ حالانکہ"
+        },
+        {
+          "page_number": 16,
+          "excerpt": "”اسی طرح غلام کا آقا اگر اپنے غلام کی طرف سے بغیر غلام کی اجازت کے خلع کر لے (تو صحیح نہ ہو گا) اس لئے کہ خلع طلاق ہے۔ لہٰذا کسی کو یہ حق نہیں ہے کہ وہ کسی دوسرے کی طرف سے طلاق دے، نہ باپ کو یہ حق ہے، نہ آقا کو، نہ ولی ک"
+        },
+        {
+          "page_number": 23,
+          "excerpt": "اللہ تعالیٰ عنہ کے ایک ارشاد سے بھی استدلال فرمایا ہے، سننِ بیہقی میں روایت ہے کہ حضرت عمر رضی اللہ تعالیٰ عنہ نے فرمایا :\n﴿إذا أرادت النساء الخلع فلا تكرهوهن﴾\n(الدار المنثور للسيوطى صفحہ ۲۸۳ جلد ۱)\n”اگر عورتیں خلع کرنا "
+        },
+        {
+          "page_number": 31,
+          "excerpt": "○ پانچویں جب غائب غیر مفقود کی صورت ہو،\nان صورتوں کے سوا قاضی کو کہیں بھی تفریق کا اختیار نہیں ہے، اور محض عورت کی طرف سے ناپسندیدگی کسی بھی فقہ میں فسخِ نکاح کی وجہ جواز نہیں بنتی۔\n\nوآخر دعوانا أن الحَمد للہ ربّ العَالم"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1035-islam-men-aorat-ka-darja-or-uskay-huqooq-o-faraiz",
+      "mjbz_id": "1035",
+      "title_urdu": "اسلام میں عورت کا درجہ اور اس کے حقوق و فرائض",
+      "title_english": "The Status of Woman in Islam and Her Rights and Duties",
+      "author_urdu": "مفکر اسلام حضرت مولانا سید ابوالحسن علی حسنی ندوی حفظہ اللہ (مرتب: حضرت مولانا محمد عزیز اللہ ندوی حفظہ اللہ)",
+      "author_english": "Maulana Sayyid Abul Hasan Ali Nadwi Hafizahullah (Compiled by Maulana Muhammad Azizullah Nadwi Hafizahullah)",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 339,
+      "text_pages_count": 339,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 392307,
+      "toc_count": 47,
+      "page_offset": 13,
+      "total_webp_bytes": 26857038,
+      "source_url": "https://drive.usercontent.google.com/download?id=1RVICO8m8yaGYifeOx7kQi1FNNBsQ5Dgc&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "اسلام میں عورت کا درجہ اور اس کے حقوق و فرائض\nمفکر اسلام حضرت مولانا سید ابوالحسن علی ندوی\nمرتبہ\nمولانا عزیز اللہ ندوی مدظلہ\nشعبہ تحقیق و تصنیف\nدار المطالعہ\nبالمقابل جامع مسجد اللہ والی حاصل پور شہر ضلع بہاولپور پاکستان\n"
+        },
+        {
+          "page_number": 85,
+          "excerpt": "۷۲\nاسلامی معاشرہ اتنے دنوں تک اپنی خصوصیات کے ساتھ کیسے قائم رہ سکا، جب کہ اس کا مقابلہ دنیا کی مختلف تہذیبوں بڑے ترقی یافتہ تمدنوں اور بڑے ترقی یافتہ اور وسیع قوانین (رومن لا، پرشین لا اور ہندو لا) سے رہا ہے، عربوں کی م"
+        },
+        {
+          "page_number": 170,
+          "excerpt": "قربانی نہیں ہو سکتی تھی، آپ فرماتے تھے، بعض مرتبہ میں چاہتا ہوں کہ لمبی نماز پڑھوں لیکن جب کسی بچے کے رونے کی آواز سنتا ہوں تو مجھے خیال ہوتا کہ کہیں اس کی ماں کا دل نہ لگا ہو اس کی ماں کا دل نہ گھبرائے اس لئے نماز کو مخ"
+        },
+        {
+          "page_number": 254,
+          "excerpt": "۲۴۱\nکے نام پر ہر آدمی کا بے چین ہو جانا اور ان کا انتہائی ادب کے ساتھ نام لینا اور اسے مبارک سمجھنا یہ سب گھر کے ماحول سے ہوتا ہے، ایسے ہی خلفائے راشدین کی عقیدت اور یہ کہ وہ مستحق تھے خلافت کے یہی ترتیب صحیح ہے یہ بھی ع"
+        },
+        {
+          "page_number": 339,
+          "excerpt": "اسی دن خدا کی اس امانت کو جو ہم سب کو بہت عزیز تھی، وطنِ آبائی کے راستہ وطنِ اصلی تک پہونچانے کا سامان کیا گیا کہ ”إِنَّ إِلٰى رَبِّكَ الرُّجْعٰى“ اور اسی دن ۲۸ جنوری کو بعد نمازِ عصر ایک کثیر جماعت کے ساتھ جس میں علماء،"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2966-islam-mein-parda-ki-ahmiat",
+      "mjbz_id": "2966",
+      "title_urdu": "اسلام میں پردہ کی اہمیت",
+      "title_english": "The Importance of Purdah (Veil) in Islam",
+      "author_urdu": "حضرت حکیم الامت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Hakim-ul-Ummat Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 33,
+      "text_pages_count": 33,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 57226,
+      "toc_count": 3,
+      "page_offset": 0,
+      "total_webp_bytes": 4295734,
+      "source_url": "https://drive.usercontent.google.com/download?id=166bT_KJPA2k1fXPz7tm2OSIe98O6uBqr&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "کس سے پردہ کرنا ہے اور کس طرح کرنا ہے\n\nاِسلام میں پردہ کی اہمیت\n\nہر ماں، بہن اور بیٹی کیلئے ایک ضروری کتاب\n\nمولانا اشرف علی تھانویؒ\n\nتحسین پبلشرز\nمحبوب پلازہ، اقبال روڈ، کمیٹی چوک، راولپنڈی\nاحاطہ شاہدریاں، اُردو بازار، ل"
+        },
+        {
+          "page_number": 9,
+          "excerpt": "سلسلہ وار اسلامی سیریز | 14 | اسلام میں پردہ کی حقیقت\n\nنہیں کہ ان میں فتنہ کا اندیشہ موجود نہیں لقولہ تعالیٰ وَمَا كَانَ لِمُؤْمِنٍ وَلَا مُؤْمِنَةٍ إِذَا قَضَى اللَّهُ وَرَسُولُهُ أَمْرًا أَنْ يَكُونَ لَهُمُ الْخِيَرَةُ"
+        },
+        {
+          "page_number": 17,
+          "excerpt": "سلسلہ وار اسلامی سیریز | 30 | اسلام میں پردہ کی حقیقت\n\nوسلم کے زمانے میں بے پردگی کی عام عادت نہ تھی۔\n۲۔ حضرت عائشہ رضی اللہ عنہا فرماتی ہیں کہ ایک عورت نے پردہ کے پیچھے سے ایک خط دینے کو رسول اللہ صلی اللہ علیہ وسلم کی "
+        },
+        {
+          "page_number": 25,
+          "excerpt": "سلسلہ وار اسلامی سیریز | 46 | اسلام میں پردہ کی حقیقت\n\nدرمیان چلنے لگے۔ اس کا ذکر اس حدیث میں ہے۔\n\n(ابن عمرؓ) نهى النبى صلى الله عليه وسلم ان يمشى الرجل بين المرأتين لابى دائود (من جمع الفوائد)\n(ترجمہ) عبداللہ بن عمرؓ سے"
+        },
+        {
+          "page_number": 33,
+          "excerpt": "سلسلہ وار اسلامی سیریز | 62 | اسلام میں پردہ کی حقیقت\n\nکو برقع اڑھا کر اپنے ساتھ لئے پھرتے ہوں۔ اور ان کو مردوں کے مجمع میں شریک کرتے اور ان سے لیکچر دلاتے اور تقریریں کراتے اور دوست آشناؤں سے ملاقاتیں کراتے ہوں۔ پس اگر "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1028-islaami-bankari-or-ulama",
+      "mjbz_id": "1028",
+      "title_urdu": "اسلامی بینکاری اور علماء",
+      "title_english": "Islamic Banking and the Scholars (Ulama)",
+      "author_urdu": "مجموعۂ مقالات و تبصرے (مرتب کردہ: الافنان کراچی)",
+      "author_english": "Collected Essays and Commentaries (Compiled by Al-Afnan Karachi)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "page_count": 257,
+      "text_pages_count": 255,
+      "blank_pages_count": 2,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 348877,
+      "toc_count": 20,
+      "page_offset": 1,
+      "total_webp_bytes": 15672934,
+      "source_url": "https://drive.usercontent.google.com/download?id=13qEHkVELatvcxepu0zHF5zy6GY1ZC6Sg&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "اسلامی\nبینکاری\nاور\nعُلماء\n\nاِختِلافی فتوے پر اَہلِ عِلم و فِکر\nکے تَبصِروں کا مَجمُوعَہ\n\nالافنان"
+        },
+        {
+          "page_number": 65,
+          "excerpt": "۶۴\nاسلامی بینکاری اور علماء\nمفتی نذیر احمد خان\nسربراہ بنوریہ ریسرچ اکیڈمی\n\nاسلامی بینکاری کے خلاف فتویٰ علمی کی بجائے ذاتی\nاِختلافات پر مبنی ہے\n\nعلامہ اشہبؒ جو اِمام مالکؒ کے براہِ راست شاگرد ہیں، اور مالکی مسلک کے زبردس"
+        },
+        {
+          "page_number": 129,
+          "excerpt": "اسلامی بینکاری اور علماء\n۱۲۸\nمسلمہ، تمام علماء کو ”اسلامی بینکاری“ کی ہر کوشش سے توبہ کر لینی چاہیے۔\n۲……ص: ۳۴ پر مقدمے میں فرمایا گیا:-\n”اگر غور فرمایا جائے تو بینکاری کا اسلامی تصوّر شرکت و مضاربت کے منصوص و منقول اَحکا"
+        },
+        {
+          "page_number": 192,
+          "excerpt": "اسلامی بینکاری اور علماء\n۱۹۱\nتھی، لیکن جب اس کی ترقی نے لوگوں کی آنکھوں کو خیرہ کر دیا تو وہ اس کے ختم کرنے کے درپے ہو گئے۔ اسی طرح وہ اسلامی بینکاری کے خلاف پہلے پہل خاموش رہے لیکن جوں جوں اسلامی بینکاری آگے بڑھتی گئی ت"
+        },
+        {
+          "page_number": 257,
+          "excerpt": "دستخطوں کے عکس\nمحمد فیض الدین\nشہزاد احمد\nمولانا عبدالحکیم ناظم اعلیٰ\nمولوی عبدالمطہر\nمولانا عبیداللہ\nمفتی محمد اسرار\nمولوی فضل احمد ضلع قصور\nغوثی جامعہ اشرفیہ لاہور\nمحمد اسد فاضل بنوری ٹاؤن\nحضرت مولانا مفتی عظمت اللہ عفی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1033-islami-ebadaat",
+      "mjbz_id": "1033",
+      "title_urdu": "اسلامی عبادات",
+      "title_english": "Islamic Acts of Worship",
+      "author_urdu": "مفتی محمد طارق حفظہ اللہ (استاذ و مفتی جامعہ فریدیہ اسلام آباد)",
+      "author_english": "Mufti Muhammad Tariq Hafizahullah",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 383,
+      "text_pages_count": 383,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 453274,
+      "toc_count": 42,
+      "page_offset": 1,
+      "total_webp_bytes": 20651950,
+      "source_url": "https://drive.usercontent.google.com/download?id=1rP7Jt7Xe6ngniWf051qeavhvMhaNCinz&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "اسلامی عبادات\nایمان، طہارت، نماز\nروزہ، زکوٰۃ، حج\nمُفتی مُحَمَّد طارق\nاستاد حدیث جامعہ فریدیہ اسلام آباد\nمکتبہ شیخ الہند\nاعظم مارکیٹ، اقبال روڈ، کمیٹی چوک راولپنڈی\n0333-5375336"
+        },
+        {
+          "page_number": 96,
+          "excerpt": "۹۵\nدرست نہیں ہوتی، بعض لوگ نمازوں کے اوقات کا لحاظ نہیں رکھتے، جب دل چاہا اٹھے، وضو کیا، اور نماز پڑھنا شروع کر دی، یہ نماز کا وقت ہے یا نہیں، یا وقتِ مکروہ ہے، سورج غروب ہو رہا ہے یا طلوع ہو رہا ہے، ان چیزوں کی طرف قطعا"
+        },
+        {
+          "page_number": 192,
+          "excerpt": "۱۹۱\nلا پرواہی اور بے توجہی کا مظاہرہ نہ ہو۔\n(۴) - پڑھنے اور سننے میں دکھلاوا، نام و نمود، ریاکاری اور اپنی برتری ثابت کرنا مقصود نہ ہو۔\n(۵) - ضرورت سے زیادہ اپنی یا مسجد کی بجلی استعمال نہ کی جائے، اور لاؤڈ سپیکر بھی بغی"
+        },
+        {
+          "page_number": 287,
+          "excerpt": "۲۸۶\nکرے ورنہ یہ حج مامور کی طرف سے ہو جائے گا، آمر کی طرف سے نہیں ہوگا، اس صورت میں مامور پر لازم ہوگا کہ آمر کو اس کی رقم واپس کرے۔\nجس نے اپنا حج نہیں کیا اس سے حج بدل کرانا\nافضل اور بہتر یہی ہے کہ حج بدل اس شخص سے کرای"
+        },
+        {
+          "page_number": 383,
+          "excerpt": "۳۸۲\n| | کتابوں کے نام | مؤلف کا نام | کتب خانے کا نام |\n| ۷۳ | زبدۃ المناسک | رشید احمد گنگوہی | ایچ ایم سعید کراچی |\n| ۷۴ | مناسک ملا علی قاری | ملا علی قاری | ادارۃ القرآن کراچی |\n| ۷۵ | المغنی | ابن قدامہ | المکتبۃ ال"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2967-aghlat-ul-awaam",
+      "mjbz_id": "2967",
+      "title_urdu": "اغلاط العوام یعنی عوام کے غلط مسائل",
+      "title_english": "Aghlat-ul-Awaam (Common Misconceptions of the Masses)",
+      "author_urdu": "حکیم الامت حضرت مولانا محمد اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Hakim-ul-Ummat Hazrat Maulana Muhammad Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 107,
+      "text_pages_count": 107,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 93954,
+      "toc_count": 26,
+      "page_offset": -1,
+      "total_webp_bytes": 9394038,
+      "source_url": "https://drive.usercontent.google.com/download?id=16V-Q8xtLzPsxuyTpgjFriD488JHwx6UP&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "اغلاطُ العَوَام\nیَعنِی\nعَوام کے غلط مَسائل\nحکیمُ الاُمّت حضرت مولانا محمد اشرف علی تھانوی قدّس سرّہٗ\nتبویبِ جَدِید مع إضافات: مولانا مہربان علی صاحب بڑوتوی\nإِدَارَةُ المَعَارِفِ کَرَاجِی ۱۴"
+        },
+        {
+          "page_number": 27,
+          "excerpt": "۲۸\nوضو و تیمم اور غسل کی اغلاط\n\nمسئلہ ۱: مشہور ہے کہ کسی کا ستر کھلا ہوا نظر پڑنے سے وضو ٹوٹ جاتا ہے سو یہ محض غلط ہے۲؎۔\nمسئلہ ۲: مشہور ہے کہ سؤر کے دیکھنے سے وضو ٹوٹ جاتا ہے اس کی کچھ اصل نہیں۔\nمسئلہ ۳: مشہور ہے کہ استن"
+        },
+        {
+          "page_number": 54,
+          "excerpt": "۵۵\nمسئلہ ۱۵: اکثر تعویذ لکھنے والوں کا آجکل یہی حال ہے کہ اس نقش کی حقیقت بھی معلوم نہیں ہوتی لیکن ویسے ہی کسی کی تقلید (یعنی دیکھا دیکھی) سے یا کسی کتاب و بیاض وغیرہ سے نقل کر کے لکھ دیتے ہیں یہ سب ناجائز ہے۔ (التقیٰ)\nم"
+        },
+        {
+          "page_number": 80,
+          "excerpt": "۸۱\nذبح کی اغلاط\n\nمسئلہ ۱: مشہور ہے کہ ذبح کرنے والے کی بخشش نہ ہوگی سو یہ محض غلط ہے۔\nمسئلہ ۲: بعضے کہتے ہیں کہ جس چاقو سے جانور ذبح کیا جاوے اس کے حلال ہونے کی شرط یہ ہے، کہ اس چاقو میں تین کیلیں ہوں، سو یہ محض غلط ہے۔\n"
+        },
+        {
+          "page_number": 107,
+          "excerpt": "۱۰۸\nوہ ان کو گاتی ہیں، لوگ سمجھتے ہیں کہ یہ تو ”نعت“ کے یا ”تصوف“ کے اشعار ہیں جن سے اخلاق کی درستی اور ”اصلاح“ ہوتی ہے۔ میں کہتا ہوں کہ درستیِ اخلاق تو نثر ہی سے ہو سکتی ہے نظم سے نہیں ہو سکتی، کیونکہ اصلاحِ اخلاق، مجاہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-4207-al-hilatun-najizah",
+      "mjbz_id": "4207",
+      "title_urdu": "الحیلۃ الناجزہ یعنی مظلوم عورتوں کی مشکلات کا شرعی حل",
+      "title_english": "Al-Hilatun Najizah (Shariah Solution for the Hardships of Oppressed Women)",
+      "author_urdu": "حکیم الامت حضرت مولانا شاہ اشرف علی تھانوی رحمۃ اللہ علیہ (جدید ترتیب و تسہیل: مولانا خورشید حسن قاسمی)",
+      "author_english": "Hakim-ul-Ummat Maulana Shah Ashraf Ali Thanvi Rahmatullahi Alayh (Editor: Maulana Khurshid Hasan Qasmi)",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 377,
+      "text_pages_count": 377,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 467859,
+      "toc_count": 36,
+      "page_offset": 1,
+      "total_webp_bytes": 38672014,
+      "source_url": "https://drive.usercontent.google.com/download?id=1evB9ufPWZfSsC0IYPHWk214mLWAYCF9i&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "الحیلة الناجزه\nیعنی\nمظلوم عورتوں کی مشکلات کا شرعی حل\nاز: حکیم الامت حضرت مولانا شاہ اشرف علی صاحب تھانوی رحمۃ اللہ علیہ\nمکتبہ رضی دیوبند ۲۴۷۵۵۴ (انڈیا)"
+        },
+        {
+          "page_number": 95,
+          "excerpt": "96\n\nجس سے معلوم ہوتا ہے کہ ان کے نزدیک جنون مطبق وہ ہے کہ جس میں افاقہ نہ ہوتا ہو۔ لیکن کتاب مذکورہ میں بھی لفظ حادث موجود نہیں ہے جس کی وجہ سے جنون مطبق اور جنون حادث کی تفسیر ایک دوسرے کے مقابلہ میں معلوم ہو جائے غرض ح"
+        },
+        {
+          "page_number": 189,
+          "excerpt": "192\nدوسرا یہ کہ نکاح فسخ ہی نہ ہوگا بلکہ وہ دونوں بدستور زن و شوہر رہیں گے۔ تیسرا یہ کہ عورت کو کنیز بنا کر رکھا جائے گا۔ (ان تینوں اقوال میں اگرچہ کچھ اختلاف ہے لیکن اتنی بات پر تینوں متفق ہیں کہ عورت کو کسی طرح یہ حق ن"
+        },
+        {
+          "page_number": 283,
+          "excerpt": "288\n(ج) اس صورت میں دوسرے خاوند کی عدت بھی واجب ہوگی یا نہیں، اور اگر واجب ہوگی تو کتنے ایام اور یہ عدت شوہرِ ثانی کے مکان پر گزاری جائے گی یا شوہرِ اوّل کے۔\n(د) دوسرے شوہر کے ذمہ جو مہر تھا اس کا ادا کرنا واجب رہے گا یا"
+        },
+        {
+          "page_number": 377,
+          "excerpt": "384\nکندہ نے فیصلہ قاضی یا فیصلہ شرعی کمیٹی سے گریز کر کے ہندوستان کی کسی بھی عدالت میں فیصلہ قاضی صاحب کے خلاف کوئی مقدمہ یا اپیل دائر کرے گا تو وہ باطل اور جھوٹا ہوگا لہٰذا یہ دستاویز اپنی رضا و خوشی سے اقرار نامہ تقرر "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1013-al-masail-wa-dalail",
+      "mjbz_id": "1013",
+      "title_urdu": "المسائل والدلائل",
+      "title_english": "Al-Masail wa al-Dalail",
+      "author_urdu": "شیخ الحدیث حضرت مولانا فیض احمد صاحب ملتانی حفظہ اللہ (دامت برکاتہم / زید مجدہم)",
+      "author_english": "Shaykh-ul-Hadith Maulana Faiz Ahmad Multani Hafizahullah",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 441,
+      "text_pages_count": 441,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 800082,
+      "toc_count": 26,
+      "page_offset": 1,
+      "total_webp_bytes": 38394748,
+      "source_url": "https://drive.usercontent.google.com/download?id=1pb7AxIBsOtNoBcfjHM6wOxu1M7_dnr1P&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "المَسَائِلُ وَالدَّلَائِلُ\nتالیف\nشیخ الحدیث حضرت مولانا فیض احمد صاحب ملتانی دامت برکاتہم\nدورہ حدیث و مشکوٰۃ شریف کے اساتذہ\nطلباء و طالبات کے لئے نایاب علمی و تحقیقی تحفہ\nناشر\nمکتبۂ حقانیہ\nڈی جی ہسپتال روڈ ملتان"
+        },
+        {
+          "page_number": 111,
+          "excerpt": "المسائل و الدلائل\n١١٠\nکتاب الصلوٰۃ\nباب ما جاء فی التغلیس بالفجر و باب ما جاء\nفی الاسفار بالفجر\n\nمسئلہ: امام ابو حنیفہؒ و صاحبینؒ کے ہاں اسفار افضل ہے۔ امام شافعیؒ امام مالکؒ کے ہاں تغلیس افضل\nہے امام احمدؒ کی ایک روایت ب"
+        },
+        {
+          "page_number": 221,
+          "excerpt": "المسائل و الدلائل | ۲۲۰ | کتاب الصلوٰۃ\nطحاوی، مسند احمد، مسند عبد بن حمید، صحیح) (۱۰) عن عبد اللہ بن قیس رضی اللہ عنہ قال سألت عائشۃ رضی اللہ تعالیٰ عنہا بکم کان رسول اللہ صلی اللہ علیہ وسلم یوتر قالت باربع و ثلاث و ست و"
+        },
+        {
+          "page_number": 331,
+          "excerpt": "المسائل و الدلائل | ۳۳۰ | کتاب الصوم\nتصوموا عن موتاکم و اطعموا عنہم (رواہما البیہقی و قال و فیہما مقال) گو بیہقی کی یہ روایتیں متکلم فیہ ہیں لیکن حضرت عائشہ رضی اللہ تعالیٰ عنہا کی روایت جو طحاوی میں ہے وہ صحیح ہے اور ان"
+        },
+        {
+          "page_number": 441,
+          "excerpt": "المسائل والدلائل\nتالیف\nشیخ الحدیث حضرت مولانا فیض احمد صاحب ملتانی دامت برکاتہم\nدورہ حدیث و مشکوٰۃ شریف کے اساتذہ، طلبا و طالبات کے لئے نایاب علمی و تحقیقی تحفہ\nناشر\nمکتبہ حقانیہ\nبی بی ہسپتال روڈ ملتان"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2853-al-kalaam-ul-haavi",
+      "mjbz_id": "2853",
+      "title_urdu": "الکلام الحاوی فی تحقیق عبارۃ الطحاوی",
+      "title_english": "Al-Kalaam-ul-Haavi fi Tahqeeq Ibarat-ut-Tahawi",
+      "author_urdu": "شیخ الحدیث حضرت مولانا محمد سرفراز خان صفدر رحمۃ اللہ علیہ",
+      "author_english": "Shaykh-ul-Hadith Hazrat Maulana Muhammad Sarfraz Khan Safdar Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 166,
+      "text_pages_count": 166,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 228588,
+      "toc_count": 13,
+      "page_offset": 1,
+      "total_webp_bytes": 7257616,
+      "source_url": "https://drive.usercontent.google.com/download?id=1CUiLx1lFfh2BhdV3PMLdqY9fL8LFXOP_&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "قَالَ اللهُ تَعَالٰى إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِيْنِ\nقَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ\nإِنَّ هٰذِهِ الصَّدَقَاتِ إِنَّمَا هِيَ أَوْسَاخُ النَّاسِ\nلَا تَحِلُّ لِمُحَمَّدٍ وَلَا لِآلِ مُ"
+        },
+        {
+          "page_number": 42,
+          "excerpt": "۴۱\n۵۔ ارشاد الساری شرح صحیح بخاری (لشیخ احمد بن محمد مصری المتوفی ۹۲۳ھ) المشہور بہ قسطلانی جلد ۳ ص ۷۱ میں ہے۔\nوتحرم عليه، ای على آل النبى صلى | اور حضور کے اہل بیت پر زکوٰۃ حرام ہے کیونکہ وہ مال کو پاک\nالله عليه وسلم لان"
+        },
+        {
+          "page_number": 83,
+          "excerpt": "۸۲\nکرنا چاہتے ہیں) ہم نے اسی لیے علامہ عینیؒ کی (بنایہ) سے عبارت نقل کی تاکہ کوئی یہ نہ سمجھے کہ شائد علامہ عینیؒ بھی اس کے قائل ہیں۔ پہلے تو مرسل حضرات صحابہ جمہور کے نزدیک حجت ہے۔ جیسا کہ تقریب النووی ص ۱۴ میں علامہ نو"
+        },
+        {
+          "page_number": 124,
+          "excerpt": "۱۲۳\n\nتو ان کی روایت مرسل ہے ہم مرسل کے متعلق بعض محدثین کرام کا مذہب نقل کرتے ہیں بغور دیکھیں۔\n۱۔ کتاب علل الترمذی جلد ۲ ص ۲۳۹ میں ہے۔\n\nوالحدیث اذا کان مرسلا فانہ لا یصح عند اکثر اہل العلم بالحدیث قد ضعفہ غیر واحد منہم ا"
+        },
+        {
+          "page_number": 166,
+          "excerpt": "مکتبہ صفدریہ نزد گھنٹہ گھر گوجرانوالہ کی مطبوعات\n\nخزائن السنن (تقریر ترمذی طبع سوم) | احسن الکلام (مسئلہ فاتحہ خلف الامام کی تحقیق مع ضمیمہ) | تسکین الصدور (مسئلہ سماعت موتیٰ پر مدلل بحث مبسوط) | الکلام المفید (مسئلہ تقل"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2866-al-kalam-ul-havi",
+      "mjbz_id": "2866",
+      "title_urdu": "الکلام الحاوی فی تحقیق عبارۃ الطحاوی",
+      "title_english": "Al-Kalaam-ul-Haavi fi Tahqeeq Ibarat-ut-Tahawi",
+      "author_urdu": "شیخ الحدیث حضرت مولانا محمد سرفراز خان صفدر رحمۃ اللہ علیہ",
+      "author_english": "Shaykh-ul-Hadith Hazrat Maulana Muhammad Sarfraz Khan Safdar Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 167,
+      "text_pages_count": 167,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 231488,
+      "toc_count": 13,
+      "page_offset": 2,
+      "total_webp_bytes": 12302932,
+      "source_url": "https://drive.usercontent.google.com/download?id=1c598paLt66ZmBDjBrDojzfKG7czoAQRg&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "قَالَ اللّٰہُ تَعَالٰی اِنَّمَا الصَّدَقَاتُ لِلْفُقَرَآءِ وَالْمَسَاکِیْنِ\nقَالَ النَّبِیُّ ﷺ\nاِنَّ ھٰذِہِ الصَّدَقَاتِ اِنَّمَا ھِیَ اَوْسَاخُ النَّاسِ\nلَا تَحِلُّ لِمُحَمَّدٍ وَّلَا لِاٰلِ مُحَمَّدٍ ﷺ\nاَلْکَلَامُ الْح"
+        },
+        {
+          "page_number": 42,
+          "excerpt": "۴۰\n(۳) یہی بزرگ اپنی مشہور شرح مسلم جلد ۱ ص ۳۴۳ میں لکھتے ہیں۔\n\n| عربی عبارت | اردو ترجمہ |\n|---|---|\n| فیہ تحریم الزکوٰۃ علی النبی صلی اللہ علیہ وسلم وعلیٰ آلہ وہم بنو ہاشم وبنو عبدالمطلب وقال ابوحنیفۃ ومالک ہم بنو ہاشم"
+        },
+        {
+          "page_number": 84,
+          "excerpt": "۸۲\nکہنا چاہتے ہیں) ہم نے اسی لیے علامہ عینی کی بنایہ سے عبارت نقل کی تا کہ کوئی یہ نہ سمجھے کہ شائد علامہ عینی بھی اس کے قائل ہیں۔ پہلے تو مرسل حضرات صحابہ جمہور کے نزدیک حجت ہے۔ جیسا کہ تقریب النواوی ص ۱۷۲ میں علامہ نوو"
+        },
+        {
+          "page_number": 125,
+          "excerpt": "۱۲۳\nتو ان کی روایت مرسل ہے ہم مرسل کے متعلق بعض محدثین کرام کا مذہب نقل کرتے ہیں بغور دیکھیں۔\n۱۔ کتاب علل الترمذی جلد ۲ ص ۲۳۹ میں ہے۔\nوالحديث اذا كان مرسلا فانه لا يصح عند اكثر اهل العلم بالحديث قد ضعفه غير واحد منهم انت"
+        },
+        {
+          "page_number": 167,
+          "excerpt": "مکتبہ صفدریہ نزد گھنٹہ گھر گوجرانوالہ کی مطبوعات\n\nخزائن السنن | احسن الکلام | تسکین الصدور | الکلام المفید | ازالۃ الریب\nراہ سنت | آنکھوں کی ٹھنڈک | احسان الباری | طائفہ منصورہ | ارشاد الشیعہ\nدرود شریف پڑھنے کا شرعی طریق"
+        }
+      ]
+    },
+    {
+      "slug": "mj-4343-anwaar-e-manasik",
+      "mjbz_id": "4343",
+      "title_urdu": "انوار مناسک",
+      "title_english": "Anwaar-e-Manasik",
+      "author_urdu": "حضرت مولانا مفتی شبیر احمد قاسمی حفظہ اللہ (زید مجدہم)",
+      "author_english": "Maulana Mufti Shabbir Ahmad Qasmi Hafizahullah",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 680,
+      "text_pages_count": 680,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "edition_mismatch": false,
+      "text_char_count": 970996,
+      "toc_count": 30,
+      "page_offset": 1,
+      "total_webp_bytes": 58462102,
+      "source_url": "https://drive.usercontent.google.com/download?id=1qHKWrlhQPurg2Pq7HURsnQPvyuAqgi9k&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "الْحَجُّ الْمَبْرُوْرُ، لَيْسَ لَهُ جَزَاءٌ إِلَّا الْجَنَّةَ الْحَدِیْث\n\nانوارِ مناسک\n\n(۱) حج کے مسائل انتہائی نازک اور مشکل ترین ہیں (۲) بعض دفعہ تجربہ کار ماہر عالم کے لئے بھی غور طلب بن جاتے ہیں (۳) یہ حج کے موضوع پر"
+        },
+        {
+          "page_number": 170,
+          "excerpt": "۱۶۹\nحج کے لئے جائداد اور زمین بیچنا\nاگر کسی کے پاس کھیتی کی زمین اتنی زیادہ ہے کہ اگر حج کے اخراجات کی مقدار فروخت کر دی جائے اسکے بعد بھی اتنی زمین باقی رہ جاتی ہے جس کی پیداوار سے گھر کی سالانہ ضروریات بآسانی پوری ہو س"
+        },
+        {
+          "page_number": 340,
+          "excerpt": "۳۳۹\n(۲) طواف کے سات چکروں کی تکمیل کرنا واجب ہے۔ لہٰذا اگر ایک آدھ چکر باقی رہ جائیگا تو ترکِ واجب کا دم دینا لازم ہوجائیگا۔ لے\n(۳) حالتِ طہارت میں طواف کرنا واجب ہے۔ لہٰذا اگر طوافِ زیارت بے وضو کریگا تو ترکِ واجب کا دم"
+        },
+        {
+          "page_number": 510,
+          "excerpt": "۵۰۹\nدو بجے سے قبل قربانی کر دیگا، اور حاجی دو بجے کے بعد حلق کر کے احرام کھول دیگا۔ پھر واقعہ یہ پیش آیا کہ وکیل نے دو بجے سے قبل قربانی کر دی، مگر حاجی نے تین بجے کے بعد جمرۂ عقبہ کی رمی کی ہے پھر اس کے بعد حلق کیا ہے، "
+        },
+        {
+          "page_number": 680,
+          "excerpt": "عظمتِ علم و علماء\nعذابِ جہنم کی مستحق عورتیں\nالمجالس العلیہ فی امریکہ میں چند روز\nمجموعۃ القصص العربیہ\nنالۂ منبر و محراب\nاصلاحی مجلسیں\nایمان افروز واقعات\nزلزلوں کی کہانی طارق جمیل کی زبانی\nسُوئے حرم\nانوارِ نبوت\nنسیمِ ہدا"
+        }
+      ]
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-1007-aaj-ka-sabaq",
+      "mjbz_id": "1007",
+      "title_urdu": "آج کا سبق",
+      "title_english": "Today's Lesson (Aaj Ka Sabaq)",
+      "author_urdu": "مرتب: قاری محمد اسحق ملتانی حفظہ اللہ",
+      "author_english": "Compiled by: Qari Muhammad Ishaq Multani Hafizahullah",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 433,
+      "text_pages_count": 431,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 2,
+      "blocked_pages": [
+        406,
+        407
+      ],
+      "edition_mismatch": false,
+      "text_char_count": 705354,
+      "toc_count": 12,
+      "page_offset": 1,
+      "total_webp_bytes": 41758796,
+      "source_url": "https://drive.usercontent.google.com/download?id=1xttOe4PgaSLQLB0xBLDkNHH0Zb2K6RkH&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "مصروف حضرات کی دینی تعلیم و تربیت کیلئے صرف 3 منٹ پر مشتمل سال بھر کے 365 اسباق\n\nآج کا سبق\n\nاسلامی مہینوں کی ترتیب سے ہر ماہ کے 30 اسباق ..... معاشرتی و انفرادی اصلاح و تربیت کیلئے عام فہم آسان سبق ..... ہر صفحہ مکمل سبق"
+        },
+        {
+          "page_number": 108,
+          "excerpt": "آج کا سبق | 9 ربیع الاول | بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ | ۱۰۷\nتلاوت قرآن کریم\nقرآن کریم اللہ تعالیٰ کی کتاب ہے۔ اس کی تعلیمات تو دنیا و آخرت کی فلاح کی ضامن ہیں ہی۔ لیکن اس کے ایک ایک لفظ میں نور ہے اور اس کی محض"
+        },
+        {
+          "page_number": 216,
+          "excerpt": "آج کا سبق 15 جمادی الثانی بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ ۲۱۵\nآہستہ اور اُونچی تلاوت\nعقبہ بن عامر رضی اللہ عنہ نے حضور اکرم صلی اللہ علیہ وسلم سے نقل کیا ہے کہ کلام اللہ کا آواز سے پڑھنے والا اعلانیہ صدقہ کرنے والے "
+        },
+        {
+          "page_number": 323,
+          "excerpt": "آج کا سبق    25 رمضان    بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِیْمِ    ۳۲۲\nراہِ خدا میں خرچ کا شوق\nحضرت عمر رضی اللہ عنہ فرماتے ہیں ایک مرتبہ حضور اقدس صلی اللہ علیہ وسلم نے صدقہ کرنے کا حکم فرمایا... اتفاقاً اس زمانہ میں میرے"
+        },
+        {
+          "page_number": 433,
+          "excerpt": "عقائد\nعبادات\nمعاملات\nمعاشرت\nاخلاقیات\nتربیتِ اولاد\nاحکام و مسائل\nمسنون اعمال\nآسان تجوید\n\nمستند کتب سے دین کی تمام بنیادی تعلیمات پر مشتمل سب سے جامع اور عام فہم مرتب شدہ جدید مجموعہ درجہ حفظ اور پرائمری و مڈل کلاسوں کے طل"
+        }
+      ],
+      "reason_code": "blocked_copyright_filter",
+      "missing_range": [
+        406,
+        407
+      ]
+    },
+    {
+      "slug": "mj-1016-ashraf-ul-jawab",
+      "mjbz_id": "1016",
+      "title_urdu": "اشرف الجواب",
+      "title_english": "Ashraf-ul-Jawab (The Noblest Reply)",
+      "author_urdu": "حکیم الامت مجدد الملت حضرت مولانا الشاہ محمد اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 609,
+      "text_pages_count": 604,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 5,
+      "blocked_pages": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "edition_mismatch": true,
+      "text_char_count": 1168612,
+      "toc_count": 21,
+      "page_offset": 1,
+      "total_webp_bytes": 57902658,
+      "source_url": "https://drive.usercontent.google.com/download?id=1YyHvVw6AOMz_np2AZbMT0_DkYvaUOVNU&export=download&confirm=t",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "اسلام پر اعتراضات و شبہات پر عقلی و نقلی جامع اور\nدلچسپ جوابات، علماء و عوام کے لیے یکساں مفید\nاَشرَفُ الجَوَاب\nافادات\nحکیم الامت مجدد الملت حضرت مولانا اشرف علی تھانوی قدس سرہ\nمکتبہ عمر فاروق\nشاہ فیصل کالونی، کراچی"
+        },
+        {
+          "page_number": 156,
+          "excerpt": "اشرف الجواب ۱۵۵\nواقعہ خواجہ باقی باللہ\nچنانچہ حضرت خواجہ باقی باللہ رحمہ اللہ کی مجلس میں ایک شخص کی زبان سے جہر کے ساتھ لفظ اللہ نکل گیا چونکہ وہ نقشبندی تھے، جن کے یہاں ضبط احوال کی تاکید ہے، یہاں تک کہ ذکر بھی خفی بتل"
+        },
+        {
+          "page_number": 307,
+          "excerpt": "اشرف الجواب\n۳۰۶\n\nفرمایا کہ یہ سب کچھ سہی مگر یہ لوگ نماز اور زکوٰۃ میں فرق کرتے ہیں کہ نماز کو تو فرض مانتے ہیں اور زکوٰۃ کو فرض نہیں مانتے، حالانکہ شریعت نے دونوں کو فرض کیا ہے تو یہ لوگ فرض قطعی کے منکر ہیں اور ان لوگو"
+        },
+        {
+          "page_number": 458,
+          "excerpt": "اشرف الجواب ۴۵۷\nجوتیاں سیدھی نہیں کیں، محض کتاب پڑھ کر عالم ہو گئے ہیں مگر:\nنہ ہر کہ چہرہ برافروخت رہبری داند\nنہ ہر کہ آئینہ دارد سکندری داند\nہزار نکتہ باریک تر ز مو اینجاست\nنہ ہر کہ سر بتراشد قلندری داند\n(محاسن اسلام صف"
+        },
+        {
+          "page_number": 609,
+          "excerpt": "اشرف الجواب ۶۰۸\nمنفعت ومضرت آخرت کی منفعت ومضرت کے آگے کوئی چیز نہیں۔\nان دونوں مقدموں کے ملانے کے بعد عقل بھی یہی فتویٰ دے گی کہ جس کام میں دنیا کی منفعت ہو، مگر آخرت کی مضرت ہو، ایسی منفعت کو چھوڑ کر آخرت کی مضرت سے بچن"
+        }
+      ],
+      "reason_code": "blocked_copyright_filter",
+      "missing_range": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ]
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

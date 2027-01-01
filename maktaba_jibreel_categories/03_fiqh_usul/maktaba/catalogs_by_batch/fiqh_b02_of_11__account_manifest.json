@@ -1,0 +1,77 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "FIQH_USUL_BATCH_02_OF_11",
+  "category": "03_fiqh_usul",
+  "generated_at_utc": "2027-01-01T05:45:37.547396+00:00",
+  "drive_folders": {
+    "root_id": "13mdO3XpRcV_lwJp_G2XCCbCQjmjm6IVf",
+    "root_url": "https://drive.google.com/drive/folders/13mdO3XpRcV_lwJp_G2XCCbCQjmjm6IVf",
+    "text_json_covers_manifests_id": "1jbs-P0h-jiX3zG9hYuF3_vD47vb8PlWN",
+    "text_json_covers_manifests_url": "https://drive.google.com/drive/folders/1jbs-P0h-jiX3zG9hYuF3_vD47vb8PlWN",
+    "webp_page_scans_id": "1-0n7XBNDYc-rN46SfxYPenAG7lKy2jiz",
+    "webp_page_scans_url": "https://drive.google.com/drive/folders/1-0n7XBNDYc-rN46SfxYPenAG7lKy2jiz"
+  },
+  "summary": {
+    "total_books": 22,
+    "complete_books": 17,
+    "partial_recovered_books": 5,
+    "total_pages": 7314,
+    "text_pages": 7126,
+    "blank_pages": 37,
+    "blocked_copyright_filter_pages": 151,
+    "total_chars": 12858377,
+    "total_toc_entries": 5991
+  },
+  "hard_assertions": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "text_json_zips": [
+    {
+      "filename": "books_fiqh_usul_batch_02_of_11_text_and_json_part01_of_03.zip",
+      "bytes": 6331131,
+      "books": [
+        "mj-1019-bahishti-guhar",
+        "mj-1023-darsi-bahishti-zaiwar",
+        "mj-1038-manasik-e-haj-o-umra",
+        "mj-1042-tadween-fiqh-wa-usool-e-fiqh",
+        "mj-1043-tafheem-ul-fiqah",
+        "mj-1501-khawateen-ka-dini-muallim",
+        "mj-1502-khawateen-ki-zaib-o-zenak-kay-shari-ahkam-or-unki-sciencei-hikma",
+        "mj-2819-hakeem-ul-ummat-ke-syasi-afkar",
+        "mj-2829-hudood-ordinance-aik-ilmi-jaiza",
+        "mj-2949-qurbani-e-kaamil",
+        "mj-2957-tasheel-ul-islah",
+        "mj-2960-tafazul-il-aamal",
+        "mj-2962-behishti-gohar",
+        "mj-2964-darhi-mundana-gunah-e-kabeera-aur-is-ka-mazak-urana-kufr",
+        "mj-2965-gana-bajana-haq-as-sama",
+        "mj-2969-tohfa-e-ramadhan-fazail-o-masail",
+        "mj-3627-hajj-k-zaroori-masail",
+        "mj-1020-bahishti-zaiwar"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_02_of_11_text_and_json_part02_of_03.zip",
+      "bytes": 4716612,
+      "books": [
+        "mj-1021-bawadir-un-nawadir",
+        "mj-1044-tuhfa-tul-muslimeen",
+        "mj-2963-behshti-ziwar"
+      ]
+    },
+    {
+      "filename": "books_fiqh_usul_batch_02_of_11_text_and_json_part03_of_03.zip",
+      "bytes": 1520022,
+      "books": [
+        "mj-2968-bahishti-zevar"
+      ]
+    }
+  ],
+  "webp_zip_parts_count": 117
+}

@@ -1,0 +1,955 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "FIQH_USUL_BATCH_09_OF_11",
+  "category": "03_fiqh_usul",
+  "generated_at": "2027-01-01T07:27:36.907773+00:00",
+  "summary": {
+    "total_assigned": 18,
+    "complete_books": 17,
+    "partial_recovered_books": 1,
+    "excluded_books": 0,
+    "deferred_disk_limit_books": 0,
+    "total_pages": 7367,
+    "text_pages": 7362,
+    "blank_pages": 0,
+    "blocked_pages": 5,
+    "text_char_count": 17544980,
+    "toc_entries": 8614,
+    "total_webp_bytes": 695333950
+  },
+  "audit_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "webp_master_parts": [
+    {
+      "file": "books_fiqh_usul_batch_09_of_11_webps_part1.zip",
+      "size_bytes": 374816016,
+      "books": [
+        "mj-4373-mausua-fiqhiyyah-mutarjam-urdu-vol-15",
+        "mj-4374-mausua-fiqhiyyah-mutarjam-urdu-vol-16",
+        "mj-4375-mausua-fiqhiyyah-mutarjam-urdu-vol-17",
+        "mj-4376-mausua-fiqhiyyah-mutarjam-urdu-vol-18",
+        "mj-4377-mausua-fiqhiyyah-mutarjam-urdu-vol-19",
+        "mj-4378-mausua-fiqhiyyah-mutarjam-urdu-vol-20",
+        "mj-4379-mausua-fiqhiyyah-mutarjam-urdu-vol-21",
+        "mj-4380-mausua-fiqhiyyah-mutarjam-urdu-vol-22",
+        "mj-4381-mausua-fiqhiyyah-mutarjam-urdu-vol-23",
+        "mj-4382-mausua-fiqhiyyah-mutarjam-urdu-vol-24"
+      ]
+    },
+    {
+      "file": "books_fiqh_usul_batch_09_of_11_webps_part2.zip",
+      "size_bytes": 322367932,
+      "books": [
+        "mj-4383-mausua-fiqhiyyah-mutarjam-urdu-vol-25",
+        "mj-4384-mausua-fiqhiyyah-mutarjam-urdu-vol-26",
+        "mj-4385-mausua-fiqhiyyah-mutarjam-urdu-vol-27",
+        "mj-4386-mausua-fiqhiyyah-mutarjam-urdu-vol-28",
+        "mj-4387-mausua-fiqhiyyah-mutarjam-urdu-vol-29",
+        "mj-4388-mausua-fiqhiyyah-mutarjam-urdu-vol-30",
+        "mj-4357-mausua-fiqhiyyah-mutarjam-urdu-vol-02",
+        "mj-4358-mausua-fiqhiyyah-mutarjam-urdu-vol-03"
+      ]
+    }
+  ],
+  "books": [
+    {
+      "slug": "mj-4373-mausua-fiqhiyyah-mutarjam-urdu-vol-15",
+      "mjbz_id": "4373",
+      "vol_num": 15,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 15",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 15",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 15",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 15",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 342,
+      "text_pages_count": 342,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 817635,
+      "toc_count": 178,
+      "page_offset": -2,
+      "total_webp_bytes": 33318840,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1feFnpC9lI_bAcHCcoJi9wZTlNu6U9zK3/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی- 110025\nفون: 26981779-"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْه"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۱۵\n\nفقرہ | عنوان | صفحہ\n۱-۱۰ | ثأر | ۳۱-۳۴\n۱ | تعریف | ۳۱\n۲ | متعلقہ الفاظ: قصاص | ۳۱\n۳ | دور جاہلیت میں خون کا مطالبہ کرنا | ۳۱\n۶ | خون کے مطالبہ کے متعلق شرعی احکام | ۳۲\n۹ | جاہلیت کے طریقہ پر "
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۲-۳ | متعلقہ الفاظ: فواکہ، زروع | ۳۷\n۴ | ثمار سے متعلق شرعی احکام | ۳۷\n | اول: پھل کی زکاۃ | ۳۷\n۵ | الف: وہ پھل جن میں زکاۃ واجب ہے | ۳۷\n۶ | ب: پھل کا نصاب | ۳۸\n۷ | ج: پھل میں زکاۃ واجب ہونے کا وقت | "
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۵-۲۰ | ثمن کی شرائط | ۵۳-۶۶\n۶ | پہلی شرط: ثمن کی تعیین | ۵۳\n۷ | دوسری شرط: ثمن کا مال ہونا | ۵۵\n۸ | بحیثیت ثمن مال کی قسمیں | ۵۶\n۹ | متعین کرنے سے ثمن کا متعین ہونا | ۵۷\n۱۱ | اثمان تعیین سے متعین ہوجا"
+        }
+      ],
+      "archive_prefix": "books/mj-4373-mausua-fiqhiyyah-mutarjam-urdu-vol-15",
+      "webp_part": "part1"
+    },
+    {
+      "slug": "mj-4374-mausua-fiqhiyyah-mutarjam-urdu-vol-16",
+      "mjbz_id": "4374",
+      "vol_num": 16,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 16",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 16",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 16",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 16",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 394,
+      "text_pages_count": 394,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 957445,
+      "toc_count": 119,
+      "page_offset": -2,
+      "total_webp_bytes": 39104146,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/11E_QKJsuLE5QOmZTx_03OlGgYf5zCNQy/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 91-11-26"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُوْنَ لِيَنْفِرُوْا كَافَّةً ۚ فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوْا فِي الدِّيْنِ وَلِيُنْذِرُوْا قَوْمَهُمْ إِذَا رَجَعُ"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۱۶\n\nفقرہ | عنوان | صفحہ\n۱-۴۹ | جنائز | ۳۵-۸۰\n۱ | تعریف | ۳۵\n | اول: قریب المرگ شخص کے احکام | ۳۵\n۲ | محتضر کی تعریف، اس کو قبلہ رخ کرنا اور تلقین کرنا | ۳۵\n | موت کے بعد کون سا عمل کرنا چاہئے اور"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۷ | جنازہ رکھنے سے پہلے بیٹھنا | ۴۶\n۱۸ | جنازہ کے لئے کھڑا ہونا | ۴۶\n۱۹ | جنازہ کے ساتھ چلتے وقت خاموشی اختیار کرنا | ۴۷\n۲۰ | جنازہ کی نماز | ۴۸\n۲۲ | نماز جنازہ کی شرطیں | ۴۹\n۲۴ | نماز جنازہ کی سنتیں"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۸ | جنابت کس چیز سے دور ہوتی ہے؟ | ۸۴\n۱۰ | جنابت کے سبب جن (کاموں) کا کرنا حرام ہے | ۸۶\n۲۰ | جنبی کے لئے کیا مستحب ہے اور کیا مباح؟ | ۸۸\n۲۵ | روزہ پر جنابت کا اثر | ۸۹\n۲۷ | حج پر جنابت کا اثر | ۹۱\n۱-۱"
+        }
+      ],
+      "archive_prefix": "books/mj-4374-mausua-fiqhiyyah-mutarjam-urdu-vol-16",
+      "webp_part": "part1"
+    },
+    {
+      "slug": "mj-4375-mausua-fiqhiyyah-mutarjam-urdu-vol-17",
+      "mjbz_id": "4375",
+      "vol_num": 17,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 17",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 17",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 17",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 17",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 383,
+      "text_pages_count": 383,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 916886,
+      "toc_count": 208,
+      "page_offset": -1,
+      "total_webp_bytes": 37277442,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1GsPGXCVaduw2v5mbLXcLKm65bXzQLy7u/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 2698177"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْه"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۱۷\n\nفقرہ | عنوان | صفحہ\n۱-۱۲ | حجاب | ۳۱-۳۷\n۱ | تعریف | ۳۱\n۲-۳ | متعلقہ الفاظ : خمار، نقاب | ۳۱\n| اجمالی حکم | ۳۲\n۴ | لفظ حجاب کے دو استعمالات ہیں | ۳۲\n| اول: حسیات میں اس کا استعمال | ۳۲\n۵ | ۱- "
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۲ | متعلقہ الفاظ: فصد | ۴۱\n۳ | شرعی حکم | ۴۱\n۴ | حجامت سے متعلق احکام | ۴۱\n۵ | طہارت پر حجامت کی تاثیر | ۴۱\n۶ | روزے پر حجامت کا اثر | ۴۲\n۷ | احرام پر حجامت کا اثر | ۴۳\n۸ | حجامت کو بطور پیشہ اختیار ک"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۳ | پانچویں شرط: استطاعت | ۵۶\n| پہلی قسم: وہ شرطیں جو مرد و عورت دونوں کے لئے یکساں ہیں | ۵۶\n۱۴ | استطاعت کی پہلی شرط: زادِ راہ اور سواری پر قدرت | ۵۶\n۱۶ | زادِ راہ اور سواری کی شرطیں | ۵۸\n۱۷ | حاجت "
+        }
+      ],
+      "archive_prefix": "books/mj-4375-mausua-fiqhiyyah-mutarjam-urdu-vol-17",
+      "webp_part": "part1"
+    },
+    {
+      "slug": "mj-4376-mausua-fiqhiyyah-mutarjam-urdu-vol-18",
+      "mjbz_id": "4376",
+      "vol_num": 18,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 18",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 18",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 18",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 18",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 383,
+      "text_pages_count": 383,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 932439,
+      "toc_count": 453,
+      "page_offset": -1,
+      "total_webp_bytes": 38253630,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1wM1NTf5lDQjLWcBKoi1nHvZ75GccJa8h/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 2698177"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بسم اللہ الرحمن الرحیم\n\n﴿وَمَا كَانَ الْمُؤْمِنُوْنَ لِيَنْفِرُوْا كَافَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوْا فِي الدِّيْنِ وَلِيُنْذِرُوْا قَوْمَهُمْ إِذَا رَجَعُوْا إِلَيْهِمْ ل"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۱۸\n\nفقرہ | عنوان | صفحہ\n۱-۷ | حقد | ۳۱-۳۳\n۱ | تعریف | ۳۱\n۲-۳ | متعلقہ الفاظ | ۳۱\n | الف۔ حسد | ۳۱\n | ب۔ غضب | ۳۱\n۴ | شرعی حکم | ۳۱\n۱-۵۲ | حق | ۳۴-۷۲\n۱ | تعریف | ۳۴\n۲ | متعلقہ الفاظ: حکم | ۳۴\n۳ | "
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۵ | قسم سوم: حق اللہ اور حق العبد دونوں جمع ہوں مگر حق اللہ غالب ہو | ۴۴\n۱۶ | قسم چہارم: حق اللہ اور حق العبد دونوں ہوں مگر حق العبد غالب ہو | ۴۵\n۱۷ | حق العبد کے وجود و عدم کے اعتبار سے حقوق کی تقسی"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۳۸ | الف۔ خیار شرط | ۶۴\n۳۹ | ب۔ خیار تعیین | ۶۴\n۴۰ | ج۔ خیار عیب | ۶۵\n۴۱ | د۔ خیار قبول | ۶۵\n۴۲ | ھ۔ منافع | ۶۵\n۴۳ | و۔ قصاص فی النفس | ۶۵\n۴۴ | مالیت و عدم مالیت کے اعتبار سے حقوق کی تقسیم | ۶۶\n۴۵ | د"
+        }
+      ],
+      "archive_prefix": "books/mj-4376-mausua-fiqhiyyah-mutarjam-urdu-vol-18",
+      "webp_part": "part1"
+    },
+    {
+      "slug": "mj-4377-mausua-fiqhiyyah-mutarjam-urdu-vol-19",
+      "mjbz_id": "4377",
+      "vol_num": 19,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 19",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 19",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 19",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 19",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 365,
+      "text_pages_count": 365,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 871306,
+      "toc_count": 165,
+      "page_offset": -1,
+      "total_webp_bytes": 35896398,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1rTsdFXcrbbrNfqok6qRCCq-xyZ14xiog/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 2698177"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنْفِرُوا كَافَّةً ۚ فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِ"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۱۹\n\nفقرہ | عنوان | صفحہ\n | خاتم | ۳۳\n | دیکھئے: تختم | \n | خادم | ۳۳\n | دیکھئے: خدمہ | \n | خارج | ۳۳\n | دیکھئے: خروج | \n | خارجی | ۳۳\n | دیکھئے: فرق | \n۱-۶ | خاص | ۳۳-۳۵\n۱ | تعریف | ۳۳\n۲ | متعلقہ"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n | ماموں | ۳۶\n۳ | ماموں کا وراثت میں استحقاق | ۳۶\n۴ | نابالغہ بچی پر ماموں کی ولایت | ۳۷\n۵ | ماموں کا نفقہ | ۳۷\n۶ | ماموں کی حضانت | ۳۷\n۷ | ماموں سے نکاح کی حرمت | ۳۸\n۸ | نابالغ لڑکے کے مال پر ماموں ک"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۴ | خبر کی تقسیم | ۴۳\n | خبر کے احکام | ۴۳\n۵ | نجاست کی خبر | ۴۳\n۶ | قبلہ اور اس جیسے امور کی خبر | ۴۴\n۷ | رمضان کا چاند دیکھنے کی خبر | ۴۴\n۱ | خبرۃ | ۴۶-۵۵\n | تعریف | ۴۶\n | متعلقہ الفاظ | ۴۷\n | الف- "
+        }
+      ],
+      "archive_prefix": "books/mj-4377-mausua-fiqhiyyah-mutarjam-urdu-vol-19",
+      "webp_part": "part1"
+    },
+    {
+      "slug": "mj-4378-mausua-fiqhiyyah-mutarjam-urdu-vol-20",
+      "mjbz_id": "4378",
+      "vol_num": 20,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 20",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 20",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 20",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 20",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 400,
+      "text_pages_count": 400,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 975961,
+      "toc_count": 253,
+      "page_offset": -1,
+      "total_webp_bytes": 40205436,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1mlZFUauHGzO5ZLYrh7tQXSZE1Gh1O4T_/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 2698177"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنْفِرُوا كَافَّةً\nفَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي\nالدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَي"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۲۰\n\nفقرہ | عنوان | صفحہ\n۱-۱۰ | خمار | ۳۳-۳۸\n۱ | تعریف | ۳۳\n۲-۵ | متعلقہ الفاظ: حجاب، قناع، نقاب، برقع | ۳۳\n| خمار سے متعلق احکام | ۳۴\n۶ | اول: عام حالات میں عورت کے لئے خمار (دوپٹہ) کا استعمال | "
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۰ | تیسرا قول | ۴۷\n۱۱ | چوتھا قول | ۴۸\n۱۲ | پانچواں قول | ۴۸\n۱۳ | دوم: فئی | ۴۸\n۱۴ | سوم: سلب | ۴۹\n۱۵ | چہارم: رکاز | ۵۰\n۱-۲۹ | خنثیٰ | ۵۱-۶۲\n۱ | تعریف | ۵۱\n۲ | متعلقہ الفاظ: مخنث | ۵۱\n| خنثیٰ کی اقس"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۹ | خنثیٰ کی گواہی اور اس کا فیصلہ | ۵۸\n۲۰ | خنثیٰ کے لئے قصاص لینا اور اس سے قصاص لینا | ۵۸\n۲۱ | خنثیٰ کی دیت | ۵۸\n۲۲ | خنثیٰ پر وجوب دیت | ۵۹\n۲۳ | خنثیٰ کا قسامت میں داخل ہونا | ۵۹\n۲۴ | اس پر تہمت "
+        }
+      ],
+      "archive_prefix": "books/mj-4378-mausua-fiqhiyyah-mutarjam-urdu-vol-20",
+      "webp_part": "part1"
+    },
+    {
+      "slug": "mj-4379-mausua-fiqhiyyah-mutarjam-urdu-vol-21",
+      "mjbz_id": "4379",
+      "vol_num": 21,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 21",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 21",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 21",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 21",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 337,
+      "text_pages_count": 337,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 794809,
+      "toc_count": 568,
+      "page_offset": -1,
+      "total_webp_bytes": 32361764,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1sTek3vp_IgObZniEKHhOPvQbtwF2emDB/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگابائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی- 110025\nفون: 26981779-"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنْفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِل"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۲۱\n\nفقرہ | عنوان | صفحہ\n۱-۱۰ | دفع | ۳۱-۳۴\n۱ | تعریف | ۳۱\n| متعلقہ الفاظ | ۳۱\n۲-۵ | درء، رد، رفع، منع | ۳۲\n| اجمالی حکم اور بحث کے مقامات | ۳۲\n۶-۹ | زکاۃ، ودیعت، صیال، دعوی | ۳۲\n۱۰ | دفع، رفع سے "
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۸ | طریقہ تدفین | ۴۰\n۹ | دفن میں کم از کم کتنا کافی ہے | ۴۲\n۱۰ | دفن کے وقت قبر کو ڈھانکنا | ۴۳\n۱۱ | تابوت تیار کرنا | ۴۳\n۱۲ | رات اور مکروہ اوقات میں دفن کرنا | ۴۳\n۱۳ | نماز جنازہ، غسل اور کفن کے بغی"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n| متعلقہ الفاظ | ۵۱\n۲-۳ | صدید، قیح | ۵۱\n۴ | اجمالی حکم | ۵۲\n۵ | بحث کے مقامات | ۵۲\n۱-۱۲ | دنانیر | ۵۳-۵۶\n۱ | تعریف | ۵۳\n| متعلقہ الفاظ | ۵۳\n۲-۵ | دراہم، نقد، فلوس، سکہ | ۵۳\n۶ | عربوں میں دینار کا روا"
+        }
+      ],
+      "archive_prefix": "books/mj-4379-mausua-fiqhiyyah-mutarjam-urdu-vol-21",
+      "webp_part": "part1"
+    },
+    {
+      "slug": "mj-4380-mausua-fiqhiyyah-mutarjam-urdu-vol-22",
+      "mjbz_id": "4380",
+      "vol_num": 22,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 22",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 22",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 22",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 22",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 365,
+      "text_pages_count": 365,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 861624,
+      "toc_count": 559,
+      "page_offset": -1,
+      "total_webp_bytes": 34799016,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1ccK5DrfAiWUSJ0ObNMwlCEPJIef1ECwN/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی-110025\nفون: 26981779-"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُوْنَ لِيَنْفِرُوْا كَآفَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِّنْهُمْ طَآئِفَةٌ لِّيَتَفَقَّهُوْا فِي الدِّيْنِ وَلِيُنْذِرُوْا قَوْمَهُمْ إِذَا رَجَعُ"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۲۲\n\nفقرہ | عنوان | صفحہ\n۱-۵ | رأس | ۳۳-۳۴\n۱ | تعریف | ۳۳\n۲ | رأس سے متعلق احکام | ۳۳\n۳ | بیت الخلاء جاتے وقت سر کا ڈھکنا | ۳۳\n۴ | حد اور تعزیر میں سر پر مارنا | ۳۴\n۵ | سروں کے کھانے کی قسم | ۳۴\n۱"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱-۱۲ | رؤیت | ۴۵-۵۳\n۱ | تعریف | ۴۵\n۲ | متعلقہ الفاظ: ادراک، نظر | ۴۵\n۴ | شرعی حکم | ۴۶\n۵ | رؤیت سے متعلق احکام | ۴۶\n۵ | اجنبی اور محرم عورتوں کو دیکھنا | ۴۶\n۶ | مخطوبہ (منگیتر) کو دیکھنا | ۴۷\n۷ | تیمم"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۸ | دوم: مہینہ کا ۳۰ دن پورا کرنا | ۶۱\n۹ | مسلسل بادل کا چھایا رہنا | ۶۲\n۱۰ | اس شخص کا روزہ جس پر مہینے مشتبہ ہو جائیں | ۶۳\n۱۱ | سوم: حساب فلکی کے اعتبار سے چاند کا ثبوت | ۶۳\n۱۲ | حساب فلکی کے قائلین"
+        }
+      ],
+      "archive_prefix": "books/mj-4380-mausua-fiqhiyyah-mutarjam-urdu-vol-22",
+      "webp_part": "part1"
+    },
+    {
+      "slug": "mj-4381-mausua-fiqhiyyah-mutarjam-urdu-vol-23",
+      "mjbz_id": "4381",
+      "vol_num": 23,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 23",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 23",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 23",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 23",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 423,
+      "text_pages_count": 423,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1042254,
+      "toc_count": 147,
+      "page_offset": -1,
+      "total_webp_bytes": 42319462,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1POiOdB9OUJsrEAaW5K3LUq7elLRM6cSD/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 2698177"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللّٰہِ الرَّحْمٰنِ الرَّحِیْمِ\n\n﴿وَمَا کَانَ الْمُؤْمِنُوْنَ لِیَنْفِرُوْا کَافَّۃً فَلَوْلَا نَفَرَ مِنْ کُلِّ فِرْقَۃٍ مِّنْہُمْ طَائِفَۃٌ لِّیَتَفَقَّہُوْا فِی الدِّیْنِ وَلِیُنْذِرُوْا قَوْمَہُمْ إِذَا رَجَعُ"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۲۳\n\nفقرہ | عنوان | صفحہ\n| رقیٰ |\n| دیکھئے: ”رقیۃ“۔ |\n| رقبیٰ |\n۱ | تعریف |\n| متعلقہ الفاظ |\n۲-۳ | الف: عمریٰ، ب: ہبہ، اعارہ اور منحہ |\n۴ | شرعی حکم |\n۱-۵ | رقبہ |\n۱ | تعریف |\n| اجمالی احکام |\n۲ |"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۴ | رقص کا حکم |\n۵ | رقص کرنے والے کی گواہی |\n۶ | رقص کے لئے آدمی کو اجرت پر لینا |\n۱-۱۴۸ | رق |\n۱ | تعریف |\n۲ | غلام کا مالک ہونے کے اسباب |\n۳ | انسان میں اصل غلامی نہیں، بلکہ آزادی ہے |\n۴ | اسلامی ش"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۲۸ | غلام کے ساتھ نرمی اور حسن سلوک کرنا |\n۲۹ | الف: ان کے ساتھ ظلم اور بد سلوکی نہ کرنا |\n۳۰ | ب: غلام کے ساتھ کھانے میں حسن سلوک |\n۳۱ | ج: لباس میں غلام کے ساتھ حسن سلوک |\n۳۲ | د: موافقت نہ ہونے کی "
+        }
+      ],
+      "archive_prefix": "books/mj-4381-mausua-fiqhiyyah-mutarjam-urdu-vol-23",
+      "webp_part": "part1"
+    },
+    {
+      "slug": "mj-4382-mausua-fiqhiyyah-mutarjam-urdu-vol-24",
+      "mjbz_id": "4382",
+      "vol_num": 24,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 24",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 24",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 24",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 24",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 406,
+      "text_pages_count": 406,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1006324,
+      "toc_count": 584,
+      "page_offset": -2,
+      "total_webp_bytes": 40334106,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1SdgOSQ0a7MG1x1JLmoANADpk1FeDgv7a/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 2698177"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنْفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْ"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۲۴\n\nفقرہ | عنوان | صفحہ\n| زلزلہ | ۳۳\n| دیکھئے: ”صلاۃ الکسوف“ اور ”صلاۃ الجماعۃ“\n۱-۱۴ | زمان | ۳۳-۳۸\n۱ | تعریف | ۳۳\n۲-۶ | متعلقہ الفاظ: أَجَل، حقب، دہر، مدت، وقت | ۳۳\n۷ | زمانے کے افراد اور اس کے "
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۶ | کفارہ میں لنجے کو آزاد کرنا | ۴۰\n۷ | جہاد میں لنجے کو قتل کرنا | ۴۱\n۸ | لنجے سے جزیہ لینا | ۴۱\n| زمرد | ۴۱\n| دیکھئے: حلی، زکاۃ\n۱-۷ | زمزم | ۴۲-۴۶\n۱ | تعریف | ۴۲\n۳ | زمزم سے متعلق احکام | ۴۲\n۳ | ال"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۱ | ۱- سپاری یا اس کے کٹے ہوئے ہونے کی صورت میں اس کی مقدار کا داخل کرنا | ۵۲\n۱۱م | ۲- زانی کا مکلّف ہونا | ۵۳\n۱۳ | ۳- زانی کو حرمت کا علم ہونا | ۵۳\n۱۴ | ۴- شبہ کا نہ ہونا | ۵۴\n۱۵ | الف- حنفیہ کے نزد"
+        }
+      ],
+      "archive_prefix": "books/mj-4382-mausua-fiqhiyyah-mutarjam-urdu-vol-24",
+      "webp_part": "part1"
+    },
+    {
+      "slug": "mj-4383-mausua-fiqhiyyah-mutarjam-urdu-vol-25",
+      "mjbz_id": "4383",
+      "vol_num": 25,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 25",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 25",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 25",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 25",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 402,
+      "text_pages_count": 402,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 944930,
+      "toc_count": 633,
+      "page_offset": -1,
+      "total_webp_bytes": 38766666,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1M1V1d_pgdbgN5Hubk_QzAlB6DkgQpZSA/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی-110025\nفون: 26981779-"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِن كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْه"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۲۵\n\nفقرہ | عنوان | صفحہ\n۱-۵ | سعایہ | ۳۳-۳۶\n۱ | تعریف | ۳۳\n | متعلقہ الفاظ: عتق | ۳۳\n | سعایہ سے متعلق احکام | ۳۳\n۳ | حاکم تک خبر رسانی | ۳۳\n۴ | صدقات کی وصولی کے لئے کام کرنا | ۳۳\n۵ | آزادی کے ل"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱ | تعریف | ۳۹\n۲-۴ | متعلقہ الفاظ: طواف، سعی کا ثبوت | ۴۰\n۵ | شرعی حکم | ۴۰\n۶ | سعی کا طریقہ | ۴۱\n۷ | سعی کا رکن | ۴۲\n۸-۱۰ | سعی کی شرائط | ۴۳\n۱۱ | سعی کا اصلی وقت | ۴۴\n۱۲ | قارن کے لئے سعی کی تکرار |"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۹ | جمعہ کے دن سفر کرنا | ۶۵\n۲۰ | مدیون کا سفر کرنا | ۶۶\n۲۱ | سفر کے آداب | ۶۶\n۱-۴ | سفل | ۷۰-۷۲\n۱ | تعریف | ۷۰\n۲-۴ | سفل سے متعلق احکام | ۷۰\n۱-۵۰ | سفہ | ۷۳-۹۸\n۱ | تعریف | ۷۳\n۲-۴ | متعلقہ الفاظ: حجر"
+        }
+      ],
+      "archive_prefix": "books/mj-4383-mausua-fiqhiyyah-mutarjam-urdu-vol-25",
+      "webp_part": "part2"
+    },
+    {
+      "slug": "mj-4384-mausua-fiqhiyyah-mutarjam-urdu-vol-26",
+      "mjbz_id": "4384",
+      "vol_num": 26,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 26",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 26",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 26",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 26",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 413,
+      "text_pages_count": 413,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 990798,
+      "toc_count": 523,
+      "page_offset": -1,
+      "total_webp_bytes": 40674296,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1_4-gGb4hhCuJ4P5UT9NhBY-oa8G__fgg/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 2698177"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِیْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنْفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْ"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۲۶\n\nفقرہ | عنوان | صفحہ\n۱-۲۷ | شرط | ۳۱-۴۲\n۱ | تعریف | ۳۱\n۲-۴ | متعلقہ الفاظ: رکن، سبب، مانع | ۳۱-۳۲\n | شرط کی تقسیمات | ۳۲\n۵-۶ | قسم اول: شرط محض | ۳۲\n۷ | قسم دوم: ایسی شرط جو علتوں کے حکم میں ہ"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۹ | الف- اس کا ضابطہ | ۳۷\n۲۰ | ب- اس کی اقسام | ۳۷\n۲۱ | شرط فاسد یا باطل | ۳۸\n۲۲ | اس کا ضابطہ | ۳۸\n۲۳ | اس کی انواع | ۳۹\n۲۴-۲۷ | شرط فاسد کی قسم دوم | ۴۰\n۱-۳ | شرع من قبلنا | ۴۲-۴۵\n۱ | تعریف | ۴۲\n۲ "
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۷ | شرکۃ العقد | ۵۸\n۱۷ | تعریف | ۵۸\n۱۸-۲۰ | شرکت کی مشروعیت کی دلیل | ۵۹\n۲۱-۲۵ | شرکت عقد کے محل کے اعتبار سے اس کی تقسیم | ۶۱\n۲۶-۲۷ | مساوات و تفاوت کے اعتبار سے شرکت عقد کی تقسیم | ۶۳\n۲۸ | عموم و خ"
+        }
+      ],
+      "archive_prefix": "books/mj-4384-mausua-fiqhiyyah-mutarjam-urdu-vol-26",
+      "webp_part": "part2"
+    },
+    {
+      "slug": "mj-4386-mausua-fiqhiyyah-mutarjam-urdu-vol-28",
+      "mjbz_id": "4386",
+      "vol_num": 28,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 28",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 28",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 28",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 28",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 421,
+      "text_pages_count": 421,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 984782,
+      "toc_count": 501,
+      "page_offset": -1,
+      "total_webp_bytes": 39593242,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1qLynNmacojGjQI0CTqe0VIqZM55hnzmo/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 2698177"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُوْنَ لِيَنْفِرُوْا كَافَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِّنْهُمْ طَائِفَةٌ لِّيَتَفَقَّهُوْا فِي الدِّيْنِ وَلِيُنْذِرُوْا قَوْمَهُمْ اِذَا رَجَعُوْ"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۲۸\n\nفقرہ | عنوان | صفحہ\n۱-۲ | صنجہ | ۲۹-۳۰\n۱ | تعریف | ۲۹\n۲ | اجمالی حکم | ۲۹\n | صوت | ۳۰\n | دیکھئے: کلام | \n | صورۃ | ۳۰\n | دیکھئے: تصویر | \n | صوف | ۳۰\n | دیکھئے: شعر، وبر | \n۱-۹۵ | صوم | ۳۱-۱۱"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۱ | وہ روزے جن کے وجوب کے بارے میں اختلاف ہے | ۳۶\n۱۳ | نفل روزے | ۳۹\n۱۴ | مکروہ روزے | ۳۹\n۱۴ | الف- صرف جمعہ کے دن روزہ رکھنا | ۳۹\n۱۵ | ب- صرف سنیچر کو روزہ رکھنا | ۴۰\n۱۶ | ج- صرف اتوار کو روزہ رکھنا"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۵۴ | چہارم: روزہ کی حفاظت میں کوتاہی کرنا اور اس سے ناواقفیت | ۶۷\n۵۵ | پنجم: روزہ چھوڑنے کے عوارض | ۷۱\n۵۶ | مرض | ۷۱\n۵۷ | سفر | ۷۳\n۶۰ | سفر میں روزہ کا صحیح ہونا | ۷۸\n۶۱ | رخصت سفر کا ختم ہونا | ۸۰\n۶۲"
+        }
+      ],
+      "archive_prefix": "books/mj-4386-mausua-fiqhiyyah-mutarjam-urdu-vol-28",
+      "webp_part": "part2"
+    },
+    {
+      "slug": "mj-4387-mausua-fiqhiyyah-mutarjam-urdu-vol-29",
+      "mjbz_id": "4387",
+      "vol_num": 29,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 29",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 29",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 29",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 29",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 417,
+      "text_pages_count": 417,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 976274,
+      "toc_count": 580,
+      "page_offset": -1,
+      "total_webp_bytes": 40108858,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1_56Xi-11GJPd_6EgkQaUbIPhF0eCOrIb/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 2698177"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُوْنَ لِيَنْفِرُوْا كَآفَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِّنْهُمْ طَآئِفَةٌ لِّيَتَفَقَّهُوْا فِي الدِّيْنِ وَلِيُنْذِرُوْا قَوْمَهُمْ اِذَا رَجَعُوْ"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۲۹\n\nفقرہ | عنوان | صفحہ\n۵-۷۷ | طلاق | ۳۵-۱۰۹\n۱ | تعریف | ۳۵\n۲ | متعلقہ الفاظ: فسخ، متارکہ، خلع، تفریق، ایلاء، لعان، ظہار | ۳۵\n۹ | طلاق کا شرعی حکم | ۳۸\n۱۰ | طلاق کو مشروع کرنے کی حکمت | ۳۹\n۱۱ | ط"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۲۵ | مطلقہ سے متعلق شرائط | ۵۰\n۲۵ | شرط اول: زوجیت کا حقیقتاً یا حکماً پایا جانا | ۵۰\n۲۶ | شرط دوم: مطلقہ کو اشارہ یا نام یا نیت سے متعین کرنا | ۵۰\n۲۷ | صیغۂ طلاق سے متعلق شرائط | ۵۳\n۲۸ | الف - شرائط "
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۵۴ | طلاق کو دو شرطوں پر معلق کرنا | ۷۳\n۵۵ | طلاق میں استثناء | ۷۴\n | استثناء کی تعریف اور اس کا حکم | ۷۴\n۵۶ | استثناء کی شرائط | ۷۴\n۶۲ | طلاق میں نائب بنانا | ۷۶\n۶۳ | اول: حنفیہ کا مذہب | ۷۷\n۶۴ | دوم"
+        }
+      ],
+      "archive_prefix": "books/mj-4387-mausua-fiqhiyyah-mutarjam-urdu-vol-29",
+      "webp_part": "part2"
+    },
+    {
+      "slug": "mj-4388-mausua-fiqhiyyah-mutarjam-urdu-vol-30",
+      "mjbz_id": "4388",
+      "vol_num": 30,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 30",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 30",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 30",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 30",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 407,
+      "text_pages_count": 407,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 866944,
+      "toc_count": 763,
+      "page_offset": -1,
+      "total_webp_bytes": 35905206,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1NtLqzk10WnMmiVDk3y0xG6kca6QCmbMG/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 2698177"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِیْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنْفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْ"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۳۰\n\nفقرہ | عنوان | صفحہ\n | عدل | ۳۹-۴۸\n۱ | تعریف | ۳۹\n۲-۴ | متعلقہ الفاظ: الف: قسط، ب: ظلم، ج: فسق | ۳۹\n۵ | عدل کے احکام | ۴۰\n۶ | نماز کے امام میں عدل | ۴۰\n۷ | عامل زکاۃ میں عدل | ۴۰\n۸ | رمضان کے"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱-۵ | عدوان | ۴۹-۵۱\n۱ | تعریف | ۴۹\n۲-۳ | متعلقہ الفاظ: الف: ظلم، ب: اثم | ۴۹\n۴ | اجمالی حکم | ۵۰\n | عدول | ۵۱\n | دیکھئے: رجوع |\n۱-۷ | عدوی | ۵۱-۵۳\n۱ | تعریف | ۵۱\n۲ | متعلقہ الفاظ: مرض | ۵۱\n | عدوی سے "
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۰ | عبادت کے دوران عذر کا پیش آنا | ۵۷\n۱۳ | دوسری نوع: عارضی اعذار | ۵۸\n۱۴ | قسم دوم: عبادات کے احکام کے ساتھ عام عذر | ۵۹\n | الف۔ سفر | ۵۹\n۱۵ | نماز کا قصر اور اس کو جمع کرنا | ۵۹\n۱۶ | رمضان میں روز"
+        }
+      ],
+      "archive_prefix": "books/mj-4388-mausua-fiqhiyyah-mutarjam-urdu-vol-30",
+      "webp_part": "part2"
+    },
+    {
+      "slug": "mj-4357-mausua-fiqhiyyah-mutarjam-urdu-vol-02",
+      "mjbz_id": "4357",
+      "vol_num": 2,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 2",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 2",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 2",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 2",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 606,
+      "text_pages_count": 606,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1484147,
+      "toc_count": 993,
+      "page_offset": 0,
+      "total_webp_bytes": 48378318,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1yZ9ZSEbnexuR6hSRH61SYh_nyqswFtlZ/view",
+      "samples": [
+        {
+          "page_number": 3,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگا بائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 91-11-2"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِیْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنْفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْ"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۲\n\nفقرہ | عنوان | صفحہ\n۱-۱۰۰ | أَجل | ۴۹-۱۰۵\n۱ | تعریف | ۴۹\n۲ | قرآن کریم میں أَجل کے استعمالات | ۴۹\n۳ | أَجل فقہاء کی اصطلاح میں | ۴۹\n۴ | أَجل کی خصوصیات | ۵۰\n۵ | متعلقہ الفاظ: تعلیق، اضافت، توق"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۲۰ | عدت کی مدت | ۵۹\n۲۱ | خیارِ شرط کی مدت | ۵۹\n۲۲ | حیض کی مدت | ۶۰\n۲۳ | طہر کی مدت | ۶۱\n۲۴ | سنِ یاس | ۶۲\n۲۵ | مدتِ نفاس | ۶۳\n۲۶ | بلوغ کی عمر | ۶۴\n۲۷ | موزہ پر مسح کی مدت | ۶۶\n۲۸ | سفر کی مدت | ۶۷\n"
+        },
+        {
+          "page_number": 8,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۴۱ | ھ۔ جو جائداد حق شفعہ کے تحت لی جا رہی ہو اس کی قیمت | ۷۴\n۴۲-۴۸ | ایسے دیون جن کی ادائیگی بحکم شرع مؤخر ہو | ۷۴-۷۷\n۴۲ | الف۔ دیت (خون بہا) | ۷۴\n۴۳ | قتل عمد کی دیت | ۷۴\n۴۴ | قتل شبہ عمد کی دیت | ۷"
+        }
+      ],
+      "archive_prefix": "books/mj-4357-mausua-fiqhiyyah-mutarjam-urdu-vol-02",
+      "webp_part": "part2"
+    },
+    {
+      "slug": "mj-4358-mausua-fiqhiyyah-mutarjam-urdu-vol-03",
+      "mjbz_id": "4358",
+      "vol_num": 3,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 3",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 3",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 3",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 3",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 496,
+      "text_pages_count": 496,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1163976,
+      "toc_count": 819,
+      "page_offset": 0,
+      "total_webp_bytes": 37889448,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1_d7iim9Atnjob2WqI4y02qcGIThiEkof/view",
+      "samples": [
+        {
+          "page_number": 3,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگابائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی - 110025\nفون: 26982583"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنْفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْ"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۳\n\nفقرہ | عنوان | صفحہ\n۱-۹ | ارادہ | ۲۳-۲۴\n۱ | تعریف | ۲۳\n۲ | متعلقہ الفاظ: نیت، رضا، اختیار | ۲۳\n۵ | اجمالی حکم اور بحث کے مقامات | ۲۳\n۶ | ارادہ کو ظاہر کرنے والی تعبیرات | ۲۴\n۷ | ارادہ اور تصرف"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n | أرش (دیکھئے: ألخ) | ۲۸\n۱-۳ | ارتثاث | ۲۸-۲۹\n۱ | تعریف | ۲۸\n۲ | اجمالی حکم | ۲۸\n۳ | بحث کے مقامات | ۲۹\n | ارتداد (دیکھئے: ردّۃ) | ۲۹\n | ارتزاق (دیکھئے: رزق) | ۲۹\n۱-۲۲ | ارتفاق | ۲۹-۵۸\n۱ | تعریف | ۲۹"
+        },
+        {
+          "page_number": 8,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۱۷ | حق جوار | ۵۶\n۲۰ | حقوق ارتفاق میں تصرف | ۵۶\n۲۲ | فائدہ پہنچانے والے کے رجوع کے احکام اور ارتفاق پر رجوع کا اثر | ۵۸\n۱-۱۵۹ | إرث | ۵۸-۱۳۵\n۱ | تعریف | ۵۸\n۲ | ارث کی اہمیت | ۵۹\n۳ | ارث کا فقہ سے تعل"
+        }
+      ],
+      "archive_prefix": "books/mj-4358-mausua-fiqhiyyah-mutarjam-urdu-vol-03",
+      "webp_part": "part2"
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-4385-mausua-fiqhiyyah-mutarjam-urdu-vol-27",
+      "mjbz_id": "4385",
+      "vol_num": 27,
+      "title_urdu": "موسوعہ فقہیہ مترجم اردو جلد 27",
+      "title_english": "Mausua Fiqhiyyah Mutarjam Urdu Vol 27",
+      "title_arabic": "الموسوعة الفقهية المترجمة إلى الأردية - المجلد 27",
+      "title_roman_urdu": "Mausua Fiqhiyyah Mutarjam Urdu Jild 27",
+      "author_urdu": "اسلامک فقہ اکیڈمی (انڈیا)",
+      "author_english": "Islamic Fiqh Academy (India)",
+      "honorific_status": "unknown",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 407,
+      "text_pages_count": 402,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 5,
+      "blocked_pages": [
+        241,
+        242,
+        243,
+        244,
+        245
+      ],
+      "text_char_count": 956446,
+      "toc_count": 568,
+      "page_offset": -2,
+      "total_webp_bytes": 40147676,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1g5nrBNRYTqzNtaoVEsrh6nAaCGQFmwJN/view",
+      "samples": [
+        {
+          "page_number": 2,
+          "excerpt": "© جملہ حقوق بحق وزارت اوقاف و اسلامی امور کویت محفوظ ہیں\nپوسٹ بکس نمبر ۱۳، وزارت اوقاف و اسلامی امور، کویت\n\nاردو ترجمہ\n\nاسلامک فقہ اکیڈمی (انڈیا)\n161-F، جوگابائی، پوسٹ بکس 9746، جامعہ نگر، نئی دہلی-110025\nفون: 26981779-1"
+        },
+        {
+          "page_number": 4,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِیْمِ\n\n﴿وَمَا كَانَ الْمُؤْمِنُونَ لِيَنْفِرُوا كَافَّةً فَلَوْلَا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طَائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذَا رَجَعُوا إِلَيْ"
+        },
+        {
+          "page_number": 5,
+          "excerpt": "فہرست موسوعہ فقہیہ\nجلد - ۲۷\n\nفقرہ | عنوان | صفحہ\n۱-۴ | صرورۃ | ۳۳-۳۵\n۱ | تعریف | ۳۳\n۲ | اجمالی حکم | ۳۳\n۳ | اول: صرورت کا فرض حج میں نائب ہونا | ۳۳\n۴ | دوم: حج صرورت میں اجرت کا حکم | ۳۵\n۱-۲۱ | صریح | ۳۶-۴۴\n۱ | تعریف | ۳"
+        },
+        {
+          "page_number": 6,
+          "excerpt": "فقرہ | عنوان | صفحہ\n۲۱ | ک- نذر | ۴۴\n | صعید | ۴۴\n | دیکھئے: تیمم |\n۱-۴ | صغائر | ۴۵-۴۷\n۱ | تعریف | ۴۵\n۲ | متعلقہ الفاظ: کبائر، لمم | ۴۵\n۴ | صغائر کا حکم | ۴۵\n۱-۴۹ | صغر | ۴۷-۶۲\n۱ | تعریف | ۴۷\n۲-۵ | متعلقہ الفاظ: صبا، تم"
+        },
+        {
+          "page_number": 7,
+          "excerpt": "فقرہ | عنوان | صفحہ\n | ولایت کی اقسام | ۵۱\n۲۰ | الف- ذات پر ولایت | ۵۱\n۲۱ | ب- مال پر ولایت | ۵۱\n۲۲ | بچوں کو ادب و تعلیم دینا | ۵۱\n۲۳ | بچہ کا علاج کرنا | ۵۱\n۲۴ | ولی کے مالی تصرفات | ۵۲\n۲۵ | عبادات میں صغیر کے احکام: ط"
+        }
+      ],
+      "archive_prefix": "partial_recovered/mj-4385-mausua-fiqhiyyah-mutarjam-urdu-vol-27",
+      "webp_part": "part2"
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

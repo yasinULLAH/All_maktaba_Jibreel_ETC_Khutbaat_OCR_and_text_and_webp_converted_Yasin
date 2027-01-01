@@ -1,0 +1,25 @@
+{
+  "batch_id": "FIQH_USUL_BATCH_08_OF_11",
+  "generated_at": "2027-01-01T07:25:05.736520+00:00",
+  "total_books": 21,
+  "complete_books": 21,
+  "partial_recovered_books": 0,
+  "excluded_books": 0,
+  "missing_pages": 0,
+  "missing_pages_detail": [],
+  "invalid_json_lines": 0,
+  "ufffd": 0,
+  "devanagari": 0,
+  "markdown_code_fences": 0,
+  "watermarks_remaining": 0,
+  "duplicate_slugs": 0,
+  "suspect_blanks_count": 0,
+  "suspect_blanks": [],
+  "visually_verified_blanks": [
+    {
+      "slug": "mj-1097-masail-e-rifat-qasmi-vol-17",
+      "page": 240,
+      "reason": "library_stamp_only_blank_back_page"
+    }
+  ]
+}

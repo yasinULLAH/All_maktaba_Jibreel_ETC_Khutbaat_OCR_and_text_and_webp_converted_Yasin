@@ -1,0 +1,1023 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "FIQH_USUL_BATCH_05_OF_11",
+  "category_id": "03_fiqh_usul",
+  "category_urdu": "فقہ اور اصول فقہ",
+  "category_english": "Fiqh & Usul-ul-Fiqh",
+  "generated_at": "2027-01-01T06:10:27Z",
+  "summary": {
+    "total_assigned_books": 18,
+    "complete_books_count": 15,
+    "partial_recovered_count": 3,
+    "excluded_count": 0,
+    "deferred_disk_limit_count": 0,
+    "total_pages": 7426,
+    "total_text_pages": 7343,
+    "total_blank_pages": 74,
+    "total_blocked_pages": 9,
+    "total_chars": 10756561,
+    "total_toc_entries": 927,
+    "total_webp_bytes": 475046080,
+    "webp_zip_parts_count": 2
+  },
+  "hard_audit_assertions": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0,
+    "all_passed": true
+  },
+  "upstream_archive_notes": [
+    {
+      "type": "upstream_archive_duplicate",
+      "slug": "mj-1132-jadeed-fiqhi-mabahis-vol-25-a",
+      "duplicate_of": "mj-1130-jadeed-fiqhi-mabahis-vol-23-a",
+      "note": "JADEED_FIQHI_MABAHIS_VOL_25_A.pdf (222 pp) on upstream archive is a re-scan/duplicate of VOL_23_A (Jabri Shadi ka Shar'i Hukm). Both volumes digitized independently and retained cleanly."
+    },
+    {
+      "type": "upstream_archive_duplicate",
+      "slug": "mj-1139-jadeed-fiqhi-mabahis-vol-30",
+      "duplicate_of": "mj-1131-jadeed-fiqhi-mabahis-vol-24",
+      "note": "JADEED_FIQHI_MABAHIS_VOL_30.pdf (316 pp) on upstream archive is a re-scan/duplicate of VOL_24 (Bank se Jari Hone Wale Mukhtalif Cards ke Shar'i Ahkam). Both volumes digitized independently and retained cleanly."
+    },
+    {
+      "type": "publisher_cover_volume_typos",
+      "note": "Idaratul Quran Karachi covers print mismatched volume numbers on 4 volumes: Vol 25-B prints جلد (23), Vol 28 prints جلد (19), Vol 29-A prints جلد (22), Vol 31 prints جلد (18). Canonical MJBZ catalog numbering preserved."
+    }
+  ],
+  "books": [
+    {
+      "slug": "mj-1130-jadeed-fiqhi-mabahis-vol-23-a",
+      "mjbz_id": "1130",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "23-A",
+      "title_urdu": "جدید فقہی مباحث جلد 23 حصہ اول",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 23 Part 1",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٢٣ القسم الأول",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 23 Hissa Awal",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 222,
+      "text_pages_count": 218,
+      "blank_pages_count": 4,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 253185,
+      "toc_count": 41,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_23_A.pdf",
+      "total_webp_bytes": 10829698,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1130-jadeed-fiqhi-mabahis-vol-23-a",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی مباحث\nجبری شادی کا شرعی حکم\n\nبحث و تحقیق\nاسلامک فقہ اکیڈمی انڈیا\nبانی\nحضرت مولانا قاضی مفتی مجاہد الاسلام قاسمی صاحب رحمۃ اللہ علیہ\n\nجلد (۲۳)\n\nناشر\nادارۃ القرآن والعلوم الاسلامیہ کراچی"
+        },
+        {
+          "page": 49,
+          "excerpt": "”الشريطة الثالثة: أن يكون ما هدد به قتلا أو إتلاف عضو ولو يا ذهاب قوته مع بقائه كإذهاب البصر أو القدرة على البطش أو المشي مع بقاء أعضائها أو غيرهما مما يوجب غما يعدم الرضا، ومنه تهديد المرأة بالزنى والرجل باللواط“(۱)۔\n\n۵- عاقلہ بالغہ لڑکی ک"
+        },
+        {
+          "page": 92,
+          "excerpt": "ساتھ نہیں دیں گے تو انہوں نے دباؤ میں آ کر جبراً و قہراً قسم کھالی اور آ کر حضور ﷺ کو اس واقعہ کی اطلاع دی تو آپ ﷺ نے فرمایا: ان کا وعدہ پورا کرو، ہم ان کے خلاف اللہ تعالیٰ سے مدد طلب کریں گے“(۱)۔ اس سے واضح ہوتا ہے کہ یمین طوعاً و کرہاً دو"
+        },
+        {
+          "page": 135,
+          "excerpt": "سوى مباشرة العقد إذا رضيت، وقد جعلها أحق منه به، فبعد هذا إما أن يجرى بين هذا الحديث وما رواه الحاكم المعارضة والترجيح، أو طريقة الجمع فعلى الأول يترجح هذا بقوة السند وعدم الاختلاف فى صحته بخلاف الحديثين – فإنهما ضعيفان فحديث ”لا نكاح إلا ب"
+        },
+        {
+          "page": 178,
+          "excerpt": "اب فقہاء حنفیہ اور جمہور میں اختلاف اس بات میں ہے کہ رضا اور اختیار دونوں ایک ہیں، یا دو الگ الگ چیزیں ہیں تو اس سلسلہ میں فقہاء حنفیہ کی رائے یہ ہے کہ رضا اور اختیار دو الگ الگ چیزیں ہیں، جب کہ جمہور علماء کرام کا کہنا ہے کہ دونوں ایک ہی ہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1131-jadeed-fiqhi-mabahis-vol-24",
+      "mjbz_id": "1131",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "24",
+      "title_urdu": "جدید فقہی مباحث جلد 24",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 24",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٢٤",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 24",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 316,
+      "text_pages_count": 308,
+      "blank_pages_count": 8,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 395747,
+      "toc_count": 53,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_24.pdf",
+      "total_webp_bytes": 16848776,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1131-jadeed-fiqhi-mabahis-vol-24",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی مباحث\n\nبینک سے جاری ہونے والے\nمختلف کارڈز کے شرعی احکام\n\nبحث و تحقیق\nاسلامک فقہ اکیڈمی انڈیا\nبانی\nحضرت مولانا قاضی مفتی مجاہد الاسلام قاسمی صاحب رحمۃ اللہ علیہ\n\nجلد (۲۴)\nناشر\nادارۃ القرآن والعلوم الاسلامیہ کراچی"
+        },
+        {
+          "page": 71,
+          "excerpt": "۷۱\nفقہی نقطہ نظر\n\nلیکن مندرجہ ذیل شرائط پر اس کارڈ کا جاری کرنا شرعاً جائز ہے:\n۱- صاحب کارڈ پر ادائیگی کی تاخیر کی صورت میں اضافی سود کی شرط نہ رکھی جائے۔\n۲- شرعی طور پر حرام کاموں میں کارڈ استعمال نہ کیا جائے ورنہ کارڈ ضبط کر لیا جائے گا۔\n"
+        },
+        {
+          "page": 131,
+          "excerpt": "فقہی نقطہ نظر\n۱۳۱\n\nواؤچر دے کر اپنی رقم لے لیتا ہے تو بینک اور صاحب کارڈ کے درمیان یہ تعلق پیدا ہوتا ہے کہ کارڈ جاری کرنے والا بینک کارڈ ہولڈر کو مطلوبہ رقم بطور قرض دیتا ہے۔\nبینک بطور قرض ہر مہینہ کے اخیر میں صاحب کارڈ کو اس رقم کی فہرست ب"
+        },
+        {
+          "page": 192,
+          "excerpt": "فقہی نقطہ نظر\n۱۹۲\n\n”عادت معروفہ کیا شرط کے قائم مقام ہوتی ہے، اس کے تحت دو مسئلے ہیں جنہیں میں نے اب تک نہیں دیکھا، مگر یہ کہ ان کی تخریج ”المعروف کالمشروط“ کے قاعدہ پر ہو، اور بزازیہ میں ہے: ”عرفاً مشروط شرعاً مشروط“ کی طرح ہے، ان دونوں می"
+        },
+        {
+          "page": 253,
+          "excerpt": "فقہی نقطہ نظر — ۲۵۳\n\nبینک میں مروج مختلف کارڈ - شرعی جائزہ\n\nمفتی محبوب علی وجیہی ٭\n\nاے ٹی ایم کارڈ\n\n۱- اس کارڈ کے استعمال میں بظاہر کوئی قباحت نہیں ہے، موجودہ حالات کے اعتبار سے جب غور کیا جاتا ہے تو یہ بینک میں اس کی امانت ہے، جو وہ بوقت ض"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1132-jadeed-fiqhi-mabahis-vol-25-a",
+      "mjbz_id": "1132",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "25-A",
+      "title_urdu": "جدید فقہی مباحث جلد 25 حصہ اول",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 25 Part 1",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٢٥ القسم الأول",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 25 Hissa Awal",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 222,
+      "text_pages_count": 218,
+      "blank_pages_count": 4,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 253762,
+      "toc_count": 41,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_25_A.pdf",
+      "total_webp_bytes": 11076206,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1132-jadeed-fiqhi-mabahis-vol-25-a",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی مباحث\nجبری شادی کا شرعی حکم\n\nبحث و تحقیق\nاسلامک فقہ اکیڈمی انڈیا\nبانی\nحضرت مولانا قاضی مفتی مجاہد الاسلام قاسمی صاحب رحمۃ اللہ علیہ\n\nجلد (۲۳)\n\nناشر\nادارۃ القرآن والعلوم الاسلامیہ کراچی"
+        },
+        {
+          "page": 49,
+          "excerpt": "”الشريطة الثالثة: أن يكون ما هدد به قتلا أو إتلاف عضو ولو با ذهاب قوته مع بقائه كإذهاب البصر أو القدرة على البطش أو المشي مع بقاء أعضائها أو غيرهما مما يوجب غما يعدم الرضا، ومنه تهديد المرأة بالزنى والرجل باللواط“ (۱)۔\n۵۔ عاقلہ بالغہ لڑکی ک"
+        },
+        {
+          "page": 92,
+          "excerpt": "ساتھ نہیں دیں گے تو انہوں نے دباؤ میں آ کر جبراً و قہراً قسم کھا لی اور آ کر حضور ﷺ کو اس واقعہ کی اطلاع دی تو آپ ﷺ نے فرمایا: ان کا وعدہ پورا کرو، ہم ان کے خلاف اللہ تعالیٰ سے مدد طلب کریں گے“ (۱)۔ اس سے واضح ہوتا ہے کہ یمین طوعاً و کرہاً "
+        },
+        {
+          "page": 135,
+          "excerpt": "سوى مباشرة العقد إذا رضيت، وقد جعلها أحق منه به، فبعد هذا إما أن يجرى بين هذا الحديث وما رواه الحاكم المعارضة والترجيح، أو طريقة الجمع فعلى الأول يترجح هذا بقوة السند وعدم الاختلاف فى صحته بخلاف الحديثين – فإنهما ضعيفان فحديث ”لا نكاح إلا ب"
+        },
+        {
+          "page": 178,
+          "excerpt": "اب فقہاء حنفیہ اور جمہور میں اختلاف اس بات میں ہے کہ رضا اور اختیار دونوں ایک ہیں، یا دو الگ الگ چیزیں ہیں تو اس سلسلہ میں فقہاء حنفیہ کی رائے یہ ہے کہ رضا اور اختیار دو الگ الگ چیزیں ہیں، جب کہ جمہور علماء کرام کا کہنا ہے کہ دونوں ایک ہی ہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1133-jadeed-fiqhi-mabahis-vol-25-b",
+      "mjbz_id": "1133",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "25-B",
+      "title_urdu": "جدید فقہی مباحث جلد 25 حصہ دوم",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 25 Part 2",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٢٥ القسم الثاني",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 25 Hissa Dom",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 250,
+      "text_pages_count": 242,
+      "blank_pages_count": 8,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 311770,
+      "toc_count": 43,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_25_B.pdf",
+      "total_webp_bytes": 12575610,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1133-jadeed-fiqhi-mabahis-vol-25-b",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 3,
+          "excerpt": "جدید فقہی مباحث\n\nمیڈیکل انشورنس\nفقہ اسلامی کی روشنی میں\n\nبحث و تحقیق\nاسلامک فقہ اکیڈمی انڈیا\nبانی\nحضرت مولانا قاضی مفتی مجاہد الاسلام قاسمی صاحب رحمۃ اللہ علیہ\n\nجلد (۲۳)\nناشر\nادارۃ القرآن والعلوم الاسلامیہ کراچی"
+        },
+        {
+          "page": 56,
+          "excerpt": "{۵۶} میڈیکل انشورنس کا تعارف\n\nجیسی چیز جیسے کھانے وغیرہ کا تعلق ہے تو یہ چیزیں اجارہ کا محل نہیں بن سکتیں، اس لئے کہ یہ اعیان کے قبیل سے ہیں اور اجارہ اعیان میں نہیں بلکہ اعیان کے منافع میں ہوتا ہے۔ لہٰذا ایک متعین رقم کے عوض دوا وغیرہ کا ا"
+        },
+        {
+          "page": 106,
+          "excerpt": "اور ”بیع عربون“ بیع کی وہ صورت ہے جس میں خریدار بیعانے کی رقم اس شرط کے ساتھ دیتا ہے کہ اگر اس نے چیز خرید لی تو یہ رقم قیمت کا حصہ ہوگی اور باقی قیمت وہ ادا کر دے گا، لیکن اگر اس نے وہ چیز نہ خریدی تو بیعانے کی رقم واپس لینے کا حقدار نہ ہو"
+        },
+        {
+          "page": 153,
+          "excerpt": "میڈیکل انشورنس کی بابت مفتی رشید احمد صاحب کا فتوی:\nبر صغیر ہند و پاک کی معروف علمی شخصیت مفتی رشید احمد صاحب کا بھی فتوی صحت بیمہ کے ناجائز ہونے کا ہے، استفتاء جواب نقل کئے جاتے ہیں:\nسوال: امریکہ میں میڈیکل (علاج معالجہ) کی سہولتیں پرائیوی"
+        },
+        {
+          "page": 200,
+          "excerpt": "یہ انشورنس غیر شرعی ہے\n\nمولانا ابو العاص وحیدی ☆\n\n۱- میڈیکل انشورنس کے بارے میں جو تفصیل سوال نامہ میں ذکر کی گئی ہے اس کے پیش نظر وہ ناجائز ہے۔\n۲- صحت بیمہ کرانے والا جو رقم جمع کرتا ہے اور پھر ضرورت پر اس سے کہیں زیادہ مالیت کے علاج سے مس"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1134-jadeed-fiqhi-mabahis-vol-26",
+      "mjbz_id": "1134",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "26",
+      "title_urdu": "جدید فقہی مباحث جلد 26",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 26",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٢٦",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 26",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 468,
+      "text_pages_count": 461,
+      "blank_pages_count": 7,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 612801,
+      "toc_count": 44,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_26.pdf",
+      "total_webp_bytes": 26496228,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1134-jadeed-fiqhi-mabahis-vol-26",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی تحقیقات\n\nڈی این اے ٹسٹ اور جنیٹک سائنس سے\nمتعلق شرعی مسائل\n\n[ڈی این اے ٹسٹ اور جنیٹک سائنس سے متعلق بعض اہم مسائل پر علمائے ہند کے فیصلوں، نیز تحقیقی مقالات و مناقشات کا مجموعہ، جو پندرہویں فقہی سمینار منعقدہ میسور مؤرخہ ۱۱ تا ۱۳ "
+        },
+        {
+          "page": 99,
+          "excerpt": "تعارف مسئلہ\n﴿۹۹﴾\nراستوں پر جا سکتی ہے، مگر جب وہ ایک راستہ اختیار کر لیتی ہے تو دوبارہ وہ اپنی پٹری نہیں بدل سکتی۔\n\nاسٹم خلیوں کے ذرائع:\nکم از کم تین مختلف ذرائع سے ہم اسٹم خلیوں کو حاصل کر سکتے ہیں۔ ان میں سب سے اہم ذریعہ ہے براہ راست ایک "
+        },
+        {
+          "page": 193,
+          "excerpt": "جنیٹک سائنس، مسائل کا شرعی حل\t﴿۱۹۳﴾\n\n”اغتربوا لا تضووا“ (الفائق فی غریب الحدیث للعلامہ جار اللہ الزمخشری مادہ ضوی ۲/ ۳۵۰، النہایۃ فی غریب الحدیث والشبر مادہ ضوی ۲/ ۱۰۶)۔\n(اجنبیوں میں نکاح کرو! اپنی اولاد کو کمزور نہ بناؤ)۔\nیہی مشورہ حضرت عم"
+        },
+        {
+          "page": 284,
+          "excerpt": "D.N.A ٹسٹ سے متعلق مسائل\t﴿۲۸۴﴾\n\nبتائی تو نبی ﷺ نے فرمایا: تم اپنی طرف سے پچاس قسموں کے ذریعہ اپنے مقتول یعنی اس کی دیت کے حقدار بن جاؤ، لوگوں نے عرض کیا: یا رسول اللہ! ہم لوگ اس معاملہ کی قسم کیسے کھا سکتے ہیں جس کو دیکھا نہیں ہے؟ تو نبی ﷺ "
+        },
+        {
+          "page": 375,
+          "excerpt": "مذکورہ اصولی باتوں کے بعد بالترتیب سوالات کے جوابات ملاحظہ ہوں:\n\nڈی این اے ٹسٹ:\n۱- ثبوت نسب اور رفع نزاع دونوں کی اسلام میں بڑی اہمیت ہے اور ان دونوں میں مصلحت انسانی بھی ہے، اس لئے اس عظیم مقصد کے حصول کے لئے ڈی این اے ٹسٹ کے ذریعہ مدد لی "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1135-jadeed-fiqhi-mabahis-vol-27",
+      "mjbz_id": "1135",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "27",
+      "title_urdu": "جدید فقہی مباحث جلد 27",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 27",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٢٧",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 27",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ، گلشن اقبال کراچی، فون: 021-34965877 (اشاعت: ۲۰۰۹ء؛ باہتمام: نعیم اشرف نور)",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 434,
+      "text_pages_count": 423,
+      "blank_pages_count": 11,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 779166,
+      "toc_count": 88,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_27.pdf",
+      "total_webp_bytes": 26616820,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1135-jadeed-fiqhi-mabahis-vol-27",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "انٹرنیٹ اور جدید ذرائع ابلاغ\nدینی مقاصد اور عقود و معاملات کے لئے استعمال\n\n”یعنی اسلامک فقہ اکیڈمی (انڈیا) کے بارہویں فقہی سمینار منعقدہ ۱۱/ تا ۱۴/ فروری ۲۰۰۰ء اور تیرہویں فقہی سمینار منعقدہ ۱۳/ تا ۱۶/ اپریل ۲۰۰۱ء میں پیش کئے گئے منتخب مقال"
+        },
+        {
+          "page": 89,
+          "excerpt": "”خلق لكم ما في الارض جميعا“ گویا ساری اشیاء خدائی عطیہ ہے اور خدائی عطیہ ممنوع نہیں مباح ہے، قرآن کریم میں فرمایا گیا: ”وما كان عطاء ربك محظورا“ (القرآن)۔\n\nاب استعمال کرنے والا اس کو جائز انداز میں استعمال کرے تو وہ جائز اور ممنوع طریقے سے "
+        },
+        {
+          "page": 176,
+          "excerpt": "انٹرنیٹ اور جدید آلات کا دینی مقاصد کے لئے استعمال\n\nڈاکٹر سید قدرت اللہ باقوی (میسور)\n\n۱- حق کی اشاعت، باطل فرقوں کی تردید اور دنداں شکن جواب دینے کے لئے مسلمانوں کا اپنا ریڈیو اسٹیشن قائم کیا جا سکتا ہے، بلکہ دور حاضر میں یہ بہت اہم ہے، جس"
+        },
+        {
+          "page": 262,
+          "excerpt": "اس لئے نکاح جائز ہوگا۔ لیکن زبانی پیغام مادی وجود نہ ہونے کے باعث اس کا قائم مقام نہ ہوگا، اس لئے جائز نہ ہوگا۔ اس مادی معنی کے لحاظ سے مجلس عقد عاقدین کے ایسی جگہ اکٹھے ہونے کا نام ہے جن کے بیچ کوئی چیز حائل نہ ہو۔ صحت عقد کے لئے اس کی شرط"
+        },
+        {
+          "page": 345,
+          "excerpt": "و معاملات کے انعقاد و عدم انعقاد پر بحث کرتے ہوئے ضروری ہے کہ نکاح اور دوسرے عقود کے درمیان اس بنیادی فرق کا لحاظ رکھا جائے ورنہ صحیح نتیجہ تک پہنچنا دشوار ہوگا۔\nاس تمہیدی بحث کے بعد اب اختصار سے تمام سوالات کے جوابات ملاحظہ ہوں، اول: مجلس "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1136-jadeed-fiqhi-mabahis-vol-28",
+      "mjbz_id": "1136",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "28",
+      "title_urdu": "جدید فقہی مباحث جلد 28",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 28",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٢٨",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 28",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 456,
+      "text_pages_count": 449,
+      "blank_pages_count": 7,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 568465,
+      "toc_count": 62,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_28.pdf",
+      "total_webp_bytes": 22817554,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1136-jadeed-fiqhi-mabahis-vol-28",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی مباحث\n\nاسلام اور امن عالم\n\nبحث و تحقیق\nاسلامک فقہ اکیڈمی انڈیا\nبانی\nحضرت مولانا قاضی مفتی مجاہد الاسلام قاسمی صاحب رحمۃ اللہ علیہ\n\nجلد (۱۹)\n\nناشر\nادارۃ القرآن والعلوم الاسلامیہ کراچی"
+        },
+        {
+          "page": 93,
+          "excerpt": "۶- اپنی جان و آبرو، اور مال کی حفاظت کے لئے دفاع جائز ہی نہیں بلکہ واجب بھی ہے، اور مدافعت میں اگر دوسرے کو نقصان پہنچایا تو ظلم و جرم نہیں، اور خود کا نقصان کیا تو مجاہد و شہید کا اجر و ثواب ملے گا، صحیح احادیث میں اس کا تذکرہ ملتا ہے۔\n\n{۹"
+        },
+        {
+          "page": 183,
+          "excerpt": "ضروری ہے جسے امریکہ اور عالمی صہیونیت اور دوسرے ممالک بغیر کسی ٹھوس دلیل کے رواج دینا چاہتے ہیں، اور حقیقت یہ ہے کہ ان کا یہ مطلب الٰہی قانون، بین الاقوامی قانون اور وضعی قانون سب سے متعارض ہے۔\n\n۱- اسلامی نقطۂ نظر سے ارہاب (دہشت گردی) کی تع"
+        },
+        {
+          "page": 272,
+          "excerpt": "۳- اگر کسی گروہ یا طبقہ کے ساتھ ناانصافی روا رکھی جاتی ہے تو اس پر احتجاج اور رد عمل کا اظہار جائز ہے، کیونکہ مذہب اسلام نے تمام انسانوں کو جو حقوق عطا کئے ہیں ان میں سے ایک حق یہ بھی ہے کہ وہ حکومت یا افراد کے ظلم و زیادتی کے خلاف صدائے اح"
+        },
+        {
+          "page": 361,
+          "excerpt": "ہیں، ”إنا خلقناكم من ذكر وأنثى وجعلناكم شعوباً وقبائل لتعارفوا“، نیز ”ولقد كرمنا بنى أدم“، اور یہ کہ کسی بھی انسانی جان کا قتل پوری نوع انسانی کا قتل ہے: ”من قتل نفساً بغير نفس أو فساد فى الأرض فكأنما قتل الناس جميعاً ومن أحياها فكأنما أحيا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1137-jadeed-fiqhi-mabahis-vol-29-a",
+      "mjbz_id": "1137",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "29-A",
+      "title_urdu": "جدید فقہی مباحث جلد 29 حصہ اول",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 29 Part 1",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٢٩ القسم الأول",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 29 Hissa Awal",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 160,
+      "text_pages_count": 156,
+      "blank_pages_count": 4,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 202231,
+      "toc_count": 24,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_29_A.pdf",
+      "total_webp_bytes": 8720862,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1137-jadeed-fiqhi-mabahis-vol-29-a",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی مباحث\n\nموجودہ اہم سماجی مسائل کے حل کیلئے\nوقف کی اہمیت اور طریقۂ کار\n\nبحث و تحقیق\nاسلامک فقہ اکیڈمی انڈیا\nبانی\nحضرت مولانا قاضی مجاہد الاسلام قاسمی صاحب رحمۃ اللہ علیہ\n\nجلد (۲۲)\nناشر\nادارۃ القرآن والعلوم الاسلامیہ کراچی"
+        },
+        {
+          "page": 39,
+          "excerpt": "وقف- ضرورت و اہمیت    ﴿۳۹﴾\n\n(ب) یہ بھی مشہور ہے کہ وقف ہمیشہ کے لئے ہوگا، وقتی طور پر نہیں، حالانکہ فقہی طور پر یہ بھی غلط ہے، صحیح بات یہ ہے کہ یہ رائے بعض مسالک کی ہے، جبکہ بعض دوسرے مسالک وقتی وقف کی اجازت دیتے ہیں (ایضا الدسوقی ۴/۸۷، اب"
+        },
+        {
+          "page": 69,
+          "excerpt": "وقف- ضرورت و اہمیت    ﴿۶۹﴾\n\nابن قدامہ نے کہا: جابرؓ فرماتے ہیں کہ صحابہؓ میں کوئی بھی وسعت والا شخص ایسا نہ تھا جس نے وقف نہ کیا ہو، اس پر ان کا اجماع ہے کہ ان میں جو بھی وقف پر قادر تھا اس نے وقف کیا اور یہ چیز مشہور ہوئی، اس پر کسی نے بھی"
+        },
+        {
+          "page": 99,
+          "excerpt": "وقف- ضرورت و اہمیت    ﴿۹۹﴾\n\nاخراجات بڑے مہنگے ہو گئے ہیں اور کئی مسلم ممالک تنہا اپنے فرزندوں کی تعلیم و تربیت کے اخراجات اٹھانے کے متحمل نہیں ہیں۔ لہٰذا ایسے ملکوں کو شدید ضرورت ہے کہ اس میدان میں کوئی ان کی مدد و تعاون کرے، یہ تعاون اوقاف"
+        },
+        {
+          "page": 131,
+          "excerpt": "معاشی مسائل کے حل میں اوقاف کا کردار\n\nمولانا بلال احمد القاسمی ٭\n\nوقف کی شرعی حیثیت\n\n”الإسعاف“ میں ہے کہ نبی کریم صلی اللہ علیہ وسلم نے سات باغوں کو وقف کیا جو اسلام میں پہلا وقف خیری تھا، یہ باغات ”مُخیرِیق“ نامی ایک یہودی کے تھے، جو ہجرت "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1138-jadeed-fiqhi-mabahis-vol-29-b",
+      "mjbz_id": "1138",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "29-B",
+      "title_urdu": "جدید فقہی مباحث جلد 29 حصہ دوم",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 29 Part 2",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٢٩ القسم الثاني",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 29 Hissa Dom",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 400,
+      "text_pages_count": 394,
+      "blank_pages_count": 6,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 517491,
+      "toc_count": 73,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_29_B.pdf",
+      "total_webp_bytes": 22269522,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1138-jadeed-fiqhi-mabahis-vol-29-b",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی تحقیقات\n۹\n\nمچھلی کی خرید و فروخت\nفقہ اسلامی کی روشنی میں\n\n[مچھلی کی خرید و فروخت کے سلسلہ میں علماء ہند کا فیصلہ، نیز تحقیقی مقالات و مناقشات کا مجموعہ، جو نویں فقہی سمینار منعقدہ جامعۃ الہدایہ جے پور، مؤرخہ ۱۱ تا ۱۴ اکتوبر ۱۹۹۶ء "
+        },
+        {
+          "page": 85,
+          "excerpt": "تفصیلی مقالات\n﴿۸۵﴾\n\nنہیں ہے تو پھر مچھلیوں کا شکار کرنے سے قبل ان کی بیع فاسد ہے، اس لئے کہ مبیع مملوک تو ہے، لیکن مقدور التسلیم نہیں ہے اور اس صورت میں بیع فاسد ہوتی ہے اور اگر مالک نے نہ تو تالاب اور حوض کو مچھلیوں کے پالنے کے لئے تیار کر"
+        },
+        {
+          "page": 163,
+          "excerpt": "تفصیلی مقالات\t﴿۱۶۳﴾\n\nعلامہ شمس الدین السرخسی کی ”المبسوط“ میں ہے:\n”کسی آدمی نے ایسی مچھلی فروخت کی جو کسی حظیرہ میں محصور ہے تو یہ بیع باطل ہے اور فقیہ ابن ابی لیلیٰ فرماتے ہیں کہ بیع جائز ہے بشرطیکہ بائع نے مچھلی پکڑنے کے بعد حظیرہ میں چھو"
+        },
+        {
+          "page": 241,
+          "excerpt": "تفصیلی مقالات\t﴿۲۴۱﴾\nمچھلیاں نکالے بغیر فروخت کرنا درست نہیں جس کے اسباب کی وضاحت یوں ہیں۔\n۱- جہالت مبیع: ”وكل جهالة هذه صفتها أى تفضى المنازعة تمنع الجواز وهذا هو الأصل الكلى“۔\n(یعنی ہر وہ جہالت جو مفضی الی المنازعۃ (ممکن ہو) جواز کے لئے نا"
+        },
+        {
+          "page": 321,
+          "excerpt": "مچھلی کی بیع سے متعلق سوالوں کے جوابات\n\nمولانا عبدالقیوم پالنپوری قاسمی ✩\n\n۱۔ نجی تالاب یا سرکاری تالاب و نہر و ندی کی مچھلیوں کی خرید و فروخت بغیر ان مچھلیوں کے نکالے ہوئے ”عدم ملک“ یا غیر مقدور التسلیم ہونے کی وجہ سے نا جائز ہے، اسی طرح ا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1139-jadeed-fiqhi-mabahis-vol-30",
+      "mjbz_id": "1139",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "30",
+      "title_urdu": "جدید فقہی مباحث جلد 30",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 30",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٣٠",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 30",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی (اسلامک فقہ اکیڈمی انڈیا)",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 316,
+      "text_pages_count": 308,
+      "blank_pages_count": 8,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 390794,
+      "toc_count": 53,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_30.pdf",
+      "total_webp_bytes": 16613816,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1139-jadeed-fiqhi-mabahis-vol-30",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی مباحث\nبینک سے جاری ہونے والے مختلف کارڈز کے شرعی احکام\nبحث و تحقیق\nاسلامک فقہ اکیڈمی انڈیا\nبانی\nحضرت مولانا قاضی مفتی مجاہد الاسلام قاسمی صاحب رحمۃ اللہ علیہ\nجلد (۲۴)\nناشر\nادارۃ القرآن والعلوم الاسلامیہ کراچی"
+        },
+        {
+          "page": 71,
+          "excerpt": "لیکن مندرجہ ذیل شرائط پر اس کارڈ کا جاری کرنا شرعاً جائز ہے:\n۱- صاحب کارڈ پر ادائیگی کی تاخیر کی صورت میں اضافی سود کی شرط نہ رکھی جائے۔\n۲- شرعی طور پر حرام کاموں میں کارڈ استعمال نہ کیا جائے ورنہ کارڈ ضبط کر لیا جائے گا۔\n۳- صاحب کارڈ بطور "
+        },
+        {
+          "page": 131,
+          "excerpt": "واؤچر دے کر اپنی رقم لے لیتا ہے تو بینک اور صاحب کارڈ کے درمیان یہ تعلق پیدا ہوتا ہے کہ کارڈ جاری کرنے والا بینک کارڈ ہولڈر کو مطلوبہ رقم بطور قرض دیتا ہے۔\n\nبینک بطور قارض ہر مہینہ کے اخیر میں صاحب کارڈ کو اس رقم کی فہرست بھیجتا ہے جو اس نے"
+        },
+        {
+          "page": 192,
+          "excerpt": "”عادت معروفہ کیا شرط کے قائم مقام ہوتی ہے، اس کے تحت دو مسئلے ہیں جنہیں میں نے اب تک نہیں دیکھا، مگر یہ کہ ان کی تخریج ”المعروف کالمشروط“ کے قاعدہ پر ہو، اور بزازیہ میں ہے: ”عرفا مشروط شرعا مشروط“ کی طرح ہے، ان دونوں میں سے ایک مسئلہ یہ ہے "
+        },
+        {
+          "page": 253,
+          "excerpt": "بینک میں مروج مختلف کارڈ - شرعی جائزہ\nمفتی محبوب علی وجیہی ✩\n\nاے ٹی ایم کارڈ\n۱- اس کارڈ کے استعمال میں بظاہر کوئی قباحت نہیں ہے، موجودہ حالات کے اعتبار سے جب غور کیا جاتا ہے تو یہ بینک میں اس کی امانت ہے، جو وہ بوقت ضرورت اس کارڈ کے ذریعہ ح"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1110-jadeed-fiqhi-mabahis-vol-04",
+      "mjbz_id": "1110",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "4",
+      "title_urdu": "جدید فقہی مباحث جلد 4",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 4",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٤",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 4",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ، گلشن اقبال، کراچی (اشاعت: ۲۰۰۹ء)",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 608,
+      "text_pages_count": 608,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1013901,
+      "toc_count": 83,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_04.pdf",
+      "total_webp_bytes": 46956164,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1110-jadeed-fiqhi-mabahis-vol-04",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "ملکوں کی کرنسیوں کا تبادلہ\nانشورنس کی شرعی حیثیت\n\nترتیب\nحضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ\n\nخطبۂ صدارت\nشیخ الاسلام حضرت مولانا جسٹس مفتی محمد تقی عثمانی مدظلہ العالی\n\nتاثرات\nمفکر اسلام حضرت مولانا سید ابوالحسن علی ندوی رحمۃ الل"
+        },
+        {
+          "page": 123,
+          "excerpt": "۱۲۳\n\"أعطی لرجل درہماً وقال اعطنی بنصفہ کذا فلساً وأعطنی بنصفہ درہماً صغیراً وزنہ نصف درہم فہو جائز لانّہ جمع بین عقدین یصح کل واحد منہما بانفراد قال فان افترقا قبل أن یقبض الفلوس والدراہم بطل فی الدرہم الصغیر لأن العقد فیہ صرف وقد افترقا قب"
+        },
+        {
+          "page": 245,
+          "excerpt": "۲۴۵\nوہ اجارہ حفاظت بشرط ضمان کا معاملہ نہیں ہے تو ظاہر ہے کہ بیمہ شدہ جان و مال کو کوئی نقصان نہ پہنچنے کی صورت میں مدت پوری ہونے پر بیمہ کمپنی کی طرف سے اگر بہ طور بیمہ فیس اپنی ادا کردہ رقم کے ساتھ بنام بونس یا منافع یا سود کوئی زائد رقم "
+        },
+        {
+          "page": 366,
+          "excerpt": "۳۶۶\nمقررہ میں املاک کو کوئی نقصان نہ پہنچے تو کمپنی جمع شدہ رقم کی مالک ہو جاتی ہے اور طالبِ بیمہ کو اس کے عوض میں کچھ بھی نہیں ملتا اور چوں کہ املاک کو نقصان پہنچنا اور کمپنی کا اس کی تلافی کرنا ایک امرِ متردد فیہ اور تعلیق الملک علی الخطر"
+        },
+        {
+          "page": 487,
+          "excerpt": "۴۸۷\n\n(۱۹)\nبینک انشورنس\n\nاز : مولانا رفیق المنان القاسمی جامعہ احیاء العلوم مبارکپور، اعظم گڑھ\n\nانشورنس بذات خود بہت مفید و کارآمد چیز ہے اگر اسے فاسد عناصر سے پاک کر کے اخوت و باہمی تعاون کے جذبہ سے اسکا نظام استوار کیا جائے تو اس سے بہتر ا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1111-jadeed-fiqhi-mabahis-vol-05",
+      "mjbz_id": "1111",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "5",
+      "title_urdu": "جدید فقہی مباحث جلد 5",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 5",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٥",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 5",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 520,
+      "text_pages_count": 520,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 781759,
+      "toc_count": 29,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_05.pdf",
+      "total_webp_bytes": 35644570,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1111-jadeed-fiqhi-mabahis-vol-05",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "مصرفِ زکوٰۃ\nفی سبیل اللہ\n\nترتیب\nحضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ\n\nتاثرات:\nمفکر اسلام حضرت مولانا سید ابوالحسن علی ندوی رحمۃ اللہ علیہ\nمفتی اعظم پاکستان حضرت مولانا مفتی محمد رفیع عثمانی مدظلہ العالی\nشیخ الاسلام حضرت مولانا جسٹ"
+        },
+        {
+          "page": 105,
+          "excerpt": "۱۰۲\nبن کر اسلام کی فکری سربلندی کا اثبات کرتے رہے اور کلمة اللہ تعلوا ولا تعلی کا ذریعہ بننا ان کو نصیب ہوا۔ انھوں نے ہی وسعت و کشائش کا آوازہ بلند کیا، یہ ہیں صاحب المنار علامہ رشید رضا مصری جنھوں نے غالباً سب سے پہلے اس نقطۂ نظر کو دلائل "
+        },
+        {
+          "page": 209,
+          "excerpt": "ان تمام وجوہ سے یہ مجلس مطلق کثرت رائے سے طے کرتی ہے کہ دعوت الی اللہ اور جو چیزیں اس میں معاون ہوں اور جو کام اس کو تقویت پہنچانے والے ہوں وہ سب آیت کریمہ میں مذکور \"وفی سبیل اللہ\" کے معنی میں داخل ہیں\"\nبدلے ہوئے حالات میں علماء کی مذکورہ "
+        },
+        {
+          "page": 313,
+          "excerpt": "ہو گی کہ وہ مجاہدین ہیں، بلکہ صرف اس لیے وہ مستحق زکوٰۃ قرار پائیں گے کہ وہ فقیر و حاجت مند ہوں۔ اور اصولاً اس کی گنجائش بالکل نہیں ہے کہ ان مصارف پر قیاس کرتے ہوئے کچھ اور قسموں کو بھی مصرف زکوٰۃ میں شامل کیا جائے۔\n(۶) دور حاضر کی ترقیات ا"
+        },
+        {
+          "page": 417,
+          "excerpt": "۴۱۴\nآ گیا، اس لیے کہ میں نے کوئی سند نہیں دیکھی جو صحیح ہو، جو یہ فرماتے ہیں کہ امام احمدؒ کے سامنے حجت کے طور پر ابن عباسؓ کی روایت پیش کی گئی تو فرمایا یہ مضطرب ہے۔ عمدۃ القاری میں حضرت علامہ عینیؒ نے فرمایا :\n\" وجه قول الجمهور ما رواه ال"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1112-jadeed-fiqhi-mabahis-vol-06",
+      "mjbz_id": "1112",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "6",
+      "title_urdu": "جدید فقہی مباحث جلد 6",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 6",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٦",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 6",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 480,
+      "text_pages_count": 480,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 704953,
+      "toc_count": 32,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_06.pdf",
+      "total_webp_bytes": 32744128,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "books/mj-1112-jadeed-fiqhi-mabahis-vol-06",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "زکوٰۃ کے جدید مسائل\nاور اس کے شرعی احکام\n\nحضرت مولانا مجاہد الاسلام قاسمی مدظلہ\n\nاس کتاب میں جن اہم مسائل سے بحث کی گئی ہے ان میں سے چند یہ ہیں:\nزکوٰۃ کا مفہوم، نصاب زکوٰۃ، مصارف زکوٰۃ، کمپنیز پر زکوٰۃ، اموالِ تجارت پر زکوٰۃ، ہیرے اور جواہر"
+        },
+        {
+          "page": 97,
+          "excerpt": "۹۷\n\n(۲) قرآن پاک میں اللہ تعالیٰ نے مصارفِ زکوٰۃ کے تحت والعاملین علیہا کو بھی ذکر کیا ہے حسبِ تصریح فقہاء و مفسرین والعاملین علیہا میں وہی لوگ مراد ہیں جن کو امام المسلمین زکوٰۃ و عشر وصول کرنے کے لیے مقرر کرتے ہیں، ائمہ احناف نے یہ بھی تص"
+        },
+        {
+          "page": 193,
+          "excerpt": "۱۹۳\nامام ابو یوسف نے اسے امام صاحب سے نقل کیا ہے۔ اس قول کے مطابق اس کی وصولیابی کے بعد جب حولانِ حول ہو جائیگا تو اس کی زکوٰۃ واجب ہوگی۔ (۱)\nاجرت و خدمت کے بارے میں تیسری روایت یہ ہے کہ اجرت و خدمت علی الاطلاق نہ تو مال ہے اور نہ غیر مال۔ "
+        },
+        {
+          "page": 289,
+          "excerpt": "۲۸۹\nسے قبل اس کے وصول پر دائن کو قدرت حاصل نہیں ہے۔\nاور حضرات شیخین کے نزدیک سنین ماضیہ کی زکوٰۃ واجب ہے اس لیے کہ اس میں جانب فقرا کی رعایت پائی جاتی ہے۔ اور صاحب در مختار، صاحب تحفہ اور قاضی خان وغیرہ نے حضرت امام محمدؒ کے قول کو صحیح اور"
+        },
+        {
+          "page": 385,
+          "excerpt": "مصارف زکوٰۃ\n(۱) غیر مستطیع طلبہ کو نقد یا چیک کی شکل میں مقررہ خرچ دے کر اس کو فیس کے نام سے وصول کیا جائے تو شرعاً زکوٰۃ ادا ہو جائے گی۔\nمہتمم طلبہ کی طرف سے وکیل ہے اس لیے زکوٰۃ پر مہتمم کا قبضہ ہو جانا زکوٰۃ کی ادائے گی کے لیے کافی ہے۔ ف"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1113-jadeed-fiqhi-mabahis-vol-08",
+      "mjbz_id": "1113",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "8",
+      "title_urdu": "جدید فقہی مباحث جلد 8",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 8",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٨",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 8",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 504,
+      "text_pages_count": 504,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 754304,
+      "toc_count": 27,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_08.pdf",
+      "total_webp_bytes": 35346258,
+      "webp_zip_part": 2,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part2.zip",
+      "text_zip_path": "books/mj-1113-jadeed-fiqhi-mabahis-vol-08",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی مباحث\nاسلام کا نظام عشر و خراج\nاراضی ہند کی شرعی حیثیت\nجلد اوّل\nترتیب\nحضرت مولانا مجاہد الاسلام قاسمی مدظلہ\nتاثرات\nمفکر اسلام حضرت مولانا سید ابوالحسن علی ندوی مدظلہ العالی\nمفتی اعظم پاکستان حضرت مولانا مفتی محمد رفیع عثمانی مدظلہ"
+        },
+        {
+          "page": 101,
+          "excerpt": "دونوں پر ہوتا ہے) (۱)\n\nچارہ میں عشر ہونے نہ ہونے کا مسئلہ\nچارہ میں عشر ہونے نہ ہونے کا فیصلہ کرنے سے قبل یہ جان لینا ضروری امر ہے کہ چارہ کے سلسلے میں لوگوں کا عمل اور رویہ کیا ہے۔ تو ہمارے صوبہ بہار میں لوگوں کا عمل اس بارے میں تین طرح ہے:"
+        },
+        {
+          "page": 201,
+          "excerpt": "۲۰۱\n\n(۵) ایسی زمین جو خراجی پانی سے سینچی جاتی تھی اب اس میں خراجی پانی ملنا بند ہو گیا ہے اور اسے عشری پانی سے سینچا جانے لگا ہے تو اب وہ عشری زمین ہو گئی۔\n(۶) کسی مسلمان نے اپنے دار کو باغ میں بدل دیا اور اس کی عشر کے پانی سے سینچائی ہو ر"
+        },
+        {
+          "page": 301,
+          "excerpt": "۳۰۱\nجسے اسلام نے کسانوں اور کاشت کاروں پر لازم قرار دیا ہے، اسلامی حکومت عشر وصول کر کے غریبوں میں اس کی تقسیم کو لازم قرار دیتی ہے تاکہ وہ بھی دنیا کی راحتوں سے محروم نہ رہنے پائیں اور اپنی زندگی کے ایام حسن و خوبی کے ساتھ گزارنے پر قادر ہ"
+        },
+        {
+          "page": 401,
+          "excerpt": "أراضيهم العشر مضاعفاً وذلك خراج في الحقيقة فلا يتغير بتغير حال المالك كالخراجي۔ (۱)\n\nائمہ مجتہدین کے اقوال و فتاویٰ\n\nطوالت کے خوف سے صرف چند ائمہ مجتہدین کے اقوال زمین کے عشری اور خراجی ہونے کی بابت نقل کرنا کافی ہوگا۔\n۱۔ مشہور تابعی حضرت م"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1114-jadeed-fiqhi-mabahis-vol-09",
+      "mjbz_id": "1114",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "9",
+      "title_urdu": "جدید فقہی مباحث جلد 9",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 9",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٩",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 9",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 552,
+      "text_pages_count": 552,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 846117,
+      "toc_count": 33,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_09.pdf",
+      "total_webp_bytes": 37163468,
+      "webp_zip_part": 2,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part2.zip",
+      "text_zip_path": "books/mj-1114-jadeed-fiqhi-mabahis-vol-09",
+      "status": "complete",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی مباحث\n\n☆ اسلام کا نظام عشر و خراج ☆\nو اراضی ہند کی شرعی حیثیت\nجلد دوم\nترتیب\nمولانا مجاہد الاسلام قاسمی\nجلد - ٩\n\nناشر:\nادارۃ القرآن والعلوم الاسلامیہ\nگلشن اقبال کراچی فون: 34965877"
+        },
+        {
+          "page": 111,
+          "excerpt": "۱۱۱\nراجاؤں ہی کو یا ان کے خاندان کے ہی دوسرے افراد کو ان کی سلطنتیں خراج کی ادائیگی کی شرط پر واپس کر دی ہیں۔ اور خراج کی وصولیابی کے بعد کبھی بھی رعایا سے ڈائریکٹ کوئی عشر یا دوسرا ٹیکس وصول نہیں کیا گیا۔ اور اس میں وہ مسلمان رعایا بھی شام"
+        },
+        {
+          "page": 221,
+          "excerpt": "۲۲۱\n\nعسل کی طرح ہے کیوں کہ وہ انوار و ثمار سے وجود میں آتی ہے اور اس کا وجود اوراق سے ہے، اور اس میں عشر نہیں، لہٰذا اس میں بھی عشر نہیں، صاحب ہدایہ نے عسل میں عشر ثابت کرنے کے بعد فرمایا:\n”بخلاف دود القز لانه يتناول من الاوراق ولا عشر فيها"
+        },
+        {
+          "page": 331,
+          "excerpt": "۳۳۱\n\n”وأحق ما يحمل الحق عليه الخضراوات، لأنها التى يتيسر إيتاء الحق منها يوم القطع أما الحبوب فيتأخر الإيتاء فيها إلى يوم التنقية“۔۱\nتیسرا مستدل ”فيما سقت السماء العشر“ کا عموم ہے، جو ہر قسم کی قیود (بقاء، کیل، ادخار، غذا) سے آزاد ہے۔\n\nترجی"
+        },
+        {
+          "page": 441,
+          "excerpt": "۴۴۱\nشدہ حصہ پیداوار کے مطابق عشر عائد ہوگا، اور غیر مسلم پر عشر واجب نہ ہوگا۔ (فتاویٰ رشیدیہ)\nغیر مسلم مستاجر ذمی کے مسئلہ سے یہی معلوم ہوتا ہے :\nفان كان ذمياً فهو على رب الارض بالاتفاق (فتح ۱۹۴/۲) (وفی الرد ۵۵/۲) لكونه ليس اهلاً للعشر وفي "
+        }
+      ]
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-1109-jadeed-fiqhi-mabahis-vol-03",
+      "mjbz_id": "1109",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "3",
+      "title_urdu": "جدید فقہی مباحث جلد 3",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 3",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٣",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 3",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ، گلشن اقبال کراچی، فون: 021-34965877 (اشاعت: ۲۰۰۹ء؛ باہتمام: نعیم اشرف نور)",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 695,
+      "text_pages_count": 693,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 2,
+      "blocked_pages": [
+        63,
+        64
+      ],
+      "text_char_count": 1109116,
+      "toc_count": 66,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_03.pdf",
+      "total_webp_bytes": 55508526,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "partial_recovered/mj-1109-jadeed-fiqhi-mabahis-vol-03",
+      "status": "partial_recovered",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی مباحث\nحقوق کی خرید و فروخت\nمرابحہ، اسلامی بینکنگ\nترتیب\nحضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ\n\nتاثرات:\nمفکر اسلام حضرت مولانا سید ابوالحسن علی ندوی رحمۃ اللہ علیہ\nمفتی اعظم پاکستان حضرت مولانا مفتی محمد رفیع عثمانی مدظلہ ا"
+        },
+        {
+          "page": 141,
+          "excerpt": "۱۳۱\n\n(۲) حق شفعہ\nاسی طرح حق شفعہ پر بھی مال کا اطلاق نہ ہوگا۔ مولانا عبد الحی فرنگی محلی فرماتے ہیں۔\nوإن صالح من شفعة على عوض بطلت الشفعة ورد العوض لأن حق الشفعة ليس بحق متقرر في المحل بل مجرد حق التملك فلا يصح الاعتياض عنه ۲۵\nقال في العناي"
+        },
+        {
+          "page": 279,
+          "excerpt": "۲۷۹\nفائدہ حاصل کیا۔\nتاآنکہ اب جب کہ پندرہویں صدی ہجری شروع ہوئی تو کہنا چاہئے کہ دنیا ایسے نئے انقلاب سے دوچار ہے، جس کا پہلے تصور نہیں تھا۔ اور کچھ ایسے نئے مسائل پیدا ہو چکے ہیں کہ جن کے حل تلاش کرنے کے لئے ایک متحدہ محاذ کی ضرورت پیش آئی"
+        },
+        {
+          "page": 417,
+          "excerpt": "۴۱۷\nمرابحہ\nسوالات کے جوابات\nاز شمس پیرزادہ، بمبئی\n\n(۱)\nکیا کمیشن کو ظاہر کرنا ضروری ہے\nبیع مرابحہ کرنے والے کے لئے یہ ضروری ہے کہ وہ قیمتِ خرید کو ظاہر کر دے۔ اب اگر اسے تھوک خریداری یا مستقل خریداری کی وجہ سے کمیشن یا ڈسکاؤنٹ مل رہا ہے اور"
+        },
+        {
+          "page": 555,
+          "excerpt": "۵۵۵\n\nاخراجات سے نہیں ہوگا، اور صاف لفظوں میں یوں کہنا پڑے گا کہ سروس چارج کے نام پر آنے والی آمدنی ایک ایسی زائد آمدنی ہے جو قرض پر دیئے گئے سرمایہ پر اضافے کی صورت میں قرض دینے والے ادارے کو ملتی ہے اور قرض دیتے وقت ہی معاملہ میں سروس چارج"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1140-jadeed-fiqhi-mabahis-vol-31",
+      "mjbz_id": "1140",
+      "series": "جدید فقہی مباحث",
+      "vol_num": "31",
+      "title_urdu": "جدید فقہی مباحث جلد 31",
+      "title_english": "Jadeed Fiqhi Mabahis Vol 31",
+      "title_arabic": "المباحث الفقهية الحديثة المجلد ٣١",
+      "title_roman_urdu": "Jadeed Fiqhi Mabahis Jild 31",
+      "author_urdu": "حضرت مولانا مجاہد الاسلام قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Mujahidul Islam Qasmi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ القرآن والعلوم الاسلامیہ کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مباحث",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 506,
+      "text_pages_count": 498,
+      "blank_pages_count": 7,
+      "blocked_pages_count": 1,
+      "blocked_pages": [
+        74
+      ],
+      "text_char_count": 674983,
+      "toc_count": 55,
+      "page_offset": 0,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MABAHIS_VOL_31.pdf",
+      "total_webp_bytes": 29091082,
+      "webp_zip_part": 1,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part1.zip",
+      "text_zip_path": "partial_recovered/mj-1140-jadeed-fiqhi-mabahis-vol-31",
+      "status": "partial_recovered",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید فقہی مباحث\nاحکام شرعیہ میں تبدیلی حقیقت کے اثرات\n\nبحث و تحقیق\nاسلامک فقہ اکیڈمی انڈیا\nبانی\nحضرت مولانا قاضی مفتی مجاہد الاسلام قاسمی صاحب رحمۃ اللہ علیہ\n\nجلد (۱۸)\nناشر\nادارۃ القرآن والعلوم الاسلامیہ کراچی"
+        },
+        {
+          "page": 111,
+          "excerpt": "جدید فقہی تحقیقات | -۱۱۱- | فقہی نقطۂ نظر\n\nمیں آتی ہے کہ ”شراب“ کی اصل حقیقت اس کا مسکر ہونا ہے، یہی بات اس کے حرمت و نجاست کا حقیقی سبب ہے، اس لئے جب سکر کی کیفیت ختم ہوگئی تو جو وصف اصل میں اس کی حرمت و نجاست کا باعث تھا وہ جاتا رہا، لہٰذ"
+        },
+        {
+          "page": 209,
+          "excerpt": "جدید فقہی تحقیقات\t-۲۰۹-\tفقہی نقطۂ نظر\nتبدیلیِ ماہیت کے تدریجی مراحل\nمولانا محمد خالد حسین قاسمی ☆\nدنیا میں جتنی بھی چیزیں پائی جاتی ہیں، پروردگار عالم نے انہیں ایک خاص حقیقت کے ساتھ پیدا فرمایا، ہر چیز کو الگ الگ شکل و صورت بخشی، چنانچہ ہر "
+        },
+        {
+          "page": 307,
+          "excerpt": "جدید فقہی تحقیقات\t-۳۰۷-\tفقہی نقطۂ نظر\n\nاللغات/ ۴۵۳)، جلاٹین کا شرعی حکم دو درجہ رکھتا ہے: ایک ہے اس کا بنانا، دوم اس کا استعمال کرنا، جہاں تک بنانے کا تعلق ہے، تو اس کا حکم اس کے اجزاء کے تابع ہے، اگر ماکول اللحم مذبوح جانور کے جائز اجزاء ہ"
+        },
+        {
+          "page": 406,
+          "excerpt": "لیکن اس چیز کی ذات اور نام میں کوئی تغیر نہیں ہوتا، اس لئے وہ استحالہ عین کی مصداق نہیں قرار پائے گی۔\n\n۷- یہ ابتدائی سوالات کی ایک گونہ تفصیل ہے جو تفصیلی جواب کی بھی متقاضی ہے، مختلف اجزاء کو ملا کر تیار کی گئی مرکب دوا کے اجزاء اگر نجس و "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1141-jadeed-fiqhi-masail-vol-1",
+      "mjbz_id": "1141",
+      "series": "جدید فقہی مسائل",
+      "vol_num": "1",
+      "title_urdu": "جدید فقہی مسائل جلد 1",
+      "title_english": "Jadeed Fiqhi Masail Vol 1",
+      "title_arabic": "المسائل الفقهية الحديثة المجلد ١",
+      "title_roman_urdu": "Jadeed Fiqhi Masail Jild 1",
+      "author_urdu": "حضرت مولانا خالد سیف اللہ رحمانی حفظہ اللہ",
+      "author_english": "Maulana Khalid Saifullah Rahmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "زمزم پبلشرز کراچی",
+      "category": "فقہ اور اصول فقہ - عکسی - موافق للمطبوع/جدید فقہی مسائل",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 317,
+      "text_pages_count": 311,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 6,
+      "blocked_pages": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "text_char_count": 586016,
+      "toc_count": 80,
+      "page_offset": 1,
+      "source_url": "https://deobandi-books.aislam.org/PDF/JADEED_FIQHI_MASAIL_VOL_1.pdf",
+      "total_webp_bytes": 27726792,
+      "webp_zip_part": 2,
+      "webp_zip_file": "books_fiqh_usul_batch_05_of_11_webps_part2.zip",
+      "text_zip_path": "partial_recovered/mj-1141-jadeed-fiqhi-masail-vol-1",
+      "status": "partial_recovered",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید نظر ثانی شدہ ایڈیشن\nمستند کتب فقہ کے حوالوں کے ساتھ عام فہم اور دلنشین اسلوب میں\n\nجَدِیْد\nفِقْہِیْ مَسَائِلْ\n\n\"بڑا قابلِ قدر کام ہے\"\nمولانا ابو الحسن علی ندوی رحمۃ اللہ علیہ\n\nمَوْلَانَا خَالِد سَیْفُ اللہِ رَحْمَانِی\nصدر مدرسہ دار العل"
+        },
+        {
+          "page": 70,
+          "excerpt": "”وايلاج بخرقة مانعة من وجود لذة.“ 1\nلیکن نرودھ اس میں داخل نہیں ہے اس لئے کہ اس میں غلاف اتنا باریک ہوتا ہے کہ اس کے باوجود طرفین لذت یاب ہوتے ہیں اور اس کی صنعت کا منشا ہی یہ ہے کہ جنسی لطف بھی اٹھایا جائے اور اولاد کا بار بھی نہ ہو۔ لہذا "
+        },
+        {
+          "page": 132,
+          "excerpt": "پیسہ ملے۔ یہ انتہائی نامناسب طرز عمل ہے۔\nاحادیث میں قرآن کو ذریعہ کسب بنانے کی سخت مذمت آئی ہے، اسی لئے فقہاء احناف رَحْمَهُمُ اللہُ تَعَالٰی کا مسلک ہے کہ کسی بھی کارِ اطاعت پر اجرت وصول نہیں کی جاسکتی، یہ نہ صرف یہ کہ حکم شریعت کا تقاضا ہ"
+        },
+        {
+          "page": 194,
+          "excerpt": "جدید فقہی مسائل (جلد اول) | ۱۹۳ | معاشرتی مسائل\n\nنکاح کے لئے وکیل بنا دے اور وکیل دو گواہوں کی موجودگی میں بہ حیثیت وکیل ایجاب و قبول کا فریضہ انجام دے، مثلاً ہندہ، زید کو ٹیلی فون کر دے کہ میں تم کو اس بات کا وکیل بناتی ہوں کہ تم اپنے آپ س"
+        },
+        {
+          "page": 256,
+          "excerpt": "جدید فقہی مسائل (جلد اول) | ۲۵۵ | معاشی مسائل\n\nاس طرح امام شافعی و احمد رَحِمَهُمَا اللهُ تَعَالٰى کے یہاں اس کی اجازت ہوگی امام ابو حنیفہ رَحِمَهُ اللهُ تَعَالٰى کے یہاں جائز نہیں اور حنفیہ کا نقطۂ نظر فطرت سے ہم آہنگ، عقل کے تقاضوں کے مطا"
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

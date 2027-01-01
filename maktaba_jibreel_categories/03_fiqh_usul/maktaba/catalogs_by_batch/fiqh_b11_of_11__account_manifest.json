@@ -1,0 +1,150 @@
+{
+  "batch_id": "FIQH_USUL_BATCH_11_OF_11",
+  "category_id": "03_fiqh_usul",
+  "generated_at": "2027-01-01T07:36:44.514680+00:00",
+  "summary": {
+    "assigned_books": 7,
+    "complete_books": 6,
+    "partial_recovered_books": 1,
+    "excluded_books": 0,
+    "total_pages": 2753,
+    "transcribed_pages": 2752,
+    "blank_pages": 0,
+    "blocked_pages": 1,
+    "total_chars": 5082056,
+    "total_toc_entries": 3897
+  },
+  "hard_audit": {
+    "missing_pages": 0,
+    "devanagari_hits": 0,
+    "replacement_char_hits": 0,
+    "markdown_fence_hits": 0,
+    "watermark_hits": 0,
+    "empty_toc_lang_fields": 0,
+    "unverified_blank_pages": 0
+  },
+  "books": [
+    {
+      "slug": "mj-4367-mausua-fiqhiyyah-mutarjam-urdu-vol-07",
+      "mjbz_id": "4367",
+      "bucket": "books",
+      "status": "complete",
+      "source_url": "https://drive.google.com/file/d/1OyBmIITEnoLfuQikOV94OcRK5j-TuqVl/view",
+      "expected_pages": 445,
+      "pages_rendered": 445,
+      "pages_transcribed": 445,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 1057636,
+      "toc_entries": 681,
+      "page_offset": 0
+    },
+    {
+      "slug": "mj-4364-mausua-fiqhiyyah-mutarjam-urdu-vol-08",
+      "mjbz_id": "4364",
+      "bucket": "books",
+      "status": "complete",
+      "source_url": "https://drive.google.com/file/d/1-4sQBYKTnKvgdgT3a86UzjZ0LD71yXZd/view",
+      "expected_pages": 326,
+      "pages_rendered": 326,
+      "pages_transcribed": 326,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 733776,
+      "toc_entries": 558,
+      "page_offset": 0
+    },
+    {
+      "slug": "mj-4366-mausua-fiqhiyyah-mutarjam-urdu-vol-09",
+      "mjbz_id": "4366",
+      "bucket": "books",
+      "status": "complete",
+      "source_url": "https://drive.google.com/file/d/1K9qPUeHEHCoOOMhiLXLsq_Ltq7fpZpOC/view",
+      "expected_pages": 322,
+      "pages_rendered": 322,
+      "pages_transcribed": 322,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 765047,
+      "toc_entries": 348,
+      "page_offset": 0
+    },
+    {
+      "slug": "mj-1160-namaz-kay-masail-ka-insiclopidia-vol-1",
+      "mjbz_id": "1160",
+      "bucket": "partial_recovered",
+      "status": "partial_recovered",
+      "source_url": "https://drive.google.com/file/d/1iPSYMh5gjh9hUMPtmb7-cMt4y8zF1ATn/view",
+      "expected_pages": 417,
+      "pages_rendered": 417,
+      "pages_transcribed": 416,
+      "blank_pages": 0,
+      "blocked_pages": [
+        195
+      ],
+      "total_chars": 628112,
+      "toc_entries": 579,
+      "page_offset": 1
+    },
+    {
+      "slug": "mj-1161-namaz-kay-masail-ka-insiclopidia-vol-2",
+      "mjbz_id": "1161",
+      "bucket": "books",
+      "status": "complete",
+      "source_url": "https://drive.google.com/file/d/1i3Y7_0ST_Ld_rwZ3scKSBKdGvYRj9RmX/view",
+      "expected_pages": 473,
+      "pages_rendered": 473,
+      "pages_transcribed": 473,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 716891,
+      "toc_entries": 676,
+      "page_offset": 1
+    },
+    {
+      "slug": "mj-1162-namaz-kay-masail-ka-insiclopidia-vol-3",
+      "mjbz_id": "1162",
+      "bucket": "books",
+      "status": "complete",
+      "source_url": "https://drive.google.com/file/d/1boGIXCtTWnVStfSIwyh58M94oMR5paYY/view",
+      "expected_pages": 401,
+      "pages_rendered": 401,
+      "pages_transcribed": 401,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 630428,
+      "toc_entries": 584,
+      "page_offset": 1
+    },
+    {
+      "slug": "mj-1163-namaz-kay-masail-ka-insiclopidia-vol-4",
+      "mjbz_id": "1163",
+      "bucket": "books",
+      "status": "complete",
+      "source_url": "https://drive.google.com/file/d/1-J2u-3SN2iRhp2S759sX1nv3s5WJF4zk/view",
+      "expected_pages": 369,
+      "pages_rendered": 369,
+      "pages_transcribed": 369,
+      "blank_pages": 0,
+      "blocked_pages": [],
+      "total_chars": 550166,
+      "toc_entries": 471,
+      "page_offset": 1
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-1160-namaz-kay-masail-ka-insiclopidia-vol-1",
+      "mjbz_id": "1160",
+      "reason_code": "blocked_copyright_filter",
+      "source_url": "https://drive.google.com/file/d/1iPSYMh5gjh9hUMPtmb7-cMt4y8zF1ATn/view",
+      "pages_rendered": 417,
+      "pages_transcribed": 416,
+      "missing_range": [
+        195
+      ],
+      "note": "416/417 pages transcribed verbatim; page 195 genuinely triggered automated copyright filter on two independent workers and is preserved with status=blocked_copyright_filter."
+    }
+  ],
+  "excluded": []
+}

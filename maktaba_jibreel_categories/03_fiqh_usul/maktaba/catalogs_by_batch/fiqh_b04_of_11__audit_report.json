@@ -1,0 +1,194 @@
+{
+  "batch_id": "FIQH_USUL_BATCH_04_OF_11",
+  "metrics": {
+    "total_books": 16,
+    "complete_books": 16,
+    "partial_recovered_books": 0,
+    "total_pages": 7349,
+    "text_pages": 7296,
+    "blank_pages": 53,
+    "blocked_pages": 0,
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0,
+    "total_chars": 13058496,
+    "total_toc_entries": 1187
+  },
+  "text_zip_parts": [
+    {
+      "file": "books_fiqh_usul_batch_04_of_11_text_and_json_part01.zip",
+      "bytes": 5217738,
+      "books": [
+        "mj-1115-jadeed-fiqhi-mabahis-vol-10",
+        "mj-1116-jadeed-fiqhi-mabahis-vol-11",
+        "mj-1117-jadeed-fiqhi-mabahis-vol-12",
+        "mj-1118-jadeed-fiqhi-mabahis-vol-13",
+        "mj-1119-jadeed-fiqhi-mabahis-vol-14"
+      ]
+    },
+    {
+      "file": "books_fiqh_usul_batch_04_of_11_text_and_json_part02.zip",
+      "bytes": 5562378,
+      "books": [
+        "mj-1120-jadeed-fiqhi-mabahis-vol-15",
+        "mj-1121-jadeed-fiqhi-mabahis-vol-16",
+        "mj-1122-jadeed-fiqhi-mabahis-vol-17",
+        "mj-1123-jadeed-fiqhi-mabahis-vol-18",
+        "mj-1124-jadeed-fiqhi-mabahis-vol-19",
+        "mj-1108-jadeed-fiqhi-mabahis-vol-02",
+        "mj-1125-jadeed-fiqhi-mabahis-vol-20",
+        "mj-1126-jadeed-fiqhi-mabahis-vol-21"
+      ]
+    },
+    {
+      "file": "books_fiqh_usul_batch_04_of_11_text_and_json_part03.zip",
+      "bytes": 911336,
+      "books": [
+        "mj-1127-jadeed-fiqhi-mabahis-vol-22-a",
+        "mj-1128-jadeed-fiqhi-mabahis-vol-22-b",
+        "mj-1129-jadeed-fiqhi-mabahis-vol-23"
+      ]
+    }
+  ],
+  "webp_zip_parts_count": 84,
+  "webp_zip_total_bytes": 470872612,
+  "book_webp_parts": {
+    "mj-1115-jadeed-fiqhi-mabahis-vol-10": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "mj-1116-jadeed-fiqhi-mabahis-vol-11": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "mj-1117-jadeed-fiqhi-mabahis-vol-12": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "mj-1118-jadeed-fiqhi-mabahis-vol-13": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "mj-1119-jadeed-fiqhi-mabahis-vol-14": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "mj-1120-jadeed-fiqhi-mabahis-vol-15": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "mj-1121-jadeed-fiqhi-mabahis-vol-16": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "mj-1122-jadeed-fiqhi-mabahis-vol-17": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "mj-1123-jadeed-fiqhi-mabahis-vol-18": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "mj-1124-jadeed-fiqhi-mabahis-vol-19": [
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "mj-1108-jadeed-fiqhi-mabahis-vol-02": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+    ],
+    "mj-1125-jadeed-fiqhi-mabahis-vol-20": [
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "mj-1126-jadeed-fiqhi-mabahis-vol-21": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+    ],
+    "mj-1127-jadeed-fiqhi-mabahis-vol-22-a": [
+      77,
+      78
+    ],
+    "mj-1128-jadeed-fiqhi-mabahis-vol-22-b": [
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "mj-1129-jadeed-fiqhi-mabahis-vol-23": [
+      82,
+      83,
+      84
+    ]
+  },
+  "all_zips_testzip_ok": true,
+  "total_output_files": 92
+}

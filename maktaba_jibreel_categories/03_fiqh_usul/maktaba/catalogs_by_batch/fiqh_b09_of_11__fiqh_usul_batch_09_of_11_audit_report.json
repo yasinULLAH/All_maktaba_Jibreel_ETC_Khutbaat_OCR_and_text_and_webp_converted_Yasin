@@ -1,0 +1,25 @@
+{
+  "summary": {
+    "total_assigned": 18,
+    "complete_books": 17,
+    "partial_recovered_books": 1,
+    "excluded_books": 0,
+    "deferred_disk_limit_books": 0,
+    "total_pages": 7367,
+    "text_pages": 7362,
+    "blank_pages": 0,
+    "blocked_pages": 5,
+    "text_char_count": 17544980,
+    "toc_entries": 8614,
+    "total_webp_bytes": 695333950
+  },
+  "audit_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  }
+}

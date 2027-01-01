@@ -1,0 +1,571 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "FIQH_USUL_BATCH_03_OF_11",
+  "generated_at": "2027-01-01T06:10:31Z",
+  "hard_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0,
+    "ar_urdu_letter_leaks": 0,
+    "en_ro_non_ascii_leaks": 0
+  },
+  "hard_audit_passed": true,
+  "totals": {
+    "total_books_assigned": 35,
+    "complete_books": 29,
+    "partial_recovered_books": 6,
+    "excluded_books": 0,
+    "deferred_disk_limit_books": 0,
+    "total_pages": 7220,
+    "recovered_pages": 7031,
+    "blocked_pages": 189,
+    "blank_pages": 117,
+    "total_chars": 10564354,
+    "total_words": 2312315,
+    "total_toc_entries": 3863
+  },
+  "webp_zips": [
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part01.zip",
+      "size_bytes": 46810392,
+      "size_mb": 44.64,
+      "file_count": 654,
+      "books": [
+        "mj-1103-islaami-bankari",
+        "mj-1105-islaami-bankari-or-gharar",
+        "mj-2821-nifaaz-e-shariat-k-masaail",
+        "mj-2830-falsafa-e-hajj-o-qurbani",
+        "mj-2833-libaas-ke-sharee-usool",
+        "mj-2834-maghribi-mumalik-k-chand-fiqhi-masail",
+        "mj-2835-murawwajah-mozon-socks-per-masah-ka-masla",
+        "mj-2838-zakat-kis-tarah-ada-karain",
+        "mj-2839-maghribi-mumalik-ke-jadeed-fiqhi-masail-aur-un-ka-hal",
+        "mj-2840-namazain-sunnat-ke-mutabiq-parhiye",
+        "mj-2865-masala-qurbani-with-saif-e-yazdani",
+        "mj-2961-saal-bhar-ke-masnoon-aamaal",
+        "mj-3275-masaal-e-safaar"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part02.zip",
+      "size_bytes": 38239382,
+      "size_mb": 36.47,
+      "file_count": 642,
+      "books": [
+        "mj-1014-amama-kay-fazail-or-masail",
+        "mj-1106-islaami-bankon-men-raij-murabaha-ka-tareeq-kaar",
+        "mj-1157-fazilat-e-miswak-or-haqiqat-e-tooth-past",
+        "mj-2815-hamara-maashi-nizam"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part03.zip",
+      "size_bytes": 54659666,
+      "size_mb": 52.13,
+      "file_count": 864,
+      "books": [
+        "mj-1155-digital-taswer-or-cd-ky-share-ahkam",
+        "mj-1156-farz-namazon-kay-bad-ijtemai-dua",
+        "mj-1158-ghalatiyan",
+        "mj-5181-mukammal-wa-mudallal-masaeil-e-muzaraeat"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part04.zip",
+      "size_bytes": 58221730,
+      "size_mb": 55.52,
+      "file_count": 836,
+      "books": [
+        "mj-1072-islaam-or-jadeed-muashi-masail-vol-4",
+        "mj-1104-islaami-bankari-ki-bunyaden",
+        "mj-2814-ghair-soodi-bankari"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part05.zip",
+      "size_bytes": 65148876,
+      "size_mb": 62.13,
+      "file_count": 896,
+      "books": [
+        "mj-1069-islaam-or-jadeed-muashi-masail-vol-1",
+        "mj-1070-islaam-or-jadeed-muashi-masail-vol-2",
+        "mj-1071-islaam-or-jadeed-muashi-masail-vol-3"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part06.zip",
+      "size_bytes": 70996322,
+      "size_mb": 67.71,
+      "file_count": 955,
+      "books": [
+        "mj-1073-islaam-or-jadeed-muashi-masail-vol-5",
+        "mj-1074-islaam-or-jadeed-muashi-masail-vol-6",
+        "mj-1075-islaam-or-jadeed-muashi-masail-vol-7"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part07.zip",
+      "size_bytes": 52772572,
+      "size_mb": 50.33,
+      "file_count": 811,
+      "books": [
+        "mj-1076-islaam-or-jadeed-muashi-masail-vol-8",
+        "mj-1159-gharar-ki-sorten"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part08.zip",
+      "size_bytes": 81981780,
+      "size_mb": 78.18,
+      "file_count": 868,
+      "books": [
+        "mj-1026-fiqhi-lataif",
+        "mj-1107-jadeed-fiqhi-mabahis-vol-01"
+      ],
+      "testzip_ok": true
+    },
+    {
+      "filename": "books_fiqh_usul_batch_03_of_11_webps_part09.zip",
+      "size_bytes": 47975976,
+      "size_mb": 45.75,
+      "file_count": 699,
+      "books": [
+        "mj-1024-darsi-bahishti-zewar"
+      ],
+      "testzip_ok": true
+    }
+  ],
+  "books": [
+    {
+      "slug": "mj-1024-darsi-bahishti-zewar",
+      "pages": 698,
+      "recovered": 698,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 109,
+      "chars": 996472,
+      "words": 226886,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part09.zip"
+    },
+    {
+      "slug": "mj-2838-zakat-kis-tarah-ada-karain",
+      "pages": 49,
+      "recovered": 49,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 80,
+      "chars": 56423,
+      "words": 12889,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-2961-saal-bhar-ke-masnoon-aamaal",
+      "pages": 33,
+      "recovered": 33,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 36,
+      "chars": 73535,
+      "words": 16547,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-1014-amama-kay-fazail-or-masail",
+      "pages": 176,
+      "recovered": 176,
+      "blocked": 0,
+      "blank": 1,
+      "toc": 20,
+      "chars": 216168,
+      "words": 46769,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part02.zip"
+    },
+    {
+      "slug": "mj-1159-gharar-ki-sorten",
+      "pages": 441,
+      "recovered": 441,
+      "blocked": 0,
+      "blank": 4,
+      "toc": 166,
+      "chars": 584937,
+      "words": 122194,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part07.zip"
+    },
+    {
+      "slug": "mj-1157-fazilat-e-miswak-or-haqiqat-e-tooth-past",
+      "pages": 145,
+      "recovered": 140,
+      "blocked": 5,
+      "blank": 0,
+      "toc": 131,
+      "chars": 157359,
+      "words": 34953,
+      "status": "partial_recovered",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part02.zip"
+    },
+    {
+      "slug": "mj-1026-fiqhi-lataif",
+      "pages": 433,
+      "recovered": 433,
+      "blocked": 0,
+      "blank": 1,
+      "toc": 850,
+      "chars": 899956,
+      "words": 200486,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part08.zip"
+    },
+    {
+      "slug": "mj-2830-falsafa-e-hajj-o-qurbani",
+      "pages": 30,
+      "recovered": 30,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 19,
+      "chars": 23644,
+      "words": 5296,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-2833-libaas-ke-sharee-usool",
+      "pages": 26,
+      "recovered": 26,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 64,
+      "chars": 59745,
+      "words": 13748,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-2835-murawwajah-mozon-socks-per-masah-ka-masla",
+      "pages": 10,
+      "recovered": 10,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 3,
+      "chars": 18965,
+      "words": 4213,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-2865-masala-qurbani-with-saif-e-yazdani",
+      "pages": 74,
+      "recovered": 74,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 29,
+      "chars": 104612,
+      "words": 22513,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-3275-masaal-e-safaar",
+      "pages": 74,
+      "recovered": 74,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 69,
+      "chars": 74067,
+      "words": 16077,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-1158-ghalatiyan",
+      "pages": 209,
+      "recovered": 209,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 22,
+      "chars": 225348,
+      "words": 48349,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part03.zip"
+    },
+    {
+      "slug": "mj-1156-farz-namazon-kay-bad-ijtemai-dua",
+      "pages": 198,
+      "recovered": 198,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 131,
+      "chars": 250698,
+      "words": 53277,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part03.zip"
+    },
+    {
+      "slug": "mj-2834-maghribi-mumalik-k-chand-fiqhi-masail",
+      "pages": 18,
+      "recovered": 18,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 23,
+      "chars": 50380,
+      "words": 11120,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-2839-maghribi-mumalik-ke-jadeed-fiqhi-masail-aur-un-ka-hal",
+      "pages": 31,
+      "recovered": 31,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 23,
+      "chars": 55172,
+      "words": 11744,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-5181-mukammal-wa-mudallal-masaeil-e-muzaraeat",
+      "pages": 201,
+      "recovered": 201,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 61,
+      "chars": 214575,
+      "words": 45125,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part03.zip"
+    },
+    {
+      "slug": "mj-2821-nifaaz-e-shariat-k-masaail",
+      "pages": 68,
+      "recovered": 52,
+      "blocked": 16,
+      "blank": 0,
+      "toc": 15,
+      "chars": 158944,
+      "words": 35259,
+      "status": "partial_recovered",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-2840-namazain-sunnat-ke-mutabiq-parhiye",
+      "pages": 32,
+      "recovered": 32,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 15,
+      "chars": 18193,
+      "words": 3959,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-1155-digital-taswer-or-cd-ky-share-ahkam",
+      "pages": 256,
+      "recovered": 256,
+      "blocked": 0,
+      "blank": 2,
+      "toc": 173,
+      "chars": 325386,
+      "words": 71117,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part03.zip"
+    },
+    {
+      "slug": "mj-1069-islaam-or-jadeed-muashi-masail-vol-1",
+      "pages": 281,
+      "recovered": 242,
+      "blocked": 39,
+      "blank": 9,
+      "toc": 315,
+      "chars": 385402,
+      "words": 85601,
+      "status": "partial_recovered",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part05.zip"
+    },
+    {
+      "slug": "mj-1070-islaam-or-jadeed-muashi-masail-vol-2",
+      "pages": 246,
+      "recovered": 246,
+      "blocked": 0,
+      "blank": 2,
+      "toc": 190,
+      "chars": 428934,
+      "words": 96910,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part05.zip"
+    },
+    {
+      "slug": "mj-1071-islaam-or-jadeed-muashi-masail-vol-3",
+      "pages": 369,
+      "recovered": 369,
+      "blocked": 0,
+      "blank": 26,
+      "toc": 157,
+      "chars": 610196,
+      "words": 134537,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part05.zip"
+    },
+    {
+      "slug": "mj-1072-islaam-or-jadeed-muashi-masail-vol-4",
+      "pages": 185,
+      "recovered": 185,
+      "blocked": 0,
+      "blank": 3,
+      "toc": 122,
+      "chars": 321212,
+      "words": 71459,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part04.zip"
+    },
+    {
+      "slug": "mj-1073-islaam-or-jadeed-muashi-masail-vol-5",
+      "pages": 273,
+      "recovered": 273,
+      "blocked": 0,
+      "blank": 16,
+      "toc": 132,
+      "chars": 464257,
+      "words": 102305,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part06.zip"
+    },
+    {
+      "slug": "mj-1074-islaam-or-jadeed-muashi-masail-vol-6",
+      "pages": 377,
+      "recovered": 367,
+      "blocked": 10,
+      "blank": 9,
+      "toc": 140,
+      "chars": 681659,
+      "words": 146080,
+      "status": "partial_recovered",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part06.zip"
+    },
+    {
+      "slug": "mj-1075-islaam-or-jadeed-muashi-masail-vol-7",
+      "pages": 305,
+      "recovered": 295,
+      "blocked": 10,
+      "blank": 17,
+      "toc": 232,
+      "chars": 480297,
+      "words": 104740,
+      "status": "partial_recovered",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part06.zip"
+    },
+    {
+      "slug": "mj-1076-islaam-or-jadeed-muashi-masail-vol-8",
+      "pages": 368,
+      "recovered": 259,
+      "blocked": 109,
+      "blank": 4,
+      "toc": 61,
+      "chars": 436889,
+      "words": 90807,
+      "status": "partial_recovered",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part07.zip"
+    },
+    {
+      "slug": "mj-1105-islaami-bankari-or-gharar",
+      "pages": 112,
+      "recovered": 112,
+      "blocked": 0,
+      "blank": 1,
+      "toc": 92,
+      "chars": 130065,
+      "words": 28228,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-1103-islaami-bankari",
+      "pages": 97,
+      "recovered": 97,
+      "blocked": 0,
+      "blank": 1,
+      "toc": 61,
+      "chars": 132248,
+      "words": 28156,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part01.zip"
+    },
+    {
+      "slug": "mj-1106-islaami-bankon-men-raij-murabaha-ka-tareeq-kaar",
+      "pages": 145,
+      "recovered": 145,
+      "blocked": 0,
+      "blank": 9,
+      "toc": 81,
+      "chars": 148177,
+      "words": 31506,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part02.zip"
+    },
+    {
+      "slug": "mj-1104-islaami-bankari-ki-bunyaden",
+      "pages": 271,
+      "recovered": 271,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 103,
+      "chars": 330752,
+      "words": 73243,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part04.zip"
+    },
+    {
+      "slug": "mj-2814-ghair-soodi-bankari",
+      "pages": 380,
+      "recovered": 380,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 57,
+      "chars": 492830,
+      "words": 105424,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part04.zip"
+    },
+    {
+      "slug": "mj-2815-hamara-maashi-nizam",
+      "pages": 176,
+      "recovered": 176,
+      "blocked": 0,
+      "blank": 12,
+      "toc": 18,
+      "chars": 273123,
+      "words": 60492,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part02.zip"
+    },
+    {
+      "slug": "mj-1107-jadeed-fiqhi-mabahis-vol-01",
+      "pages": 433,
+      "recovered": 433,
+      "blocked": 0,
+      "blank": 0,
+      "toc": 63,
+      "chars": 683734,
+      "words": 150306,
+      "status": "complete",
+      "webp_part": "books_fiqh_usul_batch_03_of_11_webps_part08.zip"
+    }
+  ]
+}
