@@ -1,0 +1,1232 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "ISLAHI_REMAINING_BATCH_01_OF_03",
+  "slug": "mj-2905-tarbiyat-e-aulaad",
+  "category": "اخلاق و آداب",
+  "title_urdu": "تربیت اولاد",
+  "title_english": "Tarbiyat-e-Aulaad (Upbringing of Children)",
+  "title_arabic": "تربية الأولاد",
+  "title_roman_urdu": "Tarbiyat-e-Aulaad",
+  "author_urdu": "مولانا محمد اشرف علی تھانوی رحمۃ اللہ علیہ",
+  "author_english": "Maulana Muhammad Ashraf Ali Thanvi Rahmatullahi Alayh",
+  "honorific_status": "deceased",
+  "publisher": "عمر پبلی کیشنز، فرسٹ فلور یوسف مارکیٹ، 38 اردو بازار، لاہور (جولائی 2003ء)",
+  "page_offset": 0,
+  "total_pages": 60,
+  "transcribed_pages": 60,
+  "blocked_pages": 0,
+  "missing_source_pages": 0,
+  "total_chars": 146187,
+  "toc_count": 77,
+  "toc": [
+    {
+      "title_urdu": "فہرست مضامین",
+      "title_english": "Table of Contents",
+      "title_arabic": "فهرس المحتويات",
+      "title_roman_urdu": "Fehrist-e-Mazameen",
+      "level": 1,
+      "type": "toc",
+      "printed_page": 3,
+      "pdf_page": 1,
+      "image": "pages/page-0001.webp"
+    },
+    {
+      "title_urdu": "رائے عالی",
+      "title_english": "Distinguished Opinion",
+      "title_arabic": "رأي عالٍ",
+      "title_roman_urdu": "Rae-e-Aali",
+      "level": 1,
+      "type": "preface",
+      "printed_page": 8,
+      "pdf_page": 4,
+      "image": "pages/page-0004.webp"
+    },
+    {
+      "title_urdu": "پیش لفظ",
+      "title_english": "Preface",
+      "title_arabic": "تقديم",
+      "title_roman_urdu": "Pesh Lafz",
+      "level": 1,
+      "type": "preface",
+      "printed_page": 9,
+      "pdf_page": 4,
+      "image": "pages/page-0004.webp"
+    },
+    {
+      "title_urdu": "باب اول: بچوں کی پرورش کے متعلق احادیث نبویہ",
+      "title_english": "Chapter 1: Prophetic Traditions Regarding Raising Children",
+      "title_arabic": "الباب الأول: الأحاديث النبوية في تربية الأطفال",
+      "title_roman_urdu": "Baab Awwal: Bachon ki Parwarish ke Mutalliq Ahadees-e-Nabawiyya",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 11,
+      "pdf_page": 5,
+      "image": "pages/page-0005.webp"
+    },
+    {
+      "title_urdu": "بچوں کی پرورش میں مصیبتیں جھیلنے اور دودھ پلانے کی فضیلت",
+      "title_english": "Virtue of Enduring Hardships in Raising and Nursing Children",
+      "title_arabic": "فضل تحمل المشاق في تربية الأطفال وإرضاعهم",
+      "title_roman_urdu": "Bachon ki Parwarish mein Museebatein Jhelne aur Doodh Pilane ki Fazeelat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 11,
+      "pdf_page": 5,
+      "image": "pages/page-0005.webp"
+    },
+    {
+      "title_urdu": "لڑکیوں کی پرورش کرنے کی فضیلت",
+      "title_english": "Virtue of Raising Daughters",
+      "title_arabic": "فضل تربية البنات",
+      "title_roman_urdu": "Larkiyon ki Parwarish karne ki Fazeelat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 11,
+      "pdf_page": 5,
+      "image": "pages/page-0005.webp"
+    },
+    {
+      "title_urdu": "حمل ساقط ہو جانے اور زچہ بچہ مر جانے کی فضیلت",
+      "title_english": "Virtue Regarding Miscarriage and Death of Mother or Child",
+      "title_arabic": "فضل السقط ووفاة النفساء والطفل",
+      "title_roman_urdu": "Hamal Saqit ho jane aur Zacha Bacha mar jane ki Fazeelat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 12,
+      "pdf_page": 6,
+      "image": "pages/page-0006.webp"
+    },
+    {
+      "title_urdu": "باب دوم: اولاد کی اہمیت اور اس کے فضائل",
+      "title_english": "Chapter 2: Importance and Virtues of Children",
+      "title_arabic": "الباب الثاني: أهمية الأولاد وفضائلهم",
+      "title_roman_urdu": "Baab Dom: Aulaad ki Ahmiyat aur iske Fazail",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 13,
+      "pdf_page": 6,
+      "image": "pages/page-0006.webp"
+    },
+    {
+      "title_urdu": "حضور ﷺ کی اولاد سے محبت",
+      "title_english": "Love of the Prophet (PBUH) for Children",
+      "title_arabic": "محبة النبي ﷺ للأولاد",
+      "title_roman_urdu": "Huzoor ﷺ ki Aulaad se Mohabbat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 15,
+      "pdf_page": 7,
+      "image": "pages/page-0007.webp"
+    },
+    {
+      "title_urdu": "اولاد کی محبت کیوں پیدا کی گئی",
+      "title_english": "Why Love for Children Was Created",
+      "title_arabic": "لماذا خُلقت محبة الأولاد",
+      "title_roman_urdu": "Aulaad ki Mohabbat kyun Paida ki gayi",
+      "level": 2,
+      "type": "section",
+      "printed_page": 15,
+      "pdf_page": 7,
+      "image": "pages/page-0007.webp"
+    },
+    {
+      "title_urdu": "اولاد کی تمنا",
+      "title_english": "Desire for Children",
+      "title_arabic": "تمني الأولاد",
+      "title_roman_urdu": "Aulaad ki Tamanna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 16,
+      "pdf_page": 8,
+      "image": "pages/page-0008.webp"
+    },
+    {
+      "title_urdu": "اگر اولاد ذخیرہ آخرت ہو تو بہت بڑی نعمت ہے",
+      "title_english": "Children Are a Great Blessing If They Are a Provision for the Hereafter",
+      "title_arabic": "إذا كان الأولاد ذخيرة الآخرة فهم نعمة عظيمة",
+      "title_roman_urdu": "Agar Aulaad Zakheera-e-Aakhirat ho to bohat bari Naemat hai",
+      "level": 2,
+      "type": "section",
+      "printed_page": 17,
+      "pdf_page": 8,
+      "image": "pages/page-0008.webp"
+    },
+    {
+      "title_urdu": "بعض اولاد وبال جان اور عذاب کا ذریعہ ہوتی ہے",
+      "title_english": "Some Children Become a Burden and Cause of Torment",
+      "title_arabic": "بعض الأولاد وبالٌ وسبب عذاب",
+      "title_roman_urdu": "Baaz Aulaad Wabal-e-Jaan aur Azaab ka Zariya hoti hai",
+      "level": 2,
+      "type": "section",
+      "printed_page": 18,
+      "pdf_page": 9,
+      "image": "pages/page-0009.webp"
+    },
+    {
+      "title_urdu": "جن کی صرف لڑکیاں ہی لڑکیاں ہوں ان کی تسلی کیلئے ضروری مضمون",
+      "title_english": "Consolation for Those Who Only Have Daughters",
+      "title_arabic": "موضوع مهم لتسلية من رُزق البنات فقط",
+      "title_roman_urdu": "Jin ki Sirf Larkiyan hi Larkiyan hon unki Tasalli ke liye Zaroori Mazmoon",
+      "level": 2,
+      "type": "section",
+      "printed_page": 18,
+      "pdf_page": 9,
+      "image": "pages/page-0009.webp"
+    },
+    {
+      "title_urdu": "اولاد کے پس پشت مصیبتیں اور پریشانیاں",
+      "title_english": "Hardships and Worries Behind Having Children",
+      "title_arabic": "المصائب والهموم من وراء الأولاد",
+      "title_roman_urdu": "Aulaad ke Pas-e-Pusht Museebatein aur Pareshaniyan",
+      "level": 2,
+      "type": "section",
+      "printed_page": 20,
+      "pdf_page": 10,
+      "image": "pages/page-0010.webp"
+    },
+    {
+      "title_urdu": "اولاد کی وجہ سے ہزاروں فکریں اور جھمیلے",
+      "title_english": "Thousands of Worries and Complications Due to Children",
+      "title_arabic": "آلاف الهموم والمشاكل بسبب الأولاد",
+      "title_roman_urdu": "Aulaad ki Wajah se Hazaaron Fikrein aur Jhamele",
+      "level": 2,
+      "type": "section",
+      "printed_page": 21,
+      "pdf_page": 10,
+      "image": "pages/page-0010.webp"
+    },
+    {
+      "title_urdu": "جن کی اولاد نہ ہو ان کی تسلی کیلئے عجیب مضمون",
+      "title_english": "Consolation for Those Who Do Not Have Children",
+      "title_arabic": "موضوع عجيب لتسلية من لم يُرزق الأولاد",
+      "title_roman_urdu": "Jin ki Aulaad na ho unki Tasalli ke liye Ajeeb Mazmoon",
+      "level": 2,
+      "type": "section",
+      "printed_page": 22,
+      "pdf_page": 11,
+      "image": "pages/page-0011.webp"
+    },
+    {
+      "title_urdu": "باب سوم: جو اولاد مر جائے اس کا مر جانا ہی بہتر تھا",
+      "title_english": "Chapter 3: The Passing Away of a Child Was Better for It",
+      "title_arabic": "الباب الثالث: من مات من الأولاد فموته خير له",
+      "title_roman_urdu": "Baab Som: Jo Aulaad mar jaye iska mar jana hi behtar tha",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 23,
+      "pdf_page": 11,
+      "image": "pages/page-0011.webp"
+    },
+    {
+      "title_urdu": "چھوٹے بچوں کی موت ہو جانے کے فوائد و حکمتیں",
+      "title_english": "Benefits and Wisdoms of the Death of Young Children",
+      "title_arabic": "فوائد وحكم موت الأطفال الصغار",
+      "title_roman_urdu": "Chhote Bachon ki Maut ho jane ke Fawaid o Hikmatein",
+      "level": 2,
+      "type": "section",
+      "printed_page": 25,
+      "pdf_page": 12,
+      "image": "pages/page-0012.webp"
+    },
+    {
+      "title_urdu": "چھوٹی اولاد کے مر جانے کے فضائل",
+      "title_english": "Virtues of Losing a Young Child",
+      "title_arabic": "فضائل موت الولد الصغير",
+      "title_roman_urdu": "Chhoti Aulaad ke mar jane ke Fazail",
+      "level": 2,
+      "type": "section",
+      "printed_page": 26,
+      "pdf_page": 13,
+      "image": "pages/page-0013.webp"
+    },
+    {
+      "title_urdu": "بڑی اولاد کے مر جانے کی فضیلت",
+      "title_english": "Virtue of Losing an Older Child",
+      "title_arabic": "فضل موت الولد الكبير",
+      "title_roman_urdu": "Bari Aulaad ke mar jane ki Fazeelat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 29,
+      "pdf_page": 14,
+      "image": "pages/page-0014.webp"
+    },
+    {
+      "title_urdu": "حضرت ام سلیم کا واقعہ",
+      "title_english": "The Story of Hazrat Umm Sulaym (RA)",
+      "title_arabic": "قصة أم سليم رضي الله عنها",
+      "title_roman_urdu": "Hazrat Umm-e-Sulaym ka Waqia",
+      "level": 2,
+      "type": "section",
+      "printed_page": 31,
+      "pdf_page": 15,
+      "image": "pages/page-0015.webp"
+    },
+    {
+      "title_urdu": "باب چہارم: حصول اولاد کی اہم دعائیں اور عملیات",
+      "title_english": "Chapter 4: Important Supplications and Practices for Having Children",
+      "title_arabic": "الباب الرابع: الأدعية والأعمال المهمة لطلب الولد",
+      "title_roman_urdu": "Baab Chaharum: Husool-e-Aulaad ki Aham Duayein aur Amliyat",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 33,
+      "pdf_page": 16,
+      "image": "pages/page-0016.webp"
+    },
+    {
+      "title_urdu": "چند آسان اور مفید عملیات",
+      "title_english": "Some Easy and Beneficial Practices",
+      "title_arabic": "أعمال سهلة ومفيدة",
+      "title_roman_urdu": "Chand Aasaan aur Mufeed Amliyat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 34,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "title_urdu": "حفاظت حمل کے لئے",
+      "title_english": "For Protection of Pregnancy",
+      "title_arabic": "لحفظ الحمل",
+      "title_roman_urdu": "Hifazat-e-Hamal ke liye",
+      "level": 2,
+      "type": "section",
+      "printed_page": 34,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "title_urdu": "ولادت میں آسانی کے لئے",
+      "title_english": "For Ease in Childbirth",
+      "title_arabic": "لتسهيل الولادة",
+      "title_roman_urdu": "Wiladat mein Aasani ke liye",
+      "level": 2,
+      "type": "section",
+      "printed_page": 34,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "title_urdu": "نظر سے حفاظت کے لئے",
+      "title_english": "For Protection from the Evil Eye",
+      "title_arabic": "للحفظ من العين",
+      "title_roman_urdu": "Nazar se Hifazat ke liye",
+      "level": 2,
+      "type": "section",
+      "printed_page": 34,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "title_urdu": "بچوں کی ہر بلا اور شر سے حفاظت کیلئے",
+      "title_english": "For Protection of Children from Every Harm and Evil",
+      "title_arabic": "لحفظ الأطفال من كل بلاء وشر",
+      "title_roman_urdu": "Bachon ki Har Bala aur Shar se Hifazat ke liye",
+      "level": 2,
+      "type": "section",
+      "printed_page": 35,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "title_urdu": "عورت کا دودھ بڑھنے کیلئے",
+      "title_english": "For Increasing Mother's Milk",
+      "title_arabic": "لزيادة لبن الأم",
+      "title_roman_urdu": "Aurat ka Doodh barhne ke liye",
+      "level": 2,
+      "type": "section",
+      "printed_page": 35,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "title_urdu": "آسانی سے دانت نکلنے کیلئے",
+      "title_english": "For Easy Teething",
+      "title_arabic": "لتسهيل طلوع الأسنان",
+      "title_roman_urdu": "Aasani se Daant nikalne ke liye",
+      "level": 2,
+      "type": "section",
+      "printed_page": 35,
+      "pdf_page": 17,
+      "image": "pages/page-0017.webp"
+    },
+    {
+      "title_urdu": "باب پنجم: پیدائش اور اس کے متعلقات",
+      "title_english": "Chapter 5: Birth and Related Matters",
+      "title_arabic": "الباب الخامس: الولادة وما يتعلق بها",
+      "title_roman_urdu": "Baab Panjum: Paidaish aur iske Mutalliqaat",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 37,
+      "pdf_page": 18,
+      "image": "pages/page-0018.webp"
+    },
+    {
+      "title_urdu": "بچہ پیدا ہوتے وقت ستر اور پردہ پوشی کے ضروری احکام",
+      "title_english": "Essential Rules of Modesty and Concealment During Childbirth",
+      "title_arabic": "أحكام الستر والحياء عند الولادة",
+      "title_roman_urdu": "Bacha paida hote waqt Satr aur Parda-poshi ke Zaroori Ahkaam",
+      "level": 2,
+      "type": "section",
+      "printed_page": 39,
+      "pdf_page": 19,
+      "image": "pages/page-0019.webp"
+    },
+    {
+      "title_urdu": "تحنیک، اذان اور تکبیر",
+      "title_english": "Tahneek, Adhan, and Takbeer",
+      "title_arabic": "التحنيك والأذان والتكبير",
+      "title_roman_urdu": "Tahneek, Azaan aur Takbeer",
+      "level": 2,
+      "type": "section",
+      "printed_page": 40,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "title_urdu": "پیدائش کے بعد بچہ سے متعلق ضروری ہدایات",
+      "title_english": "Essential Guidelines After Childbirth",
+      "title_arabic": "توجيهات مهمة بعد الولادة",
+      "title_roman_urdu": "Paidaish ke baad Bacha se Mutalliq Zaroori Hidayat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 41,
+      "pdf_page": 20,
+      "image": "pages/page-0020.webp"
+    },
+    {
+      "title_urdu": "پرورش سے متعلق ضروری ہدایت و آداب",
+      "title_english": "Essential Guidelines and Etiquette for Upbringing",
+      "title_arabic": "توجيهات وآداب مهمة في التربية",
+      "title_roman_urdu": "Parwarish se Mutalliq Zaroori Hidayat o Aadaab",
+      "level": 2,
+      "type": "section",
+      "printed_page": 50,
+      "pdf_page": 25,
+      "image": "pages/page-0025.webp"
+    },
+    {
+      "title_urdu": "باب ششم: عقیقہ کا بیان",
+      "title_english": "Chapter 6: Discussion on Aqeeqah",
+      "title_arabic": "الباب السادس: بيان العقيقة",
+      "title_roman_urdu": "Baab Shashum: Aqeeqah ka Bayaan",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 53,
+      "pdf_page": 26,
+      "image": "pages/page-0026.webp"
+    },
+    {
+      "title_urdu": "عقیقہ کی مشروعیت اور اس کی حکمت",
+      "title_english": "Legitimacy and Wisdom of Aqeeqah",
+      "title_arabic": "مشروعية العقيقة وحكمتها",
+      "title_roman_urdu": "Aqeeqah ki Mashrooiyat aur iski Hikmat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 53,
+      "pdf_page": 26,
+      "image": "pages/page-0026.webp"
+    },
+    {
+      "title_urdu": "لڑکے میں دو بکرے اور لڑکی میں ایک بکرا ہونے کی حکمت",
+      "title_english": "Wisdom of Two Goats for a Boy and One for a Girl",
+      "title_arabic": "حكمة شاتين للغلام وشاة للجارية",
+      "title_roman_urdu": "Larke mein Do Bakre aur Larki mein Ek Bakra hone ki Hikmat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 55,
+      "pdf_page": 27,
+      "image": "pages/page-0027.webp"
+    },
+    {
+      "title_urdu": "بچہ کے سر کے بال کے برابر چاندی صدقہ کرنا",
+      "title_english": "Giving Silver Equal to the Weight of the Child's Hair in Charity",
+      "title_arabic": "التصدق بفضة بوزن شعر المولود",
+      "title_roman_urdu": "Bacha ke Sar ke Baal ke Barabar Chandi Sadqa karna",
+      "level": 2,
+      "type": "section",
+      "printed_page": 56,
+      "pdf_page": 28,
+      "image": "pages/page-0028.webp"
+    },
+    {
+      "title_urdu": "باب ہفتم: ختنہ کا بیان",
+      "title_english": "Chapter 7: Discussion on Circumcision",
+      "title_arabic": "الباب السابع: بيان الختان",
+      "title_roman_urdu": "Baab Haftum: Khatna ka Bayaan",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 59,
+      "pdf_page": 29,
+      "image": "pages/page-0029.webp"
+    },
+    {
+      "title_urdu": "ختنہ کا مسنون طریقہ",
+      "title_english": "The Sunnah Method of Circumcision",
+      "title_arabic": "الطريقة المسنونة للختان",
+      "title_roman_urdu": "Khatna ka Masnoon Tareeqa",
+      "level": 2,
+      "type": "section",
+      "printed_page": 59,
+      "pdf_page": 29,
+      "image": "pages/page-0029.webp"
+    },
+    {
+      "title_urdu": "ختنہ کی دعوت",
+      "title_english": "The Circumcision Feast",
+      "title_arabic": "وليمة الختان",
+      "title_roman_urdu": "Khatna ki Dawat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 61,
+      "pdf_page": 30,
+      "image": "pages/page-0030.webp"
+    },
+    {
+      "title_urdu": "ختنہ کی دعوت میں شرکت سے متعلق حضرت تھانویؒ کا دلچسپ واقعہ",
+      "title_english": "Hazrat Thanvi's (RA) Interesting Incident Regarding a Circumcision Feast",
+      "title_arabic": "قصة طريفة لحضرة التهانوي رحمه الله في دعوة الختان",
+      "title_roman_urdu": "Khatna ki Dawat mein Shirkat se Mutalliq Hazrat Thanvi ka Dilchasp Waqia",
+      "level": 2,
+      "type": "section",
+      "printed_page": 62,
+      "pdf_page": 31,
+      "image": "pages/page-0031.webp"
+    },
+    {
+      "title_urdu": "لڑکیوں کے ناک کان چھدوانا",
+      "title_english": "Piercing Girls' Ears and Nose",
+      "title_arabic": "ثقب أذن البنات وأنوفهن",
+      "title_roman_urdu": "Larkiyon ke Naak Kaan chhidwana",
+      "level": 2,
+      "type": "section",
+      "printed_page": 65,
+      "pdf_page": 32,
+      "image": "pages/page-0032.webp"
+    },
+    {
+      "title_urdu": "اولاد کے واسطے دعا اور اہم دعائیں",
+      "title_english": "Important Supplications for Children",
+      "title_arabic": "أدعية مهمة للأولاد",
+      "title_roman_urdu": "Aulaad ke waaste Dua aur Aham Duayein",
+      "level": 2,
+      "type": "section",
+      "printed_page": 66,
+      "pdf_page": 33,
+      "image": "pages/page-0033.webp"
+    },
+    {
+      "title_urdu": "باب ہشتم: تربیت کا بیان",
+      "title_english": "Chapter 8: Discussion on Upbringing and Training",
+      "title_arabic": "الباب الثامن: بيان التربية",
+      "title_roman_urdu": "Baab Hashtum: Tarbiyat ka Bayaan",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 69,
+      "pdf_page": 34,
+      "image": "pages/page-0034.webp"
+    },
+    {
+      "title_urdu": "اولاد کو نیک بنانے کی پہلی منزل",
+      "title_english": "First Stage of Making Children Righteous",
+      "title_arabic": "المرحلة الأولى في صلاح الأولاد",
+      "title_roman_urdu": "Aulaad ko Naik banane ki Pehli Manzil",
+      "level": 2,
+      "type": "section",
+      "printed_page": 69,
+      "pdf_page": 34,
+      "image": "pages/page-0034.webp"
+    },
+    {
+      "title_urdu": "اولاد کو نیک بنانے کا دوسرا درجہ",
+      "title_english": "Second Stage of Making Children Righteous",
+      "title_arabic": "المرحلة الثانية في صلاح الأولاد",
+      "title_roman_urdu": "Aulaad ko Naik banane ka Doosra Darja",
+      "level": 2,
+      "type": "section",
+      "printed_page": 70,
+      "pdf_page": 35,
+      "image": "pages/page-0035.webp"
+    },
+    {
+      "title_urdu": "اولاد کو نیک بنانے کا تیسرا درجہ",
+      "title_english": "Third Stage of Making Children Righteous",
+      "title_arabic": "المرحلة الثالثة في صلاح الأولاد",
+      "title_roman_urdu": "Aulaad ko Naik banane ka Teesra Darja",
+      "level": 2,
+      "type": "section",
+      "printed_page": 73,
+      "pdf_page": 36,
+      "image": "pages/page-0036.webp"
+    },
+    {
+      "title_urdu": "باب نمبر ۹: تعلیم و تربیت کے طریقے",
+      "title_english": "Chapter 9: Methods of Education and Upbringing",
+      "title_arabic": "الباب التاسع: طرق التعليم والتربية",
+      "title_roman_urdu": "Baab Number 9: Taleem o Tarbiyat ke Tareeqe",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 74,
+      "pdf_page": 37,
+      "image": "pages/page-0037.webp"
+    },
+    {
+      "title_urdu": "بچوں کی تعلیم و تربیت کے مدارج اور اس کے طریقے",
+      "title_english": "Stages and Methods of Educating and Training Children",
+      "title_arabic": "مراحل تعليم الأطفال وتربيتهم وطرقها",
+      "title_roman_urdu": "Bachon ki Taleem o Tarbiyat ke Madaarij aur iske Tareeqe",
+      "level": 2,
+      "type": "section",
+      "printed_page": 74,
+      "pdf_page": 37,
+      "image": "pages/page-0037.webp"
+    },
+    {
+      "title_urdu": "نماز روزہ اور اچھی عادتیں سکھلانا عورتوں پر لازم ہے",
+      "title_english": "Duty of Women to Teach Prayer, Fasting, and Good Habits",
+      "title_arabic": "وجوب تعليم النساء الصلاة والصوم والعادات الحسنة",
+      "title_roman_urdu": "Namaaz Roza aur Achhi Aadatein sikhlana Aurton par Laazim hai",
+      "level": 2,
+      "type": "section",
+      "printed_page": 75,
+      "pdf_page": 37,
+      "image": "pages/page-0037.webp"
+    },
+    {
+      "title_urdu": "بچوں کو روزہ رکھانے کے متعلق کوتاہی",
+      "title_english": "Negligence Regarding Having Children Fast",
+      "title_arabic": "التقصير في تعويد الأطفال الصيام",
+      "title_roman_urdu": "Bachon ko Roza rakhwane ke Mutalliq Kotahi",
+      "level": 2,
+      "type": "section",
+      "printed_page": 77,
+      "pdf_page": 38,
+      "image": "pages/page-0038.webp"
+    },
+    {
+      "title_urdu": "مکتب یعنی بسم اللہ کی رسم کا بیان",
+      "title_english": "Discussion on the Maktab / Bismillah Custom",
+      "title_arabic": "بيان رسم المكتب وبسم الله",
+      "title_roman_urdu": "Maktab yani Bismillah ki Rasm ka Bayaan",
+      "level": 2,
+      "type": "section",
+      "printed_page": 79,
+      "pdf_page": 39,
+      "image": "pages/page-0039.webp"
+    },
+    {
+      "title_urdu": "بچوں کی تعلیم کا طریقہ اور ضروری ہدایات",
+      "title_english": "Method of Educating Children and Essential Guidelines",
+      "title_arabic": "طريقة تعليم الأطفال وتوجيهات مهمة",
+      "title_roman_urdu": "Bachon ki Taleem ka Tareeqa aur Zaroori Hidayat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 80,
+      "pdf_page": 40,
+      "image": "pages/page-0040.webp"
+    },
+    {
+      "title_urdu": "لڑکیوں کو علم دین سکھانے اور آخرت کی طرف متوجہ کرنے کی ضرورت",
+      "title_english": "Need to Teach Religious Knowledge to Girls and Direct Them to the Hereafter",
+      "title_arabic": "ضرورة تعليم البنات العلم الشرعي وتوجيههن للآخرة",
+      "title_roman_urdu": "Larkiyon ko Ilm-e-Deen sikhane aur Aakhirat ki taraf Mutawajjah karne ki Zaroorat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 82,
+      "pdf_page": 41,
+      "image": "pages/page-0041.webp"
+    },
+    {
+      "title_urdu": "بچوں کی اصلاح و تربیت کا دستور العمل",
+      "title_english": "Code of Conduct for Reforming and Training Children",
+      "title_arabic": "دستور العمل لإصلاح الأطفال وتربيتهم",
+      "title_roman_urdu": "Bachon ki Islaah o Tarbiyat ka Dastoor-ul-Amal",
+      "level": 2,
+      "type": "section",
+      "printed_page": 84,
+      "pdf_page": 42,
+      "image": "pages/page-0042.webp"
+    },
+    {
+      "title_urdu": "باب نمبر ۱۰: تعلیم تربیت کا دستور العمل",
+      "title_english": "Chapter 10: Comprehensive Guide to Education and Upbringing",
+      "title_arabic": "الباب العاشر: دستور العمل في التعليم والتربية",
+      "title_roman_urdu": "Baab Number 10: Taleem Tarbiyat ka Dastoor-ul-Amal",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 87,
+      "pdf_page": 43,
+      "image": "pages/page-0043.webp"
+    },
+    {
+      "title_urdu": "بچوں کی تربیت کا طریقہ",
+      "title_english": "Method of Raising Children",
+      "title_arabic": "طريقة تربية الأطفال",
+      "title_roman_urdu": "Bachon ki Tarbiyat ka Tareeqa",
+      "level": 2,
+      "type": "section",
+      "printed_page": 87,
+      "pdf_page": 43,
+      "image": "pages/page-0043.webp"
+    },
+    {
+      "title_urdu": "بچوں کی پرورش کرنے اور اچھی عادت سکھلانے مہذب بنانے کا دستور العمل",
+      "title_english": "Guide from Bahishti Zewar for Good Habits and Refinement",
+      "title_arabic": "دستور العمل في تربية الأولاد وتعليم الآداب",
+      "title_roman_urdu": "Bachon ki Parwarish karne aur Achhi Aadat sikhlane ka Dastoor-ul-Amal",
+      "level": 2,
+      "type": "section",
+      "printed_page": 88,
+      "pdf_page": 44,
+      "image": "pages/page-0044.webp"
+    },
+    {
+      "title_urdu": "متفرق ضروری ہدایات",
+      "title_english": "Miscellaneous Essential Guidelines",
+      "title_arabic": "توجيهات مهمة متفرقة",
+      "title_roman_urdu": "Mutafarriq Zaroori Hidayat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 94,
+      "pdf_page": 47,
+      "image": "pages/page-0047.webp"
+    },
+    {
+      "title_urdu": "باب نمبر ۱۱: حقوق کا بیان — اولاد کے حقوق",
+      "title_english": "Chapter 11: Discussion on Rights — Rights of Children",
+      "title_arabic": "الباب الحادي عشر: بيان حقوق الأولاد",
+      "title_roman_urdu": "Baab Number 11: Huqooq ka Bayaan — Aulaad ke Huqooq",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 96,
+      "pdf_page": 48,
+      "image": "pages/page-0048.webp"
+    },
+    {
+      "title_urdu": "اولاد کے ضروری حقوق کا خلاصہ",
+      "title_english": "Summary of Essential Rights of Children",
+      "title_arabic": "خلاصة حقوق الأولاد الضرورية",
+      "title_roman_urdu": "Aulaad ke Zaroori Huqooq ka Khulasa",
+      "level": 2,
+      "type": "section",
+      "printed_page": 97,
+      "pdf_page": 48,
+      "image": "pages/page-0048.webp"
+    },
+    {
+      "title_urdu": "حضرت عمر رضی اللہ عنہ کے دربار کا ایک واقعہ",
+      "title_english": "An Incident from the Court of Hazrat Umar (RA)",
+      "title_arabic": "قصة في مجلس عمر رضي الله عنه",
+      "title_roman_urdu": "Hazrat Umar RA ke Darbaar ka Ek Waqia",
+      "level": 2,
+      "type": "section",
+      "printed_page": 97,
+      "pdf_page": 48,
+      "image": "pages/page-0048.webp"
+    },
+    {
+      "title_urdu": "اولاد کے حقوق میں کوتاہی اور اس کا نتیجہ",
+      "title_english": "Negligence in Children's Rights and Its Consequence",
+      "title_arabic": "التقصير في حقوق الأولاد ونتيجته",
+      "title_roman_urdu": "Aulaad ke Huqooq mein Kotahi aur iska Nateja",
+      "level": 2,
+      "type": "section",
+      "printed_page": 98,
+      "pdf_page": 49,
+      "image": "pages/page-0049.webp"
+    },
+    {
+      "title_urdu": "بدحالی کا تدارک اور اصلاح کا طریقہ",
+      "title_english": "Remedying Decline and the Path to Reform",
+      "title_arabic": "تدارك سوء الحال وطريقة الإصلاح",
+      "title_roman_urdu": "Badhaali ka Tadaaruk aur Islaah ka Tareeqa",
+      "level": 2,
+      "type": "section",
+      "printed_page": 102,
+      "pdf_page": 51,
+      "image": "pages/page-0051.webp"
+    },
+    {
+      "title_urdu": "اولاد کی پرورش کرنے نان و نفقہ دینے کا شرعی ضابطہ",
+      "title_english": "Shari'ah Rules Regarding Financial Maintenance of Children",
+      "title_arabic": "الضابط الشرعي لنفقة الأولاد",
+      "title_roman_urdu": "Aulaad ki Parwarish karne aur Naan o Nafqa dene ka Sharaee Zaabita",
+      "level": 2,
+      "type": "section",
+      "printed_page": 104,
+      "pdf_page": 52,
+      "image": "pages/page-0052.webp"
+    },
+    {
+      "title_urdu": "لڑکے اور لڑکی کی شادی کرنا باپ کے ذمہ واجب ہے یا نہیں",
+      "title_english": "Whether Arranging Marriage of Children Is Obligatory Upon the Father",
+      "title_arabic": "حكم تزويج الأولاد وتأخير ذلك",
+      "title_roman_urdu": "Larke aur Larki ki Shaadi karna Baap ke Zimma Waajib hai ya nahin",
+      "level": 2,
+      "type": "section",
+      "printed_page": 105,
+      "pdf_page": 52,
+      "image": "pages/page-0052.webp"
+    },
+    {
+      "title_urdu": "باب نمبر ۱۲: سختی کرنے کی ضرورت اور اس کے طریقے",
+      "title_english": "Chapter 12: The Need for Firmness and Its Methods",
+      "title_arabic": "الباب الثاني عشر: الحاجة إلى الشدة وطرقها",
+      "title_roman_urdu": "Baab Number 12: Sakhti karne ki Zaroorat aur iske Tareeqe",
+      "level": 1,
+      "type": "chapter",
+      "printed_page": 107,
+      "pdf_page": 53,
+      "image": "pages/page-0053.webp"
+    },
+    {
+      "title_urdu": "سزا دینے کی مختلف صورتیں اور بچوں کو سزا دینے کے طریقے",
+      "title_english": "Different Forms and Methods of Disciplining Children",
+      "title_arabic": "صور العقوبة وطرق تأديب الأطفال",
+      "title_roman_urdu": "Saza dene ki Mukhtalif Sooratein aur Bachon ko Saza dene ke Tareeqe",
+      "level": 2,
+      "type": "section",
+      "printed_page": 109,
+      "pdf_page": 54,
+      "image": "pages/page-0054.webp"
+    },
+    {
+      "title_urdu": "زیادہ سختی کرنے اور مارنے کے نقصانات",
+      "title_english": "Harms of Excessive Harshness and Beating",
+      "title_arabic": "مضار الشدة الزائدة والضرب",
+      "title_roman_urdu": "Zyada Sakhti karne aur Maarne ke Nuqsanaat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 110,
+      "pdf_page": 55,
+      "image": "pages/page-0055.webp"
+    },
+    {
+      "title_urdu": "ماں باپ کا ظلم اور زیادتی",
+      "title_english": "Injustice and Excess by Parents",
+      "title_arabic": "ظلم الوالدين وتجاوزهم",
+      "title_roman_urdu": "Maan Baap ka Zulm aur Zyaadati",
+      "level": 2,
+      "type": "section",
+      "printed_page": 111,
+      "pdf_page": 55,
+      "image": "pages/page-0055.webp"
+    },
+    {
+      "title_urdu": "غصہ میں ہرگز نہیں مارنا چاہیے",
+      "title_english": "Never Strike a Child in Anger",
+      "title_arabic": "عدم جواز الضرب في حالة الغضب",
+      "title_roman_urdu": "Ghussa mein Hargiz nahin maarna chahiye",
+      "level": 2,
+      "type": "section",
+      "printed_page": 112,
+      "pdf_page": 56,
+      "image": "pages/page-0056.webp"
+    },
+    {
+      "title_urdu": "اگر کسی طرح اولاد کی اصلاح نہ ہو اور اس نے عاجز تنگ کر رکھا ہو",
+      "title_english": "When Children Do Not Reform Despite Efforts",
+      "title_arabic": "إذا لم ينصلح الولد رغم الجهود",
+      "title_roman_urdu": "Agar kisi tarah Aulaad ki Islaah na ho",
+      "level": 2,
+      "type": "section",
+      "printed_page": 116,
+      "pdf_page": 58,
+      "image": "pages/page-0058.webp"
+    },
+    {
+      "title_urdu": "اولاد کی زیادہ محبت عذاب ہے",
+      "title_english": "Excessive Attachment to Children Can Be a Trial",
+      "title_arabic": "المحبة المفرطة للأولاد عذاب",
+      "title_roman_urdu": "Aulaad ki Zyaada Mohabbat Azaab hai",
+      "level": 2,
+      "type": "section",
+      "printed_page": 118,
+      "pdf_page": 59,
+      "image": "pages/page-0059.webp"
+    },
+    {
+      "title_urdu": "مردوں کی ذمہ داری",
+      "title_english": "Responsibility of Men",
+      "title_arabic": "مسؤولية الرجال",
+      "title_roman_urdu": "Mardon ki Zimmedaari",
+      "level": 2,
+      "type": "section",
+      "printed_page": 119,
+      "pdf_page": 59,
+      "image": "pages/page-0059.webp"
+    },
+    {
+      "title_urdu": "بچوں کی شوخ مزاجی اور ایک حکایت",
+      "title_english": "Playfulness of Children and an Anecdote",
+      "title_arabic": "مرح الأطفال وحكاية",
+      "title_roman_urdu": "Bachon ki Shokh Mizaaji aur Ek Hikayat",
+      "level": 2,
+      "type": "section",
+      "printed_page": 120,
+      "pdf_page": 60,
+      "image": "pages/page-0060.webp"
+    }
+  ],
+  "pages": [
+    {
+      "page": 1,
+      "image": "pages/page-0001.webp",
+      "text": "جملہ حقوق بحق ناشر محفوظ ہیں\nU/0072/07-03-S/R\nنام کتاب : تربیت اولاد\nاز : مولانا محمد اشرف علی تھانویؒ\nباہتمام : حافظ محمد احمد چوہدری\nمطبع : چوہدری پرنٹنگ پریس\nناشر : عمر پبلی کیشنز۔ فرسٹ فلور یوسف مارکیٹ، 38۔ اردو بازار، لاہور۔ فون: 7356963\nاشاعت : جولائی 2003ء\nقیمت : 66:00 روپے\n\n---\n\nتربیت اولاد | ۳\nفہرست مضامین\n\nمضامین | صفحہ نمبر\nرائے عالی | ۸\nپیش لفظ | ۹\nباب اول\nبچوں کی پرورش کے متعلق احادیث نبویہ\nبچوں کی پرورش میں مصیبتیں جھیلنے اور دودھ پلانے کی فضیلت | ۱۱\nلڑکیوں کی پرورش کرنے کی فضیلت | ۱۱\nحمل ساقط ہو جانے اور زچہ بچہ مرجانے کی فضیلت | ۱۲\nباب دوم\nاولاد کی اہمیت اور اس کے فضائل | ۱۴\nحضور ﷺ کی اولاد سے محبت | ۱۵\nاولاد کی محبت کیوں پیدا کی گئی | ۱۵\nاولاد کی تمنا | ۱۶\nاگر اولاد ذخیرہ آخرت ہو تو بہت بڑی نعمت ہے | ۱۷\nبعض اولاد وبال جان اور عذاب کا ذریعہ ہوتی ہے | ۱۸\nجن کی صرف لڑکیاں ہی لڑکیاں ہوں ان کی تسلی کیلئے ضروری مضمون (واقعہ خضر) | ۱۹\nاولاد کے پس پشت مصیبتیں اور پریشانیاں | ۲۰\nاولاد کی وجہ سے ہزاروں فکریں اور جھمیلے | ۲۱\nجن کی اولاد نہ ہو ان کی تسلی کیلئے عجیب مضمون | ۲۲\nباب ۳\nجو اولاد مرجائے اس کا مرجانا ہی بہتر تھا | ۲۳\nچھوٹے بچوں کی موت ہو جانے کے فوائد و حکمتیں | ۲۵\nچھوٹی اولاد کے مرجانے کے فضائل | ۲۶\nایک بزرگ کی حکایت | ۲۸\nایک حدیث پاک کا مفہوم | ۲۹\nبڑی اولاد کے مرجانے کی فضیلت | ۲۹\nصبر و تسلی کا ایک اور مضمون | ۳۱\nحضرت ام سلیم کا واقعہ | ۳۱\nباب چہارم\nحصول اولاد کی اہم دعائیں اور عملیات | ۳۳\nچند آسان اور مفید عملیات | ۳۴\nحفاظت حمل کے لئے | ۳۴\nولادت میں آسانی کے لئے | ۳۴\nنظر سے حفاظت کے لئے | ۳۴\nبچوں کی ہر بلا اور شر سے حفاظت کیلئے | ۳۵\nعورت کا دودھ بڑھنے کیلئے | ۳۵\nآسانی سے دانت نکلنے کیلئے | ۳۵",
+      "status": "ok"
+    },
+    {
+      "page": 2,
+      "image": "pages/page-0002.webp",
+      "text": "تربیت اولاد | ۴\nمضامین | صفحہ نمبر\nباب پنجم\nپیدائش اور اس کے متعلقات | ۳۷\nحالت حمل میں والدین کیلئے ضروری ہدایت | ۳۷\nحالت حمل میں بھی بچہ پر والدین کا اثر پڑتا ہے | ۳۸\nپہلا لڑکا باپ کے گھر میں ہونے کو ضروری سمجھنا | ۳۸\nبچہ پیدا ہوتے وقت ستر اور پردہ پوشی کے ضروری احکام | ۳۹\nمسنون طریقہ | ۴۰\nتحنیک | ۴۰\nبچہ کے کان میں اذان و تکبیر کہنے کی حکمت | ۴۰\nپیدائش کے بعد بچہ سے متعلق ضروری ہدایات | ۴۱\nچھوٹے بچوں کو بالکل تنہا نہیں چھوڑنا چاہیے | ۴۲\nزچہ کو نجس اور اچھوت سمجھنا غلط ہے | ۴۲\nشوہر کو زچہ کے قریب نہ آنے دینا | ۴۲\nزچہ کے غسل میں تاخیر اور نماز میں کوتاہی | ۴۳\nمتعین اوقات میں زچہ کو تین مرتبہ نہلانے کی رسم | ۴۳\nغسل کے وقت عورتوں کا جمع ہونا | ۴۳\nغسل کے وقت دھوم دھام اور ناچ گانا | ۴۴\nغسل کے وقت ستر اور پردہ پوشی کی ضرورت | ۴۴\nاچھوانی اور سٹھورا وغیرہ تقسیم کرنے کو ضروری سمجھنا | ۴۴\nپیدائش کی خبر نائی کے ذریعہ پہنچانے کی رسم | ۴۵\nچند ضروری تنبیہات | ۴۵\nبچہ کی پیدائش کے موقعہ پر رسمی لین دین | ۴۷\nزبردستی کا اور عجیب قسم کا قرض | ۴۹\nفصل: پرورش سے متعلق ضروری ہدایت و آداب مفید احتیاط اور تدبیریں | ۵۰\nباب ششم\nعقیقہ کا بیان | ۵۳\nعقیقہ کی مشروعیت اور اس کی حکمت | ۵۴\nساتویں روز سے پہلے عقیقہ نہ ہونے کی وجہ | ۵۴\nلڑکے میں دو بکرے اور لڑکی میں ایک بکرا ہونے کی حکمت | ۵۵\nبچہ کے سر کے بال کے برابر چاندی صدقہ کرنا | ۵۶\nذبح کے وقت بچہ کے سر کے بال مونڈنا ضروری نہیں | ۵۷\nعقیقہ کے موقعہ پر بال مونڈتے وقت لین دین کی رسم | ۵۷\n\n---\n\nتربیت اولاد | ۵\nمضامین | صفحہ نمبر\nسسرال والوں کی طرف سے جوڑے وغیرہ دینے کی رسم | ۵۸\nباب ہفتم\nختنہ کا بیان\nختنہ کا مسنون طریقہ | ۵۹\nختنہ وغیرہ کی تقریب میں بچوں کے نام سے کچھ دیے جانے کا مسئلہ | ۵۹\nختنہ کے موقعہ پر لوگوں کو اہتمام سے بلانا | ۶۰\nختنہ کی دعوت | ۶۱\nختنہ میں اخفاء بہتر ہے یا اعلان و اظہار | ۶۱\nختنہ کی دعوت میں شرکت سے متعلق حضرت تھانوی کا دلچسپ واقعہ | ۶۲\nبالغ ہونے کے بعد ختنہ کرنا | ۶۴\nضروری تنبیہ | ۶۴\nفصل: لڑکیوں کے ناک و کان چھدوانا | ۶۵\nکان ناک چھدوانے کا حکم | ۶۶\nچھوٹے بچوں کو چھیڑ چھاڑ کا حکم | ۶۶\nاولاد کے واسطے دعاء | ۶۶\nاولاد کے نیک ہونے اور بری اولاد سے بچنے کے لئے اہم دعائیں | ۶۷\nباب ہشتم\nتربیت کا بیان\nاولاد کو نیک بنانے کی پہلی منزل | ۶۹\nایک حکایت | ۶۹\nاولاد کو نیک بنانے کا دوسرا درجہ | ۷۰\nشروع عمر میں بچہ کی تربیت و نگرانی کی زیادہ ضرورت ہے۔ | ۷۱\nایک عقلمند تجربہ کار کا قول | ۷۲\nسب سے بڑے بچہ کی اصلاح و تربیت کی زیادہ ضرورت ہے | ۷۲\nاولاد کو نیک بنانے کا تیسرا درجہ | ۷۳\nباب نہم\nتعلیم و تربیت کے طریقے | ۷۴\nبچوں کی تعلیم و تربیت کا مدارج اور اس کے طریقے | ۷۴\nنماز و روزہ اور اچھی عادتیں سکھلانا | ۷۵\nعورتوں پر لازم ہے | ۷۵\nسات ہی برس میں نماز کی عادت ڈلوانا چاہیے | ۷۶\nبچوں کو روزہ رکھانے کے متعلق کوتاہی | ۷۷\nبہت چھوٹے بچوں کو روزہ رکھانے میں ظلم و زیادتی | ۷۸\nمکتب یعنی بسم اللہ کی رسم کا بیان | ۷۹\nبچوں کو تعلیم کس عمر سے دلانا چاہیے | ۷۹\nبچوں کی تعلیم کا طریقہ | ۸۰\nبچوں کی تعلیم سے متعلق ضروری ہدایات | ۸۱\nاردو انگریزی تعلیم سے پہلے بچہ کو قرآن اور دینی تعلیم | ۸۱\nلڑکیوں کو علم دین سکھانے اور آخرت کی طرف متوجہ کرنے کی ضرورت | ۸۲",
+      "status": "ok"
+    },
+    {
+      "page": 3,
+      "image": "pages/page-0003.webp",
+      "text": "تربیت اولاد | ۶\nمضامین | صفحہ نمبر\nگھر والوں کو دینی کتابیں سنانے کا معمول | ۸۳\nبچوں کی اصلاح و تربیت کا دستور العمل | ۸۴\nبچوں کو حرص لالچ سے بچانے کی تدبیر | ۸۵\nباب دہم\nتعلیم و تربیت کا دستور العمل\nبچوں کی تربیت کا طریقہ | ۸۷\nبچوں کی پرورش کرنے اور اچھی عادت سکھلانے و مہذب بنانے کا دستور العمل | ۸۸\nمتفرق ضروری ہدایات | ۹۳\nچند اور اہم ہدایات | ۹۵\nبچوں کو ماں باپ کا نام و پتہ ضرور بتادینا چاہیے | ۹۵\nباب ۱۱\nحقوق کا بیان | ۹۶\nاولاد کے ضروری حقوق کا خلاصہ | ۹۷\nحضرت عمر کے دربار کا ایک واقعہ | ۹۷\nاولاد کے حقوق میں کوتاہی اور اس کا نتیجہ | ۹۸\nاولاد خبیث اور بدمعاش کیسے ہو جاتی ہے | ۹۹\nبچوں کے اخلاق اور عادتیں کیسے خراب ہو جاتی ہیں | ۱۰۰\nچوری کی عادت رفتہ رفتہ ہوتی ہے | ۱۰۰\nآج کل کی تعلیم و تربیت کے برے نتائج | ۱۰۱\nبدحالی کا تدارک اور اصلاح کا طریقہ | ۱۰۲\nاولاد کی اصلاح کیلئے صحبت صالح کی ضرورت | ۱۰۲\nشفقت کا مقتضی اور بیٹے کو نصیحت کرنے کا طریقہ | ۱۰۳\nاولاد کی پرورش کرنے اور نان و نفقہ دینے کا شرعی ضابطہ | ۱۰۴\nلڑکے اور لڑکی کی شادی کرنا باپ کے ذمہ واجب ہے یا نہیں (گناہ کتنا ہوگا؟) | ۱۰۵\nباب ۱۲\nسختی کرنے کی ضرورت اور اس کے طریقے | ۱۰۷\nاصلاح و تربیت کیلئے سختی کرنے کی ضرورت | ۱۰۷\nضرورت کے وقت سختی نہ کرنے کا خطرہ\nفصل: سزا دینے کی مختلف صورتیں اور طریقے | ۱۰۹\nسختی کرنے کے حدود | ۱۱۰\nزیادہ سختی کرنے اور مارنے کے نقصانات | ۱۱۰\nسزا دینے کے غلط طریقے | ۱۱۱\nماں باپ کے ظلم و زیادتی | ۱۱۱\nسزا میں کتنی مار مار سکتے ہیں | ۱۱۲\nغصہ میں ہرگز نہ مارنا چاہیے | ۱۱۲\n\n---\n\nتربیت اولاد | ۷\nمضامین | صفحہ نمبر\nسزا دینے میں ظلم و زیادتی نہ ہونے پائے اس کی تدبیر | ۱۱۳\nاگر بہت زیادہ غصہ آئے تو کیا کریں | ۱۱۴\nسزا میں زیادتی کی تلافی کا طریقہ | ۱۱۴\nنافرمان اولاد | ۱۱۴\nاولاد کی پرورش اور علاج و معالجہ میں پریشانی سے بھی ترقی ہوتی ہے | ۱۱۵\nپریشانی کی وجہ اور اس کا حل | ۱۱۶\nاگر کسی طرح اولاد کی اصلاح نہ ہو اور عاجز ہو تو کیا کرے | ۱۱۶\nبچے اگر ناجائز کام کیلئے ضد کریں | ۱۱۷\nایک عبرت ناک واقعہ | ۱۱۸\nاولاد کی زیادہ محبت عذاب ہے | ۱۱۸\nمردوں کی ذمہ داری | ۱۱۹\nبچوں شوخ مزاجی اور ایک حکایت | ۱۲۰",
+      "status": "ok"
+    },
+    {
+      "page": 4,
+      "image": "pages/page-0004.webp",
+      "text": "تربیت اولاد | ۸\nرائے عالی\nعارف باللہ حضرت مولانا قاری سید صدیق احمد صاحب باندوی\n\nحضرت اقدس مولانا الشاہ محمد اشرف علی تھانوی قدس اللہ سرہ کو حکیم الامت اور مجدد الملت جو کہا جاتا ہے اس کی وجہ یہ ہے کہ حضرت کے علوم اور ان کی تعلیمات کا ذخیرہ حکمت اور تجدید کی باتوں سے معمور ہے۔ اللہ پاک نے اس صدی میں حضرت سے دین کے جملہ ابواب میں تجدید کا نمایاں کام لیا ہے جس پر آپ کی گرانقدر تصنیفات، علمی مجالس، صدہا مواعظ شاہد ہیں۔ اللہ پاک نے حضرت کے دل پر جن چیزوں کا القاء فرمایا اور زبان سے جو باتیں کہلوائیں وہ عوام و خواص سب کیلئے مشعل راہ ہیں۔\nاصلاح معاشرہ کے سلسلہ میں حضرت تھانویؒ نے اپنی حیات میں جو کوشش فرمائی ہے عزیز موصوف نے ان سب کو چھ رسالوں میں جمع کرنے کی کوشش کی ہے۔ اسلامی شادی، حقوق معاشرت، (میاں بیوی کے حقوق، ساس بہو کے جھگڑے اور ان کا شرعی حل) پردہ عقل و نقل کی روشنی میں، تربیت اولاد اور اس کے متعلقات، اصلاح خواتین، اسلامی تہذیب کے اصول و آداب، اصلاح معاشرہ کے یہ چھ رسالے حضرت تھانویؒ کے افادات کے اہم مرتب مجموعے ہیں۔ اصلاح معاشرہ کی جدوجہد کرنے والوں کیلئے حضرت کے یہ ارشادات انشاء اللہ مشعل راہ کا کام کریں گے۔ اللہ کی ذات سے امید ہے کہ عورتوں اور لڑکیوں کو گھروں اور مکاتب و مدارس میں ان کتابوں کے پڑھنے پڑھانے سے اچھے اثرات سامنے آئیں گے۔ دعا ہے کہ اللہ پاک اس سلسلہ کو قبول فرما کر سب کیلئے مفید بنائے۔\nصدیق احمد\n\n---\n\nتربیت اولاد | ۹\nپیش لفظ\n\n’’اولاد‘‘ کے سلسلہ میں اس وقت ساری دنیا پریشان نظر آتی ہے جو صاحب اولاد ہیں وہ بھی پریشان ہیں۔ اس وجہ سے کہ اولاد ناکارہ آوارہ اور بداخلاق اور نافرمان ہے اور اولاد سے محروم مرد و عورت کو دیکھو تو وہ بھی رنجیدہ اور پریشان نظر آتے ہیں کہ ان کے اولاد کیوں نہیں ہوتی؟ بچے ضائع ہو جاتے ہیں یا پھر اسی میں کڑھتے نظر آتے ہیں کہ لڑکیاں ہی لڑکیاں کیوں ہوتی ہیں اور محض لڑکی ہونے کی وجہ سے بیچاری عورت پر طرح طرح کے ظلم ڈھائے جاتے ہیں اور طلاق کی نوبت آتی ہے۔\nغیروں کو جانے دیجئے لیکن ایک کلمہ گو انسان کو تو اس کے شیطانی خیالات اور برائیوں سے احتراز کرنا چاہئے۔ اس کو تو اللہ کی تقدیر اور شرعی احکام پر راضی اور قانع ہونا چاہئے۔ جس طرح اولاد کا ہونا نعمت ہے نہ ہونا بھی نعمت ہے۔ جس طرح لڑکا ہونے میں بڑی حکمتیں و فوائد ہیں اسی طرح لڑکیاں ہونے میں بھی بے شمار مصلحتیں ہیں۔ یہ خدا ہی بہتر جانتا ہے کہ کس ماں باپ کیلئے لڑکا ہونا بہتر ہے اور کس کیلئے لڑکی ہونا مناسب ہے۔ اس کی حکمتوں کی تہہ تک کون پہنچ سکتا ہے۔\nيَهَبُ لِمَنْ يَّشَاءُ اِنَاثًا وَّيَهَبُ لِمَنْ يَّشَاءُ الذُّكُوْرَ (الآیۃ)\nترجمہ: وہ جو چاہے پیدا کرتا ہے جس کو چاہے بیٹیاں عطا فرماتا ہے اور جس کو چاہے بیٹے عطاء فرماتا ہے اور جس کو چاہے بے اولاد رکھتا ہے۔\nبندے کا کام تو اللہ کے فیصلہ پر راضی رہنا ہے۔ اس کو تو شرعی احکام کے سامنے سر جھکانے میں ہی سلامتی ہے۔",
+      "status": "ok"
+    },
+    {
+      "page": 5,
+      "image": "pages/page-0005.webp",
+      "text": "تربیت اولاد | ۱۰\nآج ماں باپ کو اولاد کے ناکارہ اور نافرمان ہونے کی تو شکایت رہتی ہے لیکن اولاد کی روحانی و جسمانی علمی و عملی تربیت میں ان کی طرف سے کیا کوتاہیاں ہوتی ہیں اور ان کے حقوق سے کس طرح غفلت برتی جاتی ہے اس کی طرف توجہ بھی نہیں ہوتی بلکہ اکثر ماں باپ کو اس کا علم بھی نہیں ہوتا کہ اولاد کے حقوق ہم پر کیا کیا ہیں۔ اس کے نتیجہ میں اولاد ناکارہ اور وبال جان ہوتی ہے جس سے حضور ﷺ نے بھی پناہ مانگی ہے۔\nاللهم انی اعوذ بک من ولد يكون علی وبالا\n(اے اللہ میں ایسی اولاد سے پناہ مانگتا ہوں جو وبال جان ہو)\nزیر نظر کتاب حکیم الامت حضرت مولانا اشرف علی تھانویؒ کے افادات کا مرتب کردہ مجموعہ ہے جس میں عقل و نقل اور تجربہ کی روشنی میں اولاد کے ہونے نہ ہونے، یا ہو کر مرجانے اور حالت حمل میں اور پیدائش سے لے کر زمانہ بلوغ تک روحانی و جسمانی تعلیم و تربیت کے اسلامی طریقے اور شرعی احکام بتلائے گئے ہیں۔ پیدائش کے بعد پیش آنے والے معاملات، عقیقہ، ختنہ وغیرہ امور تفصیل کے ساتھ ذکر کیے گئے ہیں۔ مرد و عورت کیلئے ماں باپ بننے سے پہلے اور اس کے بعد اس کا مطالعہ اولاد کی صحیح رہنمائی کیلئے ان شاء اللہ مفید ہوگا۔ اس کے مطابق عمل کرنے سے اولاد نہ صرف دنیا میں آنکھوں کی ٹھنڈک ہوگی بلکہ ذخیرہ آخرت بھی ثابت ہوگی انشاء اللہ۔\nاللہ پاک زائد سے زائد مسلمانوں کو اس سے استفادہ کی توفیق نصیب فرمائے۔\nمحمد زید\n۲۱ ذی الحجہ ۱۴۱۳ھ\n\n---\n\nتربیت اولاد | ۱۱\nباب نمبر ۱\n\nبچوں کی پرورش سے متعلق احادیث نبویہ\nبچوں کی پرورش میں مصیبتیں جھیلنے اور دودھ پلانے کی فضیلت\n\n☆ رسول اللہ ﷺ نے ارشاد فرمایا: عورت اپنی حالت حمل سے لے کر بچہ جننے اور دودھ چھڑانے تک فضیلت و ثواب میں ایسی ہے جیسے اسلام کی راہ میں سرحد کی نگہبانی کرنے والا (جس میں ہر وقت وہ مجاہدہ کیلئے تیار رہتا ہے) اور اگر (عورت) اس درمیان میں مرجائے تو اس کو شہید کے برابر ثواب ملتا ہے۔\n(طب عن ابن عمر، کسوۃ النساء بہشتی زیور)\n☆ رسول اللہ ﷺ نے فرمایا: جب عورت بچہ کو دودھ پلاتی ہے تو ہر گھونٹ کے پلانے پر اس کو ایسا اجر ملتا ہے جیسے کسی جاندار کو زندگی دے دی۔ پھر وہ جب دودھ چھڑاتی ہے تو فرشتہ اس کے کندھے پر (شاباشی سے ہاتھ) مارتا ہے اور کہتا ہے کہ: پچھلے گناہ سب معاف ہو گئے۔ اب آگے جو گناہ کا کام ہوگا وہ آئندہ لکھا جائے گا اور اس سے مراد گناہ صغیرہ ہیں۔ مگر گناہ صغیرہ کا معاف ہو جانا کیا تھوڑی بات ہے۔\n(کسوۃ النساء، بہشتی زیور)\n\nلڑکیوں کی پرورش کرنے کی فضیلت\n☆ رسول اللہ ﷺ نے ارشاد فرمایا: جس شخص کے تین لڑکیاں ہوں اور وہ ان کو",
+      "status": "ok"
+    },
+    {
+      "page": 6,
+      "image": "pages/page-0006.webp",
+      "text": "تربیت اولاد | ۱۲\nعلم و ادب سکھلائے اور ان کی پرورش کرے اور ان پر مہربانی کرے اس کیلئے ضرور جنت واجب ہو جاتی ہے۔\n(رواہ البخاری فی الادب)\nفائدہ: چونکہ اولاد سے طبعی محبت ہوتی ہے اس لئے اس حق کے بیان کرنے میں شریعت نے زیادہ اہتمام نہیں فرمایا، اور لڑکیوں کو چونکہ حقیر سمجھتے تھے اس لئے ان کی تربیت کی فضیلت بیان فرمائی۔\n(فروغ الایمان)\n\nحمل ساقط ہو جانے اور زچہ بچہ کے مرجانے کی فضیلت\n☆ رسول اللہ ﷺ نے ارشاد فرمایا جو عورت کنوارپنے کی حالت میں یا حمل میں بچہ جننے کے وقت یا چلے کے دنوں میں مرجائے اس کو شہادت کا درجہ ملتا ہے۔\n(بہشتی زیور)\n☆ رسول اللہ ﷺ نے ارشاد فرمایا: جو حمل گر جائے وہ بھی اپنی ماں کو گھسیٹ کر جنت میں لے جائے گا۔ جب کہ ثواب سمجھ کر صبر کرے۔\n(بہشتی زیور)\n☆ رسول اللہ ﷺ نے ارشاد فرمایا: جس عورت کے تین بچے مرجائیں اور وہ ثواب سمجھ کر صبر کرے تو جنت میں داخل ہوگی۔ ایک عورت بولی یا رسول اللہ ﷺ! جس کے دو ہی بچے مرے ہوں۔ آپ ﷺ نے فرمایا دو کا بھی یہی ثواب ہے۔ ایک روایت میں ہے کہ ایک صحابیؓ نے ایک بچہ کے مرنے کو پوچھا آپ ﷺ نے اس میں بھی بڑا ثواب بتلایا ہے۔\nرسول اللہ ﷺ نے عورتوں سے ارشاد فرمایا: کیا تم اس بات پر راضی نہیں (یعنی راضی ہونا چاہیے) کہ جب تم میں کوئی اپنے شوہر سے حاملہ ہوتی ہے اور وہ شوہر اس سے راضی ہو تو اس کو ایسا ثواب ملتا ہے جیسا کہ اللہ کی راہ میں روزہ رکھنے والے اور شب بیداری کرنے والے کو۔۔۔۔\nاور جب اس کو درد ہوتا ہے تو آسمان اور زمین کے رہنے والوں کو اس کی آنکھوں کی ٹھنڈک یعنی راحت کا جو سامان مخفی رکھا گیا ہے، اس کی خبر نہیں۔ پھر جب وہ بچہ جنتی ہے تو اس کے دودھ کا ایک گھونٹ بھی نہیں نکلتا اور اس کی پستان سے ایک\n\n---\n\nتربیت اولاد | ۱۳\nدفعہ بھی بچہ نہیں چوستا جس میں اس کو ہر گھونٹ اور ہر چوسنے پر ایک نیکی نہ ملتی ہو (یعنی ہر مرتبہ نیکی ملتی ہے) اور اگر بچہ کے سبب اس کو رات کو جاگنا پڑے اس کو راہ خدا میں ستر غلاموں کے آزاد کرنے کا اجر ملتا ہے۔ (کنز العمال، بہشتی زیور)\n☆ رسول اللہ ﷺ کی خدمت میں ایک عورت حاضر ہوئی اس کے ساتھ دو بچے تھے۔ ایک کو گود میں لے رکھا تھا دوسرے کی انگلی پکڑے ہوئے تھے۔ آپ نے دیکھ کر ارشاد فرمایا کہ: یہ عورتیں پہلے پیٹ میں بچہ کو رکھتی ہیں۔ پھر جنتی ہیں پھر ان کے ساتھ کس طرح محبت اور مہربانی کرتی ہیں۔ اگر ان کا برتاؤ شوہروں سے بُرا نہ ہوتا تو ان میں جو نماز کی پابند ہوتی وہ سیدھے جنت میں چلی جایا کرتی۔ (بہشتی زیور ص ۳۶۴)\n☆ رسول اللہ ﷺ نے ارشاد فرمایا: جو عورت بیوہ ہو جائے اور خاندانی بھی ہو۔ مالدار بھی ہو لیکن اس نے اپنے بچوں کی خدمت اور پرورش میں لگ کر اپنا رنگ میلا کر دیا ہو یہاں تک کہ وہ بچے یا تو بڑے ہو کر الگ رہنے لگے، یا مر مر گئے تو ایسی عورت جنت میں مجھ سے ایسی نزدیک ہوگی جیسے کلمہ والی انگلی اور بیچ کی انگلی۔\nفائدہ: اس سے مراد وہ عورت ہے جس کو نکاح کی خواہش قطعاً نہ ہو ورنہ بیوہ کو بھی نکاح کرنا ضروری ہے۔",
+      "status": "ok"
+    },
+    {
+      "page": 7,
+      "image": "pages/page-0007.webp",
+      "text": "تربیت اولاد | ۱۴\nباب نمبر ۲\n\nاولاد کی اہمیت اور اس کے فضائل\n\nحضرت معقل بن یسار رضی اللہ تعالیٰ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا: ’’ایسی عورت سے نکاح کرو جو محبت کرنے والی ہو اور بچے جننے والی ہو، کیونکہ میں تمہاری زیادتی سے دوسری امتوں پر فخر کروں گا کہ میری امت اتنی زیادہ ہے۔\n(ابوداؤد، نسائی)\nفائدہ: اولاد کا ہونا بھی کتنا بڑا فائدہ ہے زندگی میں بھی کہ وہ سب سے بڑھ کر اپنے خدمت گزار اور مددگار اور فرمانبردار اور خیر خواہ ہوتے ہیں، اور مرنے کے بعد اس کیلئے دُعا (اور ایصال ثواب) بھی کرتے ہیں اور اگر آگے نسل چلی تو اس کے دینی راستہ پر چلنے والے مدتوں تک رہتے ہیں (اور مرنے کے بعد بھی برابر اس کو ثواب ملتا رہتا ہے) اور قیامت میں بھی (بڑا فائدہ ہے) اسی طرح جو بچے بچپن میں مر گئے وہ اس کو بخشوائیں گے اور جو بالغ ہو کر نیک ہوئے وہ بھی (اپنے والدین کیلئے) سفارش کریں گے۔\nاور سب سے بڑی بات یہ ہے کہ مسلمانوں کی تعداد بڑھتی ہے جس سے دنیا میں بھی قوت بڑھتی ہے اور قیامت میں ہمارے پیغمبر ﷺ خوش ہو کر فخر فرمائیں گے۔\n(حیاۃ المسلمین)\n\n---\n\nتربیت اولاد | ۱۵\nحضور ﷺ کی اولاد سے محبت\n\nحق تعالیٰ نے اولاد کی محبت والدین کے دل میں پیدا کی ہے اور یہ ایسی محبت ہے جو مقدس ذاتیں محض حق تعالیٰ ہی کی محبت کیلئے مخصوص ہیں وہ بھی اس محبت سے خالی نہیں۔ چنانچہ سیدنا رسول اللہ ﷺ کو حضرات حسنینؓ سے ایسی محبت تھی کہ ایک بار آپ ﷺ خطبہ پڑھ رہے تھے کہ اتنے میں حضرات حسنینؓ لڑکھڑاتے ہوئے مسجد میں آگئے۔ حضور ﷺ سے ان کا لڑکھڑانا دیکھ کر نہ رہا گیا۔ آپ ﷺ نے درمیان خطبہ ہی ممبر سے اتر کر ان کو گود میں اٹھا لیا اور پھر خطبہ جاری فرما دیا۔ اگر آج کوئی شیخ ایسا کرے تو جہلاء اس کی حرکت کو خلاف وقار کہتے ہیں۔ مگر وہ زبان سنبھالیں کیسا وقار لئے پھرتے ہیں۔ آج کل لوگوں نے تکبر کا نام وقار اور خودداری رکھ لیا ہے۔\nاور وفات کے واقعات میں یہ ہوا کہ حضور ﷺ نے اپنے صاحبزادہ حضرت ابراہیمؓ کے وصال کے وقت رنج و غم کا اظہار فرمایا آپ ﷺ کی آنکھوں سے آنسو بھی جاری تھے اور زبان سے یہ بھی فرمایا کہ: اے ابراہیم ہم کو تمہاری جدائی کا واقعی صدمہ ہے۔\nالغرض اولاد کی محبت سے ذوات قدسیہ بھی خالی نہیں۔ یہ تو حق تعالیٰ کی حکمت ہے کہ ہمارے اندر اولاد کی محبت پیدا کردی اگر یہ داعی نہ ہوتا تو ہم ان کے حقوق ادا نہ کر سکتے۔\n(الفیض الحسن ملحقہ حقوق الزوجین ص ۱۲۰)\n\nاولاد کی محبت کیوں پیدا کی گئی؟\nبچے جو محض گُوہ کا ڈھیر اور موت کی پوٹ ہیں ان کی پرورش بغیر قلبی داعیہ (اور جذبہ) کے ہو ہی نہیں سکتی۔ بچے تو ہر وقت اپنی خدمت کراتے ہیں، خود خدمت کے لائق نہیں، ان کی حرکتیں بھی مجنونانہ (پاگل پن کی سی ہوتی) ہیں۔ مگر حق تعالیٰ نے ایسی محبت پیدا کردی ہے کہ ان کی مجنونانہ حرکت بھی بھلی معلوم ہوتی ہیں۔ حتیٰ کہ بعض دفعہ وہ خلاف تہذیب کام کرتے ہیں جس پر سزا دینا عقلاً ضروری ہوتا ہے مگر",
+      "status": "ok"
+    },
+    {
+      "page": 8,
+      "image": "pages/page-0008.webp",
+      "text": "تربیت اولاد | ۱۶\nبچوں کے متعلق عقلمندوں میں اختلاف ہو جاتا ہے۔ ایک کہتا ہے کہ سزا دی جائے دوسرا کہتا ہے کہ نہیں بچے ہیں ان سے ایسی غلطی ہو ہی جاتی ہے معاف کر دینا چاہیے۔ غرض اپنے بچوں کو تو کیوں نہ چاہیں۔ دوسرے کے بچوں کو دیکھ کر پیار آتا ہے اور ان کی حرکتیں اچھی معلوم ہوتی ہیں۔ اگر یہ محبت کا تقاضہ اور داعیہ نہ ہو تو راتوں کو جاگنا اور گُوہ موت کرانا دشوار ہو جاتا۔ کسی غیر کے بچہ کی خدمت کر کے دیکھو تو حقیقت معلوم ہو جائے گی۔ گو خدا کا خوف کر کے تم روزانہ اس کی خدمت کر دو مگر دل میں ناگواری ضرور ہوگی۔ غصہ بھی آئے گا۔ سوتیلی اولاد کی خدمت اس لئے گراں ہوتی ہے کہ اس کے دل میں ان کی محبت نہیں ہوتی، چونکہ اولاد کی خدمت بغیر محبت کے دشوار تھی اس لیے حق تعالیٰ نے اولاد کی محبت والدین کے دل میں ایسی پیدا کردی کہ اب وہ اس کی خدمت کرنے پر مجبور ہیں۔\n(الفیض الحسن ص ۱۳۹)\n\nاولاد کی تمنا\n(لوگوں کو) اولاد کی تمنا اس لئے ہوتی ہے کہ نام باقی رہے گا (خاندان اور سلسلہ چلے گا) تو نام کی حقیقت سن لیجئے کہ ایک مجمع میں جا کر ذرا لوگوں سے پوچھئے تو بہت سے لوگوں کو پردادا کا نام معلوم نہ ہوگا۔ جب خود اولاد ہی کو اپنے پردادا کا نام معلوم نہیں تو دوسروں کو خاک معلوم ہوگا؟ تو بتلائیے (اولاد والوں کا بھی) نام کہاں رہا۔\nصاحبو! نام تو اللہ کی فرمانبرداری سے چلتا ہے۔ اللہ کی فرمانبرداری کرو اس سے نام چلے گا۔ اولاد سے نام نہیں چلا کرتا۔ بلکہ اولاد نالائق ہوئی تو الٹی بدنامی ہوتی ہے۔ اور نام چلا بھی تو نام چلنا ہی کیا چیز ہے جس کی تمنا کی جائے۔\nیوں کسی کو طبعی طور پر اولاد کی بھی تمنا ہو تو میں اس کو برا نہیں کہتا کیوں کہ اولاد کی محبت انسان میں طبعی (فطری) ہے۔ چنانچہ بعض لوگ جنت میں بھی اولاد کی تمنا کریں گے حالانکہ وہاں نام کا چلنا بھی مقصود نہ ہوگا۔ کیونکہ جنت کے رہنے والے\n\n---\n\nتربیت اولاد | ۱۷\nکبھی ختم ہی نہ ہوں گے بلکہ وہاں اس تمنا کا منشا (سبب) محض طبعی تقاضہ ہوگا تو میں اس سے منع نہیں کرتا۔\nمقصود صرف یہ ہے کہ اس طبعی تقاضے کی وجہ سے عورت کی خطاء نکال لینا کہ تیرے اولاد نہیں ہوتی یا لڑکیاں ہی ہوتی ہیں بڑی غلطی ہے۔ اور اس قسم کے غیر اختیاری جرائم نکال کر ان سے خفا ہونا اور ان پر زیادتی کرنا ممنوع۔۔۔ اور ناجائز حرام ہے اس میں ان بیچاروں کی کیا خطاء۔ جو ہوتا ہے اللہ کی طرف سے ہوتا ہے۔\n(حقوق البیت ص ۳۹)\nیہ تو نہایت سخت غلطی ہے۔ مثلاً بعض لوگ بیوی سے کہتے ہیں کہ کم بخت تیرے کبھی اولاد ہی نہیں ہوتی تو اس میں وہ بے چاری کیا کرے۔ اولاد کا ہونا کسی کے اختیار میں تھوڑی ہے۔ بعض دفعہ بادشاہوں کے اولاد نہیں ہوتی حالانکہ وہ ہر قسم کی مقوی غذائیں اور۔۔۔ (حمل والی) دوائیں بھی استعمال کرتے ہیں مگر پھر بھی خاک نہیں ہوتا۔ یہ تو محض اللہ تعالیٰ کے قبضہ و اختیار کی بات ہے اس میں عورتوں کا کیا قصور ہے۔\nبعض مردوں کو ہم نے دیکھا ہے کہ وہ بیوی سے اس بات پر خفا ہوتے ہیں کہ کم بخت تیرے تو لڑکیاں ہی لڑکیاں ہوتی ہیں۔ سو اول تو اس میں اس کی کیا خطاء ہے بلکہ اطباء (ڈاکٹروں) سے پوچھو تو وہ شاید اس میں آپ ہی کا قصور بتلائیں۔ دوسرے یہ ناگواری کی بات بھی نہیں۔ (حقوق البیت ص ۳۵ ملحقہ حقوق الزوجین)\n\nاگر اولاد ذخیرہ آخرت ہو تو بہت بڑی نعمت ہے\nاگر اولاد دین میں مدد دے تو سبحان اللہ (اللہ تعالیٰ کی بہت بڑی نعمت ہے) ایک بزرگ تھے وہ نکاح نہ کرتے تھے۔ ایک مرتبہ سو رہے تھے کہ اچانک چونک پڑے اور کہنے لگے کہ جلدی کوئی لڑکی لاؤ (نکاح کرنا ہے) ایک مخلص مرید حاضر تھے۔ ان کی ایک کنواری لڑکی تھی۔ لا کر فوراً حاضر کی اسی وقت نکاح ہوا۔ اللہ تعالیٰ",
+      "status": "ok"
+    },
+    {
+      "page": 9,
+      "image": "pages/page-0009.webp",
+      "text": "تربیت اولاد | ۱۸\nنے ایک بچہ دیا اور وہ مر گیا۔ بیوی سے کہا کہ جو میرا مطلب تھا پورا ہو گیا۔ اب تجھ کو اختیار ہے اگر تجھ کو دنیا کی خواہش ہے تو میں تجھ کو آزاد کردوں تا کہ کسی سے نکاح کر لے اور اگر اللہ کی یاد میں اپنی عمر ختم کرنا ہو تو یہاں رہو۔ چونکہ وہ بیوی ان کے پاس رہ چکی تھی اور صحبت کا اثر اس کے اندر آگیا تھا۔ اس نے کہا کہ میں تو اب کہیں نہیں جاؤں گی۔ چنانچہ دونوں میاں بیوی اللہ کی یاد میں رہے۔ ان کے بعض خاص لوگوں نے پوچھا کہ حضرت یہ کیا بات ہے (اتنی جلدی شادی کرنے کی وجہ کیا تھی حالانکہ پہلے آپ انکار فرماتے تھے) فرمایا کہ بات یہ تھی کہ میں سو رہا تھا میں نے دیکھا کہ میدان محشر قائم ہے اور پل صراط پر لوگ گزر رہے ہیں۔ ایک شخص کو دیکھا کہ اس سے چلا نہیں جاتا لڑکھڑاتا ہوا چل رہا ہے۔ اسی وقت ایک بچہ آیا اور ہاتھ پکڑ کر آناً فاناً (یعنی فوراً) اس کو لے گیا۔ میں نے دریافت کیا کہ یہ کون ہے؟ ارشاد ہوا کہ یہ اس کا بچہ ہے جو بچپن میں مر گیا تھا۔ یہاں اس کا رہبر ہو گیا۔ اس کے بعد میری آنکھ کھل گئی۔ مجھے خیال آیا کہ میں اس فضیلت سے محروم نہ رہوں۔ شاید بچہ ہی میری نجات کا ذریعہ ہو جائے۔ اس لیے میں نے نکاح کیا تھا اور میرا مقصود حاصل ہو گیا۔\n(الدنیا ملحقہ دنیا و آخرت ص ۹۸)\n\nبعض اولاد وبال جان اور عذاب کا ذریعہ ہوتی ہے\nیاد رکھو! جس طرح اولاد ہونا نعمت ہے اسی طرح نہ ہونا بھی نعمت ہے۔ بلکہ جس کے نہ ہوئی یا جس کے ہو کر مر گئی ہو اس کو اور بھی زیادہ شکر کرنا چاہیے۔\nصاحبو! آج کل کی تو اولاد عموماً ایسی ہوتی ہے کہ وہ خدا سے غافل رہنے والی ہوتی ہے۔ پس جس کے نہ ہو وہ شکر کرے کہ اللہ تعالیٰ نے سب فکروں سے آزاد کیا ہے۔ ان کو چاہیے کہ اطمینان سے اللہ تعالیٰ کو یاد کریں۔\nبعض لوگوں کیلئے تو اولاد عذاب جان ہو جاتی ہے۔ جیسے منافقین کے بارے میں حق تعالیٰ ارشاد فرماتے ہیں:\n\n---\n\nتربیت اولاد | ۱۹\nلَا تُعْجِبْكَ أَمْوَالُهُمْ وَلَا أَوْلَادُهُمْ إِنَّمَا يُرِيدُ اللَّهُ لِيُعَذِّبَهُمْ بِهَا فِي الْحَيَاةِ الدُّنْيَا.\nیعنی اے محمدؐ آپ کو ان کے مال اور اولاد اچھے نہ معلوم ہوں۔ اللہ تعالیٰ تو یہ چاہتے ہیں کہ ان مالوں اور اولادوں کی وجہ سے ان کو اس دنیا کی زندگی میں عذاب دیں۔\nواقعی بعض لوگوں کیلئے تو اولاد وبال جان ہی ہو جاتی ہے۔ بچپن میں تو ان کے پیشاب پاخانہ میں نمازیں برباد کرتے ہیں۔ جب بڑے ہو جاتے ہیں تو ان کیلئے طرح طرح کی فکریں ہو جاتی ہیں کہ ان کیلئے جائیداد ہو روپیہ ہو۔ گھر ہو، خواہ دین رہے یا نہ رہے لیکن جس طرح بن پڑے گا ان کیلئے دنیا سمیٹیں گے اور ہر وقت اسی دھن میں رہیں گے۔ حلال و حرام میں بھی کچھ تمیز نہ کریں گے۔ پس ایسی اولاد کا نہ ہونا ہی نعمت ہے۔ جن لوگوں کے اولاد نہیں ان پر خدا کی بڑی نعمت ہے۔ اگر اولاد ہوتی تو ان کی کیا حالت ہوتی، واللہ اعلم۔\n\nجن کی صرف لڑکیاں ہی لڑکیاں ہوں\nان کی تسلی کیلئے ضروری مضمون\n\nحضرت خضر علیہ السلام کا واقعہ:\nحضرات! آپ کو خوب یاد ہوگا کہ خضر علیہ السلام نے جس لڑکے کو قتل کر دیا تھا۔ اس کیلئے اور اس کے والدین کیلئے (اس میں بڑی) مصلحت بھی تھی۔\nروایات سے معلوم ہوتا ہے کہ اس لڑکے کے قتل ہونے کے بعد اللہ تعالیٰ نے اس کے والدین کو ایک لڑکی دی جس کی اولاد میں انبیاء علیہم السلام پیدا ہوئے۔\nتو بتلائیے اگر آپ کے لڑکا ہوتا اور ویسا ہی ہوتا جیسا وہ لڑکا تھا جسے حضرت خضر علیہ السلام نے مار ڈالا تھا تو آپ کیا کر لیتے۔ یہ خدا کی بڑی مصلحت ہے کہ اس نے",
+      "status": "ok"
+    },
+    {
+      "page": 10,
+      "image": "pages/page-0010.webp",
+      "text": "تربیت اولاد | ۲۰\nآپ کو لڑکیاں دیں کیوں کہ عموماً لڑکیاں خاندان کو بدنام نہیں کیا کرتیں اور والدین کی اطاعت بھی خوب کرتی ہیں اور لڑکے تو آج کل ایسے آزاد ہوتے ہیں کہ خدا کی پناہ۔ ان کے ہونے سے تو نہ ہونا ہی بھلا تھا۔ اب آج کل اگر حضرت خضر علیہ السلام ایسے لڑکوں کو نہیں مارتے تو اللہ میاں تو ذبح کر سکتے ہیں۔ اور اللہ کا پیدا کرنا (یا پیدا کر کے موت دے دینا) یہ بھی ایک گونہ ذبح ہی کے مثل ہے۔\nاور جس کو اللہ تعالیٰ کچھ بھی اولاد نہ دیں نہ لڑکا نہ لڑکی اس کیلئے یہی مصلحت ہے۔ کیوں کہ وہ بندوں کی مصلحتوں کو ان سے زیادہ جانتے ہیں۔ دیکھئے آج ایک شخص بے فکری سے دین کے کام میں لگا ہوا ہے۔ کیوں کہ اس کے اولاد نہیں۔ اب اگر اس کے اولاد ہو جائے تو کیا خبر اس وقت یہ بے فکری رہے یا نہ رہے۔ اولاد کے ساتھ ہزاروں فکریں لگی ہوئی ہیں۔\n(حقوق البیت ص ۳۶)\n\nاولاد کے پس پشت مصیبتیں اور پریشانیاں\nعورت کیلئے تو بچہ کا ہونا سخت مصیبت ہے۔ لوگ کہا کرتے ہیں کہ عورت دوبارہ جنم لیتی ہے۔ مگر مرد کیلئے بھی کچھ کم مصیبت نہیں کہ زچہ خانہ کی خبر گیری۔ گوند، سونٹھ، گھی وغیرہ کیلئے خرچ کی ضرورت ہوتی ہے۔۔۔ اور بچہ صاحب جو تشریف لائے ہیں وہ تو مانند پھول اور پان کے ہیں (یعنی نہایت کمزور) ذرا سے میں کمھلا جاتے ہیں۔ سرد ہوا لگ گئی تو اینٹھ گئے اور گرم ہوا لگ گئی (یعنی لو لگ گئی) تو بھڑک اٹھے۔ کبھی رونا شروع ہوا تو روئے ہی جاتا ہے اور یہ پتہ نہیں چلتا کہ کیوں روتیا ہے۔ بچہ حیوان بے زبان ہوتا ہے۔ اپنا دکھ بیان نہیں کر سکتا۔ علاج بھی قرائن اور قیاس سے (یعنی اندازے سے) کیا جاتا ہے۔ کبھی یہ خیال ہوتا ہے کہ پیٹ میں درد ہے اس واسطے روتا ہے۔ لہٰذا گھٹی دی جاتی ہے اور کبھی خیال ہوتا ہے کہ کان میں درد ہے اس کے واسطے تمباکو کی پیک کان میں ڈلوائی جاتی ہے۔ یہ تکلیفیں تو وہ ہیں جو معمولی سمجھی جاتی ہیں۔ ان کی تدبیریں عورتیں خود ہی کر لیتی ہیں۔\n\n---\n\nتربیت اولاد | ۲۱\nاور کبھی ایسی بیماریاں بچوں کو ہوتی ہیں جو گھر والوں کی سمجھ میں نہیں آتیں اور بڑے بڑے قابل اور تجربہ کار حکیموں اور ڈاکٹروں کی تلاش کرنی پڑتی ہے اور ذرا سے بالشت بھر کے آدمی کیلئے ہزاروں روپیہ خرچ کرنا پڑ جاتا ہے اس وقت تارے نظر آتے ہیں۔ (دماغ چکرا جاتا ہے) اور بے ساختہ آدمی کہہ اٹھتا ہے کہ پہلی اولاد ہوئی تو ہمیں مار دیا بھلے مانس کا کیا قصور ہے؟ تو ہی نے تو اسے بلایا ہے۔\nغرض کہیں ناک دکھ رہی ہے کہیں آنکھ دکھ رہی ہے ذرا سا جی اچھا ہوتا ہے تو اپنی جان میں بھی جان آجاتی ہے اور جب اس کی طبیعت خراب ہوتی ہے تو اپنی زندگی بھی تلخ ہو جاتی ہے۔ بین الرجاء والخوف یعنی امید اور خوف کے درمیان کی زندگی کا لطف آتا ہے (اور درجات کی ترقی ہوتی ہے)۔ خیر خدا خدا کر کے لڑکا بڑا ہوا تو اب اس کی شادی ہوئی۔ پھر اُس کے اولاد ہوئی، اور سارا دھندا از سر نو شروع ہوا۔ جن تکلیفوں سے خدا خدا کر کے کچھ نجات پائی تھی اب پھر ان کا آغاز ہوا۔ اگر اس کے اولاد نہ ہوئی تو اس کا غم کہ اولاد کیوں نہیں ہوتی اور اگر ہوئی تو وہ بھی سب ساز و سامان لائی۔ یعنی وہی گو موت، وہی بیماری، وہی خرچ، وہی بے چینی، وہی ہر وقت کا شغل۔ غرض سارے غم تازے ہو گئے۔ یہ عیش و آرام ہے دنیا کا اور دنیا کے یہ اشغال۔۔۔ ایسے ہیں کہ جن سے کوئی بھی خالی نہیں۔ حتیٰ کہ لوگوں کی طبیعتیں ان سے ایسی مانوس ہو گئی ہیں کہ اگر یہ نہ ہوں تو طبیعت گھبراتی ہے کہ کوئی شغل نہیں۔\n(التبلیغ ج ۲۲ ص ۴۰ وعظ الاسلام الحقیقی)\n\nاولاد کی وجہ سے ہزاروں فکریں اور جھمیلے\nاولاد کے ساتھ ہزاروں فکریں لگی ہوئی ہیں۔ آج کسی کے کان میں درد ہے۔ کسی کے پیٹ میں درد ہے۔ کوئی گر پڑا ہے۔ کوئی گم ہو گیا ہے اور ماں باپ پریشان ہوتے ہیں۔ تو ممکن ہے کہ خدا نے اس کو اسی لئے اولاد نہ دی ہو کہ وہ اس کو آزاد رکھنا چاہتے ہوں۔",
+      "status": "ok"
+    },
+    {
+      "page": 11,
+      "image": "pages/page-0011.webp",
+      "text": "تربیت اولاد | ۲۲\nمیرے بھائی ایک کہانی سناتے تھے کہ ایک شخص نے صاحب عیال (بال بچہ والے) سے پوچھا کہ تمہارے گھر خیریت ہے؟ تو بڑا خفا ہوا کہ میاں خیریت تمہارے یہاں ہوگی۔ مجھے بد دعا دیتے ہو؟ ہمارے یہاں خیریت کہاں۔ ماشاء اللہ بیٹے بیٹیاں ہیں۔ پھر ان کی اولاد ہے۔ سارا گھر بچوں سے بھرا ہوا ہے۔ آج کسی کے کان میں درد ہے۔ کسی کو دست آرہے ہیں۔ کسی کی آنکھ دکھ رہی ہے۔ کوئی کھیل کود میں چوٹ کھا کر رو رہا ہے۔ ایسے شخص کے یہاں خیریت ہوگی؟ خیریت تو اس کے یہاں ہوگی جو منحوس ہو جس کے گھر میں کوئی بال بچہ نہ ہو۔ ہمارے یہاں خیریت کیوں ہوتی۔\nواقعی بچے کے ساتھ خیریت کہاں؟ بچپن میں ان کے ساتھ اس قسم کے رنج اور فکریں ہوتی ہیں اور جب وہ سیانے ہوئے تو اگر صالح (نیک) ہوئے تو خیر اور آج کل اس کی بہت کمی ہے۔ ورنہ پھر جیسا وہ ناک میں دم کرتے ہیں معلوم ہے۔ پھر ذرا اور بڑے ہوئے جوان ہو گئے تو ان کے نکاح کی فکر ہے۔ بڑی مصیبتوں سے نکاح بھی کر دیا تو اب یہ غم ہے کہ اس کے اولاد نہیں ہوتی۔ اللہ اللہ کر کے تعویذوں گنڈوں سے دواؤں سے اولاد ہوئی تو بڑے میاں کی اتنی عمر ہو گئی کہ پوتے بھی جوان ہو گئے۔ اب بچہ ان کو بات بات میں بے وقوف بناتا ہے اور ان کی خدمت کرنے سے اکتاتا ہے اور بیٹے پوتے منہ پر (سامنے ہی) کوری کوری (کھری کھری) سناتے ہیں اور یہ بے چارے معذور ایک طرف پڑے ہیں۔ یہ اولاد کا پھل ہے۔ تو پھر خواہ مخواہ لوگ اس کی تمنا کیوں کرتے ہیں۔ (حقوق البیت ص ۳۷)\n\nجن کے اولاد نہ ہوتی ہو ان کی تسلی کیلئے عجیب مضمون\nمیرے استاد مولانا سید احمد صاحب دہلوی کے ماموں مولانا سید محبوب علی صاحب جعفری کے کوئی اولاد نہیں ہوئی تھی۔ ایک دفعہ وہ غمگین بیٹھے تھے میرے استاد نے پوچھا اور یہ ان کے لڑکپن کا زمانہ ہے۔ کہ آپ غمگین کیوں ہیں؟ کہا مجھے اس کا\n\n---\n\nتربیت اولاد | ۲۳\nرنج ہے کہ بڑھاپا آگیا اور میرے اب تک اولاد نہیں ہوئی۔ استاد رحمۃ اللہ علیہ نے فرمایا سبحان اللہ یہ خوشی کی بات ہے یا غم کی؟ انہوں نے کہا کہ یہ خوشی کی بات کیسے ہے۔ فرمایا یہ تو بڑی خوشی کی بات ہے کہ آپ کے سلسلہ نسل (خاندان) میں ہی اصل مقصود ہیں اور (آپ کے) تمام آباء اجداد مقصود بالغیر (یعنی ذریعہ ہیں) بخلاف اولاد والوں کے کہ وہ خود مقصود نہیں ہیں۔ بلکہ ان کو تو غم کے واسطے پیدا کیا گیا ہے۔\nدیکھئے گیہوں دو قسم کے ہوتے ہیں۔ ایک وہ جن کو کھانے کیلئے رکھا جاتا ہے۔ دوسرے وہ جو تخم (بیج) کیلئے رکھے جاتے ہیں تو ان دونوں میں مقصود وہ ہے جو کھانے کیلئے رکھا جاتا ہے۔ کھیت بونے سے مقصود یہی گیہوں تھے اور جس کو تخم (بیج) کے واسطے رکھتے ہیں وہ مقصود نہیں بلکہ وہ واسطہ ہیں مقصود کے۔\nاسی طرح جس کے اولاد نہ ہو آدم علیہ السلام سے لے کر اس وقت تک ساری نسل میں مقصود وہی تھا اور سب (آباء واجداد) اس کے وسائل (ذرائع) تھے۔ اور جن کے اولاد ہوتی ہے وہ خود مقصود نہیں ہیں بلکہ تخم (بیج) کیلئے رکھے گئے ہیں۔ تو واقعی ہے تو یہ علمی مضمون۔ بے اولادوں کو اپنی حسرت اس مضمون کو سوچ کر ٹالنی چاہئے۔\nاور اگر اس سے بھی حسرت نہ جائے تو دنیا کی حالت دیکھ کر تسلی کر لیا کریں کہ جن کے اولاد ہے وہ کس مصیبت میں گرفتار ہیں اور اس سے بھی تسلی نہ ہو تو یہ سمجھ لیں کہ جو خدا کو منظور ہے وہی میرے واسطے خیر ہے۔ نہ معلوم اولاد ہوتی تو کیسی ہوتی اور یہ بھی نہ کر سکیں تو کم از کم یہ سمجھے کہ اولاد نہ ہونے میں بیوی کی کیا خطا ہے۔\n(حقوق البیت ملحقہ حقوق الزوجین ص ۳۸)",
+      "status": "ok"
+    },
+    {
+      "page": 12,
+      "image": "pages/page-0012.webp",
+      "text": "تربیت اولاد | ۲۴\nباب نمبر ۳\n\nجو اولاد مر جائے اس کا مر جانا ہی بہتر تھا\nحضرت خضر اور موسیٰ علیہ السلام کا قصہ قرآن مجید میں مذکور ہے کہ حضرت خضر علیہ السلام نے ایک بچہ کو قتل کر دیا تھا تو موسیٰ علیہ السلام نے فرمایا کہ ’’آپ نے یہ کیا کیا کہ ایک بے گناہ بچہ کو مار ڈالا‘‘ اور حضرت خضر علیہ السلام نے پہلے ہی موسیٰ علیہ السلام کو اپنے ساتھ رکھنے کی یہ شرط کر لی تھی کہ میرے کسی فعل پر اعتراض نہ کرنا۔ اس لئے انہوں نے فرمایا کہ ’’میں نے تم سے پہلے ہی کہہ دیا تھا کہ تم سے صبر نہ ہو سکے گا‘‘۔\nاس کے بعد اس واقعہ کی یہ حکمت بیان فرمائی کہ اس لڑکے کے والدین مومن ہیں اور یہ لڑکا بڑا ہو کر کافر ہوتا اور اس کی محبت میں اس کے ماں باپ بھی کافر ہو جاتے۔ اس لئے ارادہ الٰہی یہ ہوا کہ اس کا پہلے ہی خاتمہ کر دیا جائے اور اس کے بدلہ نیک اولاد ان کو ملے۔\nاس قصہ سے معلوم ہوا کہ جو بچے بچپن میں مر جاتے ہیں ان کا مر جانا ہی بہتر ہوتا ہے۔ اسی واسطے جو دیندار ہیں ان کو اولاد کے مر جانے کا غم تو ہوتا ہے لیکن پریشان نہیں ہوتے جو شخص اللہ تعالیٰ کو حکیم سمجھے گا، وہ کسی واقعہ سے پریشان نہ ہوگا۔ ہاں جس کی اس پر نظر نہیں اس پر اگر کوئی واقعہ ہوتا ہے مثلاً کوئی بچہ مر جاتا ہے تو اس پر\n\n---\n\nتربیت اولاد | ۲۵\nبڑا اتار چڑھاؤ ہوتا ہے۔ کہ زندہ رہتا تو ایسا ہوتا۔ دل کے اندر سے شعلے اٹھتے ہیں۔ ارمان ہوتے ہیں۔ حسرتیں ہوتی ہیں کہ ہائے ایسی لیاقت کا تھا۔ ایسا تھا ویسا تھا۔\nصاحبو! تم کو کیا خبر کہ وہ کیسا تھا۔ غنیمت سمجھو اسی میں مصلحت تھی ممکن ہے کہ بڑا ہو کر کافر ہوتا اور تم کو بھی کافر بنا دیتا۔ (الدنیا ملحقہ دنیا و آخرت ص ۹۹)\n\nچھوٹے بچوں کی موت ہو جانے کے فوائد اور اس کی حکمتیں\nچھوٹے بچوں کی موت میں ایک بڑی حکمت ہے اگر وہ پیش نظر رہے تو چھوٹے بچوں کے مرنے پر غم کے ساتھ خوشی کا بھی ایک پہلو سامنے ہوگا۔\nلوگوں کو اولاد کے بڑے ہونے کی خوشی محض اس لیے ہے کہ ان کا نفس یوں ہی چاہتا ہے ورنہ ان کو کیا خبر کہ بڑے ہو کر یہ کیسا ہوگا؟ والدین کی راحت کا ذریعہ ہوگا یا وبال جان ہوگا۔ اور پھر اگر وہ بڑا ہو کر مرے تو یہ خبر نہیں کہ وہ والدین کو آخرت میں کچھ نفع دے گا، یا خود ہی سہارے کا محتاج ہوگا، اور بچپن میں مرنے والے بچے بہت زیادہ کارآمد ہیں۔ ان میں یہ احتمال ہی نہیں کہ وہ آخرت میں نامعلوم یہ کس حال میں ہوں گے۔ کیوں کہ غیر مکلف (بچے) یقیناً مغفور لہ (بخشے بخشائے) ہیں اور وہ آخرت میں والدین کے بہت کام آئے گا۔\nحدیث سے معلوم ہوتا ہے کہ یہ بچے جنت میں جانے سے پہلے آخرت میں بھی بچے ہی رہیں گے اور ان کی عادتیں بھی بچوں کی ہوں گی (یعنی) وہی ضد کرنا اور اپنی بات پر اڑ جانا۔ پیچھے پڑ جانا لیکن یہ حالت جنت میں داخل ہونے سے پہلے ہوگی۔ پھر جنت میں پہنچ کر باپ بیٹے سب برابر ایک قد کے ہو جائیں گے۔\nحدیث میں آیا ہے کہ یہ بچے اڑ جائیں گے اور (اللہ تعالیٰ سے) کہیں گے کہ ہم جنت میں نہ جائیں گے جب تک ہمارے ماں باپ کو ہمارے حوالہ نہ کیا جائے۔ ہم تو ان کو اپنے ساتھ لے کر جنت میں جائیں گے۔ تو حق تعالیٰ فرمائیں گے۔",
+      "status": "ok"
+    },
+    {
+      "page": 13,
+      "image": "pages/page-0013.webp",
+      "text": "تربیت اولاد | ۲۶\nأَيُّهَا الطِّفْلُ الْمُرَاغِمُ رَبَّهُ اُدْخُلْ اَبَوَيْكَ......\nکہ اے ضدی بچے اپنے خدا سے ضد کرنے والے جا اپنے والدین کو بھی جنت میں لے جا۔ اس وقت یہ خوش خوش جنت میں اپنے ماں باپ کے ساتھ جائیں گے۔ تو یہ بے گناہ بچے اللہ میاں سے خود ہی بخشش کیلئے ضد کریں گے۔\nاور اگر بچہ بڑا ہو کر مر جائے تو حضرت خضر کا واقعہ یاد کر کے دل کو یہ سمجھا لو کہ نہ معلوم اس میں کیا حکمت ہوگی۔ شاید اگر یہ اور زندہ رہتا تو دین کو بگاڑ لیتا یا دنیا میں وبال جان ہوتا۔\nاس کے بعد احادیث میں مصائب و حوادث کی جو تفصیلی حکمتیں مذکور ہیں نیز ان پر ثواب بتلایا گیا۔ ان کو پیش نظر رکھیں۔ ان شاء اللہ غم بہت کم ہو جائے گا۔\nبس حاصل یہ ہے کہ جس کو اللہ تعالیٰ اولاد دیں اس کیلئے یہی اچھا ہے کہ جس کو نہ دیں اس کیلئے یہی اچھا ہے۔ اگر کسی کے بالکل ہی اولاد نہ ہو وہ یہ سمجھے کہ میرے لئے اسی میں حکمت ہے۔ نہ معلوم اولاد ہوتی تو کن کن مصیبتوں کا سامنا ہوتا۔\nاور جس کو اللہ تعالیٰ اولاد دے کر چھین لیں۔ اس کیلئے اسی میں مصلحت ہے۔ لِلّٰہِ مَا اَخَذَ وَمَا اَعْطٰی۔ کا یہی مطلب ہے جو حدیث میں مصیبتوں کی تسلی کیلئے آیا ہے اور یہی مطلب ہے اِنَّا لِلّٰہِ الخ کا۔ اور اس میں (مذکورہ تدبیر و اعتقاد کو صبر کے پیدا کرنے میں بڑا دخل ہے۔ اِنَّا لِلّٰہِ الخ کے مضمون کو صبر حاصل کرنے میں بہت بڑا دخل ہے۔ یہی وہ مضمون ہے جس کی وجہ سے حضرت ام سلیم صحابیہؓ نے کامل صبر فرمایا اور اپنے شوہر کو بھی صابر بنایا۔ (الاجر النبیل ملحقہ فضائل صبر و شکر)\n\nچھوٹی اولاد کے مرجانے کے فضائل\nحدیث میں آتا ہے کہ رسول اللہ ﷺ نے فرمایا: جس شخص کے تین بچے مر گئے ہوں وہ اس کیلئے جہنم کی آگ سے آڑ بن جائیں گے۔ کسی نے عرض کیا یا رسول اللہ ﷺ کسی کے دو بیٹے مرے ہوں؟ فرمایا وہ بھی، پھر کسی نے عرض کیا\n\n---\n\nتربیت اولاد | ۲۷\nیا رسول اللہ ﷺ جس کا ایک ہی بچہ مرا ہو؟ فرمایا: وہ بھی، پھر کسی نے عرض کیا یا رسول اللہ ﷺ جس کا ایک بھی بچہ نہ مرا ہو تو آپ نے فرمایا:\nانا فرط لامتی ولن يصابوا بمثلى\nکہ تو میں اپنی امت کا آگے جا کر سامان کرنے والا ہوں، اور میری موت جیسا حادثہ میری امت پر کوئی نہ آئے گا۔\nاس لیے ان کے واسطے میری وفات کا صدمہ ہی مغفرت کیلئے کافی ہے۔ یعنی میں آگے جا کر اپنی امت کیلئے مغفرت کی کوشش و سفارش کروں گا۔\nاس پر شاید کوئی یہ کہے کہ جیسے بے اولادوں کیلئے حضور ﷺ کی وفات کافی ہے۔ ایسی ہی اولاد والوں کیلئے بھی کافی تھی۔ پھر اولاد کی شفاعت کی ضرورت کیا تھی۔\nاس کا جواب یہ ہے کہ ہم کو زیادہ تسلی کیلئے اس کی ضرورت تھی۔ دو وجہ سے ایک یہ کہ رسول اللہ ﷺ تو ادب و خوف کے ساتھ شفاعت فرمائیں گے اور بچہ ضد کے ساتھ شفاعت کرے گا۔ یہ بچے جس طرح یہاں والدین (ماں باپ) سے ضد کرتے ہیں۔ قیامت میں اللہ تعالیٰ سے بھی ضد اور ناز و نخرے کریں گے۔ چنانچہ احادیث میں آتا ہے کہ بچہ جنت کے دروازے پر جا کر کھڑا ہو جائے گا اس سے کہا جائے گا اندر جاؤ۔ کہے گا نہیں، فرشتے پوچھیں گے کیوں؟ کہے گا۔ جب تک ہمارے ماں باپ ہمارے ساتھ نہ ہوں گے اس وقت تک ہم جنت میں نہیں جا سکتے۔ اس سے حق تعالیٰ فرمائیں گے:\nأَيُّهَا الطِّفْلُ الرَّاغِمُ رَبَّهُ اَدْخُلْ اَبَوَيْكَ الْجَنَّةَ.\nاے اپنے پروردگار سے ضد کرنے والے بچے جا اپنے ماں باپ کو بھی جنت میں لے جا۔\nدوسرے عقلاً (شفاعت کرنے والوں کی) تعداد بڑھنے سے زیادہ قوت (و تسلی) ہوتی ہے۔ اگرچہ حضور ﷺ کو اس کی ضرورت نہیں۔ آپ تنہا ہی کافی ہیں۔ مگر طبعاً (فطری طور پر) عدد بڑھنے سے تسلی زیادہ ہوتی ہے۔\n(الخبر بالصبر فضائل صبر و شکر ص ۳۳۱)",
+      "status": "ok"
+    },
+    {
+      "page": 14,
+      "image": "pages/page-0014.webp",
+      "text": "تربیت اولاد | ۲۸\nایک بزرگ کی حکایت\nایک بزرگ کی حکایت ہے کہ انہوں نے جوانی میں نکاح نہ کیا تھا اور بے نکاح رہنے ہی کی نیت کی تھی۔ ہر چند مریدوں نے عرض بھی کیا (کہ شادی کر لیجئے) مگر آپ نے منظور نہیں کیا۔ ایک دفعہ دوپہر کو سو کر اٹھے تو اسی وقت تقاضا کیا کہ جلدی میرا نکاح کرو۔ مریدوں نے فوراً اس کی تعمیل کی۔ ایک مرید نے اپنی لڑکی سے نکاح کر دیا۔ آپ نکاح کے حقوق ادا کرتے رہے۔ یہاں تک کہ ایک لڑکا بھی پیدا ہو گیا اور کچھ دنوں کے بعد مر گیا تو آپ نے فرمایا الحمد للہ مراد حاصل ہو گئی۔ اور بیوی سے کہا کہ اب مجھے تیری ضرورت نہیں۔ میرا جو مقصد تھا پورا ہو گیا۔ اب اگر تو نکاح کا لطف حاصل کرنا چاہے تو میں طلاق دے کر کسی جوان صالح سے نکاح کر دوں اور اگر میرے پاس رہنا چاہے تو کھانے پینے کی تیرے واسطے کمی نہیں مگر حقوقِ نکاح کا مطالبہ نہ کرنا وہ لڑکی بھی نیک تھی اس نے کہا کہ مجھے تو صرف آپ کی خدمت مقصود ہے اور کچھ مطلوب نہیں۔\nخدام کو یہ بات سن کر حیرت ہوئی کہ پہلے تو اس تقاضے سے نکاح کیا تھا اور اب طلاق دینے کو آمادہ ہو گئے۔ خدام نے (ان بزرگ سے) اس کا سبب پوچھا فرمایا کہ میں نے نکاح کا تقاضا کسی نفسانی ضرورت کی وجہ سے نہیں کیا تھا بلکہ اس کا سبب یہ تھا کہ میں نے خواب دیکھا تھا کہ میدان قیامت برپا ہے اور لوگ پل صراط سے گزر رہے ہیں۔ جو دوزخ کے اوپر بچھایا گیا ہے۔ پھر میں نے ایک شخص کو دیکھا کہ پل صراط سے گزرتے ہوئے اس کے قدم ڈگمگائے اور قریب تھا کہ جہنم میں جا گرے کہ اچانک ایک بچہ نے آ کر اس کو سنبھالا اور مضبوطی کے ساتھ اس کا ہاتھ پکڑ کر بجلی کی طرح پل صراط سے پار لے گیا۔ میں نے فرشتوں سے پوچھا کہ یہ بچہ کون تھا؟ کہا کہ اسی شخص کا بیٹا تھا۔ بچپن میں انتقال کر گیا تھا۔ آج اس کا سفارشی ہو گیا۔ خواب سے بیدار ہو کر مجھے فکر ہوئی کہ میرے پاس آخرت کی اور جائیدادیں تو ہیں\n\n---\n\nتربیت اولاد | ۲۹\n(یعنی عبادات نماز روزہ وغیرہ) مگر یہ جائیداد نہیں۔ اس لئے میں نے چاہا کہ یہ جائیداد بھی پاس ہونا چاہئے۔ چنانچہ نکاح ہوا اور بچہ پیدا ہو کر مر گیا تو ان کا مقصود حاصل ہو گیا۔\n(الاجر النبیل فضائل صبر و شکر ص ۶۳۷)\n\nایک حدیث پاک کا مفہوم\nحدیث میں آتا ہے کہ جب کسی مسلمان کا بچہ مرتا ہے تو ملائکہ اس کی روح کو لے کر آسمان پر پہنچتے ہیں تو اللہ تعالیٰ ان سے ارشاد فرماتے ہیں: کیا تم نے میرے بندہ کے بچہ کو لے لیا؟ وہ کہتے ہیں کہ: اے اللہ ہاں، پھر فرماتے ہیں: کیا تم نے میرے بندہ کے جگر گوشہ کو لے لیا؟ وہ کہتے ہیں کہ: اے اللہ! ہاں، پھر فرماتے کہ میرے بندہ نے کیا کہا۔ فرشتے عرض کرتے ہیں کہ: اے اللہ! اس نے آپ کی حمد کی (یعنی آپ کا شکر ادا کیا) اور صبر کیا۔ اس پر حق تعالیٰ فرماتے ہیں کہ گواہ رہو۔ میں نے اپنے بندہ کو بخش دیا۔ اور اس کیلئے جنت میں ایک محل تیار کرو اور اس کا نام ’’بیت الحمد‘‘ رکھو۔\nیہ تو چھوٹوں کے مرنے پر وعدہ ہے جس سے ثابت ہو گیا کہ اللہ تعالیٰ بچوں کے مرنے پر نعم البدل (یعنی اچھا بدلہ) عطا فرماتے ہیں یعنی مغفرت اور جنت کا محل۔\n(الخبر بالصبر ملحقہ فضائل صبر و شکر ص ۳۳۳)\n\nبڑی اولاد کے مرجانے کی فضیلت\nاور بڑوں کے مرجانے پر بھی اسی طرح اجر و ثواب کا وعدہ ہے حدیث میں ہے حق تعالیٰ فرماتے ہیں:\nمن اخذت صفية (اى حبيبه)... يكن له ثواب الا الجنة او كما قال.\nحق تعالیٰ فرماتے ہیں کہ میں جس شخص کے محبوب اور پیارے کو لے لوں جو عام ہے خواہ وہ محبوب چھوٹا ہو یا بڑا (بھائی ہو یا بیوی) اس کا اجر جنت کے سوا کچھ",
+      "status": "ok"
+    },
+    {
+      "page": 15,
+      "image": "pages/page-0015.webp",
+      "text": "تربیت اولاد | ۳۰\nنہیں۔\nیعنی وہ جنت میں ضرور پہنچے گا۔ یہاں بھی نعم البدل (اچھے بدل) کا وعدہ ہے اور جنت سے بہتر نعم البدل اور کیا ہوگا۔\nاسی مضمون کو ایک بدوی (دیہاتی) نے بہت خوبی کے ساتھ بیان فرمایا ہے جب حضرت عباس رضی اللہ عنہ کا انتقال ہوا اور حضرت عبداللہ بن عباس کو بہت صدمہ ہوا تو بدوی نے آ کر اشعار میں ان کو تسلی دی۔ اشعار تو اہل عرب کی گھٹی میں ہیں۔ بچہ بچہ یہاں تک کہ عورتیں بھی عرب میں شاعر ہوتی ہیں۔\nحضرت عبداللہ بن عباس فرماتے ہیں کہ مجھے اس بدوی (دیہاتی شخص) سے بہتر کسی نے تسلی نہیں دی۔ چنانچہ کہتا ہے۔\nاِصْبِرْ نَكُنْ بِكَ صَابِرِيْنَ فَاِنَّمَا\nصَبْرُ الْرَّعِيَّةِ بَعْدَ صَبْرِ الرَّاسِ\nاے ابن عباس آپ صبر کیجئے۔ تاکہ ہم بھی آپ کی وجہ سے صابر بنیں۔\nمطلب یہ ہے کہ آپ مقتداء ہیں۔ آپ کے افعال کی سب اتباع کرتے ہیں۔ پس ایسے حوادث میں آپ صابر رہیں گے تو ہم بھی مصیبت کے وقت میں صابر رہا کریں گے۔ اگر آپ نے صبر نہ کیا تو عوام بھی صبر نہ کریں گے۔\nسبحان اللہ! کیسے اچھے عنوان سے صبر کی ترغیب دی۔ آگے کہتا ہے۔\nخير من العباس اجرك بعده\nواللّٰه خَيْرٌ منك للعبَّاسِ\nآپ کیلئے حضرت عباس کے زندہ رہنے سے وہ اجر بہتر ہے جو ان کے وصال پر آپ کو ملا۔ کیوں کہ حضرت عباسؓ اگر زندہ رہتے تو بہت سے بہت آپ کو ملتے۔ اور آپ کیلئے ثواب ان سے بہتر ہے۔ کیوں کہ ثواب کی حقیقت ہے اللہ تعالیٰ کی رضا مندی۔ تو یوں کہیے کہ حضرت عباسؓ کے وصال پر صبر کرنے سے خدا آپ کو ملا۔ اور یقیناً خدا تعالیٰ سب سے بہتر ہے، اور حضرت عباسؓ کیلئے خدا آپ سے بہتر\n\n---\n\nتربیت اولاد | ۳۱\nہے۔ کیوں کہ وہ مر کر خدا کے پاس پہنچ گئے۔ اگر نہ مرتے تو دنیا میں رہتے جس میں رویت الٰہی (یعنی اللہ کا دیدار) نہیں ہو سکتا۔ (الخبر بالصبر، فضائل صبر و شکر ص ۳۳۳)\n\nصبر و تسلی کا ایک اور مضمون\nمرنے والے کے متعلق یہ سوچے کہ اگر وہ اس وقت نہ مرتا بلکہ زیادہ دن تک بیمار رہ کر صاحب فراش بن کر (یعنی بستر پکڑ کر) مرتا تو شاید مبغوض ہو کر مرتا کہ شاید رشتہ دار بھی گھبرا جاتے، اور اس میں بھی اس کا نقصان تھا۔ کیوں کہ تم اس کو اس حالت میں یاد نہ کرتے اور ثواب بھی نہ پہنچاتے۔ کیوں کہ ثواب اسی کو پہنچاتے ہیں جس کے مرنے کا صدمہ ہوتا ہے اور جس کے مرنے پر خوشی ہو کہ اچھا ہوا پاپ کٹا۔ اس کو بہت کم یاد کیا جاتا ہے۔\nاسی طرح تمہارا بھی نفع اسی میں ہے کہ اپنا عزیز محبوب حالت میں مرے (یعنی تمہاری نگاہ میں محبوب ہو) کیوں کہ تم اس کو یاد کرتے ہو تو وہ بھی تمہارے واسطے دعا کرتا ہے۔ پس تم کو اس سے نفع پہنچتا ہے اور اس کو تم سے نفع پہنچتا ہے۔\n(الخبر بالصبر ملحقہ فضائل صبر و شکر ص ۳۳۵)\n\nحضرت ام سلیم کا واقعہ\nحضرت ام سلیم کا قصہ حدیث میں اس طرح آیا ہے کہ ان کا ایک بچہ بیمار تھا۔ حضرت طلحہ رضی اللہ عنہ (ان کے شوہر) باہر سے ان کا حال دریافت کیا کرتے تھے۔ ایک دن اس کا انتقال ہو گیا اور شام کو حضرت طلحہ رضی اللہ عنہ آئے تو حضرت ام سلیمؓ نے ان پر ظاہر نہیں کیا کہ بچہ کا انتقال ہو گیا تا کہ سن کر پریشان نہ ہوں اور پریشانی میں کھانا نہ کھا سکیں۔ بلکہ جب انہوں نے دریافت کیا کہ بچہ کیسا ہے؟ تو یہ جواب دیا کہ اب تو سکون ہے (اور واقعی موت سے بڑھ کر کیا سکون ہوگا) یہ سن کر انہوں نے کھانا کھایا اور رات کو بیوی کی طرف میلان بھی ہوا۔ بیوی نے بے انتہا صبر کیا کہ اس سے بھی انکار نہ کیا۔ جب صبح ہوئی تو کہا کہ میں تم سے ایک مسئلہ پوچھتی ہوں کہ اگر",
+      "status": "ok"
+    },
+    {
+      "page": 16,
+      "image": "pages/page-0016.webp",
+      "text": "تربیت اولاد | ۳۲\nکسی نے ہم کو کوئی چیز بطور امانت کے دی ہو پھر بعد میں وہ امانت کو واپس لینا چاہے تو کیا کرنا چاہئے۔ حضرت طلحہ رضی اللہ عنہ نے جواب دیا کہ یہی چاہئے کہ جب مالک اس کو واپس لینا چاہے تو بڑی خوشی کے ساتھ واپس کر دیا جائے۔ حضرت ام سلیمؓ نے کہا کہ تو پھر اپنے بچہ پر صبر کرو اور خوشی کے ساتھ اس کے دفن کرنے کا انتظام کرو۔ کیوں کہ خدا نے اپنی امانت لے لی ہے۔\nحضرت طلحہ رضی اللہ عنہ بڑے جھلائے۔ (یعنی غصہ ہوئے) کہ تم نے رات ہی کو کیوں خبر نہ کی۔ کہا کیا ہوتا۔ رات کو دفن کرنے میں مصیبت ہوتی، اور رات بھر پریشان رہتے اور کھانا بھی نہ کھاتے۔ اس لئے رات کو خبر نہ کی۔\nرسول اللہ ﷺ کے پاس حضرت طلحہ رضی اللہ عنہ گئے تو آپ ﷺ نے فرمایا کہ: اللہ تعالیٰ کو ام سلیم کا عمل بہت پسند آیا اور میں امید کرتا ہوں کہ آج رات تم دونوں کو خدا نے مبارک اولاد عطا فرمائی ہے۔ چنانچہ حضرت عبداللہ بن طلحہ رضی اللہ عنہ پیدا ہوئے جو بڑے عالم اور بڑے سخی صاحب اموال و اولاد تھے۔\nتو حضرت ام سلیم نے سچ فرمایا کہ یہ اولاد اللہ تعالیٰ کی امانت ہے۔ اس کو وہ جب لینا چاہیں خوش ہو کر خدا کے حوالہ کر دینا چاہئے۔\nاس پر شاید یہ سوال ہوگا کہ یہ امانت ہے تو پھر اللہ نے اس کی اتنی محبت کیوں دی ہے؟ (اگر محبت نہ ہوتی تو اتنا غم بھی نہ ہوتا) اس کا جواب یہ ہے کہ (اتنی محبت اس وجہ سے دی ہے) تا کہ پرورش ہو سکے۔ کیوں کہ بغیر محبت کے اس کے پیشاب پاخانہ (کو اٹھانا اور اس) کی پرورش کرنا مشکل ہے۔ اس لئے غیر کی اولاد پالنا بہت دشوار ہے اور جب بچہ کی پرورش ہو چکتی ہے تو محبت میں بھی کمی ہونے لگتی ہے۔ یہی وجہ ہے کہ بڑے بیٹے کے ساتھ ویسی محبت نہیں ہوتی جیسی چھوٹے سے ہوتی ہے۔\nغرض اولاد کو بھی خدا کی چیز سمجھو کہ اس کی امانت چند روز ہمارے پاس ہے پھر اس کے فوت ہونے پر زیادہ افسوس نہ ہوگا۔ کیونکہ پریشانی کی بنیاد تو یہی ہے کہ تم ان کو اپنی چیز سمجھتے ہو۔\n(الاجر النبیل ملحقہ فضائل صبر و شکر ص ۶۳۹)\n\n---\n\nتربیت اولاد | ۳۳\nباب نمبر ۴\n\nحصول اولاد کی اہم دعائیں اور عملیات\n\nرَبِّ لَا تَذَرْنِيْ فَرْدًا وَّ اَنْتَ خَيْرُ الْوَارِثِيْنَ ٥\nاے میرے رب مجھے اکیلا نہ چھوڑیئے اور تو سب سے اچھا وارث ہے۔\nجس کو اولاد سے مایوسی ہو، نماز کے بعد تین مرتبہ پڑھا کرے ان شاء اللہ صاحب اولاد ہو جائے گا۔ (اعمال قرآنی)\n\nرَبِّ هَبْ لِيْ مِنْ لَّدُنْكَ ذُرِّيَّةً طَيِّبَةً اِنَّكَ سَمِيْعُ الدُّعَاءِ\nاے رب مجھے اپنی عنایت سے اچھی ذریت عطاء فرمایا بے شک تو ہی دُعا کا سننے والا ہے۔\nجس کو اولاد سے مایوسی ہو وہ اس آیت کو پڑھا کرے۔ خداوند کریم اس کی برکت سے فرزند صالح عطا فرمائے گا۔ (اعمال قرآنی)\n\nاَلْبَارِئُ الْمُصَوِّرُ کا بکثرت ذکر کرنے یعنی اٹھتے بیٹھتے پڑھنے سے صنائع عجیبہ کا ایجاد آسان ہوگا۔\nاگر بانجھ عورت (جس کے اولاد نہ ہوتی ہو) سات روز تک روزہ رکھے اور پانی سے افطار کرے اور افطار کے بعد ۲۱ مرتبہ پڑھے تو انشاء اللہ حمل قرار پائے گا۔\n\nاَوْ كَظُلُمَاتٍ فِيْ بَحْرٍ لُّجِّيٍّ يَّغْشَاهُ مَوْجٌ مِّنْ فَوْقِهِ سَحَابٌ",
+      "status": "ok"
+    },
+    {
+      "page": 17,
+      "image": "pages/page-0017.webp",
+      "text": "تربیت اولاد | ۳۴\nظُلُمَاتٌ بَعْضُهَا فَوْقَ بَعْضٍ اِذَا أَخْرَجَ يَدَهُ لَمْ يَكَدْ يَرَاهَا\nوَمَنْ لَّمْ يَجْعَلِ اللّٰهُ لَهُ نُوْرًا فَمَا لَهُ مِنْ نُّوْرٍ۔\nچالیس لونگوں پر سات بار اس آیت کو پڑھے اور حیض کے غسل سے فراغت کے بعد روزانہ ایک لونگ کھائے اور لونگ رات کو کھائے اور اس پر پانی نہ پئے اور ان دنوں میں اس کا شوہر اس سے صحبت کرتا رہے۔ (اعمال قرآنی)\n\nچند آسان مفید عملیات\n\nحفاظت حمل کیلئے:\nاَيُّهَا النَّاسُ اتَّقُوْا رَبَّكُمْ اِنَّ زَلْزَلَةَ السَّاعَةِ شَيْءٌ عَظِيْمٌ\nحفاظت حمل کیلئے مفید ہے ہر نماز کے بعد تین مرتبہ پڑھا کرے۔\nاَللّٰهُ يَعْلَمُ مَا تَحْمِلُ كُلُّ اُنْثٰى وَمَا تَغِيْضُ الْاَرْحَامُ وَمَا تَزْدَادُ\nوَكُلُّ شَيْءٍ عِنْدَهُ بِمِقْدَارٍ۔\nاگر حمل گر جانے کا خوف ہو یا حمل نہ ٹھہرتا ہو۔ تو یہ آیت لکھ کر عورت کے باندھے۔ ان شاء اللہ حمل محفوظ رہے گا اور اگر ٹھہرتا نہ ہو تو قرار پائے گا۔ (اعمال قرآنی)\n\nولادت میں آسانی کیلئے\nاِذَا السَّمَاءُ انْشَقَّتْ وَاَذِنَتْ لِرَبِّهَا وَحُقَّتْ وَاِذَا الْاَرْضُ مُدَّتْ\nوَاَلْقَتْ مَا فِيْهَا وَتَخَلَّتْ۔\nان آیتوں کو لکھ کر ولادت کی آسانی کیلئے بائیں ران میں باندھے ان شاء اللہ بہت آسانی سے ولادت ہوگی۔ مگر ولادت کے بعد فوراً کھول دینا چاہئے۔ (اعمال قرآنی)\n\nنظر سے حفاظت کیلئے:\nوَاِنْ يَّكَادُ الَّذِيْنَ كَفَرُوْا لَيُزْلِقُوْنَكَ بِاَبْصَارِهِمْ لَمَّا سَمِعُوا\n\n---\n\nتربیت اولاد | ۳۵\nالذِّكْرَ وَيَقُوْلُوْنَ اِنَّهُ لَمَجْنُوْنٌ وَمَا هُوَ اِلَّا ذِكْرٌ لِّلْعَلَمِيْنَ۔\nحسن بصری رضی اللہ عنہ نے فرمایا کہ نظر بد کیلئے مفید ہے (اس کو لکھ کر باندھ دیں یا بچہ پر دم کریں۔ (اعمال قرآنی)\n\nبچوں کی ہر بلا اور شر سے حفاظت کیلئے:\nبسم الله الرحمن الرحيم اعوذ بكلمات الله التامات كلها من شر ما خلق بسم الله خير الاسماء، بسم الله رب الارض ورب السماء بسم الله الذي لا يضر مع اسمه شئ في الارض ولا في السماء وهو السميع العليم\nاس تعویذ سے بچے ہر بلا سے محفوظ رہیں گے۔ اس تعویذ کو لکھ کر موم جامہ کر کے بچوں کے گلے میں ڈال دے۔ اللہ تعالیٰ اس کی برکت سے حفاظت میں رکھے گا۔ (اعمال قرآنی)\n\nعورت کا دودھ بڑھنے کے لئے:\n(۱) سورہ حجرات کو لکھ کر پلانے سے دودھ بڑھے گا اور حمل محفوظ رہے گا۔\n• سورہ الحجر جو شخص زعفران سے لکھ کر کسی عورت کو پلائے اس کا دودھ بڑھ جائے۔ (اعمال قرآنی)\n\nبچہ کا دودھ چھڑانے کے لئے:\nجس کا دودھ چھڑانا ہو سورہ بروج کو لکھ کر اس کو باندھ دے با آسانی چھوڑ دے گا۔\n\nآسانی سے دانت نکلنے کے لئے:\nجس بچہ کے دانت نہ نکلے ہوں سورہ قٓ کی شروع کی آیتیں الخروج تک",
+      "status": "ok"
+    },
+    {
+      "page": 18,
+      "image": "pages/page-0018.webp",
+      "text": "تربیت اولاد | ۳۶\nلکھ کر پلانے سے دانت آسانی سے نکلیں گے۔\n\nسرکش نافرمان اولاد کیلئے ایک عمل:\nاَلشَّهِيْدُ۔ خاصیت! اگر نافرمان اولاد یا بی بی کی پیشانی پکڑ کر اس کو پڑھے یا ہزار مرتبہ پڑھ کر دم کرے تو وہ فرمانبردار ہو جائیں گے۔\n\n---\n\nتربیت اولاد | ۳۷\nباب نمبر ۵\n\nپیدائش اور اس کے متعلقات\nحالت حمل میں والدین کیلئے ضروری ہدایت\n\nایک تجربہ کی بات بتلاتا ہوں۔ کہ اگر بچہ پیدا ہونے سے پہلے والدین اپنی حالت کو درست کر لیں تو بچہ نیک ہی پیدا ہوگا۔ بچہ کی پیدائش سے پہلے بھی جو افعال و احوال والدین پر گزرتے ہیں اس کا بھی اثر اس میں آتا ہے۔\nچنانچہ ایک بزرگ کا بچہ بڑا شریر تھا کسی نے ان سے کہا کہ یہ بڑے تعجب کی بات ہے کہ آپ تو ایسے بزرگ اور آپ کا بچہ ایسا شریر؟ فرمایا کہ ایک دن میں نے ایک امیر (غیر محتاط مالدار) کے گھر کھانا کھا لیا تھا۔ اس سے نفس میں ہیجان پیدا ہوا۔ اس وقت میں اس کی ماں کے پاس گیا اور حمل قرار پا گیا۔ تو یہ بچہ اس مشتبہ غذا کا ثمرہ ہے۔\nاس سے معلوم ہوا کہ حمل قرار پانے کے وقت والدین کی جو حالت ہوتی ہے اچھی یا بری اس کا بھی اثر بچہ میں آتا ہے۔ (حقوق البیت ص ۵۵)\nحالت حمل میں بھی بچہ پر اس کے ماں باپ کا اثر پڑتا ہے",
+      "status": "ok"
+    },
+    {
+      "page": 19,
+      "image": "pages/page-0019.webp",
+      "text": "تربیت اولاد | ۳۸\nایک حکایت\nبعض کتابوں میں ایک حکایت لکھی ہے کہ دو میاں بیوی نے آپس میں یہ صلاح کی۔ آؤ ہم دونوں سب گناہوں سے توبہ کر لیں اور آئندہ کوئی گناہ نہ کریں تا کہ بچہ نیک پیدا ہو۔ چنانچہ اس کا اہتمام کیا گیا۔ اسی حالت میں حمل قرار پایا اور بچہ پیدا ہوا تو وہ بہت صالح اور نیک پیدا ہوا۔\nایک روز اس بچہ نے کسی دکان پر سے ایک بیر چرایا (اور کھا لیا) مرد نے بیوی سے کہا کہ سچ بتلا یہ اثر کہاں سے آیا۔ اس نے بیان کیا کہ پڑوسی کے گھر میں جو بیری کا درخت کھڑا ہے اس کی ایک شاخ ہمارے گھر میں ہے اس میں ایک بیر لگا تھا میں نے وہ توڑ کر کھا لیا۔ مرد نے کہا بس اس کا اثر آج ظاہر ہوا۔\nپس اولاد نیک ہونے کیلئے پہلا درجہ تو یہ ہے کہ والدین خود نیک بنیں۔\n(حقوق البیت ص ۵۶)\n\nپہلا لڑکا باپ کے گھر میں ہونے کو ضروری سمجھنا\nیہ ضروری سمجھا جاتا ہے کہ جہاں تک ہو سکے پہلا بچہ باپ ہی کے گھر میں ہونا چاہیے۔ جس سے بعض وقت بچہ پیدا ہونے کے قریب زمانہ میں بھیجنے کی پابندی میں یہ بھی تمیز نہیں رہتی کہ یہ سفر کے قابل ہیں یا نہیں جس سے بعض اوقات کوئی بیماری ہو جاتی ہے۔ حمل کو نقصان پہنچ جاتا ہے۔ مزاج میں ایسا تغیر اور تکان ہو جاتا ہے کہ اس کو اور بچہ کو ایک مدت تک بھگتنا پڑتا ہے بلکہ تجربہ کار لوگ کہتے ہیں کہ اکثر بیماریاں بچوں کو زمانہ حمل کی۔۔۔ بے احتیاطیوں سے ہوتی ہیں۔ غرضیکہ دو جانوں کا نقصان اس میں پیش آتا ہے۔ پھر یہ کہ ایک غیر ضروری بات کی اس قدر پابندی کہ کسی طرح ٹلنے ہی نہ پائے۔ اپنی طرف سے ایک نئی شریعت بنانا ہے۔ خصوصاً جب کہ اس کے ساتھ یہ بھی عقیدہ ہو کہ اس کے خلاف کرنے سے کوئی نحوست ہوگی یا ہماری بدنامی ہوگی۔ نحوست کا اعتقاد تو شرک کا شعبہ ہے اور بدنامی کا اندیشہ یہ تکبر کا شعبہ ہے، جس\n\n---\n\nتربیت اولاد | ۳۹\nکا حرام ہونا قرآن و حدیث دونوں میں منصوص ہے اور اکثر خرابیاں اور پریشانیاں اسی ننگ و ناموس کی بدولت گلے کا طوق بن گئی ہیں۔ (اصلاح الرسوم ص ۳۷ بہشتی زیور ص ۶)\n\nبچہ پیدا ہوتے وقت ستر اور پردہ پوشی کے ضروری احکام\nدائی جنائی (یعنی بچہ پیدا ہوتے وقت دائی کے سامنے بدن کھولنے) کا حکم یہ ہے کہ ضرورت کے وقت اس کے سامنے بدن کھولنا درست ہے لیکن جتنی ضرورت ہے اس سے زیادہ کھولنا درست نہیں۔ بچہ پیدا ہونے کے وقت یا کوئی دوا لیتے وقت فقط اتنا ہی بدن کھولنا چاہیے، بالکل ننگی ہو جانا جائز نہیں۔\nاس کی آسان صورت یہ ہے کہ کوئی چادر وغیرہ بندھوا دی جائے اور ضرورت کے موافق دائی کے سامنے بدن کھول دیا جائے۔ رانیں وغیرہ نہ کھلنے پائیں اور دائی کے علاوہ کسی اور کو بدن دیکھنا درست نہیں۔ بالکل ننگا کر دینا اور ساری عورتوں کا سامنے بیٹھ کر دیکھنا حرام ہے۔ حضور ﷺ نے فرمایا کہ: ستر دیکھنے والی اور دکھلانے والی دونوں پر خدا کی لعنت ہو۔ اس قسم کے مسئلوں کا بہت خیال رکھنا چاہیے۔\nاگر دائی سے پیٹ ملوانا ہو تو ناف سے نیچے بدن کا کھولنا درست نہیں۔ دوپٹہ وغیرہ ڈال لینا چاہیے۔ بلا ضرورت دائی کو دکھانا بھی جائز نہیں اور یہ جو دستور ہے کہ پیٹ ملتے وقت دائی بھی دیکھتی ہے اور دوسری گھر والی ماں، بہن وغیرہ بھی دیکھتی ہیں یہ جائز نہیں۔\nکافر عورتیں جیسے بھنگن چمارن وغیرہ ان کا حکم یہ ہے کہ جتنا پردہ نامحرم مرد سے ہے اتنا ہی ان عورتوں سے بھی واجب ہے۔ سوائے منہ اور گٹے تک ہاتھ اور ٹخنے تک پیر کے اور کسی ایک بال کا کھولنا بھی درست نہیں سر اور پورا ہاتھ اور پنڈلی ان کے سامنے مت کھولو۔\nاور اس سے یہ بھی سمجھ لو کہ اگر دائی جنائی (نرس) ہندو یا میم ہو تو بچہ پیدا ہونے کا مقام تو اس کو دکھلانا درست ہے اور سر وغیرہ اور اعضاء اس کے سامنے کھولنا درست نہیں۔ (بہشتی زیور)",
+      "status": "ok"
+    },
+    {
+      "page": 20,
+      "image": "pages/page-0020.webp",
+      "text": "تربیت اولاد | ۴۰\nمسنون طریقہ\nبچہ پیدا ہونے کے وقت یہ باتیں مسنون ہیں۔\n۱۔ اس کو نہلا دھلا کر اس کے دائیں کان میں اذان اور بائیں کان میں تکبیر کہی جائے۔\n۲۔ اور کسی دیندار بزرگ سے تھوڑا چھوہارہ چبوا کر اس کے تالو میں لگا دیا جائے۔ اس کے سوا باقی رسمیں اور اذان دینے کی مٹھائی وغیرہ پابندی کے ساتھ یہ سب فضول اور عقل کے خلاف اور مکروہ ہیں۔ (اصلاح الرسوم ص ۴۲ بہشتی زیور ص ۱۲۰۶)\n\nتحنیک\nفرمایا حضرت مولانا گنگوہی سے کسی نے دریافت کیا کہ تحنیک (یعنی جب بچہ پیدا ہوا ہو بچہ کے منہ میں کوئی چیز چبا کر ڈالنے) کا کیا حکم ہے؟\nفرمایا کوئی چیز دیندار عالم متبع سنت ہو تو مسنون ہے۔ ورنہ بدعتی کا تھوک نے سے کیا فائدہ۔ (الکلام الحسن ص ۱۱۷)\n\nبچہ کے کان میں اذان و تکبیر کہنے کی حکمت\nبعض اہل لطائف نے لکھا ہے کہ مولود (پیدا ہونے والے بچہ) کے کان میں جو اذان کہی جاتی ہے۔ اس میں ایک نکتہ ہے اس میں اس بات کی طرف اشارہ ہے کہ اس کو سنا رہے ہیں کہ اذان و تکبیر ہو گئی ہے اب جنازہ کی نماز کے منتظر رہو۔\nاور یہ بھی حکمت ہے کہ اذان و تکبیر میں اللہ کا نام ہے تو شروع ہی سے اس کے کان میں اللہ کا نام اس لئے لیا جاتا ہے کہ ایمان کی استعداد قوی ہو جائے اور شیطان اس سے دور ہو جائے۔\nاور دونوں حکمتوں میں گویا اشارہ ہے اس طرف کہ دنیا میں غافل ہو کر نہ رہنا۔\n(وعظ الباقی ملحقہ دنیا و آخرت ص ۳۰۲)\n\n---\n\nتربیت اولاد | ۴۱\nپیدائش کے بعد بچہ سے متعلق ضروری ہدایات\n۱۔ دستور ہے کہ مٹی ملے پانی سے بچہ کو غسل دیتے ہیں اس کے بجائے اگر نمک کے پانی سے غسل دیں اور تھوڑی دیر بعد خالص پانی سے نہلائیں تو بہت سی بیماریوں سے جیسے پھوڑا، پھنسی وغیرہ سب سے حفاظت رہتی ہے۔ لیکن نمک کا پانی ناک یا کان یا منہ میں نہ جانے پائے۔ اگر بچہ کے بدن پر میل زیادہ معلوم ہو تو کئی روز تک نمک کے پانی سے غسل دیں اور اگر میل نہ بھی ہو تو بھی چلہ بھر تک تیسرے چوتھے دن خالص پانی سے غسل دے دیا کریں اور غسل کے بعد تیل مل دیا کریں۔ (سرد موسم میں احتیاط رکھیں)\n۲۔ اگر بچہ کی چار پانچ مہینہ تک تیل کی مالش رکھیں تو بہت مفید ہے۔\n۳۔ بچہ کو ایسی جگہ رکھیں جہاں بہت روشنی نہ ہو زیادہ روشنی سے اس کی نگاہ کمزور ہو جاتی ہے۔\n۴۔ بچہ کو زیادہ دیر تک ایک کروٹ پر لیٹے ہوئے کسی چیز پر نگاہ نہ جمانے دیں۔ اس سے بھینگا پن ہو جاتا ہے۔ کروٹ بدلتے رہیں۔\n۵۔ بچہ کو خراب دودھ نہ پلائیں۔ اس کی پہچان یہ ہے کہ ایک بوند دودھ ناخن پر ڈال کر دیکھیں اگر فوراً بہہ جائے یا بہت زیادہ دیر تک نہ بہے تو خراب ہے اور اگر ذرا سا بہہ کر رہ جائے تو عمدہ ہے۔\nاور جس دودھ پر مکھی نہ بیٹھے وہ برا ہے۔\n۶۔ بچہ کو دودھ دینے سے پہلے کوئی میٹھی چیز جیسے شہد یا کھجور چبائی ہوئی وغیرہ انگلی پر لگا کر اس کے تالو میں لگائیں۔ (بہشتی زیور ص ۵۸)\nاگر دودھ چھاتیوں میں جم جائے اور تکلیف ہو اور چھاتیوں میں کھچاؤ معلوم ہونے لگے تو فوراً علاج کرائیں۔",
+      "status": "ok"
+    },
+    {
+      "page": 21,
+      "image": "pages/page-0021.webp",
+      "text": "تربیت اولاد | ۴۲\nچھوٹے بچوں کو بالکل تنہا نہیں چھوڑنا چاہیے\nایک جگہ ایک عورت اپنا بچہ چھوڑ کر کہیں کام کو چلی گئیں۔ پیچھے ایک بلی نے آ کر اس قدر نوچا کہ اُسی کی جان چلی گئی۔\nاس سے دو باتیں معلوم ہو گئیں ایک تو یہ کہ بچہ کو کبھی تنہا نہیں چھوڑنا چاہیے۔ دوسرے یہ کہ بلی کتے جانور کا کچھ اعتبار نہیں بعض عورتیں بیوقوفی کرتی ہیں کہ بلیوں کو ساتھ سلاتی ہیں۔ بھلا اس کا کیا اعتبار۔ اگر کسی وقت کہیں دھوکہ میں پنجہ، دانت مار دے یا نرخرہ پکڑ لے تو کیا کر لو گی۔ (بہشتی زیور)\n\nزچہ (بچہ کی ماں کو) نجس اور اچھوت سمجھنا غلط ہے\nزچہ (یعنی جس عورت کے بچہ پیدا ہوا ہے اس) کو بالکل نجس اور اچھوت سمجھنا اس سے الگ بیٹھنا اس کا جھوٹا کھا لینا تو کیا معنی جس برتن کو وہ چھو لے اس میں دھوئے مانجھے بغیر پانی نہ پینا۔ غرضیکہ بالکل بھنگن کی طرح سمجھنا یہ بھی محض لغو اور بے ہودہ ہے۔ (بہشتی زیور)\n\nشوہر کو زچہ (عورت) کے قریب نہ آنے دینا\nیہ بھی ایک دستور ہے کہ پاک ہونے تک کم از کم پہلا نہان ہونے تک زچہ کے شوہر کو اس کے پاس آنے نہیں دیتیں۔ بلکہ اس کو عیب اور نہایت برا سمجھتی ہیں۔ اس رسم کی وجہ سے بعض بہت دقت اور حرج ہوتا ہے کہ کیسی ہی ضرورت ہو کیا مجال ہے جو وہاں تک شوہر کی رسائی ہو جائے۔ یہ کون سی عقل کی بات ہے؟ کبھی کوئی ضروری بات کہنے کی ہوئی اور کسی اور سے کہنے کے قابل نہ ہوئی یا کچھ کام نہ سہی تب بھی شاید اس کا دل اپنے بچہ کو دیکھنے کیلئے چاہتا ہو۔ ساری دنیا تو دیکھے مگر وہ نہ دیکھنے پائے یہ کیا لغو حرکت ہے۔ اچھے صاحب زادہ تشریف لائے کہ میاں بیوی میں جدائی پڑ گئی اس بے عقلی کی بھی کوئی حد نہیں۔ (بہشتی زیور)\n\n---\n\nتربیت اولاد | ۴۳\nزچہ (بچہ کی ماں) کے غسل میں تاخیر اور نماز میں کوتاہی\nسوا مہینے تک زچہ کو ہرگز نماز کی توفیق نہیں ہوتی۔ بڑی بڑی نماز کی پابندی کرنے والی بھی بے پروائی کر جاتی ہے۔ حالانکہ شریعت کا حکم ہے کہ جب خون بند ہو جائے فوراً غسل کرے اگر نقصان کرے تو تیمم کر کے نماز پڑھنا شروع کر دے۔ بغیر عذر کے ایک وقت کی بھی فرض نماز چھوڑنا سخت گناہ ہے۔ حدیث شریف میں ہے کہ ایسا شخص دوزخ میں فرعون ہامان اور قارون کے ساتھ ہوگا۔ (اصلاح الرسوم)\n\nمتعین اوقات میں زچہ کو تین مرتبہ نہلانے کی رسم\nزچہ (بچہ کی ماں) کو تین مرتبہ نہلانا ضروری جانتی ہیں۔ چھوٹی کے دن اور چھوٹا چلہ (دوسرا نہان) اور بڑا چلہ۔ شریعت سے تو صرف یہ حکم تھا کہ جب خون بند ہو جائے تو نہا لے۔ چاہے پورے چالیس دن میں خون بند ہو جائے۔ چاہے دو ہی چار دن میں بند ہو جائے اور یہاں یہ تینوں دن واجب سمجھے جاتے ہیں۔ یہ شریعت کا پورا مقابلہ ہے یا نہیں۔\nبعض لوگ یہ عذر کرتے ہیں کہ بغیر نہائے ہوئے طبیعت گھن کرتی ہے اس لیے نہلا دیتی ہیں کہ طبیعت صاف ہو جائے، اور میل کچیل صاف ہو جائے لیکن یہ عذر غلط ہے۔ اگر یہی وجہ ہوتی تو زچہ (عورت) کا جب دل چاہے نہا لے یہ وقتوں کی پابندی کیسی؟ کہ پانچویں دن ہی ہو پھر دسویں اور پندرہویں دن ہی ہو بلکہ جب اس کا دل چاہتا ہے تب نہیں نہلاتیں یا نہلانے سے کبھی کبھی زچہ بچہ دونوں کو نقصان پہنچ جاتا ہے تب بھی نہلاتی ہیں۔ اور جب نفاس (خون) بند ہوتا ہے اس وقت ہرگز نہیں نہلاتیں۔ بتاؤ یہ صریح گناہ ہے یا نہیں۔\n\nغسل کے وقت عورتوں کا جمع ہونا\nنہانے کے وقت پھر سب عورتیں جمع ہوتی ہیں اور کھانا وہیں کھاتی ہیں اور",
+      "status": "ok"
+    },
+    {
+      "page": 22,
+      "image": "pages/page-0022.webp",
+      "text": "تربیت اولاد | ۴۴\nبرادری میں دودھ چاول (یا بتاشے وغیرہ) تقسیم ہوتے ہیں۔ بھلا صاحب یہ زبردستی کی پنچ لگانے کی کیا ضرورت۔ دو قدم پر تو گھر مگر کھانا یہاں کھائی گی وہی مثل ہے کہ مان نہ مان میں تیرا مہمان۔ ان کی طرف سے تو یہ زبردستی اور گھر والوں کی نیت وہی ناموری اور طعن و تشنیع سے بچنے کی نیت یہ دونوں وجہیں اس کے منع ہونے کیلئے کافی ہیں۔\n\nغسل کے وقت دھوم دھام ناچ گانا\nبعض شہروں میں آفت ہے کہ اس تقریب میں یا خصوصیت سے غسل صحت کے روز خوب راگ باجہ ہوتا ہے اور کہیں ناچ ہوتا ہے کہیں ڈومنیاں گاتی ہیں۔ جن کی برائی لکھی جا چکی ہے ان خرافات اور گناہوں کو ختم کرنا چاہیے۔\n\nغسل کے وقت ستر اور پردہ پوشی کی ضرورت\nمسئلہ: ناف سے لے کر زانوں کے نیچے تک کسی عورت کے سامنے بھی کھولنا درست نہیں۔ بعض عورتیں ننگی سامنے نہاتی ہیں۔ یہ بڑی بے غیرتی اور ناجائز بات ہے۔ چھٹی میں ننگی کر کے نہلانا اور اس پر مجبور کرنا ہرگز درست نہیں۔ ناف سے زانو تک ہرگز بدن کو ننگا نہ کرنا چاہیے۔\nمسئلہ: جتنے بدن کا دیکھنا جائز نہیں وہاں ہاتھ لگانا بھی جائز نہیں۔ اس لیے نہاتے وقت اگر بدن بھی نہ کھولے تب بھی نائن وغیرہ سے رانیں ملوانا درست نہیں۔ اگرچہ کپڑے کے اندر ہاتھ ڈال کر ملے۔\nاگر نائن اپنے ہاتھ میں کیسہ (تھیلا) پہن کر کپڑے کے اندر ہاتھ ڈال کر ملے تو جائز ہے۔\n\nاچھوانی اور سٹھورا وغیرہ تقسیم کرنے کو ضروری سمجھنا\nاچھوانی گوند (سٹھورا) سارے کنبہ و برادری میں تقسیم ہوتا ہے۔ اس میں بھی\n\n---\n\nتربیت اولاد | ۴۵\nوہی نام و نمود (دکھلاوا) اور طعن و تشنیع سے بچنے کے مفاسد اور نماز و روزے سے بڑھ کر ضروری سمجھنے کی علت موجود ہے۔ تقریب والے کی تو اچھی خاصی لاگت لگ جاتی ہے۔\n\nپیدائش کی خبر نائی کے ذریعہ پہنچانے کی رسم\nنائی خط لے کر بہو کے میکے یا سسرال میں خبر کرنے جاتا ہے اور وہاں اس کو انعام دیا جاتا ہے۔ خیال کرنے کی بات ہے کہ جو کام ایک پوسٹ کارڈ کے ذریعہ نکل سکے۔ اس کیلئے خاص ایک آدمی کا جانا کون سی عقل کی بات ہے۔ پھر وہاں کھانے کو میسر ہو یا نہ ہو۔ مگر نائی صاحب کا قرض جو نعوذ باللہ خدا کے قرض سے بڑھ کر سمجھا جاتا ہے ادا کرنا ضروری ہے، اور وہی ناموری کی نیت جبراً قہراً دینے وغیرہ کی خرابیاں یہاں بھی ہیں۔ اس لئے یہ بھی جائز نہیں۔\n\nچند ضروری تنبیہات\nمسئلہ: مشہور ہے کہ زچہ (بچہ کی ماں) جب تک غسل نہ کرے اس کے ہاتھ کی کوئی چیز کھانا درست نہیں، یہ غلط ہے۔ حیض اور نفاس میں ہاتھ ناپاک نہیں ہوتے۔\nمسئلہ: بعض عوام کہتے ہیں کہ چالیس دن کے اندر زچہ خانہ میں (عورت کے پاس) شوہر کو نہیں جانا چاہیے۔ سو اس کی کوئی اصل نہیں۔\nمسئلہ: عام عورتیں زچہ خانہ میں چالیس روز تک نماز پڑھنا جائز نہیں سمجھتیں اگرچہ پہلے ہی پاک ہو جائیں۔ سو یہ بالکل دین کے خلاف بات ہے نفاس کی زیادہ سے زیادہ مدت چالیس دن ہے باقی کم کی کوئی حد نہیں۔ جس وقت پاک ہو جائے غسل کر کے فوراً نماز شروع کر دے، اسی طرح اگر چالیس دن",
+      "status": "ok"
+    },
+    {
+      "page": 23,
+      "image": "pages/page-0023.webp",
+      "text": "تربیت اولاد | ۴۶\nمیں بھی خون بند نہ ہو تو چالیس دن کے بعد پھر اپنے آپ کو پاک سمجھ کر نماز شروع کر دے۔ (اغلاط العوام)\nمسئلہ: اگر چالیس دن سے پہلے نفاس کا خون بند ہو جائے تو فوراً غسل کر کے نماز پڑھنا شروع کر دے اور اگر غسل نقصان کرے تو تیمم کر کے نماز شروع کرے۔ ہرگز کوئی نماز قضا نہ ہونے دے۔ (بہشتی زیور ص ۱۲۵)\n\n---\n\nتربیت اولاد | ۴۷\nفصل\n\nبچہ کی پیدائش کے موقع پر رسمی طور پر لین دین\n\nبچہ پیدا ہونے کے بعد گھر والوں کے ساتھ خاندان کی عورتیں بطور نیوتے کے (رسمی طور پر) کچھ جمع کر کے دیتی ہیں۔\nغور کرنے کی بات ہے کہ ان دینے والوں کا مقصود اور نیت کیا ہے جس وقت یہ رسم ایجاد ہوئی ہوگی۔ اس وقت کی تو خبر نہیں کہ کیا مصلحت ہو۔ شاید خوشی کی وجہ سے ہو کہ سب عزیزوں کا دل خوش ہو۔\nمگر اب تو یقینی بات ہے کہ خوشی ہو یا نہ ہو دل چاہے یا نہ چاہے دینا ہی پڑتا ہے۔ خاندان کی بعض عورتیں نہایت مفلس اور غریب ہوتی ہیں۔ ان کو بھی اصرار کے ساتھ بلایا جاتا ہے اگر نہ جائیں تو عمر بھر شکایت کرتی ہیں اور اگر جائیں تو دینے کے واسطے انتظام کر کے لے جائیں ورنہ سخت ذلت اور شرمندگی ہوگی۔ غرض جاؤ اور جبراً قہراً دے کر آؤ۔ یہ کتنا صریح ظلم ہے کہ گھر بلا کر لوٹا جاتا ہے۔ خوشی کی جگہ بعضوں کو تو پورا جبر گزرتا ہے۔ مگر یہ ممکن نہیں کہ یہ ٹیکس نہ ادا کیا جائے۔ سرکاری مال گزاری میں اکثر مہینوں کی دیر ہو جاتی ہے مگر اس میں ایک منٹ کا توقف نہیں ہوتا بلکہ میعاد سے پہلے انتظام کر لینا واجب ہے۔ اب فرمائیے کہ اس طرح اور اس نیت سے مال خرچ کرنا یا گھر والوں کو لینے دینے کا ذریعہ بننا کہاں جائز ہے۔ کیوں کہ دینے والے",
+      "status": "ok"
+    },
+    {
+      "page": 24,
+      "image": "pages/page-0024.webp",
+      "text": "تربیت اولاد | ۴۸\nکی نیت تو محض اپنی بڑائی اور نیک نامی ہے جس کے متعلق حدیث میں آیا ہے کہ جو شخص شہرت کا کپڑا پہنے گا قیامت میں اللہ تعالیٰ اس کو ذلت کا لباس پہنائیں گے۔ یعنی جو کپڑا خاص شہرت کی نیت سے پہنا جائے اس پر یہ عذاب ہوگا۔ اس سے معلوم ہوا کہ کوئی کام شہرت و ناموری کی نیت سے کرنا جائز نہیں اور یہاں تو خاص یہی نیت ہوتی ہے کہ دیکھنے والے کہیں گے کہ فلاں نے اتنا دیا ورنہ طعنہ دیں گے کہ اتنے کنجوس ہیں ایسے آنے کی کیا ضرورت تھی۔ دینے والے کو تو یہ گناہ ہوا۔\nاب لینے والے کو سنئے حدیث میں آیا ہے کہ کسی مسلمان کا مال اس کی دلی خوشی کے بغیر حلال نہیں۔ سو جب کسی شخص نے جبراً اکراہت سے دیا تو لینے والے کو لینے کا گناہ ہوا۔ اگر دینے والا باوسعت ہے (صاحب حیثیت ہے) اور اس پر جبر بھی نہیں ہوا۔ مگر غرض تو اس کی بھی وہی شیخی اور فخر کرنا ہے جس کے متعلق حدیث میں آیا ہے کہ رسول اللہ ﷺ نے ان لوگوں کی دعوت قبول کرنے سے منع فرمایا ہے جو فخر کیلئے کھانا کھلائیں۔ غرض ایسے شخص کا کھانا یا اس کی چیز لینا بھی ممنوع ہے۔ کیوں کہ اس میں اس کی معصیت کی اعانت ہے اور معصیت کی اعانت کرنا خود معصیت ہے۔\nغرض لینے والا بھی گناہ سے نہ بچا۔\nاب گھر والوں کو لیجئے کہ وہی لوگ بلا بلا کر ان گناہوں کا سبب ہوئے۔ تو وہ بھی گنہگار ہوئے۔ غرض کہ اچھا نیوتہ ہوا کہ سب کو گناہ میں ملوث کر دیا۔\nاور نیوتہ کی رسم جو اکثر تقریبوں میں ادا کی جاتی ہے۔ اس میں مذکورہ خرابیوں کے علاوہ ایک خرابی اور بھی ہے، وہ یہ ہے کہ جو کچھ نیوتہ آتا ہے وہ سب بقاعدہ المعروف کالمشروط اپنے ذمہ قرض ہو جاتا ہے، اور قرض کا بلا ضرورت لینا منع ہے۔ پھر قرض کا یہ حکم ہے کہ جب کبھی اپنے پاس ہو ادا کر دینا ضروری ہے اور یہاں یہ انتظار کرنا پڑتا ہے کہ اس کے یہاں بھی جب کوئی کام ہو تب ادا کیا جائے اور اگر کوئی شخص نیوتہ کا بدلہ ایک ہی آدھ دن کے بعد دینے لگے تو ہرگز کوئی قبول نہ کرے۔ یہ دوسرا گناہ ہوا۔\n\n---\n\nتربیت اولاد | ۴۹\nاور قرض کا حکم یہ ہے کہ گنجائش ہو تو ادا کر دو پاس میں نہ ہو تو نہ دو۔ جب ہوگا دے دیا جائے گا۔ اور یہاں حال یہ ہے کہ گنجائش ہو یا نہ ہو مگر اس وقت اس کا ادا کرنا واجب ہے۔ غرض تینوں حالتوں میں شریعت کی مخالفت کی جاتی ہے۔ اس لئے یہ مروج رسم جائز نہیں رہی۔\n\nزبردستی کا اور عجیب قسم کا قرض\nاور عجیب بات ہے کہ قرض کا قاعدہ یہ ہے کہ آدمی حاجت کے وقت ادا کر دیتا ہے اور یہ عجیب قسم کا قرض ہے کہ خواہ حاجت ہو یا نہ ہو مقروض بنو، اور پھر جس وقت ادا کرنا چاہو ادا نہ کر سکو۔ اگر کوئی شخص اگلے دن نیوتہ (بیوہاری لین دین) کا روپیہ ادا کرنے کیلئے جائے تو ہرگز ہرگز نہ لیں اور یہ کہیں کہ ہم نے کیا آج کیلئے لینے کے واسطے دیا تھا؟ ہمارے یہاں جب کوئی تقریب ہوگی اس وقت دینا۔ ہمارے احادیث میں قرض کے باب میں سخت وعید آئی ہے اس سے مراد وہی قرض ہے جو بلا حاجت ہو۔ خواہ مخواہ بے ضرورت مقروض ہونا بے شک شارع علیہ السلام کی مرضی کے خلاف ہے۔ پھر ایک شخص حق واجب سے سبکدوش ہونا چاہتا ہے اور اس کو کوئی شخص گراں بار رکھنے کی کوشش کرے تو یہ اور بھی مذموم ہے۔ سو اس نیوتہ کی رسم میں یہ دونوں خرابیاں ہیں۔ ایک لینے والے کے واسطے دوسری دینے والے کے واسطے۔\n(اصلاح الرسوم)",
+      "status": "ok"
+    },
+    {
+      "page": 25,
+      "image": "pages/page-0025.webp",
+      "text": "تربیت اولاد | ۵۰\nفصل\n\nچھوٹے بچوں کی پرورش متعلق ضروری ہدایات و آداب\nمفید احتیاط اور تدبیریں:\n\n۱۔ بچہ کیلئے سب سے بہتر ماں کا دودھ ہے۔ بشرطیکہ مسان (سوکھے) کا مرض نہ ہو اور اگر مسان کا مرض ہو تو سب سے زیادہ نقصان دہ ماں کا دودھ ہے۔ تندرست ماں اگر خالی پستان بھی بچہ کے منہ میں دے تو بچہ کو فائدہ پہنچتا ہے۔ اگر یہ عادت بنا لیں کہ ہر دفعہ دودھ پلانے سے پہلے ایک انگلی شہد چٹا دیا کریں تو بہت مفید ہے۔\n۲۔ اگر بچہ کو آیا (دوسری عورت) کا دودھ پلانا ہو تو ایسی عورت تجویز کرنا چاہیے جس کا دودھ اچھا ہو اور وہ عورت جوان ہو اور اس کا دودھ تازہ ہو یعنی اس کا بچہ چھ سات مہینہ سے زیادہ کا نہ ہو اور اس کی عادتیں اچھی ہوں اور وہ دیندار ہو۔ احمق (بے وقوف) بے شرم بدچلن کنجوس لالچی نہ ہو۔ دودھ پلانے والی کو نقصان دہ چیز نہ کھائے۔\n۳۔ جب بچہ سات دن کا ہو جائے تو جھولے میں جھلانا اور گیت سنانا اس کو بہت مفید ہے۔ گود میں لیں یا جھولے میں لٹائیں بچہ کا سر اونچا رکھیں۔\n۴۔ جھولے کی زیادہ عادت بچہ کو نہ ڈالیں۔ کیوں کہ جھولا ہر جگہ نہیں ملتا اور بہت گود میں بھی نہ رکھیں اس سے بچہ کمزور ہو جاتا ہے۔\n\n---\n\nتربیت اولاد | ۵۱\n۵۔ بچہ کو الگ سلائیں اور حفاظت کے واسطے دونوں طرف کی پٹیوں سے دو چارپائیاں ملا کر بچھا دیں یا اس کی دونوں کروٹ دو تکیے رکھ دیں تاکہ گر نہ پڑے اور پاس سلانے میں ڈر یہ ہے کہ شاید سوتے میں کہیں کروٹ کے نیچے دب نہ جائے۔ ہاتھ پاؤں نازک تو ہوتے ہی ہیں۔ اگر صدمہ پہنچ جائے تو کوئی تعجب نہیں۔ ایک جگہ اسی طرح ایک بچہ رات کو دب گیا صبح کو مرا ہوا ملا۔\n۶۔ چھوٹے بچہ کو عادت ڈالیں کہ وہ سب کے پاس آیا جایا کرے۔ ایک آدمی کے پاس زیادہ جانے سے اگر وہ آدمی خدانخواستہ مر جائے یا کہیں چلا جائے تو بچہ کیلئے مصیبت ہو جاتی ہے۔\n۷۔ روزانہ بچہ کا ہاتھ، منہ، گلا، کان گیلے کپڑے سے خوب صاف کر دیا کریں میل جمنے سے گوشت گل کر زخم پڑ جاتے ہیں۔\n۸۔ جب پیشاب یا پاخانہ کرے تو فوراً پانی سے صاف کر دیا کریں۔ خالی کپڑے وغیرہ سے پونچھنے پر بس نہ کیا کریں۔ اس سے بچہ کے بدن میں خارش اور سوزش (جلن) پیدا ہو جاتی ہے۔ اگر موسم ٹھنڈا ہو تو پانی ہلکا گرم کر لیں۔\n۹۔ جب دودھ چھڑانے کے دن قریب آئیں اور بچہ کچھ کھانے لگے تو اس کا خیال رکھیں کہ کوئی سخت چیز ہرگز نہ چبانے دیں۔ اس سے ڈر ہے کہ دانت مشکل سے نکلیں اور ہمیشہ کیلئے دانت کمزور رہیں۔\n۱۰۔ ایسی حالت میں نہ غذا پیٹ بھر کر کھلائیں نہ پانی زیادہ پلائیں۔ اس سے معدہ ہمیشہ کیلئے کمزور ہو جاتا ہے۔ اگر ذرا بھی پیٹ پھولا دیکھیں تو غذا بند کر دیں اور جس طرح ہو سکے بچہ کو سلا دیں۔ اس سے غذا جلدی ہضم ہو جاتی ہے۔",
+      "status": "ok"
+    },
+    {
+      "page": 26,
+      "image": "pages/page-0026.webp",
+      "text": "تربیت اولاد | ۵۲\n۱۱۔ جب بچہ کھانا کھانے لگے۔ انا (کھلانے والی عورت) پر بچہ کا کھانا نہ چھوڑیں بلکہ خود اپنے یا اپنے کسی سلیقہ دار معتبر آدمی کے سامنے کھانا کھلایا کریں۔ تاکہ بے اندازہ (ضرورت سے زیادہ) کھا کر بیمار نہ ہو جائے۔\n۱۲۔ جب کچھ سمجھ دار ہو جائے تو اس کو اپنے ہاتھ سے کھانے کی عادت ڈالیں اور کھانے سے پہلے ہاتھ دھلوا دیا کریں اور دائیں ہاتھ سے کھانا سکھلائیں اور اس کو کم کھانے کی عادت ڈلوائیں تاکہ بیماری اور لالچ سے بچا رہے۔\n۱۳۔ بچوں کو کسی خاص غذا کی عادت نہ ڈالیں بلکہ موسمی چیزیں سب کھلاتے رہیں تاکہ عادت رہے البتہ بار بار نہ کھلاؤ۔ جب تک ایک چیز ہضم نہ ہو جائے، دوسری نہ دو، اور کوئی چیز اتنی نہ کھلاؤ کہ ہضم نہ ہو سکے اور کھٹائی زیادہ نہ کھانے دو خاص طور پر لڑکیوں اور بچوں کو تاکید رکھو کہ کھانا کھانے اور پانی پینے میں نہ ہنسیں اور نہ کوئی ایسی حرکت کریں جس سے لقمہ یا پانی ناک کی طرف چڑھ جائے اور جس قدر میسر ہو بچوں کو اچھی غذا دیں۔ اس عمر میں جو کچھ طاقت بدن میں آجائے گی۔ تمام عمر کام آئے گی خاص کر جاڑوں میں میوہ یا تیل کے لڈو کھلایا کرو۔ ناریل اور مصری کھانے سے طاقت بھی آتی ہے اور چنونے پیدا نہیں ہوتے اور سوتے میں پیشاب زیادہ نہیں آتا۔\n۱۴۔ بچہ کو تاکید کر دیں کہ اگر کوئی اس کو کھانے پینے کی چیز دے تو گھر لا کر ماں باپ کے سامنے رکھ دے، خود ہی نہ کھائے۔\n۱۵۔ بچہ کو عادت ڈالیں کہ اپنے بڑوں کے علاوہ اور کسی سے کوئی چیز نہ مانگے اور نہ بغیر اجازت کے کسی کی دی ہوئی چیز لے۔\n۱۶۔ بچہ کو بہت لاڈ پیار نہ کرے ورنہ برباد ہو جائے گا۔\n۱۷۔ بچہ کو بہت تنگ کپڑے نہ پہنائیں اور بہت گوٹہ کناری بھی نہ لگائیں۔ البتہ عید بقر عید میں مضائقہ نہیں۔\n\n---\n\nتربیت اولاد | ۵۳\nباب نمبر ۶\n\nعقیقہ کا بیان\n\n۱۔ عقیقہ کر دینے سے بچہ کی سب بلائیں دور ہو جاتی ہے اور آفتوں سے حفاظت رہتی ہے۔\n۲۔ جس کے کوئی لڑکا یا لڑکی پیدا ہو تو بہتر ہے کہ ساتویں دن اس کا نام رکھ دے اور عقیقہ کر دے۔\n۳۔ عقیقہ کا طریقہ ہے کہ اگر لڑکا ہو تو دو بکری اور لڑکی ہو تو ایک بکری یا بڑے جانور میں لڑکے کے واسطے دو حصے اور لڑکی کے واسطے ایک حصہ کر دے اور سر کے بال مونڈ دے اور بالوں کے برابر چاندی یا سونا تول کر خیرات کر دے اور بچہ کے سر میں اگر دل چاہے تو زعفران لگا دے۔\n۴۔ کسی کو زیادہ توفیق نہیں اس لیے اس نے لڑکے کی طرف سے ایک ہی بکری کا عقیقہ کیا تو اس کا بھی کچھ حرج نہیں اور اگر بالکل عقیقہ ہی نہ کرے تو بھی کچھ حرج نہیں۔\n۵۔ اگر ساتویں دن عقیقہ نہ کرے تو جب کرے ساتویں دن ہونے کا خیال کرنا بہتر ہے اور اس کا طریقہ یہ ہے کہ جس دن بچہ پیدا ہوا اس سے ایک دن پہلے عقیقہ کر دے۔ یعنی اگر جمعہ کو پیدا ہو تو جمعرات کو عقیقہ کر دے اور اگر",
+      "status": "ok"
+    },
+    {
+      "page": 27,
+      "image": "pages/page-0027.webp",
+      "text": "تربیت اولاد | ۵۴\nجمعرات کو پیدا ہو تو بدھ کو کرے چاہے جب کرے حساب سے وہ ساتواں دن پڑے گا۔\n۶۔ جس جانور کی قربانی جائز نہیں اس کا عقیقہ بھی درست نہیں اور جس کی قربانی درست ہے اس کا عقیقہ بھی درست ہے۔\nعقیقہ کا گوشت چاہے کچا تقسیم کر دے، چاہے پکا کر بانٹے، چاہے دعوت کر کے کھلا دے، سب درست ہے۔ اور عقیقہ کا گوشت باپ، دادی دادا، نانی نانا وغیرہ سب کو کھلانا درست ہے۔ (بہشتی زیور)\n\nعقیقہ کی مشروعیت اور اس کی حکمت\nاہل عرب اپنی اولاد کا عقیقہ کیا کرتے تھے۔ عقیقہ میں بہت سی مصلحتیں تھیں۔ اس لئے آنحضرت ﷺ نے اس کو برقرار رکھا۔ خود بھی اس پر عمل کیا اور دوسروں کو بھی اس کی ترغیب دی۔\n۱۔ عقیقہ کی مصلحتوں میں سے ایک مصلحت یہ ہے کہ اولاد کے نسب کی اشاعت ہوتی ہے۔\n۲۔ نیز اس میں سخاوت کے معنی پائے جاتے ہیں۔\n۳۔ نصرانیوں میں جب کسی کے بچہ پیدا ہوتا تھا تو زرد پانی سے رنگا کرتے تھے کہ اس کی وجہ سے بچہ نصرانی ہو جاتا ہے۔ پس مناسب معلوم ہوا کہ ملت حنیفہ یعنی دین محمدی میں ان کے اس فعل کے مقابلہ میں کوئی ایسا فعل پایا جائے جس سے اس لڑکے کا حنفی اور ملت ابراہیمی کا تابع ہونا معلوم ہو۔ (المصالح العقلیہ)\n\nساتویں روز سے پہلے عقیقہ نہ ہونے کی وجہ\nعقیقہ ساتویں روز کی تخصیص اس لئے ہے کہ ولادت اور عقیقہ میں کچھ فاصلہ ہونا ضروری ہے کیونکہ پورا خاندان زچہ بچہ کی خبر گیری میں مصروف رہتا ہے۔ پس ایسے وقت میں یہ مناسب نہیں ہے کہ ان کو عقیقہ کا حکم دے کر ان کا کام اور زیادہ کر\n\n---\n\nتربیت اولاد | ۵۵\nدیا جائے۔\nاور نیز بہت سے لوگوں کو اسی وقت بکرے دستیاب نہیں ہو سکتے بلکہ تلاش کرنے کی حاجت ہوتی ہے۔ اگر پہلے ہی روز عقیقہ مسنون کیا جائے تو لوگوں کو وقتی (پریشانی) ہو۔ لہٰذا سات روز کا فاصلہ ایک کافی مدت ہے۔\nاور ساتویں روز نام رکھنے کی وجہ یہ ہے کہ اس سے پہلے لڑکے کا نام رکھنے کی کیا ضرورت ہے۔ بلکہ نام رکھنے میں بھی مہلت چاہیے تا کہ خوب غور و فکر کے بعد اچھا سا نام رکھا جائے۔ ایسا نہ ہو کہ عجلت کی وجہ سے کوئی خراب نام مقرر کر دیں۔\n(المصالح العقلیہ ص ۲۴۸)\n\nلڑکے میں دو بکرے اور لڑکی میں ایک بکرا ہونے کی حکمت\nآنحضرت ﷺ ارشاد فرماتے ہیں:\nعَنِ الْغُلَامِ شَاتَانِ وَعَنِ الْجَارِيَةِ شَاةٌ\nیعنی لڑکے کی طرف سے دو بکریاں اور لڑکی کی طرف سے ایک بکری عقیقہ میں دینی چاہیے۔\nاس کا سبب یہ ہے کہ لوگوں کے نزدیک لڑکیوں کے بہ نسبت لڑکوں کا نفع زیادہ ہے۔ لہٰذا (لڑکے کے لئے) دو کا ذبح کرنا زیادتی اور اس کی عظمت کے مناسب ہے۔\nابن قیم لکھتے ہیں کہ لڑکے کیلئے دو اور لڑکی کیلئے ایک بکری سے عقیقہ کرنے کی وجہ یہ ہے کہ لڑکے کو لڑکی پر فضیلت ہے اور جب لڑکے کے وجود سے والد پر نعمت کا کمال اور سرور و خوشی زیادہ ہوتی ہے تو اس پر مزید شکر واجب ہے۔ کیوں کہ جب نعمت زیادہ ملتی ہے تو زیادہ شکر کرنا لازم ہوتا ہے۔\nمسئلہ: لڑکے کیلئے دو بکریاں اور لڑکی کیلئے ایک اور اگر بڑے جانور میں حصہ لے تو",
+      "status": "ok"
+    },
+    {
+      "page": 28,
+      "image": "pages/page-0028.webp",
+      "text": "تربیت اولاد | ۵۶\nلڑکے کیلئے دو حصے اور لڑکی کیلئے ایک حصہ لے۔ اگر کسی کو زیادہ توفیق نہیں اس لئے اس نے لڑکے کی طرف سے ایک ہی بکری ذبح کی تو بھی جائز ہے۔ (اصلاح الرسوم)\n\nبچہ کے سر کے بال کے برابر چاندی صدقہ کرنا\nآنحضرت ﷺ نے حضرت فاطمہؓ سے حضرت حسینؓ کے متعلق فرمایا کہ:\n’’اے فاطمہ اس کے سر کے بالوں کو منڈوا دو اور ہم وزن اس کے بالوں کے (یعنی بالوں کے وزن کے مطابق) چاندی خیرات کر دو‘‘۔\nچاندی خیرات کرنے کی وجہ یہ ہے کہ بچہ کی حالت جنین سے منتقل ہو کر طفولیت کی طرف آنا (یعنی ماں کے پیٹ سے باہر آ کر دودھ پینے والا بچہ ہو جانا) اللہ تعالیٰ کی نعمت ہے تو اس پر شکر کرنا واجب ہے۔ اور بہترین شکر یہ ہے کہ اس کے بدلہ میں کچھ دیا جائے۔ اور جنین (وہ بچہ جو ماں کے پیٹ میں ہوتا ہے) کے بال جنین کا بقیہ نشان تھے۔ ان (بالوں) کا دور ہونا دودھ پیتے بچہ کے نشان کے استقبال کی نشانی ہے۔ اس لئے واجب ہوا کہ ان کے بدلہ میں چاندی دی جائے۔\nاور چاندی کی خصوصیت اس وجہ سے ہے کہ سونا بہت گراں ہوتا ہے۔ مالداروں کے سوا اور کسی کو دستیاب نہیں ہوتا اور دوسری چیزیں بہت کم قیمت کی ہیں۔ چاندی درمیانی ہے، اس لیے چاندی صدقہ کرنے کا حکم ہوا۔ (اغلاط العوام)\n\nتنبیہ\n۱۔ بعض عوام یہ ضروری سمجھتے ہیں کہ عقیقہ کے جانور کی ہڈیاں نہ توڑی جائیں اور سری حجام کو دیں۔ یہ باتیں واجب نہیں کبھی کبھی اس کے خلاف بھی کرنا چاہیے تاکہ عوام ضروری نہ سمجھیں۔\n۲۔ بعض عوام کا عقیدہ ہے کہ عقیقہ کے جانور کا گوشت باپ دادا، نانی نانا کو نہیں کھانا چاہیے۔ شریعت میں اس کی کوئی اصل نہیں۔\n\n---\n\nتربیت اولاد | ۵۷\nعین ذبح کے وقت بچہ کے سر کے بال مونڈنا ضروری ہے\nایک یہ بھی رسم ہے کہ جس وقت بچہ کے سر پر استرہ رکھا جائے فوراً اسی وقت بکرا ذبح ہو۔ یہ بھی محض لغو ہے۔ شریعت میں چاہے سر مونڈنے کے کچھ دیر بعد ذبح کرے یا ذبح کر کے سر منڈائے، سب درست ہے۔ غرضیکہ اس دن یہ دونوں کام ہو جانے چاہیے۔ (بہشتی زیور)\n\nعقیقہ کے موقع پر بال مونڈتے وقت لین دین کی رسم\nبرادری اور خاندان کے لوگ جمع ہو کر سر مونڈنے کے بعد کٹوری (یا کسی برتن تھالی جھولی وغیرہ) میں بطور نیوتہ کے کچھ نقد (روپیہ پیسہ) ڈالتے ہیں۔ جو نائی کا حق سمجھا جاتا ہے اور عرفاً یہ اس گھر والے کے ذمہ فرض سمجھا جاتا ہے کہ ان دینے والوں کے یہاں کوئی کام پڑے تب ادا کیا جائے جس کا ایسے ہی موقع پر ادا کرنا ضروری ہے۔ (اور اس میں ایسا التزام کہ) اگر پاس نہ ہو تو قرض لو، گو سودی ملے جو سراسر شریعت کے خلاف ہے، اس کے سوا اور بھی اس میں کئی خرابیاں ہیں۔ مثلاً دینے والے کی نیت خراب ہونا۔ کیونکہ یہ یقینی بات ہے کہ بعض وقت گنجائش نہیں ہوتی اور دینا گراں گزرتا ہے، مگر صرف اس وجہ سے کہ نہ دینے میں شرمندگی ہوگی، لوگ بدنام کریں گے، طعنہ دیں گے، مجبور ہو کر دینا پڑتا ہے۔ اس کو ریا نمود کہتے ہیں، اور شہرت و نمود (دکھلاوے) کیلئے مال خرچ کرنا حرام ہے۔\nاسی طرح لینے والے کی خرابی یہ کہ یہ دینا فقط تبرع و احسان ہے اور احسان میں جبر زبردستی کرنا حرام ہے اور یہ بھی زبردستی ہے کہ اگر نہ دے تو ملعون ہو (یعنی لوگ طعنہ دیں) بدنام ہو۔ خاندان بھر میں نکو بنے، اور اگر کوئی خوشی سے دے تب بھی شہرت اور ناموری کی نیت ہونا یقینی ہے۔ جس کی ممانعت قرآن و حدیث میں صاف",
+      "status": "ok"
+    },
+    {
+      "page": 29,
+      "image": "pages/page-0029.webp",
+      "text": "تربیت اولاد | ۵۸\nمذکور ہے۔ بہتر طریقہ یہ ہے کہ اگر دینا ہی منظور ہو تو کسی دوسرے موقع پر خفیہ طور پر دے دیا جائے۔ (بہشتی زیور)\n\nسسرال والوں کی طرف سے جوڑے وغیرہ دینے کی رسم\nبچہ کو ننھیال کی طرف سے کچھ نقد یا پارچہ (جوڑے اور غلہ) دیا جاتا ہے، جس کو عرف میں بھات کہتے ہیں۔۔۔ بڑی خرابی اس میں یہ ہے کہ خواہ اس موقع پر ننھیال والوں کے پاس ہو یا نہ ہو ہزار جتن کرو سودی قرض لو۔ کوئی چیز گروی رکھو۔۔۔ غرض کچھ بھی ہو مگر یہاں کا سامان ضرور ہو۔ اب فرمائیے، جب ایک غیر ضروری کام بلکہ معصیت (گناہ) کا ایسا اہتمام ہو کہ فرائض واجبات کا بھی وہ اہتمام نہ ہو۔ یہ حدود شرعیہ سے زیادتی ہے یا نہیں۔\nاور ایک بڑی خرابی اس میں یہ ہے کہ اس میں نیت بھی وہی شہرت اور تفاخر اور بدنامی سے بچنے کی ہوتی ہے۔ جس کا حرام ہونا بار بار ذکر ہو چکا ہے۔\nبعض حضرات کہتے ہیں کہ اپنے عزیزوں رشتہ داروں سے سلوک کرنا عبادت ہے۔ اس کا جواب یہ ہے کہ صلہ رحمی اور سلوک کرنا منظور ہوتا ہے تو رسم کی پابندی کے بغیر جب ان کو حاجت ہوتی تب ان کی خدمت کرتے اب تو عزیزوں پر خواہ فاقے گزر جائیں خبر بھی نہیں لیتے۔ (اور ایسے مواقع میں) اپنے نام و نمود کیلئے صلہ رحمی کی تاویل سوجھنے لگی۔ (اصلاح الرسوم)\n\n---\n\nتربیت اولاد | ۵۹\nباب نمبر ۷\n\nختنہ کا بیان\nختنہ کا مسنون طریقہ\n\n۱۔ جب بچہ میں برداشت کی قوت دیکھی جائے۔ چپکے سے نائی کو بلا کر ختنہ کرادیں۔\n۲۔ جب اچھا ہو جائے غسل کرادیں۔\n۳۔ اگر گنجائش ہو اور بار بھی نہ ہو اور پابندی بھی نہ کرے، اور شہرت و نمود اور طعن و بدنامی کا بھی خیال نہ ہو۔ شکریہ میں دو چار اعزہ و احباب یا دو چار مسکینوں کو جو میسر ہو کھلا دے۔ اللہ اللہ خیر صلہ۔ لیکن بار بار ایسا بھی نہ کرے۔ ورنہ پھر وہی رسم پڑ جائے گی۔ (اصلاح الرسوم)\n\nختنہ وغیرہ کی تقریب میں بچوں کے نام سے کچھ دیئے جانے کا مسئلہ\nمسئلہ: ختنہ وغیرہ کسی تقریب میں چھوٹے بچوں کو جو کچھ دیا جاتا ہے اس سے خاص اس بچہ کو دینا مقصود نہیں ہوتا بلکہ ماں باپ کو دینا مقصود ہوتا ہے۔ اس لئے وہ سب نیوتہ بچہ کی ملک نہیں بلکہ ماں باپ اس کے مالک ہیں جو چاہیں سو کریں۔ البتہ",
+      "status": "ok"
+    },
+    {
+      "page": 30,
+      "image": "pages/page-0030.webp",
+      "text": "تربیت اولاد | ۶۰\nاگر کوئی شخص خاص بچہ ہی کو کوئی چیز دے تو پھر وہی بچہ اس کا مالک ہے اگر بچہ سمجھدار ہے تو خود اس کا قبضہ کر لینا کافی ہے۔ جب قبضہ کر لیا تو مالک ہو گیا۔ اگر بچہ قبضہ نہ کرے یا قبضہ کرنے کے لائق نہ ہو تو اگر باپ ہو تو اس کے قبضہ کر لینے سے اور اگر باپ نہ ہو تو دادا کے قبضہ کر لینے سے بچہ مالک ہو جائے گا اور اگر باپ دادا موجود نہ ہوں تو وہ بچہ جس کی پرورش میں ہے اس کو قبضہ کرنا چاہیے۔ (بہشتی زیور)\n\nختنہ کے موقع پر لوگوں کو اہتمام سے بلانا\n(ختنہ کے موقع پر) لوگوں کو آدمی اور خطوط بھیج کر بلانا بالکل سنت کے خلاف ہے۔ مسند احمد میں حسن رضی اللہ عنہ سے روایت ہے کہ حضرت عثمان بن ابی العاص رضی اللہ عنہ کو کسی نے ختنہ میں بلایا۔ آپ نے تشریف لے جانے سے انکار کر دیا۔ آپ سے اس کی وجہ دریافت کی گئی۔ آپ نے جواب دیا کہ ہم لوگ عہد رسول اللہ ﷺ میں (ختنہ میں) نہ جاتے تھے۔\nاس حدیث سے معلوم ہوا کہ شریعت میں جس چیز کا اعلان ضروری نہیں اس کیلئے لوگوں کو جمع کرنا اور بلانا سنت کے خلاف ہے۔\nاس میں بہت سی رسمیں آگئیں۔ جن کیلئے لمبے چوڑے اہتمام ہوتے ہیں۔\n(اصلاح الرسوم ص ۴۰، بہشتی زیور ص ۱۳)\nحضرت حسن رضی اللہ عنہ سے روایت ہے کہ حضرت عثمان ابی العاص کسی ختنہ میں بلائے گئے۔ آپ نے انکار فرما دیا۔ کسی نے دریافت کیا تو آپ نے فرمایا کہ: پیغمبر خدا ﷺ کے زمانہ مبارک میں ہم لوگ ختنہ میں نہیں جاتے تھے اور نہ اس کیلئے بلائے جاتے تھے۔ (روایت کیا اس کو احمد نے)۔\nاس سے معلوم ہوا کہ جس کام کیلئے لوگوں کو بلانا سنت سے ثابت نہیں۔ اس کیلئے بلانے کو صحابہؓ نے ناپسند فرمایا اور جانے سے انکار کیا اور وجہ اس کی یہ ہے کہ بلانا اہتمام کی دلیل ہے، تو شریعت نے جس چیز کا اہتمام نہیں کیا اس کا اہتمام کرنا دین\n\n---\n\nتربیت اولاد | ۶۱\nمیں ایجاد کرنا ہے۔\nاسی وجہ سے حضرت ابن عمر رضی اللہ تعالیٰ عنہ نے جب لوگوں کو چاشت کی نماز کیلئے مسجد میں جمع دیکھا، تو براہ انکار اس کو بدعت فرمایا اور اسی بنا پر فقہاء نے نفلی جماعت کو مکروہ کہا ہے۔ (اصلاح الرسوم)\n\nختنہ کی دعوت\nفرمایا، میرے ایک عزیز ہیں، ان کے لڑکے کا ختنہ ہے۔ چونکہ عزیزوں (رشتہ داروں) کو زور ہوتا ہے اس لیے انہوں نے کہا کہ ضرور آنا پڑے گا۔ میں نے کہا کہ میں اصلاح الرسوم میں منع لکھ چکا ہوں، اور حدیث بھی لکھی ہے کیسے جا سکتا ہوں۔ کہیں گے تو ضرور کہ روکھا ہے۔۔۔۔ لیکن عزیزوں سے بھی یہی کرنا پڑتا ہے۔\n(حسن العزیز ص ۵۲۷)\nفرمایا، ایک مرتبہ ایک شیعہ کے یہاں سے ختنہ کی تقریب پر ہمارے یہاں کھانا آیا۔ میں نے اس تحریر کے ساتھ اس کو واپس کر دیا کہ ہمارے فقہ میں اطعمہ (مسنون دعوت کے کھانوں) کی فہرست موجود ہے، اور یہ کھانا اس فہرست سے خارج ہے۔ لہٰذا مجھے معذور سمجھیں۔ میں اس قسم کا کھانا اپنے اعزہ و اقرباء (رشتہ داروں) سے بھی قبول نہیں کرتا۔ بحمد للہ اس جواب سے کوئی شکایت نہیں ہوئی۔\n(ملفوظات حکیم الامت ملحقہ دعوت عبدیت ص ۱۴)\n\nختنہ میں اخفاء بہتر ہے یا اعلان و اظہار\nسوال: اصلاح الرسوم میں ختنہ کے اعلان اور اس کیلئے تداعی (اہتمام سے بلانے) کو منع کیا ہے اور مدخل میں مذکر کے ختنہ کو اظہار اور لڑکی کے ختنہ کے اخفاء کو سنت کہا ہے۔\nجواب: اصلاح الرسوم میں ممانعت کی دلیل بھی لکھی ہے۔ اس لیے اس پر عمل متروک نہ ہوگا۔ اس دلیل میں مطلق ختان وارد ہے۔ لہٰذا حکایۃ فعل پر بھی محمول",
+      "status": "ok"
+    },
+    {
+      "page": 31,
+      "image": "pages/page-0031.webp",
+      "text": "تربیت اولاد ۶۲\nنہ کیا جائے۔ باقی ”مدخل“ میں جس اظہار کو مسنون کہا ہے، وہ بمعنی عدم اخفاء ہے۔ مطلب یہ کہ اخفاء (چپکے سے ہونے) کا اہتمام نہ کیا جائے۔ چنانچہ اس کے بالمقابل اخفاء ختان جاریہ (لڑکی کے ختنہ کو خفیہ رکھنا) اس کا قرینہ ہے، تو اس سے اعلان بمعنی اہتمام تداعی (یعنی اہتمام سے بلانے کا) جائز ہونا لازم نہیں آتا۔ (امداد الفتاویٰ ص۲۳۹)\nختنہ کی دعوت میں شرکت سے متعلق\nحضرت تھانویؒ کا دلچسپ واقعہ\nفرمایا کہ قصبہ رام پور میں ایک مالدار مولوی صاحب کے لڑکے کے ختنہ تھے۔ اپنے سب حضرات بھی اس میں مدعو تھے۔ مجھ کو بھی بلایا گیا تھا۔ میں بھی چلا گیا۔ میں نے پہلے سے طے کر لیا تھا کہ میں قاضی انعام الحق صاحب کے مکان پر ٹھہروں گا اور اس کی وجہ (بطور حیلہ) کے میں نے یہ بیان کی تھی کہ مجمع میں بعض بڑے لوگ ہوں گے میں ان کے ادب میں رہوں گا، اور بعض لوگ چھوٹے ہوں گے وہ میرے ادب میں رہیں گے۔ نہ مجھ کو راحت ملے گی، نہ ان کو۔ اور اس تقریب میں حضرت مولانا محمود حسن صاحب اور حضرت مولانا خلیل احمد صاحب بھی تشریف لائے تھے۔ میں قاضی انعام الحق صاحب کے مکان پر ٹھہرا۔ عشاء کے وقت میں نے دیکھا کہ نائی عام بلاوا دیتا پھرتا ہے۔ میں نے دریافت کیا کہ یہ بلاوا کیسا ہے؟ اس نے کہا کہ تمام برادری کی دعوت ہے۔ میں کھٹک گیا کہ گڑبڑ معاملہ ہے اور بظاہر تفاخر ہے اور اس کے ساتھ ہی یہ خیال ہوا کہ میں تو اصلاح الرسوم میں منع لکھ چکا ہوں، اگر شرکت کی تو کتاب کا خاک اثر نہ رہے گا۔ اس لیے میں نے خود سوچ کر تجویز کیا کہ میں قاضی انعام صاحب کے باغ میں جاتا ہوں۔ وہاں کسی کا خیال ہی نہ جائے گا اور میں شریک ہونے سے بچ جاؤں گا، اور شریک نہ ہوں گا۔ گو اس میں مجھ کو بعض کلفتیں ہوں گی۔ مگر کچھ بھی ہو شرکت کرنا مناسب نہیں، اور اس زمانہ میں بھی تصانیف کا کام\n\nتربیت اولاد ۶۳\nکر رہا تھا۔ سفر میں تصنیف کا سامان بھی ساتھ رکھتا تھا اس وقت بھی ضروری سامان تھا۔ اس کو لے کر اخیر شب میں باغ میں پہنچ گیا۔۔۔ لوگوں نے مختلف سڑکوں پر بھی ڈھونڈا۔ مگر میں کہاں؟ وہ سب تو ڈھونڈتے رہ گئے، میں ریل کے وقت باہر باہر اسٹیشن پہنچ گیا۔ اسٹیشن پر مولوی معین الدین صاحب ملے وہ بھی اس تقریب میں شرکت کیلئے آئے تھے۔ کہنے لگے کہ میں تو تم سے لڑنے آیا تھا یہ انہوں نے اس وجہ سے کہا کہ انہوں نے بھی ایک مرتبہ تقریب میں مدعو کیا تھا۔ میں نے انکار کر دیا تھا۔ کہنے لگے کہ میں یہ سوچ کر چلا تھا کہ غریب آدمیوں کے یہاں شرکت سے انکار کرتے ہو اور امیروں کے یہاں شرکت کرتے ہو، مگر جب تم کو نہ پایا تو اب لڑائی کی گنجائش نہ رہی اور کہنے لگے کہ جب تم ہی شریک نہ ہوئے تو اب میں بھی شریک نہ ہوں گا۔\nیہاں ایک لطیفہ یہ ہوا کہ میں قرآن شریف سورہ نمل پڑھ رہا تھا اس میں ہد ہد کا قصہ آیا۔ میں نے ایک دوست کو بلا کر کہا کہ دیکھو تو قرآن شریف میں میرے اس واقعہ کی نظیر اور تائید ان آیات میں موجود ہے۔\nوَتَفَقَّدَ الطَّيْرَ فَقَالَ مَالِيَ لَا أَرَى الْهُدْهُدَ أَمْ كَانَ مِنَ الْغَائِبِينَ لَأُعَذِّبَنَّهُ عَذَابًا شَدِيدًا (الآیۃ)\nجیسے وہاں ہد ہد کی تلاش شروع ہوئی تھی، میری بھی تلاش ہوئی، ہمارے محاورہ میں ہد ہد بیوقوف کو کہتے ہیں اور میں بھی بے وقوف سا تھا۔\nہد ہد سلیمان علیہ السلام کے لشکر سے غائب ہوا، میں بھی اس تقریب کے مجمع سے غائب ہو گیا تھا۔ اس کی سزا عذاب اور ذبح تجویز کی گئی تھی۔ مجھ کو بھی برا بھلا کہا گیا۔ ملامت کی گئی یہ بھی ذبح نفس ہے۔\nہد ہد نے ایک ایسی چیز کی خبر دی تھی جس کا علم حضرت سلیمان علیہ السلام کو نہ تھا۔ اس سے معلوم ہوا کہ کسی واقعہ حسیہ کا علم اگر ناقص کو ہو کامل کو نہ ہو تو ممکن ہے۔ اسی طرح اگر عوام کے مفاسد کی مجھ کو خبر ہو اور اکابر کو نہ ہو تو بعید نہیں، اور جیسے وہاں",
+      "status": "ok"
+    },
+    {
+      "page": 32,
+      "image": "pages/page-0032.webp",
+      "text": "تربیت اولاد ۶۴\nبلقیس عورت کی سلطنت تھی۔ ایسے ہی یہاں پر بھی عورتوں کی حکومت تھی۔ جن کی وجہ سے یہ رسمیں ہوئیں۔\nاور حسیات میں کسی کے علم کا زیادہ ہونا یہ کوئی کمال نہیں۔ جزئی واقعات میں ممکن ہے کہ چھوٹوں کا علم بڑوں سے بڑھا ہوا ہو۔ سو جیسے اس علم سے سلیمان علیہ السلام پر ہد ہد کو فضیلت نہیں ہو سکتی۔ ایسے ہی مجھ کو بھی اپنے اکابر پر فضیلت نہیں ہو سکتی۔ البتہ ہمارے حضرات علوم مقصودہ میں بڑھے ہوئے ہیں اور یہ علوم مقصودہ میں سے نہ تھا۔\n(الاضافات الیومیہ ص ۳۶۷)\nبالغ ہونے کے بعد ختنہ کرانا\nبالغ ہونے کے بعد بھی ختنہ کا حکم ہے اور اس میں شرط یہ ہے کہ وہ اس کا متحمل (یعنی برداشت) بھی کر سکے ورنہ چھوڑ دیا جائے گا۔ ختنہ کی ضرورت سے اس کے بدن کو دیکھنا اور ہاتھ لگانا سب جائز ہے۔\n(امداد الفتاویٰ ص ۲۴۰)\nضروری تنبیہ\nختنہ کے وقت بعض موقع پر لڑکا بالغ ہونے کے قریب ہوتا ہے جس کا پوشیدہ بدن دیکھنا ختنہ کرنے والوں کے علاوہ دوسروں کو بلا ضرورت دیکھنا حرام ہے لیکن سب بے تکلف دیکھتے ہیں اور گنہگار ہوتے ہیں اور ان گناہوں کا سبب یہ بلانے والا ہوتا ہے۔\n(اصلاح الرسوم ص ۴۴)\n\nتربیت اولاد ۶۵\nفصل\nلڑکیوں کے ناک کان چھدوانا\nزیور کے شوق میں لڑکیوں کی ساری مصیبتیں آسان ہو جاتی ہیں۔ یعنی کان چھدوانے میں کتنی تکلیف ہوتی ہے، مگر لڑکیاں ہنسی خوشی سب کام کرا لیتی ہیں۔ بلکہ اگر کوئی ان سے یہ کہے کہ کان چھدوا کر کیا لو گی خواہ مخواہ تکلیف اپنے سر مول لیتی ہو کان مت چھدواؤ تو اس سے لڑنے کو تیار ہو جاتی ہیں۔\nمیرے ایک دوست ہیں ان کو اپنی لڑکی سے بہت محبت تھی۔ ایک دن وہ مجھ سے کہنے لگے کہ اگر میں اس بچی کے کان نہ چھدواؤں تو کچھ حرج تو نہیں ہے؟ مجھے اس کی تکلیف سے بہت تکلیف ہوتی ہے۔\nمیں نے کہا کچھ حرج نہیں، یہ خبر کہیں سے اس لڑکی کو پہنچ گئی۔ مجھ پر بڑی خفا ہوئی کہ اپنی بیوی بہن کو نہیں دیکھتے، یہ مسئلہ میرے ہی واسطے نکالا ہے۔\n(الکمال فی الدین للنساء ص ۸۳)\nایک صاحب نے ناک چھدوانے کے متعلق دریافت کیا۔ فرمایا کہ اس کے متعلق صاحب در مختار نے یہ لکھا ہے کہ لم اره (میں نے اس کی کہیں تصریح نہیں دیکھی) اور شامی نے اس کو کان پر قیاس کر کے جائز لکھا ہے۔ یعنی چونکہ کان اور ناک میں بظاہر کوئی فرق نہیں اور کان کے متعلق نص ہے۔ اس لیے اس کو بھی جائز کہا جائے گا لیکن ناک چھدوانا خلاف اولیٰ ہے۔ (دعوات عبدیت مقالات حکمت ص ۶۹)",
+      "status": "ok"
+    },
+    {
+      "page": 33,
+      "image": "pages/page-0033.webp",
+      "text": "تربیت اولاد ۶۶\nکان ناک چھیدنے کا حکم\nکان ناک چھیدنا جیسا کہ ہندوستان میں رائج ہے ثابت ہے یا نہیں؟\nفرمایا: کان کی صرف لو چھیدنا ثابت ہے اور ناک چھیدنا ثابت نہیں۔ بلا نتھ تو بہت ہی بُرا معلوم ہوتا ہے۔\nخواجہ صاحب نے پوچھا، میں اپنی لڑکی کے ناک کان چھدواؤں یا نہیں؟\nفرمایا، جائز تو ہے اور یہ بات بھی قابل غور (اور قابل لحاظ) ہے کہ بڑے ہو کر خود اس کو یہ حسرت نہ ہو کہ میرے ناک، کان کیوں نہ چھدے۔ (حسن العزیز)\nچھوٹے بچوں کو چھیڑ چھاڑ کرنے کا حکم\nلڑکوں کو چھیڑنے کے متعلق میں نے یہ سمجھا ہے کہ کبھی تو ان کو واقعی (اس چھیڑ چھاڑ سے قلبی) تکلیف ہوتی ہے۔ تو ایسا چھیڑنا تو جائز نہیں (خواہ ماں باپ ہی کیوں نہ چھیڑیں) اور کبھی تکلیف نہیں ہوتی اور وہ ناز سے تکلیف ظاہر کرتے ہیں۔ اس میں گنجائش معلوم ہوتی ہے۔\n(حسن العزیز ص ۷۰۷)\nاولاد کے واسطے دعا\nہم کو حضرت ابراہیم علیہ السلام سے سبق لینا چاہیے کہ انہوں نے جہاں اپنی اولاد کیلئے دنیاوی نفع کی دُعا کی ہے۔\nوَارْزُقْ أَهْلَهُ مِنَ الثَّمَرَاتِ مَنْ آمَنَ مِنْهُمْ بِاللَّهِ وَالْيَوْمِ الْآخِرِ۔\nاور روزی دے اس کے رہنے والوں کو پھلوں کی قسم سے ان لوگوں میں سے جو ایمان لائے اللہ پر اور قیامت کے دن پر۔\nوہاں اس دینی نفع کی بھی دعا ہے۔\nرَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِنْهُمْ (الآیۃ)\n\nتربیت اولاد ۶۷\nترجمہ: اے ہمارے پروردگار! بھیج ان میں ایک رسول جو انہی میں سے ہو۔\nابراہیم علیہ السلام نے جیسے دنیا کیلئے دُعا کی ویسے ہی آخرت کیلئے بھی دُعا کی۔ ابراہیم علیہ السلام نے اپنی ذریت کیلئے جو دُعا کی اس سے گویا ہم کو یہ سبق سکھلایا کہ اپنی اولاد کیلئے دنیا سے زیادہ اہتمام دین کا کرنا چاہیے، اور اولاد عام ہے۔ اولاد حقیقی ہو یا مذہبی بلکہ اولاد حقیقی بھی جب ہی اولاد ہوتی ہے جب کہ اتباع کرے۔۔۔ انبیاء کی اولاد بھی وہی مقبول ہے جو انبیاء کی پیروی کرتی ہو (انبیاء کے نقش قدم پر چلتی ہو)۔\nاب ہم کو سبق لینا چاہیے اور دیکھنا چاہیے کہ ہم کہاں تک اپنی اولاد کے حق میں ابراہیم علیہ السلام کے طریقے پر چلتے ہیں۔\nمیں یہ نہیں کہتا کہ لوگ اپنی اولاد کے حقوق ادا نہیں کرتے۔ لیکن یہ ضرور ہے کہ زیادہ توجہ محض دنیا پر ہے۔ اس کی زیادہ کوشش ہوتی ہے کہ اولاد چار پیسے کمانے کے قابل ہو جائے اور جب اس قابل بنا دیتے ہیں تو سمجھتے ہیں کہ ہم ان کے واجب حقوق ادا کر چکے۔ آگے اپنی اصلاح یہ خود کر لیں گے اور وجہ اس کی زیادہ تر یہ ہے کہ لوگوں کے دلوں سے دین کی وقعت بالکل نکل گئی ہے۔ اس لئے ہمہ تن دنیا پر جھک پڑے ہیں۔\nاولاد کے نیک ہونے اور بُری اولاد سے بچنے کی اہم دعائیں\nرَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ۔\nاے میرے رب مجھے اور میری نسل کو بھی نماز قائم کرنے والا بنا دے۔\nرَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَجَعَلْنَا لِلْمُتَّقِينَ إِمَامًا۔",
+      "status": "ok"
+    },
+    {
+      "page": 34,
+      "image": "pages/page-0034.webp",
+      "text": "تربیت اولاد ۶۸\nاے ہمارے رب ہماری بیویوں اور اولاد کی طرف سے آنکھوں کی ٹھنڈک عطا فرمائیے۔ اور ہم کو متقیوں کا مقتدا کر دیجئے۔\nاللَّهُمَّ أَصْلِحْ لِي فِي ذُرِّيَّتِي إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ۔\nاور صلاحیت دے میری اولاد میں، میں نے تیری طرف رجوع کیا اور میں فرمانبرداروں میں سے ہوں۔\nاللَّهُمَّ بَارِكْ لَنَا فِي أَزْوَاجِنَا وَذُرِّيَّاتِنَا وَتُبْ عَلَيْنَا إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ۔\nاے اللہ برکت دے ہماری بیویوں میں اور ہماری اولاد میں اور ہماری توبہ قبول کر، کیوں کہ تو ہی توبہ قبول کرنے والا ہے۔\nاللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ صَالِحِ مَا تُؤْتِي النَّاسَ مِنَ الْمَالِ وَالْأَهْلِ وَالْوَالِدِ غَيْرَ ضَالٍّ وَلَا مُضِلٍّ۔\nاے اللہ میں تجھ سے اچھی چیز کا سوال کرتا ہوں جو تو لوگوں کو دے مال ہو یا بیوی، یا اولاد کہ نہ گمراہ ہوں اور نہ گمراہ کرنے والے۔\nاللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَلَدٍ يَكُونُ عَلَيَّ وَبَالًا۔\nاے اللہ! میں تیری پناہ چاہتا ہوں ایسی اولاد سے جو مجھ پر وبال ہو۔\n☆☆☆☆☆\n\nتربیت اولاد ۶۹\nباب نمبر ۸\nتربیت کا بیان\nاولاد کو نیک بنانے کی پہلی منزل بچے پر ماں باپ کے اخلاق و عادات کا اثر:\nبچے اکثر ماؤں کی گود میں پلتے ہیں جو مرد ہونے والے ہیں اور ان پر ماؤں کے اخلاق و عادات کا بڑا اثر ہوتا ہے۔ حتی کہ حکماء کا قول ہے کہ جس عمر میں بچہ عقل ہیولانی کے درجہ سے نکل جاتا ہے تو گو وہ اس وقت بات نہ کر سکے، مگر اس کے دماغ میں ہر بات اور ہر فعل نقش (جم) ہو جاتا ہے۔ اس لئے اس کے سامنے کوئی بات بھی بے جا اور نازیبا نہیں کرنی چاہئے۔\nبلکہ بعض حکماء نے یہ لکھا ہے کہ بچہ جس وقت ماں کے پیٹ میں جنین ہوتا ہے۔ اس وقت بھی ماں کے افعال کا اثر اس پر پڑتا ہے۔ اس لیے حکماء الٰہی نے یہ کہا ہے کہ ماں کو لازم ہے کہ حمل کے زمانہ میں نہایت تقویٰ و طہارت سے رہے۔ کیوں کہ حمل کی حالت میں بھی اس کے افعال اثر جنین (بچہ) پر ہوتا ہے۔\n(التبلیغ وعظ الاستماع والاتباع ص ۱۶۴)\nایک حکایت\nاس کے متعلق ایک حکایت سنی ہے گو کتابی نہیں ہے لیکن سمجھانے کے واسطے",
+      "status": "ok"
+    },
+    {
+      "page": 35,
+      "image": "pages/page-0035.webp",
+      "text": "تربیت اولاد ۷۰\nاس کو بطور مثال کے بیان کرتا ہوں وہ یہ کہ ایک مرد و عورت بہت نیک تھے مگر ان کے بچہ نہ ہوتا تھا۔ بڑی دعاؤں اور امیدوں کے بعد حمل ٹھہرا اور بچہ کی امید ہوئی تو دونوں نے عہد کیا کہ دونوں زمانہ حمل میں احتیاط و تقویٰ سے رہیں۔ مرد نے بھی بہت احتیاط کی۔ تاکہ اس کے افعال کا اثر عورت پر نہ پڑے اور اس عورت کا اثر جنین (بچہ) پر نہ پڑے۔ چنانچہ بڑی احتیاط کے بعد بچہ پیدا ہوا اور اس میں نیکی وصلاح کے آثار ظاہر تھے۔ جیسے جیسے بڑھتا گیا نیکی کے آثار نمایاں ہوتے گئے۔\nایک مرتبہ وہ ہوشیار ہو کر باپ کے ساتھ بازار جا رہا تھا کہ ایک کنجڑے کے ٹوکرے میں سے ایک بیر اٹھا کر کھا لیا۔ مرد کو حیرت ہوئی کہ یہ بات اس میں کہاں سے آئی۔ گھر آ کر تلوار نکال لی اور بیوی سے دھمکا کر پوچھا کہ بتلاؤ، اس میں یہ عیب کہاں سے آیا۔ معلوم ہوتا ہے کہ تو نے حمل کے زمانہ میں کسی کی چوری کی ہے۔ عورت نے کہا کہ تلوار کو نیام میں ڈال دو میں سوچ کر بتلاؤں گی۔ پھر سوچ کر بتلا دیا کہ ہاں ہمارے پڑوسی کی بیری کی ایک شاخ ہمارے گھر میں لٹک رہی ہے اس سے ایک بیر توڑ کر میں نے کھا لیا تھا۔ کیوں کہ میں نے غلطی سے اس کو چوری نہیں سمجھا۔\nجب جنین (ماں کے پیٹ میں بچہ پر) ہماری حرکتوں کا اثر ہوتا ہے تو ہوشیار بچوں کی طبیعت پر کیوں نہ اثر ہوگا۔ گو وہ بات نہ کر سکتے ہوں مگر اثر ہر بات کا لیتے ہیں۔ اس واسطے اولاد کی اصلاح کیلئے عورتوں کی تعلیم کا اہتمام نہایت ضروری ہے۔\n(التبلیغ وعظ الاستماع والاتباع ص ۱۶۴)\nپس اولاد نیک ہونے کیلئے پہلے درجہ تو یہ ہے کہ والدین خود نیک بنیں۔\n(حقوق البیت ص ۵۶)\nاولاد کو نیک بنانے کا دوسرا درجہ\nدوسرا درجہ یہ ہے کہ اولاد کے پیدا ہونے کے بعد اس کے سامنے بھی کوئی بیجا حرکت نہ کریں۔ اگر چہ وہ بالکل ناسمجھ بچہ ہو۔ کیوں کہ حکماء نے لکھا ہے کہ بچہ کے دماغ کی مثال پریس جیسی ہے کہ جو چیز اس کے سامنے آتی ہے وہ دماغ میں منقش\n\nتربیت اولاد ۷۱\nہو جاتی ہے۔ پھر جب اس کو ہوش آتا ہے تو وہی نقوش اس کے سامنے آ جاتے ہیں اور وہ ایسے ہی کام کرنے لگتا ہے۔ جیسے اس کے دماغ میں پہلے ہی سے منقش تھے۔\nغرض یہ مت سمجھو کہ یہ تو ناسمجھ بچہ ہے یہ کیا سمجھے گا یاد رکھو۔ جو بھی کام تم اس کے سامنے کرو گے ان سے اس کے اخلاق پر ضرور اثر پڑے گا۔\nحکماء نے لکھا ہے کہ دودھ پیتا بچہ جو کچھ بھی سمجھ نہیں رکھتا اس کے سامنے بھی نامناسب کام نہ کرے تاکہ اس کے متخیلہ (دل و دماغ) پر ان افعال کا اثر نہ ہو۔ بلکہ یہاں تک لکھا ہے کہ جنین (بچہ کے ماں کے پیٹ میں) ہونے کی حالت میں بھی ماں کو اچھے اور پاکیزہ خیال رکھنا چاہئے۔ اس کا بھی اثر پڑتا ہے۔\nاصلاح کا افضل طریقہ یہ ہے کہ جو کام دوسروں سے کرانا چاہتے ہو۔ ان کو خود کرنے لگو۔\nشروع عمر میں بچہ کی تربیت و نگرانی کی زیادہ ضرورت ہے\nبعض لوگ یہ سمجھتے ہیں کہ ابتدائی (شروع) عمر میں بچوں کو سمجھ ہی کیا ہوتی ہے جو وہ اچھی یا بُری بات کا اثر لیں۔ بچپن میں ان کی تربیت کرنے والا (پڑھانے والا) خواہ کیسا اور کوئی بھی ہو۔ سمجھ آ جانے کے بعد کسی نیک آدمی کے پاس ان کو رکھنے کی ضرورت ہونی چاہئے۔\nسو خوب سمجھ لیجئے کہ یہ خیال غلط ہے۔ بچپن میں جب کہ بچہ دودھ پیتا ہے اس وقت بھی اس کے دماغ میں اخذ کا مادہ ہوتا ہے (یعنی کسی بات کا اثر قبول کرنے کی صلاحیت ہوتی ہے)۔ گو وہ زبان سے کچھ نہ کہہ سکے اور اُس کی مثال ایسی ہوتی ہے کہ جیسے فوٹو گرافر کی، تم جو کچھ کہتے ہو وہ سب اس میں جا کر محفوظ و منقش ہو جاتا ہے۔ گو اس وقت آواز نہ نکلے لیکن جس وقت ان نقوش پر سوئی چلے گی۔ وہ سب باتیں اس میں بعینہ نکلیں گی۔",
+      "status": "ok"
+    },
+    {
+      "page": 36,
+      "image": "pages/page-0036.webp",
+      "text": "تربیت اولاد ۷۲\nیہی حال بچوں کے دماغ کا ہے کہ ابتدائے عمر میں بھی وہ سب باتوں کو اخذ کر کے محفوظ کر لیتا ہے، گو اس وقت ان پر عمل نہ کر سکے یا زبان سے ظاہر نہ کر سکے۔ پھر جب اس میں بولنے اور عمل کرنے کی پوری قوت ہو جاتی ہے تو پہلی باتوں کے آثار اس سے ظاہر ہونے لگتے ہیں۔\n(الکمال فی الدین للنساء ص ۶۴)\nایک عقلمند تجربہ کار کا قول\nچار پانچ سال کی عمر میں بچہ میں اچھی یا بری عادتیں پختہ ہو جاتی ہیں۔ ایک تجربہ کار کا مقولہ ہے کہ بچوں کی اصلاح کا وقت پانچ سال تک ہے اس مدت میں جتنے اخلاق اس میں پختہ ہونے ہوتے ہیں پختہ ہو جاتے ہیں۔ اس کے بعد اس میں پھر کوئی عادت پختہ نہیں ہوتی۔\nاس سے معلوم ہوا کہ ہم جس زمانہ کو ناسمجھی کا زمانہ خیال کرتے ہیں وہی وقت بچوں کی اصلاح کا ہے اور بچے اسی زمانہ میں سب کچھ اخذ کر لیتے ہیں یعنی حاصل کر لیتے ہیں۔\n(الکمال فی الدین للنساء)\nسب سے بڑے بچہ کی اصلاح وتربیت کی زیادہ ضرورت\nایک مسماۃ نے بیان کیا کہ بچوں کی اصلاح کا سہل طریقہ یہ ہے کہ سب سے پہلے بچہ کی پورے طور پر تربیت کر دی جائے پھر سارے بچے اسی جیسے اُٹھیں گے۔ جیسے کام کرتا ہوا اس کو دیکھیں گے اگلے بچے (یعنی اُس کے چھوٹے بھائی بہن) بھی وہی کام کریں گے اور اسی کی عادتیں اور خصلتیں سیکھ لیں گے۔\n(الکمال فی الدین للنساء ملحقہ حقوق الزوجین ص ۶۴)\n\nتربیت اولاد ۷۳\nاولاد کو نیک بنانے کا تیسرا درجہ\nتعلیم وتربیت اور اچھی عادتیں سکھانے کی ضرورت\nتیسرا درجہ یہ ہے کہ جب بچہ بڑا ہو جائے تو اس کو تعلیم دین سکھاؤ، اور خلاف شریعت کاموں سے بچاؤ اور نیک لوگوں کی صحبت میں رکھو۔ بُرے لوگوں کی صحبت سے بچاؤ۔ غرض جس طرح بزرگوں نے لکھا ہے اس طرح بچوں کی تعلیم کا اہتمام کرو۔ بعض عورتیں اس میں بہت کوتاہی کرتی ہیں اور بچوں کے اخلاق کی درستگی زیادہ تر عورتوں ہی کے اہتمام کرنے سے ہو سکتی ہے۔ کیونکہ بچے شروع میں زیادہ تر عورتوں ہی کے پاس رہتے ہیں۔ اولاد کے یہ حقوق صرف عورتوں ہی کے ذمہ نہیں بلکہ مردوں کے ذمہ بھی ہیں۔\n(حقوق البیت ص ۵۶)\nاکثر لوگ بچپن میں تربیت کا اہتمام نہیں کرتے۔ یوں کہہ دیتے ہیں کہ ابھی تو بچے ہیں۔ حالانکہ بچپن ہی کی عادت پختہ ہو جاتی ہے۔ جیسی عادت ڈالی جاتی ہے وہ اخیر تک رہتی ہے، اور یہی وقت ہے اخلاق کی درستگی اور خیالات کی پختگی کا۔ بچپن کا علم ایسا پختہ ہوتا ہے کہ کبھی نہیں نکلتا۔ الا ماشاء اللہ۔ چنانچہ بچہ شروع میں ماں باپ کی گود میں رہتا ہے۔ اور انہیں کو ماں باپ سمجھتا ہے۔ بعد میں اگر کوئی شک ڈالے کہ یہ تمہارے ماں باپ نہیں ہیں۔ خواہ کتنے ہی شک ڈالنے والے ہوں تو وہ کبھی شکی نہ ہوگا۔ یہ ہے بچپن کے خیالات کی پختگی۔\n(حسن العزیز ص ۱۷۷)\n☆☆☆☆",
+      "status": "ok"
+    },
+    {
+      "page": 37,
+      "image": "pages/page-0037.webp",
+      "text": "تربیت اولاد ۷۴\nباب نمبر ۹\nتعلیم وتربیت کے طریقے\nبچوں کی تعلیم وتربیت کے مدارج اور اس کے طریقے\nاصل ضرورت علم دین کی ہے اب میں اس کی فہرست بتلاتا ہوں۔\n۱۔ سب سے پہلے بچہ کو کلمہ شریف سکھاؤ۔ خواہ ایک ہی کلمہ ہو۔ جس کو عورتیں بہت آسانی سے سکھا سکتی ہیں۔\n۲۔ نیز بچہ کو احکام کی زبانی تعلیم بھی دیتی رہو۔ مثلاً اللہ تعالیٰ سے دُعا مانگنا اور بتلانا کہ اللہ تعالیٰ ہی رزق دیتے ہیں اور اللہ تعالیٰ کی جو صفات ہیں وہ بتلاؤ۔ مثلاً سب چیزوں کو انہوں نے پیدا کیا وہی چلاتے ہیں۔ ان کو تمام چیزوں کی خبر ہے۔\nاگر بچہ شرارت کرے تو کہو کہ اللہ میاں خفا ہوں گے اور جو علوم ان کے مناسب ہیں عورتیں ان کے ذہن میں خوب ڈال سکتی ہیں۔ بار بار کہتے رہنے سے بچہ کو یقین ہو جائے گا کہ اللہ تعالیٰ کو سب چیزوں کی خبر ہے۔ عورتوں کو چاہیے کہ ان کے خیالات درست کریں۔\n۳۔ اس کے بعد جب ان کو اور ہوش ہو تو چھوٹی چھوٹی سورتیں قرآن شریف کی یاد کرا دیں۔\n\nتربیت اولاد ۷۵\n۴۔ جب سات برس کے ہوں تو نماز پڑھنے کا طریقہ بتلا دیں۔\nاور دس برس کی عمر میں مار کر نماز پڑھائیں، لیکن اب تو نماز کے بارے میں کوئی بھی کچھ نہیں کہتا۔ اگر کوئی بچہ امتحان میں فیل ہو جائے تو اس پر افسوس ہوتا ہے۔ لیکن اگر نماز سال بھر تک نہ پڑھے تو ذرا بھی افسوس نہیں ہوتا۔ اسلام زمان حال سے شکایت کر رہا ہے کہ افسوس میری طرف بالکل توجہ نہیں رہی۔\nمیں تم کو غیرت دلاتا ہوں۔ یہ بتلائیے کہ اس کی حفاظت آپ کے ذمہ ہے یا نہیں؟ اگر ہے تو کیوں نہیں کی جاتی؟ کیا یہود و نصاریٰ اس کی حفاظت کریں گے؟ یا ہندو، مجوس اس کی حمایت کریں گے۔ جب اپنے سامان کی مالک ہی حفاظت نہ کرے تو اور کون کرے گا؟\nالغرض بچوں کی تعلیم کی ابتداء نماز سے کی جائے اور اس کو عادت ثانیہ بنایا جائے۔ جب بچہ دس برس کا ہو جائے اور نماز نہ پڑھے تو اس کو مارو پیٹو۔ غرض بچپن ہی میں نماز کا طریقہ تعلیم کر دو۔\n۵۔ جب سیانا ہو جائے۔ لڑکا ہو یا لڑکی۔ اس کو علم دین پڑھائیں۔ قرآن شریف پڑھائیں، اگر قرآن شریف پورا نہ ہو تو ایک ہی منزل پڑھا دی جائے۔ اخیر کی طرف سے پڑھا دیں اس کو چھوٹی چھوٹی سورتیں، نماز میں کام آئیں گی۔ نیز قرآن شریف کے پڑھنے میں ہر حرف پر دس دس نیکیاں ملتی ہیں۔\n(الحافظات العاقلات ص ۳۳۱)\nنماز روزہ اور اچھی عادتیں سکھلانا عورتوں پر لازم ہے\nبعض عورتیں اگر خود نماز پڑھتی ہیں تو وہ اپنے بچوں اور نوکرانیوں کو نماز کے واسطے نہیں کہتیں۔ بچوں کی پرورش زیادہ تر ماؤں کی آغوش میں ہوتی ہے۔ لہذا ان کو اخلاق حسنہ سکھلانا اور نماز وغیرہ کی تعلیم دینا عورتوں کے ذمہ ضروری ہے۔ اس میں ہرگز غفلت نہ کریں۔",
+      "status": "ok"
+    },
+    {
+      "page": 38,
+      "image": "pages/page-0038.webp",
+      "text": "تربیت اولاد ۷۶\nجب بچہ سات برس کا ہو جائے اس وقت سے نماز کی تاکید شروع کر دیں اور جب دس سال کا ہو جائے تو مار پیٹ کر نماز پڑھائیں۔ اطباء نے لکھا ہے کہ اچھے اخلاق اور نیک اعمال کا اثر صحت پر بھی اچھا ہوتا ہے۔ جس بچہ کو نیک کاموں کی عادت ہوگی اس کی صحت بھی عمدہ ہوگی۔ عورتوں کو بچوں کی صحت کا بہت خیال ہوتا ہے اس لیے میں نے یہ فائدہ بھی بتلا دیا۔ اگر کسی کو دین کا خیال نہ ہو تو صحت ہی کا خیال کر کے بچوں کو نماز وغیرہ کی تاکید کرتی رہیں۔\nاسی طرح نوکرانیوں کو بھی نماز کی تاکید کرنی چاہیے۔ چوں کہ وہ تمہاری ماتحت ہیں اگر تم ان کو دھمکاؤ گی تو ضرور اثر ہوگا اور اس میں سستی کرنے سے تم پر بھی مواخذہ ہوگا کہ تم نے قدرت کے ہوتے ہوئے کیوں سستی کی بلکہ جس نوکرانی کو مقرر کرو اس سے یہ شرط کر لیا کرو کہ تم کو پانچوں وقت کی نماز پڑھنا ہوگی۔ جس گھر میں ایک شخص بھی بے نمازی ہوتا ہے اس گھر میں نحوست برستی ہے۔ عورتوں کو اس کی طرف بالکل توجہ نہیں۔ (الکمال فی الدین للنساء ص ۱۰۵)\nسات ہی برس میں نماز پڑھنے کی عادت ڈلوانا چاہیے\nفرمایا ایک مرتبہ مجھے خیال ہوا کہ حدیث میں جو آیا ہے۔\nمُرُوْا صِبْيَانَكُمْ بِالصَّلٰوۃِ إِذَا بَلَغُوْا سَبْعًا\nجب بچے سات برس کے ہو جائیں تو ان کو نماز کا حکم دو۔\nاس حکم میں سبعاً (سات برس) کی قید آسانی کیلئے لگا دی ہے۔ ورنہ یہ قید ضروری نہیں بلکہ جب بچہ ہوش والا ہو جائے اس کو نماز پڑھانا چاہیے۔ اگر چہ سات سال سے کم ہو۔ یہ خیال کر کے میں نے مدرسہ میں حافظ صاحب سے جو بچوں کو پڑھاتے ہیں ان سے کہا کہ سب لڑکوں سے نماز پڑھائی جائے۔ خواہ ان کی عمر سات برس ہو یا اس سے کچھ کم۔ چنانچہ ایسا ہی کیا گیا۔ نماز کے بعد معلوم ہوا کہ ایک لڑکے نے جس کی عمر سات برس سے کم تھی۔ جائے نماز پر پیشاب کر دیا۔\n\nتربیت اولاد ۷۷\nاس وقت سات سال کی تشریع (قید کی) حکمت معلوم ہوئی اور یہ سمجھ میں آیا کہ اس سے پہلے اچھے بُرے کی تمیز نہیں ہوتی۔ واقعی شرعی احکام ایسے ہیں کہ ان کے خلاف کرنے سے جب نقصان سامنے آتا ہے تب ان کی تشریع کی وجہ (اور حکمت) معلوم ہوتی ہے۔\nاور اس واقعہ سے یہ بھی معلوم ہوا کہ جس طرح گناہ کے کام کرنے میں مفاسد ہیں اسی طرح طاعات میں شریعت سے آگے بڑھنے میں بھی مفاسد ہیں۔\n(ملفوظات حکیم الامت دعوات عبدیت ص ۸۶)\nبچوں کو روزہ رکھانے کے متعلق کوتاہی\nبعض لوگ خود تو روزہ رکھتے ہیں، لیکن بچوں سے ان کے روزہ رکھنے کے قابل ہونے کے باوجود ان سے روزہ رکھانے کی پرواہ نہیں کرتے اور بعض لوگ ان کے نابالغ ہونے کو دلیل سمجھتے ہیں۔ لیکن خوب سمجھ لیا جائے کہ بالغ نہ ہونے سے بچوں پر واجب نہ ہونا تو لازم آتا ہے، لیکن اس سے یہ لازم نہیں آتا کہ بچوں کے اولیاء پر بھی ان سے روزہ رکھوانا واجب نہ ہو۔\nجس طرح نماز کیلئے بالغ نہ ہونے کے باوجود ان کو نماز کی تاکید کرنا بلکہ مارنا ضروری ہے۔ اسی طرح روزہ کیلئے بھی حکم ہے۔ فرق صرف اتنا ہے کہ نماز میں (سات برس) عمر کی قید ہے اور روزہ میں قوت برداشت پر مدار ہے، یعنی جب روزہ کی تکلیف برداشت کرنے کی قابلیت اور طاقت آ جائے تو روزہ رکھوانا واجب ہے۔\nاور وجہ اس کی یہ ہے کہ ایک دم سے کسی کام کا پابند ہونا دشوار ہوتا ہے۔ اگر بالغ ہونے کے بعد ہی تمام احکام شروع ہوں تو اس پر ایک دم سے بار پڑ جائے گا اس لئے شریعت نے پہلے ہی سے آہستہ آہستہ اعمال کا عادی بنانے کا قانون مقرر کیا تاکہ بالغ ہونے کے بعد دشواری نہ ہو۔ اس قانون کی تنقیذ یعنی اس پر عمل کرانا سر پرستوں پر لازم کیا گیا۔ اگر سر پرستوں پر یہ واجب نہ ہو تو اس قانون کا کوئی فائدہ",
+      "status": "ok"
+    },
+    {
+      "page": 39,
+      "image": "pages/page-0039.webp",
+      "text": "تربیت اولاد ۷۸\nہی نہ ہوگا۔ (اصلاح انقلاب ص ۱۳۰)\nبہت چھوٹے بچوں کو روزہ رکھانے میں ظلم وزیادتی\nبعض لوگوں کو بہت چھوٹے کم سمجھ ناتواں بچہ کو روزہ رکھانے کا شوق ہوتا ہے۔ کچھ کو تو خود اس روزہ رکھانے کا فخر ہوتا ہے اور کچھ روزہ کشائی میں حوصلہ نکالنے (یعنی بچہ کے افطار کی خوشی میں دعوت کرنے کا) ارمان ہوتا ہے۔ اول تو اس کی بنیاد ہی فاسد ہے، اور پھر اس میں ایسے حالات پیدا ہو جاتے ہیں (مثلاً ریاکاری شہرت وغیرہ) کہ گناہ میں اضافہ ہوتا ہے۔\nعبرت ناک واقعہ\nمجھ کو ایک جگہ کا قصہ معلوم ہے کہ اسی طرح ایک بچہ کو روزہ رکھوایا اور اپنا نام اونچا کرنے کیلئے روزہ کشائی (یعنی روزہ کھولنے کی دعوت) کا بہت زیادہ اہتمام کیا گرمی کے بڑے سخت دن تھے۔ عصر کے وقت تو بچہ نے جوں توں کر کے کھینچا پھر آخر برداشت نہ ہوا اور صبر نے جواب دے دیا۔ ٹھنڈے پانی کے مٹکے بھرے رکھے تھے۔ برف گھولنے کا سامان ہو رہا تھا، اس سارے سامان نے آگ بھڑکا دی۔ بیچارہ بچہ ایک ایک سے پانی کیلئے خوشامد کرتا تھا، لیکن اگر پانی دیتے تو دعوت کا سارا سامان بیکار ہو جاتا۔ اپنا سامان بچانے کیلئے پانی کو جواب دے دیا آخر بچہ سخت بیتاب ہو کر دوڑ کر ایک مٹکے میں جا کر لپٹ گیا اور محبوب سے ملتے ہی روح نے جسم کو چھوڑ دیا۔ اس کی نعش زبان حال سے کہہ رہی تھی کہ لو بھائی تمہارا سامان مبارک ہو، ہم اپنی جان تمہارے سامان پر فدا کرتے ہیں۔۔۔ کس قدر حسرت ناک ماجرا ہے یہ نتیجہ ہے غلو اور زیادتی کا۔ کیا اس ہلاکت اور قتل کی نسبت ان ظالموں کی طرف نہ ہوگی؟\n(اصلاح انقلاب ص ۱۳۲)\n\nتربیت اولاد ۷۹\nمکتب یعنی بسم اللہ کی رسم کا بیان\nایک بسم اللہ کی رسم ہے جو بڑے اہتمام اور پابندی کے ساتھ لوگوں میں جاری ہے۔\n۱۔ چار برس چار مہینے چار دن کا ہونا اپنی طرف سے مقرر کر لیا ہے جو بالکل بے اصل ہے، پھر اس کی اتنی پابندی کہ چاہے جو کچھ ہو جائے اس کے خلاف نہ ہونے پائے اور جاہل لوگ تو اس کو شریعت ہی کی بات سمجھتے ہیں جس کی وجہ سے عقیدہ میں خرابی اور شریعت میں ایک حکم کا اضافہ کرنا لازم آتا ہے۔\n۲۔ دوسری خرابی مٹھائی مانگنے کی بے حد پابندی ہے کہ جس طرح بھی ہو سکے جبراً قہراً ضرور کرو۔ ورنہ بدنام ہو۔ پھر شہرت اور دکھلاوے کیلئے اور واہ واہ سننے کیلئے کرنا یہ الگ گناہ ہے۔\n۳۔ بعض لوگ بچہ کو اس وقت خلاف شرع لباس پہناتے ہیں یہ بھی گناہ ہے۔ مناسب طریقہ یہ ہے کہ جب لڑکا بولنے لگے اس کو کلمہ سکھلاؤ۔ پھر کسی دیندار بزرگ کی خدمت میں لے جا کر بسم اللہ کہلا دو، اور اس نعمت کے شکریہ میں اگر دل چاہے تو بغیر کسی پابندی کے جو توفیق ہو چھپا کر خدا کی راہ میں کچھ خیر خیرات کر دو۔ لوگوں کو دکھلا کر ہرگز مت کرو۔\nاور اسی کے قریب قریب قرآن شریف ختم ہونے کے بعد کی رسمیں ہوتی ہیں اور ان میں بھی بہت سی غیر ضروری باتوں کی پابندی کی جاتی ہے اور بہت سی باتیں ناموری کیلئے کی جاتی ہیں جیسے مہمانوں کو جمع کرنا کسی کو جوڑے دینا۔\n(اصلاح الرسوم ص ۳۲)\nبچوں کو تعلیم کس عمر سے دلانا چاہئے\nرسول اللہ ﷺ نے سب سے زیادہ ضروری چیز کیلئے یعنی نماز کیلئے سات برس قرار دیئے ہیں۔ تو میں تو یہی سمجھتا ہوں کہ یہی عمر پڑھنے کیلئے مناسب ہے۔",
+      "status": "ok"
+    },
+    {
+      "page": 40,
+      "image": "pages/page-0040.webp",
+      "text": "تربیت اولاد ۸۰\nالبتہ زبانی تعلیم اور (دُعائیں وغیرہ) یاد کرا دینا یہ پہلے سے بھی جاری رکھے اور چار برس اور چار مہینے اور چار دن تجویز کر کے لوگوں نے اپنی طرف سے رسم مقرر کر لی ہے۔ شریعت میں اس کی کوئی اصل نہیں۔ (ملفوظات کمالات اشرفیہ ص ۲۰۶)\nبچوں کی تعلیم کا طریقہ\nجب بچہ سیانا ہو جائے اس کو نماز کی سورتیں اور دُعائیں زبانی یاد کرائے اور نماز پڑھائے اور لڑکی ہو تو اس کو پردہ میں بٹھائے۔\nاور جب پڑھنے کے قابل ہو جائے تو اس کو کسی ایسے مکتب میں جس کا استاذ شفیق اور دیندار ہو، بٹھا دے، اور اگر لڑکی ہو تو زنانہ مکتب میں بٹھا دے۔ مگر جو آج کل زنانہ اسکول ایجاد ہوئے ہیں ان کی آب و ہوا (ماحول) اچھی نہیں۔ ان سے بچائے۔\nسب سے پہلے بچہ کو قرآن شریف پڑھوائے۔ اگر دماغ متحمل ہو تو حفظ کرانا افضل ہے۔ ورنہ ناظرہ ہی سہی۔ مگر صحیح قرآن پڑھنے والے سے پڑھوائے۔\nاگر قرآن حفظ کرائے تو قرآن پورا ہونے کے بعد اور اگر ناظرہ پڑھائے تو نصف قرآن کے بعد ایک ایک سبق دینی کتابوں کا شروع کرا دے اور ان اسباق کے ساتھ تھوڑا سا وقت نکال کر بقدر ضرورت کچھ حساب، املاء و انشاء کی بھی مشق ضروری کرا دی جائے کہ ان چیزوں سے دین میں بھی مدد ملتی ہے۔\nاگر اللہ تعالیٰ فراغت دے تو عربی کی تعلیم بھی کرا دی۔ (یعنی عالم بنا دیں) کیوں کہ اس زمانہ میں اس کی بڑی سخت ضرورت ہے۔ ورنہ کوئی حلال اور طیب (پاکیزہ) پیشہ کسب معاش کیلئے سکھلا دے۔ تاکہ پریشانی سے ہمیشہ محفوظ رہے۔\nسیانے لڑکوں کو علماء اور مشائخ کی مجلس میں اپنے ساتھ لے جایا کریں کہ ان حضرات کی صحبت وتوجہ کی برکت اور دین و طاعت میں پختگی کا ذریعہ ہے۔\n(اصلاح انقلاب ص ۲۰۵)\n\nتربیت اولاد ۸۱\nبچوں کی تعلیم سے متعلق ضروری ہدایات\n۱۔ پڑھنے میں بچہ پر بہت محنت نہ ڈالے۔ شروع میں ایک گھنٹہ پڑھنے کا مقرر کر لے پھر دو گھنٹے۔ اسی طرح اُس کی صحت و طاقت کے مطابق اس سے محنت لیتا رہے ایسا نہ کرے کہ سارا دن پڑھاتا رہے۔ ایک تو تھکن کی وجہ سے بچہ جی چرانے لگے گا۔ پھر زیادہ محنت سے دل و دماغ خراب ہو کر ذہن اور حافظہ میں فتور آ جائے گا اور بیماروں کی طرح سست رہنے لگے گا۔ پھر پڑھنے میں جی نہ لگائے گا۔\n۲۔ معمولی چھٹیوں کے سوا سخت ضرورت کے بغیر بار بار چھٹی نہ دلوائیں۔\n۳۔ جہاں میسر ہو جو علم وفن سکھلائیں ایسے آدمی سے سکھلائیں جو اس میں پورا عالم اور کامل ہو۔ بعض آدمی سستا معلم (استاد) رکھ کر اس سے تعلیم دلواتے ہیں۔ شروع ہی سے طریقہ بگڑ جاتا ہے۔ پھر درستگی مشکل ہو جاتی ہے۔\n۴۔ آسان سبق ہمیشہ تیسرے پہر کے وقت مقرر کریں اور مشکل سبق صبح کو۔ کیوں کہ اخیر وقت میں طبیعت تھکی ہوئی ہوتی ہے۔ مشکل سبق سے گھبرائے گی۔\n۵۔ بچوں کو خصوصاً لڑکی کو پکانا اور سینا ضرور سکھلاؤ۔\nاردو انگریزی تعلیم سے پہلے بچہ کو قرآن اور دینی تعلیم\nسب سے پہلے مسلمان بچہ کو قرآن پڑھانا چاہیے۔ کیوں کہ تجربہ ہے کہ تھوڑی عمر میں علوم حاصل کرنے کی استعداد تو ہوتی نہیں تو قرآن مفت پڑھ لیا جاتا ہے۔ ورنہ وہ وقت بیکار ہی جاتا ہے۔\nاسی لئے ضروری ہے کہ دینی تعلیم ہونا چاہیے۔ خواہ اردو میں ہو یا عربی میں مگر انگریزی سے پہلے ہو۔ کیوں کہ پائیدار نقش پہلی چیز کا ہوتا ہے۔ یہ مناسب نہیں",
+      "status": "ok"
+    },
+    {
+      "page": 41,
+      "image": "pages/page-0041.webp",
+      "text": "تربیت اولاد ۸۲\nمعلوم ہوتا کہ آنکھ کھولتے ہی انگریزی میں اس کو لگا دیا جائے اول تو قرآن شریف پڑھاؤ۔ اگر پورا نہ ہو تو دس پارے ہی سہی اور اس کے ساتھ ہی روزانہ تلاوت کا بھی اہتمام رکھو اور اس کے بعد کچھ رسالے دینی مسائل کے اگر چہ اردو ہی میں ہوں۔ ان کو کسی عالم سے پڑھاؤ اور اس کے ساتھ ہی اگر دین کے خلاف کوئی بات پیدا ہو تو فوراً تنبیہ کرو۔ اگر باز نہ آئے تو انگریزی چھڑا دو۔\n(دعوات عبدیت ص ۱۴۹)\nلڑکیوں کو علم دین سکھانے اور آخرت کی طرف متوجہ کرنے کی ضرورت\nعورتوں میں تو عام رواج ہے کہ پڑھنے پڑھانے کو کچھ چیز ہی نہیں سمجھتیں۔ جس کی طبیعت بچپن سے جس طرف کو چل جائے اسی طرف چھوڑ دی جاتی ہے۔\nکیوں بہنوں! اپنی لڑکیوں کو کھانا پکانا سینا پرونا، کیوں سکھاتی ہو؟ ان کاموں میں بھی ان کو اپنی طبیعت پر چھوڑ دو۔ پھر دیکھو بڑے ہو کر کیا لطف آتا ہے، ان کو اپنی زندگی کاٹنا دشوار ہو جائے گی۔ حالانکہ دنیا کی زندگی بہت محدود (تھوڑے دن کی) ہے فرض کر لو، سو برس جیے گی، اگر کھانا پکانا سینا پرونا بھی جانتی ہوگی۔ لیکن آخرت کی زندگی وہاں کے کام سیکھے بغیر نہ کٹے گی، کیوں کہ وہ دائمی ہے۔ جب تم دنیا کی چند روزہ زندگی کیلئے اتنے ہنر سکھانے کی ضرورت سمجھتی ہو۔ تو غیر محدود زندگی کیلئے ہزاروں ہنروں کی ضرورت ہونی چاہیے۔\nمگر افسوس ہے کہ ہزاروں کی جگہ سینکڑوں بھی نہیں بلکہ اتنے بھی نہیں جتنے کہ دنیا کیلئے سکھلائے جاتے ہیں۔ آخرت کے بارے میں لڑکیوں کو بالکل آزاد چھوڑ دیا جاتا ہے۔\nاس کا بہتر طریقہ یہ ہے کہ عورتوں کو ایسی دینی کتابیں پڑھائیے۔ جن میں ان کی دینی ضروریات کو لکھا گیا ہے اور ان کو تھوڑا تھوڑا پڑھائیے ان کے ہاتھ میں کتاب دے کر بے فکر نہ ہو جائیں۔ عورتیں اکثر کم فہم ہوتی ہیں یا تو کتاب کے\n\nتربیت اولاد ۸۳\nمطلب کو سمجھیں گی نہیں یا کچھ کا کچھ سمجھ لیں گی۔\nاس کا سہل طریقہ یہ ہے کہ ایک وقت مقرر کر کے گھر کا کوئی مرد عورتوں کو جمع کر کے وہ کتابیں پڑھایا کرے یا اگر وہ پڑھ نہ سکتی ہوں تو ان کو سنایا کرے۔ مگر صرف ورق گردانی نہ ہو۔ جو جو مسئلہ ان کو پڑھائے یا سنائے جائیں ان پر عمل کی نگرانی بھی کی جائے اور محض پڑھنے سے مسئلہ یاد نہیں رہتا بلکہ اس پر عمل کرنے سے خوب ذہن نشین ہوتا ہے۔\nاگر کوئی عورت پڑھی ہوئی میسر ہو جائے تو وہی کتاب لے کر دوسری عورتوں کو پڑھائے یا سکھائے۔ بہر حال کوئی صورت ہو، مگر اس سے غفلت نہ ہونی چاہیے۔\nگھر والوں کو دینی کتابیں سنانے کا معمول\nدینی کتابیں اپنے گھر والوں کو سناؤ۔ زیادہ نہ ہو تو پندرہ منٹ ہی سہی اور یہ نہ دیکھ کہ کون سنتا ہے۔ کون نہیں، کوئی سنے یا نہ سنے مگر تم اپنا کام کیے جاؤ۔ گھر میں پڑھنا شروع کر دو اور روز سنایا کرو۔ اٹھ کر نہ آؤ، خواہ بگڑ بگڑ پڑیں۔\nبہت لوگوں نے بیان کیا کہ کتابیں سناتے سناتے اصلاح ہو گئی۔ کیا اللہ و رسول کا کام کھٹائی سے بھی کم ہے؟ کھٹائی کا تو منہ میں اثر ہو جو ایک حقیر چیز ہے۔ اس سے تو منہ میں پانی بھر آئے۔ اور اللہ و رسول کے نام کا اثر نہ ہو۔ مگر بات یہ ہے کہ کرے کون؟ کون وقت اٹھائے۔\nالغرض کتاب سنانے کو روز مرہ کا وظیفہ سمجھے اور کچھ نہیں چار ہی ورق سہی دو ہی سہی جیسے قرآن شریف کی تلاوت کیا کرتے ہیں۔ اسی طرح دو ورق اس کے بھی پڑھ یا سن لیا کرے اگر پوری عمر بھی اس میں لگا رہنا پڑے تب بھی ہمت کرنا چاہئے۔۔۔ جب دنیا کی دھن ہے، تو دین کی کیوں نہ ہو۔",
+      "status": "ok"
+    },
+    {
+      "page": 42,
+      "image": "pages/page-0042.webp",
+      "text": "تربیت اولاد ۸۴\nبچوں کی اصلاح و تربیت کا دستور العمل\n۱۔ بچوں کو شروع ہی سے اس کا پابند کیجئے کہ مسجد میں جماعت سے نماز پڑھا کریں۔\n۲۔ اسی طرح بچوں میں بچپن ہی سے یہ بات پیدا کیجئے کہ ان کو مسلمانوں سے اجنبیت نہ ہو۔ ان کو غریبوں سے ملنے جلنے کی تعلیم دیجئے۔ غریبوں کے ساتھ تعلق رکھنے میں دنیوی فائدہ بھی ہے۔ ان سے ملو گے تو وہ قدر کریں گے اور امیروں کے ساتھ تعلق رکھنے میں کچھ عزت نہیں ہوتی۔ کیوں کہ امراء (مالدار) تو خود ہی اینٹھ مروڑ میں رہتے ہیں۔ ان کی نظر میں کسی کی وقعت نہیں ہوتی۔ پس یہ مادہ بچپن ہی سے پیدا کرو کہ غریبوں سے نفرت نہ ہو۔ یہ باتیں بچپن ہی سے پیدا ہوں گی۔ بڑے ہونے کے بعد پھر ذرا دشوار ہے۔\n۳۔ اسی طرح بچوں کو اس کی بھی تاکید کیجئے کہ لباس خلاف شرع نہ پہنیں۔ دوسری قوموں کی وضع (فیشن) نہ اختیار کریں۔\n۴۔ ایک کام یہ کرو، روزانہ کوئی وقت نکال لو جس میں کسی کام کا کوئی حرج بھی نہ ہو۔ تو سب سے زیادہ بیکار وقت سونے کا ہے۔ یہی لے لو بس اس میں سے تھوڑے وقت میں کوئی کتاب دین کی بچہ کو دے دیجئے کہ وہ خود پڑھے یا آپ اس کو پڑھ کر سنا دیں۔ کوئی دن اس سے خالی نہ ہو۔\n۵۔ دوسرے یہ کہ کبھی کبھی دو دن چار دن کیلئے جب اسکول کی چھٹیوں کا زمانہ ہو تو اہل اللہ کی صحبت اختیار کریں۔ (خواہ کسی بزرگ کے پاس رہ کر یا جماعت میں نکل کر) بلکہ اگر چھٹیوں کا پورا زمانہ اس میں خرچ نہ کریں تو یوں کریں کہ مثلاً اسکول میں مہینہ بھر کی چھٹیاں ہوتی ہیں۔ اس کے دو حصے کریں۔ ایک حصہ کھیل کود میں گزاریں اور ایک حصہ اہل اللہ کی صحبت میں۔\nخلاصہ یہ ہے کہ روزانہ کا عمل تو یہ ہے کہ کتاب خود پڑھا کریں۔ یا آپ سنایا کریں\n\nتربیت اولاد ۸۵\nاور کبھی کبھی کا عمل یہ ہے کہ اہل اللہ کی صحبت اختیار کریں۔\nشروع ہی سے اس طریقہ کا التزام کیجئے۔ بس اس طریقہ کے اندر دو چیزیں ہوئیں۔ ایک یہ کہ اہل اللہ کی صحبت اختیار کریں۔ دوسرے مسائل دین اور احکام دین کی تعلیم کا سلسلہ جاری رکھیں۔ بس اس کا التزام کیجئے اور شروع ہی سے کیجئے۔ شروع ہی سے کریں گے تو وہ آسانی سے پابند ہو جائیں گے۔\n۶۔ ان سب کے ساتھ اس کے عمل کی بھی نگرانی رکھیں۔ مثلاً اگر غیبت کریں تو روک دیجئے اور کہئے کہ یہ بُری چیز ہے۔ اس سے ان کو نفرت دلائیے۔ ان سے تکبر کی شان ظاہر ہو تو روک دیجئے اور بتلائیے کہ اس میں یہ خرابی ہے۔ جھوٹ بولے تو اس کی خرابی بتائیے۔ جماعت کی نماز چھوڑنے پر تنبیہ کیجئے۔ اگر اسکول میں جماعت کی پابندی نہ ہو تو تعطیل (چھٹی) کے زمانہ میں تو ضرور ہو۔\n۷۔ (پھر جب بڑے ہو جائیں تو) عمر کا ایک حصہ سال دو سال ایسا مل جائے کہ اس میں اہل اللہ کی صحبت مسلسل نصیب ہو جائے۔ تو یہ بہت ہی نافع ہے سال بھر نہ ہو تو چھ ماہ سہی یہ بھی نہ ہو تو چالیس دن ہی سہی۔ حدیث شریف میں اس عدد کی بڑی فضیلت آئی ہے۔ (الحیاۃ ص ۵۲۸)\nبچوں کو حرص و لالچ سے بچانے کی تدبیر\n۱۔ کسی کے پاس کوئی چیز دیکھے تو حرص نہ کرے اور اس کا طریقہ یہ ہے کہ اپنی حیثیت کے موافق اس کو پسندیدہ چیز خود منگا کر اس کو کھلاتا پلاتا رہے اور جب وہ ضد کرے ہرگز اس کی ضد پوری نہ کرے تاکہ ضد کرنے کی عادت چھوٹ جائے۔ (بلکہ پیدا نہ ہونے پائے)\n۲۔ اسی طرح اس کو یہ عادت ڈالے کہ کوئی چیز تنہا نہ کھائے۔ بلکہ دوسرے بچوں کو تقسیم کر کے کھائے اور اس کیلئے یہ رعایت رکھنا ضروری ہے کہ جو چیز اس کو",
+      "status": "ok"
+    },
+    {
+      "page": 43,
+      "image": "pages/page-0043.webp",
+      "text": "تربیت اولاد ۸۶\nدے۔ خواہ وہ بیر یا اور کوئی اور چیز اس کو مالک نہ بنائے۔ کیونکہ مالک ہو جانے کے بعد نابالغ کو تبرع کرنا (کسی کو ہدیہ دینا جائز نہیں بلکہ اباحت کے طور سے دے (یعنی کھانے کی اجازت دے اور مالک نہ بنائے) تاکہ دوسروں کو دینا اور ان کا دوسروں کو لینا جائز رہے۔\n\nتربیت اولاد ۸۷\nباب نمبر ۱۰\nتعلیم تربیت کا دستور العمل\nبچوں کی تربیت کا طریقہ\n۱۔ اللہ تعالیٰ جب کسی کو اولاد دے اور وہ سیانی ہونے لگے تو سب سے پہلے اس کو کلمہ توحید سکھلائے۔ پھر اس کو ضروری آداب سکھلائے۔\n۲۔ جب سامنے آئے سلام کرے۔\n۳۔ جھوٹ بولنے سے اس کو نفرت دلائے۔\n۴۔ پردہ اور حیاء کی اس کو تعلیم (تاکید) کرے۔\n۵۔ لڑکوں اور لڑکیوں کو ایک جگہ نہ کھیلنے دے۔ اگر وہ نامحرم ہیں تو آئندہ کے مفاسد کی روک تھام ہے اور اگر وہ محرم ہیں تو لڑکیوں میں بے حیائی پیدا ہونے کا اور لڑکوں میں نقصان عقل کا احتمال ہے۔\n۶۔ خود بھی بچوں کے سامنے کوئی نامناسب کام یا بے حیائی کا کام نہ کرے۔ گو بچہ اتنا چھوٹا ہو کہ بول بھی نہ سکتا ہو۔ کیونکہ اس فعل کا عکس اس کے دماغ میں نقش ہو جاتا ہے۔ پھر اس کا اثر بڑے ہو جانے کے بعد ظاہر ہوتا ہے۔\n۷۔ ہنسی دل لگی کی عادت اس میں نہ پیدا ہونے دے، کیوں کہ اس سے بے",
+      "status": "ok"
+    },
+    {
+      "page": 44,
+      "image": "pages/page-0044.webp",
+      "text": "تربیت اولاد ۸۸\nباکی پیدا ہوتی ہے۔\n۸۔ اس کا اہتمام رکھیں کہ سیانے بچوں میں دوستی نہ پیدا ہونے پائے کیونکہ اس سے مفاسد اور خرابیاں بے شمار ہوں گی اور اگر ان کے باہم کھیلنے کی کوئی مصلحت ہو تو اس کھیل کے وقت خود حاضر رہیں بعد میں میل جول نہ ہونے دیں۔\n۹۔ اس کی عادت ڈالے کہ وہ چھپ کر کوئی کام نہ کریں۔ چھپ کر بچہ وہی کام کرے گا جس کو بُرا سمجھے گا۔ تو گویا شروع ہی سے وہ بُرا کام کرنے کا عادی ہو جائے گا۔\n۱۰۔ اس کی بھی عادت ڈالیں کہ سخن پروری (خواہ مخواہ کی طرفداری) کبھی نہ کرے۔ حق واضح ہو جانے کے بعد گو اپنے سے کم درجہ کا آدمی اس پر مطلع کرے، لیکن فوراً اس کی بات مانے اور ہر بات میں اس کو تواضع و خاکساری کی عادت ڈالے۔\nاس کی یہ عادت ڈالے کہ اگر اس سے کوئی غلطی ہو جائے تو اس کا اقرار کر لیا کرے اور اگر وہ غلطی متعدی ہو (یعنی کسی دوسرے سے اس کا تعلق ہو) تو صاحب حق سے معاف کروایا جائے۔ اس کی عادت ڈالنا بہت ضروری ہے۔ کیوں کہ اس میں اس کے دین کی سلامتی اور دنیا کی راحت و عزت ہے اور اس میں پیچھے ہٹنا تکبر اور ہمیشہ کیلئے ذلت و نفرت کا سبب بنتا ہے۔ (اصلاح انقلاب ص ۲۰۳، ۲۰۴)\nبچوں کی پرورش کرنے اور اچھی عادت سکھلانے\nمہذب بنانے کا دستور العمل\nبہشتی زیور کے چوتھے حصہ میں ”اولاد کی پرورش کا طریقہ“، اس کے ذیل میں کچھ ضروری دستور العمل ہے۔ دیکھنے سے اس مقام کا بعینہ مقام نقل کر دینا مناسب معلوم ہوا۔ گو اس میں گزشتہ باتوں کا تکرار بھی ہے۔ مگر ان کی اہمیت کے پیش نظر\n\nتربیت اولاد ۸۹\nتکرار کو گوارا کر کے اس میں تصرف گوارا نہیں کیا گیا۔ (اصلاح انقلاب ص ۲۰۶)\nاور وہ یہ ہے۔\nجاننا چاہیے کہ یہ امر بہت ہی خیال رکھنے کے قابل ہے۔ کیوں کہ بچپن میں جو عادت بھلی یا بُری پختہ ہو جاتی ہے۔ وہ عمر بھر نہیں جاتی۔ اس لئے بچپن سے جوان ہونے تک ان باتوں کا ترتیب وار ذکر کیا جاتا ہے۔\n۱۔ نیک بخت دیندار عورت کا دودھ پلائیں۔ دودھ کا بڑا اثر ہوتا ہے۔\n۲۔ عورتوں کی عادت ہے کہ بچوں کو کہیں سپاہی سے ڈراتی ہیں۔ کہیں اور ڈراؤنی چیزوں سے یہ بڑی بات ہے۔ اس سے بچہ کا دل بے حد کمزور ہو جاتا ہے۔\n۳۔ اس کے دودھ پلانے کیلئے اور کھلانے کیلئے وقت مقرر رکھو، تاکہ وہ تندرست رہے۔\n۴۔ اس کو صاف ستھرا رکھو، کیونکہ اس سے تندرستی رہتی ہے۔\n۵۔ اس کا بہت زیادہ بناؤ سنگار نہ کرو۔\n۶۔ اگر لڑکا ہو تو اس کے سر پر بال مت بڑھاؤ۔\n۷۔ اگر لڑکی ہے اس کو جب تک پردہ میں بیٹھنے کے لائق نہ ہو جائے زیور مت پہناؤ۔ اس سے ایک تو ان کی جان کا خطرہ ہے۔ دوسرا بچپن ہی سے زیور کا شوق دل میں پیدا ہونا اچھا نہیں۔\n۸۔ بچوں کے ہاتھ سے غریبوں کو کھانا، کپڑا، پیسے اور ایسی چیزیں دلوایا کرو۔ اسی طرح کھانے پینے کی چیزیں ان کے بھائی بہنوں کو یا اور بچوں کو تقسیم کرایا کرو تاکہ ان کو سخاوت کی عادت ہو۔ مگر یہ یاد رکھو کہ تم اپنی چیزیں ان کے ہاتھ سے دلوایا کرو۔ خود جو چیز انہی کی ہو (یعنی جس کے وہ مالک ہوں) اس کا دلوانا کسی کو درست نہیں۔",
+      "status": "ok"
+    },
+    {
+      "page": 45,
+      "image": "pages/page-0045.webp",
+      "text": "تربیت اولاد ۹۰\n۹۔ زیادہ کھانے والوں کی بڑائی اس کے سامنے کیا کرو۔ مگر کسی کا نام لے کر نہیں بلکہ اس طرح کہ جو کوئی بہت کھاتا ہے۔ لوگ اس کو حبشی کہتے ہیں، اس کو بیل سمجھتے ہیں۔\n۱۰۔ اگر لڑکا ہو تو سفید کپڑے کی رغبت اس کے دل میں پیدا کرو اور رنگین اور تکلف کے لباس سے اس کو نفرت دلاؤ کہ ایسے کپڑے لڑکیاں پہنتی ہیں۔ تم ماشاء اللہ مرد ہو۔ ہمیشہ اس کے سامنے ایسی باتیں کیا کرو۔\n۱۱۔ اگر لڑکی ہو جب بھی زیادہ مانگ چوٹی اور بہت تکلف کے کپڑوں کی عادت اس کو مت ڈالو۔\n۱۲۔ اس کی سب ضدیں پوری مت کرو، کیونکہ اس سے مزاج بگڑ جاتا ہے۔\n۱۳۔ چلا کر بولنے سے روکو۔ خاص کر اگر لڑکی ہو تو چلانے پر خوب ڈانٹو۔ ورنہ بڑی ہو کر وہی عادت ہو جائے گی۔\n۱۴۔ جن بچوں کی عادتیں خراب ہیں یا پڑھنے لکھنے سے بھاگتے ہیں یا تکلف کے کپڑے یا کھانے کے عادی ہیں۔ ان کے پاس بیٹھنے سے اور ان کے پاس کھیلنے سے ان کو بچاؤ۔\n۱۵۔ ان باتوں سے ان کو نفرت دلاتی رہو غصہ، جھوٹ بولنا، کسی کو دیکھ کر جلنا یا حرص کرنا، چوری، چغلی، اپنی بات کی پیچ کرنا (منوانا) زیادہ ہنسنا، دھوکہ دینا، بھلی بُری بات کو نہ سوچنا اور جب ان باتوں میں سے کوئی بات ہو جائے فوراً اس پر تنبیہ کرو۔\n۱۶۔ اگر کوئی چیز توڑ پھوڑ دے یا کسی کو مار بیٹھے تو مناسب سزا دو تاکہ پھر ایسا نہ کرے۔ ایسی باتوں میں لاڈ پیار بچوں کو کھو دیتا ہے۔\n۱۷۔ بہت جلدی مت سونے دو۔\n۱۸۔ جلدی جاگنے کی عادت ڈالو۔\n\nتربیت اولاد ۹۱\n۱۹۔ جب سات برس کی عمر ہو جائے نماز کی عادت ڈالو۔\n۲۰۔ جب مکتب میں جانے کے قابل ہو جائے پہلے قرآن پڑھواؤ۔\n۲۱۔ مکتب میں جانے میں کبھی رعایت نہ کرو۔\n۲۲۔ جہاں تک ہو سکے دیندار استاذ سے پڑھواؤ۔\n۲۳۔ کسی کسی وقت ان کو نیک لوگوں کی حکایتیں (قصے) سنایا کرو۔\n۲۴۔ ان کو ایسی کتابیں مت دو جن میں عاشقی معشوقی کی باتیں یا شریعت کے خلاف مضمون یا اور بے ہودہ قصے یا غزلیں وغیرہ ہوں۔\n۲۵۔ ایسی کتابیں پڑھواؤ جس میں دین کی باتیں اور دنیا کی ضروری کارروائی آ جائے۔\n۲۶۔ مکتب سے آنے کے بعد کسی قدر دل بہلانے کیلئے اس کو کھیلنے کی اجازت دو، تاکہ اس کی طبیعت اکتا نہ جائے۔ لیکن کھیل ایسا ہو جس میں کوئی گناہ نہ ہو۔ جھوٹ بولنے کا اندیشہ نہ ہو۔\n۲۷۔ آتش بازی یا باجہ یا فضول چیزیں مول لینے کیلئے پیسہ مت دو۔\n۲۸۔ کھیل تماشہ دکھلانے کی عادت مت ڈالو۔\n۲۹۔ اولاد کو ضرور کوئی ایسا ہنر سکھلا دو جس سے ضرورت اور مصیبت کے وقت چار پیسہ حاصل کر کے اپنا اور اپنے بچوں کا گزارہ کر سکے۔\n۳۰۔ لڑکیوں کو اتنا لکھنا سکھلا دو کہ ضروری خط اور گھر کا حساب کتاب لکھ سکیں۔\n۳۱۔ بچوں کو عادت ڈالو کہ اپنا کام اپنے ہاتھ سے کیا کریں۔ اپاہج اور سست نہ ہو جائیں۔ ان سے کہو کہ رات کا بچھونا اپنے ہاتھ سے بچھائیں۔ صبح کو جلدی اٹھ کر تہ کر کے احتیاط سے رکھ دیں۔ کپڑوں کی گٹھری اپنے انتظام میں رکھیں۔ پھٹا ہوا خود سی لیا کریں۔ کپڑے خواہ میلے ہوں یا صاف ایسی جگہ رکھیں جہاں کیڑے، چوہے کا اندیشہ نہ ہو۔ دھوبن کو خود گن کر دیں اور لکھ",
+      "status": "ok"
+    },
+    {
+      "page": 46,
+      "image": "pages/page-0046.webp",
+      "text": "تربیت اولاد ۹۲\nلیں اور گن کر لیں۔\n۳۲۔ لڑکیوں کو تاکید کرو کہ جو زیور تمہارے بدن پر ہے رات کو سونے سے پہلے اور صبح جب اٹھو تو دیکھ بھال لیا کرو۔\n۳۳۔ لڑکیوں سے کہو کہ جو کام کھانے پکانے، سینے پرونے، کپڑے رنگنے، کوئی چیز بننے کا گھر میں ہوا کرے اس کو غور سے دیکھا کرو کہ کیسے ہو رہا ہے۔\n۳۴۔ جب بچے سے کوئی بات خوبی کی ظاہر ہو اس پر خوب شاباشی دو، پیار کرو بلکہ اس کو کچھ انعام دو، تاکہ اس کا دل بڑھے۔\nاور جب اس کی بُری بات دیکھو تو تنہائی میں اس کو سمجھاؤ کہ دیکھو بُری بات ہے۔ دیکھنے والے دل میں کہتے ہوں گے اور جس جس کو معلوم ہوگا وہ کیا کہے گا۔ خبردار پھر آئندہ مت کرنا۔ اچھے لڑکے ایسا نہیں کیا کرتے اور اگر پھر وہی کرے تو مناسب سزا دو۔\n۳۵۔ ماں کو چاہئے کہ بچہ کو باپ سے ڈراتی رہے۔\n۳۶۔ بچہ کو کوئی کام چھپا کر مت کرنے دو۔ کھیل ہو یا کھانا یا اور کوئی کام ہو جو کام چھپا کرے گا۔ سمجھ جاؤ کہ وہ اس کو بُرا سمجھتا ہے، سو اگر وہ بُرا ہے تو اس کو چھڑاؤ اور اگر اچھا ہے جیسے کھانا پینا تو اس سے کہو کہ سب کے سامنے کھائے پیے۔\n۳۷۔ کوئی کام محنت کا اس کے ذمہ مقرر کرو۔ جس سے صحت اور ہمت رہے۔ سستی نہ آنے پائے۔ مثلاً لڑکوں کیلئے ڈنڈ کرنا (ہلکی ورزش کرنا) ایک آدھ میل چلنا (یا دوڑنا) اور لڑکیوں کیلئے چکی یا چرخہ چلانا ضروری ہے۔\n۳۸۔ چلنے میں تاکید کرو کہ بہت جلدی نہ چلے نگاہ اوپر اٹھا کر نہ چلے۔\n۳۹۔ اس کو عاجزی و انکساری اختیار کرنے کی عادت ڈالو۔ زبان سے چال سے، برتاؤ سے، شیخی نہ بگھارنے پائے۔ یہاں تک کہ اپنے ہم عمر بچوں میں بیٹھ کر\n\nتربیت اولاد ۹۳\nاپنے کپڑے یا مکان یا خاندان یا کتاب و قلم و دوات تختی تک کی تعریف نہ کرنے پائے۔\n۴۰۔ کبھی کبھی اس کو دو چار پیسے دے دیا کرو تاکہ اپنی مرضی کے موافق خرچ کیا کرے۔ مگر اس کی یہ عادت ڈالو کہ کوئی چیز تم سے چھپا کر نہ خریدے۔\n۴۱۔ اس کو کھانے کا طریقہ اور محفل میں اٹھنے بیٹھنے کا طریقہ سکھلاؤ۔ امید ہے کہ اہل و عیال کی تعلیم و تربیت کے متعلق یہ مضمون کافی ہو جائے گا۔\n(اصلاح انقلاب ص ۲۰۶ تا ۲۰۹ بہشتی زیور)",
+      "status": "ok"
+    },
+    {
+      "page": 47,
+      "image": "pages/page-0047.webp",
+      "text": "تربیت اولاد ۹۴\nمتفرق ضروری ہدایات\n☆ بچوں کو محنت کی عادت ضرور ڈالیں بلکہ بقدر ضرورت لڑکوں کو ڈنڈ (ہلکی ورزش) اور لڑکیوں کو چکی اور چرخہ پھیرنے کی عادت ڈالیں۔\n☆ ختنہ جتنی چھوٹی عمر میں ہو جائے بہتر ہے۔ تکلیف کم ہوتی ہے اور زخم جلدی بھر جاتا ہے۔\n☆ ماں باپ خود بھی خیال رکھیں اور جو مرد یا عورت بچہ پر نگراں ہو وہ بھی خیال رکھے کہ بچہ ہر وقت صاف ستھرا رہے۔ جب ہاتھ منہ میلا ہو جائے فوراً دھلا دے۔\n☆ بچہ کو منجن مسواک کی عادت ڈالیں۔ (بہشتی زیور)\n☆ پڑھنے والے بچوں کو کوئی چیز دماغ کی طاقت کی ہمیشہ کھلاتی رہو۔\n☆ چھوٹے بچوں کو کنویں پر مت چڑھنے دو بلکہ اگر گھر میں کنواں ہو تو اس پر تختہ ڈلوا کر ہر وقت تالا لگائے رکھو اور ان کو لوٹا دے کر پانی لانے کے واسطے کبھی مت بھیجو۔ شاید وہاں جا کر خود ہی کنویں سے ڈول کھینچنے لگیں۔\n☆ بچوں کو ہنسی میں مت اچھالو اور کسی کھڑکی وغیرہ سے مت لٹکاؤ کہیں ایسا نہ ہو کہ ہاتھ سے چھوٹ جائے۔ اسی طرح ان کے پیچھے ہنسی میں مت دوڑو۔ شاید گر پڑیں اور چوٹ لگ جائے۔ (بہشتی زیور)\n☆☆☆☆☆\n\nتربیت اولاد ۹۵\nچند ضروری اور اہم ہدایات\n☆ اچھے کھانے پینے کی عادت مت ڈالو۔ ہمیشہ ایک سا وقت نہیں رہتا۔ پھر کسی وقت بہت مصیبت جھیلنی پڑتی ہے۔\n☆ اگر تمہارا بچہ کسی کا قصور غلطی سے کرے تو تم کبھی اپنے بچہ کی طرفداری مت کرو۔ خاص طور پر بچہ کے سامنے ایسا کرنا بچہ کی عادت خراب کرنا ہے۔\n☆ اپنے گھر والوں کی یا اپنی اولاد کی کسی کے سامنے تعریف مت کرو۔\n☆ کسی بچہ یا شاگرد کو سزا دینا ہو تو موٹی لکڑی یا لات گھونسہ سے مت مارو۔ اللہ بچائے اگر کہیں نازک چوٹ لگ جائے تو لینے کے دینے پڑ جائیں اور چہرہ اور سر پر بھی مت مارو۔\n☆ لڑکیوں کو تاکید رکھو کہ لڑکوں میں نہ کھیلا کریں، کیونکہ اس میں دونوں کی عادتیں بگڑتی ہیں اور جو غیر لڑکے گھر میں آئیں چاہے وہ چھوٹے ہی ہوں، فوراً اس وقت لڑکیاں وہاں سے ہٹ جایا کریں۔ (بہشتی زیور)\nبچوں کو ماں باپ کا نام و پتہ ضرور یاد کرا دینا چاہیے\nبچوں کو ماں باپ بلکہ دادا کا نام بھی یاد کرا دو اور کبھی کبھی پوچھتی رہا کرو۔ تاکہ اس کو یاد رہے۔ اس میں یہ فائدہ ہے کہ اگر خدانخواستہ بچہ کھو جائے اور کوئی اس سے پوچھے کہ تو کس کا ہے؟ تیرے ماں باپ کون ہیں؟ تو اگر بچہ کو نام یاد ہوں گے تو بتلا دے گا۔ پھر کوئی نہ کوئی تمہارے پاس اس کو پہنچا دے گا اور اگر یاد نہ ہوا تو پوچھنے پر اتنا ہی کہے گا کہ میں اماں کا ہوں۔ ابا کا ہوں یہ خبر نہیں کہ کون اماں کون ابا؟۔ (بہشتی زیور)",
+      "status": "ok"
+    },
+    {
+      "page": 48,
+      "image": "pages/page-0048.webp",
+      "text": "تربیت اولاد ۹۶\nباب نمبر ۱۱\nحقوق کا بیان\nاولاد کے حقوق\nوالدین کے ذمہ اولاد کے بہت سے حقوق ہیں۔ اولاد کا ایک حق والدین کے ذمہ یہ بھی ہے کہ ان کے اخلاق کی اصلاح کریں۔ ان کو دینی تعلیم دیں۔ بعض لوگ اولاد کو دینی تعلیم نہیں دیتے۔ بلکہ ناز و نعمت میں پالتے ہیں۔\nصاحبو! جب بچپن میں اولاد کے اخلاق کی اصلاح نہ ہوگی اور تعلیم نہ دی جائے گی تو بڑے ہو کر اس کا بہت بڑا انجام ہوگا۔ (التبلیغ الحدود والقیود ص ۱۹۰)\nحق تعالیٰ کا ارشاد ہے:\nاے ایمان والو! اپنے آپ کو اور اپنے گھر والوں کو دوزخ سے بچاؤ۔\nاس کی تفسیر میں حضرت علی رضی اللہ عنہ نے فرمایا کہ: اپنے گھر والوں کو بھلائی یعنی دین کی باتیں سکھلاؤ۔ (حاکم)\nاس حدیث سے معلوم ہوا کہ اپنی بیوی بچوں کو دین کی باتیں سکھلانا فرض ہے، ورنہ انجام دوزخ ہوگا۔ (حیات المسلمین روح دوم ص ۷۱)\nاور ان کا دنیوی حق یہ ہے کہ جن چیزوں سے دنیا کا نفع اور آرام ملتا ہے وہ بھی سکھلا دے۔\n\nتربیت اولاد ۹۷\nحضرت ابن عمر رضی اللہ عنہ سے روایت ہے کہ رسول اللہ ﷺ نے فرمایا:\nاپنے بیٹوں کو تیرنا اور تیر چلانا سکھلاؤ اور عورتوں کو کاتنا سکھاؤ۔ (مقاصد از بیہقی)\nفائدہ: ان تین باتوں کا ذکر مثال کے طور پر ہے، لیکن مراد سب ضرورت کی چیزیں ہیں۔\nاولاد کے ضروری حقوق کا خلاصہ\nجس طرح ماں باپ کے حقوق اولاد پر ہیں۔ اسی طرح ماں باپ پر اولاد کے حقوق ہیں وہ یہ ہیں۔\n۱۔ نیک بخت (شریف) عورت سے نکاح کرنا تاکہ اولاد اچھی پیدا ہو۔\n۲۔ بچپن میں محبت کے ساتھ ان کی پرورش کرنا۔ اولاد کو پیار کرنے کی بھی بڑی فضیلت آئی ہے۔ خصوصاً لڑکیوں سے دل تنگ نہ ہونا چاہیے۔ ان کی پرورش کرنے کی بڑی فضیلت آئی ہے۔\n۳۔ اگر انا (دوسری عورت) کا دودھ پلانا پڑے تو با اخلاق اور دیندار (عورت) تلاش کرنا۔ کیونکہ دودھ کا اثر بچہ کے اخلاق پر پڑتا ہے۔\n۴۔ ان کو علم دین و ادب سکھلانا۔\n۵۔ جب نکاح کے قابل ہوں ان کا نکاح کر دینا۔\n۶۔ اگر لڑکی کا شوہر مر جائے۔ تو نکاح ثانی ہونے تک اس کو اپنے گھر آرام سے رکھنا اور اس کے ضروری اخراجات کو برداشت کرنا۔ (حقوق الاسلام - آداب زندگی ص ۱۱)\nحضرت عمر رضی اللہ عنہ کے دربار کا ایک واقعہ\nحضرت عمر رضی اللہ عنہ کے دربار میں ایک باپ نے اپنے بیٹے پر دعویٰ کیا کہ یہ میرے حقوق ادا نہیں کرتا۔ حضرت عمرؓ نے لڑکے سے دریافت کیا اس نے کہا:\nاے امیر المؤمنین کیا باپ ہی کا سارا حق اولاد پر ہے یا اولاد کا بھی۔ باپ پر",
+      "status": "ok"
+    },
+    {
+      "page": 49,
+      "image": "pages/page-0049.webp",
+      "text": "تربیت اولاد ۹۸\nکچھ حق ہے۔\nحضرت عمر نے فرمایا کہ:\nاولاد کا بھی باپ کے ذمہ حق ہے۔\nکہا میں ان حقوق کو سننا چاہتا ہوں۔\nفرمایا اولاد کا حق باپ پر یہ ہے کہ:\n۱۔ اولاد حاصل کرنے کیلئے شریف عورت تجویز کرے۔\n۲۔ اور جب ان کے ہوش درست ہو جائیں۔ ان کو تہذیب سکھائے اور دین کی تعلیم دے۔\nلڑکے نے کہا کہ:\nمیرے باپ نے ان حقوق میں سے ایک حق بھی ادا نہیں کیا اور جب میں پیدا ہوا تو میرا نام جعل رکھا۔ جس کے معنی ہیں پاخانہ کا کیڑا اور مجھے دین ایک حرف نہیں سکھایا۔ مجھے دینی تعلیم سے بالکل کورہ رکھا۔\nیہ سن کر حضرت عمر کو باپ پر بہت غصہ آیا اور اس کو بہت دھمکایا اور یہ کہہ کر مقدمہ خارج کر دیا کہ جاؤ پہلے تم اپنے ظلم کی مکافات کرو۔\nاس کے بعد لڑکے کے ظلم کی فریاد کرنا۔ حضرت عمرؓ نے مقدمہ خارج کر دیا اور باپ سے فرمایا کہ تو نے اس سے زیادہ اس کی حق تلفی کی ہے جاؤ اپنی اولاد کے ساتھ ایسا برتاؤ نہ کیا کرو۔ (الفیض الحسن ص ۱۰۲، حقوق البیت ص ۴۷)\nاولاد کے حقوق میں کوتاہی اور اس کا نتیجہ\nاولاد کے بہت سے حقوق والدین کے ذمہ ہیں۔ چنانچہ اولاد کا ایک حق والدین کے ذمہ یہ بھی ہے کہ ان کے اخلاق کی اصلاح کریں۔ ان کو دین کی تعلیم دیں۔\nبعض لوگ اولاد کو تعلیم نہیں دیتے۔ بعض لوگ بچوں سے اپنی داڑھی کھچواتے\n\nتربیت اولاد ۹۹\nہیں۔ اپنے کو گالیاں دلواتے ہیں اور کچھ نہیں کہتے۔ بلکہ ناز و نعمت میں پالتے ہیں۔\nاس کا انجام یہ ہوتا ہے کہ جو میں نے کانپور میں دیکھا کہ ایک نواب صاحب جامع مسجد کا پانی بھرا کرتے تھے۔ (یعنی مزدوری کرتے تھے) سب لوگ ان کو نواب نواب کہتے تھے۔ میں نے شروع میں یہ سمجھا کہ اس کا نام ہی نواب ہوگا۔ پھر معلوم ہوا کہ نہیں یہ واقعی نواب تھے۔ ان کے پاس بڑی ریاست (جاگیر) تھی۔ مگر عیاشی میں سب برباد کر دی اور اس وقت ان کی زندگی بہت تلخ (بدمزہ) تھی۔\nجب بچپن میں اولاد کے اخلاق کی اصلاح نہ ہو اور تعلیم نہ دی جائے تو بڑے ہو کر جب اس کے ہاتھ میں ریاست آئے گی تو اس کا یہی انجام ہوگا جو ان نواب صاحب کا ہوا۔ (الحدود والقیود التبلیغ ص ۱۹۰، انوار السراج ص ۲۷۰)\nاولاد خبیث اور بد معاش کیسے ہو جاتی ہے\nاولاد کے زیادہ تر خبیث اور بد معاش ہونے کی وجہ یہ بھی ہے کہ اولاد کو لاڈ، پیار، دلار بہت کیا جاتا ہے۔ بچپن میں ان کے اخلاق خراب کر دئے جاتے ہیں کہ چاہے وہ کسی کو گالی دے یا کسی کو مارے، پیٹے، پیار کی وجہ سے کوئی اسے کچھ نہیں کہتا اور کہنا سننا کیسا؟ بعض عورتیں تو اس کی تمنا کرتی ہیں کہ ہمارے بچے گالی دینے کے قابل ہو جائیں۔\nچنانچہ ایک عورت نے منت مانی تھی کہ اگر میرے لڑکا ہو اور وہ ماں کی گالی دے کر گھر میں آئے تو میں اللہ واسطے پانچ روپے کی مٹھائی تقسیم کروں گی۔ تو بھلا ایسی عورتیں اولاد کو گالی دینے سے کیا خاک روکیں گی۔ اسی طرح بعض لوگ بچوں سے اپنی داڑھی کھچواتے ہیں اپنے آپ کو گالیاں دلواتے ہیں اور کچھ نہیں کہتے۔\nایسی اولاد بڑی ہو کر ان ماں باپ کو بھی گالیوں سے یاد کرتی ہے اور بعض لڑکے تو ایسے جلاد ہوتے ہیں کہ بیوی کے مقابلہ میں ماں کو لاٹھیوں سے مارتے ہیں۔ اس",
+      "status": "ok"
+    },
+    {
+      "page": 50,
+      "image": "pages/page-0050.webp",
+      "text": "تربیت اولاد ۱۰۰\nوقت یہ ساری تمنائیں خاک ہو جاتی ہیں۔\n(اسباب الغفلۃ ملحقہ دین و دنیا ص ۵۰۵، انوار السراج التبلیغ ص ۲۷۰)\nبچوں کے اخلاق اور عادتیں کیسے خراب ہو جاتی ہیں\nہمارے یہاں ایک استاد ہیں ان کے متعلق سنا گیا ہے کہ وہ اپنے لڑکوں کو دوسرے استاد کے یہاں بھیجتے ہیں کہ جا کر اس کے مکتب کی چٹائیاں توڑ ڈالیں۔ بتائیے جب بچپن ہی سے یہ حالت ہوگی تو بڑے ہو کر ان کی کیا اصلاح ہوگی۔ مگر اس کا بالکل خیال نہیں۔ بلکہ اکثر کہتے ہیں کہ بچہ وہی ہے جو شوخ مزاج ہو۔ حالانکہ شوخی دوسری چیز ہے اور شرارت دوسری چیز ہے۔\nانسان اپنے ابنائے نوع یعنی اپنے جیسے لوگوں سے سبق لیتا ہے جو حالت دوسرے کی دیکھتا ہے، وہی خود اختیار کرتا ہے۔\nلوگ سمجھتے ہیں کہ بچہ اپنی عمر کو پہنچ کر (یعنی بڑا ہو کر) خود ہی سنبھل جائے گا۔ یہ غلط ہے بلکہ جب بولنے پر بھی قادر نہیں ہوتا اسی وقت سے اس کے دماغ میں دوسروں کی تمام حرکتیں منقش ہوتی ہیں اور وہ ان سے متاثر ہوتا ہے۔\n(ضرورۃ الاعتناء بالدین ملحقہ دین و دنیا ص ۳۲۷)\nچوری کی عادت رفتہ رفتہ ہوتی ہے\nحدیث میں ہے کہ رسول اللہ ﷺ نے فرمایا:\n”اللہ تعالیٰ چور پر لعنت کرے کہ وہ ایک انڈا چراتا ہے اور اس پر اس کا ہاتھ کاٹ دیا جاتا ہے“۔\nاس حدیث میں اشکال ہوتا ہے کہ ایک انڈا چرانے یا رسی چرانے سے ہاتھ کہاں کاٹا جاتا ہے۔ ہاتھ کاٹنے کا نصاب تو اس سے زیادہ (دس درہم) ہے۔\nمیرے استاد فرماتے تھے کہ حضور ﷺ کے ارشاد کا مطلب یہ ہے کہ اس (معمولی چوری) سے معصیت کی عادت ہو جاتی ہے اور بڑی معصیتوں کا دروازہ کھلتا\n\nتربیت اولاد ۱۰۱\nہے۔ جو چور بد معاش ہوتے ہیں۔ وہ پہلے پیسہ پیسہ کی چوری شروع کرتے ہیں۔ پھر جب وہ کھپ گیا (یعنی اس کی عادت ہو گئی) تو آگے جرات ہوئی۔ پھر اور آگے چلے یہاں تک کہ ایک روز اس کی نوبت پہنچی تو ہاتھ کاٹ دیا گیا۔ یعنی کسی زمانہ میں انڈا یا رسی چرائی تھی آج نوبت یہاں تک پہنچی کہ اتنا مال چرایا جس پر ہاتھ کاٹنے کا حکم آگیا۔ یہ مطلب ہے اس حدیث کا۔ (التبلیغ احکام المال ص ۱۲)\nآج کل کی تعلیم و تربیت کے بُرے نتائج\nآج کل لوگ اپنی اولاد کی تربیت ایسی کرتے ہیں جیسا کہ قصائی گائے کی تربیت کیا کرتا ہے کہ اس کو خوب کھلاتا پلاتا ہے۔ حتی کہ وہ خوب موٹی تازی ہو جاتی ہے، لیکن اس کا مقصد اور انجام یہ ہوتا ہے کہ اس کے گلے پر چھری پھیری جاتی ہے۔\nاسی طرح یہ لوگ اپنی اولاد کو خوب زیب و زینت اور عیش میں پرورش کرتے ہیں اور انجام اس کا یہ ہوتا ہے کہ وہ جہنم کا لقمہ ہوتے ہیں اور ان کی بدولت مربی (تربیت کرنے والوں کی) بھی گردن ناپی جاتی ہے۔ کیونکہ اس عیش پرستی کی بدولت اولاد کو نہ نماز کی خبر ہوتی ہے اور نہ روزہ کی۔۔۔ کم بخت دن رات مارے مارے پھرتے ہیں۔ نہ نماز کے، نہ روزے کے۔\nماں باپ خوش ہیں کہ ہم نماز کے بہت پابند ہیں۔ حالانکہ ان کو یہ خبر نہیں کہ قیامت میں وہ اولاد کی وجہ سے ان کے ساتھ جہنم میں جائیں گے۔\nحدیث شریف میں ہے کہ:\nكُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِيَّتِهِ\nتم میں سے ہر شخص ذمہ دار ہے اور اس سے اس کے ماتحتوں کے بارے میں سوال کیا جائے گا۔ (طریق النجاۃ ص ۲۰۰، ملحقہ دین و دنیا)",
+      "status": "ok"
+    },
+    {
+      "page": 51,
+      "image": "pages/page-0051.webp",
+      "text": "تربیت اولاد ۱۰۲\nبدحالی کا تدارک اور اصلاح کا طریقہ\nبچوں کو شروع ہی سے اس کا پابند کیجئے کہ مسجد میں جماعت سے نماز پڑھا کریں۔ اسی طرح بچوں میں بچپن سے یہ بات پیدا کیجئے کہ ان کو مسلمانوں سے اجنبیت (دوری) نہ ہو۔ ان کو غریبوں سے میل جول رکھنے کی تعلیم دیجئے۔ ان سے ملنے میں دنیوی عزت بھی ہے۔ ان سے ملو گے تو وہ قدر کریں گے، اور امیروں کے ساتھ اختلاط میں کچھ عزت نہیں ہوتی۔ کیوں کہ امراء تو خود ہی اینٹھ مروڑ (یعنی تکبر) میں رہتے ہیں۔ ان کی نظر میں کسی کی وقعت نہیں ہوتی۔ پس یہ مادہ بچپن ہی سے پیدا کرو کہ غریبوں سے نفرت نہ ہو (ان کی حقارت دل میں نہ ہو) یہ باتیں بچپن سے پیدا ہوں گی بڑے ہونے کے بعد پھر ذرا دشوار ہے۔\nاسی طرح بچوں کو اس کی تاکید بھی کیجئے کہ خلاف شرع لباس نہ پہنیں دوسری قوموں کی وضع نہ اختیار کریں۔\nبعض لوگ کہتے ہیں کہ غیر قوموں کے ساتھ تشبہ (یعنی ان کی مشابہت کرنے اور نقل اتارنے) میں کیا حرج ہے۔ کیا کافروں کے ساتھ مشابہ ہونے سے کافر ہو جائیں گے؟ میں ان سے پوچھتا ہوں کہ اگر کوئی مرد زنانہ لباس پہنے تو اس کو کیا کہو گے۔ اگر تشبہ میں خرابی نہیں تو عورتوں کے ساتھ تشبہ کیوں نہیں کرتے؟ کچھ نہیں بس دین کو اپنا تابع بنا رکھا ہے۔\n(وعظ الحیاۃ ملحقہ حقیقت مال و جاہ ص ۵۲۸)\nاولاد کی اصلاح کیلئے صحبت صالح کی ضرورت\nاولاد کیلئے ایک وقت مقرر کیجئے کہ فلاں مسجد میں فلاں بزرگ کے پاس جا کر کچھ دیر بیٹھا کریں۔ کس قدر افسوس کی بات ہے کہ فٹ بال کیلئے وقت ہو اور اخلاق کی درستگی کیلئے وقت نہ نکل سکے، اور اگر شہر میں کوئی ایسا شخص نہ ہو تو چھٹی کے زمانہ میں کسی بزرگ کی خدمت میں بھیج دیا کرو۔ چھٹی کے زمانہ میں تو ان کو کچھ کام بھی\n\nتربیت اولاد ۱۰۳\nنہیں ہوتا۔ کم بخت دن رات مارے مارے پھرتے ہیں۔ (طریق النجاۃ ص ۲۰۰)\nحاصل یہ کہ بچوں کیلئے اللہ والوں کی صحبت کا بھی انتظام کیجئے اور دینی تعلیم کا بھی سلسلہ رکھئے اور پھر اس پر عمل بھی کرائیے۔\nاصلاح کی یہ اجمالی تدبیر ہے اور یہ دستور العمل زندگی بھر کیلئے ہے۔\n(الحیاۃ ملحقہ حقیقت مال و جاہ ص ۵۳۹)\nشفقت کا مقتضیٰ اور بیٹے کو نصیحت کرنے کا طریقہ\nنصیحت کرنے والا ایک تو استاد ہوتا ہے اور ایک باپ ہوتا ہے۔ باپ کی نصیحت میں اور عام لوگوں کی نصیحت میں فرق ہوتا ہے۔ استاذ تو محض ضابطہ کی خانہ پوری کرتا ہے۔ مگر باپ محض خانہ پوری نہیں کر سکتا وہ نصیحت کرتے ہوئے اس کا خیال رکھتا ہے کہ بیٹے کو ایسے عنوان اور ایسی طرز سے نصیحت کروں جو اس کے دل میں اتر جائے۔ کیوں کہ وہ دل سے یہ چاہتا ہے کہ بیٹے کی اصلاح ہو جائے اور اس میں کوئی کمی نہ رہ جائے اور اگر وہ کوئی مشکل کام بھی بتلاتا ہے تو اس کا طریقہ ایسا اختیار کرتا ہے جس سے بیٹے کو عمل کرنا آسان ہو جائے اور ان سب رعایتوں کی وجہ وہی شفقت ہے۔ شفقت ہی کے ساتھ تمام پہلوؤں کی رعایت کی جا سکتی ہے اور اسی لئے باپ کا کلام نصیحت کے وقت کبھی بے ترتیب اور بے جوڑ بھی ہو جاتا ہے۔\nمثلاً باپ بیٹے کو کھانا کھاتے ہوئے نصیحت کرے کہ بُری صحبت میں نہ بیٹھا کرے۔۔۔ اور اس مضمون پر وہ مفصل گفتگو کر رہا ہو۔ اسی درمیان میں اس نے دیکھا کہ بیٹے نے ایک بڑا سا لقمہ کھانے کو لیا ہے تو وہ فوراً پہلی نصیحت ختم کر کے کہے گا کہ یہ کیا حرکت ہے۔ لقمہ بڑا نہیں لیا کرتے، اس کے بعد پھر پہلی بات پر گفتگو شروع کر دے گا۔ اب جس کو شفقت کی اطلاع نہ ہو وہ کہے گا کہ یہ کیسا بے ترتیب (بے جوڑ) کلام ہے۔\nبُری صحبت سے منع کرنے میں لقمہ کا کیا ذکر۔ مگر جو شخص کسی کا باپ بنا ہے وہ",
+      "status": "ok"
+    },
+    {
+      "page": 52,
+      "image": "pages/page-0052.webp",
+      "text": "تربیت اولاد ۱۰۴\nجانتا ہے کہ یہ بے جوڑ کلام، مرتب کلام سے افضل ہے۔ شفقت کا مقتضیٰ یہی ہے کہ ایک بات کرتے ہوئے اگر دوسری بات کی ضرورت ہو تو رابطہ (جوڑ) کا لحاظ نہ کرے۔ دوسری بات کو بیچ میں کہہ کر پھر پہلی بات کو پورا کرے۔\n(سبیل النجاح ملحقہ دین و دنیا ص ۵۷۴)\nاولاد کی پرورش کرنے نان و نفقہ دینے کا شرعی ضابطہ\nاس کی تفصیل یہ ہے کہ اگر اولاد خواہ لڑکا ہو یا لڑکی دو حال سے خالی نہیں۔\nایک صورت تو یہ ہے کہ وہ مالدار ہوں یعنی کسی طریقہ سے وہ مال کے مالک ہو گئے ہوں۔ خواہ بطور ہبہ کے یا بطور میراث کے۔ سو اس حالت میں تو ان کا نان و نفقہ خود ان کے مال میں واجب ہے۔ والدین کے ذمہ صرف انتظام کرنا ہے۔\nدوسری صورت یہ ہے کہ وہ مالدار نہ ہوں۔ پھر اس مالدار نہ ہونے کی حالت میں دو صورتیں ہیں۔ ایک صورت یہ ہے کہ وہ بالغ (پندرہ سال کے) ہوں۔ دوسری صورت یہ کہ وہ نابالغ ہوں۔\nبالغ ہونے کی صورت میں دو احتمال ہیں۔ ایک احتمال یہ کہ اپنے لیے محنت و مزدوری، نوکری چاکری کر سکتے ہوں۔ (یعنی خود کما سکتے ہوں) اس صورت میں بھی خود ان کا نان و نفقہ انہیں کے ذمہ ہے۔ ماں باپ کے ذمہ نہیں۔\nدوسرا احتمال یہ ہے کہ وہ کھانے کمانے پر قادر نہیں۔ اس صورت میں ان کا حکم نابالغ کی طرح جو آگے آ رہا ہے۔ یہ دونوں احتمال تو بالغ ہونے کی صورت میں تھے۔\nاور نابالغ ہونے کی صورت میں دو صورتیں ہیں۔ ایک صورت یہ ہے کہ باپ زندہ ہو۔ دوسری صورت یہ کہ باپ زندہ نہ ہو۔ اگر باپ زندہ ہو تو صرف باپ کے ذمہ نان نفقہ ہے ماں کے ذمہ کچھ بھی نہیں۔\nالبتہ دودھ پلانا دیانۃً فتویٰ کی رو سے ماں کے ذمہ واجب ہے اور بروئے حکم و\n\nتربیت اولاد ۱۰۵\nقضا، جبر نہ ہوگا۔ اگر بچہ کسی اور کا دودھ نہ پئے۔ اس وقت ماں پر جبر بھی کیا جائے گا۔\nاور اگر باپ زندہ نہ ہو تو ماں کے ذمہ (نفقہ واجب) ہے اور اگر (ایسی صورت میں یعنی جب کہ باپ زندہ نہ ہو) بچہ کے اقارب ذی رحم (رشتہ دار) زندہ ہوں تو سب پر تقسیم ہوگا۔ ان سب دعووں کی دلیل در مختار کی عبارت ہے۔\n(امداد الفتاویٰ ص ۵۳۳ سوال نمبر ۶۴۰)\nلڑکے اور لڑکی کی شادی کرنا باپ کے ذمہ واجب ہے یا نہیں۔ تاخیر کرنے سے کتنا گناہ ہوگا\nسوال: لڑکیوں کی شادی کرنے کا کوئی تاکیدی حکم خاص طور سے ہے یا نہیں؟ اور تاخیر کی صورت میں کوئی گناہ لازم آتا ہے یا نہیں؟ اگر لازم آتا ہے تو کس قدر نص قرآنی وحدیث سے علیحدہ علیحدہ جواب دیں۔\nجواب: شادی کا تاکیدی حکم قرآن میں بھی ہے اور حدیث میں بھی عام طور سے ہے جو کہ لڑکا لڑکی دونوں کو شامل ہے اور لڑکیوں کیلئے خصوصیت سے بھی۔\nقال الله تعالى: وَأَنْكِحُوا الْأَيَامَى مِنْكُمْ الْآيَة\nیہ امر کا صیغہ ہے جس کا مدلول وجوب ہے اور ایامی جمع ایم کی ہے۔ شراح حدیث نے تشریح کی ہے۔\nالأيم من لازوج لها بكرا كانت او ثيبا ويسمى الرجل الذين لازوجة له أيما أيضا\nقرآن پاک کی آیت کا ترجمہ یہ ہے کہ: تم لوگ ایامی کا نکاح کر دیا کرو اور ایامی ایم کی جمع ہے۔ جس کا مطلب یہ ہے کہ ایسی لڑکی جس کا شوہر نہ ہو خواہ باکرہ ہو یا ثیبہ یعنی کنواری ہو یا بیاہی اسی طرح ایم اس مرد کو بھی کہتے ہیں جس کی بیوی نہ ہو۔\nاب رہ گئی حدیث تو مشکوٰۃ شریف باب تعجیل الصلوٰۃ میں حضرت علی رضی اللہ عنہ سے مروی ہے۔",
+      "status": "ok"
+    },
+    {
+      "page": 53,
+      "image": "pages/page-0053.webp",
+      "text": "تربیت اولاد ۱۰۶\nأَنَّ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قَالَ يَا عَلِيُّ ثَلَاثٌ لَا تُؤَخِّرْهَا الصَّلَاةُ إِذَا أَتَتْ، وَالْجِنَازَةُ إِذَا حَضَرَتْ وَالْأَيِّمُ إِذَا وَجَدْتَ لَهَا كُفُوًا (رواہ الترمذی)\nیعنی حضور ﷺ نے فرمایا: اے علی تین چیزوں میں تاخیر نہ کرو۔ ایک تو نماز جب اس کا وقت آ جائے، دوسرے جنازہ میں جب وہ تیار ہو جائے۔ تیسرے بے نکاح لڑکے اور لڑکی کی شادی میں جب کہ جوڑ مل جائے۔\nعن ابن عباس قال قال رسول الله صلى الله عليه وسلم ولد له ولد فليحسن اسمه وادبه فاذا بلغ فليزوجه فان بلغ ولم يزوجه فاصاب اثما فانما اثمه على ابيه (مشکوٰۃ باب)\nیعنی حضور ﷺ نے ارشاد فرمایا کہ: جس کے اولاد لڑکا یا لڑکی ہو اس کو چاہیے اچھا نام رکھے۔ اس کی تعلیم و تربیت کرے، جب بالغ ہو جائے تو اس کا نکاح کرے۔ بالغ ہونے کے بعد اگر نکاح نہیں کیا اور وہ کسی گناہ میں مبتلا ہو گئے تو اس کا گناہ باپ پر ہوگا۔\nان روایات سے اس حکم کا موکد ہونا معلوم ہوا اور موکد (ضروری) کا ترک کرنا موجب مواخذہ (عذاب کا باعث) ہوتا ہے۔\nاور اخیر کی حدیثوں سے گناہ کی مقدار بھی معلوم ہو گئی کہ تاخیر کی صورت میں جس گناہ میں یہ اولاد مبتلا ہوگی خواہ نگاہ کا گناہ ہو، یا کان کا گناہ ہو، یا زبان کا یا دل کا اتنا ہی گناہ اس صاحب اولاد یعنی باپ کو ہوگا۔ واللہ اعلم۔ (امداد الفتاویٰ)\n☆☆☆☆☆\n\nتربیت اولاد ۱۰۷\nباب نمبر ۱۲\nسختی کرنے کی ضرورت اور اس کے طریقے\nاصلاح و تربیت کیلئے سختی کرنے کی ضرورت\nبعض اوقات اگر ایک بات کو نرمی سے سمجھایا جائے تو دل پر اس کا اتنا اثر نہیں ہوتا اور نہ وہ اتنی مدت تک یاد رہتی ہے جتنا کہ سختی سے سمجھانے سے نقش کالحجر (پتھر کی لکیر کی طرح) ہو جاتی ہے۔ (احکام العشر الاخیرۃ ملحقہ فضائل صوم و صلوٰۃ ص ۳۷۷)\nبعض لوگوں کی سختی کے بغیر اصلاح نہیں ہوتی۔ ایسی حالت میں اگر سختی نہ کی جائے تو خیانت ہے۔ (مزید المجید ص ۷۱۱)\nاگر سختی کرنا بد اخلاقی ہوتا تو حضور ﷺ سے کبھی صادر نہ ہوتی (حالانکہ بعض مواقع میں حضور ﷺ سے سختی کرنا ثابت ہے)۔ (حسن العزیز ص ۱۳۷)\nضرورت کے وقت بچوں پر سختی نہ کرنا ان کو خطرہ میں ڈالنا ہے\nمشفق باپ کو اپنے بچہ کے ساتھ مخالفت ہوتی ہے جس وقت کہ بچہ بے راہی (غلط راہ) اختیار کرتا ہے۔ اس وقت باپ اس کا مخالف ہوتا ہے اور اس کو مارتا بھی ہے۔\n(مشفق) ماں، بیمار بچہ کی مخالفت کرتی ہے کہ جب اپنی طبیعت کے موافق",
+      "status": "ok"
+    },
+    {
+      "page": 54,
+      "image": "pages/page-0054.webp",
+      "text": "تربیت اولاد ۱۰۸\nغذائیں کھاتا ہے مگر ماں اس کو نہیں دیتی بلکہ بسا اوقات ضد کرنے پر اس کو مارتی بھی ہے۔\nوجہ اس کی یہ ہے کہ دونوں مثالوں میں دو قسم کے نقصان جمع ہیں ایک اہون (یعنی ہلکا) دوسرا اشد (یعنی سخت) ماں باپ سخت نقصان سے بچانے کیلئے ہلکے نقصان کو اختیار کرتے ہیں اور یہ قاعدہ کلیہ ہے کہ جس جگہ دو نقصان جمع ہوں۔ ایک سخت، دوسرا کم درجہ کا، تو اہون (یعنی کم درجہ والے) کو اختیار کر لینا چاہیے، مثلاً باپ نے بے راہی (غلطی) پر بچہ کو مارا تو یہ بھی بچہ کے حق میں ایک درجہ کا نقصان ہے۔ اور دوسرا نقصان یعنی بیراہی (گمراہی) اس سے بھی زیادہ نقصان دہ ہے۔ کیونکہ اگر بچہ بے راہی اختیار کرے گا تو اس کا انجام بہت ہی بُرا ہوگا۔ مثلاً وہ پڑھتا نہیں یا بُری صحبت میں بیٹھتا ہے، جس سے آگے چل کر اس کو بہت نقصان ہوگا اور یہ نقصان پہلے نقصان سے بڑھ کر ہے۔ اس لئے باپ نے کم درجہ کے نقصان کو اختیار کیا تا کہ بچہ اشد الضررین (یعنی بڑے نقصان) سے محفوظ رہے۔\nاسی طرح ماں جو بیمار بچوں کو مختلف غذاؤں سے روکتی ہے حالانکہ یہ بچہ کے حق میں ایک درجہ نقصان ہے مگر ماں اس کو اختیار کرتی ہے۔ وجہ اس کی یہ ہے کہ یہاں بھی دو قسم کے نقصان جمع ہیں۔ ایک سخت، دوسرا ہلکا، ہلکا نقصان تو غذا سے روکنا ہے اور سخت نقصان وہ ہے جو غذا کے دینے سے ہوگا۔ وہ یہ کہ اگر بچہ کو اس کی منشاء کے موافق غذا دی جائے گی تو بیماری بڑھ جائے گی اور ہلاکت تک نوبت پہنچے گی۔ اس لئے ماں اہون الضررین (یعنی کم درجہ کے نقصان) کو اختیار کرتی ہے۔\n(التبلیغ ص ۲۲)\n\nتربیت اولاد ۱۰۹\nفصل\nسزا دینے کی مختلف صورتیں اور بچوں کہ سزا دینے کے طریقے\n”تعزیر“ وہ سزا ہے جو تادیب (تنبیہ کرنے کیلئے) دی جائے اور حد کے درجہ سے کم ہو اور اس کے مختلف طریقے ہیں۔\n(۱) ملامت کرنا۔ (۲) ڈانٹنا۔\n(۳) ہاتھ یا لکڑی وغیرہ سے مارنا۔\n(۴) کان کھینچنا۔ (۵) سخت الفاظ کہنا۔\n(۶) محبوس (یعنی قید) کر دینا۔ (۷) مالی سزا دینا۔ (اصلاح انقلاب ص ۲۱۹)\n۱۔ بچوں کی بہتر سزا یہ ہے کہ ان کی چھٹی بند کر دی جائے۔ اس کا ان پر کافی اثر ہوتا ہے۔ (انفاس عیسیٰ ص ۱۰۲)\n۲۔ میں نے (بچوں کے لئے) دو سزائیں مقرر کر رکھی ہیں۔ ایک کان پکڑوانا جس کو مراد آباد والے بطخ (یا مرغا) بنوانا کہتے ہیں۔\nدوسرے اٹھنا بیٹھنا اس میں دونوں اصلاحیں ہو جاتی ہیں۔ جسمانی بھی، کیوں کہ اس میں ورزش ہوتی ہے اور نفسانی یعنی اخلاقی بھی، کیوں کہ اس سے تنبیہ ہو جاتی ہے۔ (کلمۃ الحق ص ۱۳۳)",
+      "status": "ok"
+    },
+    {
+      "page": 55,
+      "image": "pages/page-0055.webp",
+      "text": "تربیت اولاد ۱۱۰\n۳۔ مجھے بچوں کے پیٹنے سے سخت تکلیف ہوتی ہے۔ بوقت ضرورت اگر کبھی میں مارتا ہوں تو رسی سے مارتا ہوں۔ اس میں ہڈی ٹوٹنے کا خطرہ نہیں ہوتا۔ (حسن العزیز ص ۱۸۲)\n۴۔ (عام حالات میں) سزا میں دو چپت بھی کافی ہیں۔ (حسن العزیز ص ۸۹)\nسختی کرنے کے حدود سختی مقصود بالذات نہیں\nسختی مقصود بالذات نہیں۔ مقصود اصلاح ہے۔ جب معلوم ہو جائے کہ سختی سے نفع نہیں ہوتا تو نرمی سے اصلاح کرتا رہے۔ مگر اس میں ضبط و تحمل کی ضرورت ہے جو مشکل ہے۔ کیوں کہ یہ تو آسان ہے کہ بالکل نہ بولے اور یہ مشکل ہے کہ ناگواری میں مشکل سے بولے۔ خاص طور سے جب کہ دوسرا ٹیڑھا ہوتا چلا جائے۔\nاور اپنے گھر والوں کا حال خود ہی ہر شخص جانتا ہے کہ نرمی سے اصلاح ہوگی یا سختی سے۔ محض سختی کرنے سے کچھ نہیں ہوتا۔\nمیں بھی جو لوگوں کے ساتھ ان کی اصلاح کیلئے سختی کرتا ہوں، اب چھوڑ دوں گا۔ کیونکہ کچھ نفع نہیں ہوتا۔\nایک صاحب نے فرمایا کہ کیا (ایسی حالت میں گھر والوں کو) مطلق العنان (یعنی بالکل آزاد) چھوڑ دیا جائے؟ فرمایا نہیں۔ نصیحت کرتا رہے۔\n(دعوت عبدیت ص ۱۵۷ استاد شاگرد کے حقوق ص ۱۲۸)۔\nزیادہ سختی کرنے اور مارنے کے نقصانات\nآپ نے دیکھا ہوگا کہ جس شریر بچہ کو بار بار پیٹا جائے اٹھتے بیٹھتے لات جوتے کا معاملہ رکھا جائے وہ بے حیا ہو جاتا ہے۔ پھر وہ کسی سے بھی نہیں ڈرتا۔\n(کساء النساء التبلیغ ص ۸۹)\nاس سے قطع نظر ہم نے یہ بھی دیکھا ہے کہ زیادہ مارنا تعلیم و تربیت کیلئے بھی\n\nتربیت اولاد ۱۱۱\nمفید نہیں ہوتا بلکہ مضر ہوتا ہے۔\n۱۔ ایک تو یہ کہ بچہ کے قویٰ (اعضاء) کمزور ہو جاتے ہیں۔\n۲۔ دوسرے یہ کہ ڈر کے مارے سارا پڑھا لکھا بھول جاتا ہے۔\n۳۔ تیسرے یہ کہ بچہ جب پٹتے پٹتے عادی ہو جاتا ہے تو بے حیا بن جاتا ہے۔ پھر پیٹنے سے اس پر کچھ اثر نہیں ہوتا۔ اس وقت یہ مرض لا علاج ہو جاتا ہے اور ساری عمر کیلئے ایک بُری عادت یعنی بے حیائی اس کی طبیعت میں داخل ہو جاتی ہے۔\n(وعظ اوج قنوع التبلیغ ص ۲۶)\nسزا دینے کے غلط طریقے\n۱۔ ایسی وحشیانہ سزا جس کی برداشت نہ ہو سکے، جیسے دھوپ میں کھڑا کر کے تیل چھوڑنا۔ ہنٹر وں سے بے درد ہو کر مارنا، نہایت گناہ ہے۔ کسی آدمی یا جانور کو آگ سے جلانا جائز نہیں۔ (تعلیم الدین ص ۳۸)\n۲۔ بعض لوگوں کا دستور ہے کہ لڑکوں سے دوسرے لڑکوں کے چپت لگواتے ہیں۔ مگر میں اس سے منع کرتا ہوں، یہ بہت غلط طریقہ ہے۔ اس سے آپس میں عداوت (دشمنی) ہو جاتی ہے۔ (حسن العزیز ص ۸۹)\nماں باپ کا ظلم اور زیادتی\nغضب یہ ہے کہ بعض دفعہ چھوٹوں پر بھی بڑی طرح غصہ کیا جاتا ہے اور وہ بالکل بے بس ہوتے ہیں۔ ان کی طرف سے کچھ بھی بدلہ نہیں ہو سکتا۔\nبچوں پر جو ظلم ماں باپ کی طرف سے ہوتا ہے وہ اسی طرح کا ہے، بعضے ماں باپ ایسے قصائی ہوتے ہیں کہ بچہ کو اس طرح مارتے ہیں جیسے کوئی جانور کو مارتا ہے۔ بلکہ جیسے کوئی چھت کوٹتا ہے اور اگر کوئی منع کرے تو کہتے ہیں کہ ہمیں اختیار ہے ہم اس کے ماں باپ بھی ہیں۔\nیاد رکھئے! باپ ہونے سے ملک رقبہ (یعنی اس کی جان کی ملکیت) حاصل نہیں",
+      "status": "ok"
+    },
+    {
+      "page": 56,
+      "image": "pages/page-0056.webp",
+      "text": "تربیت اولاد ۱۱۲\nہوتی۔ ورنہ یہ بھی ہوتا ہے کہ باپ بیٹے کو بیچ دیا کرتا۔\nباپ کا رتبہ حق تعالیٰ نے بڑا کیا ہے۔ اس واسطے نہیں کہ چھوٹے اس کی ملک ہوں اور اس سے چھوٹوں کو تکلیف پہنچے۔ بلکہ اس واسطے کہ چھوٹوں کی پرورش کرے اور ان کو آرام دے۔ ہاں کبھی اس آرام دینے کی ضرورت سے سزا اور تنبیہ کرنے کی بھی ضرورت پیش آتی ہے اور اس کی اجازت ہے۔ (اوج قنوع التبلیغ ص ۲۵)\nسزا میں کتنی مار مار سکتے ہیں\nتنبیہ کرنے اور سزا دینے کی ضرورت پڑتی ہے اس کی اجازت ہے اور الضروری یتقدر بقدر الضرورۃ (یعنی ضروری بقدر ضرورت ہی ضروری ہوتا ہے) کے قاعدے سے اتنی ہی تادیب (سزا) دینے کی اجازت ہو سکتی ہے جو پرورش اور تربیت میں مفید ہو۔ نہ اتنی جو کہ درجہ ایلام (سخت تکلیف اور مصیبت) تک پہنچ جائے۔\nاور ماں باپ سے ایسی زیادتی گناہ ہونے کے علاوہ انسانیت اور فطرت کے بھی خلاف ہے۔ ماں باپ کو تو حق تعالیٰ نے محض رحمت بنایا ہے۔ ان سے ایسی زیادتی ہونا اس بات کی علامت ہے کہ یہ شخص انسانیت سے بھی خارج ہے۔\nضرب فاحش (سخت مار) سے فقہاء نے صراحتاً منع فرمایا ہے اور جس مار سے کھال پر نشان پڑ جائے اس کو بھی فقہاء نے ضرب فاحش میں داخل کیا ہے اور جس مار سے ہڈی ٹوٹ جائے یا کھال پھٹ جائے وہ بدرجہ اولیٰ منع ہے۔\nلیکن ضرب فاحش سے خود استاذ (باپ) کو تعزیر (یعنی سزا) دی جائے گی۔\n(اصلاح انقلاب ص ۲۲۰ رد المختار ص ۲۹۴)\nغصہ میں ہرگز نہیں مارنا چاہیے\nغصہ کو جہاں تک ہو سکے روکو۔ غصہ کی حالت میں حواس درست نہیں رہتے۔ اس وقت کوئی فیصلہ نہیں کرنا چاہیے۔ (تعلیم الدین ص ۳۱)\n\nتربیت اولاد ۱۱۳\nغصہ کے وقت طبیعت بھڑک اٹھتی ہے اور اس کی برائیاں اور نقصانات پیش نظر نہیں رہ جاتے۔۔۔ تجربہ کر کے دیکھا گیا ہے کہ غصہ کا روکنا ہمیشہ اچھا ہوا ہے اور جب غصہ کو جاری کیا گیا ہے تو ہمیشہ اس کا انجام بُرا ہوا ہے، جب غصہ آئے تو ہرگز کسی قول فعل میں جلدی نہ کرے۔ حدیثوں میں بھی غصہ کے وقت فیصلہ کرنے کی ممانعت آئی ہے۔\nغصہ میں بچوں کو ہرگز نہ مارا جائے بلکہ غصہ ٹھنڈا ہو جانے کے بعد سوچ سمجھ کر سزا دی جائے۔\nمیں بھی غصہ کے وقت کوئی فیصلہ نہیں کرتا۔ غصہ ختم ہو جانے کے بعد جب تک تین چار بار غور نہیں کر لیتا کہ واقعی یہ سزا کا مستحق بھی ہے اس وقت تک سزا نہیں دیتا۔ (انفاس عیسیٰ ص ۲۰۰)\nسزا دینے میں ظلم زیادتی نہ ہونے پائے اس کی تدبیر\nحضرت والا سے دریافت کیا گیا کہ نوکر پر زبان سے یا ہاتھ سے سزا دینے میں زیادتی ہو جاتی ہے اور بعد میں پچھتانا پڑتا ہے۔ کوئی ایسی تدبیر ارشاد فرمائیں جس سے زیادتی نہ ہو اور سیاست میں بھی فرق نہ آئے۔\n۱۔ فرمایا: بہتر تدبیر یہ ہے کہ زبان سے کچھ کہنے یا ہاتھ بڑھانے سے پہلے یہ سوچ لیا جائے کہ فلاں فلاں لفظ میں کہوں گا یا اتنا ماروں گا پھر اس کا التزام کیا جائے کہ جتنا سوچا ہے اس سے زیادہ نہ ہو جائے۔\n۲۔ سب سے بہتر علاج یہ ہے کہ غصہ میں نہ مارا کریں۔ جب غصہ جاتا رہے تو سوچا کریں کہ کتنا قصور ہے۔ اتنی سزا دے دینی چاہیے۔ یہ تو سلامتی کی بات ہے، ورنہ لڑکے قیامت میں بدلہ لیں گے۔ ناحق ستانے کا بڑا گناہ ہے۔\nایک عورت نے ایک بلی کو ستایا تھا۔ جب وہ مر گئی تو حضور ﷺ نے دیکھا کہ وہ عورت جہنم میں ہے، اور وہ بلی اس کو نوچتی ہے، جب بلی کو ستانے سے وہ عورت",
+      "status": "ok"
+    },
+    {
+      "page": 57,
+      "image": "pages/page-0057.webp",
+      "text": "تربیت اولاد ۱۱۴\nدوزخ میں گئی تو لڑکے تو انسان ہیں۔ (دعوت عبدیت ص ۱۱۹)\nاگر بہت زیادہ غصہ آئے تو کیا کریں\nاگر بہت زیادہ غصہ آئے تو اس کو چاہیے کہ اس کے سامنے سے خود ہٹ جائے یا اسے ہٹا دے اور ٹھنڈا پانی پی لے۔\nاور اگر زیادہ غصہ ہو تو یہ سوچ لے کہ اللہ تعالیٰ کے بھی ہمارے اوپر حقوق ہیں اور ہم سے بھی غلطی ہوتی رہتی ہے۔ جب وہ ہمیں معاف کرتے رہتے ہیں تو ہم کو بھی چاہیے کہ اس شخص کی غلطی سے درگزر کر دیں۔ ورنہ اگر حق تعالیٰ بھی ہم سے انتقام لینے لگیں تو ہمارا کیا حال ہو۔ (ملفوظات جدید ملفوظات ص ۶)\nسزا دینے میں ظلم و زیادتی ہو گئی تو اس کی تلافی کا طریقہ\nاگر کوئی اپنی زیادتی (اور ظلم) کی تلافی کرنا چاہے تو اس کی تدبیر یہ ہے کہ سزا دینے کے بعد بچوں کے ساتھ شفقت کرو اور جس پر زیادتی کی ہے اس کے ساتھ احسان کرو۔ یہاں تک کہ وہ خوش ہو جائے، جیسے میرٹھ کے ایک رئیس نے ایک نوکر کے ایک طمانچہ مار دیا تھا۔ پھر اس کو اپنی غلطی کا احساس ہوا۔ تو اس کو ایک روپیہ دیا۔ پھر دوسرے نوکر سے کہا کہ اس سے پوچھنا اب کیا حال ہے۔ کہنے لگا کہ میں تو دُعا کر رہا ہوں کہ ایک طمانچہ روز لگ جایا کرے۔\nبس تلافی کا یہ طریقہ بہت اچھا ہے۔ اس سے بچوں کے اخلاق پر بھی بُرا اثر نہ ہوگا اور ظلم کا دفعیہ بھی ہو جائے گا۔ (التبلیغ خیر الارشاد ص ۸۶)\nنافرمان اولاد\nایک صاحب نے عرض کیا کہ فلاں صاحب آنا چاہتے تھے مگر ان کا لڑکا کچھ رقم لے کر بھاگ گیا ہے۔ اس پریشانی کی وجہ سے نہیں آ سکے۔\n\nتربیت اولاد ۱۱۵\nفرمایا: اگر بالغ ہو گیا ہو تو نکال باہر کریں۔ کس جھگڑے میں پڑے ہیں۔ نالائق اولاد کی مثال ایسی ہے جیسے زائد انگلی نکل آتی ہے کہ اگر رکھا جائے تو عیب ہے اور اگر کاٹا جائے تو تکلیف ہے۔ (الافاضات ص ۲۱۵)\nاولاد کی پرورش اور علاج معالجہ کے سلسلہ میں پریشانی ہونے سے بھی ترقی ہوتی ہے\nمیں نے ایک صاحب کو دیکھا جو عالم اور ڈپٹی کلکٹر تھے۔ جب ان کو پنشن ہو گئی تو ان کا جی چاہتا تھا کہ الگ بیٹھ کر اللہ اللہ کروں۔ خدا کی قدرت کہ ذکر و شغل شروع کرنے کے بعد ان کے دو بیٹے ایک دم سے پاگل ہو گئے۔ تو وہ سخت پریشان ہو گئے کیوں کہ اب ان کے علاج معالجہ میں مشغول ہونا پڑا وہ خلوت و یکسوئی فوت ہو گئی اور بعض دفعہ اللہ اللہ کرنا بھی نصیب نہ ہوتا تھا، لیکن عارف کیلئے کوئی پریشانی نہیں کیونکہ عارف اپنے لئے کوئی حالت تجویز نہیں کرتا جب تک حق تعالیٰ خلوت میں رکھیں خلوت میں رہتا ہے اور جب وہ خلوت سے نکالنا چاہیں نکل جاتا ہے اور اسی میں راضی رہتا ہے۔\nمیں کہتا ہوں کہ اصل مقصود حق تعالیٰ کی رضامندی ہے اور وہ جس طرح خلوت میں ہوتی ہے بعض دفعہ مخلوق کی خدمت میں ہوتی ہے۔ تو کیا ان کو مجنون (پاگل اولاد) کی خدمت سے ثواب نہ ملتا ہوگا۔ ضرور ملتا ہوگا۔ اس صورت میں یہ فکر ہی ترقی کا ذریعہ ہے۔ اس وقت بے فکری اور خلوت مفید نہیں، بلکہ خلوت میں اللہ اللہ کرنے سے ثواب ملتا ہے مجنون (یعنی بیمار یا پاگل اولاد) کی خدمت میں اس سے زیادہ ملتا ہے پھر پریشانی کس لئے؟",
+      "status": "ok"
+    },
+    {
+      "page": 58,
+      "image": "pages/page-0058.webp",
+      "text": "تربیت اولاد ۱۱۶\nپریشانی کی وجہ اور اس کا حل\nیاد رکھئے! پریشانی کا مدار ”تجویز“ ہے کہ انسان اپنے لئے یا اپنے متعلقین کیلئے ایک خیالی پلاؤ پکا لیتا ہے کہ یہ لڑکا زندہ رہے اور تعلیم یافتہ ہو اور اس کی اتنی تنخواہ ہو پھر ہماری خدمت کرے اور یہ مال ہمارے پاس رہے۔ اس میں اس طرح ترقی ہو اور اتنا نفع ہو، ہم سب اس مرض میں مبتلا ہیں کہ دور دراز کی امیدیں پکانے لگتے ہیں۔ پھر جب تجویز اور امید کے خلاف ہوتا ہے تو پریشانی، رنج میں گرفتار ہوتے ہیں۔ اگر پہلے سے کوئی تجویز نہ ہو تو پریشانی کبھی پاس نہ پھٹکے۔ اسی لیے اہل اللہ سب سے زیادہ آرام و راحت میں ہوتے ہیں۔ ان کو کسی واقعہ سے پریشانی اور غم نہیں ہوتا۔ کیوں کہ وہاں تجویز کا نشان ہی نہیں بلکہ تفویض کلی ہے (یعنی اللہ کے ہر فیصلہ پر راضی ہوتے ہیں)۔ (علاج الحرص التبلیغ ص ۱۸)\nاگر کسی طرح اولاد کی اصلاح نہ ہو اور اس نے عاجز تنگ کر رکھا ہو\nبچہ کی تعلیم و تربیت کرنا چاہیے (لیکن) یہ ایسی چیز ہے کہ کسی کے قبضہ و اختیار میں نہیں۔ بعض دفعہ لاکھ کوشش کرو، مگر اولاد نالائق ہی ہوتی ہے۔ (سبیل النجاح ص ۶۱۹، ملحقہ دین و دنیا)\nفرمایا: ایک صاحب نے تحریر کیا ہے کہ میرا لڑکا آوارہ ہو گیا ہے مجھ کو اس سے بہت پریشانی ہے کیا تدبیر کروں۔\nمیں نے جب جواب لکھ دیا ہے کہ تدبیر تو کرو، مگر اس پر ترتب ثمرہ (یعنی نتیجہ مرتب ہونے) کا انتظار نہ کرو۔ پریشانی ختم ہونے کی تدبیر اس کے سوا اور کچھ نہیں ہے کہ تدبیر تو کرتا رہے مگر ثمرہ مرتب ہونے کی (یعنی یہ کہ اس کی مکمل اصلاح ہو\n\nتربیت اولاد ۱۱۷\nجائے اور جیسا میں چاہتا ہوں وہ ویسا ہو جائے اس بات کی) فکر چھوڑ دے۔\nیہ جواب نصوص (یعنی قرآن و حدیث) کے موافق ہے۔ کوئی آزاد مشرب ہوتا تو یہ جواب لکھتا کہ تدبیر ہی چھوڑ دو، مگر ایسا کرنا حق شفقت کے خلاف ہے۔ باقی ثمرہ کی فکر سوبات یہ ہے کہ اگر محبوب سے (یعنی اللہ سے) دل لگ جائے تو ایسی سب فکریں آپ سے آپ چھوٹ جائیں۔\n(لیکن طبعی طور پر اولاد کے بگڑنے کا رنج ضرور ہوتا ہے تو اس رنج پر بھی اجر و ثواب ملتا ہے)۔ (کلمۃ الحق ص ۱۸۲)\nبچے اگر ناجائز کام کیلئے ضد کریں\nاگر سچ مچ بچے ضد ہی کرتے ہوں تب بھی یہ عذر قابل قبول نہیں۔ دیکھو اگر تمہارا بچہ باغیوں میں شامل ہو کر گولا چھوڑنے لگے تو تم اس کو روکو گے یا نہیں؟ ضرور روکو گے۔ اگر نہ مانے گا تو زبردستی روکو گے۔ اسی طرح یہاں کیوں نہیں روکا جاتا۔\nاگر تم خود معصیت کو بُرا سمجھتے ہو تو بچوں کو اس کی عادت کیوں ڈالتے ہو۔\nبھلا بچے اگر ضد کر کے سانپ مانگنے لگیں تو کیا دے دو گے؟ پھر جس کو خدا اور رسول نے مضر (گناہ) فرمایا ہے، کیا وجہ ہے کہ اس کی عادت ڈالی جاتی ہے۔ معلوم ہوا کہ خدا رسول کے فرمان کی عظمت نہیں۔\nبچوں کی آتش بازی کیلئے پیسے دینا شرعاً حرام ہے۔ تم دینے والے کون ہوتے ہو؟ یہ مال تمہارا کہاں ہے؟ سب خدا ہی کی ملک ہے، تم محض خزانچی ہو۔ ہمیں یہ اجازت نہیں کہ اس کو جیسے چاہیں خرچ کریں، خدا کا مال ہے اس کے متعلق قیامت میں سوال ہوگا کہ تم نے کہاں خرچ کیا؟۔۔۔ پس بچوں کو آتش بازی اور ناجائز کام کیلئے پیسے ہرگز مت دو اور ضد کرنے پر مارو (ناجائز) کھیل کے پاس بھی ان کو مت کھڑا ہونے دو۔ (شب مبارک التبلیغ ص ۳۹)\nایک بچہ والدین سے ضد کرنے لگا کہ میں تو فلاں چیز لوں گا۔ والدین نے اس",
+      "status": "ok"
+    },
+    {
+      "page": 59,
+      "image": "pages/page-0059.webp",
+      "text": "تربیت اولاد ۱۱۸\nکا انتظام کر دیا۔ پھر ضد کرنے لگا کہ میں وہ چیز کھاؤں گا، وہ بھی لا کر رکھ دی۔ جب ساری ضدیں پوری ہو گئیں تو کہنے لگا یہ چاند کیوں نکل رہا ہے۔ اس کو چھپاؤ۔ والدین یہاں عاجز ہو گئے اور دو چار طمانچہ مار کر اسے خاموش کیا۔\nایک عبرت ناک واقعہ\nصاحبو! بزرگوں نے تو بچوں کو ایسی ایسی عادت ڈالی ہے کہ جس سے ان کو دولتیں مل گئیں، اور تم ایسی عادتیں ڈالتے ہو جس سے دنیا اور دین دونوں تباہ ہوں۔\nایک بزرگ کی حکایت ہے کہ ان کا ایک لڑکا تھا بالکل کمسن (نوعمر) انہوں نے بیوی سے شروع ہی سے کہہ رکھا تھا کہ اگر یہ کوئی چیز مانگے تو اپنے ہاتھ سے مت دو۔ بلکہ اس کی ضرورت کی چیزیں ایک جگہ اس سے (چھپا کر) رکھ دو۔ جب یہ کوئی چیز مانگے تو اس سے کہہ دو کہ وہاں جا کر اللہ میاں سے مانگو اور ہاتھ ڈال کر لے لو، تاکہ اس کا یہ اعتقاد ہو جائے کہ اللہ میاں ہی نے دی ہے۔\nایک روز اتفاقاً اس کیلئے کھانا رکھنا بھول گئی اس روز بھی بچہ نے حسب معمول اللہ میاں سے کھانا مانگا اور ہاتھ ڈالا تو کھانا غیب سے پیدا ہو گیا۔\nان بزرگ کو خبر ہوئی کہنے لگے، الحمد للہ میں اسی کا منتظر تھا۔ اس کے بعد عمر بھر اس بچہ کی یہی حالت رہی کہ جب اس کو ضرورت ہوتی اللہ تعالیٰ سے مانگتا اور وہ چیز مل جاتی۔ ان بزرگ نے بچپن ہی میں اس کو صاحب کمال (بزرگ) بنا دیا۔ خیر ہم ایسے نہ ہوں تو بچوں کو معاصی (گناہوں اور گندے کاموں) میں تو مبتلا نہ کریں۔ غرض اس بارہ میں نہایت اہتمام کی ضرورت ہے۔ (شب مبارک التبلیغ ص ۵۰)\nاولاد کی زیادہ محبت عذاب ہے\nاولاد کا وبال جان ہونا آپ کو اس حکایت سے معلوم ہو جائے گا کہ میں نے ایک والی ملک کی بیٹی کو دیکھا ہے کہ ان کو اپنے بیٹوں سے اس قدر محبت تھی کہ وہ رات کو سب کو ساتھ لے کر لیٹتی تھی۔ علیحدہ کر کے ان کو چین ہی نہ آتا تھا۔ پھر جب\n\nتربیت اولاد ۱۱۹\nبچے زیادہ ہو گئے اور ایک پلنگ پر نہ آ سکے تو انہوں نے پلنگ پر سونا چھوڑ دیا۔ سب کو لے کر نیچے زمین میں فرش پر سویا کرتی تھیں اور اس پر بھی اعتبار نہ آیا۔ بلکہ کسی پر ہاتھ رکھ لیتیں اور کسی پر پیر اور رات کو بار بار آنکھ کھلتی اور بچہ کو ٹٹول کر دیکھ لیا کرتیں۔ واقعی یہ محبت تو عذاب ہی ہے۔ (اسباب الغفلۃ ملحقہ دین و دنیا ص ۵۱۱)\nمیں نے ایک بڑی بی کو دیکھا جو اپنے بچوں کو بہت چاہتی تھیں۔ رات کو سب بچوں کو اپنے ہی پلنگ پر لے کر سوتی تھیں۔ جب اولاد زیادہ ہوئی تو پلنگ کے بجائے فرش پر سب کو لے کر سوتی تھیں اور رات کو یہ حالت تھی کہ بار بار اٹھ کر سب کو ہاتھ سے ٹٹولتی تھیں کہ سب زندہ بھی ہیں یا نہیں اور اگر ذرا کبھی کسی کو تکلیف ہو گئی تو بس ساری رات کی نیند اڑ گئی تو بھلا اس صورت میں یہ اولاد عذاب کا ذریعہ نہیں تو کیا ہے۔ خدا کی قسم راحت میں وہ ہے جس کے دل میں صرف ایک کی محبت ہو۔ وہ ایک کون؟ اللہ تعالیٰ۔ (سبیل النجاح ص ۶۱۹)\nمردوں کی ذمہ داری\nہماری۔۔۔ بدحالی کی ایک وجہ یہ بھی ہے کہ ہم نے عورتوں کو اپنے گھر کا حاکم بنا دیا ہے۔ اگرچہ یہ چھوٹی سی حکومت ہے، مگر اس کا نتیجہ بھی خراب ہے۔ مثلاً بیاہ، شادی کی ساری رسمیں عورتوں ہی کی خواہش سے پوری کی جاتی ہیں۔ جس کا انجام ظاہر ہے کہ کیا ہوتا ہے کس قدر خاندان شادی کی رسموں میں تباہ ہو گئے اور یہ سارا فساد عورتوں کے حاکم بنانے کا ہے، عورتوں کی دل جوئی کرنا ضروری ہے مگر ان کے تابع بننا بُرا ہے۔\nاس وقت سارا مال و اولاد عورتوں کے قبضہ میں ہم نے کر دیا ہے۔ پھر دیکھ لیجئے کہ روپیہ کس طرح بے موقع صرف ہوتا ہے اور بچوں کی صحت خراب اخلاق تباہ ہو رہے ہیں۔ عورتیں بچوں کو جو چاہیں کھلاتی پلاتی ہیں۔ جس سے ان کی زندگی بیماری میں کٹتی ہے۔ محبت و پیار حد سے زیادہ کرتی ہیں جس سے لڑکے شوخ ہو جاتے ہیں",
+      "status": "ok"
+    },
+    {
+      "page": 60,
+      "image": "pages/page-0060.webp",
+      "text": "تربیت اولاد ۱۲۰\nاس لیے اپنے مال و اولاد کو اپنے قبضہ میں رکھنا چاہئے۔ عورتوں کو حاکم بنا دینا سخت تنزلی کا باعث ہے۔ جس کو جناب سرکار دو عالم ﷺ پہلے سے فرما گئے کہ وہ قوم کبھی کامیاب نہ ہوگی جس کی حاکم عورت ہو۔ (شعب الایمان ص ۲۷۶ نظام شریعت)\nبچوں کی شوخ مزاجی اور ایک حکایت\nبچوں کی شوخی اعتدال (اور تہذیب) کے خلاف نہیں۔ کیوں کہ بچپن کا مقتضا یہی ہے کہ بچہ بچوں کی طرح شوخ ہو۔ باوا، دادا کی طرح متین (اور سنجیدہ) نہ ہو۔\nحضرت مرزا مظہر جانجاناں رحمۃ اللہ علیہ نے ایک مرید سے فرمایا کہ تم اپنے بچوں کو ہمارے پاس نہیں لاتے، وہ بیچارہ کچھ بہانے کر دیتا۔ کیوں کہ اسے اندیشہ تھا کہ مرزا صاحب بہت نازک مزاج ہیں اور بچے شوخ مزاج ہوتے ہیں۔ ایسا نہ ہو کہ ان کی کسی حرکت سے آپ کو تکلیف پہنچے۔ جب آپ نے کئی بار تقاضا کیا تو تین چار دن ٹال کر وہ اپنے بچوں کو لائے اور اس مدت میں ان کو خوب تعلیم دی کہ اس طرح سر جھکا کر بیٹھنا۔ یوں ادب کرنا، مجلس میں ادھر ادھر نہ دیکھنا۔ بچوں نے اسی طرح کیا کہ سلام کر کے بت کی طرح خاموش بیٹھ گئے۔ نہ نگاہ اوپر اٹھائی نہ کوئی بات کی اب مرزا صاحب ان کو کھولنا چاہتے ہیں تو وہ کھولتے نہیں۔ مرزا صاحب نے مرید سے فرمایا کہ میاں تم آج بھی اپنے بچوں کو نہ لائے۔\nاس نے عرض کیا حضرت یہ حاضر تو ہیں۔ فرمایا یہ بچے ہیں؟ یہ تو تمہارے بھی ابا ہیں۔ بچے تو کھیلتے ہیں کودتے ہیں، شوخیاں کرتے ہیں، کوئی ہماری ٹوپی اتارتا، کوئی کمر پر سوار ہوتا، بچے تو ایسے ہوتے ہیں اور یہ تو تمہارے ابا بن کر بیٹھ گئے۔\n(تقلیل الاختلاط ص ۳۵۰ برکات رمضان)\n☆☆☆☆☆☆☆☆☆☆\n☆☆☆☆\n☆☆",
+      "status": "ok"
+    }
+  ]
+}
