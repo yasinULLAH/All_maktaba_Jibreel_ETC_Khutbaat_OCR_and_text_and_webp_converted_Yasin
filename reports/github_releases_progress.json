@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "repository": "yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin",
-  "updated_at": "2027-01-01T08:15:06.774099+00:00",
+  "updated_at": "2027-01-01T10:21:11.590526+00:00",
   "policy": {
     "archive_format": "ZIP_STORED",
     "internal_path_template": "books/<slug>/pages/page-XXXX.webp",
@@ -474,6 +474,130 @@
       "source_type": "maktaba_jibreel_category",
       "archive_prefix": "maktaba_jibreel_categories/04_fatawa/maktaba/books",
       "category_slug": "04_fatawa"
+    },
+    "mj-03-fiqh-usul-webps": {
+      "title": "Maktaba Jibreel WebPs — 03_fiqh_usul (11/11 Complete, 196 Books + 16 Partial Dirs)",
+      "status": "in_progress",
+      "url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/tag/mj-03-fiqh-usul-webps",
+      "batches_included": [
+        "mj_03_fiqh_usul"
+      ],
+      "held_batches": {},
+      "assets": {
+        "mj_03_fiqh_usul_webps_part01_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 12,
+          "webps": 5813,
+          "bytes": 546890830,
+          "sha256": "1af492272e61aa03db604571bb1b9c94905994765331e43160d60b4b0b7d848b",
+          "uploaded_at": "2027-01-01T08:39:23Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part01_of_12.zip",
+          "status": "uploaded"
+        },
+        "mj_03_fiqh_usul_webps_part02_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 14,
+          "webps": 6455,
+          "bytes": 527126256,
+          "sha256": "da6fddb8393d048ee29504fbca8461d441500f203f708104dce34226e64178e7",
+          "uploaded_at": "2027-01-01T08:47:53Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part02_of_12.zip",
+          "status": "uploaded"
+        },
+        "mj_03_fiqh_usul_webps_part03_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 19,
+          "webps": 7035,
+          "bytes": 539654818,
+          "sha256": "04b9ee3bedf728de17ebd3e445ad95c8e54ced3349716ef1ca5581caa5c2a7a7",
+          "uploaded_at": "2027-01-01T08:57:00Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part03_of_12.zip",
+          "status": "uploaded"
+        },
+        "mj_03_fiqh_usul_webps_part04_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 18,
+          "webps": 6454,
+          "bytes": 509694978,
+          "sha256": "53e6fde100b4050f71e9f26489b4e166679e66eca49d0255ec9ab1d0957a47fe",
+          "uploaded_at": "2027-01-01T09:05:22Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part04_of_12.zip",
+          "status": "uploaded"
+        },
+        "mj_03_fiqh_usul_webps_part05_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 15,
+          "webps": 6470,
+          "bytes": 513855152,
+          "sha256": "1f731447b7d99fe053f1144dec5c4f60363fa63a83592ddfec390504c82c3ba3",
+          "uploaded_at": "2027-01-01T09:13:52Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part05_of_12.zip",
+          "status": "uploaded"
+        },
+        "mj_03_fiqh_usul_webps_part06_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 21,
+          "webps": 8726,
+          "bytes": 526702348,
+          "sha256": "18c4067d527e820086104c41d3c2ef2787c9d67ba2917bd26af5b6c03d795ed2",
+          "uploaded_at": "2027-01-01T09:22:49Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part06_of_12.zip",
+          "status": "uploaded"
+        },
+        "mj_03_fiqh_usul_webps_part07_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 27,
+          "webps": 7926,
+          "bytes": 520083994,
+          "sha256": "c3aa1943eb2eae77f3f92bcea4a918a127001eb0553814b4bf90721d47533471",
+          "uploaded_at": "2027-01-01T09:31:32Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part07_of_12.zip",
+          "status": "uploaded"
+        },
+        "mj_03_fiqh_usul_webps_part08_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 31,
+          "webps": 4203,
+          "bytes": 490648610,
+          "sha256": "0173d45a784f387a47851c3e6a8c9850d2458b27ac392b5b519e9e248038c66f",
+          "uploaded_at": "2027-01-01T09:39:43Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part08_of_12.zip",
+          "status": "uploaded"
+        },
+        "mj_03_fiqh_usul_webps_part09_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 11,
+          "webps": 4605,
+          "bytes": 517762714,
+          "sha256": "069272b34a6b7ec84f231bbc8603c9597d043db9bd3e9b12d60de6bbe426ec2c",
+          "uploaded_at": "2027-01-01T09:57:53Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part09_of_12.zip",
+          "status": "uploaded"
+        },
+        "mj_03_fiqh_usul_webps_part10_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 15,
+          "webps": 6038,
+          "bytes": 506963252,
+          "sha256": "90a0e5537563cd59446e0b12675b939ed3fc39d01e42a314e583d61794ae2cea",
+          "uploaded_at": "2027-01-01T10:10:29Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part10_of_12.zip",
+          "status": "uploaded"
+        },
+        "mj_03_fiqh_usul_webps_part11_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 14,
+          "webps": 5553,
+          "bytes": 538453480,
+          "sha256": "6a83da5c5f2d4f115c23534dcfe344ad5c4fb1b0d661f5f2f3d5a68ee7a8c258",
+          "uploaded_at": "2027-01-01T10:21:08Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part11_of_12.zip",
+          "status": "uploaded"
+        }
+      },
+      "source_type": "maktaba_jibreel_category",
+      "archive_prefix": "maktaba_jibreel_categories/03_fiqh_usul/maktaba/books",
+      "category_slug": "03_fiqh_usul"
     }
   },
   "upcoming_maktaba_jibreel": {
