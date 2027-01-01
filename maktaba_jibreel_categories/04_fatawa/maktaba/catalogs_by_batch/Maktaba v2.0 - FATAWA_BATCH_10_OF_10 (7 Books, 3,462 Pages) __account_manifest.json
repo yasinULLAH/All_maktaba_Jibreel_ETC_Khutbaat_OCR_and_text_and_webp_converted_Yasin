@@ -1,0 +1,83 @@
+{
+  "batch_id": "FATAWA_BATCH_10_OF_10",
+  "category": "04_fatawa",
+  "priority": "P1",
+  "generated_at": "2026-12-31T09:20:00Z",
+  "total_assigned": 7,
+  "total_downloaded": 7,
+  "total_rendered": 7,
+  "total_pages": 3462,
+  "books": [
+    {
+      "slug": "mj-985-fatawa-baiyinaat-vol-3",
+      "mjbz_id": "985",
+      "pdf_hint": "FATAWA_BAIYINAAT_VOL_3.pdf",
+      "source_url": "https://drive.google.com/file/d/1uRiSvH-nIhKyVhddPFNxlO0lw_a70oxy/view?usp=drivesdk",
+      "est_pages": 653,
+      "actual_pages": 653,
+      "edition_mismatch": false,
+      "status": "rendered"
+    },
+    {
+      "slug": "mj-989-kitab-ul-fatawa-vol-1",
+      "mjbz_id": "989",
+      "pdf_hint": "KITAB_UL_FATAWA_VOL_1.pdf",
+      "source_url": "https://drive.google.com/file/d/1a3NBHfzK3NCWG2VBJ3fxWSez4OEd59Fi/view?usp=drivesdk",
+      "est_pages": 561,
+      "actual_pages": 561,
+      "edition_mismatch": false,
+      "status": "rendered"
+    },
+    {
+      "slug": "mj-990-kitab-ul-fatawa-vol-2",
+      "mjbz_id": "990",
+      "pdf_hint": "KITAB_UL_FATAWA_VOL_2.pdf",
+      "source_url": "https://drive.google.com/file/d/1BJ4KaaQUqRJPfE7PEFKQyNeeevcuxKkN/view?usp=drivesdk",
+      "est_pages": 481,
+      "actual_pages": 481,
+      "edition_mismatch": false,
+      "status": "rendered"
+    },
+    {
+      "slug": "mj-991-kitab-ul-fatawa-vol-3",
+      "mjbz_id": "991",
+      "pdf_hint": "KITAB_UL_FATAWA_VOL_3.pdf",
+      "source_url": "https://drive.google.com/file/d/1USPFchtLVfkR83ZSlfzo15iVHy7iperw/view?usp=drivesdk",
+      "est_pages": 460,
+      "actual_pages": 460,
+      "edition_mismatch": false,
+      "status": "rendered"
+    },
+    {
+      "slug": "mj-992-kitab-ul-fatawa-vol-4",
+      "mjbz_id": "992",
+      "pdf_hint": "KITAB_UL_FATAWA_VOL_4.pdf",
+      "source_url": "https://drive.google.com/file/d/1JptaNFXIXTjQWYOCVB3_0cL70i2ToAaz/view?usp=drivesdk",
+      "est_pages": 473,
+      "actual_pages": 473,
+      "edition_mismatch": false,
+      "status": "rendered"
+    },
+    {
+      "slug": "mj-993-kitab-ul-fatawa-vol-5",
+      "mjbz_id": "993",
+      "pdf_hint": "KITAB_UL_FATAWA_VOL_5.pdf",
+      "source_url": "https://drive.google.com/file/d/1R7eaIbFNJbpPUdjuxC_cW3_9mUB3t6Za/view?usp=drivesdk",
+      "est_pages": 417,
+      "actual_pages": 417,
+      "edition_mismatch": false,
+      "status": "rendered"
+    },
+    {
+      "slug": "mj-994-kitab-ul-fatawa-vol-6",
+      "mjbz_id": "994",
+      "pdf_hint": "KITAB_UL_FATAWA_VOL_6.pdf",
+      "source_url": "https://drive.google.com/file/d/1ZxjfuSYXsivyZS_STg6pVKW_GVulp_vJ/view?usp=drivesdk",
+      "est_pages": 417,
+      "actual_pages": 417,
+      "edition_mismatch": false,
+      "status": "rendered"
+    }
+  ],
+  "excluded": []
+}

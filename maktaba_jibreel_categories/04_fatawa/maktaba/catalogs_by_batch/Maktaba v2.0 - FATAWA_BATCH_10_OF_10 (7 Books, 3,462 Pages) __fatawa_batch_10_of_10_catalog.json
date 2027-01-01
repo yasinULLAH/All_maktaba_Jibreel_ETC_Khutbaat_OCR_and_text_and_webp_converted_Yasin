@@ -1,0 +1,352 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "FATAWA_BATCH_10_OF_10",
+  "category": "04_fatawa",
+  "generated_at": "2026-12-31T09:44:04Z",
+  "total_books": 7,
+  "complete_books_count": 7,
+  "partial_recovered_count": 0,
+  "excluded_count": 0,
+  "deferred_disk_limit_count": 0,
+  "books": [
+    {
+      "slug": "mj-985-fatawa-baiyinaat-vol-3",
+      "mjbz_id": "985",
+      "series": "فتاویٰ بینات",
+      "vol_num": 3,
+      "title_urdu": "فتاویٰ بینات جلد 3",
+      "title_english": "Fatawa Baiyinaat Volume 3",
+      "title_arabic": "فتاوى بينات المجلد الثالث",
+      "title_roman_urdu": "Fatawa Baiyinaat Jild 3",
+      "author_urdu": "مجلس دعوت و تحقیق اسلامی (رفقاء دارالافتاء جامعہ علوم اسلامیہ بنوری ٹاؤن کراچی)",
+      "author_english": "Majlis-e-Dawat-o-Tahqeeq-e-Islami (Darul Ifta, Jamia Uloom-ul-Islamia Banori Town, Karachi)",
+      "honorific_status": "unknown",
+      "publisher": "مکتبہ بینات جامعہ علوم اسلامیہ علامہ محمد یوسف بنوری ٹاؤن کراچی پاکستان",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 653,
+      "text_pages_count": 653,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1036136,
+      "toc_count": 78,
+      "page_offset": 1,
+      "total_webp_bytes": 51599538,
+      "source_url": "https://drive.google.com/file/d/1uRiSvH-nIhKyVhddPFNxlO0lw_a70oxy/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "ماہنامہ بینات کراچی میں دارالافتاء جامعہ علوم اسلامیہ بنوری ٹاؤن\nکے شائع شدہ فتاویٰ اور فقہی مقالات کا وقیع علمی ذخیرہ\n\nفتاویٰ بَیِّنات\n\nترتیب و تخریج\nمجلس دعوت و تحقیق اسلامی\n\n۳\nالصوم\nالحَج\nالنِّکاح\nالطلاق\nالوَقفُ\nالحُق"
+        },
+        {
+          "page_number": 131,
+          "excerpt": "فتاویٰ بینات - جلد سوم   ۱۳۰   کتاب الحج\nحج بدل میں تمتع کا جواز\nایک غلط فہمی کا ازالہ\nکیا فرماتے ہیں مفتیان اسلام اس مسئلے کے بارے میں کہ:\nحج بدل میں حج تمتع کر سکتا ہے یا نہیں؟ آپ کے رسالہ ”ماہنامہ بینات“ میں اشتہار شا"
+        },
+        {
+          "page_number": 261,
+          "excerpt": "فتاویٰ بینات۔ جلد سوم\t۲۶۰\tکتاب الطلاق\n\nاور یہ حضرات اجماع نقل کرنے میں امین ہیں۔ اور صحیح بخاری میں حضرت ابن عمرؓ کا فتویٰ بھی یہی ہے کہ طلاق معلق واقع ہو جاتی ہے، چنانچہ نافع کہتے ہیں کہ ایک شخص نے یوں طلاق دی کہ ”اگر و"
+        },
+        {
+          "page_number": 391,
+          "excerpt": "فتاویٰ بینات - جلد سوم    ۳۹۰    کتاب الامارة والقضاء\n\nکا ہو یا کسی اور کا ان علمائے حقانی و علمائے ربانی کی نظر میں وقعت نہیں رکھتا، اس کی پاسبانی کا کیا سوال؟ اور اس کے لئے فتوے جاری کرنے کے کیا معنی؟ محض حمایت اقتدار "
+        },
+        {
+          "page_number": 521,
+          "excerpt": "فتاویٰ بینات - جلد سوم ۵۲۰ کتاب الامارۃ والقضاء\nاسلام کے منکر ہیں۔ چنانچہ قرآن کریم میں ہے\nومن لم یحکم بما انزل الله فاولئک هم الکافرون (المائدة: ۴۴)\n’’جو لوگ اللہ تعالیٰ کے نازل کردہ احکام کے مطابق فیصلے نہیں کرتے وہ کا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-989-kitab-ul-fatawa-vol-1",
+      "mjbz_id": "989",
+      "series": "کتاب الفتاویٰ",
+      "vol_num": 1,
+      "title_urdu": "کتاب الفتاویٰ جلد 1",
+      "title_english": "Kitab-ul-Fatawa Volume 1",
+      "title_arabic": "كتاب الفتاوى المجلد الأول",
+      "title_roman_urdu": "Kitab-ul-Fatawa Jild 1",
+      "author_urdu": "مولانا خالد سیف اللہ رحمانی حفظہ اللہ",
+      "author_english": "Maulana Khalid Saifullah Rahmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "زمزم پبلشرز کراچی",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 561,
+      "text_pages_count": 552,
+      "blank_pages_count": 9,
+      "blocked_pages_count": 0,
+      "text_char_count": 662988,
+      "toc_count": 14,
+      "page_offset": 1,
+      "total_webp_bytes": 53099450,
+      "source_url": "https://drive.google.com/file/d/1a3NBHfzK3NCWG2VBJ3fxWSez4OEd59Fi/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "کِتَابُ الْفَتَاوٰی\n\nمقدمہ\nایمان\nپہلا حصّہ\nعلم\nفہرست\n\nمَولَانَا خَالِد سَیفُ اللہ رَحمانِی\nترتیب\nمُفتِی مُحمَّد عَبدُ اللہ سُلیمان مظاہری\n\nزمزم پبلشرز"
+        },
+        {
+          "page_number": 113,
+          "excerpt": "کتاب الفتاویٰ | ۱۱۲ | مکمل فہرست\n\n| سلسلہ نمبر | عناوین | جلد | صفحہ |\n| --- | --- | --- | --- |\n| ۱۷۳۳ | ’’میرے اور تمہارے درمیان کوئی رشتہ باقی نہیں رہے گا‘‘ | ۵ | ۱۱۹ |\n| | خلع کے احکام | | |\n| ۱۷۳۴ | لفظ ’’خلع‘‘ سے خ"
+        },
+        {
+          "page_number": 226,
+          "excerpt": "کتاب الفتاویٰ، پہلا حصہ | ۲۲۵ | مقدمہ\n\nمنصب افتاء کی اہمیت اور کارِ افتاء کی نزاکت\n\nافتاء کی ذمہ داری بہت ہی نازک ذمہ داری ہے، اس کا اندازہ اس سے کیا جا سکتا ہے کہ اللہ تعالیٰ نے فتویٰ کی نسبت اپنے آپ کی طرف کی ہے: ﴿ قُل"
+        },
+        {
+          "page_number": 337,
+          "excerpt": "کتاب الفتاویٰ، پہلا حصہ\t۳۳۶\tایمانیات\nایک بار مسلمان ہوجائیں اور پھر جو کچھ بھی بکیں بہرحال مسلمان باقی رہیں، جیسا کہ بعض دوسری اقوام اور دیگر مذاہب کے متبعین کا حال ہے، فقہاء نے لکھا ہے کہ مومن ہونے کے بعد اگر صحتِ عقل ا"
+        },
+        {
+          "page_number": 448,
+          "excerpt": "کتاب الفتاویٰ، پہلا حصہ | ۴۴۷ | علم سے متعلق سوالات\n\nاس لئے اسلام کے مآخذ میں کوئی شخص کمی بیشی اور تحریف و آمیزش نہیں کر سکتا، البتہ یہ ہو سکتا ہے کہ دین کے کسی شعبہ میں لوگوں کی کوتاہیاں بڑھ جائیں، اللہ اور اس کے رسول "
+        }
+      ]
+    },
+    {
+      "slug": "mj-990-kitab-ul-fatawa-vol-2",
+      "mjbz_id": "990",
+      "series": "کتاب الفتاویٰ",
+      "vol_num": 2,
+      "title_urdu": "کتاب الفتاویٰ جلد 2",
+      "title_english": "Kitab-ul-Fatawa Volume 2",
+      "title_arabic": "كتاب الفتاوى المجلد الثاني",
+      "title_roman_urdu": "Kitab-ul-Fatawa Jild 2",
+      "author_urdu": "مولانا خالد سیف اللہ رحمانی حفظہ اللہ",
+      "author_english": "Maulana Khalid Saifullah Rahmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "زمزم پبلشرز کراچی",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 481,
+      "text_pages_count": 476,
+      "blank_pages_count": 5,
+      "blocked_pages_count": 0,
+      "text_char_count": 560610,
+      "toc_count": 26,
+      "page_offset": 1,
+      "total_webp_bytes": 47442926,
+      "source_url": "https://drive.google.com/file/d/1BJ4KaaQUqRJPfE7PEFKQyNeeevcuxKkN/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "کِتَابُ الْفَتَاوٰی\n\nطہارت | دُوسرَا حِصّہ | نماز\n\nمَوْلَانَا خَالِد سَیْفُ اللّٰہ رَحْمَانِی\nترتیب\nمُفْتِی مُحَمَّد عَبْدُ اللّٰہ سُلَیْمَان مظاہری\n\nزَم زَم پبلشرز"
+        },
+        {
+          "page_number": 99,
+          "excerpt": "کتاب الفتاویٰ، دوسرا حصہ | ۹۸ | طہارت کے احکام\n\nکے ساتھ تعلق قائم کر سکتا ہے؟\n(ب) اگر مقررہ مدت سے کم میں خون رک جائے اور عورت غسل کر لے تو کیا شوہر اس سے مل سکتا ہے؟\n(محمد جہانگیر الدین طالب، باغ امجد الدولہ)\nجواب: (الف"
+        },
+        {
+          "page_number": 196,
+          "excerpt": "کتاب الفتاویٰ، دوسرا حصہ | ۱۹۵ | نماز سے متعلق سوالات\n\nادا کرنی چاہئے، کیونکہ قیام فرض ہے، اور طویل قراءت جس کا احادیث میں ذکر آیا ہے۔ (۱) مسنون یا مستحب، تو محض ایک مستحب کے لئے فرض کیونکر چھوڑا جاسکتا ہے؟ بلکہ فقہاء نے"
+        },
+        {
+          "page_number": 291,
+          "excerpt": "کتاب الفتاویٰ، دوسرا حصہ | ۲۹۰ | نماز سے متعلق سوالات\n\n’’والمقيم إذا سها في صلاته الأصح لزوم سجود السهو، لأنه صار منفردا حكما‘‘ (۱)\n\nمسبوق اور امام کا قعدۂ اخیرہ\nسوال:۔ {559} فرض کیجئے کہ ہم جماعت کی آخری رکعت میں شریک ہ"
+        },
+        {
+          "page_number": 386,
+          "excerpt": "کتاب الفتاویٰ، دوسرا حصہ | ۳۸۵ | نماز سے متعلق سوالات\nنمازِ معکوس\nسوال:۔ {655} بعض اولیاء کرام کے بارے میں یہ ذکر ملتا ہے کہ انہوں نے ۴۰ دن الٹے لٹک کر نماز ادا کی، ایک بزرگ کی سوانح میں ہے کہ انہوں نے ۴۰ چالیس دن اپنے پ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-991-kitab-ul-fatawa-vol-3",
+      "mjbz_id": "991",
+      "series": "کتاب الفتاویٰ",
+      "vol_num": 3,
+      "title_urdu": "کتاب الفتاویٰ جلد 3",
+      "title_english": "Kitab-ul-Fatawa Volume 3",
+      "title_arabic": "كتاب الفتاوى المجلد الثالث",
+      "title_roman_urdu": "Kitab-ul-Fatawa Jild 3",
+      "author_urdu": "مولانا خالد سیف اللہ رحمانی حفظہ اللہ",
+      "author_english": "Maulana Khalid Saifullah Rahmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "زمزم پبلشرز کراچی",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 460,
+      "text_pages_count": 455,
+      "blank_pages_count": 5,
+      "blocked_pages_count": 0,
+      "text_char_count": 516138,
+      "toc_count": 32,
+      "page_offset": 1,
+      "total_webp_bytes": 42308546,
+      "source_url": "https://drive.google.com/file/d/1USPFchtLVfkR83ZSlfzo15iVHy7iperw/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "کتاب الفتاویٰ\nتیسرا حصہ\nنماز | زکوٰۃ\nجنازہ | روزہ\nمولانا خالد سیف اللہ رحمانی\nترتیب\nمفتی محمد عبداللہ سلیمان مظاہری\nزمزم پبلشرز"
+        },
+        {
+          "page_number": 93,
+          "excerpt": "کتاب الفتاویٰ، تیسرا حصہ ۹۲ نماز سے متعلق سوالات\nآپ زیادہ سے زیادہ اس دعاء کو پڑھا کریں، بعض مشائخ کا خیال ہے کہ اس کے لئے پانچوں نماز کے بعد اکیس اکیس مرتبہ اس آیت کا پڑھنا بہت مفید ہے۔\n\nسب سے بہتر ذکر\n\nسوال:- {821} سب "
+        },
+        {
+          "page_number": 184,
+          "excerpt": "کتاب الفتاویٰ، تیسرا حصہ\t۱۸۳\tجنازہ سے متعلق سوالات\n\nخود کشی کرنے والے کی نمازِ جنازہ\nسوال: — {922} اسلام میں خود کشی حرام ہے، چاہے وہ کسی ذریعہ سے کی گئی ہو، کیا ایسے مرنے والے شخص کی نمازِ جنازہ پڑھنا اور اس کے لئے ایصا"
+        },
+        {
+          "page_number": 275,
+          "excerpt": "کتاب الفتاویٰ، تیسرا حصہ\t۲۷۴\tزکوٰۃ سے متعلق سوالات\nاخراجات، اس کی حاجتِ اصلیہ یعنی بنیادی ضروریات میں داخل ہیں، ان میں زکوٰۃ واجب نہیں، اس سے زائد جو رقم حاجی اپنے طور پر سفرِ حج میں خرچ کرتا ہے، وہ حاجتِ اصلیہ میں داخل "
+        },
+        {
+          "page_number": 365,
+          "excerpt": "کتاب الفتاویٰ، تیسرا حصہ   ۳۶۴   زکوٰۃ سے متعلق سوالات\n\nعید کے بعد صدقۃ الفطر\nسوال: ۔ {1093} زید کہتا ہے کہ عید کا دن گزرنے\nکے بعد عید کی نماز نہیں پڑھی جا سکتی، اسی طرح صدقۃ الفطر کا\nمقصد عید میں غریب مسلمانوں کو سہولت "
+        }
+      ]
+    },
+    {
+      "slug": "mj-992-kitab-ul-fatawa-vol-4",
+      "mjbz_id": "992",
+      "series": "کتاب الفتاویٰ",
+      "vol_num": 4,
+      "title_urdu": "کتاب الفتاویٰ جلد 4",
+      "title_english": "Kitab-ul-Fatawa Volume 4",
+      "title_arabic": "كتاب الفتاوى المجلد الرابع",
+      "title_roman_urdu": "Kitab-ul-Fatawa Jild 4",
+      "author_urdu": "مولانا خالد سیف اللہ رحمانی حفظہ اللہ",
+      "author_english": "Maulana Khalid Saifullah Rahmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "زمزم پبلشرز کراچی",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 473,
+      "text_pages_count": 462,
+      "blank_pages_count": 11,
+      "blocked_pages_count": 0,
+      "text_char_count": 534276,
+      "toc_count": 34,
+      "page_offset": 1,
+      "total_webp_bytes": 43184160,
+      "source_url": "https://drive.google.com/file/d/1JptaNFXIXTjQWYOCVB3_0cL70i2ToAaz/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "کتاب الفتاویٰ\nچوتھا حصہ\nحج | ذبح | شکار | نکاح\nقربانی | عقیقہ | وقف | رضاعت\n\nمولانا خالد سیف اللہ رحمانی\nترتیب\nمفتی محمد عبد اللہ سلیمان مظاہری\n\nزمزم پبلشرز"
+        },
+        {
+          "page_number": 95,
+          "excerpt": "کتاب الفتاویٰ، چوتھا حصہ | ۹۴ | حج سے متعلق سوالات\n\nاپنے بال کاٹ سکتا ہے، ان افعال کی تکمیل کرنے والے دوسرے محرم کے بال بھی اپنے بال کاٹنے سے پہلے کاٹ سکتا ہے، چنانچہ مسائل حج پر ملا علی قاریؒ کی مشہور کتاب ’’لباب المناس"
+        },
+        {
+          "page_number": 190,
+          "excerpt": "کتاب الفتاویٰ، چوتھا حصہ   ۱۸۹   ذبح و شکار سے متعلق سوالات\n\nچوں کہ ٹھنڈا ہونے سے پہلے کاٹنا باعث تکلیف ہے، اس لیے یہ عمل مکروہ ہے۔ البتہ جانور شرعی طریقہ پر ذبح کیا جا چکا ہے، اس لیے اس کا کھانا حلال ہے۔\n\nگرم پانی میں ڈ"
+        },
+        {
+          "page_number": 283,
+          "excerpt": "کتاب الفتاویٰ، چوتھا حصہ | ۲۸۲ | وقف سے متعلق سوالات\n\nکیا یہ کتابیں الماری کے ساتھ کسی دوسرے ہمہ وقتی اردو میڈیم مدرسہ میں مطالعہ کے لئے دی جاسکتی ہیں؟\n(ب) صباحی مدرسہ کی کئی سال کی بچت جو اس وقت موجود ہے وہ ۶۵۰۰؍ روپے ہ"
+        },
+        {
+          "page_number": 376,
+          "excerpt": "کتاب الفتاویٰ، چوتھا حصہ\t۳۷۵\tنکاح سے متعلق سوالات\n\nنیز حضرت عقبہ بن عامر رضی اللہ عنہ کی روایت میں ہے کہ ”تمہارا نسبی تعلق بہتری کا باعث نہیں“ ”هذه ليست بمسبة على أحد“ (۱) اس لئے کسی بھی مسلمان کا نکاح دوسرے مسلمان سے ہو"
+        }
+      ]
+    },
+    {
+      "slug": "mj-993-kitab-ul-fatawa-vol-5",
+      "mjbz_id": "993",
+      "series": "کتاب الفتاویٰ",
+      "vol_num": 5,
+      "title_urdu": "کتاب الفتاویٰ جلد 5",
+      "title_english": "Kitab-ul-Fatawa Volume 5",
+      "title_arabic": "كتاب الفتاوى المجلد الخامس",
+      "title_roman_urdu": "Kitab-ul-Fatawa Jild 5",
+      "author_urdu": "مولانا خالد سیف اللہ رحمانی حفظہ اللہ",
+      "author_english": "Maulana Khalid Saifullah Rahmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "زمزم پبلشرز کراچی",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 417,
+      "text_pages_count": 408,
+      "blank_pages_count": 9,
+      "blocked_pages_count": 0,
+      "text_char_count": 497754,
+      "toc_count": 24,
+      "page_offset": 1,
+      "total_webp_bytes": 39855016,
+      "source_url": "https://drive.google.com/file/d/1R7eaIbFNJbpPUdjuxC_cW3_9mUB3t6Za/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "کتاب الفتاویٰ\nتجارت | طلاق | فسخ و تفریق\nپانچواں حصہ\nمولانا خالد سیف اللہ رحمانی\nترتیب\nمفتی محمد عبداللہ سلیمان مظاہری\nزمزم پبلشرز"
+        },
+        {
+          "page_number": 85,
+          "excerpt": "کتاب الفتاویٰ، پانچواں حصہ ۸۴ طلاق سے متعلق سوالات\nکی گنجائش تھی، عدت تین حیض ہوتی ہے، اگر اس عدت میں شوہر نے نہ لوٹایا ہو، تو طلاق بائن ہوگئی، عورت اس کی بیوی نہیں رہی اور اب رجعت کی گنجائش باقی نہیں رہی۔\n\nکیا پولیس کی "
+        },
+        {
+          "page_number": 166,
+          "excerpt": "کتاب الفتاویٰ، پانچواں حصہ | ۱۶۵ | طلاق سے متعلق سوالات\n\n”جس نے جانتے بوجھتے اپنے باپ کے بجائے دوسرے کی طرف اپنے آپ کو منسوب کیا، اس نے کفر کیا“ (۱)\nاور حضرت سعد بن ابی وقاصؓ اور حضرت ابو بکرہؓ راوی ہیں کہ آپ ﷺ نے فرمایا"
+        },
+        {
+          "page_number": 249,
+          "excerpt": "کتاب الفتاویٰ، پانچواں حصہ | ۲۴۸ | تجارت سے متعلق سوالات\n\nبڑے افسروں کے سوال و جواب سے گزرنا پڑے گا۔\nاگر خریدار پہلے سمجھ جاتا تو 50-6/ تو ہمارا دام تھا ہی یہ ہمارے لئے ہر حالت میں جائز ہوتا اور شک صرف 6/ میں ہوتا جو خری"
+        },
+        {
+          "page_number": 330,
+          "excerpt": "کتاب الفتاویٰ، پانچواں حصہ   ۳۲۹   تجارت سے متعلق سوالات\n\nمیں ایسے مطالبات کو قبول نہیں کریں گے، تو لڑکے اور لڑکے والے خود جھکنے پر مجبور ہوں گے، اور یہ غیر اسلامی اور غیر انسانی رسم ختم ہو سکے گی، یہ ایک حقیقت ہے کہ ایس"
+        }
+      ]
+    },
+    {
+      "slug": "mj-994-kitab-ul-fatawa-vol-6",
+      "mjbz_id": "994",
+      "series": "کتاب الفتاویٰ",
+      "vol_num": 6,
+      "title_urdu": "کتاب الفتاویٰ جلد 6",
+      "title_english": "Kitab-ul-Fatawa Volume 6",
+      "title_arabic": "كتاب الفتاوى المجلد السادس",
+      "title_roman_urdu": "Kitab-ul-Fatawa Jild 6",
+      "author_urdu": "مولانا خالد سیف اللہ رحمانی حفظہ اللہ",
+      "author_english": "Maulana Khalid Saifullah Rahmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "زمزم پبلشرز کراچی",
+      "category": "04_fatawa",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 417,
+      "text_pages_count": 404,
+      "blank_pages_count": 13,
+      "blocked_pages_count": 0,
+      "text_char_count": 448820,
+      "toc_count": 31,
+      "page_offset": 1,
+      "total_webp_bytes": 37588282,
+      "source_url": "https://drive.google.com/file/d/1ZxjfuSYXsivyZS_STg6pVKW_GVulp_vJ/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 1,
+          "excerpt": "کتاب الفتاویٰ\n\nقضاء | قسم | حظر واباحہ\nوصیت | چھٹا حصہ | میراث\nلقطہ | ہبہ | اصلاح معاشرہ\n\nمولانا خالد سیف اللہ رحمانی\nترتیب\nمفتی محمد عبد اللہ سلیمان مظاہری\n\nزمزم پبلشرز"
+        },
+        {
+          "page_number": 87,
+          "excerpt": "کتاب الفتاویٰ، چھٹا حصہ\t۸۶\tحلال و حرام سے متعلق سوالات\n\nو سنگار کیا جائے۔ ان ہی میں سے یہ ہے کہ آپ ﷺ نے دوسری عورتوں کے بال جوڑنے سے منع فرمایا، بلکہ آپ ﷺ نے بال لگانے والی اور اپنے بال کے ساتھ بال لگوانے والی دونوں خوات"
+        },
+        {
+          "page_number": 167,
+          "excerpt": "کتاب الفتاویٰ، چھٹا حصہ | ۱۶۶ | حلال و حرام سے متعلق سوالات\n\nاس سلسلہ میں محدثین کی آراء مختلف ہیں، امام نوویؒ کا خیال ہے کہ یہ صورت بھی فرشتۂ رحمت کے آنے میں مانع ہے، اور مشہور محدث قاضی عیاضؒ کی رائے اس کے بر خلاف ہے:\n"
+        },
+        {
+          "page_number": 247,
+          "excerpt": "کتاب الفتاویٰ، چھٹا حصہ | ۲۴۶ | حلال و حرام سے متعلق سوالات\n\nلأن دفع الضرر عن المسلم واجب ولا يجوز أخذ المال ليفعل“ (۱)\n\nضرورت کی بناء پر رشوت لینا\nسوال:- {2209} اگر ہمیں پیسوں کی سخت ضرورت ہو تو کیا رشوت لی جاسکتی ہے؟\n("
+        },
+        {
+          "page_number": 333,
+          "excerpt": "کتاب الفتاویٰ، چھٹا حصہ    ۳۳۲    میراث سے متعلق سوالات\nوالدین کو ایسی نا انصافی اور زیادتی سے بچنا چاہئے کہ یہ بات عند اللہ سخت پکڑ کا باعث ہے۔\n\nمیراث کی کسی چیز میں قرعہ اندازی کرنا\nسوال:- {2277} ورثہ کے مال کی تقسیم د"
+        }
+      ]
+    }
+  ],
+  "partial_recovered": [],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

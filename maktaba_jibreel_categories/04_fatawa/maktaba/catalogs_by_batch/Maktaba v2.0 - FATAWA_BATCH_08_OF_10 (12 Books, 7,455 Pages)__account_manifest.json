@@ -1,0 +1,126 @@
+{
+  "batch_id": "FATAWA_BATCH_08_OF_10",
+  "generated_at": "2026-12-31T09:53:14Z",
+  "books": [
+    {
+      "slug": "mj-949-fatawa-mahmoodiah-vol-02",
+      "mjbz_id": "949",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_02.pdf",
+      "est_pages": 644,
+      "verified_pages": 643,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 51173990
+    },
+    {
+      "slug": "mj-967-fatawa-mahmoodiah-vol-20",
+      "mjbz_id": "967",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_20.pdf",
+      "est_pages": 565,
+      "verified_pages": 565,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 36452840
+    },
+    {
+      "slug": "mj-968-fatawa-mahmoodiah-vol-21",
+      "mjbz_id": "968",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_21.pdf",
+      "est_pages": 545,
+      "verified_pages": 545,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 33760310
+    },
+    {
+      "slug": "mj-969-fatawa-mahmoodiah-vol-22",
+      "mjbz_id": "969",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_22.pdf",
+      "est_pages": 581,
+      "verified_pages": 581,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 30191552
+    },
+    {
+      "slug": "mj-970-fatawa-mahmoodiah-vol-23",
+      "mjbz_id": "970",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_23.pdf",
+      "est_pages": 567,
+      "verified_pages": 567,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 37764344
+    },
+    {
+      "slug": "mj-971-fatawa-mahmoodiah-vol-24",
+      "mjbz_id": "971",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_24.pdf",
+      "est_pages": 573,
+      "verified_pages": 573,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 34082090
+    },
+    {
+      "slug": "mj-950-fatawa-mahmoodiah-vol-03",
+      "mjbz_id": "950",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_03.pdf",
+      "est_pages": 588,
+      "verified_pages": 587,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 42779642
+    },
+    {
+      "slug": "mj-951-fatawa-mahmoodiah-vol-04",
+      "mjbz_id": "951",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_04.pdf",
+      "est_pages": 682,
+      "verified_pages": 681,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 55759946
+    },
+    {
+      "slug": "mj-952-fatawa-mahmoodiah-vol-05",
+      "mjbz_id": "952",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_05.pdf",
+      "est_pages": 730,
+      "verified_pages": 729,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 53020706
+    },
+    {
+      "slug": "mj-953-fatawa-mahmoodiah-vol-06",
+      "mjbz_id": "953",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_06.pdf",
+      "est_pages": 697,
+      "verified_pages": 697,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 47854602
+    },
+    {
+      "slug": "mj-954-fatawa-mahmoodiah-vol-07",
+      "mjbz_id": "954",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_07.pdf",
+      "est_pages": 574,
+      "verified_pages": 573,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 42995370
+    },
+    {
+      "slug": "mj-955-fatawa-mahmoodiah-vol-08",
+      "mjbz_id": "955",
+      "source_url": "https://archive.org/download/FATAWAMAHMOODIAH_201509/FATAWA_MAHMOODIAH_VOL_08.pdf",
+      "est_pages": 715,
+      "verified_pages": 714,
+      "edition_mismatch": false,
+      "status": "completed",
+      "total_webp_bytes": 54216252
+    }
+  ]
+}

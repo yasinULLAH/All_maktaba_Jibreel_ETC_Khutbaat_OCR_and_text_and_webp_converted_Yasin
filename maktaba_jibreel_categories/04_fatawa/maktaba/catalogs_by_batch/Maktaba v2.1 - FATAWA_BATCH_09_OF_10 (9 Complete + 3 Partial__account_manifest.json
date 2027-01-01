@@ -1,0 +1,150 @@
+{
+  "batch_id": "fatawa_batch_09_of_10",
+  "category_id": "04_fatawa",
+  "generated_at": "2026-12-31T10:40:53.789552+00:00",
+  "drive_folder_id": "1iV7QHeliYzZ9VptbULpB1WlzajMDZkL4",
+  "drive_folder_url": "https://drive.google.com/drive/folders/1iV7QHeliYzZ9VptbULpB1WlzajMDZkL4",
+  "complete_books_count": 9,
+  "partial_recovered_books_count": 3,
+  "total_pages": 7229,
+  "transcribed_pages": 6696,
+  "blank_pages": 50,
+  "blocked_pages": 483,
+  "total_chars": 12124111,
+  "total_toc_entries": 5731,
+  "total_webp_parts_uploaded": 125,
+  "books": [
+    {
+      "slug": "mj-956-fatawa-mahmoodiah-vol-09",
+      "bucket": "books",
+      "page_count": 657,
+      "transcribed_pages": 657,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "chars": 1087936,
+      "toc_entries": 619,
+      "webp_mb": 53.01
+    },
+    {
+      "slug": "mj-972-fatawa-mufti-mahmood-vol-01",
+      "bucket": "books",
+      "page_count": 925,
+      "transcribed_pages": 919,
+      "blank_pages": 6,
+      "blocked_pages": 0,
+      "chars": 1807054,
+      "toc_entries": 657,
+      "webp_mb": 75.64
+    },
+    {
+      "slug": "mj-973-fatawa-mufti-mahmood-vol-02",
+      "bucket": "books",
+      "page_count": 864,
+      "transcribed_pages": 839,
+      "blank_pages": 25,
+      "blocked_pages": 0,
+      "chars": 1555397,
+      "toc_entries": 671,
+      "webp_mb": 64.91
+    },
+    {
+      "slug": "mj-974-fatawa-mufti-mahmood-vol-03",
+      "bucket": "books",
+      "page_count": 573,
+      "transcribed_pages": 573,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "chars": 994276,
+      "toc_entries": 603,
+      "webp_mb": 45.83
+    },
+    {
+      "slug": "mj-977-fatawa-mufti-mahmood-vol-06",
+      "bucket": "books",
+      "page_count": 569,
+      "transcribed_pages": 567,
+      "blank_pages": 2,
+      "blocked_pages": 0,
+      "chars": 1017987,
+      "toc_entries": 592,
+      "webp_mb": 46.31
+    },
+    {
+      "slug": "mj-978-fatawa-mufti-mahmood-vol-07",
+      "bucket": "books",
+      "page_count": 481,
+      "transcribed_pages": 481,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "chars": 868257,
+      "toc_entries": 491,
+      "webp_mb": 39.9
+    },
+    {
+      "slug": "mj-979-fatawa-mufti-mahmood-vol-08",
+      "bucket": "books",
+      "page_count": 465,
+      "transcribed_pages": 464,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "chars": 884940,
+      "toc_entries": 494,
+      "webp_mb": 41.62
+    },
+    {
+      "slug": "mj-981-fatawa-mufti-mahmood-vol-10",
+      "bucket": "books",
+      "page_count": 455,
+      "transcribed_pages": 454,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "chars": 827867,
+      "toc_entries": 446,
+      "webp_mb": 37.55
+    },
+    {
+      "slug": "mj-982-fatawa-mufti-mahmood-vol-11",
+      "bucket": "books",
+      "page_count": 409,
+      "transcribed_pages": 408,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "chars": 743835,
+      "toc_entries": 390,
+      "webp_mb": 34.55
+    },
+    {
+      "slug": "mj-975-fatawa-mufti-mahmood-vol-04",
+      "bucket": "partial_recovered",
+      "page_count": 693,
+      "transcribed_pages": 685,
+      "blank_pages": 1,
+      "blocked_pages": 7,
+      "chars": 1166533,
+      "toc_entries": 741,
+      "webp_mb": 52.64
+    },
+    {
+      "slug": "mj-976-fatawa-mufti-mahmood-vol-05",
+      "bucket": "partial_recovered",
+      "page_count": 521,
+      "transcribed_pages": 42,
+      "blank_pages": 5,
+      "blocked_pages": 474,
+      "chars": 54000,
+      "toc_entries": 11,
+      "webp_mb": 37.78
+    },
+    {
+      "slug": "mj-980-fatawa-mufti-mahmood-vol-09",
+      "bucket": "partial_recovered",
+      "page_count": 617,
+      "transcribed_pages": 607,
+      "blank_pages": 8,
+      "blocked_pages": 2,
+      "chars": 1116029,
+      "toc_entries": 16,
+      "webp_mb": 50.71
+    }
+  ]
+}

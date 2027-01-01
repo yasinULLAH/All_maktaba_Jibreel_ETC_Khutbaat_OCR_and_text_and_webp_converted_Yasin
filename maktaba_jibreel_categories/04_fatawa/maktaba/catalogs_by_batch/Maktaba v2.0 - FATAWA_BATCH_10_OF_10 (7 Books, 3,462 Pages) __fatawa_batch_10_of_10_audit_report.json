@@ -1,0 +1,90 @@
+{
+  "batch_id": "FATAWA_BATCH_10_OF_10",
+  "generated_at": "2026-12-31T09:44:04Z",
+  "missing_pages": 0,
+  "invalid_json_lines": 0,
+  "ufffd": 0,
+  "devanagari": 0,
+  "markdown_code_fences": 0,
+  "watermarks_remaining": 0,
+  "duplicate_slugs": 0,
+  "per_book": [
+    {
+      "slug": "mj-985-fatawa-baiyinaat-vol-3",
+      "mjbz_id": "985",
+      "pages": 653,
+      "text": 653,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 1036136,
+      "toc": 78,
+      "offset": 1
+    },
+    {
+      "slug": "mj-989-kitab-ul-fatawa-vol-1",
+      "mjbz_id": "989",
+      "pages": 561,
+      "text": 552,
+      "blank": 9,
+      "blocked": 0,
+      "chars": 662988,
+      "toc": 14,
+      "offset": 1
+    },
+    {
+      "slug": "mj-990-kitab-ul-fatawa-vol-2",
+      "mjbz_id": "990",
+      "pages": 481,
+      "text": 476,
+      "blank": 5,
+      "blocked": 0,
+      "chars": 560610,
+      "toc": 26,
+      "offset": 1
+    },
+    {
+      "slug": "mj-991-kitab-ul-fatawa-vol-3",
+      "mjbz_id": "991",
+      "pages": 460,
+      "text": 455,
+      "blank": 5,
+      "blocked": 0,
+      "chars": 516138,
+      "toc": 32,
+      "offset": 1
+    },
+    {
+      "slug": "mj-992-kitab-ul-fatawa-vol-4",
+      "mjbz_id": "992",
+      "pages": 473,
+      "text": 462,
+      "blank": 11,
+      "blocked": 0,
+      "chars": 534276,
+      "toc": 34,
+      "offset": 1
+    },
+    {
+      "slug": "mj-993-kitab-ul-fatawa-vol-5",
+      "mjbz_id": "993",
+      "pages": 417,
+      "text": 408,
+      "blank": 9,
+      "blocked": 0,
+      "chars": 497754,
+      "toc": 24,
+      "offset": 1
+    },
+    {
+      "slug": "mj-994-kitab-ul-fatawa-vol-6",
+      "mjbz_id": "994",
+      "pages": 417,
+      "text": 404,
+      "blank": 13,
+      "blocked": 0,
+      "chars": 448820,
+      "toc": 31,
+      "offset": 1
+    }
+  ]
+}

@@ -1,19 +1,20 @@
 {
-  "generated_at": "2026-12-31T09:39:15.671307+00:00",
+  "generated_at": "2027-01-01T05:06:17.377040+00:00",
   "category_slug": "04_fatawa",
   "totals": {
-    "books": 85,
-    "pages": 46560,
-    "text_pages": 46460,
-    "blank_pages": 95,
+    "books": 113,
+    "pages": 62875,
+    "text_pages": 62684,
+    "blank_pages": 155,
     "blocked_pages": 5,
-    "chars": 87650382,
-    "toc_entries": 12016,
-    "webp_files": 46560,
-    "webp_bytes": 4765309432
+    "chars": 113918795,
+    "toc_entries": 18135,
+    "webp_files": 62875,
+    "webp_bytes": 6060511998
   },
   "issues": {
-    "missing_book_json": 7
+    "missing_book_json": 10,
+    "empty_unmarked_pages_books": 2
   },
   "issue_samples": [
     {
@@ -42,6 +43,26 @@
     },
     {
       "slug": "mj-905-fatawa-dar-ul-uloom-zakariya-vol-4",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-972-fatawa-mufti-mahmood-vol-01",
+      "issue": "empty_unmarked_pages:6"
+    },
+    {
+      "slug": "mj-973-fatawa-mufti-mahmood-vol-02",
+      "issue": "empty_unmarked_pages:25"
+    },
+    {
+      "slug": "mj-975-fatawa-mufti-mahmood-vol-04",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-976-fatawa-mufti-mahmood-vol-05",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-980-fatawa-mufti-mahmood-vol-09",
       "issue": "missing_book_json"
     }
   ]
