@@ -65,6 +65,33 @@ RELEASES = [
         "batches": [("wave04_account_1", 1), ("wave04_account_2", 2), ("wave04_account_3", 2), ("wave04_account_4", 2)],
         "held_batches": {},
     },
+    {
+        "tag": "mj-15-aqeedah-kalam-webps",
+        "title": "Maktaba Jibreel WebPs — 15_aqeedah_kalam (Complete, 7 Books)",
+        "notes": "Complete page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/15_aqeedah_kalam/maktaba/books/<slug>/pages/page-XXXX.webp) for 15_aqeedah_kalam (7 books, 2,414 WebPs, 0 issues).",
+        "source_type": "maktaba_jibreel_category",
+        "category_slug": "15_aqeedah_kalam",
+        "batches": [("mj_15_aqeedah_kalam", 1)],
+        "held_batches": {},
+    },
+    {
+        "tag": "mj-12-islahi-remaining-webps",
+        "title": "Maktaba Jibreel WebPs — 12_islahi_remaining (3/3 Complete, 72 Books)",
+        "notes": "Page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/12_islahi_remaining/maktaba/books/<slug>/pages/page-XXXX.webp) for 12_islahi_remaining (72 books, 14,155 WebPs; 3 missing pages tracked in reports/missing_and_corrupt_gaps.json).",
+        "source_type": "maktaba_jibreel_category",
+        "category_slug": "12_islahi_remaining",
+        "batches": [("mj_12_islahi_remaining", 2)],
+        "held_batches": {},
+    },
+    {
+        "tag": "mj-04-fatawa-webps",
+        "title": "Maktaba Jibreel WebPs — 04_fatawa (10/10 Complete, 113 Books + 10 Partial Dirs)",
+        "notes": "Complete page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/04_fatawa/maktaba/books/<slug>/pages/page-XXXX.webp) for all 10/10 batches of 04_fatawa (123 dirs, 69,415 WebPs, ~6.19 GiB, ~488 MiB timeout-safe parts).",
+        "source_type": "maktaba_jibreel_category",
+        "category_slug": "04_fatawa",
+        "batches": [("mj_04_fatawa", 13)],
+        "held_batches": {},
+    },
 ]
 
 def now_iso():
@@ -121,12 +148,20 @@ def ensure_release(tag, title, notes):
     d = get_release_info(tag)
     return d["id"], d.get("html_url", ""), {a["name"]: a for a in d.get("assets", [])}
 
-def split_books_for_batch(reg, batch_id, nparts):
-    slugs = sorted(s for s, b in reg.items() if b == batch_id and (BOOKS_DIR / s).is_dir())
+def split_books_for_spec(reg, spec, batch_id, nparts):
+    if spec.get("source_type") == "maktaba_jibreel_category":
+        cat_slug = spec["category_slug"]
+        root = BASE / "maktaba_jibreel_categories" / cat_slug / "maktaba" / "books"
+        slugs = sorted(d.name for d in root.iterdir() if d.is_dir()) if root.exists() else []
+    else:
+        root = BOOKS_DIR
+        slugs = sorted(s for s, b in reg.items() if b == batch_id and (root / s).is_dir())
     book_items = []
     for s in slugs:
-        pd = BOOKS_DIR / s / "pages"
+        pd = root / s / "pages"
         files = sorted(pd.glob("*.webp")) if pd.exists() else []
+        if not files:
+            continue
         sz = sum(f.stat().st_size for f in files)
         book_items.append((s, files, sz))
     if nparts == 1:
@@ -144,13 +179,13 @@ def split_books_for_batch(reg, batch_id, nparts):
         acc += item[2]
     return parts
 
-def build_zip(items, zip_path):
+def build_zip(items, zip_path, arc_prefix="books"):
     t0 = time.time()
     count = 0
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_STORED, allowZip64=True) as zf:
         for slug, files, _ in items:
             for wf in files:
-                zf.write(wf, arcname=f"books/{slug}/pages/{wf.name}")
+                zf.write(wf, arcname=f"{arc_prefix}/{slug}/pages/{wf.name}")
                 count += 1
     sz = zip_path.stat().st_size
     h = hashlib.sha256()
@@ -308,14 +343,19 @@ def process_release(spec, reg, prog, token):
     rel_entry["url"] = html_url
     rel_entry["held_batches"] = spec["held_batches"]
 
+    arc_prefix = f"maktaba_jibreel_categories/{spec['category_slug']}/maktaba/books" if spec.get("source_type") == "maktaba_jibreel_category" else "books"
+    rel_entry["source_type"] = spec.get("source_type", "main_maktaba")
+    rel_entry["archive_prefix"] = arc_prefix
+    if spec.get("category_slug"):
+        rel_entry["category_slug"] = spec["category_slug"]
     manifest_assets = []
     sha_lines = []
     with tempfile.TemporaryDirectory() as td:
         stage = Path(td)
         for batch_id, nparts in spec["batches"]:
-            parts = split_books_for_batch(reg, batch_id, nparts)
+            parts = split_books_for_spec(reg, spec, batch_id, nparts)
             for pi, items in enumerate(parts, 1):
-                suffix = f"_part{pi}_of_{nparts}" if nparts > 1 else ""
+                suffix = f"_part{pi:02d}_of_{nparts:02d}" if (nparts > 1 and spec.get("source_type") == "maktaba_jibreel_category") else (f"_part{pi}_of_{nparts}" if nparts > 1 else "")
                 asset_name = f"{batch_id}_webps{suffix}.zip"
                 slugs = [x[0] for x in items]
                 webps_cnt = sum(len(x[1]) for x in items)
@@ -340,7 +380,7 @@ def process_release(spec, reg, prog, token):
                     save_progress(prog)
                     continue
                 zip_path = stage / asset_name
-                sz, sha, count = build_zip(items, zip_path)
+                sz, sha, count = build_zip(items, zip_path, arc_prefix=arc_prefix)
                 if sz > 1950 * 1024 * 1024:
                     raise RuntimeError(f"{asset_name} exceeds safe 1.95 GiB limit ({sz} bytes)")
                 if sz > 150 * 1024 * 1024:

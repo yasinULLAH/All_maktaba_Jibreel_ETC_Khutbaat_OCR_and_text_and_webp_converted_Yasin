@@ -8,7 +8,9 @@
     "max_asset_mib": 1950,
     "large_upload_method": "curl.exe with gh auth token and -o NUL (>150 MiB)",
     "sqlite_release_status": "deferred_wip",
-    "quran_tafsir_release_status": "deferred_until_batches_06_to_09_and_b05_fix"
+    "quran_tafsir_release_status": "held_pending_b05_2_corrupt_chunks_and_b01_11_vols",
+    "max_part_target_mib": 500,
+    "maktaba_jibreel_path_template": "maktaba_jibreel_categories/<cat>/maktaba/books/<slug>/pages/page-XXXX.webp"
   },
   "releases": {
     "maktaba-webps-remain-acc5c": {
@@ -270,6 +272,44 @@
           "status": "uploaded"
         }
       }
+    }
+  },
+  "upcoming_maktaba_jibreel": {
+    "02_quran_tafsir": {
+      "status": "held_corrupt_chunks_and_b01",
+      "dirs_with_webps": 102,
+      "webps": 53473,
+      "gib": 5.91,
+      "note": "2 corrupt chunks in B05 (mj-1210, mj-1211) + 11 B01 vols missing WebPs"
+    },
+    "05_seerah": {
+      "status": "held_corrupt_chunk",
+      "dirs_with_webps": 90,
+      "webps": 43213,
+      "gib": 3.53,
+      "note": "1 corrupt chunk in B04 (webps_part053.zip -> mj-806 missing 76 pages)"
+    },
+    "16_lughat_dictionaries": {
+      "status": "partial_track1_pending",
+      "dirs_with_webps": 2,
+      "webps": 2641,
+      "gib": 0.35,
+      "note": "Both Track 3 OCR books complete; 5 Track 1 local Unicode books await PDF->WebP rendering"
+    },
+    "remaining_10_categories": {
+      "status": "pending_ocr_and_track1",
+      "categories": [
+        "01_dars_nizami",
+        "03_fiqh_usul",
+        "06_periodicals",
+        "07_hadith",
+        "08_adab_language",
+        "09_khatm_nubuwwat",
+        "10_arabic_books",
+        "11_history_travel",
+        "13_duas_wazaif",
+        "14_contemporary"
+      ]
     }
   }
 }
