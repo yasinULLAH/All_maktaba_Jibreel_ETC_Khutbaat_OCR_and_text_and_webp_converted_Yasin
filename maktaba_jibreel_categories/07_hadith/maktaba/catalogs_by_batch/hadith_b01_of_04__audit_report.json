@@ -1,0 +1,19 @@
+{
+  "total_books": 18,
+  "complete_books": 14,
+  "partial_books": 4,
+  "excluded_books": 0,
+  "total_pages": 7668,
+  "text_pages": 7084,
+  "blank_pages": 3,
+  "blocked_pages": 581,
+  "total_chars": 13049129,
+  "total_toc_entries": 2564,
+  "missing_pages": 0,
+  "invalid_json_lines": 0,
+  "ufffd": 0,
+  "devanagari": 0,
+  "markdown_code_fences": 0,
+  "watermarks_remaining": 0,
+  "duplicate_slugs": 0
+}
