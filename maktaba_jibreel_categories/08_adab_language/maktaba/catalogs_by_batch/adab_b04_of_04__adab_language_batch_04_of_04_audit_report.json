@@ -1,0 +1,66 @@
+{
+  "batch_id": "ADAB_LANGUAGE_BATCH_04_OF_04",
+  "generated_at": "2027-01-01T09:56:55Z",
+  "missing_pages": 0,
+  "invalid_json_lines": 0,
+  "ufffd": 0,
+  "devanagari": 0,
+  "markdown_code_fences": 0,
+  "watermarks_remaining": 0,
+  "duplicate_slugs": 0,
+  "blank_pixel_warnings": [],
+  "books": [
+    {
+      "slug": "mj-4351-tust-grammar-english",
+      "mjbz_id": "4351",
+      "language": "fa",
+      "pages": 371,
+      "text_pages": 369,
+      "blank_pages": 2,
+      "blocked_pages": 0,
+      "chars": 426501,
+      "toc_count": 65,
+      "page_offset": 0,
+      "webp_mb": 18.05
+    },
+    {
+      "slug": "mj-4741-aasan-arbi-bol-chal",
+      "mjbz_id": "4741",
+      "language": "ur",
+      "pages": 121,
+      "text_pages": 121,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "chars": 153027,
+      "toc_count": 30,
+      "page_offset": 1,
+      "webp_mb": 7.72
+    },
+    {
+      "slug": "mj-742-at-tareqa-tus-sahlah",
+      "mjbz_id": "742",
+      "language": "ur",
+      "pages": 96,
+      "text_pages": 96,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "chars": 84874,
+      "toc_count": 20,
+      "page_offset": 0,
+      "webp_mb": 4.48
+    },
+    {
+      "slug": "mj-749-jadeed-arabic-or-english-aesy-boliey",
+      "mjbz_id": "749",
+      "language": "ur",
+      "pages": 393,
+      "text_pages": 393,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "chars": 301605,
+      "toc_count": 132,
+      "page_offset": 1,
+      "webp_mb": 15.13
+    }
+  ]
+}

@@ -451,11 +451,13 @@ Source (read-only): `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books
 
 **Execution:** P1 (41 prompts) → P2 (19 prompts) → P3 (59 prompts). Track 1 local extraction can be run for all categories anytime.
 
-**Completed / Extracted so far (2027-01-01 — 40/119 prompts clean, 42/119 extracted):**
+**Completed / Extracted so far (2027-01-01 — 45/119 prompts clean, 47/119 extracted):**
 - **`02_quran_tafsir` (8/9 clean; B05 2 bad chunks):** 103 books, 54,069p, 120.06M chars, 12,673 TOC, 0 text errors.
 - **`03_fiqh_usul` (11/11 COMPLETE):** 196 books, 67,178p, 120.12M chars, 34,055 TOC, 0 text errors, 0 missing WebPs/TOC, 0 blocked (`75,235` WebPs / `5.85 GiB`).
 - **`04_fatawa` (10/10 COMPLETE):** 113 books, 62,875p, 113.92M chars, 18,135 TOC, 0 text errors, 0 missing WebPs/TOC (`mj-04-fatawa-webps` released).
 - **`05_seerah` (6/7 clean; B04 1 bad chunk):** 89 books, 42,856p, 74.78M chars, 20,608 TOC, 0 text errors (`missing_some_webps: 1`).
+- **`07_hadith` (4/4 COMPLETE):** 68 books, 29,028p, 63.24M chars, 17,723 TOC, `issues={}` (`29,028` WebPs / `2.72 GiB`; `749` blocked).
+- **`08_adab_language` (1/4 — B04 complete):** 4 books, 981p, 0.97M chars, 247 TOC, `issues={}` (`981` WebPs / `0.04 GiB`).
 - **`12_islahi_remaining` (3/3 COMPLETE):** 72 books, 14,158p, 22.02M chars, 4,871 TOC, 0 text errors (`missing_some_webps: 2`).
 - **`15_aqeedah_kalam` (1/1 COMPLETE):** 7 books, 2,414p, 3.59M chars, 923 TOC (`issues={}`).
 - **`16_lughat_dictionaries` (Track 1 + Track 3 COMPLETE):** 7 books, 7,811p, 22.65M chars, 21,337 TOC, 0 text errors (5 Track 1 await WebPs; both Track 3 OCR complete).
@@ -526,7 +528,7 @@ Never modify or delete these read-only external sources: `C:\phpserver\www\PeerZ
 
 - **Work in progress:** more books arrive in batches; numbers will grow.
 - **Pending:** 24 books missing some/all page scans (all caused by the 4 corrupt main-Maktaba download chunks in `results/`); `remain_acc5c` has 3 books missing TOC.
-- **Maktaba Jibreel:** 40/119 prompts clean (42/119 extracted) across 7 categories; 9 remaining categories' OCR prompts, 15 remaining categories' Track 1 Unicode extraction, all Track 1 PDF WebP rendering, and corrupt-chunk fixes (`02_quran_tafsir` B05, `05_seerah` B04) still pending.
+- **Maktaba Jibreel:** 45/119 prompts clean (47/119 extracted) across 9 categories; 7 remaining categories' full OCR prompts + 3 remaining `08_adab_language` prompts, 15 remaining categories' Track 1 Unicode extraction, all Track 1 PDF WebP rendering, and corrupt-chunk fixes (`02_quran_tafsir` B05, `05_seerah` B04) still pending.
 - **Single-user local app:** no login, no user roles, no write operations from the UI, no cloud sync, no mobile app.
 - **Search synonyms** (`synonym_groups`/`synonym_terms`) are stored in DB but not yet applied at query time.
 - **No unified category switcher** in `app.py` yet (planned).
@@ -975,11 +977,13 @@ python app.py
 
 **ترتیبِ عمل:** P1 (41 پرامپٹ) → P2 (19) → P3 (59)۔ ٹریک 1 لوکل نکاسی کسی بھی وقت تمام موضوعات کے لیے چلائی جا سکتی ہے۔
 
-**اب تک مکمل / نکلے ہوئے (1 جنوری 2027 — 40/119 صاف، 42/119 نکلے ہوئے):**
+**اب تک مکمل / نکلے ہوئے (1 جنوری 2027 — 45/119 صاف، 47/119 نکلے ہوئے):**
 - **`02_quran_tafsir` (8/9 صاف؛ B05 2 خراب حصے):** 103 کتابیں، 54,069 صفحات، 120.06M حروف، 12,673 فہرست اندراجات، 0 متن خامیاں۔
 - **`03_fiqh_usul` (11/11 مکمل):** 196 کتابیں، 67,178 صفحات، 120.12M حروف، 34,055 فہرست اندراجات، 0 خامیاں۔
 - **`04_fatawa` (10/10 مکمل):** 113 کتابیں، 62,875 صفحات، 113.92M حروف، 18,135 فہرست اندراجات، 0 خامیاں۔
 - **`05_seerah` (6/7 صاف؛ B04 1 خراب حصہ):** 89 کتابیں، 42,856 صفحات، 74.78M حروف، 20,608 فہرست اندراجات، 0 متن خامیاں۔
+- **`07_hadith` (4/4 مکمل):** 68 کتابیں، 29,028 صفحات، 63.24M حروف، 17,723 فہرست اندراجات (`issues={}`، `29,028` تصاویر / `2.72 GiB`)۔
+- **`08_adab_language` (1/4 — B04 مکمل):** 4 کتابیں، 981 صفحات، 0.97M حروف، 247 فہرست اندراجات (`issues={}`)۔
 - **`12_islahi_remaining` (3/3 مکمل):** 72 کتابیں، 14,158 صفحات، 22.02M حروف، 4,871 فہرست اندراجات، 0 متن خامیاں۔
 - **`15_aqeedah_kalam` (1/1 مکمل):** 7 کتابیں، 2,414 صفحات، 3.59M حروف، 923 فہرست اندراجات (`issues={}`)۔
 - **`16_lughat_dictionaries` (ٹریک 1 + 3 مکمل):** 7 کتابیں، 7,811 صفحات، 22.65M حروف، 21,337 فہرست اندراجات (5 ٹریک 1 کتابیں تصاویر کے انتظار میں)۔
@@ -1050,7 +1054,7 @@ python app.py
 
 - **زیرِ تعمیر:** مزید کتابیں بیچ در بیچ آ رہی ہیں؛ اعداد بڑھیں گے۔
 - **باقی:** 24 کتابوں کے اسکین ادھورے یا کم ہیں (سب `results/` میں موجود 4 خراب ڈاؤن لوڈ حصوں کی وجہ سے)؛ `remain_acc5c` میں 3 کتابوں کی فہرست نہیں۔
-- **مکتبہ جبرئیل:** 7 موضوعات میں 40/119 پرامپٹ صاف (42/119 نکلے ہوئے)؛ باقی 9 موضوعات کے OCR پرامپٹ، 15 موضوعات کا ٹریک 1 متن، تمام PDF تصاویر، اور `02_quran_tafsir` B05 / `05_seerah` B04 کے خراب حصے باقی ہیں۔
+- **مکتبہ جبرئیل:** 9 موضوعات میں 45/119 پرامپٹ صاف (47/119 نکلے ہوئے)؛ باقی 7 موضوعات اور `08_adab_language` کے 3 پرامپٹ، 15 موضوعات کا ٹریک 1 متن، تمام PDF تصاویر، اور `02_quran_tafsir` B05 / `05_seerah` B04 کے خراب حصے باقی ہیں۔
 - **واحد صارف کی لوکل ایپ:** لاگ اِن نہیں، کردار نہیں، ایپ سے کوئی تبدیلی نہیں، کلاؤڈ سنک نہیں، موبائل ایپ نہیں۔
 - **مترادف الفاظ** ڈیٹابیس میں محفوظ ہیں مگر تلاش میں ابھی استعمال نہیں ہوتے۔
 - **`app.py` میں موضوع تبدیل کرنے کا بٹن** ابھی نہیں (منصوبہ)۔

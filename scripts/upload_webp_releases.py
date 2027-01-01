@@ -101,6 +101,15 @@ RELEASES = [
         "batches": [("mj_03_fiqh_usul", 12)],
         "held_batches": {},
     },
+    {
+        "tag": "mj-07-hadith-webps",
+        "title": "Maktaba Jibreel WebPs — 07_hadith (4/4 Complete, 68 Books)",
+        "notes": "Complete page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/07_hadith/maktaba/books/<slug>/pages/page-XXXX.webp) for all 4/4 batches of 07_hadith (68 books, 29,028 WebPs, ~2.72 GiB, ~465 MiB timeout-safe parts).",
+        "source_type": "maktaba_jibreel_category",
+        "category_slug": "07_hadith",
+        "batches": [("mj_07_hadith", 6)],
+        "held_batches": {},
+    },
 ]
 
 def now_iso():

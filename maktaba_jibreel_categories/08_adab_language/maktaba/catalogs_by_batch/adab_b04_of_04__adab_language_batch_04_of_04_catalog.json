@@ -1,0 +1,250 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "ADAB_LANGUAGE_BATCH_04_OF_04",
+  "category": "08_adab_language",
+  "generated_at": "2027-01-01T09:56:55Z",
+  "totals": {
+    "books_count": 4,
+    "total_pages": 981,
+    "total_text_pages": 979,
+    "total_blank_pages": 2,
+    "total_blocked_pages": 0,
+    "total_chars": 966007,
+    "total_toc_entries": 247,
+    "total_webp_bytes": 47591380
+  },
+  "books": [
+    {
+      "slug": "mj-4351-tust-grammar-english",
+      "mjbz_id": "4351",
+      "title_urdu": "تست و گرامر انگلیسی ۔ انگریزی گرائمر فارسی زبان میں",
+      "title_english": "Test and English Grammar (in Persian)",
+      "title_arabic": "تست و گرامر انگلیسی",
+      "title_roman_urdu": "Test o Grammar Englisi",
+      "author_urdu": "جواد عسکری",
+      "author_english": "Javad Askari",
+      "honorific_status": "unknown",
+      "publisher": "موسسه مطبوعاتی عطایی، تهران",
+      "category": "08_adab_language",
+      "language": "fa",
+      "direction": "rtl",
+      "page_count": 371,
+      "text_pages_count": 369,
+      "blank_pages_count": 2,
+      "blocked_pages_count": 0,
+      "text_char_count": 426501,
+      "toc_count": 65,
+      "page_offset": 0,
+      "total_webp_bytes": 18924464,
+      "source_url": "https://drive.google.com/file/d/11Op1ekJl_ZGqtWO7n2WqE-tIR4mB0vcw/view",
+      "edition_mismatch": false,
+      "webp_part": "part1-part3",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": 1,
+          "snippet": "تست\nو گرامر انگلیسی\nنگارش :\nجواد عسکری\nاستاد زبان انگلیسی\n\nبرای استفاده دانشجویان ، دانش آموزان و\nداوطلبان کنکور دانشگاهها و اعزام دانشجو بخارج\n\nبا تجدید نظر کامل و بانضمام\nچند نکته مهم گرامری و یک تست جامع انگلیسی\n\nمؤسسه مطبوعاتی عطائی\nتهران - خیابان ناصر خسرو تلفن ۳۱۲۴۲۴\nحق چاپ برای نویسنده کتاب م"
+        },
+        {
+          "page_number": 92,
+          "printed_page": 92,
+          "snippet": "زمان حال\nPresent tense\n\n۱ـ حال ساده  Simple present\nحال ساده را در موارد زیر بکار می برند .\nالف) برای نشان دادن عادتی و یا تکرار عملی در زمان حال بکار برده میشود در این حالت این زمان با قیدهای تکراری مانند:\nusually - sometimes - often - always - frequently\nو غیره و یا با قیدهای زمان که با every همرا"
+        },
+        {
+          "page_number": 185,
+          "printed_page": 185,
+          "snippet": "۱۸۵\tجملات شرطی\n\n15. If it hadn't been for her kindness, the sick man ................. discouraged.\na(would be) b(would have) c(would have become)\n16. The film will not begin, until everyone ................. .\na(arrived) b(has arrived) c(had arrived)\n17. If I knew her address, I ................. h"
+        },
+        {
+          "page_number": 278,
+          "printed_page": 278,
+          "snippet": "امتحان زبان کنکور سراسری دانشگاهها و\nمدارس عالی کشور\n(خرداد ۱۳۵۰ رشته ریاضی)\n\n1. Mehdi ……… to the hospital every morning .\n   1. go        2. goes\n   3. going        4. gone\n2. Mehdi works ……… 72 Shahreza street in Tehran .\n   1. by        2. in\n   3. at        4. of\n3. Mary did not know the ……… to "
+        },
+        {
+          "page_number": 371,
+          "printed_page": 371,
+          "snippet": "مصدر کامل | معنی | گذشته ساده | اسم مفعول\nshut | بستن | shut | shut\nsing | آواز خواندن | sang | sung\nsink | در آب فرو رفتن ـ غرق شدن | sank | sunk\nsit | نشستن | sat | sat\nsleep | خوابیدن | slept | slept\nslide | سریدن ـ سر خوردن | slid | slid\nsmell | بو کردن ـ بو دادن | smelt | smelt\nspeak | صحبت کرد"
+        }
+      ],
+      "webp_parts": [
+        "part1",
+        "part2",
+        "part3"
+      ]
+    },
+    {
+      "slug": "mj-4741-aasan-arbi-bol-chal",
+      "mjbz_id": "4741",
+      "title_urdu": "آسان عربی بول چال",
+      "title_english": "Easy Arabic Conversation (Aasan Arbi Bol Chal)",
+      "title_arabic": "آسان عربی بول چال",
+      "title_roman_urdu": "Aasan Arbi Bol Chal",
+      "author_urdu": "مولانا شاہد جاوید حفظہ اللہ",
+      "author_english": "Maulana Shahid Javed Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "مکتبۃ الحرمین، اردو بازار لاہور",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 121,
+      "text_pages_count": 121,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 153027,
+      "toc_count": 30,
+      "page_offset": 1,
+      "total_webp_bytes": 8099816,
+      "source_url": "https://drive.google.com/file/d/197l2VER65OxyRqxyssw03HRwA_9OVoze/view",
+      "edition_mismatch": false,
+      "webp_part": "part4-part5",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "تَعَلَّمُوا الْعَرَبِيَّةَ فَإِنَّهَا مِنْ دِينِكُمْ\n(حضرت عمر فاروق رضی اللہ عنہ)\nآسان عربی\nبَوْل چَال\nمدرسہ کی چار دیواری میں استعمال ہونے والے عربی جملوں کا مجموعہ\nمؤلف\nمولانا شاہد جاوید مدظلہ العالی\nمدرس مدرسۃ الحسنین فیصل آباد\nپسند فرمودہ\nحضرت مولانا طارق جمیل صاحب مدظلہ العالی\nمکتبۃ الحرمین"
+        },
+        {
+          "page_number": 30,
+          "printed_page": 29,
+          "snippet": "آسان عربی بول چال | ۲۹\nعِنْدَ الطَّبِیْبِ\nأُرِیْدُ أَنْ أُقَابِلَ الطَّبِیْبَ الْیَوْمَ. | آج میں ڈاکٹر سے ملنا چاہتا ہوں۔\nمَاذَا أَصَابَکَ؟ | آپ کو کیا ہوا ہے؟\nأَشْعُرُ بِالْبَرْدِ الشَّدِیْدِ وَأَشْعُرُ بِالتَّوَجُّعِ فِیْ جَمِیْعِ الْجَسَدِ. | مجھے سخت سردی لگ رہی ہے اور سارے جسم میں درد محسوس ہو"
+        },
+        {
+          "page_number": 60,
+          "printed_page": 59,
+          "snippet": "آسان عربی بول چال | ۵۹\n۴۷۰) ھُوَ مَعَنَا. | وہ ہمارے ساتھ ہے۔\n۴۷۱) لَمْ یَبْقَ شَیْءٌ. | کوئی چیز باقی نہیں رہی۔\n۴۷۲) لَدَیَّ إِخْتِیَارٌ. | مجھے اختیار ہے۔\n۴۷۳) أَمِنْ أَحَدٍ. | کیا کوئی ہے؟\n۴۷۴) أَلْقِ نَظْرَۃً. | تم ایک نظر ڈالو۔\n۴۷۵) نَسِیْتُ ھٰذَا الْأَمْرَ تَمَاماً. | میں یہ کام بالکل بھول گیا"
+        },
+        {
+          "page_number": 90,
+          "printed_page": 89,
+          "snippet": "آسان عربی بول چال | ۸۹\nوَقُوْرٌ فِی الْمَلَأِ شَکُوْرٌ فِی الْخَلاَ. | جلوت میں پروقار اور خلوت میں شکر گزار۔\nقَانِعٌ بِالرِّزْقِ، حَامِدٌ عَلَی الرَّخَاءِ، صَابِرٌ عَلَی الْبَلاَءِ. | رزق میں قناعت، خوشحالی میں حمد و ثناء اور مصیبت پر صبر کرنے والا۔\nلاَ یَتَّبِعُ مَا لَیْسَ لَهُ. | وہ ایسے کام میں "
+        },
+        {
+          "page_number": 121,
+          "printed_page": 120,
+          "snippet": "اَلْمَرْءُ مَعَ مَنْ أَحَبَّ\n(الحدیث)\nمسلک علماءِ دیوبند\nاور\nحبِّ رسول صلی اللہ علیہ وسلم\nافادات\nجامع شریعت و طریقت الحاج چشتی قادری\nمفتی اعظم ہند حضرت اقدس مولانا مفتی محمود حسن گنگوہی رحمۃ اللہ علیہ سہروردی نقشبندی\nمرتب\nحضرت مولانا محمد رحمت اللہ کشمیری حفظہ اللہ خلیفہ مجاز حضرت اقدس مفتی صاحب رحم"
+        }
+      ],
+      "webp_parts": [
+        "part4",
+        "part5"
+      ]
+    },
+    {
+      "slug": "mj-742-at-tareqa-tus-sahlah",
+      "mjbz_id": "742",
+      "title_urdu": "الطریقۃ السھلۃ لتعلم اللغۃ العربیۃ (عربی زبان سیکھنے کا آسان طرز)",
+      "title_english": "At-Tariqah as-Sahlah li-Ta'allum al-Lughah al-Arabiyyah (Easy Method to Learn Arabic)",
+      "title_arabic": "الطَّرِيقَةُ السَّهْلَةُ لِتَعَلُّمِ اللُّغَةِ الْعَرَبِيَّةِ",
+      "title_roman_urdu": "At-Tareqa tus Sahlah li-Ta'allum al-Lughah al-Arabiyyah",
+      "author_urdu": "مولانا خلیل الرحمن العمری حفظہ اللہ (نظر ثانی: مولانا شفیق احمد خان بستوی حفظہ اللہ)",
+      "author_english": "Maulana Khalil-ur-Rahman al-Umari Hafizahullah (Reviewed by Maulana Shafiq Ahmad Khan Bastawi Hafizahullah)",
+      "honorific_status": "living",
+      "publisher": "ادارہ النجاح، نارتھ ناظم آباد کراچی",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 96,
+      "text_pages_count": 96,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 84874,
+      "toc_count": 20,
+      "page_offset": 0,
+      "total_webp_bytes": 4702116,
+      "source_url": "https://drive.google.com/file/d/1KmozjHma3nBXCGtrDMVDAqH0FQv_teV6/view",
+      "edition_mismatch": false,
+      "webp_part": "part6",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": 1,
+          "snippet": "اَلطَّرِيْقَةُ السَّهْلَةُ\nلِتَعَلُّمِ اللُّغَةِ الْعَرَبِيَّةِ\nعربی زبان سیکھنے کا آسان طرز\n\nعربی زبان کے مفردات و مرکبات سکھانے والی بہترین اور دلچسپ کتاب جس میں استعمال ہونے والی تمام چیزوں کو تصاویر کی مدد سے نمایاں کیا گیا ہے۔\n\nنظر ثانی\nمولانا شفیق احمد خان بستوی\nمدیر جامعہ خدیجۃ الکبریٰ\n\nتقریظ"
+        },
+        {
+          "page_number": 24,
+          "printed_page": 24,
+          "snippet": "اَلطَّرِيْقَةُ السَّهْلَةُ | 24\nاَلدَّرْسُ السَّادِسُ (٦)\nتِلْكَ وہ (برائے واحد مؤنث)\n\nاسم اشارہ مؤنث کی دوسری قسم: (٢) دور کے لئے\nتعریف: تِلْكَ کے ذریعے کسی دور چیز کی طرف اشارہ کیا جاتا ہے اور یہ واحد مؤنث کے لئے استعمال ہوتا ہے، جیسے: تِلْكَ بِنْتٌ. (وہ ایک لڑکی ہے) تِلْكَ مِرْوَحَةٌ. (وہ ایک پنک"
+        },
+        {
+          "page_number": 48,
+          "printed_page": 48,
+          "snippet": "اَلطَّرِيْقَةُ السَّهْلَةُ | 48\nتمرین (٣٨)\nاردو میں ترجمہ کریں!\n| أَخُوْكَ صَدِيْقِيْ. | وَالِدِيْ إِمَامُ الْمَسْجِدِ. | هُوَ جَالِسٌ فِيْ غُرْفَتِهِ. |\n| مَكْتَبُهُ مَكْسُوْرٌ. | مِنْشَفَتُكَ فِيْ غُرْفَتِنَا. | قَرْيَتُهُ قَرِيْبَةٌ مِنْ قَرْيَتِنَا. |\n| أَخُوْهُ سَائِقُ الْحَافِلَةِ. | سَيَّارَة"
+        },
+        {
+          "page_number": 72,
+          "printed_page": 72,
+          "snippet": "اَلطَّرِيْقَةُ السَّهْلَةُ | 72\nاَلدَّرْسُ الثَّامِنَ عَشَرَ (١٨)\nاَلطُّلَّابُ جَالِسُوْنَ. (طلبہ بیٹھے ہوئے ہیں) اَلْمُدَرِّسُوْنَ حَاضِرُوْنَ. (اساتذہ حاضر ہیں)\nاَلْأَبْوَابُ مَفْتُوْحَةٌ. (دروازے کھلے ہوئے ہیں) اَلْبَنَاتُ وَاقِفَاتٌ. (لڑکیاں کھڑی ہیں)\n\nجمع دو سے زیادہ کو کہتے ہیں۔\nجمع کی تعریف: "
+        },
+        {
+          "page_number": 96,
+          "printed_page": 96,
+          "snippet": "مفرد | معنی | جمع || مفرد | معنی | جمع\nمُشَلَّحٌ | ڈریسنگ روم | || فِنَاءٌ | صحن | أَفْنِيَةٌ\nبَرَّادُ الْمَاءِ | کولر | بَرَّادَاتُ الْمَاءِ || مُوَظَّفٌ | ملازم | مُوَظَّفُوْنَ\nمِنْضَدَةٌ | ٹیبل | مَنَاضِدُ || كُلِّيَّةُ الطِّبِّ | میڈیکل کالج | كُلِّيَّاتُ الطِّبِّ\nشَهِيْرٌ | مشہور | || اَلْمَدْر"
+        }
+      ],
+      "webp_parts": [
+        "part6"
+      ]
+    },
+    {
+      "slug": "mj-749-jadeed-arabic-or-english-aesy-boliey",
+      "mjbz_id": "749",
+      "title_urdu": "جدید عربی اور انگلش ایسے بولیے",
+      "title_english": "How to Speak Modern Arabic and English (Jadeed Arabic aur English Aesy Boliey)",
+      "title_arabic": "جدید عربی اور انگلش ایسے بولیے",
+      "title_roman_urdu": "Jadeed Arabic aur English Aesy Boliey",
+      "author_urdu": "حضرت مولانا بدر الزماں قاسمی کیرانوی حفظہ اللہ",
+      "author_english": "Maulana Badr-uz-Zaman Qasmi Kairanwi Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "مکتبہ خدیجۃ الکبریٰ، اردو بازار کراچی",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 393,
+      "text_pages_count": 393,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 301605,
+      "toc_count": 132,
+      "page_offset": 1,
+      "total_webp_bytes": 15864984,
+      "source_url": "https://drive.google.com/file/d/1Kcb4jyF_6_X0f77M58dUVYyqinZkfxgK/view",
+      "edition_mismatch": false,
+      "webp_part": "part7-part9",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "snippet": "جَدِيدٌ\nعربی اور انگلش\nایسے بولیے\nArabic English\nمؤلف\nحضرت مولانا بدرالزماں قاسمی کیرانوی مدظلہ\nابن شیخ الادب حضرت مولانا وحید الزماں قاسمی کیرانوی\nمکتبہ حدیث الکبری"
+        },
+        {
+          "page_number": 98,
+          "printed_page": 97,
+          "snippet": "أَجْزَاءُ جِسْمِ الْإِنْسَانِ\nParts of human body\nانسانی جسم کے حصے\n\n| English | Urdu | Arabic |\n| --- | --- | --- |\n| Body | جسم | أَلْجِسْمُ |\n| Head | سر | أَلرَّأْسُ |\n| Hair | بال | أَلشَّعْرُ |\n| Forehead/brow | پیشانی | أَلْجَبْهَةُ |\n| Temple | کنپٹی | أَلصُّدْغُ |\n| Eyebrow | بھنویں | أَلْح"
+        },
+        {
+          "page_number": 196,
+          "printed_page": 195,
+          "snippet": "سَأَذْهَبُ إِلَى الْمَطَارِ. | I'll go to the airport. | میں ہوائی اڈے جاؤں گا۔\nلِمَاذَا ؟ | Why? | کیوں؟\nسَيَصِلُ إِبْنُ عَمِّي مَسَاءَ الْيَوْمِ مِنَ الْمَمْلَكَةِ الْعَرَبِيَّةِ السَّعُوْدِيَّةِ. | My cousin is coming this evening from Saudi Arabia. | میرا چچیرا بھائی آج شام کو سعودی عرب سے پہنچ "
+        },
+        {
+          "page_number": 294,
+          "printed_page": 293,
+          "snippet": "جَدَّةٌ مِنْ أُمٍّ | نانی | Maternal grandmother\nخَطِيْبٌ | منگیتر | Betrothed boy\nخَطِيْبَةٌ | منگیتر | Betrothed girl\nاَلْإِنْسَانُ وَحَيَاتُهُ\nThe man and his life\nانسان اور اس کی زندگی\nمُذَكَّرٌ | مذکر | Male\nرَضِيْعٌ | شیر خوار بچہ | Infant\nطِفْلٌ | بچہ | Child\nصَبِيٌّ | لڑکا | Boy\nفَتًى | نوجو"
+        },
+        {
+          "page_number": 393,
+          "printed_page": 392,
+          "snippet": "الکمالات الوحیدیہ\nشرحُ\nالمَقَامَاتِ الحَرِیْرِیَّہ\n\nافادات\nشیخ الادب حضرت مولانا وحیدُ الزّمان کیرانویؒ\nسابق معاون مہتمم دارالعلوم دیوبند\n\nترتیب\nمولانا قاری جمشید علی قاسمی مدظلہ\nاستاذ دارالعلوم دیوبند\n\nمکتبۃ الحدیث الکبریٰ\n17، شاہ زیب ٹیرس (کتاب مارکیٹ)، اُردو بازار،\nکراچی۔ فون: 2752007-021"
+        }
+      ],
+      "webp_parts": [
+        "part7",
+        "part8",
+        "part9"
+      ]
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": [],
+  "partial_recovered": []
+}

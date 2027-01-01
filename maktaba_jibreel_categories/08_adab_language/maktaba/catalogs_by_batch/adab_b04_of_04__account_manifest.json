@@ -1,0 +1,49 @@
+{
+  "batch_id": "ADAB_LANGUAGE_BATCH_04_OF_04",
+  "books": [
+    {
+      "slug": "mj-4351-tust-grammar-english",
+      "mjbz_id": "4351",
+      "pdf_filename": "TUST_GRAMMAR_ENGLISH.pdf",
+      "pdf_size_bytes": 7340396,
+      "actual_pages": 371,
+      "estimated_pages": 371,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/11Op1ekJl_ZGqtWO7n2WqE-tIR4mB0vcw/view",
+      "status": "downloaded_verified"
+    },
+    {
+      "slug": "mj-4741-aasan-arbi-bol-chal",
+      "mjbz_id": "4741",
+      "pdf_filename": "AASAN_ARBI_BOL_CHAL.pdf",
+      "pdf_size_bytes": 2112745,
+      "actual_pages": 121,
+      "estimated_pages": 121,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/197l2VER65OxyRqxyssw03HRwA_9OVoze/view",
+      "status": "downloaded_verified"
+    },
+    {
+      "slug": "mj-742-at-tareqa-tus-sahlah",
+      "mjbz_id": "742",
+      "pdf_filename": "AT_TAREQA_TUS_SAHLAH.pdf",
+      "pdf_size_bytes": 10940630,
+      "actual_pages": 96,
+      "estimated_pages": 96,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1KmozjHma3nBXCGtrDMVDAqH0FQv_teV6/view",
+      "status": "downloaded_verified"
+    },
+    {
+      "slug": "mj-749-jadeed-arabic-or-english-aesy-boliey",
+      "mjbz_id": "749",
+      "pdf_filename": "JADEED_ARABIC_OR_ENGLISH_AESY_BOLIEY.pdf",
+      "pdf_size_bytes": 19160313,
+      "actual_pages": 393,
+      "estimated_pages": 393,
+      "edition_mismatch": false,
+      "source_url": "https://drive.google.com/file/d/1Kcb4jyF_6_X0f77M58dUVYyqinZkfxgK/view",
+      "status": "downloaded_verified"
+    }
+  ]
+}
