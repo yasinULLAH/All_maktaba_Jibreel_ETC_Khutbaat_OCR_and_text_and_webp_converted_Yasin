@@ -453,7 +453,7 @@ Source (read-only): `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books
 
 **Completed / Extracted so far (2027-01-01 — 45/119 prompts clean, 47/119 extracted):**
 - **`02_quran_tafsir` (8/9 clean; B05 2 bad chunks):** 103 books, 54,069p, 120.06M chars, 12,673 TOC, 0 text errors.
-- **`03_fiqh_usul` (11/11 COMPLETE):** 196 books, 67,178p, 120.12M chars, 34,055 TOC, 0 text errors, 0 missing WebPs/TOC, 0 blocked (`75,235` WebPs / `5.85 GiB`).
+- **`03_fiqh_usul` (11/11 COMPLETE):** 196 books, 67,178p, 120.12M chars, 34,055 TOC, 0 text errors, 0 missing WebPs/TOC, 0 blocked (`mj-03-fiqh-usul-webps` released).
 - **`04_fatawa` (10/10 COMPLETE):** 113 books, 62,875p, 113.92M chars, 18,135 TOC, 0 text errors, 0 missing WebPs/TOC (`mj-04-fatawa-webps` released).
 - **`05_seerah` (6/7 clean; B04 1 bad chunk):** 89 books, 42,856p, 74.78M chars, 20,608 TOC, 0 text errors (`missing_some_webps: 1`).
 - **`07_hadith` (4/4 COMPLETE):** 68 books, 29,028p, 63.24M chars, 17,723 TOC, `issues={}` (`29,028` WebPs / `2.72 GiB`; `749` blocked).

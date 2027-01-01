@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "repository": "yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin",
-  "updated_at": "2027-01-01T10:21:11.590526+00:00",
+  "updated_at": "2027-01-01T10:37:33.691044+00:00",
   "policy": {
     "archive_format": "ZIP_STORED",
     "internal_path_template": "books/<slug>/pages/page-XXXX.webp",
@@ -477,7 +477,7 @@
     },
     "mj-03-fiqh-usul-webps": {
       "title": "Maktaba Jibreel WebPs — 03_fiqh_usul (11/11 Complete, 196 Books + 16 Partial Dirs)",
-      "status": "in_progress",
+      "status": "complete",
       "url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/tag/mj-03-fiqh-usul-webps",
       "batches_included": [
         "mj_03_fiqh_usul"
@@ -593,6 +593,16 @@
           "uploaded_at": "2027-01-01T10:21:08Z",
           "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part11_of_12.zip",
           "status": "uploaded"
+        },
+        "mj_03_fiqh_usul_webps_part12_of_12.zip": {
+          "batch_id": "mj_03_fiqh_usul",
+          "books": 15,
+          "webps": 5957,
+          "bytes": 569488678,
+          "sha256": "d55bcbb8f104a05ccbee914a92379f292761a218ca4a7afbc12b411032079c4a",
+          "uploaded_at": "2027-01-01T10:37:26Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-03-fiqh-usul-webps/mj_03_fiqh_usul_webps_part12_of_12.zip",
+          "status": "uploaded"
         }
       },
       "source_type": "maktaba_jibreel_category",
@@ -622,20 +632,25 @@
       "gib": 0.35,
       "note": "Both Track 3 OCR books complete; 5 Track 1 local Unicode books await PDF->WebP rendering"
     },
-    "03_fiqh_usul": {
+    "07_hadith": {
       "status": "ready_to_release",
-      "dirs_with_webps": 212,
-      "webps": 75235,
-      "gib": 5.85,
-      "note": "ALL 11/11 batches complete (196 complete books + 16 partial_recovered WebP dirs, 0 missing WebPs, 0 blocked); ~12 parts @ ~500 MiB"
+      "dirs_with_webps": 68,
+      "webps": 29028,
+      "gib": 2.72,
+      "note": "ALL 4/4 batches complete (68 books, 29,028 WebPs, issues={}; 749 blocked pages logged); 6 parts @ ~465 MiB (mj-07-hadith-webps)"
     },
-    "remaining_9_categories": {
+    "08_adab_language": {
+      "status": "partial_batches_01_to_03_pending",
+      "dirs_with_webps": 4,
+      "webps": 981,
+      "gib": 0.04,
+      "note": "Batch 04/04 complete (4 books, 981 WebPs, issues={}); awaiting Batches 01-03"
+    },
+    "remaining_7_categories": {
       "status": "pending_ocr_and_track1",
       "categories": [
         "01_dars_nizami",
         "06_periodicals",
-        "07_hadith",
-        "08_adab_language",
         "09_khatm_nubuwwat",
         "10_arabic_books",
         "11_history_travel",
