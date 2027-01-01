@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "repository": "yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin",
-  "updated_at": "2027-01-01T08:06:02.824927+00:00",
+  "updated_at": "2027-01-01T08:15:06.774099+00:00",
   "policy": {
     "archive_format": "ZIP_STORED",
     "internal_path_template": "books/<slug>/pages/page-XXXX.webp",
@@ -333,7 +333,7 @@
     },
     "mj-04-fatawa-webps": {
       "title": "Maktaba Jibreel WebPs — 04_fatawa (10/10 Complete, 113 Books + 10 Partial Dirs)",
-      "status": "in_progress",
+      "status": "complete",
       "url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/tag/mj-04-fatawa-webps",
       "batches_included": [
         "mj_04_fatawa"
@@ -458,6 +458,16 @@
           "sha256": "9bcc5d2d9d3c5c5de5750bb74243b32d3a95a8e5564f115e3f645d89e8c171dd",
           "uploaded_at": "2027-01-01T08:06:00Z",
           "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-04-fatawa-webps/mj_04_fatawa_webps_part12_of_13.zip",
+          "status": "uploaded"
+        },
+        "mj_04_fatawa_webps_part13_of_13.zip": {
+          "batch_id": "mj_04_fatawa",
+          "books": 12,
+          "webps": 5889,
+          "bytes": 530995612,
+          "sha256": "20a5c2341b33ab169b782d3adc0b7892548309e62b3b87d7c5b695a841d52dfc",
+          "uploaded_at": "2027-01-01T08:14:59Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-04-fatawa-webps/mj_04_fatawa_webps_part13_of_13.zip",
           "status": "uploaded"
         }
       },
