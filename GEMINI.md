@@ -167,7 +167,7 @@ SELECT slug, title_urdu, title_english FROM toc_fts WHERE toc_fts MATCH 'sabr' L
 ## 8. GitHub Repository, `.gitignore` & Release Policy
 - **Public Repo:** `https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin`
 - **Branch:** `main` (initialized & pushed on 2026-12-31 at `31e504a9` — **2,439 tracked files**, `1,063.37 MB` raw; largest file `maktaba/toc_index.json` at `27.33 MB`).
-- **Tracked in Git:** Code, scripts, prompts, `remaining_5_prompts/`, reports, catalogs, TOC indexes, `maktaba/books/*/book.json`, `full_text.txt`, `pages_meta.json`, `cover.webp` (637 covers), and `maktaba_jibreel_categories/` scaffolds/plans/prompts/scripts.
+- **Tracked in Git:** Code, scripts, prompts, `remaining_5_prompts/`, reports, catalogs, TOC indexes, `maktaba/books/*/book.json`, `full_text.txt`, `pages_meta.json`, `cover.webp` (704 books), and `maktaba_jibreel_categories/` scaffolds/plans/prompts/scripts.
 - **Ignored in `.gitignore` (local or GitHub Releases only):** `results/`, `*.zip`, `*.7z`, `*.rar`, `*.tar`, `*.tar.gz`, `*.crdownload`, `*.part`, `*.tmp`, `*.pdf`, `*.mjbz`, `*.sqlite*`, `*.db*` (`db/maktaba.sqlite` = `1.77 GB`), `**/pages/*.webp`, `**/pages/*.jpg`, `**/pages/*.jpeg`, `**/pages/*.png` (`144,197` page WebPs = `19.18 GB`), `__pycache__/`, `*.pyc`, `*.pyo`, `.DS_Store`, `Thumbs.db`.
 - **Small-Batch Push Lesson (HTTP 408 avoidance):** Large single pushes (`>70 MB` packed) can hit HTTP 408 timeouts on this connection (especially when setting a huge `http.postBuffer`). Commit & push large updates in smaller batches (`~18 MB` raw images or `~65 MB` raw text ≈ `15–20 MB` packed) using:
   ```powershell

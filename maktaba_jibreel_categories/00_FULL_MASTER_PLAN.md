@@ -14,7 +14,7 @@
 
 ## 1. Purpose & Core Strategy
 
-Expand the **Maktaba v2.0** canonical library beyond the existing **0Khutbat** project (637 extracted books + pending `wave03_account_3` / `Account_4` / `Account_5B` / `Account_5C`) to cover **every remaining book** in `Maktaba Jibreel` (**5,181 `.mjbz` SQLite books**), using the fastest and cleanest two-track workflow:
+Expand the **Maktaba v2.0** canonical library beyond the existing **0Khutbat** project (704 extracted books as of 2027-01-01, with 4 corrupt download chunks awaiting replacement) to cover **every remaining book** in `Maktaba Jibreel` (**5,181 `.mjbz` SQLite books**), using the fastest and cleanest two-track workflow:
 
 1. **Skip duplicates:** **751** books already covered by `0Khutbat` (`750` in `اصلاحی کتب`, `1` in `سیرت`) are excluded from this expansion.
 2. **Track 1 — Local Fast Track (`unicode_local`, ZERO Gemini OCR):** Books that **already have real full Unicode text** in `.mjbz` are extracted **locally in Python** in minutes (no Gemini tokens wasted!). Where a PDF exists, download it from Google Drive and render **safe-margin auto-cropped, web-optimized WebPs** locally.

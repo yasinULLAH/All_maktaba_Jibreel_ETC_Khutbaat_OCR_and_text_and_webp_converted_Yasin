@@ -1,7 +1,7 @@
 # 📚 Maktaba v2.0 — Digital Islamic Library, Reader App & Digitization Pipeline
 
 > **English + اردو — Complete Documentation (مکمل دستاویز)**
-> Snapshot date: **31 December 2026** · Status: **Work in progress** (more books and data are being added)
+> Snapshot date: **1 January 2027** · Status: **Work in progress** (more books and data are being added)
 > Owner: **Yasin Ullah** · Bannu Software Solutions
 
 ---
@@ -19,7 +19,7 @@
 7. [Reader App API Reference](#7-reader-app-api-reference)
 8. [Database (SQLite + FTS5)](#8-database-sqlite--fts5)
 9. [Data Pipeline & Scripts](#9-data-pipeline--scripts)
-10. [Batch Status (17 Batches)](#10-batch-status-17-batches)
+10. [Batch Status (18 Batches)](#10-batch-status-18-batches)
 11. [Maktaba Jibreel Full-Library Expansion](#11-maktaba-jibreel-full-library-expansion)
 12. [Content Quality & Domain Rules](#12-content-quality--domain-rules)
 13. [Reports & Audit Outputs](#13-reports--audit-outputs)
@@ -40,7 +40,7 @@
 7. [ایپ کے API کی تفصیل](#اردو-7--ایپ-کے-api-کی-تفصیل)
 8. [ڈیٹابیس (SQLite + FTS5)](#اردو-8--ڈیٹابیس-sqlite--fts5)
 9. [ڈیٹا پائپ لائن اور اسکرپٹس](#اردو-9--ڈیٹا-پائپ-لائن-اور-اسکرپٹس)
-10. [بیچ کی صورتحال (17 بیچ)](#اردو-10--بیچ-کی-صورتحال-17-بیچ)
+10. [بیچ کی صورتحال (18 بیچ)](#اردو-10--بیچ-کی-صورتحال-18-بیچ)
 11. [مکتبہ جبرئیل مکمل لائبریری توسیع](#اردو-11--مکتبہ-جبرئیل-مکمل-لائبریری-توسیع)
 12. [معیار اور شرعی اصول](#اردو-12--معیار-اور-شرعی-اصول)
 13. [رپورٹس اور آڈٹ](#اردو-13--رپورٹس-اور-آڈٹ)
@@ -68,7 +68,7 @@
 
 **Purpose in one line:** Turn thousands of scanned Urdu/Arabic Islamic books into one fast, searchable, self-contained digital library that works fully offline in any browser, with honest quality reporting and no data loss.
 
-> The project is a **work in progress**. More volumes and batch results are arriving continuously. Numbers in this README are a snapshot of **31 December 2026**.
+> The project is a **work in progress**. More volumes and batch results are arriving continuously. Numbers in this README are a snapshot of **1 January 2027**.
 
 ---
 
@@ -78,28 +78,29 @@
 
 | Metric | Value |
 |---|---:|
-| Books | **637** |
-| Total pages | **153,501** |
-| Pages with transcribed text | **151,722** |
-| Pages marked blank | **593** |
-| Page scan images (WebP) | **143,613** |
-| Total WebP size | **18.64 GB** |
-| Total Unicode characters | **230,349,108** |
-| Core TOC entries (4-language) | **67,265** |
+| Books | **704** |
+| Total pages | **176,305** |
+| Pages with transcribed text | **174,007** |
+| Pages marked blank | **713** |
+| Page scan images (WebP) | **167,867** |
+| Total WebP size | **21.98 GB** |
+| Total Unicode characters | **267,364,845** |
+| Core TOC entries (4-language) | **75,182** |
 | Extra TOC entries (supplemental) | **5,544** |
-| Authors (deduplicated records) | **83** |
-| Series | **37** |
+| Authors (deduplicated records) | **104** |
+| Series | **56** |
 | Publishers | **17** |
 | Categories | **28** |
-| Languages | Urdu: 636 · Arabic: 1 (all RTL) |
-| Books with complete page scans | **617** |
-| Books missing page scans | **20** |
-| Logged exclusions | **76** |
-| Audit errors | **20** (`missing_all_webps`) |
-| Audit warnings | **39** (`empty_unmarked_pages` 38, `watermark_remaining` 1) |
+| Languages | Urdu: 703 · Arabic: 1 (all RTL) |
+| Books with complete page scans | **680** |
+| Books missing page scans | **24** (15 `missing_all_webps`, 9 `missing_some_webps`) |
+| Logged exclusions | **78** |
+| Audit errors | **24** (`missing_all_webps` 15, `missing_some_webps` 9) |
+| Audit warnings | **48** (`empty_unmarked_pages` 48) |
+| Audit info | **3** (`no_toc` 3) |
 | Search synonym groups / terms | **280 / 732** |
 | Schema version | **2.0** |
-| DB build time | 2026-12-30T09:41:22 UTC |
+| DB build time | 2026-12-31T05:01:22 UTC (`2,052.39 MiB`) |
 
 ### Library Quality (from `reports/audit_report.json`)
 
@@ -121,11 +122,12 @@
 | Track 3 — pages | **794,823** |
 | Ready-to-paste OCR prompt files | **119** |
 | Category folders | **16** |
-| Track 1 text extracted so far | `16_lughat_dictionaries` — 5 books, 5,170 pages, 12,405,907 chars, 21,227 TOC, 0 text errors |
+| Track 3 prompts completed | **29 / 119 clean** (**31 / 119 extracted**) |
+| Categories completed / near-complete | `04_fatawa` (10/10, 113 books), `12_islahi_remaining` (3/3, 72 books), `15_aqeedah_kalam` (1/1, 7 books), `16_lughat_dictionaries` (Track 1 + 3, 7 books), `02_quran_tafsir` (8/9 clean, 103 books), `05_seerah` (6/7 clean, 89 books) |
 
-### Pending Incoming Files (`results/`, as of 2026-12-31)
+### Partially Corrupt Downloads (`results/`, as of 2027-01-01)
 
-`results/` contains incoming Gemini ZIP archives waiting for the extract → audit → build pipeline, including: `REMAIN_ACC1_W03A3_P1` (18 vols, 8,456 pages), `REMAIN_ACC3_W03A3_P3` (12 books), Wave 03 Account 3 Part 2 (7 series, 15 vols), `REMAIN_ACC4_Missing_WebPs_20_Books`, `REMAIN_ACC5C_23_FOUND_PDFS` (22 books), and `02 Quran & Tafsir` batches 01, 03, 04, 05. A `*.crdownload` file may still be downloading; it is ignored by the pipeline.
+All **14** verified-clean newly extracted ZIPs were automatically deleted after audit (`6.66 GB` freed; `534.05 GB` free on `C:\`). Only **5** partially corrupt archives remain awaiting re-download: `REMAIN_ACC1_W03A3_P1` (29 zeroed nested ZIPs), `Wave 03 Account 3 Part 2` (2 corrupt chunks), `REMAIN_ACC4_Missing_WebPs_20_Books` (parts `01/02/03/04/06/08` zeroed; 15 books), `02_quran_tafsir` Batch `05` of `09` (2 corrupt chunks), and `05_seerah` Batch `04` of `07` (1 corrupt chunk: `webps_part053.zip`).
 
 ---
 
@@ -218,16 +220,16 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 ├── remaining_5_prompts/                    # 7 follow-up prompts (wave03_acc3 parts, missing WebPs, acc5B/5C)
 ├── results/                                # Incoming ZIP drop folder (gitignored; delete after verified extraction)
 ├── db/
-│   └── maktaba.sqlite                      # Normalized SQLite + FTS5 database (~1.86 GB)
+│   └── maktaba.sqlite                      # Normalized SQLite + FTS5 database (~2.05 GB)
 ├── maktaba/                                # Canonical extracted library
-│   ├── catalog.json                        # Unified master catalog of all 637 books
-│   ├── toc_index.json                      # Unified 4-language TOC index (67,265 entries)
-│   ├── excluded_log.json                   # Consolidated exclusion log (76 items)
+│   ├── catalog.json                        # Unified master catalog of all 704 books
+│   ├── toc_index.json                      # Unified 4-language TOC index (75,182 entries)
+│   ├── excluded_log.json                   # Consolidated exclusion log (78 items)
 │   ├── batch_registry.json                 # Maps every book slug → source batch_id
 │   ├── catalogs_by_batch/                  # Original per-batch catalog/toc/manifest JSONs
 │   ├── extra_sources/                      # extra_toc_index.json, search_synonyms.json
 │   ├── remediation_archive/                # Recovered patches, edition-mismatch WebPs, manifests
-│   └── books/<slug>/                       # One folder per book (637 folders)
+│   └── books/<slug>/                       # One folder per book (704 folders)
 │       ├── book.json                       # Schema v2.0 metadata, TOC, per-page OCR text
 │       ├── full_text.txt                   # Plain UTF-8 page-marked text
 │       ├── cover.webp                      # Cover image (max 700px)
@@ -235,6 +237,7 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 │       └── pages/page-0001.webp ...        # Auto-cropped page scans (max 1280px)
 ├── reports/
 │   ├── audit_report.json                   # Full integrity/quality audit output
+│   ├── github_releases_progress.json       # Live tracker of uploaded/held GitHub Release WebP assets & SHA-256
 │   ├── empty_pages_ranges.json             # PDF page ranges of unmarked empty pages
 │   ├── new_batches_issues_2026-12-30.txt   # Supplemental issue tracker
 │   ├── remain_acc5a_sources.json           # Source verification data
@@ -243,7 +246,10 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 │   ├── extract_and_organize.py             # Extracts standard & nested ZIPs from results/
 │   ├── apply_remediation.py                # Applies repair patches (text/WebPs)
 │   ├── audit_library.py                    # Validates JSON/WebPs/OCR/watermarks; rebuilds unified JSONs
-│   └── build_sqlite.py                     # Rebuilds db/maktaba.sqlite with FTS5 indexes & views
+│   ├── build_sqlite.py                     # Rebuilds db/maktaba.sqlite with FTS5 indexes & views
+│   ├── upload_webp_releases.py             # Packs ZIP_STORED WebPs & uploads Releases via curl.exe
+│   ├── sync_gdrive_ci.py                   # Incremental Google Drive backup/mirror script (manual GH Action)
+│   └── sync_kaggle_ci.py                   # Incremental Kaggle dataset sync script (manual GH Action)
 └── maktaba_jibreel_categories/             # Full-library expansion (16 categories, 4,430 books)
     ├── 00_FULL_MASTER_PLAN.md              # Master plan & handover guide
     ├── 00_MASTER_EXECUTION_SCHEDULE.md     # Category schedule table
@@ -314,13 +320,13 @@ Path: `db/maktaba.sqlite` (single portable file, `journal_mode = DELETE`, `ANALY
 | `authors` | Deduplicated scholars with `honorific_status` (`living`/`deceased`/`unknown`), Urdu & English honorifics |
 | `categories` | 28 normalized categories (e.g., Tasawwuf & Islah, Fiqh & Ethics, Dawah & Tableegh) |
 | `publishers` | 17 normalized publishers |
-| `series` | 37 series (multi-volume sets) with slug, titles, author |
-| `books` | 637 rows: slug, FKs, 4-language titles, subtitles, descriptions, language, direction, counts, flags (`has_cover`, `has_full_text`, `has_all_webps`), `rel_dir`, raw metadata JSON |
+| `series` | 56 series (multi-volume sets) with slug, titles, author |
+| `books` | 704 rows: slug, FKs, 4-language titles, subtitles, descriptions, language, direction, counts, flags (`has_cover`, `has_full_text`, `has_all_webps`), `rel_dir`, raw metadata JSON |
 | `book_pages` | One row per page: page_number, printed_page, image_path, dimensions, size, text_source, is_blank, blank_reason, char_count, full text |
 | `toc_entries` | Hierarchical 4-language TOC: parent_id, level, entry_type, sort_order, printed_page, pdf_page, image_path, source |
 | `extra_toc_entries` | Supplemental headings from other sources (5,544 rows) |
 | `synonym_groups` / `synonym_terms` | 280 Urdu synonym groups / 732 terms (normalized forms) stored for query expansion |
-| `excluded_items` | 76 excluded books with `category_code`, reason, page counts, source URL, raw JSON |
+| `excluded_items` | 78 excluded books with `category_code`, reason, page counts, source URL, raw JSON |
 | `audit_issues` | Persisted audit findings (`error` / `warning` / `info`) keyed by book & batch |
 
 ### FTS5 Tables
@@ -332,7 +338,7 @@ Path: `db/maktaba.sqlite` (single portable file, `journal_mode = DELETE`, `ANALY
 - `v_books_full` — full joined book catalog (author, series, category, publisher, batch, counts, flags, webp MB).
 - `v_batch_summary` — per-batch progress with `webp_gb`.
 - `v_library_stats` — single-row KPI summary (used by the app header).
-- `v_books_needing_attention` — books missing WebPs/covers/full text or carrying error/warning issues (59 rows).
+- `v_books_needing_attention` — books missing WebPs/covers/full text or carrying error/warning issues (70 rows).
 
 ### Quick Query Examples
 
@@ -383,13 +389,13 @@ python app.py
 
 ---
 
-## 10. Batch Status (17 Batches)
+## 10. Batch Status (18 Batches)
 
 | Batch ID | Wave | Assigned | Extracted | Pages | TOC | WebP GB | Missing WebPs | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | `peerzulfiqar_90` | 0 | 90 | 90 | 20,546 | 17,184 | 1.481 | 0 | Complete |
 | `wave01_account_1` | 1 | 38 | 38 | 14,657 | 404 | 2.233 | 0 | Complete |
-| `wave01_account_2` | 1 | 34 | 34 | 11,816 | 14,967 | 1.826 | 1 | Complete |
+| `wave01_account_2` | 1 | 34 | 34 | 11,816 | 14,967 | 1.826 | 1 | Almost Complete |
 | `wave01_account_3` | 1 | 30 | 30 | 9,184 | 460 | 0.975 | 0 | Complete |
 | `wave01_account_4` | 1 | 30 | 20 | 10,106 | 239 | 1.475 | 4 | Partial (10 excluded) |
 | `wave02_account_1` | 2 | 34 | 34 | 4,366 | 4,657 | 0.686 | 0 | Complete |
@@ -398,16 +404,17 @@ python app.py
 | `wave02_account_4` | 2 | 23 | 23 | 6,429 | 354 | 0.838 | 0 | Complete (3 excluded) |
 | `wave03_account_1` | 3 | 24 | 24 | 10,514 | 704 | 1.326 | 0 | Complete |
 | `wave03_account_2` | 3 | 27 | 27 | 11,678 | 7,284 | 1.557 | 0 | Complete (3 excluded) |
-| `wave03_account_3` | 3 | 47 | 0 | 0 | 0 | 0.000 | 0 | **Pending** (incoming ZIPs in `results/`) |
-| `wave03_account_4` | 3 | 18 | 15 | 7,410 | 3,274 | 0.003 | 15 | Partial — text/TOC only, no page scans |
+| `wave03_account_3` | 3 | 47 | 45 | 19,520 | 5,292 | 2.545 | 9 | Partial (2 excluded; corrupt download chunks) |
+| `wave03_account_4` | 3 | 18 | 15 | 7,410 | 3,274 | 0.514 | 10 | Partial (4 excluded; 5/15 got full WebPs) |
 | `wave04_account_1` | 4 | 77 | 48 | 4,426 | 1,282 | 0.627 | 0 | Partial (29 excluded) |
 | `wave04_account_2` | 4 | 76 | 72 | 9,902 | 6,029 | 1.547 | 0 | Partial (4 excluded) |
 | `wave04_account_3` | 4 | 76 | 59 | 6,647 | 3,508 | 0.934 | 0 | Partial (17 excluded) |
 | `wave04_account_4` | 4 | 76 | 70 | 7,267 | 4,400 | 0.985 | 0 | Partial (6 excluded) |
+| `remain_acc5c` | 5 | 23 | 22 | 3,284 | 2,625 | 0.280 | 0 | Almost Complete (3 missing TOC) |
 
-**Exclusions (76):** `pdf_not_found` 32, `copyright_filter_blocked` 22, `unicode_only_no_pdf` 11, `other` 6, `not_applicable_or_absent` 3, `source_server_error` 1, `deferred_size_limit` 1.
+**Exclusions (78):** `pdf_not_found` 32, `copyright_filter_blocked` 22, `unicode_only_no_pdf` 11, `other` 8, `not_applicable_or_absent` 3, `source_server_error` 1, `deferred_size_limit` 1.
 
-**20 books missing page scans:** 15 in `wave03_account_4`, 4 `kaleed-e-masnavi` volumes in `wave01_account_4`, and `malfoozat-e-hakeem-ul-ummat-vol-30` in `wave01_account_2`.
+**24 books missing some/all page scans:** 10 in `wave03_account_4` (corrupt `REMAIN_ACC4` parts `03/04/06/08`), 9 in `wave03_account_3` (corrupt chunks in `REMAIN_ACC1` and `Part 2`), 4 `kaleed-e-masnavi` volumes in `wave01_account_4`, and `malfoozat-e-hakeem-ul-ummat-vol-30` in `wave01_account_2`.
 
 ---
 
@@ -444,7 +451,13 @@ Source (read-only): `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books
 
 **Execution:** P1 (41 prompts) → P2 (19 prompts) → P3 (59 prompts). Track 1 local extraction can be run for all categories anytime.
 
-**Smoke test passed:** `16_lughat_dictionaries` — 5 books, 5,170 pages, 5,023 text pages, 147 blank pages, 12,405,907 chars, 21,227 TOC entries, 0 encoding errors; only `missing_all_webps` flags pending PDF download + render.
+**Completed / Extracted so far (2027-01-01 — 29/119 prompts clean, 31/119 extracted):**
+- **`02_quran_tafsir` (8/9 clean; B05 2 bad chunks):** 103 books, 54,069p, 120.06M chars, 12,673 TOC, 0 text errors.
+- **`04_fatawa` (10/10 COMPLETE):** 113 books, 62,875p, 113.92M chars, 18,135 TOC, 0 text errors, 0 missing WebPs/TOC.
+- **`05_seerah` (6/7 clean; B04 1 bad chunk):** 89 books, 42,856p, 74.78M chars, 20,608 TOC, 0 text errors (`missing_some_webps: 1`).
+- **`12_islahi_remaining` (3/3 COMPLETE):** 72 books, 14,158p, 22.02M chars, 4,871 TOC, 0 text errors (`missing_some_webps: 2`).
+- **`15_aqeedah_kalam` (1/1 COMPLETE):** 7 books, 2,414p, 3.59M chars, 923 TOC (`issues={}`).
+- **`16_lughat_dictionaries` (Track 1 + Track 3 COMPLETE):** 7 books, 7,811p, 22.65M chars, 21,337 TOC, 0 text errors (5 Track 1 await WebPs; both Track 3 OCR complete).
 
 **Disk estimate:** ~85–105 GB total for all WebPs across both tracks (C: had 564.87 GB free at planning).
 
@@ -487,9 +500,10 @@ Never modify or delete these read-only external sources: `C:\phpserver\www\PeerZ
 | `reports/new_batches_issues_2026-12-30.txt` | Supplemental issues (wave03_account_2, wave04_account_3, wave04_account_4) |
 | `reports/REMAIN_ACC5A_Summary_Report.md` | Verification of 47 titles: 23 `pdf_found`, 17 `unicode_only`, 4 `not_found`, 3 `server_error` |
 | `reports/remain_acc5a_sources.json` | Source links/status details for that verification |
-| `maktaba/catalog.json` | Unified catalog: totals + `batches` + 637 `books` entries |
-| `maktaba/toc_index.json` | All 67,265 TOC entries with slug, order, level, 4-language titles, printed/pdf pages |
-| `maktaba/excluded_log.json` | 76 exclusions with reasons and categories |
+| `reports/github_releases_progress.json` | Live tracker of uploaded/held GitHub Release WebP assets, sizes, SHA-256 & URLs |
+| `maktaba/catalog.json` | Unified catalog: totals + `batches` + 704 `books` entries |
+| `maktaba/toc_index.json` | All 75,182 TOC entries with slug, order, level, 4-language titles, printed/pdf pages |
+| `maktaba/excluded_log.json` | 78 exclusions with reasons and categories |
 | `maktaba/remediation_archive/` | Recovered text (`section_a_recovered/`), edition-mismatch WebPs (`webps_edition_mismatch/`), manifests, section fixes |
 | `<category>/reports/audit_report.json` | Per-category audit for Maktaba Jibreel expansion |
 
@@ -510,8 +524,8 @@ Never modify or delete these read-only external sources: `C:\phpserver\www\PeerZ
 ## 15. Known Limitations & Pending Work
 
 - **Work in progress:** more books arrive in batches; numbers will grow.
-- **Pending:** `wave03_account_3` (47 books) not yet extracted; 20 books missing page scans; `wave03_account_4` webps deferred; new `results/` ZIPs awaiting pipeline.
-- **Maktaba Jibreel:** only `16_lughat_dictionaries` Track 1 text extracted; remaining 15 categories' Track 1, all PDF WebP rendering, and all 119 Track 3 OCR prompts still to run.
+- **Pending:** 24 books missing some/all page scans (all caused by the 4 corrupt main-Maktaba download chunks in `results/`); `remain_acc5c` has 3 books missing TOC.
+- **Maktaba Jibreel:** 29/119 prompts clean (31/119 extracted) across 6 categories; 10 remaining categories' OCR prompts, 15 remaining categories' Track 1 Unicode extraction, all Track 1 PDF WebP rendering, and corrupt-chunk fixes (`02_quran_tafsir` B05, `05_seerah` B04) still pending.
 - **Single-user local app:** no login, no user roles, no write operations from the UI, no cloud sync, no mobile app.
 - **Search synonyms** (`synonym_groups`/`synonym_terms`) are stored in DB but not yet applied at query time.
 - **No unified category switcher** in `app.py` yet (planned).
@@ -608,7 +622,7 @@ This app, its data and OCR text are provided **"AS IS"** without warranty of any
 
 **ایک جملے میں مقصد:** ہزاروں اسکین شدہ اردو/عربی اسلامی کتابوں کو ایک تیز، تلاش کے قابل، خود کفیل ڈیجیٹل کتب خانے میں بدلنا جو کسی بھی براؤزر میں مکمل آف لائن چلے، ایماندارانہ معیار رپورٹ دے، اور کسی داده کا نقصان نہ ہو۔
 
-> یہ منصوبہ **زیرِ تعمیر** ہے۔ مزید جلدیں اور بیچ مسلسل آ رہے ہیں۔ اس README کے اعداد **31 دسمبر 2026** کے ہیں۔
+> یہ منصوبہ **زیرِ تعمیر** ہے۔ مزید جلدیں اور بیچ مسلسل آ رہے ہیں۔ اس README کے اعداد **1 جنوری 2027** کے ہیں۔
 
 ---
 
@@ -618,28 +632,29 @@ This app, its data and OCR text are provided **"AS IS"** without warranty of any
 
 | پیمانہ | مقدار |
 |---|---:|
-| کتابیں | **637** |
-| کل صفحات | **153,501** |
-| متن والے صفحات | **151,722** |
-| خالی نشان زدہ صفحات | **593** |
-| صفحہ اسکین تصاویر (WebP) | **143,613** |
-| کل WebP حجم | **18.64 GB** |
-| کل یونیکوڈ حروف | **230,349,108** |
-| اصل فہرستِ مضامین اندراجات | **67,265** |
+| کتابیں | **704** |
+| کل صفحات | **176,305** |
+| متن والے صفحات | **174,007** |
+| خالی نشان زدہ صفحات | **713** |
+| صفحہ اسکین تصاویر (WebP) | **167,867** |
+| کل WebP حجم | **21.98 GB** |
+| کل یونیکوڈ حروف | **267,364,845** |
+| اصل فہرستِ مضامین اندراجات | **75,182** |
 | اضافی فہرست اندراجات | **5,544** |
-| مصنفین (الگ ریکارڈ) | **83** |
-| سلسلے | **37** |
+| مصنفین (الگ ریکارڈ) | **104** |
+| سلسلے | **56** |
 | ناشرین | **17** |
 | موضوعات | **28** |
-| زبانیں | اردو: 636 · عربی: 1 (سب دائیں سے بائیں) |
-| مکمل اسکین والی کتابیں | **617** |
-| اسکین سے محروم کتابیں | **20** |
-| ریکارڈ شدہ خارج کتابیں | **76** |
-| آڈٹ خرابیاں | **20** (`missing_all_webps`) |
-| آڈٹ انتباہات | **39** (`empty_unmarked_pages` 38، `watermark_remaining` 1) |
+| زبانیں | اردو: 703 · عربی: 1 (سب دائیں سے بائیں) |
+| مکمل اسکین والی کتابیں | **680** |
+| اسکین سے محروم کتابیں | **24** (`missing_all_webps` 15، `missing_some_webps` 9) |
+| ریکارڈ شدہ خارج کتابیں | **78** |
+| آڈٹ خرابیاں | **24** (`missing_all_webps` 15، `missing_some_webps` 9) |
+| آڈٹ انتباہات | **48** (`empty_unmarked_pages` 48) |
+| آڈٹ معلومات | **3** (`no_toc` 3) |
 | تلاش کے مترادف گروہ / الفاظ | **280 / 732** |
 | اسکیما ورژن | **2.0** |
-| ڈیٹابیس بننے کا وقت | 2026-12-30 09:41 UTC |
+| ڈیٹابیس بننے کا وقت | 2026-12-31 05:01 UTC (`2,052.39 MiB`) |
 
 ### معیار (`reports/audit_report.json` سے)
 
@@ -661,11 +676,12 @@ This app, its data and OCR text are provided **"AS IS"** without warranty of any
 | ٹریک 3 — صفحات | **794,823** |
 | تیار OCR پرامپٹ فائلیں | **119** |
 | موضوعاتی فولڈرز | **16** |
-| اب تک ٹریک 1 متن | `16_lughat_dictionaries` — 5 کتابیں، 5,170 صفحات، 12,405,907 حروف، 21,227 فہرست اندراجات، 0 خامیاں |
+| ٹریک 3 پرامپٹس مکمل | **29 / 119 صاف** (**31 / 119 نکلے ہوئے**) |
+| مکمل / تقریباً مکمل موضوعات | `04_fatawa` (10/10، 113 کتابیں)، `12_islahi_remaining` (3/3، 72 کتابیں)، `15_aqeedah_kalam` (1/1، 7 کتابیں)، `16_lughat_dictionaries` (ٹریک 1 + 3، 7 کتابیں)، `02_quran_tafsir` (8/9 صاف، 103 کتابیں)، `05_seerah` (6/7 صاف، 89 کتابیں) |
 
-### آنے والی فائلیں (`results/`، 31 دسمبر 2026 تک)
+### جزوی طور پر خراب ڈاؤن لوڈز (`results/`، 1 جنوری 2027 تک)
 
-`results/` میں آنے والی Gemini ZIP فائلیں پڑی ہیں جو ابھی extract → audit → build عمل سے گزرنی ہیں، مثلاً: `REMAIN_ACC1_W03A3_P1` (18 جلدیں، 8,456 صفحات)، `REMAIN_ACC3_W03A3_P3` (12 کتابیں)، Wave 03 Account 3 Part 2 (7 سلسلے، 15 جلدیں)، `REMAIN_ACC4_Missing_WebPs_20_Books`، `REMAIN_ACC5C_23_FOUND_PDFS` (22 کتابیں)، اور `02 Quran & Tafsir` بیچ 01، 03، 04، 05۔ کوئی `*.crdownload` فائل ابھی ڈاؤن لوڈ ہو رہی ہو تو پائپ لائن اسے نظر انداز کرتی ہے۔
+آڈٹ کے بعد **14** صاف ZIP فائلیں خود بخود حذف کر دی گئیں (`6.66 GB` جگہ خالی ہوئی؛ `C:\` پر `534.05 GB` خالی)۔ صرف **5** جزوی خراب فائلیں دوبارہ ڈاؤن لوڈ کے لیے باقی ہیں: `REMAIN_ACC1_W03A3_P1`، `Wave 03 Account 3 Part 2`، `REMAIN_ACC4_Missing_WebPs_20_Books`، `02_quran_tafsir` بیچ `05`، اور `05_seerah` بیچ `04`۔
 
 ---
 
@@ -755,16 +771,16 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 ├── prompts/                        # 16 ویو/اکاؤنٹ Gemini پرامپٹس
 ├── remaining_5_prompts/            # 7 اضافی پرامپٹس
 ├── results/                        # آنے والی ZIP فائلیں (چیک کے بعد حذف کریں)
-├── db/maktaba.sqlite               # مکمل تلاش والا ڈیٹابیس (~1.86 GB)
+├── db/maktaba.sqlite               # مکمل تلاش والا ڈیٹابیس (~2.05 GB)
 ├── maktaba/                        # اصل کتب خانہ
-│   ├── catalog.json                # 637 کتابوں کی مکمل فہرست
-│   ├── toc_index.json              # 67,265 فہرست اندراجات
-│   ├── excluded_log.json           # 76 خارج کتابیں
+│   ├── catalog.json                # 704 کتابوں کی مکمل فہرست
+│   ├── toc_index.json              # 75,182 فہرست اندراجات
+│   ├── excluded_log.json           # 78 خارج کتابیں
 │   ├── batch_registry.json         # ہر کتاب → بیچ
 │   ├── catalogs_by_batch/          # ہر بیچ کی اصل فائلیں
 │   ├── extra_sources/              # اضافی فہرست اور مترادفات
 │   ├── remediation_archive/        # بحالی اور مرمت کا ذخیرہ
-│   └── books/<slug>/               # ہر کتاب کا فولڈر (637)
+│   └── books/<slug>/               # ہر کتاب کا فولڈر (704)
 │       ├── book.json               # مکمل معلومات، فہرست، صفحہ متن
 │       ├── full_text.txt           # سادہ متن
 │       ├── cover.webp              # سرورق
@@ -827,13 +843,13 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 | `authors` | یکساں مصنفین، `honorific_status` (زندہ/مرحوم/نامعلوم)، اردو و انگریزی القاب |
 | `categories` | 28 موضوعات (تصوف و اصلاح، فقہ و اخلاق، دعوت و تبلیغ وغیرہ) |
 | `publishers` | 17 ناشرین |
-| `series` | 37 سلسلے |
-| `books` | 637 کتابیں: slug، عنوانات، زبان، سمت، شمار، `has_cover`، `has_full_text`، `has_all_webps` وغیرہ |
+| `series` | 56 سلسلے |
+| `books` | 704 کتابیں: slug، عنوانات، زبان، سمت، شمار، `has_cover`، `has_full_text`، `has_all_webps` وغیرہ |
 | `book_pages` | ہر صفحہ: نمبر، چھپا نمبر، تصویر کا راستہ، پیمائش، حجم، `is_blank`، متن |
 | `toc_entries` | درجہ بند چار زبانی فہرست: والد، سطح، ترتیب، چھپا/PDF صفحہ، تصویر |
 | `extra_toc_entries` | اضافی عنوانات (5,544) |
 | `synonym_groups` / `synonym_terms` | 280 گروہ / 732 مترادف الفاظ (تلاش بڑھانے کے لیے محفوظ) |
-| `excluded_items` | 76 خارج کتابیں بشمول وجہ، `category_code`، صفحہ شمار، اصل لنک |
+| `excluded_items` | 78 خارج کتابیں بشمول وجہ، `category_code`، صفحہ شمار، اصل لنک |
 | `audit_issues` | آڈٹ کے مسائل (`error`/`warning`/`info`) |
 
 ### FTS5 جدولیں
@@ -845,7 +861,7 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 - `v_books_full` — مکمل جوڑا ہوا کیٹلاگ۔
 - `v_batch_summary` — ہر بیچ کی پیش رفت اور `webp_gb`۔
 - `v_library_stats` — ایک سطر کا خلاصہ (ایپ کا ہیڈر اسی سے بھرتا ہے)۔
-- `v_books_needing_attention` — توجہ چاہنے والی کتابیں (59)۔
+- `v_books_needing_attention` — توجہ چاہنے والی کتابیں (70)۔
 
 ### نمونہ استفسار
 
@@ -896,13 +912,13 @@ python app.py
 
 ---
 
-## اردو 10 — بیچ کی صورتحال (17 بیچ)
+## اردو 10 — بیچ کی صورتحال (18 بیچ)
 
 | بیچ | ویو | تفویض | مکمل | صفحات | فہرست | WebP GB | تصاویر کم | حالت |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
 | `peerzulfiqar_90` | 0 | 90 | 90 | 20,546 | 17,184 | 1.481 | 0 | مکمل |
 | `wave01_account_1` | 1 | 38 | 38 | 14,657 | 404 | 2.233 | 0 | مکمل |
-| `wave01_account_2` | 1 | 34 | 34 | 11,816 | 14,967 | 1.826 | 1 | مکمل |
+| `wave01_account_2` | 1 | 34 | 34 | 11,816 | 14,967 | 1.826 | 1 | تقریباً مکمل |
 | `wave01_account_3` | 1 | 30 | 30 | 9,184 | 460 | 0.975 | 0 | مکمل |
 | `wave01_account_4` | 1 | 30 | 20 | 10,106 | 239 | 1.475 | 4 | جزوی (10 خارج) |
 | `wave02_account_1` | 2 | 34 | 34 | 4,366 | 4,657 | 0.686 | 0 | مکمل |
@@ -911,16 +927,17 @@ python app.py
 | `wave02_account_4` | 2 | 23 | 23 | 6,429 | 354 | 0.838 | 0 | مکمل (3 خارج) |
 | `wave03_account_1` | 3 | 24 | 24 | 10,514 | 704 | 1.326 | 0 | مکمل |
 | `wave03_account_2` | 3 | 27 | 27 | 11,678 | 7,284 | 1.557 | 0 | مکمل (3 خارج) |
-| `wave03_account_3` | 3 | 47 | 0 | 0 | 0 | 0.000 | 0 | **زیرِ التوا** (`results/` میں فائلیں آنے والی ہیں) |
-| `wave03_account_4` | 3 | 18 | 15 | 7,410 | 3,274 | 0.003 | 15 | جزوی — صرف متن/فہرست، اسکین نہیں |
+| `wave03_account_3` | 3 | 47 | 45 | 19,520 | 5,292 | 2.545 | 9 | جزوی (2 خارج؛ خراب ڈاؤن لوڈ حصے) |
+| `wave03_account_4` | 3 | 18 | 15 | 7,410 | 3,274 | 0.514 | 10 | جزوی (4 خارج؛ 5/15 مکمل اسکین) |
 | `wave04_account_1` | 4 | 77 | 48 | 4,426 | 1,282 | 0.627 | 0 | جزوی (29 خارج) |
 | `wave04_account_2` | 4 | 76 | 72 | 9,902 | 6,029 | 1.547 | 0 | جزوی (4 خارج) |
 | `wave04_account_3` | 4 | 76 | 59 | 6,647 | 3,508 | 0.934 | 0 | جزوی (17 خارج) |
 | `wave04_account_4` | 4 | 76 | 70 | 7,267 | 4,400 | 0.985 | 0 | جزوی (6 خارج) |
+| `remain_acc5c` | 5 | 23 | 22 | 3,284 | 2,625 | 0.280 | 0 | تقریباً مکمل (3 میں فہرست نہیں) |
 
-**خارج کتابیں (76):** PDF نہ ملا 32، کاپی رائٹ فلٹر 22، یونیکوڈ بغیر PDF 11، دیگر 6، لاگو نہیں/غائب 3، سرور خرابی 1، حجم کی وجہ سے ملتوی 1۔
+**خارج کتابیں (78):** PDF نہ ملا 32، کاپی رائٹ فلٹر 22، یونیکوڈ بغیر PDF 11، دیگر 8، لاگو نہیں/غائب 3، سرور خرابی 1، حجم کی وجہ سے ملتوی 1۔
 
-**تصاویر سے محروم 20 کتابیں:** `wave03_account_4` میں 15، `wave01_account_4` میں 4 `kaleed-e-masnavi` جلدیں، اور `wave01_account_2` میں `malfoozat-e-hakeem-ul-ummat-vol-30`۔
+**تصاویر سے محروم 24 کتابیں:** `wave03_account_4` میں 10، `wave03_account_3` میں 9، `wave01_account_4` میں 4 `kaleed-e-masnavi` جلدیں، اور `wave01_account_2` میں `malfoozat-e-hakeem-ul-ummat-vol-30`۔
 
 ---
 
@@ -957,7 +974,13 @@ python app.py
 
 **ترتیبِ عمل:** P1 (41 پرامپٹ) → P2 (19) → P3 (59)۔ ٹریک 1 لوکل نکاسی کسی بھی وقت تمام موضوعات کے لیے چلائی جا سکتی ہے۔
 
-**آزمائش کامیاب:** `16_lughat_dictionaries` — 5 کتابیں، 5,170 صفحات، 5,023 متن والے، 147 خالی، 12,405,907 حروف، 21,227 فہرست اندراجات، 0 انکوڈنگ خامیاں؛ صرف `missing_all_webps` باقی ہے۔
+**اب تک مکمل / نکلے ہوئے (1 جنوری 2027 — 29/119 صاف، 31/119 نکلے ہوئے):**
+- **`02_quran_tafsir` (8/9 صاف؛ B05 2 خراب حصے):** 103 کتابیں، 54,069 صفحات، 120.06M حروف، 12,673 فہرست اندراجات، 0 متن خامیاں۔
+- **`04_fatawa` (10/10 مکمل):** 113 کتابیں، 62,875 صفحات، 113.92M حروف، 18,135 فہرست اندراجات، 0 خامیاں۔
+- **`05_seerah` (6/7 صاف؛ B04 1 خراب حصہ):** 89 کتابیں، 42,856 صفحات، 74.78M حروف، 20,608 فہرست اندراجات، 0 متن خامیاں۔
+- **`12_islahi_remaining` (3/3 مکمل):** 72 کتابیں، 14,158 صفحات، 22.02M حروف، 4,871 فہرست اندراجات، 0 متن خامیاں۔
+- **`15_aqeedah_kalam` (1/1 مکمل):** 7 کتابیں، 2,414 صفحات، 3.59M حروف، 923 فہرست اندراجات (`issues={}`)۔
+- **`16_lughat_dictionaries` (ٹریک 1 + 3 مکمل):** 7 کتابیں، 7,811 صفحات، 22.65M حروف، 21,337 فہرست اندراجات (5 ٹریک 1 کتابیں تصاویر کے انتظار میں)۔
 
 **جگہ کا تخمینہ:** دونوں ٹریکس کی تمام تصاویر کے لیے ~85–105 GB۔
 
@@ -1000,9 +1023,10 @@ python app.py
 | `reports/new_batches_issues_2026-12-30.txt` | اضافی مسائل (wave03_account_2، wave04_account_3، wave04_account_4) |
 | `reports/REMAIN_ACC5A_Summary_Report.md` | 47 عنوانات کی تصدیق: 23 `pdf_found`، 17 `unicode_only`، 4 `not_found`، 3 `server_error` |
 | `reports/remain_acc5a_sources.json` | ان تصدیقوں کی تفصیل |
-| `maktaba/catalog.json` | کل اعداد + بیچ + 637 کتابیں |
-| `maktaba/toc_index.json` | تمام 67,265 فہرست اندراجات |
-| `maktaba/excluded_log.json` | 76 خارج کتابیں بمعہ وجوہ |
+| `reports/github_releases_progress.json` | GitHub Releases پر اپلوڈ شدہ/روکے گئے WebP اثاثوں، حجم اور SHA-256 کا ٹریکر |
+| `maktaba/catalog.json` | کل اعداد + بیچ + 704 کتابیں |
+| `maktaba/toc_index.json` | تمام 75,182 فہرست اندراجات |
+| `maktaba/excluded_log.json` | 78 خارج کتابیں بمعہ وجوہ |
 | `maktaba/remediation_archive/` | بحال شدہ متن، غلط ایڈیشن تصاویر، فہرستیں، مرمتیں |
 | `<category>/reports/audit_report.json` | ہر موضوع کا آڈٹ |
 
@@ -1023,8 +1047,8 @@ python app.py
 ## اردو 15 — حدود اور باقی کام
 
 - **زیرِ تعمیر:** مزید کتابیں بیچ در بیچ آ رہی ہیں؛ اعداد بڑھیں گے۔
-- **باقی:** `wave03_account_3` (47 کتابیں) نکالی نہیں گئیں؛ 20 کتابوں کے اسکین کم ہیں؛ `wave03_account_4` کی تصاویر ملتوی؛ نئی `results/` فائلیں پائپ لائن کا انتظار کر رہی ہیں۔
-- **مکتبہ جبرئیل:** صرف `16_lughat_dictionaries` کا ٹریک 1 متن نکلا؛ باقی 15 موضوعات کا ٹریک 1، تمام PDF تصاویر، اور تمام 119 ٹریک 3 پرامپٹس باقی ہیں۔
+- **باقی:** 24 کتابوں کے اسکین ادھورے یا کم ہیں (سب `results/` میں موجود 4 خراب ڈاؤن لوڈ حصوں کی وجہ سے)؛ `remain_acc5c` میں 3 کتابوں کی فہرست نہیں۔
+- **مکتبہ جبرئیل:** 6 موضوعات میں 29/119 پرامپٹ صاف (31/119 نکلے ہوئے)؛ باقی 10 موضوعات کے OCR پرامپٹ، 15 موضوعات کا ٹریک 1 متن، تمام PDF تصاویر، اور `02_quran_tafsir` B05 / `05_seerah` B04 کے خراب حصے باقی ہیں۔
 - **واحد صارف کی لوکل ایپ:** لاگ اِن نہیں، کردار نہیں، ایپ سے کوئی تبدیلی نہیں، کلاؤڈ سنک نہیں، موبائل ایپ نہیں۔
 - **مترادف الفاظ** ڈیٹابیس میں محفوظ ہیں مگر تلاش میں ابھی استعمال نہیں ہوتے۔
 - **`app.py` میں موضوع تبدیل کرنے کا بٹن** ابھی نہیں (منصوبہ)۔
