@@ -1,0 +1,606 @@
+{
+  "total_parts": 84,
+  "local_webp_map": {
+    "mj-4940-puranay-chiragh-part-01": "part1",
+    "mj-4969-puranay-chiragh-part-02": "part1",
+    "mj-4970-puranay-chiragh-part-03": "part1",
+    "mj-835-waqae-sayed-ahmed-saheed-01": "part1",
+    "mj-836-waqae-sayed-ahmed-saheed-02": "part1",
+    "mj-837-waqae-sayed-ahmed-saheed-03": "part1",
+    "mj-838-waqae-sayed-ahmed-saheed-04": "part1",
+    "mj-839-waqae-sayed-ahmed-saheed-05": "part1",
+    "mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2": "part1",
+    "mj-842-ashraf-us-sawaneh-vol-2": "part2",
+    "mj-843-ashraf-us-sawaneh-vol-4": "part2"
+  },
+  "parts": [
+    {
+      "part": "seerah_b07_webps_part001.zip",
+      "size_bytes": 5562744,
+      "file_count": 61,
+      "first_file": "books/mj-4940-puranay-chiragh-part-01/cover.webp",
+      "last_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0060.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part002.zip",
+      "size_bytes": 5611082,
+      "file_count": 60,
+      "first_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0061.webp",
+      "last_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0120.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part003.zip",
+      "size_bytes": 5573744,
+      "file_count": 52,
+      "first_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0121.webp",
+      "last_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0172.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part004.zip",
+      "size_bytes": 5611038,
+      "file_count": 56,
+      "first_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0173.webp",
+      "last_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0228.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part005.zip",
+      "size_bytes": 5598482,
+      "file_count": 56,
+      "first_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0229.webp",
+      "last_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0284.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part006.zip",
+      "size_bytes": 5507308,
+      "file_count": 54,
+      "first_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0285.webp",
+      "last_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0338.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part007.zip",
+      "size_bytes": 5522932,
+      "file_count": 52,
+      "first_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0339.webp",
+      "last_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0390.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part008.zip",
+      "size_bytes": 5600712,
+      "file_count": 59,
+      "first_file": "books/mj-4940-puranay-chiragh-part-01/pages/page-0391.webp",
+      "last_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0032.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part009.zip",
+      "size_bytes": 5600830,
+      "file_count": 55,
+      "first_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0033.webp",
+      "last_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0087.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part010.zip",
+      "size_bytes": 5570794,
+      "file_count": 55,
+      "first_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0088.webp",
+      "last_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0142.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part011.zip",
+      "size_bytes": 5608390,
+      "file_count": 59,
+      "first_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0143.webp",
+      "last_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0201.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part012.zip",
+      "size_bytes": 5598214,
+      "file_count": 56,
+      "first_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0202.webp",
+      "last_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0257.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part013.zip",
+      "size_bytes": 5607684,
+      "file_count": 56,
+      "first_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0258.webp",
+      "last_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0313.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part014.zip",
+      "size_bytes": 5557312,
+      "file_count": 51,
+      "first_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0314.webp",
+      "last_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0364.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part015.zip",
+      "size_bytes": 5590464,
+      "file_count": 60,
+      "first_file": "books/mj-4969-puranay-chiragh-part-02/pages/page-0365.webp",
+      "last_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0047.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part016.zip",
+      "size_bytes": 5517098,
+      "file_count": 60,
+      "first_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0048.webp",
+      "last_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0107.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part017.zip",
+      "size_bytes": 5609330,
+      "file_count": 56,
+      "first_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0108.webp",
+      "last_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0163.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part018.zip",
+      "size_bytes": 5604982,
+      "file_count": 56,
+      "first_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0164.webp",
+      "last_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0219.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part019.zip",
+      "size_bytes": 5588418,
+      "file_count": 59,
+      "first_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0220.webp",
+      "last_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0278.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part020.zip",
+      "size_bytes": 5559480,
+      "file_count": 56,
+      "first_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0279.webp",
+      "last_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0334.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part021.zip",
+      "size_bytes": 5578084,
+      "file_count": 60,
+      "first_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0335.webp",
+      "last_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0394.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part022.zip",
+      "size_bytes": 5576306,
+      "file_count": 66,
+      "first_file": "books/mj-4970-puranay-chiragh-part-03/pages/page-0395.webp",
+      "last_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0059.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part023.zip",
+      "size_bytes": 5585908,
+      "file_count": 62,
+      "first_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0060.webp",
+      "last_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0121.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part024.zip",
+      "size_bytes": 5559062,
+      "file_count": 57,
+      "first_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0122.webp",
+      "last_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0178.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part025.zip",
+      "size_bytes": 5524656,
+      "file_count": 54,
+      "first_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0179.webp",
+      "last_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0232.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part026.zip",
+      "size_bytes": 5574754,
+      "file_count": 59,
+      "first_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0233.webp",
+      "last_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0291.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part027.zip",
+      "size_bytes": 5609412,
+      "file_count": 74,
+      "first_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0292.webp",
+      "last_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0365.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part028.zip",
+      "size_bytes": 5543742,
+      "file_count": 67,
+      "first_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0366.webp",
+      "last_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0432.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part029.zip",
+      "size_bytes": 5592726,
+      "file_count": 64,
+      "first_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0433.webp",
+      "last_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0496.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part030.zip",
+      "size_bytes": 5517748,
+      "file_count": 59,
+      "first_file": "books/mj-835-waqae-sayed-ahmed-saheed-01/pages/page-0497.webp",
+      "last_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0051.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part031.zip",
+      "size_bytes": 5514792,
+      "file_count": 57,
+      "first_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0052.webp",
+      "last_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0108.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part032.zip",
+      "size_bytes": 5564786,
+      "file_count": 53,
+      "first_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0109.webp",
+      "last_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0161.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part033.zip",
+      "size_bytes": 5594526,
+      "file_count": 49,
+      "first_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0162.webp",
+      "last_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0210.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part034.zip",
+      "size_bytes": 5601606,
+      "file_count": 52,
+      "first_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0211.webp",
+      "last_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0262.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part035.zip",
+      "size_bytes": 5567546,
+      "file_count": 51,
+      "first_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0263.webp",
+      "last_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0313.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part036.zip",
+      "size_bytes": 5532738,
+      "file_count": 52,
+      "first_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0314.webp",
+      "last_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0365.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part037.zip",
+      "size_bytes": 5545714,
+      "file_count": 56,
+      "first_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0366.webp",
+      "last_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0421.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part038.zip",
+      "size_bytes": 5566362,
+      "file_count": 56,
+      "first_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0422.webp",
+      "last_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0477.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part039.zip",
+      "size_bytes": 5591236,
+      "file_count": 58,
+      "first_file": "books/mj-836-waqae-sayed-ahmed-saheed-02/pages/page-0478.webp",
+      "last_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0034.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part040.zip",
+      "size_bytes": 5591560,
+      "file_count": 52,
+      "first_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0035.webp",
+      "last_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0086.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part041.zip",
+      "size_bytes": 5500978,
+      "file_count": 51,
+      "first_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0087.webp",
+      "last_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0137.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part042.zip",
+      "size_bytes": 5560350,
+      "file_count": 49,
+      "first_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0138.webp",
+      "last_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0186.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part043.zip",
+      "size_bytes": 5604146,
+      "file_count": 54,
+      "first_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0187.webp",
+      "last_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0240.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part044.zip",
+      "size_bytes": 5567288,
+      "file_count": 55,
+      "first_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0241.webp",
+      "last_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0295.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part045.zip",
+      "size_bytes": 5593824,
+      "file_count": 53,
+      "first_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0296.webp",
+      "last_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0348.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part046.zip",
+      "size_bytes": 5555120,
+      "file_count": 53,
+      "first_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0349.webp",
+      "last_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0401.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part047.zip",
+      "size_bytes": 5568180,
+      "file_count": 51,
+      "first_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0402.webp",
+      "last_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0452.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part048.zip",
+      "size_bytes": 5605382,
+      "file_count": 54,
+      "first_file": "books/mj-837-waqae-sayed-ahmed-saheed-03/pages/page-0453.webp",
+      "last_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0005.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part049.zip",
+      "size_bytes": 5562578,
+      "file_count": 55,
+      "first_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0006.webp",
+      "last_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0060.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part050.zip",
+      "size_bytes": 5519870,
+      "file_count": 53,
+      "first_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0061.webp",
+      "last_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0113.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part051.zip",
+      "size_bytes": 5552262,
+      "file_count": 52,
+      "first_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0114.webp",
+      "last_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0165.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part052.zip",
+      "size_bytes": 5559018,
+      "file_count": 52,
+      "first_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0166.webp",
+      "last_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0217.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part053.zip",
+      "size_bytes": 5509644,
+      "file_count": 51,
+      "first_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0218.webp",
+      "last_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0268.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part054.zip",
+      "size_bytes": 5604218,
+      "file_count": 50,
+      "first_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0269.webp",
+      "last_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0318.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part055.zip",
+      "size_bytes": 5596782,
+      "file_count": 53,
+      "first_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0319.webp",
+      "last_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0371.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part056.zip",
+      "size_bytes": 5575324,
+      "file_count": 53,
+      "first_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0372.webp",
+      "last_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0424.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part057.zip",
+      "size_bytes": 5556732,
+      "file_count": 53,
+      "first_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0425.webp",
+      "last_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0477.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part058.zip",
+      "size_bytes": 5597800,
+      "file_count": 53,
+      "first_file": "books/mj-838-waqae-sayed-ahmed-saheed-04/pages/page-0478.webp",
+      "last_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0029.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part059.zip",
+      "size_bytes": 5495796,
+      "file_count": 54,
+      "first_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0030.webp",
+      "last_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0083.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part060.zip",
+      "size_bytes": 5562476,
+      "file_count": 51,
+      "first_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0084.webp",
+      "last_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0134.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part061.zip",
+      "size_bytes": 5526514,
+      "file_count": 54,
+      "first_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0135.webp",
+      "last_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0188.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part062.zip",
+      "size_bytes": 5538540,
+      "file_count": 55,
+      "first_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0189.webp",
+      "last_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0243.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part063.zip",
+      "size_bytes": 5558736,
+      "file_count": 55,
+      "first_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0244.webp",
+      "last_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0298.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part064.zip",
+      "size_bytes": 5573356,
+      "file_count": 56,
+      "first_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0299.webp",
+      "last_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0354.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part065.zip",
+      "size_bytes": 5535312,
+      "file_count": 57,
+      "first_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0355.webp",
+      "last_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0411.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part066.zip",
+      "size_bytes": 5551928,
+      "file_count": 53,
+      "first_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0412.webp",
+      "last_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0464.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part067.zip",
+      "size_bytes": 5615372,
+      "file_count": 68,
+      "first_file": "books/mj-839-waqae-sayed-ahmed-saheed-05/pages/page-0465.webp",
+      "last_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0056.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part068.zip",
+      "size_bytes": 5576376,
+      "file_count": 70,
+      "first_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0057.webp",
+      "last_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0126.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part069.zip",
+      "size_bytes": 5579452,
+      "file_count": 69,
+      "first_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0127.webp",
+      "last_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0195.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part070.zip",
+      "size_bytes": 5601588,
+      "file_count": 66,
+      "first_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0196.webp",
+      "last_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0261.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part071.zip",
+      "size_bytes": 5528174,
+      "file_count": 63,
+      "first_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0262.webp",
+      "last_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0324.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part072.zip",
+      "size_bytes": 5560618,
+      "file_count": 62,
+      "first_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0325.webp",
+      "last_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0386.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part073.zip",
+      "size_bytes": 5537444,
+      "file_count": 69,
+      "first_file": "books/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/pages/page-0387.webp",
+      "last_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0021.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part074.zip",
+      "size_bytes": 5553638,
+      "file_count": 66,
+      "first_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0022.webp",
+      "last_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0087.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part075.zip",
+      "size_bytes": 5540638,
+      "file_count": 62,
+      "first_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0088.webp",
+      "last_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0149.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part076.zip",
+      "size_bytes": 5556952,
+      "file_count": 72,
+      "first_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0150.webp",
+      "last_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0221.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part077.zip",
+      "size_bytes": 5597302,
+      "file_count": 65,
+      "first_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0222.webp",
+      "last_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0286.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part078.zip",
+      "size_bytes": 5570850,
+      "file_count": 62,
+      "first_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0287.webp",
+      "last_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0348.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part079.zip",
+      "size_bytes": 5523538,
+      "file_count": 63,
+      "first_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0349.webp",
+      "last_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0411.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part080.zip",
+      "size_bytes": 5581908,
+      "file_count": 65,
+      "first_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0412.webp",
+      "last_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0476.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part081.zip",
+      "size_bytes": 5531934,
+      "file_count": 68,
+      "first_file": "books/mj-842-ashraf-us-sawaneh-vol-2/pages/page-0477.webp",
+      "last_file": "books/mj-843-ashraf-us-sawaneh-vol-4/pages/page-0030.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part082.zip",
+      "size_bytes": 5577814,
+      "file_count": 60,
+      "first_file": "books/mj-843-ashraf-us-sawaneh-vol-4/pages/page-0031.webp",
+      "last_file": "books/mj-843-ashraf-us-sawaneh-vol-4/pages/page-0090.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part083.zip",
+      "size_bytes": 5564312,
+      "file_count": 66,
+      "first_file": "books/mj-843-ashraf-us-sawaneh-vol-4/pages/page-0091.webp",
+      "last_file": "books/mj-843-ashraf-us-sawaneh-vol-4/pages/page-0156.webp"
+    },
+    {
+      "part": "seerah_b07_webps_part084.zip",
+      "size_bytes": 5152824,
+      "file_count": 77,
+      "first_file": "books/mj-843-ashraf-us-sawaneh-vol-4/pages/page-0157.webp",
+      "last_file": "books/mj-843-ashraf-us-sawaneh-vol-4/pages/page-0233.webp"
+    }
+  ]
+}

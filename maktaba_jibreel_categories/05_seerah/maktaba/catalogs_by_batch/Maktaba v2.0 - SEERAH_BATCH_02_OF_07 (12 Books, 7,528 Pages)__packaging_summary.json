@@ -1,0 +1,32 @@
+{
+  "text_parts": [
+    {
+      "file": "books_seerah_batch_02_of_07_text_and_json_part01.zip",
+      "bytes": 5596375
+    },
+    {
+      "file": "books_seerah_batch_02_of_07_text_and_json_part02.zip",
+      "bytes": 5533679
+    },
+    {
+      "file": "books_seerah_batch_02_of_07_text_and_json_part03.zip",
+      "bytes": 828080
+    }
+  ],
+  "webp_parts_count": 108,
+  "webp_total_bytes": 686051598,
+  "book_webp_map": {
+    "mj-1489-jadeed-seerat-un-nabi-s-a-w-vol-1-2-3": "part001-part021",
+    "mj-769-aashiqaan-e-rasool": "part021-part027",
+    "mj-5025-muhammad-rasoolul-allah-jang-k-maidaan-main": "part027-part036",
+    "mj-777-shamail-e-kubra-vol-01-02": "part036-part042",
+    "mj-778-shamail-e-kubra-vol-03-04": "part042-part051",
+    "mj-779-shamail-e-kubra-vol-05-06": "part051-part062",
+    "mj-780-shamail-e-kubra-vol-07-08": "part062-part071",
+    "mj-781-shamail-e-kubra-vol-09-10": "part071-part080",
+    "mj-782-shamail-e-kubra-vol-11": "part080-part087",
+    "mj-783-shamail-e-kubra-vol-12": "part087-part096",
+    "mj-784-al-khasais-ul-kubra-vol-1": "part096-part102",
+    "mj-773-asr-e-hazir-men-ghalaba-e-deen": "part102-part108"
+  }
+}

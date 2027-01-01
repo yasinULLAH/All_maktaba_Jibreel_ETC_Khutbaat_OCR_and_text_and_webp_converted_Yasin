@@ -1,0 +1,25 @@
+{
+  "generated_at": "2027-01-01T05:06:30.190127+00:00",
+  "category_slug": "05_seerah",
+  "totals": {
+    "books": 89,
+    "pages": 42856,
+    "text_pages": 42366,
+    "blank_pages": 275,
+    "blocked_pages": 215,
+    "chars": 74776886,
+    "toc_entries": 20608,
+    "webp_files": 42780,
+    "webp_bytes": 3752285356
+  },
+  "issues": {
+    "missing_some_webps": 1,
+    "missing_book_json": 1
+  },
+  "issue_samples": [
+    {
+      "slug": "mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2",
+      "issue": "missing_book_json"
+    }
+  ]
+}

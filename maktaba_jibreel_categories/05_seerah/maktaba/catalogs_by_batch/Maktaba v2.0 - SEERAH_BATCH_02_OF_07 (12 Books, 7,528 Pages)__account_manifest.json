@@ -1,0 +1,114 @@
+{
+  "batch_id": "SEERAH_BATCH_02_OF_07",
+  "generated_at": "2026-12-31T12:12:52Z",
+  "volumes": [
+    {
+      "slug": "mj-1489-jadeed-seerat-un-nabi-s-a-w-vol-1-2-3",
+      "mjbz_id": "1489",
+      "source_url": "https://drive.google.com/file/d/10ddGdpkSufCRRW_MMggAxTtWGmz0UP3i/view",
+      "est_pages": 1766,
+      "actual_pages": 1766,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-769-aashiqaan-e-rasool",
+      "mjbz_id": "769",
+      "source_url": "https://drive.google.com/file/d/1y6tYlehB2rwTRzovQfjsuBwzy0m5OYWr/view",
+      "est_pages": 465,
+      "actual_pages": 465,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-773-asr-e-hazir-men-ghalaba-e-deen",
+      "mjbz_id": "773",
+      "source_url": "https://drive.google.com/file/d/1Nuyo55UuXZConBGr67TN3Pr0L0iRFUGG/view",
+      "est_pages": 497,
+      "actual_pages": 497,
+      "edition_mismatch": false,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-5025-muhammad-rasoolul-allah-jang-k-maidaan-main",
+      "mjbz_id": "5025",
+      "source_url": "https://drive.google.com/file/d/1xf5hbXnSG9XxLNSU40oLCkpXXLN0iNOL/view",
+      "est_pages": 559,
+      "actual_pages": 559,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-777-shamail-e-kubra-vol-01-02",
+      "mjbz_id": "777",
+      "source_url": "https://drive.google.com/file/d/1l5G6NM26ZUktpr1UuCS11Oe5AtPX5wRI/view",
+      "est_pages": 408,
+      "actual_pages": 408,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-778-shamail-e-kubra-vol-03-04",
+      "mjbz_id": "778",
+      "source_url": "https://drive.google.com/file/d/1VnKLl7BTbQvZioU_8tfUGG1u0oRRiYfP/view",
+      "est_pages": 585,
+      "actual_pages": 585,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-779-shamail-e-kubra-vol-05-06",
+      "mjbz_id": "779",
+      "source_url": "https://drive.google.com/file/d/1oGFFB2yKRpuciB2HOmnGaFICMW6jOOns/view",
+      "est_pages": 737,
+      "actual_pages": 737,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-780-shamail-e-kubra-vol-07-08",
+      "mjbz_id": "780",
+      "source_url": "https://drive.google.com/file/d/1RceJyS-v-QpdJAQQsx6uqF_fy6CA80gQ/view",
+      "est_pages": 545,
+      "actual_pages": 545,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-781-shamail-e-kubra-vol-09-10",
+      "mjbz_id": "781",
+      "source_url": "https://drive.google.com/file/d/1INjPiZkyLrzejEzyRnYa7X9Hxz1pvIZD/view",
+      "est_pages": 527,
+      "actual_pages": 527,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-782-shamail-e-kubra-vol-11",
+      "mjbz_id": "782",
+      "source_url": "https://drive.google.com/file/d/1FDjVUhCWUbVJxfbQDScYfdsKIfP5r4Z9/view",
+      "est_pages": 465,
+      "actual_pages": 465,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-783-shamail-e-kubra-vol-12",
+      "mjbz_id": "783",
+      "source_url": "https://drive.google.com/file/d/1EABUU6WhLPvHMFK7nONRmFUuFS10Meo9/view",
+      "est_pages": 549,
+      "actual_pages": 549,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-784-al-khasais-ul-kubra-vol-1",
+      "mjbz_id": "784",
+      "source_url": "https://drive.google.com/file/d/1k996nwztlm5hZfRSJUKiDuboI3mXP211/view",
+      "est_pages": 425,
+      "actual_pages": 425,
+      "edition_mismatch": false,
+      "status": "complete"
+    }
+  ]
+}

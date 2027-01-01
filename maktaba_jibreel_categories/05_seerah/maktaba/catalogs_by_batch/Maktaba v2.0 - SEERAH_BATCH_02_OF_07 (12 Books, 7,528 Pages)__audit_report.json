@@ -1,0 +1,21 @@
+{
+  "batch_id": "SEERAH_BATCH_02_OF_07",
+  "generated_at": "2026-12-31T12:12:52Z",
+  "hard_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "missing_report": {},
+  "blocked_report": {
+    "mj-773-asr-e-hazir-men-ghalaba-e-deen": [
+      78,
+      79
+    ]
+  },
+  "suspect_blanks": {}
+}

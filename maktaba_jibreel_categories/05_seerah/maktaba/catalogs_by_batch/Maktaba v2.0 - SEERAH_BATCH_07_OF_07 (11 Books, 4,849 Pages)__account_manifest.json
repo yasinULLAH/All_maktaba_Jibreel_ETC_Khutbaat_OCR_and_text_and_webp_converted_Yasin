@@ -1,0 +1,116 @@
+{
+  "batch_id": "SEERAH_BATCH_07_OF_07",
+  "generated_at": "2026-12-31T11:35:02Z",
+  "volumes": [
+    {
+      "slug": "mj-842-ashraf-us-sawaneh-vol-2",
+      "mjbz_id": "842",
+      "pdf_hint": "ASHRAF_US_SAWANEH_VOL_2.pdf",
+      "source_url": "https://drive.google.com/file/d/10xiongVXH8U9SZc45SM3m-Czm6oL_zyh/view",
+      "est_pages": 513,
+      "actual_pages": 513,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-843-ashraf-us-sawaneh-vol-4",
+      "mjbz_id": "843",
+      "pdf_hint": "ASHRAF_US_SAWANEH_VOL_4.pdf",
+      "source_url": "https://drive.google.com/file/d/1y-AJdSP4ntYbT19S8SK5tp-lCvGqhUcw/view",
+      "est_pages": 233,
+      "actual_pages": 233,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2",
+      "mjbz_id": "840",
+      "pdf_hint": "ULAMA_E_DIOBAND_KAY_AAKHRI_LAMHAT_PART_2.pdf",
+      "source_url": "https://drive.google.com/file/d/14Ezt0BClRIeqR7iV658mswziN0_JSLFy/view",
+      "est_pages": 433,
+      "actual_pages": 433,
+      "edition_mismatch": false,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-835-waqae-sayed-ahmed-saheed-01",
+      "mjbz_id": "835",
+      "pdf_hint": "WAQAE_SAYED_AHMED_SAHEED_01.pdf",
+      "source_url": "https://drive.google.com/file/d/1kB4t63swbkHnfpTxqHIWyTZTkD6en2qw/view",
+      "est_pages": 504,
+      "actual_pages": 503,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-836-waqae-sayed-ahmed-saheed-02",
+      "mjbz_id": "836",
+      "pdf_hint": "WAQAE_SAYED_AHMED_SAHEED_02.pdf",
+      "source_url": "https://drive.google.com/file/d/14NbV04oClenidxtextHTi5dZkGdnsBZd/view",
+      "est_pages": 501,
+      "actual_pages": 500,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-837-waqae-sayed-ahmed-saheed-03",
+      "mjbz_id": "837",
+      "pdf_hint": "WAQAE_SAYED_AHMED_SAHEED_03.pdf",
+      "source_url": "https://drive.google.com/file/d/1Z6Wwgq4EVQ9u6_76UBT1Ron6bcVuWONF/view",
+      "est_pages": 501,
+      "actual_pages": 500,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-838-waqae-sayed-ahmed-saheed-04",
+      "mjbz_id": "838",
+      "pdf_hint": "WAQAE_SAYED_AHMED_SAHEED_04.pdf",
+      "source_url": "https://drive.google.com/file/d/13xH6Q0zBDiyOuRW2WJ3qcQf7q_aqVKhB/view",
+      "est_pages": 501,
+      "actual_pages": 500,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-839-waqae-sayed-ahmed-saheed-05",
+      "mjbz_id": "839",
+      "pdf_hint": "WAQAE_SAYED_AHMED_SAHEED_05.pdf",
+      "source_url": "https://drive.google.com/file/d/10Ew4p2YmGFzknQisPmtyGatKA9dlMgiD/view",
+      "est_pages": 476,
+      "actual_pages": 475,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-4940-puranay-chiragh-part-01",
+      "mjbz_id": "4940",
+      "pdf_hint": "PURANAY_CHIRAGH_PART_01.pdf",
+      "source_url": "https://drive.google.com/file/d/1zlKYx1IA0IspPlpcSdSybZs2qO0uyvvS/view",
+      "est_pages": 416,
+      "actual_pages": 416,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-4969-puranay-chiragh-part-02",
+      "mjbz_id": "4969",
+      "pdf_hint": "PURANAY_CHIRAGH_PART_02.pdf",
+      "source_url": "https://drive.google.com/file/d/1YJw7n4MjhuiEJjAso9WM5O2YOjiCFQ5y/view",
+      "est_pages": 376,
+      "actual_pages": 376,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-4970-puranay-chiragh-part-03",
+      "mjbz_id": "4970",
+      "pdf_hint": "PURANAY_CHIRAGH_PART_03.pdf",
+      "source_url": "https://drive.google.com/file/d/1VxjKZ8XGWMPuySePM7okT-lyUrqFLNSX/view",
+      "est_pages": 400,
+      "actual_pages": 400,
+      "edition_mismatch": false,
+      "status": "completed"
+    }
+  ]
+}

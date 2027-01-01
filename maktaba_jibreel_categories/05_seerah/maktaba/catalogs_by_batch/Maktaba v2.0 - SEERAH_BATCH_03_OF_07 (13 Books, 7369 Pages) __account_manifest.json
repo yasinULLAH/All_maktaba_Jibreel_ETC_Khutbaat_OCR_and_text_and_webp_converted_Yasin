@@ -1,0 +1,674 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "SEERAH_BATCH_03_OF_07",
+  "category": "05_seerah",
+  "generated_at": "2026-12-31T12:19:11.842941+00:00",
+  "parent_drive_folder_id": "1ust70yltP1Je0joorbFpEkWjHO20JAPL",
+  "drive_folder_id": "19gjXfHhXm6hAPh3syCcpv7LH8k9ZKlw-",
+  "drive_folder_url": "https://drive.google.com/drive/folders/19gjXfHhXm6hAPh3syCcpv7LH8k9ZKlw-",
+  "totals": {
+    "book_count": 13,
+    "complete_books_count": 12,
+    "partial_recovered_count": 1,
+    "total_pages": 7369,
+    "total_text_pages": 7328,
+    "total_blank_pages": 21,
+    "total_blocked_pages": 20,
+    "total_chars": 16967616,
+    "total_toc_entries": 11149,
+    "total_webp_bytes": 722117008
+  },
+  "manifests": [
+    {
+      "filename": "seerah_batch_03_of_07_catalog.json",
+      "size_bytes": 67479
+    },
+    {
+      "filename": "seerah_batch_03_of_07_toc.json",
+      "size_bytes": 3972616
+    },
+    {
+      "filename": "cover_thumbs.json",
+      "size_bytes": 63633
+    },
+    {
+      "filename": "audit_report.json",
+      "size_bytes": 6448
+    },
+    {
+      "filename": "account_manifest.json",
+      "size_bytes": 18239
+    }
+  ],
+  "text_and_json_archives": [
+    {
+      "filename": "books_seerah_batch_03_of_07_text_and_json_part_01.zip",
+      "size_bytes": 4778096,
+      "books": [
+        "mj-785-al-khasais-ul-kubra-vol-2",
+        "mj-786-seerat-ul-halbiyah-vol-1",
+        "mj-787-seerat-ul-halbiyah-vol-2",
+        "mj-788-seerat-ul-halbiyah-vol-3"
+      ]
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_text_and_json_part_02.zip",
+      "size_bytes": 4262268,
+      "books": [
+        "mj-789-seerat-ul-halbiyah-vol-4",
+        "mj-790-seerat-ul-halbiyah-vol-5",
+        "mj-791-seerat-ul-halbiyah-vol-6",
+        "mj-792-khususiyaat-e-mustafa-vol-1"
+      ]
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_text_and_json_part_03.zip",
+      "size_bytes": 4072358,
+      "books": [
+        "mj-793-khususiyaat-e-mustafa-vol-2",
+        "mj-794-khususiyaat-e-mustafa-vol-3",
+        "mj-795-khususiyaat-e-mustafa-vol-4",
+        "mj-797-dalail-un-nubowah-vol-1"
+      ]
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_text_and_json_part_04.zip",
+      "size_bytes": 2003974,
+      "books": [
+        "mj-798-dalail-un-nubowah-vol-2"
+      ]
+    }
+  ],
+  "webp_parts_count": 146,
+  "webp_parts_total_bytes": 724043292,
+  "webp_parts": [
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_001.zip",
+      "size_bytes": 5003538
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_002.zip",
+      "size_bytes": 4974234
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_003.zip",
+      "size_bytes": 4993712
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_004.zip",
+      "size_bytes": 5022654
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_005.zip",
+      "size_bytes": 4985084
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_006.zip",
+      "size_bytes": 4988298
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_007.zip",
+      "size_bytes": 4991460
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_008.zip",
+      "size_bytes": 4987656
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_009.zip",
+      "size_bytes": 4995856
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_010.zip",
+      "size_bytes": 5031746
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_011.zip",
+      "size_bytes": 4943414
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_012.zip",
+      "size_bytes": 4946538
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_013.zip",
+      "size_bytes": 4974598
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_014.zip",
+      "size_bytes": 4983124
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_015.zip",
+      "size_bytes": 4988866
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_016.zip",
+      "size_bytes": 4965844
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_017.zip",
+      "size_bytes": 4940840
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_018.zip",
+      "size_bytes": 4948940
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_019.zip",
+      "size_bytes": 4935716
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_020.zip",
+      "size_bytes": 4929170
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_021.zip",
+      "size_bytes": 4952978
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_022.zip",
+      "size_bytes": 5019274
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_023.zip",
+      "size_bytes": 5002648
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_024.zip",
+      "size_bytes": 4949278
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_025.zip",
+      "size_bytes": 4988116
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_026.zip",
+      "size_bytes": 4995442
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_027.zip",
+      "size_bytes": 4989438
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_028.zip",
+      "size_bytes": 5017168
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_029.zip",
+      "size_bytes": 4955372
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_030.zip",
+      "size_bytes": 4991466
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_031.zip",
+      "size_bytes": 4914306
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_032.zip",
+      "size_bytes": 4994884
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_033.zip",
+      "size_bytes": 4936846
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_034.zip",
+      "size_bytes": 4996188
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_035.zip",
+      "size_bytes": 4938284
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_036.zip",
+      "size_bytes": 5031862
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_037.zip",
+      "size_bytes": 4930564
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_038.zip",
+      "size_bytes": 4926004
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_039.zip",
+      "size_bytes": 5018732
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_040.zip",
+      "size_bytes": 4964472
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_041.zip",
+      "size_bytes": 4992190
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_042.zip",
+      "size_bytes": 4999512
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_043.zip",
+      "size_bytes": 4992294
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_044.zip",
+      "size_bytes": 4999072
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_045.zip",
+      "size_bytes": 4937772
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_046.zip",
+      "size_bytes": 4980918
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_047.zip",
+      "size_bytes": 5000312
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_048.zip",
+      "size_bytes": 5029976
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_049.zip",
+      "size_bytes": 4944128
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_050.zip",
+      "size_bytes": 4994500
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_051.zip",
+      "size_bytes": 5019534
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_052.zip",
+      "size_bytes": 4897538
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_053.zip",
+      "size_bytes": 4950946
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_054.zip",
+      "size_bytes": 4995360
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_055.zip",
+      "size_bytes": 4943500
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_056.zip",
+      "size_bytes": 5009646
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_057.zip",
+      "size_bytes": 4993104
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_058.zip",
+      "size_bytes": 4965594
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_059.zip",
+      "size_bytes": 4945256
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_060.zip",
+      "size_bytes": 4956196
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_061.zip",
+      "size_bytes": 5004756
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_062.zip",
+      "size_bytes": 4927234
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_063.zip",
+      "size_bytes": 5004362
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_064.zip",
+      "size_bytes": 4951122
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_065.zip",
+      "size_bytes": 4952198
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_066.zip",
+      "size_bytes": 5009580
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_067.zip",
+      "size_bytes": 4942384
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_068.zip",
+      "size_bytes": 4951246
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_069.zip",
+      "size_bytes": 5015046
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_070.zip",
+      "size_bytes": 5009638
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_071.zip",
+      "size_bytes": 5016334
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_072.zip",
+      "size_bytes": 5010226
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_073.zip",
+      "size_bytes": 4940100
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_074.zip",
+      "size_bytes": 4919392
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_075.zip",
+      "size_bytes": 4954090
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_076.zip",
+      "size_bytes": 4967634
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_077.zip",
+      "size_bytes": 4969612
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_078.zip",
+      "size_bytes": 5026736
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_079.zip",
+      "size_bytes": 4966146
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_080.zip",
+      "size_bytes": 4961466
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_081.zip",
+      "size_bytes": 4940562
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_082.zip",
+      "size_bytes": 5005300
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_083.zip",
+      "size_bytes": 4983322
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_084.zip",
+      "size_bytes": 5030938
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_085.zip",
+      "size_bytes": 4999056
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_086.zip",
+      "size_bytes": 4979832
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_087.zip",
+      "size_bytes": 4993388
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_088.zip",
+      "size_bytes": 4959798
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_089.zip",
+      "size_bytes": 5030048
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_090.zip",
+      "size_bytes": 5014424
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_091.zip",
+      "size_bytes": 4986128
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_092.zip",
+      "size_bytes": 4974350
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_093.zip",
+      "size_bytes": 4957414
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_094.zip",
+      "size_bytes": 5011648
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_095.zip",
+      "size_bytes": 4993556
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_096.zip",
+      "size_bytes": 4961442
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_097.zip",
+      "size_bytes": 4969128
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_098.zip",
+      "size_bytes": 5031594
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_099.zip",
+      "size_bytes": 4980020
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_100.zip",
+      "size_bytes": 5009508
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_101.zip",
+      "size_bytes": 5016744
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_102.zip",
+      "size_bytes": 4939800
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_103.zip",
+      "size_bytes": 5005036
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_104.zip",
+      "size_bytes": 4956714
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_105.zip",
+      "size_bytes": 4985942
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_106.zip",
+      "size_bytes": 4990020
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_107.zip",
+      "size_bytes": 4964342
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_108.zip",
+      "size_bytes": 4976918
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_109.zip",
+      "size_bytes": 4980932
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_110.zip",
+      "size_bytes": 4996410
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_111.zip",
+      "size_bytes": 5000858
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_112.zip",
+      "size_bytes": 5015230
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_113.zip",
+      "size_bytes": 5013804
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_114.zip",
+      "size_bytes": 5011852
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_115.zip",
+      "size_bytes": 4972692
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_116.zip",
+      "size_bytes": 5024778
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_117.zip",
+      "size_bytes": 5004712
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_118.zip",
+      "size_bytes": 5031942
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_119.zip",
+      "size_bytes": 4972508
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_120.zip",
+      "size_bytes": 4907398
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_121.zip",
+      "size_bytes": 4996296
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_122.zip",
+      "size_bytes": 4981148
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_123.zip",
+      "size_bytes": 5029950
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_124.zip",
+      "size_bytes": 4941022
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_125.zip",
+      "size_bytes": 4983104
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_126.zip",
+      "size_bytes": 4983366
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_127.zip",
+      "size_bytes": 5017080
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_128.zip",
+      "size_bytes": 5027280
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_129.zip",
+      "size_bytes": 5017888
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_130.zip",
+      "size_bytes": 4958236
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_131.zip",
+      "size_bytes": 5011416
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_132.zip",
+      "size_bytes": 4991050
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_133.zip",
+      "size_bytes": 5022798
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_134.zip",
+      "size_bytes": 4987634
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_135.zip",
+      "size_bytes": 5023224
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_136.zip",
+      "size_bytes": 4978066
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_137.zip",
+      "size_bytes": 5023112
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_138.zip",
+      "size_bytes": 5015914
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_139.zip",
+      "size_bytes": 5003276
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_140.zip",
+      "size_bytes": 4968814
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_141.zip",
+      "size_bytes": 4979976
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_142.zip",
+      "size_bytes": 4987192
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_143.zip",
+      "size_bytes": 4944238
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_144.zip",
+      "size_bytes": 4971590
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_145.zip",
+      "size_bytes": 5002888
+    },
+    {
+      "filename": "books_seerah_batch_03_of_07_webp_part_146.zip",
+      "size_bytes": 1525386
+    }
+  ],
+  "partial_recovered": [
+    "mj-787-seerat-ul-halbiyah-vol-2"
+  ],
+  "excluded": []
+}

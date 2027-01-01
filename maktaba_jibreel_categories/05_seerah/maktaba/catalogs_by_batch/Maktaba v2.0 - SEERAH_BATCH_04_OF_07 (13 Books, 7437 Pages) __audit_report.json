@@ -1,0 +1,166 @@
+{
+  "batch_id": "SEERAH_BATCH_04_OF_07",
+  "category": "05_seerah",
+  "total_books": 13,
+  "complete_books": 8,
+  "partial_recovered_books": 5,
+  "excluded_books": 0,
+  "hard_audit_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "text_and_json_zips": [
+    {
+      "file": "books_seerah_batch_04_of_07_text_and_json_part01.zip",
+      "size_bytes": 5904925
+    },
+    {
+      "file": "books_seerah_batch_04_of_07_text_and_json_part02.zip",
+      "size_bytes": 5955058
+    },
+    {
+      "file": "books_seerah_batch_04_of_07_text_and_json_part03.zip",
+      "size_bytes": 795450
+    }
+  ],
+  "webp_zips_count": 93,
+  "webp_total_bytes": 557128766,
+  "webp_parts_by_book": {
+    "mj-796-dalail-un-nubowah-vol-3": [
+      "books_seerah_batch_04_of_07_webps_part001.zip",
+      "books_seerah_batch_04_of_07_webps_part002.zip",
+      "books_seerah_batch_04_of_07_webps_part003.zip",
+      "books_seerah_batch_04_of_07_webps_part004.zip",
+      "books_seerah_batch_04_of_07_webps_part005.zip",
+      "books_seerah_batch_04_of_07_webps_part006.zip",
+      "books_seerah_batch_04_of_07_webps_part007.zip",
+      "books_seerah_batch_04_of_07_webps_part008.zip",
+      "books_seerah_batch_04_of_07_webps_part009.zip"
+    ],
+    "mj-814-ruhamaa-o-bainahum-vol-2": [
+      "books_seerah_batch_04_of_07_webps_part009.zip",
+      "books_seerah_batch_04_of_07_webps_part010.zip",
+      "books_seerah_batch_04_of_07_webps_part011.zip"
+    ],
+    "mj-815-ruhamaa-o-bainahum-vol-3": [
+      "books_seerah_batch_04_of_07_webps_part011.zip",
+      "books_seerah_batch_04_of_07_webps_part012.zip",
+      "books_seerah_batch_04_of_07_webps_part013.zip"
+    ],
+    "mj-799-zaad-ul-maad-vol-1-2": [
+      "books_seerah_batch_04_of_07_webps_part013.zip",
+      "books_seerah_batch_04_of_07_webps_part014.zip",
+      "books_seerah_batch_04_of_07_webps_part015.zip",
+      "books_seerah_batch_04_of_07_webps_part016.zip",
+      "books_seerah_batch_04_of_07_webps_part017.zip",
+      "books_seerah_batch_04_of_07_webps_part018.zip",
+      "books_seerah_batch_04_of_07_webps_part019.zip",
+      "books_seerah_batch_04_of_07_webps_part020.zip",
+      "books_seerah_batch_04_of_07_webps_part021.zip",
+      "books_seerah_batch_04_of_07_webps_part022.zip",
+      "books_seerah_batch_04_of_07_webps_part023.zip",
+      "books_seerah_batch_04_of_07_webps_part024.zip",
+      "books_seerah_batch_04_of_07_webps_part025.zip",
+      "books_seerah_batch_04_of_07_webps_part026.zip",
+      "books_seerah_batch_04_of_07_webps_part027.zip"
+    ],
+    "mj-800-zaad-ul-maad-vol-3-4": [
+      "books_seerah_batch_04_of_07_webps_part027.zip",
+      "books_seerah_batch_04_of_07_webps_part028.zip",
+      "books_seerah_batch_04_of_07_webps_part029.zip",
+      "books_seerah_batch_04_of_07_webps_part030.zip",
+      "books_seerah_batch_04_of_07_webps_part031.zip",
+      "books_seerah_batch_04_of_07_webps_part032.zip",
+      "books_seerah_batch_04_of_07_webps_part033.zip",
+      "books_seerah_batch_04_of_07_webps_part034.zip",
+      "books_seerah_batch_04_of_07_webps_part035.zip",
+      "books_seerah_batch_04_of_07_webps_part036.zip",
+      "books_seerah_batch_04_of_07_webps_part037.zip",
+      "books_seerah_batch_04_of_07_webps_part038.zip",
+      "books_seerah_batch_04_of_07_webps_part039.zip",
+      "books_seerah_batch_04_of_07_webps_part040.zip",
+      "books_seerah_batch_04_of_07_webps_part041.zip"
+    ],
+    "mj-804-seerat-un-nabi-s-a-w-vol-1": [
+      "books_seerah_batch_04_of_07_webps_part041.zip",
+      "books_seerah_batch_04_of_07_webps_part042.zip",
+      "books_seerah_batch_04_of_07_webps_part043.zip",
+      "books_seerah_batch_04_of_07_webps_part044.zip",
+      "books_seerah_batch_04_of_07_webps_part045.zip",
+      "books_seerah_batch_04_of_07_webps_part046.zip",
+      "books_seerah_batch_04_of_07_webps_part047.zip",
+      "books_seerah_batch_04_of_07_webps_part048.zip",
+      "books_seerah_batch_04_of_07_webps_part049.zip",
+      "books_seerah_batch_04_of_07_webps_part050.zip"
+    ],
+    "mj-806-seerat-un-nabi-s-a-w-vol-3": [
+      "books_seerah_batch_04_of_07_webps_part050.zip",
+      "books_seerah_batch_04_of_07_webps_part051.zip",
+      "books_seerah_batch_04_of_07_webps_part052.zip",
+      "books_seerah_batch_04_of_07_webps_part053.zip",
+      "books_seerah_batch_04_of_07_webps_part054.zip",
+      "books_seerah_batch_04_of_07_webps_part055.zip",
+      "books_seerah_batch_04_of_07_webps_part056.zip",
+      "books_seerah_batch_04_of_07_webps_part057.zip"
+    ],
+    "mj-801-seerat-un-nabi-ibn-e-hashham-vol-1": [
+      "books_seerah_batch_04_of_07_webps_part057.zip",
+      "books_seerah_batch_04_of_07_webps_part058.zip",
+      "books_seerah_batch_04_of_07_webps_part059.zip",
+      "books_seerah_batch_04_of_07_webps_part060.zip",
+      "books_seerah_batch_04_of_07_webps_part061.zip",
+      "books_seerah_batch_04_of_07_webps_part062.zip"
+    ],
+    "mj-813-ruhamaa-o-bainahum-vol-1": [
+      "books_seerah_batch_04_of_07_webps_part062.zip",
+      "books_seerah_batch_04_of_07_webps_part063.zip",
+      "books_seerah_batch_04_of_07_webps_part064.zip",
+      "books_seerah_batch_04_of_07_webps_part065.zip",
+      "books_seerah_batch_04_of_07_webps_part066.zip"
+    ],
+    "mj-816-ruhamaa-o-bainahum-vol-4": [
+      "books_seerah_batch_04_of_07_webps_part066.zip",
+      "books_seerah_batch_04_of_07_webps_part067.zip",
+      "books_seerah_batch_04_of_07_webps_part068.zip",
+      "books_seerah_batch_04_of_07_webps_part069.zip",
+      "books_seerah_batch_04_of_07_webps_part070.zip"
+    ],
+    "mj-805-seerat-un-nabi-s-a-w-vol-2": [
+      "books_seerah_batch_04_of_07_webps_part070.zip",
+      "books_seerah_batch_04_of_07_webps_part071.zip",
+      "books_seerah_batch_04_of_07_webps_part072.zip",
+      "books_seerah_batch_04_of_07_webps_part073.zip",
+      "books_seerah_batch_04_of_07_webps_part074.zip",
+      "books_seerah_batch_04_of_07_webps_part075.zip",
+      "books_seerah_batch_04_of_07_webps_part076.zip"
+    ],
+    "mj-807-seerat-un-nabi-s-a-w-vol-4": [
+      "books_seerah_batch_04_of_07_webps_part076.zip",
+      "books_seerah_batch_04_of_07_webps_part077.zip",
+      "books_seerah_batch_04_of_07_webps_part078.zip",
+      "books_seerah_batch_04_of_07_webps_part079.zip",
+      "books_seerah_batch_04_of_07_webps_part080.zip",
+      "books_seerah_batch_04_of_07_webps_part081.zip",
+      "books_seerah_batch_04_of_07_webps_part082.zip",
+      "books_seerah_batch_04_of_07_webps_part083.zip",
+      "books_seerah_batch_04_of_07_webps_part084.zip",
+      "books_seerah_batch_04_of_07_webps_part085.zip",
+      "books_seerah_batch_04_of_07_webps_part086.zip",
+      "books_seerah_batch_04_of_07_webps_part087.zip"
+    ],
+    "mj-802-seerat-un-nabi-ibn-e-hashham-vol-2": [
+      "books_seerah_batch_04_of_07_webps_part087.zip",
+      "books_seerah_batch_04_of_07_webps_part088.zip",
+      "books_seerah_batch_04_of_07_webps_part089.zip",
+      "books_seerah_batch_04_of_07_webps_part090.zip",
+      "books_seerah_batch_04_of_07_webps_part091.zip",
+      "books_seerah_batch_04_of_07_webps_part092.zip",
+      "books_seerah_batch_04_of_07_webps_part093.zip"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "SEERAH_BATCH_01_OF_07",
+  "category_code": "05_seerah",
+  "priority": "P1",
+  "generated_at": "2026-12-31T13:42:27.454436+00:00",
+  "totals": {
+    "books": 18,
+    "pages": 7667,
+    "text_pages": 7306,
+    "blank_pages": 146,
+    "blocked_pages": 215,
+    "chars": 12475207,
+    "toc_entries": 3687
+  },
+  "hard_audit": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "archives": [
+    {
+      "filename": "books_seerah_batch_01_of_07_text_and_json.zip",
+      "size_bytes": 13094528,
+      "size_mb": 12.49,
+      "compression": "ZIP_DEFLATED",
+      "testzip": "PASS"
+    },
+    {
+      "filename": "books_seerah_batch_01_of_07_webps_part1.zip",
+      "size_bytes": 218315278,
+      "size_mb": 208.2,
+      "files": 2865,
+      "compression": "ZIP_STORED",
+      "testzip": "PASS"
+    },
+    {
+      "filename": "books_seerah_batch_01_of_07_webps_part2.zip",
+      "size_bytes": 230561986,
+      "size_mb": 219.88,
+      "files": 2941,
+      "compression": "ZIP_STORED",
+      "testzip": "PASS"
+    },
+    {
+      "filename": "books_seerah_batch_01_of_07_webps_part3.zip",
+      "size_bytes": 172164050,
+      "size_mb": 164.19,
+      "files": 1879,
+      "compression": "ZIP_STORED",
+      "testzip": "PASS"
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": [],
+  "partial_recovered": [
+    {
+      "slug": "mj-776-uswa-e-rasool-e-akram-s-a-w",
+      "title_urdu": "اسوۂ رسول اکرم صلی اللہ علیہ وسلم",
+      "page_count": 401,
+      "text_pages": 196,
+      "blocked_pages": 205,
+      "reason": "blocked_copyright_filter on subset of pages; all non-blocked pages, full TOC, and 100% WebP images preserved"
+    },
+    {
+      "slug": "mj-774-inciclopidia-seerat-un-nabi",
+      "title_urdu": "انسائیکلوپیڈیا سیرت النبی صلی اللہ علیہ وسلم",
+      "page_count": 481,
+      "text_pages": 470,
+      "blocked_pages": 10,
+      "reason": "blocked_copyright_filter on subset of pages; all non-blocked pages, full TOC, and 100% WebP images preserved"
+    }
+  ]
+}

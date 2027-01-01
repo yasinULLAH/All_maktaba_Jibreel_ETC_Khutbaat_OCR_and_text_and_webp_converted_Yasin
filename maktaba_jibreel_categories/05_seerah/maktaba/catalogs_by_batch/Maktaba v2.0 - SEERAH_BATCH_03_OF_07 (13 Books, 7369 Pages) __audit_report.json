@@ -1,0 +1,259 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "SEERAH_BATCH_03_OF_07",
+  "category": "05_seerah",
+  "generated_at": "2026-12-31T12:19:11.842941+00:00",
+  "audit_status": "PASS",
+  "hard_assertions": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "totals": {
+    "book_count": 13,
+    "complete_books_count": 12,
+    "partial_recovered_count": 1,
+    "total_pages": 7369,
+    "total_text_pages": 7328,
+    "total_blank_pages": 21,
+    "total_blocked_pages": 20,
+    "total_chars": 16967616,
+    "total_toc_entries": 11149,
+    "total_webp_bytes": 722117008
+  },
+  "partial_recovered": [
+    {
+      "slug": "mj-787-seerat-ul-halbiyah-vol-2",
+      "reason": "20 pages blocked by upstream multimodal copyright safety filter; tagged status='blocked_copyright_filter' and isolated under partial_recovered/.",
+      "blocked_pages_count": 20
+    }
+  ],
+  "excluded": [],
+  "books": [
+    {
+      "slug": "mj-785-al-khasais-ul-kubra-vol-2",
+      "status": "complete",
+      "page_count": 577,
+      "text_pages": 577,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "text_chars": 1284875,
+      "toc_entries": 654,
+      "webp_bytes": 48721942,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-786-seerat-ul-halbiyah-vol-1",
+      "status": "complete",
+      "page_count": 665,
+      "text_pages": 661,
+      "blank_pages": 4,
+      "blocked_pages": 0,
+      "text_chars": 1666033,
+      "toc_entries": 1248,
+      "webp_bytes": 70647620,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-787-seerat-ul-halbiyah-vol-2",
+      "status": "partial_recovered",
+      "page_count": 613,
+      "text_pages": 587,
+      "blank_pages": 6,
+      "blocked_pages": 20,
+      "text_chars": 1435236,
+      "toc_entries": 1028,
+      "webp_bytes": 61069184,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-788-seerat-ul-halbiyah-vol-3",
+      "status": "complete",
+      "page_count": 441,
+      "text_pages": 440,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "text_chars": 1106991,
+      "toc_entries": 755,
+      "webp_bytes": 53211030,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-789-seerat-ul-halbiyah-vol-4",
+      "status": "complete",
+      "page_count": 421,
+      "text_pages": 421,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "text_chars": 1042675,
+      "toc_entries": 971,
+      "webp_bytes": 50183444,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-790-seerat-ul-halbiyah-vol-5",
+      "status": "complete",
+      "page_count": 525,
+      "text_pages": 524,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "text_chars": 1299430,
+      "toc_entries": 1833,
+      "webp_bytes": 63592396,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-791-seerat-ul-halbiyah-vol-6",
+      "status": "complete",
+      "page_count": 553,
+      "text_pages": 552,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "text_chars": 1356330,
+      "toc_entries": 2118,
+      "webp_bytes": 68219016,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-792-khususiyaat-e-mustafa-vol-1",
+      "status": "complete",
+      "page_count": 529,
+      "text_pages": 527,
+      "blank_pages": 2,
+      "blocked_pages": 0,
+      "text_chars": 880550,
+      "toc_entries": 349,
+      "webp_bytes": 37591288,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-793-khususiyaat-e-mustafa-vol-2",
+      "status": "complete",
+      "page_count": 545,
+      "text_pages": 544,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "text_chars": 897648,
+      "toc_entries": 307,
+      "webp_bytes": 40693008,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-794-khususiyaat-e-mustafa-vol-3",
+      "status": "complete",
+      "page_count": 537,
+      "text_pages": 536,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "text_chars": 878852,
+      "toc_entries": 203,
+      "webp_bytes": 39914888,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-795-khususiyaat-e-mustafa-vol-4",
+      "status": "complete",
+      "page_count": 553,
+      "text_pages": 552,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "text_chars": 900813,
+      "toc_entries": 198,
+      "webp_bytes": 40514776,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-797-dalail-un-nubowah-vol-1",
+      "status": "complete",
+      "page_count": 601,
+      "text_pages": 599,
+      "blank_pages": 2,
+      "blocked_pages": 0,
+      "text_chars": 1823161,
+      "toc_entries": 782,
+      "webp_bytes": 63947576,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    },
+    {
+      "slug": "mj-798-dalail-un-nubowah-vol-2",
+      "status": "complete",
+      "page_count": 809,
+      "text_pages": 808,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "text_chars": 2395022,
+      "toc_entries": 703,
+      "webp_bytes": 83810840,
+      "defects": {
+        "ufffd": 0,
+        "devanagari": 0,
+        "markdown_code_fences": 0,
+        "watermarks_remaining": 0
+      }
+    }
+  ]
+}

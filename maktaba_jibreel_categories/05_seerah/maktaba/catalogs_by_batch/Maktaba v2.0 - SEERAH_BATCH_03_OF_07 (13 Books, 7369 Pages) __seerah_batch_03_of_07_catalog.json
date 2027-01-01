@@ -1,0 +1,885 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "SEERAH_BATCH_03_OF_07",
+  "category": "05_seerah",
+  "generated_at": "2026-12-31T12:19:11.842941+00:00",
+  "drive_folder_id": "19gjXfHhXm6hAPh3syCcpv7LH8k9ZKlw-",
+  "drive_folder_url": "https://drive.google.com/drive/folders/19gjXfHhXm6hAPh3syCcpv7LH8k9ZKlw-",
+  "totals": {
+    "book_count": 13,
+    "complete_books_count": 12,
+    "partial_recovered_count": 1,
+    "total_pages": 7369,
+    "total_text_pages": 7328,
+    "total_blank_pages": 21,
+    "total_blocked_pages": 20,
+    "total_chars": 16967616,
+    "total_toc_entries": 11149,
+    "total_webp_bytes": 722117008
+  },
+  "excluded": [],
+  "partial_recovered": [
+    "mj-787-seerat-ul-halbiyah-vol-2"
+  ],
+  "books": [
+    {
+      "slug": "mj-785-al-khasais-ul-kubra-vol-2",
+      "mjbz_id": "785",
+      "series": "Al-Khasais-ul-Kubra",
+      "vol_num": 2,
+      "category": "سیرت النبی صلی اللہ علیہ وسلم/الخصائص الکبری از علامہ سیوطی",
+      "title_urdu": "الخصائص الکبری جلد 2",
+      "title_english": "Al-Khasais-ul-Kubra Vol 2",
+      "title_arabic": "الخصائص الكبرى الجزء الثاني",
+      "title_roman_urdu": "Al-Khasais-ul-Kubra Jild 2",
+      "author_urdu": "امام جلال الدین عبدالرحمٰن بن ابی بکر سیوطی رحمۃ اللہ علیہ",
+      "author_english": "Imam Jalaluddin Abdur Rahman ibn Abi Bakr Suyuti Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ممتاز اکیڈمی، فضل الٰہی مارکیٹ چوک اردو بازار لاہور",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-785-al-khasais-ul-kubra-vol-2",
+      "page_count": 577,
+      "text_pages_count": 577,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1284875,
+      "toc_count": 654,
+      "page_offset": 1,
+      "total_webp_bytes": 48721942,
+      "source_url": "https://drive.google.com/file/d/1IT9o9PIA_8FjrF5bgC0STmJOxum6H-7n/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "الخصائصُ الكُبْرَىٰ\nجلد دوم\nمصنف\nعلامہ امام جلال الدین سیوطی رحمۃ اللہ علیہ\nترتیب و تدوین\nمولانا عبدالاحد قادری\nممتاز اکیڈمی لاہور\nصلی اللہ علیہ و بارک وسلم\nمحمد حبیب"
+        },
+        {
+          "page_number": 145,
+          "printed_page": 144,
+          "image": "pages/page-0145.webp",
+          "excerpt": "خصائص الکبریٰ ﴿144﴾ حصہ دوم\nوہ مسجد کی صفائی کیا کرتی تھی، جب وہ فوت ہوئی تو اس کی اطلاع رسول اللہ ﷺ کو نہ دی گئی۔ رسول اللہ ﷺ ام محجن رضی اللہ عنہا کی قبر پر گزرے، آپ نے پوچھا: یہ کس کی قبر ہے؟ صحابہ نے بتایا کہ یہ ام محجن رضی اللہ عنہا کی قبر ہے۔ آپ نے فرمایا: وہی عورت جو مسجد کی صفائی کیا کرتی تھی؟ صحابہ نے عرض کیا:"
+        },
+        {
+          "page_number": 289,
+          "printed_page": 288,
+          "image": "pages/page-0289.webp",
+          "excerpt": "خصائص الکبریٰ 288 حصہ دوم\nحضرت نعمان بن بشیر رضی اللہ عنہ کی شہادت کی خبر دینا:\nحضرت عاصم بن عمر بن قتادہ رضی اللہ عنہ سے روایت ہے۔ انہوں نے کہا کہ عمرہ بنت رواحہ رضی اللہ عنہا اپنے بیٹے نعمان بن بشیر رضی اللہ عنہ کو بچھونے میں لپیٹے اٹھائے رسول اللہ صلی اللہ علیہ وسلم کے پاس آئیں اور عرض کیا: یا رسول اللہ صلی اللہ علی"
+        },
+        {
+          "page_number": 433,
+          "printed_page": 432,
+          "image": "pages/page-0433.webp",
+          "excerpt": "خصائص الکبریٰ ﴿432﴾ حصہ دوم\nگی تو اسے نہ لکھا جائے گا اور اگر اس بدی کو عمل میں لے آئے تو ایک ہی گناہ لکھا جائے گا اور جب ان میں سے کوئی نیکی کا قصد کرے اور اگر اس نے ایسا نہ کیا تو اس کے لئے ایک نیکی لکھی جائے گی اور اگر وہ عمل میں لے آیا تو اس کیلئے دس گنا سے سات سو گنا تک نیکی لکھی جائے گی تو اس امت کو میری امت بنا "
+        },
+        {
+          "page_number": 577,
+          "printed_page": 576,
+          "image": "pages/page-0577.webp",
+          "excerpt": "خصائص الکبریٰ ﴿576﴾ حصہ دوم\nابراہیم علیہ السلام پر آیا گویا کہ اس نے نماز پڑھی، پھر حضرت عبدالرحمٰن بن عمر رضی اللہ عنہ آئے اور اس کے پاس کھڑے ہو کر فرمایا اے شخص! شاید کہ تم نے اپنی عبادت ختم کر لی ہے اور میں اپنے شہر کے کم عقلوں کی طرف تجھ پر بے خوف نہیں ہوں پھر وہ لپٹا اور آسمان میں چلا گیا۔\n﴿ابو نعیم﴾\n\nوہ نشانیاں ج"
+        }
+      ]
+    },
+    {
+      "slug": "mj-786-seerat-ul-halbiyah-vol-1",
+      "mjbz_id": "786",
+      "series": "Seerat-ul-Halbiyah",
+      "vol_num": 1,
+      "category": "سیرت النبی صلی اللہ علیہ وسلم/ام السیر سیرت حلبیہ اردو مع اضافات",
+      "title_urdu": "ام السیر سیرت حلبیہ اردو مع اضافات جلد 1",
+      "title_english": "Umm-us-Siyar Seerat-ul-Halbiyah Urdu Vol 1",
+      "title_arabic": "أم السير السيرة الحلبية بالأردية الجزء الأول",
+      "title_roman_urdu": "Umm-us-Siyar Seerat-ul-Halbiyah Urdu Jild 1",
+      "author_urdu": "علامہ علی ابن برہان الدین حلبی رحمۃ اللہ علیہ (مترجم: حضرت مولانا محمد اسلم قاسمی رحمۃ اللہ علیہ)",
+      "author_english": "Allama Ali ibn Burhanuddin Halabi Rahmatullahi Alayh (Translator: Maulana Muhammad Aslam Qasmi Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت، اردو بازار ایم اے جناح روڈ کراچی پاکستان",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-786-seerat-ul-halbiyah-vol-1",
+      "page_count": 665,
+      "text_pages_count": 661,
+      "blank_pages_count": 4,
+      "blank_pages": [
+        3,
+        159,
+        381,
+        419
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1666033,
+      "toc_count": 1248,
+      "page_offset": 1,
+      "total_webp_bytes": 70647620,
+      "source_url": "https://drive.google.com/file/d/1W7wxSRf0ZIdct9a8NsK9xGR1oHTc9FZ_/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "سِيرَةُ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ کی نہایت مفصل و مستند تصنیف\nعلامہ علی ابن برہان الدین حلبی کی\nانسان العيون في سيرة الامين المامون کا اردو ترجمہ\nاُمُّ السِّيَر\nمع اضافات\nسیرۃ حلبیہ اردو مترجم\nمرتب و مترجم اردو: مولانا محمد اسلم قاسمی فاضل دیوبند\nزیر سرپرستی: حکیم الاسلام مولانا قاری محمد طیب صاحب\nدارا"
+        },
+        {
+          "page_number": 168,
+          "printed_page": 167,
+          "image": "pages/page-0168.webp",
+          "excerpt": "سیرت حلبیہ اُردو | ۱۶۷ | جلد اول نصف اول\n\nنبی ظاہر ہوں گے۔ چنانچہ ایک روایت ہے کہ جب حضرت ابراہیم کو حکم دیا گیا کہ وہ اپنے بیٹے کی والدہ حضرت ہاجرہ کو وہاں سے مکے کی طرف لے جائیں تو وہ حضرت ہاجرہ اور اپنے بیٹے کو لے کر براق پر روانہ ہوئے، جب وہ مکے پہنچے تو حضرت جبرئیل نے ان سے کہا کہ یہیں اتر جائیے۔ حضرت ابراہیم نے ک"
+        },
+        {
+          "page_number": 333,
+          "printed_page": 332,
+          "image": "pages/page-0333.webp",
+          "excerpt": "سیرت حلبیہ اُردو ۳۳۲ جلد اول نصف اول\nکو روتے دیکھ کر رونے لگے ہیں آپ نے فرمایا۔\n\"یہ قبر جس کے پاس جا کر میں بیٹھا تھا آمنہ کی قبر ہے۔ میں نے اللہ تعالیٰ سے اس قبر پر جانے کی اجازت مانگی تھی اللہ تعالیٰ نے مجھے اجازت دے دی۔ پھر میں نے ان کے لئے دعا کرنے اور ایک روایت میں ہے کہ مغفرت مانگنے کی اجازت چاہی تو اللہ تعالیٰ ن"
+        },
+        {
+          "page_number": 500,
+          "printed_page": 499,
+          "image": "pages/page-0500.webp",
+          "excerpt": "سیرت حلبیہ اُردو ۴۹۹ جلد اول نصف اول\nصلی اللہ علیہ وسلم کی زندگی ہی میں نبوت کا دعویٰ کیا تھا اور پھر آنحضرت صلی اللہ علیہ وسلم کی وفات کے بعد اس کی طاقت زور پکڑ گئی تھی۔ اسی زمانے میں حضرت خالد نے طلیحہ کذاب کے ایک ایسے ساتھی سے پوچھا جو کہ اب مسلمان ہو چکا تھا۔\n”طلیحہ کذاب تمہیں اپنی وحی کی کیا باتیں بتلایا کرتا تھا؟"
+        },
+        {
+          "page_number": 665,
+          "printed_page": 664,
+          "image": "pages/page-0665.webp",
+          "excerpt": "سیرت حلبیہ اُردو | ۶۶۴ | جلد اول نصف اول\n\nتھے جو جبرئیل علیہ السلام اور اس نبی کو جس کے پاس وہ وحی آتی تھی اپنے گھیرے میں لے لیا کرتے تھے اور شیاطین کو ان دونوں کے قریب آنے سے دھکیلتے رہتے تھے تاکہ شیاطین اس وحی کو نہ سن سکیں جو جبرئیل علیہ السلام اس نبی کے پاس غیب سے لا کر پہنچا رہے ہیں۔ اور پھر اس وحی کو اپنے کاہنوں "
+        }
+      ]
+    },
+    {
+      "slug": "mj-787-seerat-ul-halbiyah-vol-2",
+      "mjbz_id": "787",
+      "series": "Seerat-ul-Halbiyah",
+      "vol_num": 2,
+      "category": "سیرت النبی صلی اللہ علیہ وسلم/ام السیر سیرت حلبیہ اردو مع اضافات",
+      "title_urdu": "ام السیر سیرت حلبیہ اردو مع اضافات جلد 2",
+      "title_english": "Umm-us-Siyar Seerat-ul-Halbiyah Urdu Vol 2",
+      "title_arabic": "أم السير السيرة الحلبية بالأردية الجزء الثاني",
+      "title_roman_urdu": "Umm-us-Siyar Seerat-ul-Halbiyah Urdu Jild 2",
+      "author_urdu": "علامہ علی ابن برہان الدین حلبی رحمۃ اللہ علیہ (مترجم: حضرت مولانا محمد اسلم قاسمی رحمۃ اللہ علیہ)",
+      "author_english": "Allama Ali ibn Burhanuddin Halabi Rahmatullahi Alayh (Translator: Maulana Muhammad Aslam Qasmi Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت، اردو بازار ایم اے جناح روڈ کراچی پاکستان",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "partial_recovered",
+      "archive_path": "partial_recovered/mj-787-seerat-ul-halbiyah-vol-2",
+      "page_count": 613,
+      "text_pages_count": 587,
+      "blank_pages_count": 6,
+      "blank_pages": [
+        77,
+        187,
+        245,
+        357,
+        397,
+        417
+      ],
+      "blocked_pages_count": 20,
+      "blocked_pages": [
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335,
+        336,
+        337
+      ],
+      "text_char_count": 1435236,
+      "toc_count": 1028,
+      "page_offset": 1,
+      "total_webp_bytes": 61069184,
+      "source_url": "https://drive.google.com/file/d/1kMGnRDoJZkU1X9STarS395ewx2ld_nCe/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "سیرۃ النبی صلی اللہ علیہ وسلم کی نہایت مفصل و مستند تصنیف\nعلامہ علی ابن برہان الدین حلبی کی\nانسان العیون فی سیرۃ الامین المامون کا اردو ترجمہ\nاُمُّ السِّيَر\nمع اضافات\nسیرۃ حلبیہ اردو\nمرتب و مترجم اردو: مولانا محمد اسلم قاسمی فاضل دیوبند\nزیر سرپرستی: حکیم الاسلام مولانا قاری محمد طیب صاحب\nدارالاشاعت\nاردو بازار ایم اے جن"
+        },
+        {
+          "page_number": 148,
+          "printed_page": 147,
+          "image": "pages/page-0148.webp",
+          "excerpt": "سیرت حلبیہ اُردو | ۱۴۷ | جلد اول نصف آخر\n\nاس بات کی تہہ کو پہنچ سکیں کہ آیا وہ ہستی جو آنحضرت ﷺ کے پاس آتی ہے اس وحی خداوندی کی امین ہے جو وہ آپ سے پہلے دوسرے نبیوں کے پاس لے کر آتی رہی ہے یا یہ کوئی بیہوشی اور بیماری ہے جو انبیاء کو بھی آ سکتی ہے (کیونکہ بعض بیماریاں ایسی ہیں جو نبیوں پر طاری ہونی ممکن نہیں ہے جیسے جن"
+        },
+        {
+          "page_number": 307,
+          "printed_page": 306,
+          "image": "pages/page-0307.webp",
+          "excerpt": "سیرت حلبیہ اردو | ۳۰۶ | جلد اول نصف آخر\n\nہوں۔ میں غریبوں کا ٹھکانہ اور بیکسوں کا والی تھا، مجھے موت نے زبردستی چھین لیا حالانکہ میں خود بڑا طاقتور اور معزور تھا۔\nکہتے ہیں آنحضرت صلی اللہ علیہ وسلم نے فرمایا ہے کہ یہ ذوالنون ہی سیف ابن ذی یزن حمیری تھا۔\nبہر حال ابو کبشہ کے بارے میں ایک قول یہ بھی ہے کہ یہ نام آنحضرت صلی"
+        },
+        {
+          "page_number": 467,
+          "printed_page": 466,
+          "image": "pages/page-0467.webp",
+          "excerpt": "سیرت حلبیہ اُردو | ۴۶۶ | جلد اول نصف آخر\n\n(جس سے معلوم ہوا کہ اس طرح کھال میں نام وغیرہ کھدوانا ناجائز ہے) پھر اس نے کہا کہ اس کا کھانا کیا ہوگا۔ ارشاد ہوا ہر مردار گوشت اور ہر وہ گوشت جس پر یعنی جس کے ذبح کے وقت اللہ تعالیٰ کا نام نہ لیا گیا ہو۔ یعنی آدمیوں کا کھانا جو وہ چرا کر لے جاتا ہے۔ اس نے کہا اس کا پینا یعنی پ"
+        },
+        {
+          "page_number": 613,
+          "printed_page": 612,
+          "image": "pages/page-0613.webp",
+          "excerpt": "عورتوں اور بچوں کے لئے بہترین اسلامی کتابیں\n\n| اسوہ رسول اکرم ﷺ | حدیث کی مستند کتب سے زندگی کے ہر پہلو کے متعلق جامع ہدایات | ڈاکٹر عبدالحئی |\n| اسوہ صحابیات اور سیر الصحابیات | صحابی خواتین کے حالات | مولانا عبدالسلام ندوی |\n| تاریخ اسلام کامل | سوال و جواب کی صورت میں مکمل سیرت طیبہ | مولانا محمد میاں |\n| تعلیم الاس"
+        }
+      ]
+    },
+    {
+      "slug": "mj-788-seerat-ul-halbiyah-vol-3",
+      "mjbz_id": "788",
+      "series": "Seerat-ul-Halbiyah",
+      "vol_num": 3,
+      "category": "سیرت النبی صلی اللہ علیہ وسلم/ام السیر سیرت حلبیہ اردو مع اضافات",
+      "title_urdu": "ام السیر سیرت حلبیہ اردو مع اضافات جلد 3",
+      "title_english": "Umm-us-Siyar Seerat-ul-Halbiyah Urdu Vol 3",
+      "title_arabic": "أم السير السيرة الحلبية بالأردية الجزء الثالث",
+      "title_roman_urdu": "Umm-us-Siyar Seerat-ul-Halbiyah Urdu Jild 3",
+      "author_urdu": "علامہ علی ابن برہان الدین حلبی رحمۃ اللہ علیہ (مترجم: حضرت مولانا محمد اسلم قاسمی رحمۃ اللہ علیہ)",
+      "author_english": "Allama Ali ibn Burhanuddin Halabi Rahmatullahi Alayh (Translator: Maulana Muhammad Aslam Qasmi Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت، اردو بازار ایم اے جناح روڈ کراچی پاکستان",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-788-seerat-ul-halbiyah-vol-3",
+      "page_count": 441,
+      "text_pages_count": 440,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        441
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1106991,
+      "toc_count": 755,
+      "page_offset": 1,
+      "total_webp_bytes": 53211030,
+      "source_url": "https://drive.google.com/file/d/119jg-mIutMvsSDHejTXocIIJeeeJiJgr/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "سیرۃ النبی صلی اللہ علیہ وسلم کی نہایت مفصل و مستند تصنیف\nعلامہ علی ابن برہان الدین حلبی کی\nانسان العیون فی سیرۃ الامین المامون کا اردو ترجمہ\nاُمُّ السِّیَر\nمع اضافات\nسیرۃ حلبیہ اُردو\nجلد ۳\nمرتب و مترجم اُردو: مولانا محمد اسلم قاسمی فاضل دیوبند\nزیر سرپرستی: حکیم الاسلام مولانا قاری محمد طیب صاحب\nدارالاشاعت\nاردو بازار، "
+        },
+        {
+          "page_number": 111,
+          "printed_page": 110,
+          "image": "pages/page-0111.webp",
+          "excerpt": "سیرت حلبیہ اُردو        ۱۱۰        جلد دوم نصف اول\nغار میں لا کر ان کا دودھ دوہ دیا کریں۔ ادھر حضرت ابو بکرؓ کی صاحبزادی اسماءؓ شام کے وقت ان کے لئے کھانا پہنچایا کرتی تھیں۔\nاقول۔ مؤلف کہتے ہیں: درد میں حضرت عائشہؓ سے روایت ہے کہ اس غار کا پتہ سوائے عبد اللہ ابن ابو بکرؓ اور اسماءؓ کے اور کوئی نہیں جانتا تھا۔ یہی دونوں"
+        },
+        {
+          "page_number": 221,
+          "printed_page": 220,
+          "image": "pages/page-0221.webp",
+          "excerpt": "سیرت حلبیہ اُردو\t۲۲۰\tجلد دوم نصف اول\n\nدحیہ نے اپنی کتاب تنویر میں ذکر کیا ہے اور وہ یہ ہے کہ یہ بادشاہ تُبَّع اول نہیں تھا بلکہ تُبَّع اوسط تھا اور یہ تُبَّع اوسط ہی تھا جس نے بیت اللہ شریف پر غلاف چڑھایا تھا جبکہ اس سے پہلے وہ بیت اللہ ہی پر چڑھائی کرنے کا ارادہ کر چکا تھا۔ نیز اسی نے یثرب پر چڑھائی کی تھی اور اس کو ت"
+        },
+        {
+          "page_number": 331,
+          "printed_page": 330,
+          "image": "pages/page-0331.webp",
+          "excerpt": "سیرت حلبیہ اُردو | ۳۳۰ | جلد دوم نصف اول\nامیر ابو سفیان تھا۔ اس کے ساتھ ستائیس آدمی تھے۔ ایک قول ہے کہ انتالیس آدمی تھے جن میں مخرمہ ابن نوفل اور عمرو ابن عاص بھی شامل تھے۔ یہی وہ قافلہ ہے جس کا راستہ روکنے کے لئے آپ صلی اللہ علیہ وسلم روانہ ہوئے جب کہ یہ قافلہ ملک شام سے واپس آرہا تھا اور یہی واقعہ غزوۂ بدر کا سبب بھی"
+        },
+        {
+          "page_number": 440,
+          "printed_page": 439,
+          "image": "pages/page-0440.webp",
+          "excerpt": "سیرت حلبیہ اُردو ۴۳۹ جلد دوم نصف اول\n\nغرض حضرت ابن مسعودؓ کہتے ہیں کہ پھر میں نے اس کا سر تن سے جدا کر دیا۔\nایک دوسری روایت میں ابن مسعودؓ کہتے ہیں کہ جب میں اس کے تلوار مارنے لگا تو ابو جہل کا اور کچھ بس نہ چلا تو اس نے میرے منہ پر تھوک دیا۔ پھر وہ کہنے لگا،\n\"میری تلوار لے اور اس سے میری گردن شانوں کے پاس سے کاٹنا تاک"
+        }
+      ]
+    },
+    {
+      "slug": "mj-789-seerat-ul-halbiyah-vol-4",
+      "mjbz_id": "789",
+      "series": "Seerat-ul-Halbiyah",
+      "vol_num": 4,
+      "category": "سیرت النبی صلی اللہ علیہ وسلم/ام السیر سیرت حلبیہ اردو مع اضافات",
+      "title_urdu": "ام السیر سیرت حلبیہ اردو مع اضافات جلد 4",
+      "title_english": "Umm-us-Siyar Seerat-ul-Halbiyah Urdu Vol 4",
+      "title_arabic": "أم السير السيرة الحلبية بالأردية الجزء الرابع",
+      "title_roman_urdu": "Umm-us-Siyar Seerat-ul-Halbiyah Urdu Jild 4",
+      "author_urdu": "علامہ علی ابن برہان الدین حلبی رحمۃ اللہ علیہ (مترجم: حضرت مولانا محمد اسلم قاسمی رحمۃ اللہ علیہ)",
+      "author_english": "Allama Ali ibn Burhanuddin Halabi Rahmatullahi Alayh (Translator: Maulana Muhammad Aslam Qasmi Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت، اردو بازار ایم اے جناح روڈ کراچی پاکستان",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-789-seerat-ul-halbiyah-vol-4",
+      "page_count": 421,
+      "text_pages_count": 421,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1042675,
+      "toc_count": 971,
+      "page_offset": 1,
+      "total_webp_bytes": 50183444,
+      "source_url": "https://drive.google.com/file/d/17qARh_C315DvB3sBwupbLS5XGAyNfn5_/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "سیرۃ النبی صلی اللہ علیہ وسلم کی نہایت مفصل و مستند تصنیف\nعلامہ علی ابن برہان الدین حلبی کی\nانسان العیون فی سیرۃ الامین المامون کا اردو ترجمہ\nاُمُّ السِّيَر\nمع اضافات\nسیرۃ حلبیہ اُردو\nمرتب و مترجم اردو: مولانا محمد اسلم قاسمی فاضل دیوبند\nزیر سرپرستی: حکیم الاسلام مولانا قاری محمد طیب صاحب\nدارالاشاعت\nاُردو بازار ایم اے "
+        },
+        {
+          "page_number": 106,
+          "printed_page": 105,
+          "image": "pages/page-0106.webp",
+          "excerpt": "سیرت حلبیہ اُردو        ۱۰۵        جلد دوم نصف آخر\n\"یا رسول اللہ! آپ کیا فرماتے ہیں۔\"\nآپ نے فرمایا۔\n\"میں تمہیں گواہ بناتا ہوں کہ میں نے علی کی شادی اسی طرح کر دی ہے۔\"\nیہ روایت ابن عساکر نے بیان کی ہے۔ مگر علامہ ابن کثیر نے اس روایت کو منکر قرار دیا ہے اور کہا ہے کہ اس واقعہ کے متعلق بے شمار منکر اور موضوع حدیثیں ملتی ہ"
+        },
+        {
+          "page_number": 211,
+          "printed_page": 210,
+          "image": "pages/page-0211.webp",
+          "excerpt": "سیرت حلبیہ اُردو | ۲۱۰ | جلد دوم نصف آخر\nغور ہے۔\nایک روایت میں ہے کہ آپ نے دس دس شہیدوں پر نمازیں پڑھیں۔ یعنی نو لاشیں دوسروں کی لائی جاتی اور دسویں حضرت حمزہؓ کی ہوتی تھی اور آپ سب کی مشترک نماز پڑھتے تھے۔ پھر وہ نو لاشیں ہٹا دی جاتیں اور حضرت حمزہؓ کی لاش وہیں رہتی۔ اس کے بعد پھر دوسری نو لاشیں حمزہؓ کے برابر رکھ دی "
+        },
+        {
+          "page_number": 316,
+          "printed_page": 315,
+          "image": "pages/page-0316.webp",
+          "excerpt": "سیرت حلبیہ اُردو | ۳۱۵ | جلد دوم نصف آخر\nزید کی مژدہ گوشمالی ..... ”سن لو لڑکے۔ اللہ تعالیٰ نے تمہاری بات کی تصدیق فرمادی ہے اور منافقوں کو جھٹلا دیا ہے۔“\nایک روایت میں یہ لفظ ہیں کہ۔ یہی وہ لڑکا ہے جس کے کانوں کی اللہ تعالیٰ نے تصدیق فرمائی ہے اور وحی نازل فرمائی ہے کہ وَتَعِيَهَا أُذُنٌ وَّاعِيَةٌ۔\nچنانچہ اس کے بعد ح"
+        },
+        {
+          "page_number": 421,
+          "printed_page": 420,
+          "image": "pages/page-0421.webp",
+          "excerpt": "سیرت حلبیہ اُردو ۴۲۰ جلد دوم نصف آخر\nملکیت میں رہنا منظور کیا۔\nآنحضرت صلی اللہ علیہ وسلم نے ان کو اختیار دیا تھا کہ چاہے وہ اسے منظور کر لیں کہ آپ ان کو آزاد کر کے ان سے نکاح کر لیں اور چاہے باندی کی حیثیت سے ہی آپ کی فراش رہیں مگر انہوں نے یہی پسند کیا کہ آپ کی ملکیت میں یعنی باندی کے طور پر رہیں گی۔\nمگر بعض علماء نے "
+        }
+      ]
+    },
+    {
+      "slug": "mj-790-seerat-ul-halbiyah-vol-5",
+      "mjbz_id": "790",
+      "series": "Seerat-ul-Halbiyah",
+      "vol_num": 5,
+      "category": "سیرت النبی صلی اللہ علیہ وسلم/ام السیر سیرت حلبیہ اردو مع اضافات",
+      "title_urdu": "ام السیر سیرت حلبیہ اردو مع اضافات جلد 5",
+      "title_english": "Umm-us-Siyar Seerat-ul-Halbiyah Urdu Vol 5",
+      "title_arabic": "أم السير السيرة الحلبية بالأردية الجزء الخامس",
+      "title_roman_urdu": "Umm-us-Siyar Seerat-ul-Halbiyah Urdu Jild 5",
+      "author_urdu": "علامہ علی ابن برہان الدین حلبی رحمۃ اللہ علیہ (مترجم: حضرت مولانا محمد اسلم قاسمی رحمۃ اللہ علیہ)",
+      "author_english": "Allama Ali ibn Burhanuddin Halabi Rahmatullahi Alayh (Translator: Maulana Muhammad Aslam Qasmi Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت، اردو بازار ایم اے جناح روڈ کراچی پاکستان",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-790-seerat-ul-halbiyah-vol-5",
+      "page_count": 525,
+      "text_pages_count": 524,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        525
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1299430,
+      "toc_count": 1833,
+      "page_offset": 1,
+      "total_webp_bytes": 63592396,
+      "source_url": "https://drive.google.com/file/d/1jL4ppgo_1efEcm_voXnPQ--TJCWm8ZlX/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "سیرۃ النبی صلی اللہ علیہ وسلم کی نہایت مفصل و مستند تصنیف\nعلامہ علی ابن برہان الدین حلبی کی\nانسان العیون فی سیرۃ الامین المامون کا اردو ترجمہ\nاُمُّ السِّيَر\nمع اضافات\nسیرۃ حلبیہ اُردو\nمرتب و مترجم اردو: مولانا محمد اسلم قاسمی فاضل دیوبند\nزیر سرپرستی: حکیم الاسلام مولانا قاری محمد طیب صاحب\nدارالاشاعت\nاُردو بازار ایم اے "
+        },
+        {
+          "page_number": 132,
+          "printed_page": 131,
+          "image": "pages/page-0132.webp",
+          "excerpt": "خوش بختی بھی اسی شخص کو حاصل ہوتی ہے جو اس کا طلب گار اور آرزومند نہ ہو۔ اصل چیز آدمی کا استغناء ہے اگر آدمی مستغنی اور بے نیاز ہو تو خوش بختی اس کے حصے میں ضرور آتی ہے)\nایک روایت میں یہ بھی ہے کہ آنحضرت ﷺ نے حضرت علیؓ کو پرچم دینے کے بعد ان کے لئے دعا کرتے ہوئے فرمایا کہ اے اللہ! ان کو گرمی اور سردی دونوں سے بے نیاز ف"
+        },
+        {
+          "page_number": 263,
+          "printed_page": 262,
+          "image": "pages/page-0263.webp",
+          "excerpt": "سیرت حلبیہ اُردو\t۲۶۲\tجلد سوئم نصف اول\nتو آنحضرت ﷺ نے آرام فرمایا۔ یہ حجون کے مقام کی بات ہے جہاں حضرت زبیرؓ نے پرچم نصب کیا تھا۔\nحضرت جابرؓ کہتے ہیں کہ میں نے رسول اللہ ﷺ کو شعب ابو طالب کے پاس دیکھا کہ آپ ایک چمڑے کے قبہ میں ٹھہرے جو وہاں آپ کے لئے نصب کیا گیا تھا۔ قبہ میں آپ کے ساتھ آپ کی دو ازواج حضرت ام سلمہؓ اور ح"
+        },
+        {
+          "page_number": 394,
+          "printed_page": 393,
+          "image": "pages/page-0394.webp",
+          "excerpt": "سیرت حلبیہ اُردو | ۳۹۳ | جلد سوئم نصف اول\n\nانہوں نے عرض کیا۔\n”یا رسول اللہ وہ فرار ہو کر بچ نکلنے میں کامیاب ہو گیا تھا اور طائف کے ایک قلعہ میں بنی ثقیف کے پاس پناہ گزیں ہو گیا ہے۔!“\nآپ نے فرمایا۔\n”اس سے کہہ دو کہ اگر وہ میرے پاس مسلمان ہو کر آ جائے تو میں اس کے گھر والے اور اس کا مال اس کو واپس لوٹا دوں گا اور اس کے "
+        },
+        {
+          "page_number": 524,
+          "printed_page": 523,
+          "image": "pages/page-0524.webp",
+          "excerpt": "سیرت حلبیہ اُردو ۵۲۳ جلد سوئم نصف اول\n\"ہم تمہیں قتل کرنا نہیں چاہتے بلکہ ہم تو صرف یہ چاہتے ہیں کہ تمہارے بدلے مکے والوں سے کچھ مال و دولت حاصل کر لیں۔ ہم تمہیں اللہ کے نام پر عہد دیتے ہیں کہ (تم ہتھیار ڈال کر خود کو ہمارے قبضے میں دے دو تو) تمہیں ہرگز قتل نہیں کریں گے۔!\"\nمگر مسلمانوں نے ان کی بات ماننے سے انکار کر دیا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-791-seerat-ul-halbiyah-vol-6",
+      "mjbz_id": "791",
+      "series": "Seerat-ul-Halbiyah",
+      "vol_num": 6,
+      "category": "سیرت النبی صلی اللہ علیہ وسلم/ام السیر سیرت حلبیہ اردو مع اضافات",
+      "title_urdu": "ام السیر سیرت حلبیہ اردو مع اضافات (جلد 6)",
+      "title_english": "Seerat-ul-Halbiyah Urdu (Vol. 6)",
+      "title_arabic": "السيرة الحلبية (المجلد السادس)",
+      "title_roman_urdu": "Seerat-ul-Halbiyah Urdu (Jild 6)",
+      "author_urdu": "علامہ علی ابن برہان الدین حلبی رحمۃ اللہ علیہ (مترجم: حضرت مولانا محمد اسلم قاسمی رحمۃ اللہ علیہ)",
+      "author_english": "Allama Ali ibn Burhanuddin Halabi Rahmatullahi Alayh (Translator: Maulana Muhammad Aslam Qasmi Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت، اردو بازار ایم اے جناح روڈ کراچی پاکستان",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-791-seerat-ul-halbiyah-vol-6",
+      "page_count": 553,
+      "text_pages_count": 552,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        41
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1356330,
+      "toc_count": 2118,
+      "page_offset": 1,
+      "total_webp_bytes": 68219016,
+      "source_url": "https://drive.google.com/file/d/11enYP0iCpsos5A-S00veqmRUzkdAuyNT/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "سیرۃ النبی صلی اللہ علیہ وسلم کی نہایت مفصل و مستند تصنیف\nعلامہ علی ابن برہان الدین حلبی کی\nانسان العیون فی سیرۃ الامین المامون کا اردو ترجمہ\nاُمُّ السِّيَر\nمع اضافات\nسیرۃ حلبیہ اردو\nمرتب و مترجم اردو: مولانا محمد اسلم قاسمی فاضل دیوبند\nزیر سرپرستی: حکیم الاسلام مولانا قاری محمد طیب صاحب\nدارالاشاعت\nاردو بازار ایم اے جن"
+        },
+        {
+          "page_number": 140,
+          "printed_page": 139,
+          "image": "pages/page-0140.webp",
+          "excerpt": "سیرت حلبیہ اُردو\t۱۳۹\tجلد سوئم نصف آخر\nنے وہ پرچم حضرت بریدہؓ کے حوالے کیا اور مدینہ کے باہر جرف کے مقام پر لشکر کو ٹھہرا دیا (حضرت اسامہؓ ابن زید ایک بالکل نو عمر اور نوجوان لڑکے تھے جنہیں لشکر کا امیر بنایا گیا تھا جس میں بڑے بڑے ممتاز اور تجربہ کار صحابہ شریک تھے) ادھر مہاجر صحابہ میں سے کوئی بھی ایسا نہیں تھا جسے یہ"
+        },
+        {
+          "page_number": 278,
+          "printed_page": 277,
+          "image": "pages/page-0278.webp",
+          "excerpt": "سیرت حلبیہ اُردو | ۲۷۷ | جلد سوئم نصف آخر\nآپ ﷺ نے فرمایا :-\n\"تم پر اس سے کوئی گناہ نہیں کیونکہ تم بھی آدم کی بیٹیوں میں کی ایک عورت ہو۔ تمہیں بھی اللہ تعالیٰ نے اسی چیز کا پابند کیا ہے جس کا پابند اس نے باقی سب عورتوں کو کیا ہے۔ تم حج کا احرام باندھ لو۔\"\nایک روایت میں ہے کہ :-\n\"اپنا عمرہ ترک کر دو۔ یعنی عمرہ کے اعمال م"
+        },
+        {
+          "page_number": 416,
+          "printed_page": 415,
+          "image": "pages/page-0416.webp",
+          "excerpt": "سیرت حلبیہ اُردو        ۴۱۵        جلد سوئم نصف آخر\nمسلمانوں نے حضرت عمر فاروقؓ کی خلافت کے زمانے میں مصر فتح کیا تھا۔\nآنحضرت ﷺ کے چچا اور پھوپیاں\nبارہ چچا اور ان کے نام...... آنحضرت ﷺ کے بارہ چچا تھے جن کے نام یہ ہیں۔ حرث جو آپ کے دادا عبدالمطلب کے سب سے بڑے بیٹے تھے اور ان ہی کے نام سے عبدالمطلب کا لقب ابوالحرث تھا۔ "
+        },
+        {
+          "page_number": 553,
+          "printed_page": 552,
+          "image": "pages/page-0553.webp",
+          "excerpt": "دس عربی قلمی نسخوں کو سامنے رکھ کر طبع کئے جانے والے نسخہ کا مکمل اردو ترجمہ مع تخریج پہلی بار\n\nاردو ترجمہ\nدَلَائِلُ النُّبُوَّة\nاور صاحبِ شریعت ﷺ کے احوال کی مَعرفَت\n\nکامل ۴ جلد\n\nتصنیف: امام ابی بکر احمد بن الحسین البیہقیؒ\nترجمہ: مولانا محمد اسماعیل الجاروی\n\nدَارُالْاِشَاعَت\nاردو بازار، ایم اے جناح روڈ، کراچی-۱، فون: "
+        }
+      ]
+    },
+    {
+      "slug": "mj-792-khususiyaat-e-mustafa-vol-1",
+      "mjbz_id": "792",
+      "series": "Khususiyaat-e-Mustafa",
+      "vol_num": 1,
+      "category": "05_seerah",
+      "title_urdu": "خصوصیاتِ مصطفیٰ ﷺ (جلد 1)",
+      "title_english": "Khususiyaat-e-Mustafa (Vol. 1)",
+      "title_arabic": "خصوصيات المصطفى صلى الله عليه وسلم (المجلد الأول)",
+      "title_roman_urdu": "Khususiyaat-e-Mustafa (Jild 1)",
+      "author_urdu": "مولانا محمد ہارون معاویہ حفظہ اللہ",
+      "author_english": "Maulana Muhammad Haroon Muawiya Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "دار الاشاعت کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-792-khususiyaat-e-mustafa-vol-1",
+      "page_count": 529,
+      "text_pages_count": 527,
+      "blank_pages_count": 2,
+      "blank_pages": [
+        3,
+        527
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 880550,
+      "toc_count": 349,
+      "page_offset": 1,
+      "total_webp_bytes": 37591288,
+      "source_url": "https://drive.google.com/file/d/1zRmO_MMtIhz_m0W91JEZ9FqzDfzuHNEX/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "300 سے زائد کتب سے استفادہ شدہ کتاب جسکی تکمیل روضۃ الرسول صلی اللہ علیہ وسلم کے سائے میں بیٹھ کر کی گئی\nخصُوصِیَّاتِ مُصطَفیٰ صَلَّی اللّٰہُ عَلَیْہِ وَسَلَّمَ\nتالیف\nمولانا محمد ہارون معاویہ\nفاضل جامعۃ العلوم الاسلامیہ بنوری ٹاؤن کراچی\nخطیب جامع مسجد سرور کونین\nپسند فرمودہ\nمولانا عزیز الرحمن صاحب مدظلہ\nاستاذ الحدیث جا"
+        },
+        {
+          "page_number": 133,
+          "printed_page": 132,
+          "image": "pages/page-0133.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ یعنی رسولِ اکرم ﷺ کی امتیازی خصوصیات\t132\tجلدِ اول\nکر نور کا راستہ دکھایا؟ جاؤ حجاز کے بیابان میں پکار پکار کر یہ سوال دہراؤ، اور پھر دہراؤ، شاید فاران کی گھاٹیوں میں گونج پیدا ہو۔ ”محمد ﷺ..........“ ”يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا“\n(از پروفیسر حمید احمد خان)\n\nرس"
+        },
+        {
+          "page_number": 265,
+          "printed_page": 264,
+          "image": "pages/page-0265.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ یعنی رسولِ اکرم ﷺ کی امتیازی خصوصیات | 264 | جلدِ اول\n\nاَللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلٰى رُوْحِ سَيِّدِنَا مُحَمَّدٍ فِي الْأَرْوَاحِ وَصَلِّ وَسَلِّمْ عَلٰى قَلْبِ سَيِّدِنَا مُحَمَّدٍ فِي الْقُلُوْبِ وَصَلِّ وَسَلِّمْ عَلٰى جَسَدِ مُحَمَّدٍ فِي الْأَجْسَادِ وَصَلِّ عَلٰى قَبْرِ مُحَمَّدٍ ف"
+        },
+        {
+          "page_number": 397,
+          "printed_page": 396,
+          "image": "pages/page-0397.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ یعنی رسول اکرم ﷺ کی امتیازی خصوصیات | 396 | جلدِ اول\n\nقرآنِ کریم پر غور کیجیے باوجود یکہ اس میں وجوہ خطاب مختلف ہیں کہیں قصص و مواعظ ہیں اور کہیں حلال و حرام کا ذکر ہے، کہیں اعذار و انذار کہیں وعدہ و وعید کہیں تخویف و تبشیر، اور کہیں تعلیمِ اخلاقِ حسنہ ہے مگر وہ ہر فن میں فصاحت و بلاغت کے خارقِ عادات "
+        },
+        {
+          "page_number": 529,
+          "printed_page": 528,
+          "image": "pages/page-0529.webp",
+          "excerpt": "خواتین کے لئے دلچسپ، معلوماتی اور مستند اسلامی کتب\n\n| کتاب | اردو / انگریزی | مصنف |\n|---|---|---|\n| تحفہ زوجین | اردو | حضرت تھانویؒ |\n| بہشتی زیور | اردو، انگریزی | 〃 |\n| اصلاح خواتین | اردو | 〃 |\n| اسلامی شادی | اردو | 〃 |\n| پردہ اور حقوق زوجین | اردو | 〃 |\n| اسلام کا نظام عفت و عصمت | 〃، 〃 | مفتی ظفیر الدین |\n| حیل"
+        }
+      ]
+    },
+    {
+      "slug": "mj-793-khususiyaat-e-mustafa-vol-2",
+      "mjbz_id": "793",
+      "series": "Khususiyaat-e-Mustafa",
+      "vol_num": 2,
+      "category": "05_seerah",
+      "title_urdu": "خصوصیاتِ مصطفیٰ ﷺ (جلد 2)",
+      "title_english": "Khususiyaat-e-Mustafa (Vol. 2)",
+      "title_arabic": "خصوصيات المصطفى صلى الله عليه وسلم (المجلد الثاني)",
+      "title_roman_urdu": "Khususiyaat-e-Mustafa (Jild 2)",
+      "author_urdu": "مولانا محمد ہارون معاویہ حفظہ اللہ",
+      "author_english": "Maulana Muhammad Haroon Muawiya Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "دار الاشاعت کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-793-khususiyaat-e-mustafa-vol-2",
+      "page_count": 545,
+      "text_pages_count": 544,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        3
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 897648,
+      "toc_count": 307,
+      "page_offset": 1,
+      "total_webp_bytes": 40693008,
+      "source_url": "https://drive.google.com/file/d/1wsLtF9m3lmY3mx6jEcHBz66oJPfecK8j/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "300 سے زائد کتب سے استفادہ شدہ کتاب جسکی تکمیل\nروضۃ الرسول صلی اللہ علیہ وسلم کے سائے میں بیٹھ کر کی گئی\n\nخُصُوصِیَّاتِ مُصْطَفٰی صَلَّی اللہُ عَلَیْہِ وَسَلَّمَ\n\nتالیف\nمَولانا مُحمّد ہَارون مُعاویہ\nفاضل جامعۃ العلوم الاسلامیہ بنوری ٹاؤن کراچی\nخطیب جامع مسجد سرورِ کونین\n\nپسند فرمودہ\nمولانا عزیز الرحمن صاحب مدظلہٗ\nاستاذ"
+        },
+        {
+          "page_number": 138,
+          "printed_page": 137,
+          "image": "pages/page-0138.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ (یعنی رسول اکرم ﷺ کی امتیازی خصوصیات) | 137 | جلد دوم\n\nتھی (جب ہم وہاں ٹھہرے تو) خانقاہ کا محافظ (ہماری گفتگو سن کر) ہمارے پاس آیا اور بولا کہ جو زبان تم لوگ بول رہے ہو یہ اس علاقے کے لوگوں کی زبان تو ہے نہیں یہ تو کسی دوسری قوم کی زبان ہے ہم نے کہا کہ ہم مضر کی اولاد میں سے ہیں (یعنی قریش ہیں) اس نے "
+        },
+        {
+          "page_number": 274,
+          "printed_page": 273,
+          "image": "pages/page-0274.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ (یعنی رسولِ اکرم ﷺ کی امتیازی خصوصیات)\t273\tجلدِ دوم\nخصوصیت نمبر ۴۰\nرسول اکرم ﷺ کی شخصیت کا اثر جمادات پر\nقابل احترام قارئین! رسول اکرم ﷺ کی امتیازی خصوصیات میں سے یہ چالیسویں خصوصیت آپ کی خدمت میں پیش کی جا رہی ہے، جس کا عنوان ہے ”رسول اکرم ﷺ کی شخصیت کا اثر جمادات پر“ بیشک ذیل کی خصوصیت بھی ایک عظیم "
+        },
+        {
+          "page_number": 410,
+          "printed_page": 409,
+          "image": "pages/page-0410.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ (یعنی رسول اکرم ﷺ کی امتیازی خصوصیات) 409 جلدِ دوم\nخصوصیت نمبر ۴۶\nرسولِ اکرم ﷺ کے ذریعے حضرت آدمؑ نے مغفرت طلب فرمائی\nقابل احترام قارئین! رسولِ اکرم ﷺ کی امتیازی خصوصیات میں سے یہ چھیالیسویں خصوصیت شروع کی جا رہی ہے جس کا عنوان ہے ”رسولِ اکرم ﷺ کے ذریعے حضرت آدمؑ نے مغفرت طلب فرمائی“ اس میں کوئی شک نہ"
+        },
+        {
+          "page_number": 545,
+          "printed_page": 544,
+          "image": "pages/page-0545.webp",
+          "excerpt": "خواتین کے لئے دلچسپ معلوماتی اور مستند اسلامی کتب\n\nتحفۂ زوجین | اُردو | | حضرت تھانویؒ\nبہشتی زیور | \" | انگریزی | \"\nاصلاحِ خواتین | \" | | \"\nاسلامی شادی | \" | | \"\nپردہ اور حقوقِ زوجین | \" | | \"\nاسلام کا نظامِ عفت و عصمت | \" | \" | مفتی ظفیر الدین\nحیلۂ ناجزہ یعنی عورتوں کا حقِ تنسیخِ نکاح | \" | | حضرت تھانویؒ\nخواتین کے لئ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-794-khususiyaat-e-mustafa-vol-3",
+      "mjbz_id": "794",
+      "series": "Khususiyaat-e-Mustafa",
+      "vol_num": 3,
+      "category": "05_seerah",
+      "title_urdu": "خصوصیاتِ مصطفیٰ ﷺ (جلد 3)",
+      "title_english": "Khususiyaat-e-Mustafa (Vol. 3)",
+      "title_arabic": "خصوصيات المصطفى صلى الله عليه وسلم (المجلد الثالث)",
+      "title_roman_urdu": "Khususiyaat-e-Mustafa (Jild 3)",
+      "author_urdu": "مولانا محمد ہارون معاویہ حفظہ اللہ",
+      "author_english": "Maulana Muhammad Haroon Muawiya Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "دار الاشاعت کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-794-khususiyaat-e-mustafa-vol-3",
+      "page_count": 537,
+      "text_pages_count": 536,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        3
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 878852,
+      "toc_count": 203,
+      "page_offset": 1,
+      "total_webp_bytes": 39914888,
+      "source_url": "https://drive.google.com/file/d/1X5ge9b5R_lX-KROIYAykqkUbTeUDHVvU/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "300 سے زائد کتب سے استفادہ شدہ کتاب جسکی تکمیل\nروضۃ الرسول صلی اللہ علیہ وسلم کے سائے میں بیٹھ کر کی گئی\n\nخُصُوصِیَّاتِ مُصْطَفٰی صَلَّی اللہُ عَلَیْہِ وَسَلَّمَ\n\nتالیف\nمَولانا مُحمّد ہَارون مُعاویہ\nفاضل جامعۃ العلوم الاسلامیہ بنوری ٹاؤن کراچی\nخطیب جامع مسجد سرورِ کونین\n\nپسند فرمودہ\nمولانا عزیز الرحمن صاحب مدظلہٗ\nاستاذ"
+        },
+        {
+          "page_number": 136,
+          "printed_page": 135,
+          "image": "pages/page-0136.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ (یعنی رسول اکرم ﷺ کی امتیازی خصوصیات) | 135 | جلد سوم\n\nہی ناگزیر اور فطری تھا۔ جیسے دن کی روشنی اور ہنگاموں کے بعد رات کی تاریکی اور سکون جو انسان کو نیند کی دولت عطا کر سکے، اسی لئے اس سورہ کا آغاز دن کی روشنی اور رات کے سکون کی قسموں سے ہوا ہے۔ ﴿وَالضُّحیٰ ۝ وَالَّیْلِ اِذَا سَجیٰ﴾ (سورۃ والضحیٰ)\nقس"
+        },
+        {
+          "page_number": 270,
+          "printed_page": 269,
+          "image": "pages/page-0270.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ یعنی رسولِ اکرم ﷺ کی امتیازی خصوصیات 269 جلد سوم\n\nان دونوں بھائیوں کی خاطر اللہ تعالیٰ نے یہ خزانہ اتنی لمبی مدت تک اس لئے محفوظ رکھا کہ ان کا وہ باپ بہت نیک اور صالح آدمی تھا، جس نے وہ خزانہ محفوظ کیا تھا۔ یہ شخص ان لڑکوں کا نویں پشت میں دادا ہوتا تھا۔\n\nعلامہ محمد ابن مکندرؒ کہتے ہیں کہ اللہ تعالیٰ ا"
+        },
+        {
+          "page_number": 404,
+          "printed_page": 403,
+          "image": "pages/page-0404.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ یعنی رسولِ اکرم ﷺ کی امتیازی خصوصیات\t403\tجلدِ سوم\nمیں رواج دینے والے شاہ صاحب ہیں۔ حضرت شاہ عبد العزیز صاحب فرماتے ہیں ”علم حدیث پدر من از مدینہ منورہ آوردہ چاردہ ماہ حرمین بسر وبودہ سند کردہ۔ (ملفوظات ۹۳)\nمیرے والد ہی مدینہ منورہ سے علم حدیث لائے تھے، چودہ ماہ حرمین شریفین میں رہ کر آپ نے سند حاصل فر"
+        },
+        {
+          "page_number": 537,
+          "printed_page": 536,
+          "image": "pages/page-0537.webp",
+          "excerpt": "خواتین کے لئے دلچسپ معلوماتی اور مستند اسلامی کتب\n\nتحفۂ زوجین | اردو | | حضرت تھانویؒ\nبہشتی زیور | اردو | انگریزی | حضرت تھانویؒ\nاصلاح خواتین | اردو | | حضرت تھانویؒ\nاسلامی شادی | اردو | | حضرت تھانویؒ\nپردہ اور حقوقِ زوجین | اردو | | حضرت تھانویؒ\nاسلام کا نظام عفت و عصمت | اردو | انگریزی | مفتی ظفیر الدین\nحیلۃ ناجزہ یع"
+        }
+      ]
+    },
+    {
+      "slug": "mj-795-khususiyaat-e-mustafa-vol-4",
+      "mjbz_id": "795",
+      "series": "Khususiyaat-e-Mustafa",
+      "vol_num": 4,
+      "category": "05_seerah",
+      "title_urdu": "خصوصیاتِ مصطفیٰ ﷺ (جلد 4)",
+      "title_english": "Khususiyaat-e-Mustafa (Vol. 4)",
+      "title_arabic": "خصوصيات المصطفى صلى الله عليه وسلم (المجلد الرابع)",
+      "title_roman_urdu": "Khususiyaat-e-Mustafa (Jild 4)",
+      "author_urdu": "مولانا محمد ہارون معاویہ حفظہ اللہ",
+      "author_english": "Maulana Muhammad Haroon Muawiya Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "دار الاشاعت کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-795-khususiyaat-e-mustafa-vol-4",
+      "page_count": 553,
+      "text_pages_count": 552,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        3
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 900813,
+      "toc_count": 198,
+      "page_offset": 1,
+      "total_webp_bytes": 40514776,
+      "source_url": "https://drive.google.com/file/d/1W3UyA2tTFb4mkmrAP5dTFgV2Ft6LwSJ5/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "300 سے زائد کتب سے استفادہ شدہ کتاب جسکی تکمیل\nروضۃ الرسول صلی اللہ علیہ وسلم کے سائے میں بیٹھ کر کی گئی\n\nخُصُوصِیَّاتِ مُصْطَفٰی ﷺ\n\nتالیف\nمَولانا مُحَمَّد ہارُون مُعاویہ\nفاضل جامعۃ العلوم الاسلامیہ بنوری ٹاؤن کراچی\nخطیب جامع مسجد سرور کونین\n\nپسند فرمودہ\nمولانا عزیز الرحمن صاحب مدظلہ\nاستاذ الحدیث جامعہ دارالعلوم کراچی\n"
+        },
+        {
+          "page_number": 140,
+          "printed_page": 139,
+          "image": "pages/page-0140.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ یعنی رسولِ اکرم ﷺ کی امتیازی خصوصیات        139        جلد چہارم\n\nعبداللہ بن عمرؓ، حضرت انس بن مالکؓ، حضرت علیؓ، حضرت حذیفہ بن یمانؓ اور حضرت جبیر بن مطعمؓ جیسے صحابہ کرامؓ شامل ہیں۔ اس سلسلہ کی چند روایات درجِ ذیل ہیں۔\n\n(۱) ”حضرت انسؓ کہتے ہیں کہ مکہ کے کافروں نے جمع ہو کر رسولِ اکرم ﷺ سے مطالبہ کیا "
+        },
+        {
+          "page_number": 278,
+          "printed_page": 277,
+          "image": "pages/page-0278.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ یعنی رسولِ اکرم ﷺ کی امتیازی خصوصیات 277 جلد چہارم\n\nاصل تو صحابہؓ کے ہاں تھی۔\n\nہماری تقریریں اثر سے خالی، ہماری دعائیں روح سے خالی، ہماری نمازیں خشوع سے خالی، ہماری عبادتیں مغز سے خالی اور ہمارا صدقہ و خیرات اخلاص سے خالی ہے۔ آج ہماری مسجد میں کوئی ایک نمازی ایسا نظر نہیں آتا جس کی نماز خشوع و خضوع وا"
+        },
+        {
+          "page_number": 416,
+          "printed_page": 415,
+          "image": "pages/page-0416.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ یعنی رسولِ اکرم ﷺ کی امتیازی خصوصیات\t415\tجلدِ چہارم\n”اے قومِ قریش! آج تم ایک مصیبت میں گرفتار ہو کہ اس سے پہلے کبھی ایسی مصیبت سے سابقہ نہیں پڑا تھا کہ محمد (ﷺ) تمہاری قوم کے ایک نوجوان تھے، اور تُم سب ان کے عادات و اخلاق کے گرویدہ اور اپنی قوم میں سب سے زیادہ سچا اور سب سے زیادہ امانت دار جانتے اور ک"
+        },
+        {
+          "page_number": 553,
+          "printed_page": 552,
+          "image": "pages/page-0553.webp",
+          "excerpt": "خصوصیاتِ مصطفیٰ ﷺ یعنی رسولِ اکرم ﷺ کی امتیازی خصوصیات        552        جلد چہارم\n\nمؤلف کی چند دیگر کتب\n\n(۱) …… مثالی نوجوان .......................... صفحات 528\n(۲) …… مثالی عورت .......................... صفحات 600\n(۳) …… ازدواجی زندگی کے رہنما اصول .......................... صفحات 456\n(۴) …… ازدواجی زندگی کی مشکلات"
+        }
+      ]
+    },
+    {
+      "slug": "mj-797-dalail-un-nubowah-vol-1",
+      "mjbz_id": "797",
+      "series": "Dalail-un-Nubowah",
+      "vol_num": 1,
+      "category": "05_seerah",
+      "title_urdu": "دلائل النبوۃ اور صاحبِ شریعت ﷺ کے احوال کی معرفت (جلد 1)",
+      "title_english": "Dalail-un-Nubuwwah Urdu (Vol. 1)",
+      "title_arabic": "دلائل النبوة ومعرفة أحوال صاحب الشريعة صلى الله عليه وسلم (المجلد الأول)",
+      "title_roman_urdu": "Dalail-un-Nubuwwah Urdu (Jild 1)",
+      "author_urdu": "امام ابی بکر احمد بن الحسین البیہقی رحمۃ اللہ علیہ (ترجمہ: مولانا محمد اسماعیل الجاروی)",
+      "author_english": "Imam Abu Bakr Ahmad ibn al-Husayn al-Bayhaqi Rahmatullahi Alayh (tr. Maulana Muhammad Ismail al-Jarwi)",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-797-dalail-un-nubowah-vol-1",
+      "page_count": 601,
+      "text_pages_count": 599,
+      "blank_pages_count": 2,
+      "blank_pages": [
+        3,
+        29
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1823161,
+      "toc_count": 782,
+      "page_offset": 1,
+      "total_webp_bytes": 63947576,
+      "source_url": "https://drive.google.com/file/d/1pKSbLPqJI2I2Dp7d-6Mhe15J9OyWaIaL/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "دس عربی قلمی نسخوں کو سامنے رکھ کر طبع کئے جانے والے نسخہ کا مکمل اردو ترجمہ مع تخریج پہلی بار\nاردو ترجمہ\nدَلَائِلُ النُّبُوَّةِ\nاور صاحبِ شریعت صلی اللہ علیہ وسلم کے احوال کی مَعرفَتْ\nتصنیف: امام ابی بکر احمد بن الحسین البیہقی رحمہ اللہ\nترجمہ: مولانا محمد اسماعیل الجاروی\nدارُ الإشاعت\nاُردو بازار ایم اے جناح روڈ کراچی "
+        },
+        {
+          "page_number": 152,
+          "printed_page": 151,
+          "image": "pages/page-0152.webp",
+          "excerpt": "نبوت و رسالت کے دلائل ۱۵۱ جلد اول\n۱۵۹۔ خالد بن ولید کی بنو جذیمہ کی طرف روانگی۔\n۱۶۰۔ باب غزوۂ حنین۔ اور اس میں جو آثار نبوت اور دلائلِ صدق ظاہر ہوئے۔\n۱۶۱۔ حضور صلی اللہ علیہ وسلم کی طائف کی طرف روانگی۔\n۱۶۲۔ حضور صلی اللہ علیہ وسلم کا مقام جعرانہ کی طرف لوٹنا اور وہاں پر غنیمت کا تقسیم کرنا۔\n۱۶۳۔ حضور صلی اللہ علیہ وسلم"
+        },
+        {
+          "page_number": 302,
+          "printed_page": 301,
+          "image": "pages/page-0302.webp",
+          "excerpt": "نبوت و رسالت کے دلائل ۳۰۱ جلد دوم\n\nبارگاہ میں عاجزی کی، جبکہ رسول اللہ بھی ان کے ساتھ تھے۔ وہ اس وقت جوانی کے قریب لڑکے تھے یا خود جوان تھے۔ اب عبدالمطلب دعا کرنے کے لئے کھڑے ہوئے تو انہوں نے دعا کی :\n\nحضور ﷺ کے دادا عبدالمطلب کی دعا\n\nاللهم ساد الخلة ، و كاشف الكربة ، انت عالم غير معلم ، ومسئول غير منجل ، وهذه عبداؤك و"
+        },
+        {
+          "page_number": 452,
+          "printed_page": 451,
+          "image": "pages/page-0452.webp",
+          "excerpt": "نبوت و رسالت کے دلائل | ۴۵۱ | جلد دوم\n\nکہتے ہیں کہ میں نے اس سے کہا، کیا آپ مجھے چھوڑ دیں گے اگر میں آپ کو دے دوں جو کچھ میرے پاس ہے۔ اس نے کہا کہ کتنی رقم ہے تیرے پاس؟ میں نے کہا کہ دو دینار ہیں۔ اس نے کہا کہ مجھے کچھ اور بھی دیں۔ میں نے کہا میں نے انہیں دو دینار کے بدلے میں فروختگی کی ہے۔ اس نے کہا نہیں مجھے زیادہ دی"
+        },
+        {
+          "page_number": 601,
+          "printed_page": 600,
+          "image": "pages/page-0601.webp",
+          "excerpt": "سیرۃ اور سوانح پر دارالاشاعت کراچی کی مطبوعہ مستند کتب\n\nسیرۃ حلبیہ اُردو اعلیٰ ۶ جلد (کمپیوٹر) | سیرۃ النبی پر نہایت مفصل و مستند تصنیف | امام برہان الدین حلبی\nسیرۃ النبی صلی اللہ علیہ وسلم ۷ حصص در ۴ جلد | اپنے موضوع پر ایک شاندار اعلیٰ تصنیف، مستشرقین کے جوابات کے ہمراہ | علامہ شبلی نعمانی / سید سلیمان ندوی\nرحمۃ للعا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-798-dalail-un-nubowah-vol-2",
+      "mjbz_id": "798",
+      "series": "Dalail-un-Nubowah",
+      "vol_num": 2,
+      "category": "05_seerah",
+      "title_urdu": "دلائل النبوۃ اور صاحبِ شریعت ﷺ کے احوال کی معرفت (جلد 2)",
+      "title_english": "Dalail-un-Nubuwwah Urdu (Vol. 2)",
+      "title_arabic": "دلائل النبوة ومعرفة أحوال صاحب الشريعة صلى الله عليه وسلم (المجلد الثاني)",
+      "title_roman_urdu": "Dalail-un-Nubuwwah Urdu (Jild 2)",
+      "author_urdu": "امام ابی بکر احمد بن الحسین البیہقی رحمۃ اللہ علیہ (ترجمہ: مولانا محمد اسماعیل الجاروی)",
+      "author_english": "Imam Abu Bakr Ahmad ibn al-Husayn al-Bayhaqi Rahmatullahi Alayh (tr. Maulana Muhammad Ismail al-Jarwi)",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-798-dalail-un-nubowah-vol-2",
+      "page_count": 809,
+      "text_pages_count": 808,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        3
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2395022,
+      "toc_count": 703,
+      "page_offset": 1,
+      "total_webp_bytes": 83810840,
+      "source_url": "https://drive.google.com/file/d/15Hbh5gjbOLUEfMRzjIKulH62Fvpq9Ml1/view",
+      "samples": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "image": "pages/page-0001.webp",
+          "excerpt": "دس عربی قلمی نسخوں کو سامنے رکھ کر طبع کئے جانے والے نسخہ کا مکمل اردو ترجمہ مع تخریج پہلی بار\nاردو ترجمہ\nدَلَائِلُ النُّبُوَّةِ\nاور صاحبِ شریعت صلی اللہ علیہ وسلم کے احوال کی مَعرفَتْ\nتصنیف: امام ابی بکر احمد بن الحسین البیہقی رحمہ اللہ\nترجمہ: مولانا محمد اسماعیل الجاروی\nدارُ الإشاعت\nاُردو بازار ایم اے جناح روڈ کراچی "
+        },
+        {
+          "page_number": 204,
+          "printed_page": 203,
+          "image": "pages/page-0204.webp",
+          "excerpt": "نبوت و رسالت کے دلائل ۲۰۳ جلد سوم\n\nبدستور جڑے ہوئے تھے (یعنی اعضاء ٹوٹ کر الگ نہیں ہوئے تھے)، بلکہ وہ اپنی نرمی اور لچک کی وجہ سے دُہرے ہو رہے تھے اور مُڑ رہے تھے چالیس سال پورے ہونے کے باوجود بھی۔\n\nکہا کہ گمان کیا جریر نے ایوب سے اس نے ذکر کیا ہے مفہوم اس اضافے کا۔\n\n(۱۸) ہمیں خبر دی ابو طاہر فقیہ نے، وہ کہتے ہیں کہ ہم"
+        },
+        {
+          "page_number": 406,
+          "printed_page": 405,
+          "image": "pages/page-0406.webp",
+          "excerpt": "نبوت و رسالت کے دلائل | ۴۰۵ | جلد چہارم\n\nحتیٰ کہ مجھے اصحاب رسول کے گھوڑوں کا غبار نظر آ گیا۔ جو کہ سورج کے غروب سے قبل اس گھاٹی کی طرف متوجہ ہوئے تھے جس میں پانی تھا اس کو ذو قراد کہتے تھے انہوں نے وہاں سے پانی پینے کا ارادہ کیا ہی تھا کہ انہوں نے مجھے پیچھے دوڑتے ہوئے دیکھا لہٰذا وہ پانی سے ہٹ آئے انہوں ذی شرکی گھاٹی"
+        },
+        {
+          "page_number": 608,
+          "printed_page": 607,
+          "image": "pages/page-0608.webp",
+          "excerpt": "نبوت و رسالت کے دلائل        ۶۰۷        جلد پنجم\n\nکہتے ہیں کہ رسول اللہ ﷺ اپنے خچر پر سوار تھے اور آگے آگے بڑھتے جا رہے تھے، ان کے خچر نے تیزی کی جس کی وجہ سے آپ زین کے اُوپر سے ذرا سے ہٹ گئے تھے۔ آپ نے اسی طرف زور بھرا تو میں نے کہا اونچے ہو جائیں آپ، اللہ تعالیٰ آپ کو اونچا رکھے۔ حضور نے فرمایا مجھے مٹی کی ایک مٹھی ا"
+        },
+        {
+          "page_number": 809,
+          "printed_page": 808,
+          "image": "pages/page-0809.webp",
+          "excerpt": "تفاسیر و علومِ قرآنی اور حدیثِ نبوی صلی اللہ علیہ وسلم پر\nدارالاشاعت کی مطبوعہ مستند کتب\n\nتفاسیر و علومِ قرآنی\nتفسیر عثمانی بقر تفسیر مولانا معینہ کتابت ۲ جلد | علامہ شبیر احمد عثمانی، اضافه از مولانا مجیب احمد مفتی رازی\nتفسیر مظہری اُردو ۱۲ جلدیں | قاضی محمد ثناء اللہ پانی پتی\nقصص القرآن ۴ حصے در ۲ جلد کامل | مولانا ح"
+        }
+      ]
+    }
+  ]
+}

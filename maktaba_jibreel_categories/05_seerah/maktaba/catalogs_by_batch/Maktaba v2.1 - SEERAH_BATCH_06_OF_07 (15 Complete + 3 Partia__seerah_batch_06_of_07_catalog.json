@@ -1,0 +1,930 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "SEERAH_BATCH_06_OF_07",
+  "category": "05_seerah",
+  "generated_at": "2026-12-31T13:40:55Z",
+  "total_assigned": 18,
+  "complete_books_count": 15,
+  "partial_recovered_count": 3,
+  "excluded_count": 0,
+  "deferred_disk_limit_count": 0,
+  "total_pages": 7480,
+  "total_text_pages": 7441,
+  "total_blank_pages": 15,
+  "total_blocked_pages": 24,
+  "total_chars": 12397321,
+  "total_toc_entries": 3597,
+  "total_webp_bytes": 636274862,
+  "hard_audit_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "books": [
+    {
+      "slug": "mj-827-baron-ka-bachpan-qadam-ba-qadam",
+      "mjbz_id": "827",
+      "title_urdu": "بڑوں کا بچپن قدم بہ قدم",
+      "title_english": "The Childhood of the Great Step by Step",
+      "title_arabic": "طفولة العظماء خطوة بخطوة",
+      "title_roman_urdu": "Baron Ka Bachpan Qadam Ba Qadam",
+      "author_urdu": "عبد اللہ فارانی (اشتیاق احمد)",
+      "author_english": "Abdullah Farani (Ishtiaq Ahmad)",
+      "honorific_status": "deceased",
+      "publisher": "ادارہ تالیفات اشرفیہ ملتان",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 209,
+      "text_pages_count": 208,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 302886,
+      "toc_count": 9,
+      "page_offset": 1,
+      "total_webp_bytes": 13759176,
+      "source_url": "https://drive.google.com/file/d/1WAhRvg0nnPGmGp_QoZUo_2INHefUyqtQ/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "بچوں میں اسلامی اقدار اُجاگر کرنیوالی مؤثر کتاب\nبڑوں کا بَچپَن\nقدم بہ قدم\nحضور صلی اللہ علیہ وسلم سے لے کر موجودہ دور تک کے\nاکابر حضرات کا بچپن..... نصیحت اور سبق آموز واقعات\nپہلی مرتبہ بچوں کیلئے عام"
+        },
+        {
+          "page": 53,
+          "snippet": "۵۲\nاور دوسری طرف مسلمانوں کی تعداد تین سو تیرہ تھی...\nچند تلواریں\nدو تین گھوڑے ساٹھ زرہ اور ساٹھ اونٹ تھے...\nجس مقام پر یہ لشکر آمنے سامنے مقابلہ پر آئے اس کو بدر کہتے ہیں اسی لئے اس کو غزوہ بدر کہا ج"
+        },
+        {
+          "page": 105,
+          "snippet": "۱۰۴\nمامون نے جعفر برمکی کو باتوں میں لگا لیا ہنسی مذاق بھی کیا اور بالکل ظاہر نہ ہونے دیا کہ اس کے ساتھ کیا ہوا ہے...\nپھر جب جعفر بن یحییٰ برمکی چلے گئے تو سعید الجوہری نے مامون سے کہا میں تو ڈر گیا ت"
+        },
+        {
+          "page": 157,
+          "snippet": "ایک عاشق تھی حلیمہ دائی\tجس نے گھر بیٹھے یہ دولت پائی\nوہ کچھ اس رمز سے آگاہ نہ تھی\tاس کی قسمت میں یہ دولت تھی لکھی\nنور اللہ کو لائی گھر میں\tیعنی اس شاہ کو لائی گھر میں\nواہ! کیا طالع بیدار ملے\tجس کو کون"
+        },
+        {
+          "page": 209,
+          "snippet": "یا روپیہ دینا ہے اور والدہ نور اللہ مرقدہا اللہ تعالیٰ ان کو بہت ہی اونچے درجے عطا فرمائے... مجھ سے محبت بے انتہا تھی... اسی وقت سے مجھے قرض دینے کے فضائل اور ثواب اتنے بے شمار سناتیں اور آخرت میں کار"
+        }
+      ]
+    },
+    {
+      "slug": "mj-826-aslaaf-ki-yaden",
+      "mjbz_id": "826",
+      "title_urdu": "اسلاف کی یادیں",
+      "title_english": "Memories of the Pious Predecessors",
+      "title_arabic": "ذكريات الأسلاف",
+      "title_roman_urdu": "Aslaaf ki Yadein",
+      "author_urdu": "مفتی اسد اللہ عمر نعمانی",
+      "author_english": "Mufti Asadullah Umar Nomani",
+      "honorific_status": "unknown",
+      "publisher": "زمزم پبلشرز کراچی",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 339,
+      "text_pages_count": 339,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 479249,
+      "toc_count": 199,
+      "page_offset": 1,
+      "total_webp_bytes": 26594214,
+      "source_url": "https://drive.google.com/file/d/1l41mq5rZ1Tg7wnWBz1gr_eB05XG8Gq_7/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "جدید نظر ثانی اور اضافہ شدہ ایڈیشن\n\nیاد رکھو کہ جو اللہ کے دوست ہیں اُن کو نہ کوئی خوف ہو گا نہ وہ غمگین ہوں گے\nالقرآن\n\nتڑپاتی ہیں ھمیں\nاَسْلاف کی یَادِیں\n\nکثیر کتابوں کے ہزاروں صفحات سے منتخب پُر موع"
+        },
+        {
+          "page": 85,
+          "snippet": "۸۴\n\nخوشی کے دن گزر گئے اس کے گھر والوں میں سے اس دوران کوئی نہیں آیا ملاقات کے لئے) کچھ دنوں کے بعد میں مسجد نبوی میں شیخ محترم کے علمی حلقے میں شریک ہونے گیا میں نے سلام عرض کیا آپ نے صرف سلام کا جوا"
+        },
+        {
+          "page": 170,
+          "snippet": "۱۶۹\n\nز راہ امن و سلامت کسے بہ او رسد\nغبار تا نشود خاک پایہ او نہ رسد\nخیز تا رہ برہ گزار کنیم\nخویش را چشم انتظار کنیم\nجاناں بیگم ۱۰۷۰ھ ۱۶۵۹ء میں وفات پائی۔ (مشاہیر نسواں)\n\nجو ہمارے ہو گئے\n\nشیخ ابی عبد "
+        },
+        {
+          "page": 254,
+          "snippet": "تک چھوڑنے جا رہا ہوں تو یہ تمہاری بھول ہے، میں زندگی کی آخری منزل تک تمہارے ساتھ ہوں، کلکتہ تم تنہا نہیں جا رہے ہو، تمہارا عبداللہ بھی تمہارا رفیق سفر ہے، اپنے آقا ﷺ پر قربان ہو جانے کی تمنا اکیلے تمہ"
+        },
+        {
+          "page": 339,
+          "snippet": "غیر مقلدیت پر لاجواب رسائل کا قیمتی مجموعہ\nرسائل اعظمی\nاُمّتِ مسلمہ جن مسائل پر مُتّفق تھی اُن میں غیر مُقَلّدین کے رخنہ ڈالنے اور انتشار پیدا کرنے کے جواب میں بہتر علمی تحریرات کا مجموعہ\n۱۔ نصرة الحد"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1494-jihad-e-hind-ka-shahbaz-jarnail",
+      "mjbz_id": "1494",
+      "title_urdu": "جہادِ ہند کا شہباز جرنیل",
+      "title_english": "The Falcon General of Jihad in India",
+      "title_arabic": "القائد الشاهين في جهاد الهند",
+      "title_roman_urdu": "Jihad-e-Hind ka Shahbaz Jarnail",
+      "author_urdu": "اُمِّ محمد جہادی",
+      "author_english": "Umm Muhammad Jihadi",
+      "honorific_status": "unknown",
+      "publisher": "مکتبہ عرفان",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 417,
+      "text_pages_count": 417,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 654029,
+      "toc_count": 121,
+      "page_offset": 1,
+      "total_webp_bytes": 40034916,
+      "source_url": "https://drive.google.com/file/d/1rBVrVR0vzDiaJXchsZF3kJcK5ot2wiBc/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "جو شخص اللہ تعالیٰ کی راہ میں لڑے گا پھر خواہ جان سے مارا جائے یا غالب آ جائے ہم ہر حال میں اس کو اجر عظیم دیں گے (النساء)\n\nجہادِ ہند کا شہباز جرنیل\n\nجہادِ ہند کے شہباز جرنیل غازی بابا شہید کی داستانِ"
+        },
+        {
+          "page": 105,
+          "snippet": "۱۰۴ | جہادِ ہند کا شہباز جرنیل\n\nکرتے ہوئے وکلاء کا بھی انتظام کروانا ہوتا ہے، الغرض ایک چیف کمانڈر کے ذمہ مندرجہ بالا ذمہ داریوں کے علاوہ بھی کئی اہم اور حساس کام ہوتے ہیں۔ اس ذمہ داری کے بعد غازی باب"
+        },
+        {
+          "page": 209,
+          "snippet": "۲۰۸ | جہادِ ہند کا شہباز جرنیل\n\nاَجر میں برابر کی شریک ہو اور جنت کی حوروں کی سردار بن کر میرے ساتھ آ ملو گی۔ اس ملاقات کے چند دن بعد کمانڈر زاہد انڈین آرمی کے خلاف بارودی سرنگ بچھاتے ہوئے شہید ہوگئے۔"
+        },
+        {
+          "page": 313,
+          "snippet": "۳۱۲\n\nاُٹھی، میں نے پہلی مرتبہ انہیں اپنے سامنے اتنا لہولہان دیکھا تھا۔ آنھوں نے مجھے تسلی دیتے ہوئے کہا سعدیہ! میں بالکل ٹھیک ہوں اور تمہارے پاس چل کر آیا ہوں۔ اس لیے پریشان ہونے والی کوئی بات نہیں ہے"
+        },
+        {
+          "page": 417,
+          "snippet": "۴۱۶\n\nجہادی رحمۃ اللہ علیہ! یہ آپ مجھے زندگی کے کس موڑ پر لا کر تنہا چھوڑ گئے ہیں۔\n\nجو شخص بات بات پر کہتا تھا مجھ کو جان\nوہی شخص آج مجھ کو بے جان کر گیا\nبچھڑا کچھ اس ادا سے کہ رت ہی بدل گئی\nاک شخص سار"
+        }
+      ]
+    },
+    {
+      "slug": "mj-829-hayaat-e-nafees",
+      "mjbz_id": "829",
+      "title_urdu": "حیاتِ نفیس (مع برگِ گل)",
+      "title_english": "Hayat-e-Nafees (with Barg-e-Gul)",
+      "title_arabic": "حياة نفيس (مع أوراق الورد)",
+      "title_roman_urdu": "Hayat-e-Nafees (maa Barg-e-Gul)",
+      "author_urdu": "محمد اسحٰق ملتانی",
+      "author_english": "Muhammad Ishaq Multani",
+      "honorific_status": "unknown",
+      "publisher": "ادارہ تالیفات اشرفیہ ملتان",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 337,
+      "text_pages_count": 333,
+      "blank_pages_count": 4,
+      "blocked_pages_count": 0,
+      "text_char_count": 305991,
+      "toc_count": 206,
+      "page_offset": 1,
+      "total_webp_bytes": 16680314,
+      "source_url": "https://drive.google.com/file/d/1kzigg8JGzv6zesqdprq8lZcfoer_N5vP/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "حَیَاتِ نَفِیس\nبرگِ مع گُل\nسوانح\nسیّد نفیس الحسینی رحمہ اللہ\n\nناشران\nحضرت اقدس خواجہ خان محمد صاحب مدظلہم\nحضرت مولانا سرفراز خان صفدر صاحب مدظلہم\nشیخ الاسلام مولانا مفتی محمد تقی عثمانی صاحب مدظلہم\n\nا"
+        },
+        {
+          "page": 85,
+          "snippet": "۸۴\nچند خصوصیات و کمالات\nعلمی ذوق\nشاہ صاحب ایک خطاط و شیخ طریقت ہونے کے باوصف نہایت ستھرا علمی ذوق رکھتے ہیں۔ آپ ایک وسیع اور نادر کتب خانے کے مالک ہیں جس میں دیگر علوم کے علاوہ خطاطی اور تصوف کی نایاب"
+        },
+        {
+          "page": 169,
+          "snippet": "۱۶۸\nصحنِ حَرَم میں\n\nگورے آتے ہیں، کالے آتے ہیں\nسب یہاں بخت والے آتے ہیں\nصُبحِ صادِق کی طرح سے اوڑھے\nنُوری نُوری دوشالے آتے ہیں\nیہ کفن پوش، پیکرِ تسلیم\nگردنیں اپنی ڈالے آتے ہیں\nاپنا سب کچھ نِثار کرنے ک"
+        },
+        {
+          "page": 253,
+          "snippet": "۲۵۲\n\nنمی دارَند جُز ذوقِ مَحَبَّت عاشقاں دَر دِل\nجَفائے دُشمناں بَر سَر، وفائے دوستاں دَر دِل\nدِل و جانَم خریدی، شُکرِ تو، قیمت مَپُرس از مَن\nدِل و جانَم فِدائے تو، حسابِ دوستاں دَر دِل\n\n(نواحِ ۱۳۹۸ھ "
+        },
+        {
+          "page": 337,
+          "snippet": "۳۳۶\n\nقطعۂ تاریخِ وفات\n\nجوہرِ خوبی و نفاست سید نفیس الحسینی صاحب رحمہ اللہ\n(۱۴۲۹ھ)\n\"ذریّت رسول حرمین عزیز\" آہ سید نفیس\n\nتا زندگی ناموسِ نبوت کا تو رہا پاسباں\nتحریکِ ختمِ نبوت کا رکنِ اعظم و رئیس\nاپنے ا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-817-100-bare-zahedeen",
+      "mjbz_id": "817",
+      "title_urdu": "سو بڑے زاہدین اور ان کے سردار حضرت محمد مصطفی صلی اللہ علیہ وسلم",
+      "title_english": "100 Great Ascetics and Their Leader Hazrat Muhammad Mustafa (peace be upon him)",
+      "title_arabic": "الزهاد مائة أعظمهم محمد صلى الله عليه وسلم",
+      "title_roman_urdu": "100 Bare Zahedeen aur Un ke Sardar Hazrat Muhammad Mustafa Sallallahu Alaihi Wasallam",
+      "author_urdu": "محمد صدیق المنشاوی",
+      "author_english": "Muhammad Siddiq al-Minshawi",
+      "honorific_status": "unknown",
+      "publisher": "بیت العلوم لاہور",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 425,
+      "text_pages_count": 424,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 563839,
+      "toc_count": 638,
+      "page_offset": 1,
+      "total_webp_bytes": 36178014,
+      "source_url": "https://drive.google.com/file/d/1eBX6LSV1xxAYWGzAObnIEsKWCm7NUcAp/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "۱۰۰ سو بڑے زاہدین اور ان کے سردار حضرت محمد مصطفیٰ صلی اللہ علیہ وسلم\nاس کتاب میں انبیاء کرام، صحابہ کرام، تابعین اور تبع تابعین میں سے بعض شخصیات اولیاء کرام اور زاہدین کا تذکرہ کیا گیا ہے ان سب کے س"
+        },
+        {
+          "page": 107,
+          "snippet": "مختصر آسان زندگی\nآپ کی زندگی بڑے مختصر انداز میں آسانی سے گزری۔ دنیا آپ کی یادداشت کا زیادہ حصہ مشغول نہیں کر سکی آپ کا دل شکر گزاری اور رضا سے معمور تھا۔\nعبدالملک بن شداد کہتے ہیں کہ میں نے حضرت عثما"
+        },
+        {
+          "page": 213,
+          "snippet": "سو بڑے زاہدین اور ان کے سردار حضرت محمد مصطفیٰ صلی اللہ علیہ وآلہ وسلم ۲۱۲\n\nرکھنے والا شخص نہیں دیکھا۔\nایک دن مسروق کوفے سے بصرہ ایک شخص سے ایک آیت کا مفہوم پوچھنے گئے تو اس شخص کو بھی اس کا علم نہ تھ"
+        },
+        {
+          "page": 319,
+          "snippet": "ہو کہ وہ تمہیں مسلسل نعمتیں عطا کر رہا ہے اور تم اس کی نافرمانی کر رہے ہو تو اس سے ڈرو“۔\n\nسلیمان بن عبدالملک سے عبرت انگیز ملاقات\n\nایک مرتبہ سلیمان بن عبدالملک حج کے زمانے میں مدینے آیا اور پوچھنے لگا"
+        },
+        {
+          "page": 425,
+          "snippet": "مالداری سے لطف اندوز ہو رہے ہیں۔\nعبدالصمد اپنے اصحاب کو محنت اور عمل اور طلب آخرت کی ترغیب دیا کرتے تھے اور فرماتے کہ تمہیں دنیا تو مل نہ سکی اب کہیں آخرت بھی تم سے چھوٹ نہ جائے۔\n\nآخری خواہش\nایمان ان "
+        }
+      ]
+    },
+    {
+      "slug": "mj-832-sawaneh-shaikh-ul-hadith",
+      "mjbz_id": "832",
+      "title_urdu": "حضرت شیخ الحدیث مولانا محمد زکریا کاندھلوی",
+      "title_english": "Hazrat Shaikh-ul-Hadith Maulana Muhammad Zakariya Kandhlawi",
+      "title_arabic": "حضرة شيخ الحديث مولانا محمد زكريا الكاندهلوي",
+      "title_roman_urdu": "Hazrat Shaikh-ul-Hadith Maulana Muhammad Zakariya Kandhlawi",
+      "author_urdu": "مولانا ابوالحسن علی ندوی",
+      "author_english": "Maulana Abul Hasan Ali Nadwi",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ اسلام لکھنؤ",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 322,
+      "text_pages_count": 322,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 413346,
+      "toc_count": 126,
+      "page_offset": 1,
+      "total_webp_bytes": 39062142,
+      "source_url": "https://drive.google.com/file/d/1lSVAo-xz1MGDxbJlblVuzSwEOBIX61AZ/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "حضرت شیخ الحدیث\nمولانا محمد زکریا کاندھلویؒ\n\nمولانا ابوالحسن علی ندویؒ\n\nمکتبہ اسلام"
+        },
+        {
+          "page": 81,
+          "snippet": "۸۰\n\nاور فرمایا کہ ”میں تمہارا معتقد تو پہلے سے تھا، لیکن اس جواب سے میں اور زیادہ معتقد ہو گیا“۔\n(۴) ۱۳۴۶ھ میں جب دورہ کے اسباق شیخ کے ذمہ تھے، اور خاص طور پر ابو داؤد کئی سال سے بڑی قابلیت سے پڑھا رہ"
+        },
+        {
+          "page": 161,
+          "snippet": "۱۶۰\n\nپورا کرنے کے لئے تینوں اطراف میں چار عدد خیمے نصب کئے گئے، ہفتہ اتوار کو مجمع کا نظم کرنے کے لئے وائرلس سیٹ کرنا پڑا، ایک انفارمیشن سنٹر (معلوماتی مرکز) مسجد سے متصل عارضی طور پر قائم کیا گیا، مہ"
+        },
+        {
+          "page": 241,
+          "snippet": "۲۴۰\nتو وہ داتا ہے کہ دینے کے لئے | در تری رحمت کے ہیں ہر دم کھلے\nخدا کی دین کا موسیٰ سے پوچھئے احوال | کہ آگ لینے کو جائیں پیغمبری مل جائے\nشاید اسی کا نام محبت ہے شیفتہؔ | اک آگ سی ہے دل میں برابر لگی"
+        },
+        {
+          "page": 322,
+          "snippet": "وَتَزَوَّدُوا فَإِنَّ خَيْرَ الزَّادِ التَّقْوَى\nزادِ سفر\nامام نووی رحمۃ اللہ علیہ شارح صحیح مسلم کی مقبول کتاب ”ریاض الصالحین“ کا سلیس ترجمہ ضروری حواشی و تشریحی عنوانات کے ساتھ\nمترجمہ\nامۃ اللہ تسنیم"
+        }
+      ]
+    },
+    {
+      "slug": "mj-831-ishq-e-rasool-s-a-w-or-ulama-e-dioband",
+      "mjbz_id": "831",
+      "title_urdu": "عشقِ رسول ﷺ اور علماءِ دیوبند کَثَّرَ اللّٰہُ سَوَادَھُمْ",
+      "title_english": "Love for the Messenger (PBUH) and the Scholars of Deoband",
+      "title_arabic": "عشق الرسول صلى الله عليه وسلم وعلماء ديوبند كثر الله سوادهم",
+      "title_roman_urdu": "Ishq-e-Rasool SAW Aur Ulama-e-Deoband",
+      "author_urdu": "ابو طلحہ محمد اظہار الحسن محمود",
+      "author_english": "Abu Talha Muhammad Izhar-ul-Hasan Mahmood",
+      "honorific_status": "living",
+      "publisher": "مکتبۃ الحسن، 33 - حق سٹریٹ اُردو بازار لاہور",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 409,
+      "text_pages_count": 408,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 510847,
+      "toc_count": 360,
+      "page_offset": 1,
+      "total_webp_bytes": 23331720,
+      "source_url": "https://drive.google.com/file/d/1YORXUQxhHEmPadMl1-68HFHJMKj-Fi63/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "جدید ایڈیشن\nہزار بار بشویم دہن زمشک و گلاب\nہنوز نام تو گفتن کمالِ بے ادبی است\n\nعشقِ رسول صلی اللہ علیہ وسلم\nاور\nعُلمائے دیوبند\nکَثَّرَ اللّٰہُ سَوَادَھُمْ\n\nابو طلحہ محمد اظہار الحسن محمود\nفاضل جامعہ ا"
+        },
+        {
+          "page": 102,
+          "snippet": "101 | عشقِ رسول ﷺ اور علمائے دیوبند رحمہم اللہ تعالیٰ\n\nبابِ ثانی\n\nاکابر و علمائے دیوبند کے عشق و محبت اور الفت و اطاعتِ رسول صلی اللہ علیہ وسلم کے بے مثال واقعات، ملفوظات اور تحریرات کا ایک جامع اور ل"
+        },
+        {
+          "page": 204,
+          "snippet": "203\nعشقِ رسول ﷺ اور علمائے دیوبند رحمہم اللہ تعالیٰ\n\nتھا اور ع.... دہر میں اسمِ محمد سے اجالا کر دے .... والی کیفیات خواص تو خواص عوام بھی محسوس کرتے تھے۔\nولایتِ ربانی کے تاجور کا دل عشقِ الٰہی اور ال"
+        },
+        {
+          "page": 306,
+          "snippet": "305\n\nحقیقت یہی ہے کہ پہلے تخلیہ ہوتا ہے اور پھر تحلیہ، پہلے رسمِ محبت اور شناسائی پھر وہ سوزِ جاں اور ذکرِ جاں گداز۔\nمیں نے ایک کتاب میں منڈی بوٹی کی تعریف دیکھی مصنف نے اس کے فوائد بہت سے گنوائے تھے "
+        },
+        {
+          "page": 408,
+          "snippet": "407\n\n19۔ مبلغ اسلام حضرت مولانا احتشام الحق تھانوی رحمۃ اللہ علیہ\n20۔ حضرت اقدس شیخ الحدیث مولانا محمد زکریا رحمۃ اللہ علیہ\n21۔ حضرت مولانا قاری محمد طیب قاسمی رحمۃ اللہ علیہ\n22۔ امام الزاہدین حضرت قا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2846-maqam-e-abi-hanifa",
+      "mjbz_id": "2846",
+      "title_urdu": "مقام ابی حنیفہ رحمۃ اللہ تعالیٰ علیہ",
+      "title_english": "The Station of Imam Abu Hanifa (RH)",
+      "title_arabic": "مقام أبي حنيفة رحمه الله تعالى",
+      "title_roman_urdu": "Maqam-e-Abi Hanifa Rahmatullah Alaih",
+      "author_urdu": "ابو الزاہد حضرت مولانا محمد سرفراز خان صفدر",
+      "author_english": "Maulana Muhammad Sarfraz Khan Safdar",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ صفدریہ، نزد گھنٹہ گھر گوجرانوالہ",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 286,
+      "text_pages_count": 285,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 475872,
+      "toc_count": 359,
+      "page_offset": 1,
+      "total_webp_bytes": 29270198,
+      "source_url": "https://drive.google.com/file/d/1dQHxMZckXRx5PhlL-NuddTl9we5j08pi/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "بسم اللہ الرحمن الرحیم\n\nمقام ابی حنیفہ رح\n\nتالیف\nامام اہلسنت شیخ الحدیث\nحضرت مولانا محمد سرفراز خان صفدر مدظلہ\n\nمکتبہ صفدریہ\nنزد مدرسہ نصرۃ العلوم گھنٹہ گھر گوجرانوالہ"
+        },
+        {
+          "page": 73,
+          "snippet": "یہ فرمایا کہ:۔\nاىّ علم ذهب۔ (بغدادی ج۱۳ ص۳۳۸)\nکتنا بڑا علم رخصت ہو گیا ہے۔\nحضرت مسعر بن کدامؒ فرماتے ہیں کہ کوفہ میں مجھے دو آدمیوں پر رشک آتا تھا۔ امام ابو حنیفہؒ پر اُن کی فقہ میں اور حسن بن صالحؒ پ"
+        },
+        {
+          "page": 144,
+          "snippet": "۱۴۳\n\nایسا کہہ بھی چکے ہیں کیونکہ ؎\n\nدریا کو اپنی موج کی طغیانیوں سے کام\nکشتی کسی کی پار ہو یا درمیان رہے\n\nاس کا یہ مطلب ہرگز نہیں جیسا کہ بعض کم ظرف لوگوں نے سمجھا ہے کہ ان کتابوں میں سرے سے کوئی روای"
+        },
+        {
+          "page": 215,
+          "snippet": "۲۱۴\n\nالمخالفة للسنن في الاعتقاد كرأى الجهم و سائر مذاهب اهل الكلام لأنهم قوم قياسهم وارائهم في رد الأحاديث اهـ (ایضاً ج ۲ ص ۱۳۸)\nہے جو اعتقاد کی صورت میں سنّت کے خلاف اختیار کی گئی ہو جیسے جہم اور باق"
+        },
+        {
+          "page": 286,
+          "snippet": "مکتبہ صفدریہ نزد گھنٹہ گھر گوجرانوالہ کی مطبوعات\n\nخزائن السنن (تقریر ترمذی طبع سوم) | احسن الکلام (مسئلہ فاتحہ خلف الامام کی مدلل بحث طبع ششم) | تسکین الصدور (مسئلہ حیات النبی صلی اللہ علیہ وسلم پر مد"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2811-nuqoosh-e-raftagaan",
+      "mjbz_id": "2811",
+      "title_urdu": "نقوش رفتگاں",
+      "title_english": "Nuqoosh-e-Raftagaan (Imprints of the Departed)",
+      "title_arabic": "نقوش الراحلين",
+      "title_roman_urdu": "Nuqoosh-e-Raftagaan",
+      "author_urdu": "مفتی محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Taqi Usmani (Hafizahullah)",
+      "honorific_status": "living",
+      "publisher": "مکتبہ معارف القرآن کراچی",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 479,
+      "text_pages_count": 476,
+      "blank_pages_count": 3,
+      "blocked_pages_count": 0,
+      "text_char_count": 785231,
+      "toc_count": 74,
+      "page_offset": 1,
+      "total_webp_bytes": 41588610,
+      "source_url": "https://drive.google.com/file/d/1rJoUGq80SGUmaiNsKmtqHnUr-HBGx_43/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "نقوشِ رفتگاں\nمفتی محمد تقی عثمانی\nمکتبہ معارف القرآن کراچی"
+        },
+        {
+          "page": 121,
+          "snippet": "اور میں شروع سے دین کا خشک طالب علم، وہ اپنی ادبی تحریروں کی وجہ سے ملک بھر میں مشہور، اور میں بالکل گمنام، وہ شعر و ادب سے لے کر فلسفہ و سیاست تک ہر کوچے کی خاک چھانے ہوئے، اور میں سدا سے بسم اللہ کے"
+        },
+        {
+          "page": 240,
+          "snippet": "آپ نے مختلف علماء کے سپرد فرمائی تھی۔ حضرت مولانا ظفر احمد صاحب عثمانی، حضرت والد صاحب، حضرت مولانا محمد ادریس صاحب کاندھلوی، اور حضرت مولانا مفتی جمیل احمد صاحب تھانوی مدظلہم نے قرآن کریم کے مختلف حص"
+        },
+        {
+          "page": 359,
+          "snippet": "۳۵۸\nہی سے جب کبھی اسلاف کی بزرگ خواتین مثلاً حضرت رابعہ بصریہؒ وغیرہ کا تصور آتا تو حضرت پیرانی صاحبہؒ کی صورت میں آتا جنہیں ہمارے گھر میں قدرے بے تکلفی سے، ”آپا جی“ بھی کہا جاتا تھا۔ اور واقعہ یہ ہے "
+        },
+        {
+          "page": 479,
+          "snippet": "۴۷۸\nپایا۔ ان کی تواضع، ان کے بے نفسی، ان کا خلوص، ان کی للہیت اور ان سب کے ساتھ اُن کی شگفتہ مزاجی ایسی صفات تھیں کہ آج اس دور میں بہت کمیاب ہیں، دنیا کی محبت سے شاید وہ اپنے دل کو بالکل پاک کرچکے تھے"
+        }
+      ]
+    },
+    {
+      "slug": "mj-818-50-jalil-ul-qadar-ulama",
+      "mjbz_id": "818",
+      "title_urdu": "پچاس جلیل القدر علماء",
+      "title_english": "Fifty Illustrious Scholars",
+      "title_arabic": "خمسون عالما جليل القدر",
+      "title_roman_urdu": "Pachas Jalil-ul-Qadar Ulama",
+      "author_urdu": "حافظ محمد اکبر شاہ بخاری",
+      "author_english": "Hafiz Muhammad Akbar Shah Bukhari",
+      "honorific_status": "deceased",
+      "publisher": "المیزان لاہور",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 241,
+      "text_pages_count": 240,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 402281,
+      "toc_count": 55,
+      "page_offset": 1,
+      "total_webp_bytes": 23483444,
+      "source_url": "https://drive.google.com/file/d/1y34eEh522JNJwtzql6qLl6DTUyoxNgL_/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "پاک و ہند کے پچاس علماء دیوبند کے\nحالات و خدمات کا جامع تذکرہ\nپچاس جلیل القدر علماء\nحافظ محمد اکبر شاہ بخاری\nتعارف\nشیخ الاسلام مفتی محمد تقی عثمانی مدظلہ\nالمیزان"
+        },
+        {
+          "page": 61,
+          "snippet": "60  پچاس جلیل القدر علماء\nبعد آپ دہلی تشریف لے گئے اور تین چار سال تک مدرسہ امینیہ کے مدرس اول رہے دہلی میں کئی سال قیام کے بعد بعض ضرورتوں اور مجبوری کے باعث آپ کشمیر تشریف لے گئے اور ۱۳۲۳ھ میں آپ بع"
+        },
+        {
+          "page": 121,
+          "snippet": "پچاس جلیل القدر علماء\n120\n\nمدرس تھے، وہ دیوبند میں ۱۲۸۱ھ میں پیدا ہوئے تھے اور تقریباً اسی زمانے میں اس دینی درس گاہ کی بنیاد پڑی تھی اس اعتبار سے وہ دارالعلوم دیوبند کے ہم عمر اور ہم عصر تھے۔ انہیں د"
+        },
+        {
+          "page": 181,
+          "snippet": "پچاس جلیل القدر علماء\n180\n\nمحقق اسلام\nحضرت مولانا سید نور الحسن بخاریؒ رحمۃ اللہ علیہ\n\nحضرت مولانا سید نور الحسن بخاریؒ کا اصل وطن داجل تحصیل جام پور ضلع ڈیرہ غازیخان ہے آپ اسی علاقہ کے سید گھرانے میں"
+        },
+        {
+          "page": 241,
+          "snippet": "پچاس جلیل القدر علماء 240\nسید قاری محمد اکبر شاہ بخاری کی دیگر تصانیف\n\nتحریک پاکستان کے عظیم مجاہدین | خطبات اکابر (۵ جلد)\nخطبات احتشام (۶ جلد) | حیات احتشام\nخطبات مفتی اعظمؒ | مقالات مفتی اعظم\nچالیس "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1497-karamaat-e-aoliya",
+      "mjbz_id": "1497",
+      "title_urdu": "کرامات اولیاء",
+      "title_english": "Karamaat-e-Auliya (Miracles of the Saints)",
+      "title_arabic": "كرامات الأولياء",
+      "title_roman_urdu": "Karamaat-e-Auliya",
+      "author_urdu": "قطب مدینہ حضرت امام عبداللہ یافعی یمنی رحمۃ اللہ علیہ (انتخاب و تسہیل: مولانا امداد اللہ انور)",
+      "author_english": "Imam Abdullah al-Yafi'i al-Yamani (Selected by Maulana Imdadullah Anwar)",
+      "honorific_status": "deceased",
+      "publisher": "Dar-ul-Maarif, Inayatpur, Tehsil Jalalpur Pirwala, Multan",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 305,
+      "text_pages_count": 305,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 547192,
+      "toc_count": 330,
+      "page_offset": 1,
+      "total_webp_bytes": 27359062,
+      "source_url": "https://drive.google.com/file/d/1PzbYi8pFkcu8UnnShFaqltwX5aCLTNhb/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "کراماتِ اولیاء\n\nاز\nقطبِ مدینہ حضرت امام\nعبداللہ یافعی یمنی"
+        },
+        {
+          "page": 77,
+          "snippet": "77\n\nعبداللہ میں نے پوچھا کس کے بیٹے ہو، کہا عبداللہ کا، میں نے کہا یہ تو میں جانتا ہوں کہ ساری خلقت عبداللہ ہے (اللہ کے بندے) اور ابن عبداللہ (اللہ کے بندے کے بیٹے ہیں)۔ میں آپ کا خاص نام دریافت کرتا "
+        },
+        {
+          "page": 153,
+          "snippet": "۱۵۲\nخیرات کر دیا اور اپنے مرنے تک اس قبر کو نہ چھوڑا آخر اس کا وہیں پر انتقال ہو گیا۔\n\nابراہیم بن ادہم کی توبہ کا سبب\nروایت ہے کہ حضرت ابراہیم ابن ادہم رحمۃ اللہ علیہ بڑے شاہزادوں میں سے تھے ان کے گھر"
+        },
+        {
+          "page": 229,
+          "snippet": "۲۲۸\nچارہ کی تلاش میں اس شہر پر آئے۔ جب نہر کے پاس جانے لگے تو اس شخص نے کہا میں تمہارے ہمراہ نہیں جاؤں گا۔ انہوں نے کہا کیوں۔ کہا وہاں میرے گناہ کا جاننے والا ہے اس سے مجھے شرم آتی ہے۔ چنانچہ وہ لوگ ا"
+        },
+        {
+          "page": 305,
+          "snippet": "۳۰۴\nمقدار میں دو قیمتی فرش بچھے ہوئے دیکھے جو ملک روم میں مستعمل ہیں انہوں نے تاجر سے مانگا اسے بہت گراں گزرا اور کہا حضرت میں اس کی قیمت ادا کر دوں گا شیخ نے انکار کیا اور کہا میں بعینہ یہی چاہتا ہوں"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1495-kamalaat-e-ashrafiyah",
+      "mjbz_id": "1495",
+      "title_urdu": "ملفوظات کمالات اشرفیہ (جلد ۲۳)",
+      "title_english": "Malfuzat Kamalaat-e-Ashrafiyah (Vol. 23)",
+      "title_arabic": "ملفوظات كمالات أشرفية (المجلد 23)",
+      "title_roman_urdu": "Malfuzat Kamalaat-e-Ashrafiyah (Jild 23)",
+      "author_urdu": "حکیم الامت حضرت مولانا اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Hakim-ul-Ummat Hazrat Maulana Ashraf Ali Thanawi (Rahimahullah)",
+      "honorific_status": "deceased",
+      "publisher": "Idara Talifat-e-Ashrafiya, Chowk Fawara, Multan, Pakistan",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 513,
+      "text_pages_count": 513,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 889440,
+      "toc_count": 69,
+      "page_offset": 1,
+      "total_webp_bytes": 41216588,
+      "source_url": "https://drive.google.com/file/d/19kkqvKAZ5zcBcwroK4qzxWY0y-LdgzRL/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "ملفوظات\nکمالاتِ اشرفیہ\n\nحضرت حکیم الامت مجدد الملت جامع الکمالات\nمولانا محمد اشرف علی التھانوی نور اللہ مرقدہ\n\nاِدارۂ تالیفاتِ اشرفیہ\nچوک فوارہ ملتان پاکستان\n(061-4540513-4519240)"
+        },
+        {
+          "page": 129,
+          "snippet": "۱۲۸\n\nہرگز نہ دیکھو کہ کفار کی ترقی کیونکر ہوئی۔ کیونکہ ہر قوم کا مزاج باطنی الگ ہے۔ یہ ضروری نہیں کہ جو طریقہ ایک قوم کو مفید ہو وہ سب کو مفید ہو۔ بلکہ یہ بھی ضروری نہیں کہ جو صورت ایک قوم کے کسی فرد "
+        },
+        {
+          "page": 257,
+          "snippet": "ایصال ثواب کی تقسیم\nفرمایا کہ حضرت حاجی صاحب کے وجدان میں مردوں کو برابر ثواب پہنچتا ہے تقسیم ہو کر نہیں پہنچتا لیکن حضرت مولانا گنگوہی کا گمان غالب اس کے خلاف تھا عرض کیا گیا حضور کا گمان غالب کیا ہے"
+        },
+        {
+          "page": 385,
+          "snippet": "۳۸۴\nچاہئے۔ بادشاہ نے کہا کہ ٹوپی بھی بہت وہ کہنے لگے کہ پھر گھوڑا بھی سواری کو ہونا چاہئے اس نے کہا کہ گھوڑے بھی بہت۔ فقیر نے اسی طرح سلسلہ وار بہت سی حوائج کی ضرورت بیان کی۔ بادشاہ نے کہا کہ سب چیزیں"
+        },
+        {
+          "page": 513,
+          "snippet": "۵۱۲\nیہ بندہ ہے مگر خدا بن کر رہنا چاہتا ہے کہ جو میرا جی چاہے وہ ہو۔ بس حقیقت یہ ہے کہ لذت مقصود ہی نہیں۔ مقصود نصب و وصب ہے۔ اسی واسطے انبیاء علیہم السلام بھی اس سے خالی نہ رہے۔ خود حضور صلی اللہ علی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1496-kamalaat-e-usmani",
+      "mjbz_id": "1496",
+      "title_urdu": "کمالات عثمانی المعروف بہ تجلیات عثمانی",
+      "title_english": "Kamalaat-e-Usmani (Tajalliyat-e-Usmani)",
+      "title_arabic": "كمالات عثماني المعروف بتجليات عثماني",
+      "title_roman_urdu": "Kamalaat-e-Usmani al-Maroof ba Tajalliyat-e-Usmani",
+      "author_urdu": "پروفیسر مولانا محمد انوار الحسن انور قاسمی رحمۃ اللہ علیہ",
+      "author_english": "Prof. Maulana Muhammad Anwarul Hasan Anwar Qasimi",
+      "honorific_status": "deceased",
+      "publisher": "Idara Talifat-e-Ashrafiya, Chowk Fawara, Multan, Pakistan",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 649,
+      "text_pages_count": 648,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 1266791,
+      "toc_count": 169,
+      "page_offset": 1,
+      "total_webp_bytes": 63005668,
+      "source_url": "https://drive.google.com/file/d/1Df-rvhYaKHZh-u-9Tu-8DF_oUZe_KCHG/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "شیخ الاسلام علامہ شبیر احمد عثمانی صاحب رحمہ اللہ\nکی سوانح اور حیرت انگیز علمی و عملی کمالات\nکمالاتِ عثمانی\nالمعروف به تجلیات عثمانی\nعلامہ انور شاہ کشمیری رحمہ اللہ کے شاگرد رشید\nحضرت مولانا محمد انوا"
+        },
+        {
+          "page": 163,
+          "snippet": "۱۶۲\nرد اسرائیلیات\nمولانا عثمانی ایسے اسرائیلیات اور من گھڑت قصوں کی بھی اپنی تفسیر میں تائید نہیں کرتے جو دیگر کتب تفسیر میں غیر ذمہ دارانہ طور پر نیز درایت کے خلاف بعض نے لکھے ہیں۔ بلکہ بعض خواص نے ب"
+        },
+        {
+          "page": 325,
+          "snippet": "۳۲۴\nمبارک مشہور ہیں اور ان کے ذریعہ فقہ حنفی نے بڑا عروج حاصل کیا۔ پاکستان و ہندوستان کے مقلد مسلمان تقریباً تمام کے تمام حنفی ہیں۔ حنفیوں نے فقہ کی بہت بڑی خدمت انجام دی ہے۔ ان کی مشہور کتب فقہ اور م"
+        },
+        {
+          "page": 487,
+          "snippet": "۴۸۶\nسمندر موجیں مار رہا ہے اور علم و عرفان کی سوتیں رہ رہ کر ابل رہی ہیں‘‘۔ (الجمعیۃ ۱۸ دسمبر ۱۹۴۹ء)\n\nدرس کی خصوصیات\nآپ کا درس دینے کا طریقہ ماہرین تعلیم کا سا تھا۔ درس دیتے وقت پہلے کسی موضوع اور علم"
+        },
+        {
+          "page": 649,
+          "snippet": "۶۴۸\n(ب) بلا تفریق مذہب و ملت و نسل وغیرہ تمام باشندگان پاکستان کے لئے امن و انصاف قائم کرنا اور دوسری اقوام کو بھی اس مقصد کی طرف دعوت دینا۔\n(ج) جملہ معاہدات کا احترام کرنا جو کسی دوسری قوم یا مملکت س"
+        }
+      ]
+    },
+    {
+      "slug": "mj-833-aap-biti-vol-1",
+      "mjbz_id": "833",
+      "title_urdu": "آپ بیتی (جلد اول، نمبر ۱ تا ۵)",
+      "title_english": "Aap Biti (Vol. 1, Parts 1-5)",
+      "title_arabic": "آب بيتي (المجلد الأول، الجزء 1 إلى 5)",
+      "title_roman_urdu": "Aap Biti (Jild Awwal, Number 1 ta 5)",
+      "author_urdu": "حضرت مولانا محمد زکریا کاندھلوی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Muhammad Zakariya Kandhlawi (Rahimahullah)",
+      "honorific_status": "deceased",
+      "publisher": "Maktaba Umar Farooq, 4/501 Shah Faisal Colony, Karachi",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ/آپ بیتی سوانح حضرت مولانا محمد زکریا الکاندھلوی رحمہ اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 577,
+      "text_pages_count": 577,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1229323,
+      "toc_count": 152,
+      "page_offset": 1,
+      "total_webp_bytes": 52716904,
+      "source_url": "https://drive.google.com/file/d/1fIgUI7xjkJRmSsB0KZlokXrs_pbA8W7Y/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "فَاعْتَبِرُوا یَا أُولِی الْأَبْصَارِ (القرآن)\nآپ بیتی\nسوانح\nبرکۃ العصر، شیخ الحدیث، قطب العالم\nحضرت مولانا محمد زکریا الکاندھلوی\nثم المہاجر المدنی قدس سرہ\n۱\nناشر: مکتبہ عمر فاروق 4/501 شاہ فیصل کالون"
+        },
+        {
+          "page": 145,
+          "snippet": "اپنی زندگی کے زمانہ میں اس حدیث پر بھی بڑا تفصیلی کلام شروع کیا تھا، کچھ لکھا بھی مگر پورا نہ ہو سکا۔\n\n(۴۳) جزء اختلافات الصلوٰۃ: ...... (غیر مطبوعہ)\nمشکوٰۃ شریف پڑھانے کے زمانے میں میری تقریر کا خلاص"
+        },
+        {
+          "page": 289,
+          "snippet": "آپ بیتی نمبر ۴    ۲۸۸    یادِ ایام نمبر ۳\n\nاعلیٰ حضرت رائے پوری قدس سرہٗ کی بارگاہ میں ان کی شفقتوں کی وجہ سے بہت گستاخ تھا اور میری ان حماقتوں پر حضرت قدس سرہٗ اس قدر تبسم اور مسرتوں کا اظہار فرماتے "
+        },
+        {
+          "page": 433,
+          "snippet": "آپ بیتی نمبر ۴ | ۴۳۲ | یادِ ایام نمبر ۳\n\nقلق ہے۔ سید صاحب کے یہاں پہلے سفر میں بھی زوردار دعوتیں ہوئیں۔ پہلے سفر میں بڑے اہتمام سے سید صاحب نے ایک عصرانہ اپنے باغ میں دیا تھا۔ اس مرتبہ بھی اصرار فرمای"
+        },
+        {
+          "page": 577,
+          "snippet": "جدید کتابت | اعلیٰ امپورٹڈ کاغذ\n\nاحاطۂ دارالعلوم دیوبند\nمیں بیتے ہوئے دن\n\nتصنیف\nحضرت مولانا سید مناظر احسن گیلانی رحمہ اللہ\n\nترتیب\nحضرت مولانا اعجاز احمد صاحب اعظمی\n\nناشر\nمکتبہ عمر فاروق رضی اللہ عنہ "
+        }
+      ]
+    },
+    {
+      "slug": "mj-834-aap-biti-vol-2",
+      "mjbz_id": "834",
+      "title_urdu": "آپ بیتی (جلد دوم، نمبر ۶ تا ۷)",
+      "title_english": "Aap Biti (Vol. 2, Parts 6-7)",
+      "title_arabic": "آب بيتي (المجلد الثاني، الجزء 6 إلى 7)",
+      "title_roman_urdu": "Aap Biti (Jild Dom, Number 6 ta 7)",
+      "author_urdu": "حضرت مولانا محمد زکریا کاندھلوی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Muhammad Zakariya Kandhlawi (Rahimahullah)",
+      "honorific_status": "deceased",
+      "publisher": "Maktaba Umar Farooq, 4/501 Shah Faisal Colony, Karachi",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ/آپ بیتی سوانح حضرت مولانا محمد زکریا الکاندھلوی رحمہ اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 545,
+      "text_pages_count": 544,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 1131184,
+      "toc_count": 210,
+      "page_offset": 1,
+      "total_webp_bytes": 50854432,
+      "source_url": "https://drive.google.com/file/d/1XiMtJulac551Ng7Q5vneJ2wAByHOKoZ5/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "فاعتبروا يا اولی الابصار (القرآن)\nآپ بیتی\nسوانح\nبرکۃ العصر، شیخ الحدیث، قطب العالم\nحضرت مولانا محمد زکریا کاندھلوی\nثم المہاجر المدنی قدس سرہ\n۲\nناشر: مکتبہ عمر فاروق 4/501 شاہ فیصل کالونی کراچی"
+        },
+        {
+          "page": 136,
+          "snippet": "آپ بیتی نمبر ۶ | ۱۳۵ | فصل نمبر ۸\nرکھی ہو تو سمجھ لے کہ ان شاء اللہ تعالیٰ ضرور رسائی ہو گی، کیونکہ مجاہدہ پر رسائی کا وعدہ ہے اور وعدہ خلافی کا احتمال نہیں۔\n(انفاس عیسیٰ: ص ۲۹۶)\nجس وعدہ کی طرف اشارہ "
+        },
+        {
+          "page": 272,
+          "snippet": "آپ بیتی نمبر ۶ | ۲۷۱ | فصل نمبر ۱۵\n\nچوتھے میں نے جہاں تک دل کو ٹٹولا ایسے اعتراضوں کا جواب دینے میں نیت اچھی نہیں پائی۔ میں اہل خلوص کو کہتا نہیں مگر مجھ جیسے مغلوب النفس کی نیت تو زیادہ یہی ہوتی ہے ک"
+        },
+        {
+          "page": 408,
+          "snippet": "آپ بیتی نمبر ۷ | ۴۰۷ | خودنوشت سوانح\n\nقیام ہوا، ۳ بجے کے قریب نظام الدین پہنچے۔\n\nزکریا کا ارادہ پہلے سے تو جمعرات ہی کو سہارنپور واپسی کا تھا جس کی زیادہ اہمیت عزیز ابوالحسن کی وجہ سے تھی کہ اس کی رخص"
+        },
+        {
+          "page": 544,
+          "snippet": "آپ بیتی نمبر ۷ | ۵۴۳ | خودنوشت سوانح\nپہچانتے ہیں اور اسی کے مطابق ان کے ساتھ معاملہ کرتے ہیں، شیخ نے ان کی خصوصی تربیت فرمائی اور امکانی حد تک ان کی اندر صاحبزادگی اور مخدومیت کی بُو نہیں پیدا ہونے دی"
+        }
+      ]
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-828-bees-ulama-e-haq",
+      "mjbz_id": "828",
+      "title_urdu": "بیس علمائے حق",
+      "title_english": "Twenty Scholars of Truth",
+      "title_arabic": "عشرون عالما من علماء الحق",
+      "title_roman_urdu": "Bees Ulama-e-Haq",
+      "author_urdu": "حافظ قاری محمد اکبر شاہ بخاری",
+      "author_english": "Hafiz Qari Muhammad Akbar Shah Bukhari",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ رحمانیہ لاہور",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 681,
+      "text_pages_count": 677,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 4,
+      "text_char_count": 1316391,
+      "toc_count": 104,
+      "page_offset": 1,
+      "total_webp_bytes": 57764096,
+      "source_url": "https://drive.google.com/file/d/18l0KVxcO_xyrwlK8x324WBki5T66FUEF/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "20\nبیس عُلمائے حق\nمرتّبہ\nحافظ قاری محمد اکبر شاہ بخاری\nمکتبہ رحمانیہ\nاقرأ سنٹر۔ غزنی سٹریٹ۔ اُردو بازار۔ لاہور"
+        },
+        {
+          "page": 174,
+          "snippet": "بیس علمائے حق — 173 — حضرت مولانا خیر محمد جالندھری\n\nمفتی اعظم حضرت مولانا مفتی محمد شفیع صاحب دیوبندی رحمۃ اللہ علیہ تربیت السالک ج ۲ ص ۴ پر فرماتے ہیں کہ: \"جامع الخیرات حضرت مولانا خیر محمد صاحب رحم"
+        },
+        {
+          "page": 343,
+          "snippet": "342\n\nڈھا کہ کانفرنس کی کامیابی اور قرارداد مقاصد کی منظوری\n\nابھی یہ دستور تکمیل کے مراحل طے کر کے دستور ساز اسمبلی میں پیش ہونے والا ہی تھا کہ گیارہ ستمبر ۱۹۴۸ء کو قائد اعظم کی وفات کا سانحہ پیش آ گیا"
+        },
+        {
+          "page": 512,
+          "snippet": "۳۔ مکتوب گرامی\nحضرت مولانا فیض احمد مدظلہ (حال مکہ مکرمہ)\nبسم اللہ الرحمن الرحیم\nمحترمی ومکرمی حضرت مولانا محمد حنیف صاحب وحضرت مولانا محمد صدیق صاحب وفقنی اللہ وایاکم لما یحب ویرضی وزید مجدکم۔ السلام"
+        },
+        {
+          "page": 681,
+          "snippet": "تالیفات سید محمد اکبر شاہ بخاری\n\nاکابر علماء دیوبند | تذکرہ اولیائے دیوبند\nحیاتِ احتشام | خطباتِ احتشام۔ ۴ جلدیں\nتذکرۂ شیخ الاسلام پاکستان | خطباتِ شیخ الاسلام پاکستان\nتحریک پاکستان اور علماء دیوبند |"
+        }
+      ],
+      "blocked_pages": [
+        27,
+        28,
+        29,
+        30
+      ],
+      "reason_code": "blocked_copyright_filter"
+    },
+    {
+      "slug": "mj-1506-khulafa-o-talamizah",
+      "mjbz_id": "1506",
+      "title_urdu": "مفتی اعظم پاکستان کے مشہور خلفاء و تلامذہ",
+      "title_english": "Famous Successors and Students of Mufti-e-Azam Pakistan",
+      "title_arabic": "خلفاء وتلامذة مفتي باكستان الأعظم المشهورون",
+      "title_roman_urdu": "Mufti-e-Azam Pakistan ke Mashhoor Khulafa-o-Talamizah",
+      "author_urdu": "حافظ محمد اکبر شاہ بخاری",
+      "author_english": "Hafiz Muhammad Akbar Shah Bukhari",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ دارالعلوم کراچی",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 305,
+      "text_pages_count": 295,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 10,
+      "text_char_count": 437531,
+      "toc_count": 141,
+      "page_offset": 1,
+      "total_webp_bytes": 19551546,
+      "source_url": "https://drive.google.com/file/d/1LmXK6frzsJpG0q4tz0jjysiKG6yfVBxT/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "مُفتیِ اعظم پاکستان\nحضرت مولانا مُفتی محمد شفیع صاحب رحمۃ اللہ علیہ کے مشہور\nخُلَفَاءُ وَ تَلَامِذَہُ\n\nمَرَتّب\nجناب حافظ محمد اکبر شاہ بخاری صاحب\n\nمکتبہ دارالعلوم کراچی"
+        },
+        {
+          "page": 84,
+          "snippet": "بخار میں مبتلا رہا کچھ افاقہ ہوا تو اخبار الجمعیت سنا اس سے مزید تفصیل معلوم ہوئی اللہ تعالیٰ بہت ہی مدارج عالیہ نصیب فرمائے ان کے علمی روحانی سلسلوں سے بہت ہی فائدہ پہونچا۔\nگذشتہ سال کی پاکستان آمد پ"
+        },
+        {
+          "page": 158,
+          "snippet": "مولانا عبدالشکور ترمذیؒ\n\nاحقر نے آپ سے بھی اپنے حالات لکھنے کی درخواست کی تھی۔ آپ نے جو مکتوب جواب میں بھیجا وہ بعینہ پیش خدمت ہے۔\nمکرمی! السلام علیکم ورحمۃ اللہ وبرکاتہ\nعنایت نامہ ملا اپنے حالات کیا "
+        },
+        {
+          "page": 231,
+          "snippet": "۲۳۰\nکاروبار چھوڑ کر ۱۹۴۹ء میں جامعہ اشرفیہ لاہور میں تدریس پر مامور ہوئے۔ اور اب تک اعلیٰ تدریسی خدمات انجام دے رہے ہیں، اور اپنے والد صاحب کے وصال کے بعد باقاعدہ طور پر جامعہ اشرفیہ کے انتظامات کو سن"
+        },
+        {
+          "page": 305,
+          "snippet": "۳۰۴\nاسلامیہ میں تبدیل ہوئی تو آپ نے اس میں تدریس جاری رکھی اور اب تک پڑھا رہے ہیں۔ آپ حضرت شیخ الحدیث مولانا محمد زکریا کاندھلویؒ کے خلیفہ مجاز ہیں اور تبلیغی جماعت سے منسلک ہیں۔ ملک و بیرون ممالک تبل"
+        }
+      ],
+      "blocked_pages": [
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "reason_code": "blocked_copyright_filter"
+    },
+    {
+      "slug": "mj-841-ashraf-us-sawaneh-vol-1",
+      "mjbz_id": "841",
+      "title_urdu": "اشرف السوانح (جلد اول)",
+      "title_english": "Ashraf-us-Sawaneh (Vol. 1)",
+      "title_arabic": "أشرف السوانح (المجلد الأول)",
+      "title_roman_urdu": "Ashraf-us-Sawaneh (Jild Awwal)",
+      "author_urdu": "حضرت خواجہ عزیز الحسن مجذوب رحمۃ اللہ علیہ و حضرت مولانا عبدالحق صاحب رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Khwaja Aziz-ul-Hasan Majzoob and Hazrat Maulana Abdul Haq (Rahimahumallah)",
+      "honorific_status": "deceased",
+      "publisher": "Idara Talifat-e-Ashrafiya, Chowk Fawara, Multan, Pakistan",
+      "category": "05_seerah",
+      "subcategory": "سیرت اکابر رحمھم اللہ/اشرف السوانح",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 441,
+      "text_pages_count": 430,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 10,
+      "text_char_count": 685898,
+      "toc_count": 275,
+      "page_offset": 1,
+      "total_webp_bytes": 33823818,
+      "source_url": "https://drive.google.com/file/d/1Yf9_7nWg7Q6PfiHBG5VTvGW7I8LOYnae/view?usp=drivesdk",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page": 1,
+          "snippet": "اشرفُ السَّوَانِح\n\nجلد اوّل - جلد دوم\n\nکمپیوٹر ایڈیشن... خانقاہِ امدادیہ اشرفیہ\nکی نایاب رنگین تصاویر کے ساتھ\n\nحکیمُ الاُمّت مُجَدِّدُ المِلّت حضرت مولانا\nمحمد اشرف علی صاحب تھانوی رحمۃ اللہ علیہ"
+        },
+        {
+          "page": 119,
+          "snippet": "سے کہا کہ ان مسائل کے بیان کرنے کی کیا ضرورت تھی۔ اس پر ایک دوسرے ذی اثر مولوی صاحب اور وہ بھی بدعتی ہی خیال کے تھے بڑھے اور جواب دینا چاہا لیکن حضرت والا نے انہیں روک دیا کہ خطاب مجھ سے ہے آپ جواب نہ"
+        },
+        {
+          "page": 226,
+          "snippet": "اشرف السوانح جلد ۱ - ک - 15\n۲۲۵\n\nحضرت والا اس واقعہ کو نقل فرما کر فرمایا کرتے ہیں کہ ہماری جماعت میں مولانا بہت ہی نفیس لباس پہنتے تھے جو بظاہر تکلف کی حد تک پہنچا ہوا معلوم ہوتا تھا چنانچہ مجھ کو بھ"
+        },
+        {
+          "page": 333,
+          "snippet": "۳۳۲\nروزی سے کبھی پریشان نہ کریں گے جب اتنی دعائیں شامل حال تھیں پھر کیوں نہ غیبی امداد ہوتی۔\n\nزمانہ طالب علمی کے دو جواب\nاس کے متعلق حضرت والا کا طالب علمی کے زمانہ کا ایک خواب یاد آیا۔ دیکھا کہ ایک ت"
+        },
+        {
+          "page": 441,
+          "snippet": "۴۴۰\nمستقلاً شائع کرنا چاہیں تو ان کی سہولت کے لیے اس کی ابتداء اور انتہاء نیز پیشانی کی عبارت اور ہیئت عرض کی جاتی ہے۔ ابتداء: کتاب اشرف السوانح میں جس مقام پر عنوان ”الغیبہ فی الہیبہ“ شروع ہوا ہے اس "
+        }
+      ],
+      "blocked_pages": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "reason_code": "blocked_copyright_filter"
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

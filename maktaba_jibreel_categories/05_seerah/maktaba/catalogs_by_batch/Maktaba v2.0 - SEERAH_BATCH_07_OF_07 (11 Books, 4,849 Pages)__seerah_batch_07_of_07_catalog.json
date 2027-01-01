@@ -1,0 +1,532 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "SEERAH_BATCH_07_OF_07",
+  "generated_at": "2026-12-31T11:35:02Z",
+  "total_assigned": 11,
+  "completed_books": 10,
+  "partial_recovered_books": 1,
+  "excluded_books": 1,
+  "deferred_disk_limit": [],
+  "audit": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0,
+    "total_pages": 4849,
+    "total_text_pages": 4801,
+    "total_blank_pages": 38,
+    "total_blocked_pages": 10,
+    "total_chars": 6420244,
+    "total_toc_entries": 361
+  },
+  "books": [
+    {
+      "slug": "mj-842-ashraf-us-sawaneh-vol-2",
+      "mjbz_id": "842",
+      "series": "Ashraf-us-Sawaneh",
+      "vol_num": 2,
+      "title_urdu": "اشرف السوانح جلد 2",
+      "title_english": "Ashraf-us-Sawaneh Vol. 2",
+      "author_urdu": "حضرت خواجہ عزیز الحسن مجذوب رحمۃ اللہ علیہ و حضرت مولانا عبدالحق صاحب رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Khwaja Aziz-ul-Hasan Majzoob Rahmatullahi Alayh & Hazrat Maulana Abdul Haq Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 513,
+      "text_pages_count": 512,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 851492,
+      "toc_count": 50,
+      "page_offset": 1,
+      "webp_archive_part": "part2",
+      "source_url": "https://drive.google.com/file/d/10xiongVXH8U9SZc45SM3m-Czm6oL_zyh/view",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اشرفُ السَّوَانِح\nجلد اوّل - جلد دوم\nکمپیوٹر ایڈیشن... خانقاہِ امدادیہ اشرفیہ\nکی نایاب رنگین تصاویر کے ساتھ\nحکیم الامت مجدد الملت حضرت مولانا\nمحمد اشرف علی صاحب تھانوی رحمۃ اللہ علیہ"
+        },
+        {
+          "page": 104,
+          "excerpt": "۱۰۳\nکرتے تھے کہ شملہ بمقدارِ علم ہو گا لیکن وہاں پہنچ کر معلوم ہوا کہ شملہ بمقدارِ جہل ہے۔\nایک طالب کا خط فضول فضول مضامین اور استفسارات سے لبریز تھا۔ اور آخر میں لکھا تھا کہ مضمون طویل ہونے سے تکلیف ضرور ہوئی ہو گی معاف"
+        },
+        {
+          "page": 206,
+          "excerpt": "(تحقیق) مگر کور تو نہیں۔\n(حال) بغیر حاضری حضور کے اور کوئی صورت کامیابی کی نظر نہیں آتی۔\n(تحقیق) اطلاع بھی صورت کامیابی کی ہے۔ اھ۔\n\n۳۵۔ گناہ سے پرہیز پر استقامت\n\nایک طالب نے لکھا کہ حضور والا کے ارشاد کے موافق بد نظر اور"
+        },
+        {
+          "page": 308,
+          "excerpt": "میں عقل کا مادہ کم ہوتا ہے ان کو ایسے آثار سے بہت مناسبت ہوتی ہے گو اس کا عکس لازم نہیں لیکن ایسے لوگ اپنے کام کے تو خوب ہوتے ہیں مگر دوسروں کو ان سے فائدہ کم پہنچتا ہے۔ اھ\nغرض حضرت والا طالبین کو کیفیات کی طرف التفات کر"
+        },
+        {
+          "page": 410,
+          "excerpt": "حرکتوں پر تحمل کر لیا جاتا تو اس کی کچھ بھی اصلاح نہ ہوتی۔\n۲: ایک صاحب کا واقعہ بیعت ہونے کے عرصہ بعد پہلی مرتبہ ہدایا لے کر آئے:\n(ماخوذ از حسن العزیز جلد اول ملفوظ نمبر ۹۳)\n(یکم جمادی الاول ۳۳ھ پنجشنبہ) ایک صاحب جو عرصہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-843-ashraf-us-sawaneh-vol-4",
+      "mjbz_id": "843",
+      "series": "Ashraf-us-Sawaneh",
+      "vol_num": 4,
+      "title_urdu": "اشرف السوانح جلد 4 (خاتمۃ السوانح)",
+      "title_english": "Ashraf-us-Sawaneh Vol. 4 (Khatimat-us-Sawaneh)",
+      "author_urdu": "حضرت خواجہ عزیز الحسن مجذوب رحمۃ اللہ علیہ و حضرت مولانا عبدالحق صاحب رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Khwaja Aziz-ul-Hasan Majzoob Rahmatullahi Alayh & Hazrat Maulana Abdul Haq Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 233,
+      "text_pages_count": 233,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 378862,
+      "toc_count": 57,
+      "page_offset": 1,
+      "webp_archive_part": "part2",
+      "source_url": "https://drive.google.com/file/d/1y-AJdSP4ntYbT19S8SK5tp-lCvGqhUcw/view",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "اشرف السوانح\nجلد سوم - جلد چہارم\nحکیم الامت مجدد الملت حضرت مولانا\nمحمد اشرف علی صاحب تھانوی رحمۃ اللہ علیہ\nکمپیوٹر ایڈیشن... خانقاہ امدادیہ اشرفیہ\nکی نایاب رنگین تصاویر کے ساتھ"
+        },
+        {
+          "page": 47,
+          "excerpt": "پھر فرمایا مولانا عبدالسمیع صاحب جب کانپور گئے میں نے ان کا وعظ کہلوایا تھا، گو وہ مولود خواں تھے لیکن مجھ کو معلوم تھا کہ وعظ بالکل ٹھیک کہتے ہیں، گڑبڑ نہیں کرتے اسی لیے میں نے وعظ کی فرمائش کی تھی (سبحان اللہ خُذ ما صف"
+        },
+        {
+          "page": 93,
+          "excerpt": "کو آفتاب فرمایا گیا ہے۔ اس وقت پھر اوپر والے شعر کے صرف دوسرے مصرعہ کو اس آفتاب کی تشبیہ مبارک مقرر پڑھ لینے کو جی چاہتا ہے۔\nع چو غلامِ آفتابم ہمہ ز آفتاب گویم\nپنجاب کی ایک مسجد کے تہجد گزار امام نے ایک ہفتہ قبل وفات خوا"
+        },
+        {
+          "page": 139,
+          "excerpt": "؎ ہمہ شہر پُر خوباں من و خیال و ما ہے\tچکنم کہ چشم یک بیں نہ کند بکس نگاہے\nچونکہ ابھی ابھی آفتاب غروب ہوا ہے اس لئے ٹمٹماتے ہوئے چراغ ایسے نظر آ رہے ہیں جیسے جل ہی نہیں رہے ہیں لیکن کچھ عرصہ کے بعد ان شاء اللہ تعالیٰ یہی "
+        },
+        {
+          "page": 185,
+          "excerpt": "میں یہ عرض کر رہا تھا کہ بعد تکمیل مبیضہ اس کو نظر ثانی کے لئے خواجہ صاحب کی خدمت میں روانہ کرنے کا قصد تھا مگر وقت موعود نے اس کی مہلت ہی نہ دی آخر مجبوراً مبیضہ کے تیار ہونے پر میں نے نظر ثانی کے لئے جناب مولانا مفتی م"
+        }
+      ]
+    },
+    {
+      "slug": "mj-835-waqae-sayed-ahmed-saheed-01",
+      "mjbz_id": "835",
+      "series": "Waqae Sayed Ahmed Shaheed",
+      "vol_num": 1,
+      "title_urdu": "وقائع حضرت سید احمد شہید جلد 1",
+      "title_english": "Waqae Hazrat Sayed Ahmed Shaheed Vol. 1",
+      "author_urdu": "نواب محمد وزیر خاں بہادر نصرت جنگ (ٹونک) رحمۃ اللہ علیہ",
+      "author_english": "Nawab Muhammad Wazir Khan Bahadur Nusrat Jung (Tonk) Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 503,
+      "text_pages_count": 503,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 478368,
+      "toc_count": 5,
+      "page_offset": 4,
+      "webp_archive_part": "part1",
+      "source_url": "https://drive.google.com/file/d/1kB4t63swbkHnfpTxqHIWyTZTkD6en2qw/view",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "وَقَائِعُ\nحضرۃ سید احمد شہید رحمۃ اللہ تعالیٰ\nجمع و ترتیب حسب ارشاد\nنواب محمد وزیر خاں بہادر نصرت جنگ رحمۃ اللہ علیہ (ٹونک)\nمقدمہ\nحضرت مولانا محمد رابع حسنی ندوی\nتکیہ کلاں رائے بریلی انڈیا\nباہتمام\nسید نفیس الحسینی\nسید اح"
+        },
+        {
+          "page": 101,
+          "excerpt": "۹۸\nبیعت لوں جو کچھ میں نے سیکھا ہے ان کو سکھاؤں شاید ہدایت ازلی سے راہ راست\nپر آویں عاقبت بخیر ہو یہ بات سنکر حضرت نے فرمایا کہ میرا بھی دل نہیں چاہتا ہے\nکہ اپنے پاس سے جدا کروں مگر جو تم نے جو عذر معقول بیان کیا اس سے م"
+        },
+        {
+          "page": 201,
+          "excerpt": "ہیں ابکے فصل کے آم ہم نے آپکو دئے جسکو چاہئے کھلائے سو ان باغوں میں اپنے اپنے آدمی نگہبانی کے مقرر کر دئے چنانچہ ایک باغ مجھکو سپرد کیا وہ باغ سئی ندی کے پار تھا میں نے اپنی طرف سے اوسکی حفاظت کو دو تین آدمی مقرر کر دئے "
+        },
+        {
+          "page": 301,
+          "excerpt": "نے کہا کہ یہ تو مٹھائی کے سوا اور چیز کھاتے ہیں، کنجی ان\nکے پاس ہے کوٹھا کھول کر جتنی چاہتے ہیں کھایا کرتے ہیں\nآپ نے فرمایا کہ کنجی ان سے لیلو اور سوا مٹھائی کے جو کھانا\nمانگیں ان کو دینا، میں نے کہا میں کنجی نہ دونگا مگ"
+        },
+        {
+          "page": 401,
+          "excerpt": "تم اپنے کاروبار سے جاتے رہتے اور اس میں تمہارے دونوں کام جاری رہیں گے، پھر انہوں نے کہا کہ میں چاہتا ہوں کہ آپ کے شرف بیعت سے میرے اہل و عیال بھی مشرف ہوں اس کی کیا تدبیر کروں، آپ نے فرمایا کہ کسی روز قندھاریوں کی چھاونی"
+        }
+      ]
+    },
+    {
+      "slug": "mj-836-waqae-sayed-ahmed-saheed-02",
+      "mjbz_id": "836",
+      "series": "Waqae Sayed Ahmed Shaheed",
+      "vol_num": 2,
+      "title_urdu": "وقائع حضرت سید احمد شہید جلد 2",
+      "title_english": "Waqae Hazrat Sayed Ahmed Shaheed Vol. 2",
+      "author_urdu": "نواب محمد وزیر خاں بہادر نصرت جنگ (ٹونک) رحمۃ اللہ علیہ",
+      "author_english": "Nawab Muhammad Wazir Khan Bahadur Nusrat Jung (Tonk) Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 500,
+      "text_pages_count": 500,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 576744,
+      "toc_count": 2,
+      "page_offset": -500,
+      "webp_archive_part": "part1",
+      "source_url": "https://drive.google.com/file/d/14NbV04oClenidxtextHTi5dZkGdnsBZd/view",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "کھانا بچے پھر یہاں بھیجدیا شاید ایک دو آدمی کوئی اور آجاویں\nپھر ان دونوں ٹوکروں میں اندر کے سب آدمی کھانا کھا گئے اور جو کھانا\nبچا وہاں سے پھر ہمارے پاس آیا، پھر بعد نماز عشاء کے آپ نے فرمایا\nکہ بھائیو اب اپنے اپنے مکان "
+        },
+        {
+          "page": 101,
+          "excerpt": "کرے کہ میرے فلاں امیر کے ہمراہ کہ بیت اللہ شریف کو جاتا ہے جو کوئی\nجاوے زاد راہ اس کو میں دونگا تو ہزاروں آدمی خوشی باخوشی جانے\nپر مستعد ہو جاویں کچھ بھی اس کی وعدہ خلافی کا شک و شبہ اپنے دل میں نہ لاویں\nاور مجھ سے تو اُ"
+        },
+        {
+          "page": 201,
+          "excerpt": "باخوبی اللہ تعالیٰ تمہاری روزی میں کشائش کر دیگا، اُس نے عرض کی کہ حضرت یہ بات کیا ہے اس کے سوا اور جو کچھ فرماویں وہ میں کیا کرونگا، پھر آپ نے اُس کے لئے دعا کی اور فرمایا کہ چند روز میں اس دعا کی خیر و برکت دیکھنا کہ ک"
+        },
+        {
+          "page": 301,
+          "excerpt": "پر اتارونگا اور جس دن کہیں دعوت نہ ہوگی میں کھانا بھیجونگا اب\nتم سب صاحب کو اختیار ہے شوق سے حضرت کی دعوت کرو میں اس\nمیں راضی ہوں اور اب تم حضرت سے بیٹھ کر باتیں کرو میں اپنے مکان\nکو چلتا ہوں یہ کہہ کر منشی جی رخصت ہوئے "
+        },
+        {
+          "page": 401,
+          "excerpt": "حضرت کے پاس بیٹھ گئے باقی اور کرسیوں پر اور لوگ بیٹھ گئے پھر آپ نے شیخ امام بخش کی مخاطب ہو کر فرمایا کہ تمہارے اس ملک میں پردے کا دستور نہیں ہے اور یہاں کے لوگ اس کی بھلائی بُرائی کچھ نہیں سمجھ بوجھتے ہیں، اُنھوں نے عرض"
+        }
+      ]
+    },
+    {
+      "slug": "mj-837-waqae-sayed-ahmed-saheed-03",
+      "mjbz_id": "837",
+      "series": "Waqae Sayed Ahmed Shaheed",
+      "vol_num": 3,
+      "title_urdu": "وقائع حضرت سید احمد شہید جلد 3",
+      "title_english": "Waqae Hazrat Sayed Ahmed Shaheed Vol. 3",
+      "author_urdu": "نواب محمد وزیر خاں بہادر نصرت جنگ (ٹونک) رحمۃ اللہ علیہ",
+      "author_english": "Nawab Muhammad Wazir Khan Bahadur Nusrat Jung (Tonk) Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 500,
+      "text_pages_count": 500,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 603643,
+      "toc_count": 2,
+      "page_offset": -1000,
+      "webp_archive_part": "part1",
+      "source_url": "https://drive.google.com/file/d/1Z6Wwgq4EVQ9u6_76UBT1Ron6bcVuWONF/view",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "ہو کر اُتر جاؤ پھر میں نے تمام عورتوں اور مردوں کو اس پر سوار کیا اور میں بھی سوار ہوا اور کچھ اسباب ضروریات ساتھ لے کر روانہ ہوئے اُس روز ہوا بہت تیز تھی شدت ہوا سے موج کا یہ عالم تھا کہ پچاس پچاس سو سو قدم آگے جاتے تھے"
+        },
+        {
+          "page": 101,
+          "excerpt": "تعلیماً مارا ہوگا، رسول خاں نے کہا حضرت جیسا میرا مزاج ہے آپ بھی جانتے ہیں اور اکثر لوگ واقف ہیں کہ مجھکو کسی سخت بات کی برداشت نہ تھی جب سے میں نے آپ کے ہاتھ پر توبہ کی تب سے وہ جہالت اور شورہ پشتی میری اللہ تعالیٰ نے د"
+        },
+        {
+          "page": 201,
+          "excerpt": "۱۲۰۱\nشہید ہوئے اور چند غازی تھوڑے تھوڑے زخمی تھے چنانچہ اُنھیں میں\nایک میاں مقیم بھی تھے پھر جب سب زخمی سنگر کے باہر نکل چکے تب مولوی صا\nحب اپنے لوگوں کو لے کر ساتھ استقامت اور دلجمعی کے سنگر سے نکلے اور\nسب کو لے کر مع ا"
+        },
+        {
+          "page": 301,
+          "excerpt": "تھے اور ہم بھی لوگ لے کر ادھر آئے تھے مگر یہ کوئی لوگ اپنے عہد و پیمان کے پورے نہیں ہیں اب جانیں ہم سے کچھ کام نہیں پھر آپ نے اور سب نے بطور مغرب وغیرہ کے نماز عشاء پڑھی پھر سب جماعت داروں نے اور ہیله داروں کو اپنے پاس ب"
+        },
+        {
+          "page": 401,
+          "excerpt": "۱۴۰۱\nفوج ہزیمت موج کو لے کر بے ساختہ ہوش باختہ بھاگا اور لوگوں نے درۂ پنجتار تک اس کا تعاقب کیا اور پیچھا لیا اس میں کئی آدمی اُس کے واصل جہنم ہوئے اور حالانکہ اس قدر ہماری طرف لوگوں کی کثرت اور جمعیت نہ تھی کہ اُس نے دو"
+        }
+      ]
+    },
+    {
+      "slug": "mj-838-waqae-sayed-ahmed-saheed-04",
+      "mjbz_id": "838",
+      "series": "Waqae Sayed Ahmed Shaheed",
+      "vol_num": 4,
+      "title_urdu": "وقائع حضرت سید احمد شہید جلد 4",
+      "title_english": "Waqae Hazrat Sayed Ahmed Shaheed Vol. 4",
+      "author_urdu": "نواب محمد وزیر خاں بہادر نصرت جنگ (ٹونک) رحمۃ اللہ علیہ",
+      "author_english": "Nawab Muhammad Wazir Khan Bahadur Nusrat Jung (Tonk) Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 500,
+      "text_pages_count": 500,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 539885,
+      "toc_count": 2,
+      "page_offset": -1500,
+      "webp_archive_part": "part1",
+      "source_url": "https://drive.google.com/file/d/13xH6Q0zBDiyOuRW2WJ3qcQf7q_aqVKhB/view",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جو پنجتار میں رہے ان پر مولوی احمد اللہ صاحب کو امیر کیا کے آپ نے کوچ کیا اس روز جا کر مینی میں رہے اگلے روز پھر وہیں مقام کیا اور وہاں کے لوگوں نے موافق دستور اپنے ملک کے سب غازیوں کی دعوت کی اور وہاں پنچکیوں پر حضرت تش"
+        },
+        {
+          "page": 101,
+          "excerpt": "۱۶۰۱\nسواروں کو دیکھا کہ بدحواس بھاگے آتے ہیں اور قندہاری اُن کے\nتعاقب میں ہیں دفعتاً آپ بھی بھاگا اس میں ادھر سے مولوی خیر الدین\nصاحب اور شیخ بلند بخت کے لوگوں نے تنولیوں کی کمر پر ایک باڑ ماری\nاور ان کا پیچھا کیا اور وہ"
+        },
+        {
+          "page": 201,
+          "excerpt": "بھیجے وہ جا کر وہاں ہوتی میں ایک دن رہے اور وہاں کا تمام حال دریافت کر کے روانہ ہوئے تیسرے روز کچھ دن چڑھے آ کر قاضی صاحب سے ملے اور جو کچھ وہاں کا حال دیکھا تھا وہ قاضی صاحب سے بیان کیا کہ ہوتی کی گڑہی میں تو کوئی بیس پ"
+        },
+        {
+          "page": 301,
+          "excerpt": "۱۸۰۱\nناپاک اور نکما ہو گیا قابل طہارت کے نہ رہا اور حالانکہ پاکی میں وہ دریا ویسا ہی بدستور رہتا ہے بلکہ پانی اس کا بڑھ جاتا ہے اور رفتہ رفتہ کچھ عرصے میں وہ کدورت بھی زائل ہو جاتی ہے اور خلق اللہ کو اُس سے نفع عام اور ف"
+        },
+        {
+          "page": 401,
+          "excerpt": "مناسب جانو وہاں پہرے لگا دو یہ حکم سُن کر مولانا صاحب ممدوح\nپہلے دس بارہ آدمیوں سے سرائے کے کوٹھوں پر تشریف لے گئے اور\nچاروں طرف پھر کر جہاں جہاں موقع تجویز کیا وہاں ہر پہلے سے ایک\nایک دو دو پہرے ملا کر بٹھا دئے اور بہت "
+        }
+      ]
+    },
+    {
+      "slug": "mj-839-waqae-sayed-ahmed-saheed-05",
+      "mjbz_id": "839",
+      "series": "Waqae Sayed Ahmed Shaheed",
+      "vol_num": 5,
+      "title_urdu": "وقائع حضرت سید احمد شہید جلد 5",
+      "title_english": "Waqae Hazrat Sayed Ahmed Shaheed Vol. 5",
+      "author_urdu": "نواب محمد وزیر خاں بہادر نصرت جنگ (ٹونک) رحمۃ اللہ علیہ",
+      "author_english": "Nawab Muhammad Wazir Khan Bahadur Nusrat Jung (Tonk) Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 475,
+      "text_pages_count": 475,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 491749,
+      "toc_count": 3,
+      "page_offset": -2000,
+      "webp_archive_part": "part1",
+      "source_url": "https://drive.google.com/file/d/10Ew4p2YmGFzknQisPmtyGatKA9dlMgiD/view",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "ہو کر آپ نے بھی وہاں سے کوچ کیا اور اُس روز موضع ڈاگئی میں\nپہنچے اور وہاں کی ایک مسجد میں اُترے پھر جب بعد نماز عشا کے آپ\nتسلی سے بیٹھے تب مولوی خیر الدین صاحب نے عرض کی کہ چتر بائی سے آتے\nہوئے جس بستی میں مجھکو اُترنے ک"
+        },
+        {
+          "page": 96,
+          "excerpt": "پھر اپنے وعدے پر دس بارہ آدمیوں کے ساتھ محمود خاں جا پہنچے اُن سے\nمیں نے حال راہ کا پوچھا کہ کیونکر چلنا ہوگا اُنھوں نے کہا کہ یہاں سے چل کر\nاورنگ شاہ میاں کی گڑھی میں کہ لنڈخر کے آگے دو کوس پر ہے رہینگے اور\nوہاں سے موضع"
+        },
+        {
+          "page": 191,
+          "excerpt": "سو بہتر یہ ہے کہ تم ایسا کام نہ کرو کہ اوروں کو دستاویز ہو جاوے یہ تقریر پر تاثیر سُن کر وہ قندہاری لوگ اس امر سے باز رہے اور رات کو وہیں گگرٹنگ میں سب لوگ رہے اگلے روز کھانا پکا اور کھا کر قریب دوپہر کے وہاں سے کوچ ہوا "
+        },
+        {
+          "page": 286,
+          "excerpt": "۲۲۸۶\nایک جگہ برہمن اور کھتری پکاتے تھے اور وہیں سے سب سکھوں کو\nحصہ ملتا تھا اور ایک حصہ میرے لئے بھی آتا تھا مجھکو وہ کھانا کھاتے\nکراہیت معلوم ہوتی تھی مگر بباچاری کھاتا تھا اور اسی فرانسس\nکے لشکر میں ایک شخص رحمو نام تر"
+        },
+        {
+          "page": 381,
+          "excerpt": "شاہینیں جو مسجد کے جنوب کی طرف تھا یہیں چلتی تھیں اور حضرت\nکی اجازت سے اس مورچے میں ایک سیاہ نشان بھی کھڑا کیا گیا ۔\nپھر اپنے لوگوں نے سکھوں کی گولیوں کی جب حضرت سے شکایت\nکی تب آپ نے فرمایا کہ تم بھی مارو تب اس مورچے سے "
+        }
+      ]
+    },
+    {
+      "slug": "mj-4940-puranay-chiragh-part-01",
+      "mjbz_id": "4940",
+      "series": "Puranay Chiragh",
+      "vol_num": 1,
+      "title_urdu": "پرانے چراغ حصہ اول",
+      "title_english": "Puranay Chiragh Part 1",
+      "author_urdu": "حضرت مولانا سید ابو الحسن علی حسنی ندوی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Syed Abul Hasan Ali Hasani Nadwi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 416,
+      "text_pages_count": 404,
+      "blank_pages_count": 12,
+      "blocked_pages_count": 0,
+      "text_char_count": 653587,
+      "toc_count": 24,
+      "page_offset": 0,
+      "webp_archive_part": "part1",
+      "source_url": "https://drive.google.com/file/d/1zlKYx1IA0IspPlpcSdSybZs2qO0uyvvS/view",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "پُرانے چراغ\nحصہ اوّل\nمعاصر شخصیتوں، بزرگوں، استادوں اور دوستوں سے متعلق\nتعارفی مضامین، تاثرات، مشاہدات و واقعات اور معلومات کا\nدلچسپ مجموعہ\n\nمولانا ابوالحسن علی حسنی ندویؒ\n\nمکتبۂ فردوس، مکارم نگر، ہرولیا، لکھنؤ۔۲۰\nمکتبۃ "
+        },
+        {
+          "page": 84,
+          "excerpt": "۸۴\n۱۹۳۰ء۔۱۹۳۱ء میں ہمارا مکان لکھنؤ میں مولانا کی مستقل قیام گاہ قرار پایا، راقم سطور کے برادر معظم حکیم ڈاکٹر مولوی سید عبدالعلی صاحب دارالعلوم دیوبند کے فارغ التحصیل اور شیخ الہند مولانا محمود حسن رحمۃ اللہ علیہ کے تلم"
+        },
+        {
+          "page": 167,
+          "excerpt": "وقت بھی کانوں میں گونج رہا ہے، قرأت مؤثر اور آواز دلپذیر تھی، فن تجوید میں نہ صرف دخل\nتھا، بلکہ اس فن میں بصیرت تامہ اور ملکہ راسخہ رکھتے تھے، شاطبی جو تجوید کی مشکل کتاب سمجھی\nجاتی ہے، بے تکلف اور بسہولت پڑھاتے تھے، فن "
+        },
+        {
+          "page": 250,
+          "excerpt": "رکھیو غالبؔ مجھے اس تلخ نوائی میں معاف\nآج کچھ درد مرے دل میں سوا ہوتا ہے\n\nحکیم صاحب نے فرمایا، میں نے اس ٹکڑے کو بار بار پڑھا ہے، غالباً یہ بھی فرمایا کہ میں نے جب پڑھا آنکھیں اشک بار ہو گئیں۔\n\nمیری ناچیز تصنیفات کے علاو"
+        },
+        {
+          "page": 332,
+          "excerpt": "بھی قدر داں سید صدیق حسن صاحب آئی۔ سی۔ ایس ہیں، میں نے عذر کیا اور بڑی مشکل سے پیچھے چھڑایا اور ان سے رخصت ہوا، بالآخر وہ ساعت آگئی نبی و ولی، شاعر و ادیب، فلسفی و مفکر اور رند و زاہد سب کو پیش آتی ہے، بیماری کا سلسلہ عر"
+        }
+      ]
+    },
+    {
+      "slug": "mj-4969-puranay-chiragh-part-02",
+      "mjbz_id": "4969",
+      "series": "Puranay Chiragh",
+      "vol_num": 2,
+      "title_urdu": "پرانے چراغ حصہ دوم (مع تکملہ سینے کے داغ)",
+      "title_english": "Puranay Chiragh Part 2 (with Takmilah Seenay Kay Dagh)",
+      "author_urdu": "حضرت مولانا سید ابو الحسن علی حسنی ندوی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Syed Abul Hasan Ali Hasani Nadwi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 376,
+      "text_pages_count": 368,
+      "blank_pages_count": 8,
+      "blocked_pages_count": 0,
+      "text_char_count": 583479,
+      "toc_count": 31,
+      "page_offset": 0,
+      "webp_archive_part": "part1",
+      "source_url": "https://drive.google.com/file/d/1YJw7n4MjhuiEJjAso9WM5O2YOjiCFQ5y/view",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "پُرانے چراغ\nمع تکملہ\nسینے کے داغ\nحصّہ دوم\nمعاصر شخصیتوں، بزرگوں، استادوں، دوستوں اور عزیزوں\nسے متعلق تعارفی مضامین، تاثرات، مشاہدات و واقعات\nاور معلومات کا دلچسپ مجموعہ\n\nمولانا ابوالحسن علی حسنی ندویؒ\n\nمَکتَبَہ فِردَوس  "
+        },
+        {
+          "page": 76,
+          "excerpt": "راستہ کی منزلیں تھیں، اور اس منصب کے تقاضے (یہ نہیں کہا جا سکتا کہ ناگزیر) بہرحال ان سے خلوص رکھنے والے ان لوگوں کو جن کے سامنے ان کی سابقہ ایثار پیشہ زندگی اور شاندار تاریخ تھی، اور جو ڈاکٹر صاحب کو ان باتوں سے بلند سمج"
+        },
+        {
+          "page": 151,
+          "excerpt": "پروفیسر رشید احمد صدیقی\n\nرشید احمد صاحب کا نام ایک طنز نگار و مزاحیہ نویس ادیب کی حیثیت سے عرصہ سے کان میں پڑا تھا، ان کے مزاحیہ مضامین کا مجموعہ ”خنداں“ پر نظر بھی پڑی تھی، اور متفرق مضامین رسالوں میں بھی دیکھے تھے، جون"
+        },
+        {
+          "page": 226,
+          "excerpt": "مولانا اویس صاحب جب دارالمصنفین گئے، سید صاحب اس زمانہ میں \"سیرۃ النبیؐ\" پر نظر ثانی کا کام کر رہے تھے، انھوں نے مولانا سے بھی اس سلسلہ میں اصل مآخذ سے مقابلہ اور تخریج احادیث کا کام لیا، بحث و تحقیق اور سید صاحب کی مجال"
+        },
+        {
+          "page": 301,
+          "excerpt": "۳۰۱\n\nبہنوں کے علاوہ اس مختصر خاندان کی ایک فرد ہماری بھاوج اہلیہ ڈاکٹر سید عبدالعلی صاحب تھیں، جو اپنی نیک دلی، بے نفسی اور محبت کی وجہ سے گویا ہماری بہنوں ہی میں ایک اضافہ کرتی تھیں، میری بڑی بہن کی شادی ہو گئی تھی، وہ "
+        }
+      ]
+    },
+    {
+      "slug": "mj-4970-puranay-chiragh-part-03",
+      "mjbz_id": "4970",
+      "series": "Puranay Chiragh",
+      "vol_num": 3,
+      "title_urdu": "پرانے چراغ حصہ سوم",
+      "title_english": "Puranay Chiragh Part 3",
+      "author_urdu": "حضرت مولانا سید ابو الحسن علی حسنی ندوی رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Syed Abul Hasan Ali Hasani Nadwi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "page_count": 400,
+      "text_pages_count": 383,
+      "blank_pages_count": 17,
+      "blocked_pages_count": 0,
+      "text_char_count": 579721,
+      "toc_count": 58,
+      "page_offset": 0,
+      "webp_archive_part": "part1",
+      "source_url": "https://drive.google.com/file/d/1VxjKZ8XGWMPuySePM7okT-lyUrqFLNSX/view",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "پُرانے چراغ\nحصہ سوم\n\nمولانا سید ابو الحسن علی حسنی ندوی\n\nمکتبہ فردوس\nمکارم نگر، برولیا، لکھنؤ۔ ۲۰\n\nمکتبۃ الشباب العلمیہ\nندوہ روڈ، لکھنؤ۔ ۲۰"
+        },
+        {
+          "page": 78,
+          "excerpt": "۷۸\nعافیت تلاش کر لیتی، اس وقت اگر کوئی تلاش کرنے والا تلاش کرتا تو خود زبانِ حال سے اس کو اپنا پتہ نشان اس طرح دیتا کہ ع\nہوگا کسی دیوار کے سایہ کے تلے میرؔ\nکیا کام محبت سے اس آرام طلب کو\nسفر میں تو یہ انہماک اور استغراق "
+        },
+        {
+          "page": 157,
+          "excerpt": "تھی، مولانا اس کے بعد دارالعلوم دیوبند گئے اور وہاں تعلیم کی تکمیل کی۔\nافسوس ہے کہ ان دونوں برادرانِ محترم کے زمانۂ قیام و تعلیم ندوۃ العلماء میں راقم الحروف کا ان دونوں سے کوئی ربط و تعلق پیدا نہیں ہو سکا، میں مولانا شی"
+        },
+        {
+          "page": 237,
+          "excerpt": "لیے دعوت دی اور میں نے عزیزی محمد رابع سلمہ، اور حاجی نور الٰہی صاحب پشاوری کی معیت میں بالاکوٹ حاضری دی، پشاور کے قیام میں حاجی ارشد صاحب کے مکان پر قیام رہا اور انھوں نے اور ان کے گھر والوں نے ایسی پذیرائی کی اور ایسے "
+        },
+        {
+          "page": 315,
+          "excerpt": "۳۱۵\nمعیاری تھی اور ہر پہلو سے نفاست وذہانت کا اظہار ہوتا تھا، انھوں نے اس کنونشن سے اپنی انتظامی اہلیت، اپنی مقبولیت، ہر دل عزیزی، اپنی حاضر دماغی اور نکتہ رسی کا ایسا ثبوت دیا جس سے کنونشن کے موقر، شرکاء اور معزز مہمان "
+        }
+      ]
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2",
+      "mjbz_id": "840",
+      "series": "Ulama-e-Deoband Kay Aakhri Lamhat",
+      "vol_num": 2,
+      "title_urdu": "علمائے دیوبند کے آخری لمحات جلد 2",
+      "title_english": "Ulama-e-Deoband Kay Aakhri Lamhat Vol. 2",
+      "author_urdu": "حضرت مولانا ابو محمد ثناء اللہ سعد شجاع آبادی حفظہ اللہ",
+      "author_english": "Hazrat Maulana Abu Muhammad Sanaullah Saad Shujaabadi Hafizahullah",
+      "honorific_status": "living",
+      "language": "ur",
+      "page_count": 433,
+      "text_pages_count": 423,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 10,
+      "text_char_count": 682714,
+      "toc_count": 127,
+      "page_offset": 1,
+      "webp_archive_part": "part1",
+      "source_url": "https://drive.google.com/file/d/14Ezt0BClRIeqR7iV658mswziN0_JSLFy/view",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "علمائے دیوبند کے آخری لمحات\nحصہ دوم\nابو محمد مولانا ثناء اللہ سعد شجاع آبادی\nعمر پبلی کیشنز\nیوسف مارکیٹ غزنی سٹریٹ اردو بازار لاہور"
+        },
+        {
+          "page": 85,
+          "excerpt": "مولانا محمد ابراہیم سلیم پوریؒ\n\nآپ کے بارے میں لکھا گیا ہے کہ ماضی کی ایک اور شمع فروزاں بجھ گئی عظیم دینی اور علمی شخصیت کی وفات حسرت آیات کا المناک حادثہ.....!\nمیاں چنوں، ضلع ملتان (موجودہ ضلع خانیوال) کے معمر اور عظیم"
+        },
+        {
+          "page": 169,
+          "excerpt": "168\nعلمائے دیوبند کے آخری لمحات (جلد دوم)\n\nمعروف بیماریوں میں سے کوئی بیماری نہ تھی لیکن تین دن قبل بے خوابی اور غنودگی کی سی کیفیت ہوئی۔ بعض حضرات نے ہسپتال لیجانے کا ارادہ کیا لیکن حضرت ہسپتال لے جانے سے پہلے ہی منع فر"
+        },
+        {
+          "page": 253,
+          "excerpt": "حضرت مولانا شمس الحقؒ\n(وفات: فروری ۲۰۰۴ء)\nمولانا مفتی محمد تقی عثمانی لکھتے ہیں:\nدارالعلوم کراچی کے ناظمِ اعلیٰ، استاذ العلماء حضرت مولانا شمس الحقؒ چند ماہ کی علالت کے بعد جمعہ فروری ۲۰۰۴ء (۲۸ ذی الحجہ ۱۴۲۴ھ) کو 75 سال "
+        },
+        {
+          "page": 337,
+          "excerpt": "336 علمائے دیوبند کے آخری لمحات (جلد دوم)\n\nمشکل اور دقت سے جبراً چارپائی کو سٹیج تک پہنچا کر ہجوم کو پیچھے روکا گیا صفوں سے آگے بانس باندھے گئے تھے، مزید وہاں احباب کو بھی متعین کر دیا گیا۔ سٹیج پر بھی رش تھا، ملک بھر سے"
+        }
+      ],
+      "reason_code": "blocked_copyright_filter",
+      "pages_rendered": 433,
+      "pages_transcribed": 423,
+      "missing_range": "355-364",
+      "blocked_pages": [
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        363,
+        364
+      ],
+      "archive_path": "partial_recovered/mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2/"
+    }
+  ],
+  "excluded": [
+    {
+      "slug": "mj-840-ulama-e-dioband-kay-aakhri-lamhat-part-2",
+      "mjbz_id": "840",
+      "title_urdu": "علمائے دیوبند کے آخری لمحات جلد 2",
+      "reason_code": "blocked_copyright_filter",
+      "source_url": "https://drive.google.com/file/d/14Ezt0BClRIeqR7iV658mswziN0_JSLFy/view",
+      "pages_rendered": 433,
+      "pages_transcribed": 423,
+      "missing_range": "355-364",
+      "note": "423/433 pages (97.69%) cleanly transcribed and preserved under partial_recovered/; 10 pages triggered automated copyright/content filter."
+    }
+  ]
+}
