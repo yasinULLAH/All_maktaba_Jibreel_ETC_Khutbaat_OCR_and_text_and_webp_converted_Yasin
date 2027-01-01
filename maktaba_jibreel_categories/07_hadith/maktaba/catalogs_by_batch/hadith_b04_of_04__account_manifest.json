@@ -1,0 +1,96 @@
+{
+  "batch_id": "HADITH_BATCH_04_OF_04",
+  "category": "07_hadith",
+  "books": {
+    "mj-1342-kashf-ul-bari-vol-06": {
+      "mjbz_id": "1342",
+      "pdf_filename": "KASHF_UL_BARI_VOL_06.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/KASHF_UL_BARI_VOL_06.pdf",
+      "pdf_size_bytes": 53632754,
+      "est_pages": 714,
+      "actual_pages": 714,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1348-kanz-ul-ummaal-vol-01-02": {
+      "mjbz_id": "1348",
+      "pdf_filename": "KANZ_UL_UMMAAL_VOL_01_02.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/KANZ_UL_UMMAAL_VOL_01_02.pdf",
+      "pdf_size_bytes": 65059313,
+      "est_pages": 801,
+      "actual_pages": 801,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1349-kanz-ul-ummaal-vol-03-04": {
+      "mjbz_id": "1349",
+      "pdf_filename": "KANZ_UL_UMMAAL_VOL_03_04.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/KANZ_UL_UMMAAL_VOL_03_04.pdf",
+      "pdf_size_bytes": 54986899,
+      "est_pages": 681,
+      "actual_pages": 681,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1350-kanz-ul-ummaal-vol-05-06": {
+      "mjbz_id": "1350",
+      "pdf_filename": "KANZ_UL_UMMAAL_VOL_05_06.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/KANZ_UL_UMMAAL_VOL_05_06.pdf",
+      "pdf_size_bytes": 62484066,
+      "est_pages": 769,
+      "actual_pages": 769,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1351-kanz-ul-ummaal-vol-07-08": {
+      "mjbz_id": "1351",
+      "pdf_filename": "KANZ_UL_UMMAAL_VOL_07_08.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/KANZ_UL_UMMAAL_VOL_07_08.pdf",
+      "pdf_size_bytes": 57194405,
+      "est_pages": 705,
+      "actual_pages": 705,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1352-kanz-ul-ummaal-vol-09-10": {
+      "mjbz_id": "1352",
+      "pdf_filename": "KANZ_UL_UMMAAL_VOL_09_10.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/KANZ_UL_UMMAAL_VOL_09_10.pdf",
+      "pdf_size_bytes": 51105786,
+      "est_pages": 633,
+      "actual_pages": 633,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1353-kanz-ul-ummaal-vol-11-12": {
+      "mjbz_id": "1353",
+      "pdf_filename": "KANZ_UL_UMMAAL_VOL_11_12.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/KANZ_UL_UMMAAL_VOL_11_12.pdf",
+      "pdf_size_bytes": 53431076,
+      "est_pages": 661,
+      "actual_pages": 661,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1354-kanz-ul-ummaal-vol-13-14": {
+      "mjbz_id": "1354",
+      "pdf_filename": "KANZ_UL_UMMAAL_VOL_13_14.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/KANZ_UL_UMMAAL_VOL_13_14.pdf",
+      "pdf_size_bytes": 47914393,
+      "est_pages": 593,
+      "actual_pages": 593,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    "mj-1355-kanz-ul-ummaal-vol-15-16": {
+      "mjbz_id": "1355",
+      "pdf_filename": "KANZ_UL_UMMAAL_VOL_15_16.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/KANZ_UL_UMMAAL_VOL_15_16.pdf",
+      "pdf_size_bytes": 59542916,
+      "est_pages": 733,
+      "actual_pages": 733,
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    }
+  }
+}
