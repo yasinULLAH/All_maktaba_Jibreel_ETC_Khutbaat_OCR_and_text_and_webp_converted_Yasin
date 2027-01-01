@@ -92,6 +92,15 @@ RELEASES = [
         "batches": [("mj_04_fatawa", 13)],
         "held_batches": {},
     },
+    {
+        "tag": "mj-03-fiqh-usul-webps",
+        "title": "Maktaba Jibreel WebPs — 03_fiqh_usul (11/11 Complete, 196 Books + 16 Partial Dirs)",
+        "notes": "Complete page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/03_fiqh_usul/maktaba/books/<slug>/pages/page-XXXX.webp) for all 11/11 batches of 03_fiqh_usul (212 dirs, 75,235 WebPs, ~5.85 GiB, ~500 MiB timeout-safe parts).",
+        "source_type": "maktaba_jibreel_category",
+        "category_slug": "03_fiqh_usul",
+        "batches": [("mj_03_fiqh_usul", 12)],
+        "held_batches": {},
+    },
 ]
 
 def now_iso():
