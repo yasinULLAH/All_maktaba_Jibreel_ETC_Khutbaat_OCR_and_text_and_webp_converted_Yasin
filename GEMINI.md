@@ -89,9 +89,9 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 - **`15_aqeedah_kalam` (`1/1` COMPLETE):** **7 books** (`2,414`p, `3.59M` chars, `923` TOC, `issues={}`).
 - **`16_lughat_dictionaries` (Track 1 + Track 3 COMPLETE):** **7 books** (`7,811`p, `22.65M` chars, `21,337` TOC, `0` text/encoding errors; 5 Track 1 await WebPs, both Track 3 OCR complete).
 
-**Downloads in `results/` awaiting re-download (2027-01-01):**
-- All **14** verified-clean newly extracted ZIPs automatically deleted (`6.66 GB` freed; `534.05 GB` free on `C:\`).
-- **5 partially corrupt downloads remain** awaiting re-download: `REMAIN_ACC1_W03A3_P1` (29 zeroed nested ZIPs), `Wave 03 Account 3 Part 2` (2 corrupt chunks), `REMAIN_ACC4_Missing_WebPs_20_Books` (parts `01/02/03/04/06/08` zeroed; 15 books), `02_quran_tafsir` Batch `05` of `09` (2 corrupt chunks), and `05_seerah` Batch `04` of `07` (1 corrupt chunk: `webps_part053.zip`).
+**`results/` status & gap tracker (2027-01-01):**
+- All **14** verified-clean newly extracted ZIPs (`6.66 GB`) and all **5** partially corrupt ZIPs (`5.22 GB`, after extracting every CRC-clean entry) have been deleted so **`results/` is 100% empty** (`539.06 GB` free on `C:\`).
+- Exact missing WebPs & corrupt chunks (`REMAIN_ACC1_W03A3_P1`, `Wave 03 Account 3 Part 2`, `REMAIN_ACC4_Missing_WebPs_20_Books`, `02_quran_tafsir` B05, `05_seerah` B04) are permanently tracked in **`reports/missing_and_corrupt_gaps.json`** for the final gap-fill pass.
 
 ## 4. Workflow When New Waves or Remediation ZIPs Arrive
 1. Drop the new ZIP files into `results/`.

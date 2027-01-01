@@ -103,7 +103,7 @@
 
 ## 🚧 In Progress / Planned (Honest Roadmap)
 
-- **5 partially corrupt ZIPs in `results/`** awaiting re-download (`REMAIN_ACC1_W03A3_P1`, `Wave 03 Account 3 Part 2`, `REMAIN_ACC4_Missing_WebPs_20_Books`, `02_quran_tafsir` B05, `05_seerah` B04).
+- **`results/` is 100% empty** (all 14 clean + 5 partially corrupt ZIPs deleted after extracting every CRC-clean entry); exact remaining gaps are tracked in `reports/missing_and_corrupt_gaps.json` for the final gap-fill pass.
 - 24 books missing some/all page scans (10 in `wave03_account_4`, 9 in `wave03_account_3`, 4 `kaleed-e-masnavi`, 1 `malfoozat-e-hakeem-ul-ummat-vol-30`).
 - Maktaba Jibreel completed/near-complete: `04_fatawa` (10/10), `12_islahi_remaining` (3/3), `15_aqeedah_kalam` (1/1), `16_lughat_dictionaries` (Track 1 + 3), `02_quran_tafsir` (8/9 clean), `05_seerah` (6/7 clean).
 - Remaining: 10 categories' Track 3 OCR prompts, 15 categories' Track 1 Unicode extraction, and all Track 1 PDF WebP rendering (`1,292` books with PDFs).

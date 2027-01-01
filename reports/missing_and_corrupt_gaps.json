@@ -1,0 +1,308 @@
+{
+  "updated_at": "2027-01-01T05:20:58.278305+00:00",
+  "note": "All 5 partially corrupt outer ZIPs were deleted from results/ after extracting every CRC-clean entry so results/ is 100% empty. Re-visit these exact gaps at the final cleanup pass.",
+  "deleted_corrupt_source_zips": [
+    {
+      "filename": "Maktaba v2.0 - REMAIN_ACC1_W03A3_P1 (18 Urdu Volumes - 8,456 Pages)-20261231T034113Z-1-001.zip",
+      "mb": 1253.3,
+      "reason": "29 zeroed nested WebP ZIPs across 7 books in wave03_account_3 (169/198 intact nested ZIPs already extracted)"
+    },
+    {
+      "filename": "Maktaba v2.0 - Wave 03 Account 3 Part 2 (Remaining Account 2) - 7 Series, 15 Vols, 7692 Pages (Maktoobat-e-Masoomia, Tasheel Tarbiyat-us-Salik, Khutbat-e-J.zip",
+      "mb": 1155.9,
+      "reason": "2 corrupt deflate chunks (webps_part2_chunk_34_of_65.zip, webps_part3_chunk_07_of_40.zip); 217/219 intact chunks already extracted"
+    },
+    {
+      "filename": "Maktaba_v2_REMAIN_ACC4_Missing_WebPs_20_Books-20261231T034028Z-1-001.zip",
+      "mb": 1728.1,
+      "reason": "Zeroed holes in parts 01/02/03/04/06/08 affecting 15 books (parts 05/07/09 already extracted: 5 books, 3,047 WebPs)"
+    },
+    {
+      "filename": "Maktaba v2.1 - 02 Quran & Tafsir - Batch 05 of 09 (Tafsir Maalim ul Irfan - 12 Volumes)-20261231T035725Z-1-001.zip",
+      "mb": 663.5,
+      "reason": "2 corrupt WebP chunks (webps_mj-1210-malim-ul-irfan-19_part02_p0068-0126.zip, webps_mj-1211-malim-ul-irfan-20_part01_p0001-0068.zip); all other files extracted"
+    },
+    {
+      "filename": "Maktaba v2.0 - SEERAH_BATCH_04_OF_07 (13 Books, 7437 Pages) - 05_seerah-20270101T040143Z-1-001.zip",
+      "mb": 543.7,
+      "reason": "1 corrupt WebP chunk (books_seerah_batch_04_of_07_webps_part053.zip affecting mj-806-seerat-un-nabi-s-a-w-vol-3); 100/101 entries already extracted"
+    }
+  ],
+  "main_maktaba_missing_webps": {
+    "wave01_account_2": [
+      {
+        "slug": "malfoozat-e-hakeem-ul-ummat-vol-30",
+        "webps": 0,
+        "pages": 305,
+        "missing": 305
+      }
+    ],
+    "wave01_account_4": [
+      {
+        "slug": "kaleed-e-masnavi-3-4",
+        "webps": 0,
+        "pages": 714,
+        "missing": 714
+      },
+      {
+        "slug": "kaleed-e-masnavi-5-6",
+        "webps": 0,
+        "pages": 545,
+        "missing": 545
+      },
+      {
+        "slug": "kaleed-e-masnavi-vol-01",
+        "webps": 0,
+        "pages": 481,
+        "missing": 481
+      },
+      {
+        "slug": "kaleed-e-masnavi-vol-02",
+        "webps": 0,
+        "pages": 433,
+        "missing": 433
+      }
+    ],
+    "wave03_account_3": [
+      {
+        "slug": "bible-se-quran-tak-vol-02",
+        "webps": 309,
+        "pages": 465,
+        "missing": 156
+      },
+      {
+        "slug": "bible-se-quran-tak-vol-03",
+        "webps": 212,
+        "pages": 673,
+        "missing": 461
+      },
+      {
+        "slug": "irfan-e-mohabbat-sharh-faizan-e-mohabbat-vol-01",
+        "webps": 175,
+        "pages": 481,
+        "missing": 306
+      },
+      {
+        "slug": "irfan-e-mohabbat-sharh-faizan-e-mohabbat-vol-02",
+        "webps": 177,
+        "pages": 480,
+        "missing": 303
+      },
+      {
+        "slug": "irfan-e-mohabbat-sharh-faizan-e-mohabbat-vol-03",
+        "webps": 432,
+        "pages": 497,
+        "missing": 65
+      },
+      {
+        "slug": "islam-aur-tarbiyat-e-aulad-vol-01",
+        "webps": 556,
+        "pages": 597,
+        "missing": 41
+      },
+      {
+        "slug": "jawahir-e-shariat-vol-01",
+        "webps": 162,
+        "pages": 217,
+        "missing": 55
+      },
+      {
+        "slug": "jawahir-e-shariat-vol-02",
+        "webps": 366,
+        "pages": 543,
+        "missing": 177
+      },
+      {
+        "slug": "khutbat-e-jumuah-vol-02",
+        "webps": 496,
+        "pages": 529,
+        "missing": 33
+      }
+    ],
+    "wave03_account_4": [
+      {
+        "slug": "101-sabaq-amooz-waqiat",
+        "webps": 0,
+        "pages": 417,
+        "missing": 417
+      },
+      {
+        "slug": "faghan-e-roomi",
+        "webps": 0,
+        "pages": 438,
+        "missing": 438
+      },
+      {
+        "slug": "fazail-e-sadaqaat",
+        "webps": 0,
+        "pages": 596,
+        "missing": 596
+      },
+      {
+        "slug": "hayat-ul-muslimeen",
+        "webps": 0,
+        "pages": 190,
+        "missing": 190
+      },
+      {
+        "slug": "islah-e-inqilab-e-ummat-vol-01",
+        "webps": 0,
+        "pages": 309,
+        "missing": 309
+      },
+      {
+        "slug": "islah-e-inqilab-e-ummat-vol-02",
+        "webps": 0,
+        "pages": 232,
+        "missing": 232
+      },
+      {
+        "slug": "islah-un-nisa",
+        "webps": 0,
+        "pages": 310,
+        "missing": 310
+      },
+      {
+        "slug": "maarif-e-masnavi",
+        "webps": 0,
+        "pages": 771,
+        "missing": 771
+      },
+      {
+        "slug": "maarif-e-shams-tabraiz",
+        "webps": 0,
+        "pages": 426,
+        "missing": 426
+      },
+      {
+        "slug": "maktoobat-imam-rabbani-vol-2",
+        "webps": 0,
+        "pages": 674,
+        "missing": 674
+      }
+    ]
+  },
+  "maktaba_jibreel_missing_webps": {
+    "02_quran_tafsir": {
+      "missing_all_webps_b01": [
+        {
+          "slug": "mj-1168-ahsan-ul-bayaan-vol-2",
+          "webps": 0,
+          "pages": 409
+        },
+        {
+          "slug": "mj-1169-ahsan-ul-bayaan-vol-3",
+          "webps": 0,
+          "pages": 465
+        },
+        {
+          "slug": "mj-1170-ahsan-ul-bayaan-vol-4",
+          "webps": 0,
+          "pages": 465
+        },
+        {
+          "slug": "mj-1171-ahsan-ul-bayaan-vol-5",
+          "webps": 0,
+          "pages": 465
+        },
+        {
+          "slug": "mj-1172-ahsan-ul-bayaan-vol-6",
+          "webps": 0,
+          "pages": 473
+        },
+        {
+          "slug": "mj-1173-ahsan-ul-bayaan-vol-7",
+          "webps": 0,
+          "pages": 473
+        },
+        {
+          "slug": "mj-1174-ahsan-ul-bayaan-vol-8",
+          "webps": 0,
+          "pages": 513
+        },
+        {
+          "slug": "mj-1175-ashraf-ut-tafaseer-vol-1",
+          "webps": 0,
+          "pages": 393
+        },
+        {
+          "slug": "mj-1176-ashraf-ut-tafaseer-vol-2",
+          "webps": 0,
+          "pages": 497
+        },
+        {
+          "slug": "mj-1177-ashraf-ut-tafaseer-vol-3",
+          "webps": 0,
+          "pages": 433
+        },
+        {
+          "slug": "mj-3979-al-quran-tarjama-faiq-ul-bayan",
+          "webps": 0,
+          "pages": 1459
+        }
+      ],
+      "corrupt_chunks_b05_partial_recovered": [
+        {
+          "slug": "mj-1210-malim-ul-irfan-19",
+          "chunk": "webps_mj-1210-malim-ul-irfan-19_part02_p0068-0126.zip",
+          "approx_webps": "429/488"
+        },
+        {
+          "slug": "mj-1211-malim-ul-irfan-20",
+          "chunk": "webps_mj-1211-malim-ul-irfan-20_part01_p0001-0068.zip",
+          "approx_webps": "525/593"
+        }
+      ]
+    },
+    "05_seerah": [
+      {
+        "slug": "mj-806-seerat-un-nabi-s-a-w-vol-3",
+        "webps": 441,
+        "pages": 517,
+        "missing": 76,
+        "chunk": "books_seerah_batch_04_of_07_webps_part053.zip"
+      }
+    ],
+    "12_islahi_remaining": [
+      {
+        "slug": "mj-267-islah-e-dil",
+        "webps": 296,
+        "pages": 297,
+        "missing": 1
+      },
+      {
+        "slug": "mj-4-bikhry-moti-vol-1-to-8",
+        "webps": 943,
+        "pages": 945,
+        "missing": 2
+      }
+    ],
+    "16_lughat_dictionaries_track1_awaiting_pdf_render": [
+      {
+        "slug": "mj-3239-misbah-ul-lughat",
+        "webps": 0,
+        "pages": 1022
+      },
+      {
+        "slug": "mj-3240-qamos-ul-waheed",
+        "webps": 0,
+        "pages": 1918
+      },
+      {
+        "slug": "mj-3241-qamos-ul-jadeed",
+        "webps": 0,
+        "pages": 1132
+      },
+      {
+        "slug": "mj-4913-mojamul-quran-third-edition",
+        "webps": 0,
+        "pages": 578
+      },
+      {
+        "slug": "mj-5042-qamoos-alfaaz-el-quran-el-kareem-urdu",
+        "webps": 0,
+        "pages": 520
+      }
+    ]
+  }
+}

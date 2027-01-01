@@ -125,9 +125,9 @@
 | Track 3 prompts completed | **29 / 119 clean** (**31 / 119 extracted**) |
 | Categories completed / near-complete | `04_fatawa` (10/10, 113 books), `12_islahi_remaining` (3/3, 72 books), `15_aqeedah_kalam` (1/1, 7 books), `16_lughat_dictionaries` (Track 1 + 3, 7 books), `02_quran_tafsir` (8/9 clean, 103 books), `05_seerah` (6/7 clean, 89 books) |
 
-### Partially Corrupt Downloads (`results/`, as of 2027-01-01)
+### `results/` Cleared & Gap Tracker (2027-01-01)
 
-All **14** verified-clean newly extracted ZIPs were automatically deleted after audit (`6.66 GB` freed; `534.05 GB` free on `C:\`). Only **5** partially corrupt archives remain awaiting re-download: `REMAIN_ACC1_W03A3_P1` (29 zeroed nested ZIPs), `Wave 03 Account 3 Part 2` (2 corrupt chunks), `REMAIN_ACC4_Missing_WebPs_20_Books` (parts `01/02/03/04/06/08` zeroed; 15 books), `02_quran_tafsir` Batch `05` of `09` (2 corrupt chunks), and `05_seerah` Batch `04` of `07` (1 corrupt chunk: `webps_part053.zip`).
+All **14** verified-clean ZIPs (`6.66 GB`) and all **5** partially corrupt ZIPs (`5.22 GB`, after extracting every CRC-clean entry) were deleted so **`results/` is 100% empty** (`539.06 GB` free on `C:\`). Every remaining missing WebP and corrupt chunk is tracked in **`reports/missing_and_corrupt_gaps.json`** for the final gap-fill pass.
 
 ---
 
@@ -679,9 +679,9 @@ This app, its data and OCR text are provided **"AS IS"** without warranty of any
 | ٹریک 3 پرامپٹس مکمل | **29 / 119 صاف** (**31 / 119 نکلے ہوئے**) |
 | مکمل / تقریباً مکمل موضوعات | `04_fatawa` (10/10، 113 کتابیں)، `12_islahi_remaining` (3/3، 72 کتابیں)، `15_aqeedah_kalam` (1/1، 7 کتابیں)، `16_lughat_dictionaries` (ٹریک 1 + 3، 7 کتابیں)، `02_quran_tafsir` (8/9 صاف، 103 کتابیں)، `05_seerah` (6/7 صاف، 89 کتابیں) |
 
-### جزوی طور پر خراب ڈاؤن لوڈز (`results/`، 1 جنوری 2027 تک)
+### `results/` خالی اور کمی کا ٹریکر (1 جنوری 2027)
 
-آڈٹ کے بعد **14** صاف ZIP فائلیں خود بخود حذف کر دی گئیں (`6.66 GB` جگہ خالی ہوئی؛ `C:\` پر `534.05 GB` خالی)۔ صرف **5** جزوی خراب فائلیں دوبارہ ڈاؤن لوڈ کے لیے باقی ہیں: `REMAIN_ACC1_W03A3_P1`، `Wave 03 Account 3 Part 2`، `REMAIN_ACC4_Missing_WebPs_20_Books`، `02_quran_tafsir` بیچ `05`، اور `05_seerah` بیچ `04`۔
+تمام **14** صاف ZIP فائلیں (`6.66 GB`) اور تمام **5** جزوی خراب ZIP فائلیں (`5.22 GB`، تمام صاف حصے نکالنے کے بعد) حذف کر دی گئیں — **`results/` اب مکمل خالی ہے** (`C:\` پر `539.06 GB` خالی)۔ ہر باقی رہ جانے والی کمی اور خراب حصہ **`reports/missing_and_corrupt_gaps.json`** میں محفوظ ہے۔
 
 ---
 
