@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "repository": "yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin",
-  "updated_at": "2027-01-01T10:37:33.691044+00:00",
+  "updated_at": "2027-01-01T11:48:24.173970+00:00",
   "policy": {
     "archive_format": "ZIP_STORED",
     "internal_path_template": "books/<slug>/pages/page-XXXX.webp",
@@ -608,6 +608,80 @@
       "source_type": "maktaba_jibreel_category",
       "archive_prefix": "maktaba_jibreel_categories/03_fiqh_usul/maktaba/books",
       "category_slug": "03_fiqh_usul"
+    },
+    "mj-07-hadith-webps": {
+      "title": "Maktaba Jibreel WebPs — 07_hadith (4/4 Complete, 68 Books)",
+      "status": "complete",
+      "url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/tag/mj-07-hadith-webps",
+      "batches_included": [
+        "mj_07_hadith"
+      ],
+      "held_batches": {},
+      "assets": {
+        "mj_07_hadith_webps_part01_of_06.zip": {
+          "batch_id": "mj_07_hadith",
+          "books": 15,
+          "webps": 5359,
+          "bytes": 480883748,
+          "sha256": "852d69a05f2ff486744318e77f7ac77a9ba849dd1b62ec8e26d0a0f9a0c3f3f9",
+          "uploaded_at": "2027-01-01T10:57:54Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-07-hadith-webps/mj_07_hadith_webps_part01_of_06.zip",
+          "status": "uploaded"
+        },
+        "mj_07_hadith_webps_part02_of_06.zip": {
+          "batch_id": "mj_07_hadith",
+          "books": 16,
+          "webps": 6089,
+          "bytes": 492057616,
+          "sha256": "b5592df7d4e0360af167a38299040b718ca23cecf3e829930d140945c693be25",
+          "uploaded_at": "2027-01-01T11:05:57Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-07-hadith-webps/mj_07_hadith_webps_part02_of_06.zip",
+          "status": "uploaded"
+        },
+        "mj_07_hadith_webps_part03_of_06.zip": {
+          "batch_id": "mj_07_hadith",
+          "books": 6,
+          "webps": 4250,
+          "bytes": 458136734,
+          "sha256": "ec0691e65180dcc6fc544d211a88af67217e2ef751460c6b07d0eba3e28edded",
+          "uploaded_at": "2027-01-01T11:13:20Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-07-hadith-webps/mj_07_hadith_webps_part03_of_06.zip",
+          "status": "uploaded"
+        },
+        "mj_07_hadith_webps_part04_of_06.zip": {
+          "batch_id": "mj_07_hadith",
+          "books": 12,
+          "webps": 4442,
+          "bytes": 475286944,
+          "sha256": "54dbf4e4eff5afb679858114bd569c8f00bf298b6880ccc4eb3c7aed7abe76b5",
+          "uploaded_at": "2027-01-01T11:25:21Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-07-hadith-webps/mj_07_hadith_webps_part04_of_06.zip",
+          "status": "uploaded"
+        },
+        "mj_07_hadith_webps_part05_of_06.zip": {
+          "batch_id": "mj_07_hadith",
+          "books": 8,
+          "webps": 4144,
+          "bytes": 484195904,
+          "sha256": "55d6f897cfe122bff3dd497751b82e5b3d2d8a6e76253cf5e3836606f4a0af82",
+          "uploaded_at": "2027-01-01T11:33:25Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-07-hadith-webps/mj_07_hadith_webps_part05_of_06.zip",
+          "status": "uploaded"
+        },
+        "mj_07_hadith_webps_part06_of_06.zip": {
+          "batch_id": "mj_07_hadith",
+          "books": 11,
+          "webps": 4744,
+          "bytes": 539940730,
+          "sha256": "26262c1be4b75b78ad56cd36c887a7baf49641bf102d276c8f51d81ae32a7dbb",
+          "uploaded_at": "2027-01-01T11:48:16Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-07-hadith-webps/mj_07_hadith_webps_part06_of_06.zip",
+          "status": "uploaded"
+        }
+      },
+      "source_type": "maktaba_jibreel_category",
+      "archive_prefix": "maktaba_jibreel_categories/07_hadith/maktaba/books",
+      "category_slug": "07_hadith"
     }
   },
   "upcoming_maktaba_jibreel": {
@@ -631,13 +705,6 @@
       "webps": 2641,
       "gib": 0.35,
       "note": "Both Track 3 OCR books complete; 5 Track 1 local Unicode books await PDF->WebP rendering"
-    },
-    "07_hadith": {
-      "status": "ready_to_release",
-      "dirs_with_webps": 68,
-      "webps": 29028,
-      "gib": 2.72,
-      "note": "ALL 4/4 batches complete (68 books, 29,028 WebPs, issues={}; 749 blocked pages logged); 6 parts @ ~465 MiB (mj-07-hadith-webps)"
     },
     "08_adab_language": {
       "status": "partial_batches_01_to_03_pending",

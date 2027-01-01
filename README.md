@@ -456,7 +456,7 @@ Source (read-only): `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books
 - **`03_fiqh_usul` (11/11 COMPLETE):** 196 books, 67,178p, 120.12M chars, 34,055 TOC, 0 text errors, 0 missing WebPs/TOC, 0 blocked (`mj-03-fiqh-usul-webps` released).
 - **`04_fatawa` (10/10 COMPLETE):** 113 books, 62,875p, 113.92M chars, 18,135 TOC, 0 text errors, 0 missing WebPs/TOC (`mj-04-fatawa-webps` released).
 - **`05_seerah` (6/7 clean; B04 1 bad chunk):** 89 books, 42,856p, 74.78M chars, 20,608 TOC, 0 text errors (`missing_some_webps: 1`).
-- **`07_hadith` (4/4 COMPLETE):** 68 books, 29,028p, 63.24M chars, 17,723 TOC, `issues={}` (`29,028` WebPs / `2.72 GiB`; `749` blocked).
+- **`07_hadith` (4/4 COMPLETE):** 68 books, 29,028p, 63.24M chars, 17,723 TOC, `issues={}` (`mj-07-hadith-webps` released; `749` blocked).
 - **`08_adab_language` (1/4 — B04 complete):** 4 books, 981p, 0.97M chars, 247 TOC, `issues={}` (`981` WebPs / `0.04 GiB`).
 - **`12_islahi_remaining` (3/3 COMPLETE):** 72 books, 14,158p, 22.02M chars, 4,871 TOC, 0 text errors (`missing_some_webps: 2`).
 - **`15_aqeedah_kalam` (1/1 COMPLETE):** 7 books, 2,414p, 3.59M chars, 923 TOC (`issues={}`).

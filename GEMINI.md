@@ -86,7 +86,7 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 - **`03_fiqh_usul` (`11/11` COMPLETE):** **196 books** (`67,178`p, `120.12M` chars, `34,055` TOC, `0` text/encoding errors, `0` missing WebPs, `0` missing TOC, `0` blocked) + `16` `partial_recovered` WebP dirs (`75,235` WebPs / `5.85 GiB`; `mj-03-fiqh-usul-webps` released).
 - **`04_fatawa` (`10/10` COMPLETE):** **113 books** (`62,875`p, `113.92M` chars, `18,135` TOC, `0` text/encoding errors, `0` missing WebPs, `0` missing TOC) + `10` `partial_recovered` WebP dirs (`mj-04-fatawa-webps` released).
 - **`05_seerah` (`6/7` clean, B04 1 bad chunk):** **89 books** (`42,856`p, `74.78M` chars, `20,608` TOC, `0` text/encoding errors, `missing_some_webps: 1` from corrupt `webps_part053.zip` in B04) + `1` `partial_recovered` WebP dir.
-- **`07_hadith` (`4/4` COMPLETE):** **68 books** (`29,028`p, `63.24M` chars, `17,723` TOC, `issues={}`, `29,028` WebPs / `2.72 GiB`; `749` blocked pages honestly logged).
+- **`07_hadith` (`4/4` COMPLETE):** **68 books** (`29,028`p, `63.24M` chars, `17,723` TOC, `issues={}`, `29,028` WebPs / `2.72 GiB`; `749` blocked pages honestly logged; `mj-07-hadith-webps` released).
 - **`08_adab_language` (`1/4` — B04 complete):** **4 books** (`981`p, `0.97M` chars, `247` TOC, `issues={}`, `981` WebPs / `0.04 GiB`).
 - **`12_islahi_remaining` (`3/3` COMPLETE):** **72 books** (`14,158`p, `22.02M` chars, `4,871` TOC, `0` text/encoding errors, `missing_some_webps: 2`, `empty_unmarked_pages_books: 2`; `mj-12-islahi-remaining-webps` released).
 - **`15_aqeedah_kalam` (`1/1` COMPLETE):** **7 books** (`2,414`p, `3.59M` chars, `923` TOC, `issues={}`; `mj-15-aqeedah-kalam-webps` released).
