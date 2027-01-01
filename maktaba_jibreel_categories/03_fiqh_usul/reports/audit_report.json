@@ -1,0 +1,84 @@
+{
+  "generated_at": "2027-01-01T08:21:34.975839+00:00",
+  "category_slug": "03_fiqh_usul",
+  "totals": {
+    "books": 196,
+    "pages": 67178,
+    "text_pages": 66868,
+    "blank_pages": 310,
+    "blocked_pages": 0,
+    "chars": 120122999,
+    "toc_entries": 34055,
+    "webp_files": 67178,
+    "webp_bytes": 5471459218
+  },
+  "issues": {
+    "missing_book_json": 16
+  },
+  "issue_samples": [
+    {
+      "slug": "mj-1020-bahishti-zaiwar",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1021-bawadir-un-nawadir",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1044-tuhfa-tul-muslimeen",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1069-islaam-or-jadeed-muashi-masail-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1074-islaam-or-jadeed-muashi-masail-vol-6",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1075-islaam-or-jadeed-muashi-masail-vol-7",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1076-islaam-or-jadeed-muashi-masail-vol-8",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1100-qamoos-ul-fiqah-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1109-jadeed-fiqhi-mabahis-vol-03",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1140-jadeed-fiqhi-mabahis-vol-31",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1141-jadeed-fiqhi-masail-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1157-fazilat-e-miswak-or-haqiqat-e-tooth-past",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2821-nifaaz-e-shariat-k-masaail",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2963-behshti-ziwar",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2968-bahishti-zevar",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-4385-mausua-fiqhiyyah-mutarjam-urdu-vol-27",
+      "issue": "missing_book_json"
+    }
+  ]
+}

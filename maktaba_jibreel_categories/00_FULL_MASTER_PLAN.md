@@ -54,7 +54,7 @@ Execute **P1 → P2 → P3** for Track 3 Gemini prompts (Track 1 local Unicode e
 | **P1** | `07_hadith` | حدیث شریف | 96 | 28 (26 / 2) | 9,604 | 68 (68) | 29,028 | **4** | [ ] | [ ] | [ ] 0/4 |
 | **P1** | `05_seerah` | سیرت | 231 | 129 (115 / 14) | 31,441 | 102 (102) | 49,844 | **7** | [ ] | [ ] | [~] 6/7 (B04 1 bad chunk) |
 | **P1** | `04_fatawa` | فتاوی | 409 | 283 (121 / 162) | 135,446 | 126 (126) | 70,783 | **10** | [ ] | [ ] | [x] 10/10 |
-| **P1** | `03_fiqh_usul` | فقہ اور اصول فقہ | 404 | 189 (158 / 31) | 31,810 | 215 (215) | 76,417 | **11** | [ ] | [ ] | [ ] 0/11 |
+| **P1** | `03_fiqh_usul` | فقہ اور اصول فقہ | 404 | 189 (158 / 31) | 31,810 | 215 (215) | 76,417 | **11** | [ ] | [ ] | [x] 11/11 |
 | **P2** | `16_lughat_dictionaries` | لغات | 7 | 5 (5 / 0) | 5,170 | 2 (2) | 2,641 | **1** | [x] | [ ] | [x] 1/1 |
 | **P2** | `15_aqeedah_kalam` | عقائد و علم الکلام | 34 | 25 (23 / 2) | 3,993 | 9 (9) | 3,102 | **1** | [ ] | [ ] | [x] 1/1 |
 | **P2** | `14_contemporary` | فنون عصریہ | 11 | 4 (3 / 1) | 950 | 7 (7) | 3,485 | **1** | [ ] | [ ] | [ ] 0/1 |
@@ -66,7 +66,7 @@ Execute **P1 → P2 → P3** for Track 3 Gemini prompts (Track 1 local Unicode e
 | **P2** | `08_adab_language` | زبان و ادب | 53 | 20 (15 / 5) | 5,434 | 33 (33) | 24,271 | **4** | [ ] | [ ] | [ ] 0/4 |
 | **P3** | `06_periodicals` | رسائل جرائد مجلات اخبارات | 1,234 | 758 (293 / 465) | 41,444 | 476 (475) | 32,880 | **10** | [ ] | [ ] | [ ] 0/10 |
 | **P3** | `01_dars_nizami` | درس نظامی | 1,075 | 156 (143 / 13) | 154,552 | 919 (919) | 361,737 | **49** | [ ] | [ ] | [ ] 0/49 |
-| **ALL** | **16 categories** | **Total Non-Khutbat** | **4,430** | **2,164 (1,292 / 872)** | **921,242** | **2,266 (2,265)** | **794,823** | **119** | **1/16** | **0/16** | **29/119 clean (31 extracted)** |
+| **ALL** | **16 categories** | **Total Non-Khutbat** | **4,430** | **2,164 (1,292 / 872)** | **921,242** | **2,266 (2,265)** | **794,823** | **119** | **1/16** | **0/16** | **40/119 clean (42 extracted)** |
 
 **Wave Totals:**
 - **P1 (Core Islamic):** **41 prompts** (`02_quran_tafsir` + `07_hadith` + `05_seerah` + `04_fatawa` + `03_fiqh_usul`)
@@ -226,7 +226,8 @@ When categories are completed (either individually or all together):
 - [x] Update `..\GEMINI.md` Section 7 with final post-triage counts
 - [x] Initialize Git + `.gitignore`, create public GitHub repo, and push initial 2,439 `<100 MB` files (`31e504a9`, 2026-12-31)
 - [x] Extract & audit `02_quran_tafsir` (Batches 01–09; `103` books, `54,069p`, `120.06M` chars, `12,673` TOC; 2 corrupt chunks in B05 awaiting re-download)
-- [x] Extract & audit `04_fatawa` (ALL 10/10 batches; `113` books, `62,875p`, `113.92M` chars, `18,135` TOC; `0` missing WebPs, `0` missing TOC, `0` encoding errors)
+- [x] Extract & audit `03_fiqh_usul` (ALL 11/11 batches; `196` books, `67,178p`, `120.12M` chars, `34,055` TOC, `0` encoding errors, `0` missing WebPs/TOC, `0` blocked + `16` `partial_recovered` WebP dirs; `75,235` WebPs / `5.85 GiB`)
+- [x] Extract & audit `04_fatawa` (ALL 10/10 batches; `113` books, `62,875p`, `113.92M` chars, `18,135` TOC; `0` missing WebPs, `0` missing TOC, `0` encoding errors; `mj-04-fatawa-webps` released)
 - [x] Extract & audit `05_seerah` (Batches 01–07; `89` books, `42,856p`, `74.78M` chars, `20,608` TOC; 1 corrupt chunk `webps_part053.zip` in B04 awaiting re-download)
 - [x] Extract & audit `12_islahi_remaining` (ALL 3/3 batches; `72` books, `14,158p`, `22.02M` chars, `4,871` TOC; `missing_some_webps: 2`)
 - [x] Extract & audit `15_aqeedah_kalam` (ALL 1/1 batch; `7` books, `2,414p`, `3.59M` chars, `923` TOC; `issues={}`)
@@ -234,7 +235,7 @@ When categories are completed (either individually or all together):
 - [x] Update 88 pending prompts + `build_category_scaffolds.py` + docs to use direct PDFs folder `1flcauAMdiN9yY2YxU6BcgAA9fqT86zgh` as #1 primary and `1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR` as fallback (2027-01-01)
 - [ ] Run `extract_local_unicode.py --all` for the remaining 15 categories (**2,159** books)
 - [ ] Download Google Drive PDFs locally & run `download_and_render_webps.py` for Track 1 (**1,292** PDFs)
-- [ ] Execute remaining P1 Gemini OCR prompts (`03_fiqh_usul` 11, `07_hadith` 4; plus fix corrupt chunks in `02_quran_tafsir` B05 and `05_seerah` B04) → extract → audit → clean `results/`
+- [ ] Execute remaining P1 Gemini OCR prompts (`07_hadith` 4; plus fix corrupt chunks in `02_quran_tafsir` B05 and `05_seerah` B04) → extract → audit → clean `results/`
 - [ ] Execute remaining P2 Gemini OCR prompts (`08_adab_language` 4, `09_khatm_nubuwwat` 3, `10_arabic_books` 2, `11_history_travel` 3, `13_duas_wazaif` 1, `14_contemporary` 1) → extract → audit → clean `results/`
 - [ ] Execute P3 Gemini OCR prompts (**59** prompts: `06_periodicals` 10, `01_dars_nizami` 49) → extract → audit → clean `results/`
 - [ ] Build unified SQLite+FTS5 DB & hook into `app.py`

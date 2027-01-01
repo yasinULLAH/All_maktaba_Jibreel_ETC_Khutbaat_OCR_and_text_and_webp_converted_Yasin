@@ -498,11 +498,17 @@
       "gib": 0.35,
       "note": "Both Track 3 OCR books complete; 5 Track 1 local Unicode books await PDF->WebP rendering"
     },
-    "remaining_10_categories": {
+    "03_fiqh_usul": {
+      "status": "ready_to_release",
+      "dirs_with_webps": 212,
+      "webps": 75235,
+      "gib": 5.85,
+      "note": "ALL 11/11 batches complete (196 complete books + 16 partial_recovered WebP dirs, 0 missing WebPs, 0 blocked); ~12 parts @ ~500 MiB"
+    },
+    "remaining_9_categories": {
       "status": "pending_ocr_and_track1",
       "categories": [
         "01_dars_nizami",
-        "03_fiqh_usul",
         "06_periodicals",
         "07_hadith",
         "08_adab_language",
