@@ -1,0 +1,29 @@
+{
+  "generated_at": "2027-01-01T05:06:34.210388+00:00",
+  "category_slug": "12_islahi_remaining",
+  "totals": {
+    "books": 72,
+    "pages": 14158,
+    "text_pages": 14027,
+    "blank_pages": 90,
+    "blocked_pages": 38,
+    "chars": 22017481,
+    "toc_entries": 4871,
+    "webp_files": 14155,
+    "webp_bytes": 1094533298
+  },
+  "issues": {
+    "missing_some_webps": 2,
+    "empty_unmarked_pages_books": 2
+  },
+  "issue_samples": [
+    {
+      "slug": "mj-267-islah-e-dil",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-4-bikhry-moti-vol-1-to-8",
+      "issue": "empty_unmarked_pages:2"
+    }
+  ]
+}

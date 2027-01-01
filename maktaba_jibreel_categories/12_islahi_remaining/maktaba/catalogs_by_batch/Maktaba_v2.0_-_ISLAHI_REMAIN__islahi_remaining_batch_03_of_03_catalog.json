@@ -1,0 +1,300 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "ISLAHI_REMAINING_BATCH_03_OF_03",
+  "category": "12_islahi_remaining",
+  "generated_at": "2026-12-31T10:15:08Z",
+  "total_books": 6,
+  "total_pages": 1314,
+  "total_text_pages": 1313,
+  "total_blank_pages": 1,
+  "total_blocked_pages": 0,
+  "total_chars": 1955244,
+  "total_toc_entries": 598,
+  "books": [
+    {
+      "slug": "mj-2818-dunya-k-us-par",
+      "mjbz_id": "2818",
+      "title_urdu": "دنیا کے اس پار",
+      "title_english": "Beyond This World (Dunya K Us Par)",
+      "title_arabic": "ما وراء هذه الدنيا",
+      "title_roman_urdu": "Dunya K Us Par",
+      "author_urdu": "شیخ الاسلام حضرت مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Taqi Usmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "ادارہ اسلامیات، لاہور – کراچی",
+      "category": "زہد و تقوی",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 20,
+      "text_pages_count": 20,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 35263,
+      "toc_count": 12,
+      "page_offset": 0,
+      "total_webp_bytes": 1537934,
+      "source_url": "https://drive.google.com/file/d/173vnk4t7G_aeVVt1OVe8c3cCfHQoxyyV/view",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page_number": 1,
+          "snippet": "دُنیا کے اُس پار\n\nموت کی دہلیز تک پہنچ کر واپس آنے والے لوگوں\nکے تاثرات اور قرآن و حدیث کی روشنی میں انکا جائزہ\n\nتحریر:\nشیخ الاسلام فقیہ العصر\nحضرت مولانا مفتی محمد تقی عثمانی صاحب مدظلہم\n\nادارہ اسلامیات\nلاہور - کراچی"
+        },
+        {
+          "page_number": 5,
+          "snippet": "8\n(Common Elements) ان میں سے تقریباً ہر شخص کے بیان میں موجود تھیں ان کا خلاصہ یہ ہے۔\n”ایک شخص مرنے کے قریب ہے اس کی جسمانی حالت ایسی حد پر پہنچ جاتی ہے کہ وہ خود سنتا ہے کہ اس کے ڈاکٹر نے اس کے مردہ ہونے کا اعلان کر دی"
+        },
+        {
+          "page_number": 10,
+          "snippet": "18\nموجود نظر آئی جو میرے بالکل سامنے روشنی کی طرح چمک رہی تھی، یہ بالکل تصویروں کی طرح نہیں تھی، بلکہ میرا اندازہ ہے کہ وہ خیالات سے زیادہ ملتی جلتی تھی، میں اس کیفیت کو آپ کے سامنے بیان نہیں کر سکتا، مگر یہ بات طے ہے کہ"
+        },
+        {
+          "page_number": 15,
+          "snippet": "28\nکا احساس باقی رہتا ہے چنانچہ اگر کوئی شخص اس کے جسم میں سوئی چبھو دے تو اس کی تکلیف محسوس کر کے وہ بیدار ہو جاتا ہے۔\nنیند سے بھی آگے ایک اور کیفیت بے ہوشی کی ہے اس کیفیت میں جسم کے ساتھ روح کا رشتہ نیند کی حالت سے بھی"
+        },
+        {
+          "page_number": 20,
+          "snippet": "38\n(۲) جس حالت میں ان لوگوں نے یہ مناظر دیکھے وہ زندگی ہی کی ایک حالت اور کم از کم دماغ کے مخفی گوشوں میں ابھی زندگی باقی تھی، لہٰذا ان نظاروں میں دماغ کے تصرف کا امکان بعید از قیاس نہیں۔\n(ماخوذ از ”ذکر و فکر“ شیخ الاسلا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1510-kitab-us-salat",
+      "mjbz_id": "1510",
+      "title_urdu": "کتاب الصلوٰۃ (مع قضاء الفوائت یعنی گزشتہ قضاء عمری کی ڈائری)",
+      "title_english": "The Book of Prayer (Kitab-us-Salat)",
+      "title_arabic": "كتاب الصلاة",
+      "title_roman_urdu": "Kitab-us-Salat",
+      "author_urdu": "حضرت مولانا مفتی عبد الشکور قاسمی رحمۃ اللہ علیہ (ترتیب و اضافہ: عبد الصبور علوی)",
+      "author_english": "Mufti Abdush-Shakoor Qasmi Rahmatullahi Alayh (Compiled & Expanded by Abdus-Saboor Alvi)",
+      "honorific_status": "deceased",
+      "publisher": "ندوۃ القلم، اردو بازار، کراچی",
+      "category": "زہد و تقوی",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 209,
+      "text_pages_count": 209,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 325698,
+      "toc_count": 146,
+      "page_offset": 1,
+      "total_webp_bytes": 13637036,
+      "source_url": "https://drive.google.com/file/d/1gE_KrKg5y6UqVjG9LOb3BB4atCjzVQHY/view",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page_number": 1,
+          "snippet": "کِتَابُ الصَّلٰوۃ\nمع قضاء الفوائت یعنی گذشتہ قضاء عمری کی ڈائری\nپانچوں وقت کی نماز، نمازِ جمعہ، تراویح، عیدین، جنازہ، استخارہ، تہجد، استغفار\nتوبہ، اشراق، جمع بین الصلوتین، صلوٰۃ المریض والمعذور، قصر، حاجت، تحیۃ الوضوء\nچا"
+        },
+        {
+          "page_number": 52,
+          "snippet": "۵۱\nپڑھنا درست ہے۔ (ردالمختار ج۱، ص ۳۰۲)\n(۴) کلمہ اور درود شریف پڑھنا اور استغفار پڑھنا یا اور کوئی وظیفہ وغیرہ پڑھنا درست ہے۔ (شرح تنویر ج۱، ص ۳۰۲)\n(۵) اگر کوئی عورت بچیوں کو قرآن پڑھاتی ہو تو ایسی حالت میں ہجے کرانا درس"
+        },
+        {
+          "page_number": 104,
+          "snippet": "۱۰۳\nمیں جو لوگ قاری ہوتے تھے وہی سب سے زیادہ علم والے بھی ہوتے تھے کیونکہ وہ لوگ قرآن کریم مع احکام کے سیکھتے تھے۔\nاسی وجہ سے احادیث میں قاری کو عالم پر مقدم رکھا گیا ہے، اور اب ہمارے زمانہ میں چونکہ ایسا نہیں ہے بلکہ اک"
+        },
+        {
+          "page_number": 156,
+          "snippet": "۱۵۵\nہوں اگر چہ سب آدمی نہ پڑھ سکتے ہوں۔ تب بھی ایسی حالت میں ان کو جماعت نہیں چھوڑنا چاہئے، اس کا طریقہ یہ ہے کہ تمام مسلمانوں کے دو حصے کر دیئے جائیں ایک حصہ تو دشمن کے مد مقابل ہے اور دوسرا حصہ امام کے ساتھ نماز شروع ک"
+        },
+        {
+          "page_number": 209,
+          "snippet": "یادداشت\n................................................................................\n................................................................................\n.................................................."
+        }
+      ]
+    },
+    {
+      "slug": "mj-1491-jamaat-e-tableegh-par-aetirazaat-kay-jawabaat",
+      "mjbz_id": "1491",
+      "title_urdu": "جماعتِ تبلیغ پر اعتراضات کے جوابات",
+      "title_english": "Answers to Objections Against Tablighi Jamaat",
+      "title_arabic": "الإجابات على الاعتراضات الموجهة لجماعة التبليغ",
+      "title_roman_urdu": "Jamaat-e-Tableegh par Aetirazaat kay Jawabaat",
+      "author_urdu": "مولانا حافظ محمد اسلم زاہد (ترتیب و تبویب)",
+      "author_english": "Maulana Hafiz Muhammad Aslam Zahid (Compiler)",
+      "honorific_status": "unknown",
+      "publisher": "الہادی للنشر والتوزیع، اردو بازار، لاہور",
+      "category": "فضائل و تبلیغ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 304,
+      "text_pages_count": 304,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 509422,
+      "toc_count": 154,
+      "page_offset": 1,
+      "total_webp_bytes": 22216834,
+      "source_url": "https://drive.google.com/file/d/17mI23fyd8QPdTWmLYljo5k4n1gzUacRQ/view",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page_number": 1,
+          "snippet": "اضافہ شدہ ایڈیشن\n\nجماعتِ تبلیغ پر\nاِعتراضات کے جوابات\n\nترتیب و تبویب\nمولانا حافظ محمد اسلم زاہد\n\nشیخ الحدیث حضرت مولانا محمد زکریا کاندھلویؒ\nحضرت مولانا محمد منظور نعمانیؒ\nمناظرِ اسلام حضرت مولانا محمد امین صفدر اوکاڑویؒ"
+        },
+        {
+          "page_number": 76,
+          "snippet": "تبلیغی جماعت پر اعتراضات کے جوابات        75\n\nصاحب کو بھی عطا فرمائے، اور ان سب اجور کا مجموعہ حضرت شاہ وصی اللہ صاحب نور اللہ مرقدہ کو عطا فرمائے کہ یہ سب حضرت شاہ صاحب ہی کی توجہ کا نتیجہ ہے۔\n\nمولانا اسعد اللہ صاحب خلی"
+        },
+        {
+          "page_number": 152,
+          "snippet": "اور اصول مقرر کرتے ہیں اور اپنی لائن متعین کرتے ہیں اس میں آپ سب چیزوں کو داخل نہیں کرتے تو پھر آپ اس میں سب چیزوں کو کیوں شامل کرنا چاہتے ہو؟ بہر حال جب کوئی اعتراض کرے تو اس سے سن لینا چاہئے اور اپنا کام کرتے رہنا چاہئ"
+        },
+        {
+          "page_number": 228,
+          "snippet": "تبلیغی جماعت پر اعتراضات کے جوابات\t227\nمگر اردو میں یہ نہیں لکھا جو بے ایمانی میں آتی ہے اور گزارش ہے کہ علماء دیوبند اس کتاب سے ایسی احادیث اور حکایات و خواب دور کر دیں جو اسلامی مزاج سے میل نہیں کھاتی ہیں اور یہ کتاب ص"
+        },
+        {
+          "page_number": 304,
+          "snippet": "تبلیغی جماعت پر اعتراضات کے جوابات                                303\n\nکتاب سے متعلق اس طرح کے اشکالات متعدد حضرات کو پیش آئے، انہوں نے شیخ سے رجوع کیا تو شیخ نے خطوط کے ذریعہ ان کے محققانہ وتشقی بخش جواب دیے، ان خطوط می"
+        }
+      ]
+    },
+    {
+      "slug": "mj-361-hazrat-mulana-ilyaas-or-unki-dini-dawat",
+      "mjbz_id": "361",
+      "title_urdu": "حضرت مولانا محمد الیاس رحمۃ اللہ علیہ اور ان کی دینی دعوت",
+      "title_english": "Hazrat Maulana Muhammad Ilyas Rahmatullahi Alayh and His Religious Call",
+      "title_arabic": "الشيخ محمد إلياس رحمه الله ودعوته الدينية",
+      "title_roman_urdu": "Hazrat Maulana Muhammad Ilyas aur Unki Dini Dawat",
+      "author_urdu": "مفکر اسلام حضرت مولانا سید ابو الحسن علی ندوی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Syed Abul Hasan Ali Nadwi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "طیّب پبلشرز، اردو بازار، لاہور",
+      "category": "فضائل و تبلیغ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 225,
+      "text_pages_count": 225,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 387409,
+      "toc_count": 141,
+      "page_offset": 1,
+      "total_webp_bytes": 17627176,
+      "source_url": "https://drive.google.com/file/d/13PKYjdaFT7CoWcdBX390DjWSOkTgmoyw/view",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page_number": 1,
+          "snippet": "حضرت مولانا محمد الیاسؒ\nاور ان کی\nدینی دعوت\n\nمصنف :\nمفکر اسلام مولانا سید ابوالحسن علی ندویؒ"
+        },
+        {
+          "page_number": 56,
+          "snippet": "مولانا الیاسؒ اور انکی دینی دعوت 55\n\nضرورت ہے، چونکہ اکثر اہل شہر و محبان بندہ و خیرخواہان علم متقاضی ہیں کہ بالفعل بندہ وہاں اقامت کرے، اور جو منافع و اشاعت علوم حضرت والد حضرت و برادر مرحوم کی سعی و تعلیم سے ان کور زدہ"
+        },
+        {
+          "page_number": 112,
+          "snippet": "واعظ صاحب) مقیم تھے، اور مولانا پوری طاقت کے ساتھ علماء کو اس کام کی اہمیت اور عظمت سمجھانے کی طرف متوجہ تھے، اور یہی ان دنوں مولانا کی سب سے بڑی فکر اور موضوع سخن تھا۔\nمولانا اس وقت اس کی بڑی ضرورت محسوس کر رہے تھے کہ ا"
+        },
+        {
+          "page_number": 168,
+          "snippet": "مولانا الیاسؒ اور انکی دینی دعوت ۱۶۷\nدرد سے اظہار کرتے تھے، ان کے اس کام کے سلسلے میں اس کے اثرات برکات اور نتائج کے متعلق بڑے بڑے حوصلے اور خیالات تھے۔ ان کے یہاں ناممکنات و محالات کی فہرست اتنی طویل نہ تھی جتنی کوتاہ ہ"
+        },
+        {
+          "page_number": 225,
+          "snippet": "۲۲۴ مولانا الیاسؒ اور انکی دینی دعوت\nمقاصد و نتائج پیدا کرنے کے لئے زیادہ سہل اور قابلِ عمل طریقے ہوں جو بغیر کسی صرف کے بہتر نتائج و اثرات پیدا کر سکیں۔ پھر وہ ان کو وہ کام سپرد کریں جو ان کو مشغول کرے اور کبھی ختم ہونے"
+        }
+      ]
+    },
+    {
+      "slug": "mj-359-fazail-e-emaan",
+      "mjbz_id": "359",
+      "title_urdu": "فضائلِ ایمان",
+      "title_english": "Virtues of Faith (Fazail-e-Emaan)",
+      "title_arabic": "فضائل الإيمان",
+      "title_roman_urdu": "Fazail-e-Emaan",
+      "author_urdu": "حضرت مولانا مفتی محمد نعیم حفظہ اللہ (دارالافتاء جامعہ اشرف المدارس، گلشن اقبال، کراچی)",
+      "author_english": "Mufti Muhammad Naeem Hafizahullah (Jamia Ashraf-ul-Madaris, Karachi)",
+      "honorific_status": "living",
+      "publisher": "مکتبۃ النور، کراچی",
+      "category": "فضائل و تبلیغ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 411,
+      "text_pages_count": 410,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 499858,
+      "toc_count": 38,
+      "page_offset": 1,
+      "total_webp_bytes": 28184412,
+      "source_url": "https://drive.google.com/file/d/1XVLFSGaQvhgP6JjEVd48VE7oJDd0nkBh/view",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page_number": 1,
+          "snippet": "ایمان کی اہمیت و حفاظت کے سلسلے میں انتہائی مؤثر و مفید کتاب\n\nفضائلِ ایمان\n\nمؤلف\nمفتی محمد نعیم\nدارالافتاء جامعہ اشرف المدارس گلشن اقبال کراچی\nخطیب مسجد توحید ڈیفنس آفیسرز ہاؤسنگ سوسائٹی ملیر کینٹ کراچی\n\nناشر\nمکتبۃ النور"
+        },
+        {
+          "page_number": 102,
+          "snippet": "فضائل ایمان ۱۰۱\nکے بارے میں سنے اور پھر اس میں داخل ہونے کا حوصلہ کرے۔ پھر اللہ تعالیٰ نے دوزخ کو شہوات اور لذات سے ڈھانپ دیا، پھر حضرت جبرائیل علیہ السلام کو حکم دیا کہ جاؤ! ذرا اب جا کر دیکھو! حضرت جبرائیل علیہ السلام "
+        },
+        {
+          "page_number": 205,
+          "snippet": "فضائل ایمان\n۲۰۴\n\nغلطی ہے جس سے بجز ذلت کے اور کچھ حاصل نہ ہوگا جب خدا کا خدا ہونا مسلّم، رسول صلی اللہ علیہ وسلم کا رسول ہونا مسلّم، کلام اللہ کا کلام اللہ ہونا معلوم پھر ہر حکم میں الجھنے کا آپ کو کیا حق ہے؟ اور ہر شخص "
+        },
+        {
+          "page_number": 308,
+          "snippet": "فضائل ایمان | ۳۰۷\nصاحب قدس سرہ العزیز سے سنا کہ آپ قونیہ (ترکی) کے سفر میں زیارت کی غرض سے حضرت مولانا جلال الدین رومی رحمۃ اللہ علیہ (صاحب مثنوی شریف) کے مزار پر تشریف لے گئے۔ حضرت مولانا جلال الدین رومی رحمۃ اللہ علیہ "
+        },
+        {
+          "page_number": 411,
+          "snippet": ""
+        }
+      ]
+    },
+    {
+      "slug": "mj-358-fazail-e-betullah",
+      "mjbz_id": "358",
+      "title_urdu": "فضائلِ بیت اللہ",
+      "title_english": "Virtues of the House of Allah (Fazail-e-Betullah)",
+      "title_arabic": "فضائل بيت الله",
+      "title_roman_urdu": "Fazail-e-Betullah",
+      "author_urdu": "فضیلۃ الشیخ حضرت مولانا محمد خیر محمد مکی حجازی حفظہ اللہ (انتخاب: حافظ عبد الحمید یوکے، ترتیب: حافظ محمد ندیم قاسمی)",
+      "author_english": "Shaikh Maulana Muhammad Khair Muhammad Makki al-Hijazi Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "ادارہ تعلیم القرآن ٹرسٹ، ایڈنبرا (یوکے) / مجاہد فضل اکیڈمی، فیصل آباد",
+      "category": "فضائل و تبلیغ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 145,
+      "text_pages_count": 145,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 197594,
+      "toc_count": 107,
+      "page_offset": 1,
+      "total_webp_bytes": 11136790,
+      "source_url": "https://drive.google.com/file/d/1tLWGcXl4b0zN-G47XSyFIKgAlOQrPqf3/view",
+      "edition_mismatch": false,
+      "samples": [
+        {
+          "page_number": 1,
+          "snippet": "اِنَّ اَوَّلَ بَیْتٍ وُّضِعَ لِلنَّاسِ\nفضائل\nبیت اللہ\nسبحان اللہ\nاز افادات:\nفضیلۃ الشیخ\nمحمد خیر محمد مکی حجازی مد ظلہ\nشیخ حرم مکہ مکرمہ\nانتخاب: حافظ عبدالحمید یوکے\nترتیب: حافظ محمد ندیم قاسمی\nناشر: ادارہ تعلیم القرآن ٹر"
+        },
+        {
+          "page_number": 36,
+          "snippet": "35\nفضائل بیت اللہ\n(حصہ دوم)\n\nخطبہ:\nاَلْحَمْدُ لِلّٰہِ وَکَفٰی وَسَلَامٌ عَلٰی سَیِّدِ الرُّسُلِ وَخَاتَمِ الْاَنْبِیَاءِ مُحَمَّدِنِ الْمُصْطَفٰی وَعَلٰی اٰلِہِ الْمُجْتَبٰی اَللّٰھُمَّ صَلِّ عَلٰی سَیِّدِنَا مُحَمَّدِنِ"
+        },
+        {
+          "page_number": 72,
+          "snippet": "71\nفضائل بیت اللہ\n\nہوگا اللہ کا دربار ہوگا..... محمد صلی اللہ علیہ وسلم کا پرچم شفاعت ہوگا..... اگر حضور صلی اللہ علیہ وسلم نے کہہ دیا کہ اس کو دھکے دے دو..... انہوں نے میری سنت کو گلیوں میں ڈالا تھا..... گندی نالیوں میں"
+        },
+        {
+          "page_number": 108,
+          "snippet": "فیصلہ کرنے کے لئے جانے والا میرا محمد صلی اللہ علیہ وسلم ہے۔\nحضور صلی اللہ علیہ وسلم کا فیصلہ:\nحضور پاک صلی اللہ علیہ وسلم تشریف لائے اور دریافت کیا کہ کیا جھگڑا ہے......؟...... لما ذا تتنازعون...... کیوں لڑ رہے ہو......"
+        },
+        {
+          "page_number": 145,
+          "snippet": "| نمبر شمار | عنوانات | صفحہ |\n| :--- | :--- | :--- |\n| | حضور صلی اللہ علیہ وسلم کا فیصلہ | 107 |\n| | حجر اسود جنت کا ایک پتھر ہے | 108 |\n| | بیت اللہ کے غلاف...... غلاف کعبہ کا رنگ | 108 |\n| | بنائے کعبہ کا ذکر قرآن می"
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": [],
+  "partial_recovered": []
+}

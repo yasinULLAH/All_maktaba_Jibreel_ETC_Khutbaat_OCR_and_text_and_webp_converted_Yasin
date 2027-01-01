@@ -1,0 +1,85 @@
+{
+  "batch_id": "ISLAHI_REMAINING_BATCH_03_OF_03",
+  "generated_at": "2026-12-31T10:15:08Z",
+  "missing_pages": 0,
+  "invalid_json_lines": 0,
+  "ufffd": 0,
+  "devanagari": 0,
+  "markdown_code_fences": 0,
+  "watermarks_remaining": 0,
+  "duplicate_slugs": 0,
+  "books": [
+    {
+      "slug": "mj-2818-dunya-k-us-par",
+      "mjbz_id": "2818",
+      "pages": 20,
+      "text": 20,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 35263,
+      "toc": 12,
+      "offset": 0,
+      "webp_mb": 1.47
+    },
+    {
+      "slug": "mj-1510-kitab-us-salat",
+      "mjbz_id": "1510",
+      "pages": 209,
+      "text": 209,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 325698,
+      "toc": 146,
+      "offset": 1,
+      "webp_mb": 13.01
+    },
+    {
+      "slug": "mj-1491-jamaat-e-tableegh-par-aetirazaat-kay-jawabaat",
+      "mjbz_id": "1491",
+      "pages": 304,
+      "text": 304,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 509422,
+      "toc": 154,
+      "offset": 1,
+      "webp_mb": 21.19
+    },
+    {
+      "slug": "mj-361-hazrat-mulana-ilyaas-or-unki-dini-dawat",
+      "mjbz_id": "361",
+      "pages": 225,
+      "text": 225,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 387409,
+      "toc": 141,
+      "offset": 1,
+      "webp_mb": 16.81
+    },
+    {
+      "slug": "mj-359-fazail-e-emaan",
+      "mjbz_id": "359",
+      "pages": 411,
+      "text": 410,
+      "blank": 1,
+      "blocked": 0,
+      "chars": 499858,
+      "toc": 38,
+      "offset": 1,
+      "webp_mb": 26.88
+    },
+    {
+      "slug": "mj-358-fazail-e-betullah",
+      "mjbz_id": "358",
+      "pages": 145,
+      "text": 145,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 197594,
+      "toc": 107,
+      "offset": 1,
+      "webp_mb": 10.62
+    }
+  ]
+}

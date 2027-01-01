@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "mj-4751-usool-e-takfeer",
+    "mjbz_id": "4751",
+    "source_url": "https://drive.google.com/file/d/1tAKfss1kmwUD35AIBXuoo6c2Rmw1yd0-/view",
+    "est_pages": 432,
+    "actual_pages": 432,
+    "edition_mismatch": false,
+    "status": "partial_recovered",
+    "blocked_pages_count": 20
+  },
+  {
+    "slug": "mj-2901-islami-aqaaid",
+    "mjbz_id": "2901",
+    "source_url": "https://deobandi-books.aislam.org/pdf/ISLAMI_AQAAID.PDF",
+    "est_pages": 106,
+    "actual_pages": 105,
+    "edition_mismatch": false,
+    "status": "complete",
+    "blocked_pages_count": 0
+  },
+  {
+    "slug": "mj-845-al-sarim-al-muslool",
+    "mjbz_id": "845",
+    "source_url": "https://deobandi-books.aislam.org/pdf/AL_SARIM_AL_MUSLOOL.pdf",
+    "est_pages": 833,
+    "actual_pages": 832,
+    "edition_mismatch": false,
+    "status": "complete",
+    "blocked_pages_count": 0
+  },
+  {
+    "slug": "mj-847-baraheen-e-qatiaah",
+    "mjbz_id": "847",
+    "source_url": "https://deobandi-books.aislam.org/pdf/BARAHEEN_E_QATIAAH.pdf",
+    "est_pages": 209,
+    "actual_pages": 209,
+    "edition_mismatch": false,
+    "status": "complete",
+    "blocked_pages_count": 0
+  },
+  {
+    "slug": "mj-844-aaqaid-ahle-sunnat-waljumaat",
+    "mjbz_id": "844",
+    "source_url": "https://drive.google.com/file/d/19ScRBTAzFJKnvc09QY42NHitX0JHX7Ev/view",
+    "est_pages": 253,
+    "actual_pages": 252,
+    "edition_mismatch": false,
+    "status": "complete",
+    "blocked_pages_count": 0
+  },
+  {
+    "slug": "mj-5298-mazahib-alam-ka-jame-encyclopedia",
+    "mjbz_id": "5298",
+    "source_url": "https://drive.google.com/file/d/1rsubd5ssWpB056rQUkQtkXq6Cq5BwI30/view",
+    "est_pages": 514,
+    "actual_pages": 514,
+    "edition_mismatch": false,
+    "status": "complete",
+    "blocked_pages_count": 0
+  },
+  {
+    "slug": "mj-848-aasaar-e-qayamat",
+    "mjbz_id": "848",
+    "source_url": "https://drive.google.com/file/d/1Lr4T632GEuXlQaXzQTY7CcGQq4zSFvkM/view",
+    "est_pages": 226,
+    "actual_pages": 225,
+    "edition_mismatch": false,
+    "status": "complete",
+    "blocked_pages_count": 0
+  },
+  {
+    "slug": "mj-849-bermuda-tikon-aur-dajjal",
+    "mjbz_id": "849",
+    "source_url": "https://deobandi-books.aislam.org/pdf/BERMUDA_TIKON_AUR_DAJJAL.pdf",
+    "est_pages": 278,
+    "actual_pages": 277,
+    "edition_mismatch": false,
+    "status": "complete",
+    "blocked_pages_count": 0
+  },
+  {
+    "slug": "mj-850-dajjal-kaun-kab-kahan",
+    "mjbz_id": "850",
+    "source_url": "https://deobandi-books.aislam.org/pdf/DAJJAL_KAUN_KAB_KAHAN.pdf",
+    "est_pages": 251,
+    "actual_pages": 250,
+    "edition_mismatch": false,
+    "status": "partial_recovered",
+    "blocked_pages_count": 10
+  }
+]

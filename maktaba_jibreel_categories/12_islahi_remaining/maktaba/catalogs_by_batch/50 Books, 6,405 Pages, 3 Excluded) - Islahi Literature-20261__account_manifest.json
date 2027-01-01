@@ -1,0 +1,156 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "ISLAHI_REMAINING_BATCH_01_OF_03",
+  "category_folder": "12_islahi_remaining",
+  "generated_at": "2026-12-31T10:50:48.847715Z",
+  "ocr_method": "100% multimodal vision OCR via view_file (zero Tesseract/pypdf/pdftotext)",
+  "counts": {
+    "assigned_books": 50,
+    "digitized_books": 47,
+    "excluded_books": 3,
+    "total_pages": 6405,
+    "transcribed_pages": 6364,
+    "blocked_copyright_filter_pages": 38,
+    "missing_drive_source_pages": 3,
+    "total_chars": 10383846,
+    "total_toc_entries": 3558,
+    "cover_thumbnails": 47,
+    "webp_zip_parts_uploaded": 96
+  },
+  "qa_assertions": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "drive_delivery": {
+    "root_folder_id": "1AJL9ov_orhth_hhFg0pw4ChpcR19vDwd",
+    "root_folder_url": "https://drive.google.com/drive/folders/1AJL9ov_orhth_hhFg0pw4ChpcR19vDwd",
+    "webp_subfolder_id": "1NbyqUqrwTWtGDLEEK3jyT3M5nFsHw9Hz",
+    "webp_subfolder_url": "https://drive.google.com/drive/folders/1NbyqUqrwTWtGDLEEK3jyT3M5nFsHw9Hz",
+    "webp_parts": "islahi_b01_webps_part001.zip .. islahi_b01_webps_part096.zip (96 parts)",
+    "text_and_json_archives": [
+      "books_islahi_remaining_batch_01_of_03_text_and_json_part01.zip",
+      "books_islahi_remaining_batch_01_of_03_text_and_json_part02.zip"
+    ]
+  },
+  "excluded": [
+    {
+      "slug": "mj-257-dilchasp-anokhy-waqiyaat",
+      "title_urdu": "دلچسپ انوکھے واقعات",
+      "title_english": "Dilchasp Anokhy Waqiyaat",
+      "category": "اخلاق و آداب",
+      "drive_pdf_id": "1NWFxzbF4UItYPQOqz_xlJfRnwd9VZpbz",
+      "pdf_size_mb": 16.1,
+      "drive_jpg_folder_id": "1NEl4t0nXMu5jymAX-MgJIg5rAWV41RD6",
+      "reason_code": "pdf_over_mcp_10mb_limit_and_empty_drive_jpg_folder"
+    },
+    {
+      "slug": "mj-258-dilchasp-emaan-afrooz-waqiyaat",
+      "title_urdu": "دلچسپ ایمان افروز واقعات",
+      "title_english": "Dilchasp Emaan Afrooz Waqiyaat",
+      "category": "اخلاق و آداب",
+      "drive_pdf_id": "1iPhe68eSb8cgljdslhDXi7Ei-n7eglbe",
+      "pdf_size_mb": 16.0,
+      "drive_jpg_folder_id": "1OHaB9O5biPN30BFFHlbY8U3nktdwV3iq",
+      "reason_code": "pdf_over_mcp_10mb_limit_and_empty_drive_jpg_folder"
+    },
+    {
+      "slug": "mj-259-dilchasp-hairat-angaiz-waqiyaat",
+      "title_urdu": "دلچسپ حیرت انگیز واقعات",
+      "title_english": "Dilchasp Hairat Angaiz Waqiyaat",
+      "category": "اخلاق و آداب",
+      "drive_pdf_id": "19VmgHklyuw8QyuToqz97wA_qg8HRqLV5",
+      "pdf_size_mb": 15.9,
+      "drive_jpg_folder_id": "1R7ddyNqLwiEIQAgg8lOwPqUuo5dSsotO",
+      "reason_code": "pdf_over_mcp_10mb_limit_and_empty_drive_jpg_folder"
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-267-islah-e-dil",
+      "total_pages": 297,
+      "transcribed_pages": 296,
+      "blocked_copyright_filter_pages": [],
+      "missing_drive_source_pages": [
+        52
+      ]
+    },
+    {
+      "slug": "mj-268-islah-il-ikhlaq",
+      "total_pages": 64,
+      "transcribed_pages": 60,
+      "blocked_copyright_filter_pages": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "missing_drive_source_pages": []
+    },
+    {
+      "slug": "mj-3989-islam-aur-elm",
+      "total_pages": 136,
+      "transcribed_pages": 128,
+      "blocked_copyright_filter_pages": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "missing_drive_source_pages": []
+    },
+    {
+      "slug": "mj-4-bikhry-moti-vol-1-to-8",
+      "total_pages": 945,
+      "transcribed_pages": 921,
+      "blocked_copyright_filter_pages": [
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        792,
+        793,
+        794,
+        795,
+        796,
+        797,
+        798,
+        799,
+        800,
+        801,
+        942,
+        943
+      ],
+      "missing_drive_source_pages": [
+        252,
+        718
+      ]
+    },
+    {
+      "slug": "mj-5317-asatza-k-liye-tarbiyati-waqiat",
+      "total_pages": 259,
+      "transcribed_pages": 255,
+      "blocked_copyright_filter_pages": [
+        137,
+        138,
+        139,
+        140
+      ],
+      "missing_drive_source_pages": []
+    }
+  ]
+}

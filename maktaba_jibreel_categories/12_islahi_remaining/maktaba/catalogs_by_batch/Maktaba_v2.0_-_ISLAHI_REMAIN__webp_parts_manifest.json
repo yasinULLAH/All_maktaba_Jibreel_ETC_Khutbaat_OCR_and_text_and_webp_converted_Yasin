@@ -1,0 +1,117 @@
+{
+  "batch_id": "ISLAHI_REMAINING_BATCH_03_OF_03",
+  "total_chunks": 15,
+  "total_webp_files": 1314,
+  "total_bytes": 94598554,
+  "book_to_parts": {
+    "mj-2818-dunya-k-us-par": [
+      1
+    ],
+    "mj-1510-kitab-us-salat": [
+      1,
+      2,
+      3
+    ],
+    "mj-1491-jamaat-e-tableegh-par-aetirazaat-kay-jawabaat": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "mj-361-hazrat-mulana-ilyaas-or-unki-dini-dawat": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "mj-359-fazail-e-emaan": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "mj-358-fazail-e-betullah": [
+      13,
+      14,
+      15
+    ]
+  },
+  "chunks": [
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part01.zip",
+      "files": 95,
+      "size_bytes": 6478074
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part02.zip",
+      "files": 91,
+      "size_bytes": 6475828
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part03.zip",
+      "files": 101,
+      "size_bytes": 6460650
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part04.zip",
+      "files": 81,
+      "size_bytes": 6448218
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part05.zip",
+      "files": 90,
+      "size_bytes": 6489016
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part06.zip",
+      "files": 95,
+      "size_bytes": 6431790
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part07.zip",
+      "files": 81,
+      "size_bytes": 6480262
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part08.zip",
+      "files": 81,
+      "size_bytes": 6490680
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part09.zip",
+      "files": 91,
+      "size_bytes": 6461820
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part10.zip",
+      "files": 95,
+      "size_bytes": 6466312
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part11.zip",
+      "files": 90,
+      "size_bytes": 6436496
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part12.zip",
+      "files": 94,
+      "size_bytes": 6466142
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part13.zip",
+      "files": 93,
+      "size_bytes": 6422848
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part14.zip",
+      "files": 82,
+      "size_bytes": 6404672
+    },
+    {
+      "filename": "books_islahi_remaining_batch_03_of_03_webps_part15.zip",
+      "files": 54,
+      "size_bytes": 4185746
+    }
+  ]
+}
