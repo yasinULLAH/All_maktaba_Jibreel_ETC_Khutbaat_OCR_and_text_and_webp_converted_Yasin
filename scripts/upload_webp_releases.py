@@ -62,7 +62,7 @@ RELEASES = [
         "tag": "maktaba-webps-wave04",
         "title": "Maktaba v2.0 WebPs — Wave 04 (All 4 Complete Accounts)",
         "notes": "Complete page WebP scans (ZIP_STORED, paths: books/<slug>/pages/page-XXXX.webp) for wave04_account_1..4 (249 books, 28,242 pages, 0 missing).",
-        "batches": [("wave04_account_1", 1), ("wave04_account_2", 2), ("wave04_account_3", 1), ("wave04_account_4", 1)],
+        "batches": [("wave04_account_1", 1), ("wave04_account_2", 2), ("wave04_account_3", 2), ("wave04_account_4", 2)],
         "held_batches": {},
     },
 ]

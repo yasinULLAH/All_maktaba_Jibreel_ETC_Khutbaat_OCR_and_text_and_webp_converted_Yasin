@@ -81,13 +81,17 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 
 **Remediation archive:** Recovered partial patches (`section_a_recovered/`), mismatched-edition WebPs (`webps_edition_mismatch/`), and manifests are stored in `maktaba/remediation_archive/`. Supplemental issues from `wave03_account_2`/`wave04_account_3`/`wave04_account_4` are tracked in `reports/new_batches_issues_2026-12-30.txt`.
 
-**Maktaba Jibreel progress (2026-12-31):**
-- **`02_quran_tafsir` (Batches 01–09 of 09 extracted):** **103 books** (`54,069` pages, `120.06M` chars, `12,673` TOC, `0` text/encoding errors) + `partial_recovered` volumes (`10` WebP dirs in `books/`). Only **2 corrupt chunks** in Batch 05 (`mj-1210`, `mj-1211`) and **11 Batch 01 volumes** without WebPs on disk remain.
-- **`04_fatawa` (Batches 01–07 of 10 extracted):** **85 books** (`46,560` pages, `87.65M` chars, `12,016` TOC, `0` text/encoding errors, `0` missing WebPs, `0` missing TOC) + `partial_recovered` volumes (`7` WebP dirs in `books/`). Batches 08–10 remaining.
+**Maktaba Jibreel progress (2027-01-01 — 29/119 prompts clean, 31/119 extracted):**
+- **`02_quran_tafsir` (`8/9` clean, B05 2 bad chunks):** **103 books** (`54,069`p, `120.06M` chars, `12,673` TOC, `0` text/encoding errors) + `10` `partial_recovered` WebP dirs. 2 corrupt chunks in B05 (`mj-1210`, `mj-1211`); 11 B01 vols lack WebPs on disk.
+- **`04_fatawa` (`10/10` COMPLETE):** **113 books** (`62,875`p, `113.92M` chars, `18,135` TOC, `0` text/encoding errors, `0` missing WebPs, `0` missing TOC) + `10` `partial_recovered` WebP dirs.
+- **`05_seerah` (`6/7` clean, B04 1 bad chunk):** **89 books** (`42,856`p, `74.78M` chars, `20,608` TOC, `0` text/encoding errors, `missing_some_webps: 1` from corrupt `webps_part053.zip` in B04) + `1` `partial_recovered` WebP dir.
+- **`12_islahi_remaining` (`3/3` COMPLETE):** **72 books** (`14,158`p, `22.02M` chars, `4,871` TOC, `0` text/encoding errors, `missing_some_webps: 2`, `empty_unmarked_pages_books: 2`).
+- **`15_aqeedah_kalam` (`1/1` COMPLETE):** **7 books** (`2,414`p, `3.59M` chars, `923` TOC, `issues={}`).
+- **`16_lughat_dictionaries` (Track 1 + Track 3 COMPLETE):** **7 books** (`7,811`p, `22.65M` chars, `21,337` TOC, `0` text/encoding errors; 5 Track 1 await WebPs, both Track 3 OCR complete).
 
-**Downloads in `results/` awaiting re-download (2026-12-31):**
-- All clean/extracted ZIPs automatically deleted after audit verification.
-- **Only 4 partially corrupt downloads remain** (re-download needed to fill remaining WebP gaps): `REMAIN_ACC1_W03A3_P1` (29 zeroed nested ZIPs), `Wave 03 Account 3 Part 2` (2 corrupt chunks), `REMAIN_ACC4_Missing_WebPs_20_Books` (parts `01/02/03/04/06/08` zeroed; 15 books), and `02_quran_tafsir` Batch `05` of `09` (2 corrupt chunks).
+**Downloads in `results/` awaiting re-download (2027-01-01):**
+- All **14** verified-clean newly extracted ZIPs automatically deleted (`6.66 GB` freed; `534.05 GB` free on `C:\`).
+- **5 partially corrupt downloads remain** awaiting re-download: `REMAIN_ACC1_W03A3_P1` (29 zeroed nested ZIPs), `Wave 03 Account 3 Part 2` (2 corrupt chunks), `REMAIN_ACC4_Missing_WebPs_20_Books` (parts `01/02/03/04/06/08` zeroed; 15 books), `02_quran_tafsir` Batch `05` of `09` (2 corrupt chunks), and `05_seerah` Batch `04` of `07` (1 corrupt chunk: `webps_part053.zip`).
 
 ## 4. Workflow When New Waves or Remediation ZIPs Arrive
 1. Drop the new ZIP files into `results/`.
@@ -150,7 +154,7 @@ SELECT slug, title_urdu, title_english FROM toc_fts WHERE toc_fts MATCH 'sabr' L
 
 ## 7. Maktaba Jibreel Full-Library Expansion (`maktaba_jibreel_categories/`, Read-Only Source)
 - **Full Master Plan & Handover Guide:** `maktaba_jibreel_categories/00_FULL_MASTER_PLAN.md` (read this first before resuming Maktaba Jibreel expansion work).
-- **Source project:** `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books and info` (5,181 `.mjbz` SQLite books; PDFs are hosted externally on Google Drive `https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR` and public mirrors, `0` PDFs stored locally inside that folder).
+- **Source project:** `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books and info` (5,181 `.mjbz` SQLite books; PDFs are hosted externally on Google Drive direct PDFs folder `https://drive.google.com/drive/folders/1flcauAMdiN9yY2YxU6BcgAA9fqT86zgh`, fallback parent archive `https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR`, and public mirrors; `0` PDFs stored locally inside that folder).
 - **Status (2026-12-30):** **Scaffolded & triaged.** All 16 category folders, `00_MASTER_INDEX.json`, `00_MASTER_EXECUTION_SCHEDULE.md`, `00_KHUTBAT_OVERLAP_SKIPPED.json`, `00_PARTIAL_TRIAGE_REPORT.json`, **119** v2.1 Gemini prompt `.txt` files, and **6** shared pipeline scripts in `00_SHARED_SCRIPTS/` are built and `py_compile`-verified. `16_lughat_dictionaries` Track 1 smoke test passed (`5` books, `5,170p`, `12.4M` chars, `21,227` TOC, `0` text/encoding errors).
 - **Final Post-Triage Breakdown (4,430 non-Khutbat books / 1,716,065 pages; 751 Khutbat overlaps skipped):**
   - **Track 1 — Local Fast Track (`unicode_local`):** **2,164 books (921,242 pages)** — zero Gemini OCR! Includes `2,126` full Unicode + `23` promoted partials + `7` full 6,348-ayah Unicode Qur'an translations + `9` Shamela Arabic Unicode-only + `1` single-page intro note (`3` low-Urdu non-Unicode Qur'an books demoted to OCR: `1185`, `1242`, `3979`).

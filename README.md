@@ -413,7 +413,7 @@ python app.py
 
 ## 11. Maktaba Jibreel Full-Library Expansion
 
-Source (read-only): `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books and info` — 5,181 `.mjbz` SQLite books; PDFs hosted externally on Google Drive `https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR` and public mirrors.
+Source (read-only): `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books and info` — 5,181 `.mjbz` SQLite books; PDFs hosted externally on Google Drive direct PDFs folder `https://drive.google.com/drive/folders/1flcauAMdiN9yY2YxU6BcgAA9fqT86zgh` (fallback parent archive: `https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR`) and public mirrors.
 
 **Strategy:**
 - **751** books already covered by `0Khutbat` are skipped (logged in `00_KHUTBAT_OVERLAP_SKIPPED.json`).

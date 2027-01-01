@@ -1,7 +1,7 @@
 {
   "generated_at": "2026-12-30T10:46:26.231511+00:00",
   "source_project": "C:\\phpserver\\www\\Maktaba Jibreel Andriod Version With Books and info",
-  "google_drive_pdf_archive": "https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR",
+  "google_drive_pdf_archive": "https://drive.google.com/drive/folders/1flcauAMdiN9yY2YxU6BcgAA9fqT86zgh",
   "totals": {
     "source_total_mjbz": 5181,
     "khutbat_overlap_skipped": 751,
@@ -981,5 +981,6 @@
         }
       ]
     }
-  ]
+  ],
+  "google_drive_parent_archive_fallback": "https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR"
 }

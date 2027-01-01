@@ -2,7 +2,7 @@
 
 - **Generated:** 2026-12-30 10:46 UTC
 - **Source (read-only):** `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books and info`
-- **External PDF Archive:** https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR
+- **External PDF Archive (Primary Direct PDFs):** https://drive.google.com/drive/folders/1flcauAMdiN9yY2YxU6BcgAA9fqT86zgh (fallback parent archive: https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR)
 - **Skipped (`0Khutbat` overlap):** **751** books
 - **Track 1 — Local Full Unicode:** **2,164** books (**921,242** pages, zero Gemini OCR)
 - **Track 3 — Gemini Vision OCR:** **2,266** books (**794,823** pages, **119** ready-to-paste v2.1 prompt `.txt` files)

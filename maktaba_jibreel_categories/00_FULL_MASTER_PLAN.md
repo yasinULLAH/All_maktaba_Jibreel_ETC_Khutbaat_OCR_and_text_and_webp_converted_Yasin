@@ -1,12 +1,13 @@
 # Maktaba Jibreel Full-Library Expansion — Complete Master Plan & Handover Guide
 
-> **Last Updated:** 2026-12-31  
+> **Last Updated:** 2027-01-01  
 > **Owner:** Yasin Ullah  
 > **Workspace:** `C:\phpserver\www\All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin\maktaba_jibreel_categories\`  
 > *(Moved on 2026-12-31 from `C:\phpserver\www\0Khutbat\maktaba_remaining_663_books_112_prompts_4accounts\maktaba_jibreel_categories\`.)*  
 > **GitHub Repo (Public):** `https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin` (`main`; tracks scaffolds, prompts, scripts, JSON/TXT, covers — ignores `results/`, ZIPs, SQLite DBs, and `pages/*.webp` for Releases)  
 > **Source Library (READ-ONLY — NEVER MODIFY):** `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books and info\`  
-> **External PDF Archive (Google Drive):** https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR  
+> **External PDF Folder (Primary Direct PDFs — Google Drive):** https://drive.google.com/drive/folders/1flcauAMdiN9yY2YxU6BcgAA9fqT86zgh  
+> **Fallback Parent Archive (Google Drive):** https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR  
 > **Companion Workspace Guide:** `..\GEMINI.md`
 
 ---
@@ -49,23 +50,23 @@ Execute **P1 → P2 → P3** for Track 3 Gemini prompts (Track 1 local Unicode e
 
 | Wave | Category Folder | Urdu / Arabic Title | Total | Track 1 Unicode (`PDF` / `No PDF`) | Track 1 Pages | Track 3 OCR (`PDF`) | Track 3 Pages | Prompt Files | Track 1 Text Done | Track 1 WebPs Done | Track 3 OCR Done |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| **P1** | `02_quran_tafsir` | قرآن کریم | 208 | 81 (38 / 43) | 272,323 | 127 (127) | 67,577 | **9** | [ ] | [ ] | [x] 9/9 |
+| **P1** | `02_quran_tafsir` | قرآن کریم | 208 | 81 (38 / 43) | 272,323 | 127 (127) | 67,577 | **9** | [ ] | [ ] | [~] 8/9 (B05 2 bad chunks) |
 | **P1** | `07_hadith` | حدیث شریف | 96 | 28 (26 / 2) | 9,604 | 68 (68) | 29,028 | **4** | [ ] | [ ] | [ ] 0/4 |
-| **P1** | `05_seerah` | سیرت | 231 | 129 (115 / 14) | 31,441 | 102 (102) | 49,844 | **7** | [ ] | [ ] | [ ] 0/7 |
-| **P1** | `04_fatawa` | فتاوی | 409 | 283 (121 / 162) | 135,446 | 126 (126) | 70,783 | **10** | [ ] | [ ] | [~] 7/10 |
+| **P1** | `05_seerah` | سیرت | 231 | 129 (115 / 14) | 31,441 | 102 (102) | 49,844 | **7** | [ ] | [ ] | [~] 6/7 (B04 1 bad chunk) |
+| **P1** | `04_fatawa` | فتاوی | 409 | 283 (121 / 162) | 135,446 | 126 (126) | 70,783 | **10** | [ ] | [ ] | [x] 10/10 |
 | **P1** | `03_fiqh_usul` | فقہ اور اصول فقہ | 404 | 189 (158 / 31) | 31,810 | 215 (215) | 76,417 | **11** | [ ] | [ ] | [ ] 0/11 |
-| **P2** | `16_lughat_dictionaries` | لغات | 7 | 5 (5 / 0) | 5,170 | 2 (2) | 2,641 | **1** | [x] | [ ] | [ ] 0/1 |
-| **P2** | `15_aqeedah_kalam` | عقائد و علم الکلام | 34 | 25 (23 / 2) | 3,993 | 9 (9) | 3,102 | **1** | [ ] | [ ] | [ ] 0/1 |
+| **P2** | `16_lughat_dictionaries` | لغات | 7 | 5 (5 / 0) | 5,170 | 2 (2) | 2,641 | **1** | [x] | [ ] | [x] 1/1 |
+| **P2** | `15_aqeedah_kalam` | عقائد و علم الکلام | 34 | 25 (23 / 2) | 3,993 | 9 (9) | 3,102 | **1** | [ ] | [ ] | [x] 1/1 |
 | **P2** | `14_contemporary` | فنون عصریہ | 11 | 4 (3 / 1) | 950 | 7 (7) | 3,485 | **1** | [ ] | [ ] | [ ] 0/1 |
 | **P2** | `13_duas_wazaif` | دعائیں وظائف و عملیات | 21 | 13 (9 / 4) | 1,609 | 8 (8) | 4,139 | **1** | [ ] | [ ] | [ ] 0/1 |
 | **P2** | `10_arabic_books` | الكتب العربية | 329 | 311 (216 / 95) | 169,870 | 18 (18) | 10,202 | **2** | [ ] | [ ] | [ ] 0/2 |
-| **P2** | `12_islahi_remaining` | اصلاحی کتب (non-Khutbat) | 127 | 50 (50 / 0) | 8,657 | 77 (77) | 15,748 | **3** | [ ] | [ ] | [ ] 0/3 |
+| **P2** | `12_islahi_remaining` | اصلاحی کتب (non-Khutbat) | 127 | 50 (50 / 0) | 8,657 | 77 (77) | 15,748 | **3** | [ ] | [ ] | [x] 3/3 |
 | **P2** | `11_history_travel` | تاریخ جغرافیہ و ممالک | 57 | 22 (19 / 3) | 7,406 | 35 (35) | 20,310 | **3** | [ ] | [ ] | [ ] 0/3 |
 | **P2** | `09_khatm_nubuwwat` | ختم نبوت | 134 | 90 (58 / 32) | 41,533 | 44 (44) | 22,659 | **3** | [ ] | [ ] | [ ] 0/3 |
 | **P2** | `08_adab_language` | زبان و ادب | 53 | 20 (15 / 5) | 5,434 | 33 (33) | 24,271 | **4** | [ ] | [ ] | [ ] 0/4 |
 | **P3** | `06_periodicals` | رسائل جرائد مجلات اخبارات | 1,234 | 758 (293 / 465) | 41,444 | 476 (475) | 32,880 | **10** | [ ] | [ ] | [ ] 0/10 |
 | **P3** | `01_dars_nizami` | درس نظامی | 1,075 | 156 (143 / 13) | 154,552 | 919 (919) | 361,737 | **49** | [ ] | [ ] | [ ] 0/49 |
-| **ALL** | **16 categories** | **Total Non-Khutbat** | **4,430** | **2,164 (1,292 / 872)** | **921,242** | **2,266 (2,265)** | **794,823** | **119** | **1/16** | **0/16** | **0/119** |
+| **ALL** | **16 categories** | **Total Non-Khutbat** | **4,430** | **2,164 (1,292 / 872)** | **921,242** | **2,266 (2,265)** | **794,823** | **119** | **1/16** | **0/16** | **29/119 clean (31 extracted)** |
 
 **Wave Totals:**
 - **P1 (Core Islamic):** **41 prompts** (`02_quran_tafsir` + `07_hadith` + `05_seerah` + `04_fatawa` + `03_fiqh_usul`)
@@ -135,8 +136,8 @@ maktaba_jibreel_categories/
    Expected before WebPs arrive: `0` Devanagari, `0` `U+FFFD`, `0` code fences, `0` watermarks; only `missing_all_webps` flags for books that have `has_pdf_source: true`.
 
 ### Phase B — Track 1 Local WebP Rendering (When Google Drive PDFs Are Downloaded)
-1. Download the PDF folders you want from Google Drive:
-   `https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR`
+1. Download the PDF folders you want from Google Drive direct PDFs folder:
+   `https://drive.google.com/drive/folders/1flcauAMdiN9yY2YxU6BcgAA9fqT86zgh` (fallback parent archive: `https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR`)
    into any local folder (e.g., `D:\MaktabaJibreel_PDFs\`). Subfolders are fine — the script indexes `*.pdf` recursively by case-insensitive filename!
 2. Render auto-cropped, web-optimized WebPs + covers + thumbnails:
    ```powershell
@@ -224,12 +225,18 @@ When categories are completed (either individually or all together):
 - [x] Smoke-test `extract_local_unicode.py` + `audit_category.py` on `16_lughat_dictionaries` (`5` books, `5,170p`, `12,405,907` chars, `21,227` TOC, **0** text/encoding errors)
 - [x] Update `..\GEMINI.md` Section 7 with final post-triage counts
 - [x] Initialize Git + `.gitignore`, create public GitHub repo, and push initial 2,439 `<100 MB` files (`31e504a9`, 2026-12-31)
-- [ ] Move incoming `02_quran_tafsir` ZIPs currently in root `..\results\` (Batches 01, 03, 04, 05 of 09 downloaded as of 2026-12-31) into `02_quran_tafsir\results\` and run `extract_and_organize_cat.py` + `audit_category.py`
+- [x] Extract & audit `02_quran_tafsir` (Batches 01–09; `103` books, `54,069p`, `120.06M` chars, `12,673` TOC; 2 corrupt chunks in B05 awaiting re-download)
+- [x] Extract & audit `04_fatawa` (ALL 10/10 batches; `113` books, `62,875p`, `113.92M` chars, `18,135` TOC; `0` missing WebPs, `0` missing TOC, `0` encoding errors)
+- [x] Extract & audit `05_seerah` (Batches 01–07; `89` books, `42,856p`, `74.78M` chars, `20,608` TOC; 1 corrupt chunk `webps_part053.zip` in B04 awaiting re-download)
+- [x] Extract & audit `12_islahi_remaining` (ALL 3/3 batches; `72` books, `14,158p`, `22.02M` chars, `4,871` TOC; `missing_some_webps: 2`)
+- [x] Extract & audit `15_aqeedah_kalam` (ALL 1/1 batch; `7` books, `2,414p`, `3.59M` chars, `923` TOC; `issues={}`)
+- [x] Extract & audit `16_lughat_dictionaries` (Track 1 + Track 3 complete; `7` books, `7,811p`, `22.65M` chars, `21,337` TOC; 5 Track 1 await WebPs)
+- [x] Update 88 pending prompts + `build_category_scaffolds.py` + docs to use direct PDFs folder `1flcauAMdiN9yY2YxU6BcgAA9fqT86zgh` as #1 primary and `1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR` as fallback (2027-01-01)
 - [ ] Run `extract_local_unicode.py --all` for the remaining 15 categories (**2,159** books)
 - [ ] Download Google Drive PDFs locally & run `download_and_render_webps.py` for Track 1 (**1,292** PDFs)
-- [ ] Execute P1 Gemini OCR prompts (**41** prompts; 4 ZIPs already downloaded) → extract → audit → clean `results/`
-- [ ] Execute P2 Gemini OCR prompts (**19** prompts) → extract → audit → clean `results/`
-- [ ] Execute P3 Gemini OCR prompts (**59** prompts) → extract → audit → clean `results/`
+- [ ] Execute remaining P1 Gemini OCR prompts (`03_fiqh_usul` 11, `07_hadith` 4; plus fix corrupt chunks in `02_quran_tafsir` B05 and `05_seerah` B04) → extract → audit → clean `results/`
+- [ ] Execute remaining P2 Gemini OCR prompts (`08_adab_language` 4, `09_khatm_nubuwwat` 3, `10_arabic_books` 2, `11_history_travel` 3, `13_duas_wazaif` 1, `14_contemporary` 1) → extract → audit → clean `results/`
+- [ ] Execute P3 Gemini OCR prompts (**59** prompts: `06_periodicals` 10, `01_dars_nizami` 49) → extract → audit → clean `results/`
 - [ ] Build unified SQLite+FTS5 DB & hook into `app.py`
 - [ ] Publish big artifacts (`db/maktaba.sqlite`, ZIPs, page WebP archives) via GitHub Releases (`curl.exe` for `>150 MB` assets)
 

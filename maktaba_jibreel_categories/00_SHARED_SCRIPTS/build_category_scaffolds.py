@@ -142,8 +142,9 @@ Primary Language: {primary_lang} | Direction: rtl (verify English titles individ
 
 ### SECTION 2 — VERIFIED SOURCES & HONORIFIC RULES
 Primary Source Repositories (check in order):
-  1. Maktaba Jibreel Google Drive PDF Archive (match exact `PDF Hint` filenames):
-     https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR
+  1. Maktaba Jibreel Direct PDFs Folder (match exact `PDF Hint` filenames):
+     https://drive.google.com/drive/folders/1flcauAMdiN9yY2YxU6BcgAA9fqT86zgh
+     (Fallback parent archive with subfolders/apps: https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR)
   2. Deobandi Books Mirror: https://deobandi-books.aislam.org/
   3. Archive.org (polite throttling, max 2 concurrent requests): https://archive.org/
   4. BestUrduBooks / Marfat / Khanqah / Kitabosunnat:
@@ -384,7 +385,8 @@ def main():
     master_index = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source_project": str(MJ_ROOT),
-        "google_drive_pdf_archive": "https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR",
+        "google_drive_pdf_archive": "https://drive.google.com/drive/folders/1flcauAMdiN9yY2YxU6BcgAA9fqT86zgh",
+        "google_drive_parent_archive_fallback": "https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR",
         "totals": {
             "source_total_mjbz": len(audit["books"]),
             "khutbat_overlap_skipped": len(khutbat_skipped),
@@ -405,7 +407,7 @@ def main():
         "",
         f"- **Generated:** {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC')}",
         f"- **Source (read-only):** `{MJ_ROOT}`",
-        "- **External PDF Archive:** https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR",
+        "- **External PDF Archive (Primary Direct PDFs):** https://drive.google.com/drive/folders/1flcauAMdiN9yY2YxU6BcgAA9fqT86zgh (fallback parent archive: https://drive.google.com/drive/folders/1Z6U-jcVx7-t2SLZ9wlXil9_UozFW2oTR)",
         f"- **Skipped (`0Khutbat` overlap):** **{len(khutbat_skipped):,}** books",
         f"- **Track 1 — Local Full Unicode:** **{total_unicode:,}** books (**{total_unicode_pages:,}** pages, zero Gemini OCR)",
         f"- **Track 3 — Gemini Vision OCR:** **{total_ocr:,}** books (**{total_ocr_pages:,}** pages, **{total_prompts}** ready-to-paste v2.1 prompt `.txt` files)",
