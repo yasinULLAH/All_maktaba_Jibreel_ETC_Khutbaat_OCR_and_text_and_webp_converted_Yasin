@@ -1,7 +1,28 @@
 {
   "category_slug": "16_lughat_dictionaries",
-  "total_books": 5,
+  "total_books": 7,
   "books": [
+    {
+      "slug": "mj-3238-al-munjid",
+      "mjbz_id": "3238",
+      "title_urdu": "المنجد عربی اردو لغت",
+      "title_english": "Al-Munjid Arabic-Urdu Dictionary",
+      "author_urdu": "لویس معلوف (تصنیف)؛ مولانا ابو الفضل عبد الحفیظ بلیاوی رحمۃ اللہ علیہ (ترجمہ)",
+      "author_english": "Louis Ma'luf; translated by Maulana Abul Fazl Abdul Hafeez Balyawi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "text_source": "vision_unicode",
+      "page_count": 1160,
+      "text_pages_count": 1160,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 4540738,
+      "toc_count": 45,
+      "webp_count": 1160,
+      "webp_bytes": 116933192,
+      "has_cover": true,
+      "has_full_text": true
+    },
     {
       "slug": "mj-3239-misbah-ul-lughat",
       "mjbz_id": "3239",
@@ -63,6 +84,27 @@
       "webp_count": 0,
       "webp_bytes": 0,
       "has_cover": false,
+      "has_full_text": true
+    },
+    {
+      "slug": "mj-3280-feroz-ul-lughaat",
+      "mjbz_id": "3280",
+      "title_urdu": "فیروز اللغات اردو جامع",
+      "title_english": "Feroz ul Lughat Urdu Jamay",
+      "author_urdu": "الحاج مولوی فیروز الدین رحمۃ اللہ علیہ",
+      "author_english": "Maulvi Feroz-ud-Din Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "language": "ur",
+      "text_source": "vision_unicode",
+      "page_count": 1481,
+      "text_pages_count": 1481,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 5700581,
+      "toc_count": 65,
+      "webp_count": 1481,
+      "webp_bytes": 257263062,
+      "has_cover": true,
       "has_full_text": true
     },
     {

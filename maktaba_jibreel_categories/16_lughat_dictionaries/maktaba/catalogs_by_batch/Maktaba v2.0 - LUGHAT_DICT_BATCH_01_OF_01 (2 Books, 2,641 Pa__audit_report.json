@@ -1,0 +1,37 @@
+{
+  "batch_id": "LUGHAT_DICT_BATCH_01_OF_01",
+  "generated_at": "2026-12-31T10:59:58.738274+00:00",
+  "missing_pages": 0,
+  "invalid_json_lines": 0,
+  "ufffd": 0,
+  "devanagari": 0,
+  "markdown_code_fences": 0,
+  "watermarks_remaining": 0,
+  "duplicate_slugs": 0,
+  "books": [
+    {
+      "slug": "mj-3280-feroz-ul-lughaat",
+      "mjbz_id": "3280",
+      "pages": 1481,
+      "text_pages": 1481,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "chars": 5700581,
+      "toc_count": 65,
+      "page_offset": 9,
+      "total_webp_bytes": 257263062
+    },
+    {
+      "slug": "mj-3238-al-munjid",
+      "mjbz_id": "3238",
+      "pages": 1160,
+      "text_pages": 1160,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "chars": 4540738,
+      "toc_count": 45,
+      "page_offset": 0,
+      "total_webp_bytes": 116933192
+    }
+  ]
+}

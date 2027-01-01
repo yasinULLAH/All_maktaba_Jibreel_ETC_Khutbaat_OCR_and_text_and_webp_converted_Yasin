@@ -1,0 +1,47 @@
+{
+  "batch_id": "LUGHAT_DICT_BATCH_01_OF_01",
+  "category": "16_lughat_dictionaries",
+  "generated_at": "2026-12-31T10:02:02.019484+00:00",
+  "books": [
+    {
+      "slug": "mj-3280-feroz-ul-lughaat",
+      "mjbz_id": "3280",
+      "title_urdu": "فیروز اللغات اردو جامع",
+      "author_urdu": "مولوی فیروز الدین صاحب",
+      "language": "ur",
+      "est_pages": 1481,
+      "subcat": "اردو ۔ اردو",
+      "pdf_hint": "FEROZ_UL_LUGHAAT.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/FEROZ_UL_LUGHAAT.pdf",
+      "pdf_path": "work_lughat_dict_batch_01_of_01/pdfs/mj-3280-feroz-ul-lughaat.pdf",
+      "actual_pages": 1481,
+      "pdf_size_bytes": 54748166,
+      "page1_size_pt": [
+        511.2,
+        691.2
+      ],
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    },
+    {
+      "slug": "mj-3238-al-munjid",
+      "mjbz_id": "3238",
+      "title_urdu": "المنجد عربی اردو لغت",
+      "author_urdu": "مولانا ابو الفضل عبد الحفیظ بلیاوی صاحب",
+      "language": "ur",
+      "est_pages": 1160,
+      "subcat": "عربی - اردو",
+      "pdf_hint": "AL_MUNJID.pdf",
+      "source_url": "https://deobandi-books.aislam.org/PDF/AL_MUNJID.pdf",
+      "pdf_path": "work_lughat_dict_batch_01_of_01/pdfs/mj-3238-al-munjid.pdf",
+      "actual_pages": 1160,
+      "pdf_size_bytes": 106918902,
+      "page1_size_pt": [
+        500.0,
+        687.0
+      ],
+      "edition_mismatch": false,
+      "status": "downloaded_verified"
+    }
+  ]
+}
