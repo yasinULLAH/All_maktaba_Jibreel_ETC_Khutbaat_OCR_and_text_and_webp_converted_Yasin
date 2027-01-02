@@ -457,13 +457,13 @@ Source (read-only): `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books
 - **`04_fatawa` (10/10 COMPLETE):** 113 books, 62,875p, 113.92M chars, 18,135 TOC, 0 text errors, 0 missing WebPs/TOC (`mj-04-fatawa-webps` released).
 - **`05_seerah` (6/7 clean; B04 1 bad chunk):** 89 books, 42,856p, 74.78M chars, 20,608 TOC, 0 text errors (`missing_some_webps: 1`).
 - **`07_hadith` (4/4 COMPLETE):** 68 books, 29,028p, 63.24M chars, 17,723 TOC, `issues={}` (`mj-07-hadith-webps` released; `749` blocked).
-- **`08_adab_language` (4/4 COMPLETE):** 31 books + 2 `partial_recovered`, 23,125p, 60.76M chars, 1,968 TOC, 24,271 WebPs (`3.25 GiB`).
-- **`09_khatm_nubuwwat` (3/3 COMPLETE):** 30 books + 14 `partial_recovered`, 15,004p, 24.60M chars, 1,551 TOC, 22,617 WebPs (`1.89 GiB`).
-- **`10_arabic_books` (2/2 COMPLETE):** 15 books + 3 `partial_recovered`, 9,068p, 12.58M chars, 805 TOC, 10,202 WebPs (`0.72 GiB`).
+- **`08_adab_language` (4/4 COMPLETE):** 31 books + 2 `partial_recovered`, 23,125p, 60.76M chars, 1,968 TOC (`mj-08-adab-language-webps` released).
+- **`09_khatm_nubuwwat` (3/3 COMPLETE):** 30 books + 14 `partial_recovered`, 15,004p, 24.60M chars, 1,551 TOC (`mj-09-khatm-nubuwwat-webps` released).
+- **`10_arabic_books` (2/2 COMPLETE):** 15 books + 3 `partial_recovered`, 9,068p, 12.58M chars, 805 TOC (`mj-10-arabic-books-webps` released).
 - **`11_history_travel` (2/3 — B01 & B02 complete):** 25 books, 15,044p, 44.63M chars, 8,075 TOC, 15,044 WebPs (`1.67 GiB`).
 - **`12_islahi_remaining` (3/3 COMPLETE):** 72 books, 14,158p, 22.02M chars, 4,871 TOC, 0 text errors (`missing_some_webps: 2`).
-- **`13_duas_wazaif` (1/1 COMPLETE):** 6 books + 2 `partial_recovered`, 1,376p complete, 2.13M chars, 475 TOC, `issues={}` (2,838 total WebPs).
-- **`14_contemporary` (1/1 COMPLETE):** 7 books, 3,485p, 6.04M chars, 325 TOC, `issues={}` (`3,485` WebPs / `0.28 GiB`).
+- **`13_duas_wazaif` (1/1 COMPLETE):** 6 books + 2 `partial_recovered`, 1,376p complete, 2.13M chars, 475 TOC, `issues={}` (`mj-13-duas-wazaif-webps` released).
+- **`14_contemporary` (1/1 COMPLETE):** 7 books, 3,485p, 6.04M chars, 325 TOC, `issues={}` (`mj-14-contemporary-webps` released).
 - **`15_aqeedah_kalam` (1/1 COMPLETE):** 7 books, 2,414p, 3.59M chars, 923 TOC (`issues={}`).
 - **`16_lughat_dictionaries` (Track 1 + Track 3 COMPLETE):** 7 books, 7,811p, 22.65M chars, 21,337 TOC, 0 text errors (5 Track 1 await WebPs; both Track 3 OCR complete).
 

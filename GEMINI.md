@@ -87,13 +87,13 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 - **`04_fatawa` (`10/10` COMPLETE):** **113 books** (`62,875`p, `113.92M` chars, `18,135` TOC, `0` text/encoding errors, `0` missing WebPs, `0` missing TOC) + `10` `partial_recovered` WebP dirs (`mj-04-fatawa-webps` released).
 - **`05_seerah` (`6/7` clean, B04 1 bad chunk):** **89 books** (`42,856`p, `74.78M` chars, `20,608` TOC, `0` text/encoding errors, `missing_some_webps: 1` from corrupt `webps_part053.zip` in B04) + `1` `partial_recovered` WebP dir.
 - **`07_hadith` (`4/4` COMPLETE):** **68 books** (`29,028`p, `63.24M` chars, `17,723` TOC, `issues={}`, `29,028` WebPs / `2.72 GiB`; `749` blocked pages honestly logged; `mj-07-hadith-webps` released).
-- **`08_adab_language` (`4/4` COMPLETE):** **31 books** + `2` `partial_recovered` (`23,125`p, `60.76M` chars, `1,968` TOC, `24,271` WebPs / `3.25 GiB`, `0` text/encoding errors).
-- **`09_khatm_nubuwwat` (`3/3` COMPLETE):** **30 books** + `14` `partial_recovered` (`15,004`p, `24.60M` chars, `1,551` TOC, `22,617` WebPs / `1.89 GiB`, `0` text/encoding errors).
-- **`10_arabic_books` (`2/2` COMPLETE):** **15 books** + `3` `partial_recovered` (`9,068`p, `12.58M` chars, `805` TOC, `10,202` WebPs / `0.72 GiB`, `0` text/encoding errors).
+- **`08_adab_language` (`4/4` COMPLETE):** **31 books** + `2` `partial_recovered` (`23,125`p, `60.76M` chars, `1,968` TOC, `24,271` WebPs / `3.25 GiB`, `0` text/encoding errors; `mj-08-adab-language-webps` released).
+- **`09_khatm_nubuwwat` (`3/3` COMPLETE):** **30 books** + `14` `partial_recovered` (`15,004`p, `24.60M` chars, `1,551` TOC, `22,617` WebPs / `1.90 GiB`, `0` text/encoding errors; `mj-09-khatm-nubuwwat-webps` released).
+- **`10_arabic_books` (`2/2` COMPLETE):** **15 books** + `3` `partial_recovered` (`9,068`p, `12.58M` chars, `805` TOC, `10,202` WebPs / `0.73 GiB`, `0` text/encoding errors; `mj-10-arabic-books-webps` released).
 - **`11_history_travel` (`2/3` — B01 & B02 complete):** **25 books** (`15,044`p, `44.63M` chars, `8,075` TOC, `15,044` WebPs / `1.67 GiB`, `15` blocked, `0` text/encoding errors; only B03 left in all of P2).
 - **`12_islahi_remaining` (`3/3` COMPLETE):** **72 books** (`14,158`p, `22.02M` chars, `4,871` TOC, `0` text/encoding errors, `missing_some_webps: 2`, `empty_unmarked_pages_books: 2`; `mj-12-islahi-remaining-webps` released).
-- **`13_duas_wazaif` (`1/1` COMPLETE):** **6 books** + `2` `partial_recovered` (`1,376`p complete, `2.13M` chars, `475` TOC, `issues={}`, `2,838` total WebPs across `books/` + `partial_recovered/`).
-- **`14_contemporary` (`1/1` COMPLETE):** **7 books** (`3,485`p, `6.04M` chars, `325` TOC, `issues={}`, `3,485` WebPs / `0.28 GiB`).
+- **`13_duas_wazaif` (`1/1` COMPLETE):** **6 books** + `2` `partial_recovered` (`1,376`p complete, `2.13M` chars, `475` TOC, `issues={}`, `2,838` total WebPs / `0.27 GiB`; `mj-13-duas-wazaif-webps` released).
+- **`14_contemporary` (`1/1` COMPLETE):** **7 books** (`3,485`p, `6.04M` chars, `325` TOC, `issues={}`, `3,485` WebPs / `0.28 GiB`; `mj-14-contemporary-webps` released).
 - **`15_aqeedah_kalam` (`1/1` COMPLETE):** **7 books** (`2,414`p, `3.59M` chars, `923` TOC, `issues={}`; `mj-15-aqeedah-kalam-webps` released).
 - **`16_lughat_dictionaries` (Track 1 + Track 3 COMPLETE):** **7 books** (`7,811`p, `22.65M` chars, `21,337` TOC, `0` text/encoding errors; 5 Track 1 await WebPs, both Track 3 OCR complete).
 

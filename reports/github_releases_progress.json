@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "repository": "yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin",
-  "updated_at": "2027-01-01T11:48:24.173970+00:00",
+  "updated_at": "2027-01-02T07:06:05.570116+00:00",
   "policy": {
     "archive_format": "ZIP_STORED",
     "internal_path_template": "books/<slug>/pages/page-XXXX.webp",
@@ -682,6 +682,226 @@
       "source_type": "maktaba_jibreel_category",
       "archive_prefix": "maktaba_jibreel_categories/07_hadith/maktaba/books",
       "category_slug": "07_hadith"
+    },
+    "mj-08-adab-language-webps": {
+      "title": "Maktaba Jibreel WebPs — 08_adab_language (4/4 Complete, 31 Books + 2 Partial Dirs)",
+      "status": "complete",
+      "url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/tag/mj-08-adab-language-webps",
+      "batches_included": [
+        "mj_08_adab_language"
+      ],
+      "held_batches": {},
+      "assets": {
+        "mj_08_adab_language_webps_part01_of_07.zip": {
+          "batch_id": "mj_08_adab_language",
+          "books": 3,
+          "webps": 3133,
+          "bytes": 510734536,
+          "sha256": "a60907425531d52816b8c1b931d62dc3ced3a787a40355a9feefecb3e9ab9c4f",
+          "uploaded_at": "2027-01-02T05:03:04Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-08-adab-language-webps/mj_08_adab_language_webps_part01_of_07.zip",
+          "status": "uploaded"
+        },
+        "mj_08_adab_language_webps_part02_of_07.zip": {
+          "batch_id": "mj_08_adab_language",
+          "books": 4,
+          "webps": 3868,
+          "bytes": 501397860,
+          "sha256": "42a692f3ab98b9dcb82029dadde5f5678164767cb6622cf5f7229449f4462289",
+          "uploaded_at": "2027-01-02T05:12:03Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-08-adab-language-webps/mj_08_adab_language_webps_part02_of_07.zip",
+          "status": "uploaded"
+        },
+        "mj_08_adab_language_webps_part03_of_07.zip": {
+          "batch_id": "mj_08_adab_language",
+          "books": 4,
+          "webps": 3626,
+          "bytes": 490167374,
+          "sha256": "52549f40da342a77be8b6a1dbd4e50bfb57f3e2e1ef8be1aaa9c066ab41d4a2b",
+          "uploaded_at": "2027-01-02T05:19:53Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-08-adab-language-webps/mj_08_adab_language_webps_part03_of_07.zip",
+          "status": "uploaded"
+        },
+        "mj_08_adab_language_webps_part04_of_07.zip": {
+          "batch_id": "mj_08_adab_language",
+          "books": 5,
+          "webps": 3721,
+          "bytes": 479318976,
+          "sha256": "adb3969b6f7643f76b070b2a609f7680d83ec1671d842dafd86ee6112e0a4df4",
+          "uploaded_at": "2027-01-02T05:28:10Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-08-adab-language-webps/mj_08_adab_language_webps_part04_of_07.zip",
+          "status": "uploaded"
+        },
+        "mj_08_adab_language_webps_part05_of_07.zip": {
+          "batch_id": "mj_08_adab_language",
+          "books": 4,
+          "webps": 3165,
+          "bytes": 483031824,
+          "sha256": "e255461ef6105cb3e69ed0730f8bd0623a8238601389d97593a621b835d85408",
+          "uploaded_at": "2027-01-02T05:37:19Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-08-adab-language-webps/mj_08_adab_language_webps_part05_of_07.zip",
+          "status": "uploaded"
+        },
+        "mj_08_adab_language_webps_part06_of_07.zip": {
+          "batch_id": "mj_08_adab_language",
+          "books": 6,
+          "webps": 3556,
+          "bytes": 488137714,
+          "sha256": "8b7b7ef60c92de5b7d436485d7eaf04d55676fb4044b880498ef2e4ad8d29dad",
+          "uploaded_at": "2027-01-02T05:52:00Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-08-adab-language-webps/mj_08_adab_language_webps_part06_of_07.zip",
+          "status": "uploaded"
+        },
+        "mj_08_adab_language_webps_part07_of_07.zip": {
+          "batch_id": "mj_08_adab_language",
+          "books": 7,
+          "webps": 3202,
+          "bytes": 539079404,
+          "sha256": "6bc2bccdb104172037bc31a45b0b72012f9cf04024b6e34574e7d44603a0b91e",
+          "uploaded_at": "2027-01-02T06:01:29Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-08-adab-language-webps/mj_08_adab_language_webps_part07_of_07.zip",
+          "status": "uploaded"
+        }
+      },
+      "source_type": "maktaba_jibreel_category",
+      "archive_prefix": "maktaba_jibreel_categories/08_adab_language/maktaba/books",
+      "category_slug": "08_adab_language"
+    },
+    "mj-09-khatm-nubuwwat-webps": {
+      "title": "Maktaba Jibreel WebPs — 09_khatm_nubuwwat (3/3 Complete, 30 Books + 14 Partial Dirs)",
+      "status": "complete",
+      "url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/tag/mj-09-khatm-nubuwwat-webps",
+      "batches_included": [
+        "mj_09_khatm_nubuwwat"
+      ],
+      "held_batches": {},
+      "assets": {
+        "mj_09_khatm_nubuwwat_webps_part01_of_04.zip": {
+          "batch_id": "mj_09_khatm_nubuwwat",
+          "books": 11,
+          "webps": 6150,
+          "bytes": 512137002,
+          "sha256": "9adb91f18b3d055111f8ed443f7741561ba8fcc1f5e4222eb5b53908ea6aed01",
+          "uploaded_at": "2027-01-02T06:18:51Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-09-khatm-nubuwwat-webps/mj_09_khatm_nubuwwat_webps_part01_of_04.zip",
+          "status": "uploaded"
+        },
+        "mj_09_khatm_nubuwwat_webps_part02_of_04.zip": {
+          "batch_id": "mj_09_khatm_nubuwwat",
+          "books": 10,
+          "webps": 5687,
+          "bytes": 517459138,
+          "sha256": "17ca8326beacdc3839a24da143cdf5f52fdacab9e496b7bc2b92732da47bbcbb",
+          "uploaded_at": "2027-01-02T06:27:59Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-09-khatm-nubuwwat-webps/mj_09_khatm_nubuwwat_webps_part02_of_04.zip",
+          "status": "uploaded"
+        },
+        "mj_09_khatm_nubuwwat_webps_part03_of_04.zip": {
+          "batch_id": "mj_09_khatm_nubuwwat",
+          "books": 10,
+          "webps": 5552,
+          "bytes": 498079418,
+          "sha256": "48d5916b490003632ba60a07b3df39aac41ad6321b946db6fbc47f7fe903a28e",
+          "uploaded_at": "2027-01-02T06:35:52Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-09-khatm-nubuwwat-webps/mj_09_khatm_nubuwwat_webps_part03_of_04.zip",
+          "status": "uploaded"
+        },
+        "mj_09_khatm_nubuwwat_webps_part04_of_04.zip": {
+          "batch_id": "mj_09_khatm_nubuwwat",
+          "books": 13,
+          "webps": 5228,
+          "bytes": 512401566,
+          "sha256": "a4f57d4cb3165d64c5a7f7cb51e7055b781e840a801dffc6fe4fe89585e1dcea",
+          "uploaded_at": "2027-01-02T06:43:50Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-09-khatm-nubuwwat-webps/mj_09_khatm_nubuwwat_webps_part04_of_04.zip",
+          "status": "uploaded"
+        }
+      },
+      "source_type": "maktaba_jibreel_category",
+      "archive_prefix": "maktaba_jibreel_categories/09_khatm_nubuwwat/maktaba/books",
+      "category_slug": "09_khatm_nubuwwat"
+    },
+    "mj-10-arabic-books-webps": {
+      "title": "Maktaba Jibreel WebPs — 10_arabic_books (2/2 Complete, 15 Books + 3 Partial Dirs)",
+      "status": "complete",
+      "url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/tag/mj-10-arabic-books-webps",
+      "batches_included": [
+        "mj_10_arabic_books"
+      ],
+      "held_batches": {},
+      "assets": {
+        "mj_10_arabic_books_webps_part01_of_02.zip": {
+          "batch_id": "mj_10_arabic_books",
+          "books": 10,
+          "webps": 5443,
+          "bytes": 400227528,
+          "sha256": "f5e4834169a8d0712bb773d9dccf113f350c5d355c474570cba6a6d6b1169d48",
+          "uploaded_at": "2027-01-02T06:50:04Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-10-arabic-books-webps/mj_10_arabic_books_webps_part01_of_02.zip",
+          "status": "uploaded"
+        },
+        "mj_10_arabic_books_webps_part02_of_02.zip": {
+          "batch_id": "mj_10_arabic_books",
+          "books": 8,
+          "webps": 4759,
+          "bytes": 379198086,
+          "sha256": "19d3ec150c8074a54a01a73c4f0a978c3d4f14d11f3f1be88d493e49a27422ec",
+          "uploaded_at": "2027-01-02T06:56:15Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-10-arabic-books-webps/mj_10_arabic_books_webps_part02_of_02.zip",
+          "status": "uploaded"
+        }
+      },
+      "source_type": "maktaba_jibreel_category",
+      "archive_prefix": "maktaba_jibreel_categories/10_arabic_books/maktaba/books",
+      "category_slug": "10_arabic_books"
+    },
+    "mj-13-duas-wazaif-webps": {
+      "title": "Maktaba Jibreel WebPs — 13_duas_wazaif (1/1 Complete, 6 Books + 2 Partial Recovered)",
+      "status": "complete",
+      "url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/tag/mj-13-duas-wazaif-webps",
+      "batches_included": [
+        "mj_13_duas_wazaif"
+      ],
+      "held_batches": {},
+      "assets": {
+        "mj_13_duas_wazaif_webps.zip": {
+          "batch_id": "mj_13_duas_wazaif",
+          "books": 8,
+          "webps": 2838,
+          "bytes": 289642626,
+          "sha256": "cc48b4cf85323a32cd1cdbbb529a78023892c0f602bfb902bcc9bc48452408e9",
+          "uploaded_at": "2027-01-02T07:00:59Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-13-duas-wazaif-webps/mj_13_duas_wazaif_webps.zip",
+          "status": "uploaded"
+        }
+      },
+      "source_type": "maktaba_jibreel_category",
+      "archive_prefix": "maktaba_jibreel_categories/13_duas_wazaif/maktaba",
+      "category_slug": "13_duas_wazaif"
+    },
+    "mj-14-contemporary-webps": {
+      "title": "Maktaba Jibreel WebPs — 14_contemporary (1/1 Complete, 7 Books)",
+      "status": "complete",
+      "url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/tag/mj-14-contemporary-webps",
+      "batches_included": [
+        "mj_14_contemporary"
+      ],
+      "held_batches": {},
+      "assets": {
+        "mj_14_contemporary_webps.zip": {
+          "batch_id": "mj_14_contemporary",
+          "books": 7,
+          "webps": 3485,
+          "bytes": 298021186,
+          "sha256": "a0b89900db8332c701e7788be6d442ffd1d9a23045941e15c81dae03f6b4ca18",
+          "uploaded_at": "2027-01-02T07:05:58Z",
+          "download_url": "https://github.com/yasinULLAH/All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/releases/download/mj-14-contemporary-webps/mj_14_contemporary_webps.zip",
+          "status": "uploaded"
+        }
+      },
+      "source_type": "maktaba_jibreel_category",
+      "archive_prefix": "maktaba_jibreel_categories/14_contemporary/maktaba/books",
+      "category_slug": "14_contemporary"
     }
   },
   "upcoming_maktaba_jibreel": {
@@ -706,47 +926,12 @@
       "gib": 0.35,
       "note": "Both Track 3 OCR books complete; 5 Track 1 local Unicode books await PDF->WebP rendering"
     },
-    "08_adab_language": {
-      "status": "ready_to_release",
-      "dirs_with_webps": 33,
-      "webps": 24271,
-      "gib": 3.25,
-      "note": "ALL 4/4 batches complete (31 books + 2 partial_recovered WebP dirs, 24,271 WebPs); 7 parts @ ~475 MiB (mj-08-adab-language-webps)"
-    },
-    "09_khatm_nubuwwat": {
-      "status": "ready_to_release",
-      "dirs_with_webps": 44,
-      "webps": 22617,
-      "gib": 1.89,
-      "note": "ALL 3/3 batches complete (30 books + 14 partial_recovered WebP dirs, 22,617 WebPs); 4 parts @ ~485 MiB (mj-09-khatm-nubuwwat-webps)"
-    },
-    "10_arabic_books": {
-      "status": "ready_to_release",
-      "dirs_with_webps": 18,
-      "webps": 10202,
-      "gib": 0.72,
-      "note": "ALL 2/2 batches complete (15 books + 3 partial_recovered WebP dirs, 10,202 WebPs); 2 parts @ ~370 MiB (mj-10-arabic-books-webps)"
-    },
     "11_history_travel": {
       "status": "partial_batch_03_pending",
       "dirs_with_webps": 25,
       "webps": 15044,
       "gib": 1.67,
       "note": "Batches 01 & 02 complete (25 books, 15,044 WebPs); awaiting Batch 03/03"
-    },
-    "13_duas_wazaif": {
-      "status": "ready_to_release",
-      "dirs_with_webps": 8,
-      "webps": 2838,
-      "gib": 0.27,
-      "note": "ALL 1/1 batch complete (6 books + 2 partial_recovered w/ 1,462 WebPs); 1 part (mj-13-duas-wazaif-webps)"
-    },
-    "14_contemporary": {
-      "status": "ready_to_release",
-      "dirs_with_webps": 7,
-      "webps": 3485,
-      "gib": 0.28,
-      "note": "ALL 1/1 batch complete (7 books, 3,485 WebPs, issues={}); 1 part (mj-14-contemporary-webps)"
     },
     "remaining_2_p3_categories": {
       "status": "pending_ocr_and_track1",
