@@ -1,0 +1,514 @@
+[
+  {
+    "title_ur": "ج",
+    "title_ar": "ج",
+    "title_en": "Jim (Letter J)",
+    "title_roman_ur": "Jīm",
+    "page": 1,
+    "pdf_page": 16
+  },
+  {
+    "title_ur": "جائز",
+    "title_ar": "جائز",
+    "title_en": "Ja'iz (Permissible)",
+    "title_roman_ur": "Jā'iz",
+    "page": 1,
+    "pdf_page": 16
+  },
+  {
+    "title_ur": "جائزہ",
+    "title_ar": "جائزة",
+    "title_en": "Ja'iza (Prize/Review)",
+    "title_roman_ur": "Jā'iza",
+    "page": 4,
+    "pdf_page": 19
+  },
+  {
+    "title_ur": "جائسی",
+    "title_ar": "جائسي",
+    "title_en": "Jayasi (Malik Muhammad Jayasi)",
+    "title_roman_ur": "Jā'isī",
+    "page": 4,
+    "pdf_page": 19
+  },
+  {
+    "title_ur": "جابر بن اَفْلَح",
+    "title_ar": "جابر بن أفلح",
+    "title_en": "Jabir ibn Aflah",
+    "title_roman_ur": "Jābir bin Aflaḥ",
+    "page": 4,
+    "pdf_page": 19
+  },
+  {
+    "title_ur": "جابر بن حَیّان",
+    "title_ar": "جابر بن حيان",
+    "title_en": "Jabir ibn Hayyan (Geber)",
+    "title_roman_ur": "Jābir bin Ḥayyān",
+    "page": 4,
+    "pdf_page": 19
+  },
+  {
+    "title_ur": "جابر بن زَیْد",
+    "title_ar": "جابر بن زيد",
+    "title_en": "Jabir ibn Zayd",
+    "title_roman_ur": "Jābir bin Zayd",
+    "page": 9,
+    "pdf_page": 24
+  },
+  {
+    "title_ur": "جابِر الجُعْفِی",
+    "title_ar": "جابر الجعفي",
+    "title_en": "Jabir al-Ju'fi",
+    "title_roman_ur": "Jābir al-Ju'fī",
+    "page": 10,
+    "pdf_page": 25
+  },
+  {
+    "title_ur": "جابَہ",
+    "title_ar": "جابة",
+    "title_en": "Jaba",
+    "title_roman_ur": "Jāba",
+    "page": 10,
+    "pdf_page": 25
+  },
+  {
+    "title_ur": "الجابِیَة",
+    "title_ar": "الجابية",
+    "title_en": "Al-Jabiya",
+    "title_roman_ur": "Al-Jābiya",
+    "page": 12,
+    "pdf_page": 27
+  },
+  {
+    "title_ur": "جاٹ",
+    "title_ar": "جات",
+    "title_en": "Jat",
+    "title_roman_ur": "Jāṭ",
+    "page": 13,
+    "pdf_page": 28
+  },
+  {
+    "title_ur": "الجاحِظ",
+    "title_ar": "الجاحظ",
+    "title_en": "Al-Jahiz",
+    "title_roman_ur": "Al-Jāḥiẓ",
+    "page": 17,
+    "pdf_page": 32
+  },
+  {
+    "title_ur": "جادُو (نخلستان/سطح مرتفع)",
+    "title_ar": "جادو",
+    "title_en": "Djado (Oasis/Plateau)",
+    "title_roman_ur": "Jādū",
+    "page": 24,
+    "pdf_page": 39
+  },
+  {
+    "title_ur": "جادُو (طرابلس الغرب)",
+    "title_ar": "جادو",
+    "title_en": "Djado (Tripolitania)",
+    "title_roman_ur": "Jādū",
+    "page": 26,
+    "pdf_page": 41
+  },
+  {
+    "title_ur": "جار",
+    "title_ar": "جار",
+    "title_en": "Jar (Neighbor)",
+    "title_roman_ur": "Jār",
+    "page": 28,
+    "pdf_page": 43
+  },
+  {
+    "title_ur": "جار اللہ",
+    "title_ar": "جار الله",
+    "title_en": "Jar Allah",
+    "title_roman_ur": "Jār Allāh",
+    "page": 28,
+    "pdf_page": 43
+  },
+  {
+    "title_ur": "الجار",
+    "title_ar": "الجار",
+    "title_en": "Al-Jar",
+    "title_roman_ur": "Al-Jār",
+    "page": 28,
+    "pdf_page": 43
+  },
+  {
+    "title_ur": "جارجیا",
+    "title_ar": "جورجيا",
+    "title_en": "Georgia",
+    "title_roman_ur": "Jārjiyā",
+    "page": 29,
+    "pdf_page": 44
+  },
+  {
+    "title_ur": "جارْسِیْف",
+    "title_ar": "جارسيف",
+    "title_en": "Jarsif",
+    "title_roman_ur": "Jārsīf",
+    "page": 29,
+    "pdf_page": 44
+  },
+  {
+    "title_ur": "الجارُودِیَّہ",
+    "title_ar": "الجارودية",
+    "title_en": "Al-Jarudiyya",
+    "title_roman_ur": "Al-Jārūdiyya",
+    "page": 29,
+    "pdf_page": 44
+  },
+  {
+    "title_ur": "جارِیَة",
+    "title_ar": "جارية",
+    "title_en": "Jariya",
+    "title_roman_ur": "Jāriya",
+    "page": 30,
+    "pdf_page": 45
+  },
+  {
+    "title_ur": "جارِیَة بن قُدامَة",
+    "title_ar": "جارية بن قدامة",
+    "title_en": "Jariya ibn Qudama",
+    "title_roman_ur": "Jāriya bin Qudāma",
+    "page": 30,
+    "pdf_page": 45
+  },
+  {
+    "title_ur": "جاسِک",
+    "title_ar": "جاسك",
+    "title_en": "Jask",
+    "title_roman_ur": "Jāsik",
+    "page": 32,
+    "pdf_page": 47
+  },
+  {
+    "title_ur": "جاسوس",
+    "title_ar": "جاسوس",
+    "title_en": "Jasus (Spy/Espionage)",
+    "title_roman_ur": "Jāsūs",
+    "page": 33,
+    "pdf_page": 48
+  },
+  {
+    "title_ur": "جَاف",
+    "title_ar": "جاف",
+    "title_en": "Jaf (Kurdish tribe)",
+    "title_roman_ur": "Jāf",
+    "page": 36,
+    "pdf_page": 51
+  },
+  {
+    "title_ur": "جاگِیر",
+    "title_ar": "جاكير",
+    "title_en": "Jagir",
+    "title_roman_ur": "Jāgīr",
+    "page": 37,
+    "pdf_page": 52
+  },
+  {
+    "title_ur": "جالُوت",
+    "title_ar": "جالوت",
+    "title_en": "Jalut (Goliath)",
+    "title_roman_ur": "Jālūt",
+    "page": 37,
+    "pdf_page": 52
+  },
+  {
+    "title_ur": "جالَور",
+    "title_ar": "جالور",
+    "title_en": "Jalor",
+    "title_roman_ur": "Jālor",
+    "page": 38,
+    "pdf_page": 53
+  },
+  {
+    "title_ur": "جالی",
+    "title_ar": "جالي",
+    "title_en": "Jali (see Jawali)",
+    "title_roman_ur": "Jālī",
+    "page": 40,
+    "pdf_page": 55
+  },
+  {
+    "title_ur": "جالِینُوس",
+    "title_ar": "جالينوس",
+    "title_en": "Galen (Jalinus)",
+    "title_roman_ur": "Jālīnūs",
+    "page": 40,
+    "pdf_page": 55
+  },
+  {
+    "title_ur": "جالیہ",
+    "title_ar": "جالية",
+    "title_en": "Jaliya (Arab Diaspora)",
+    "title_roman_ur": "Jāliya",
+    "page": 43,
+    "pdf_page": 58
+  },
+  {
+    "title_ur": "جام",
+    "title_ar": "جام",
+    "title_en": "Jam (Minaret of Jam)",
+    "title_roman_ur": "Jām",
+    "page": 46,
+    "pdf_page": 61
+  },
+  {
+    "title_ur": "جامد",
+    "title_ar": "جامد",
+    "title_en": "Jamid",
+    "title_roman_ur": "Jāmid",
+    "page": 47,
+    "pdf_page": 62
+  },
+  {
+    "title_ur": "الجامع",
+    "title_ar": "الجامع",
+    "title_en": "Al-Jami' (see Masjid)",
+    "title_roman_ur": "Al-Jāmi'",
+    "page": 47,
+    "pdf_page": 62
+  },
+  {
+    "title_ur": "جامعہ",
+    "title_ar": "جامعة",
+    "title_en": "Jami'a (University)",
+    "title_roman_ur": "Jāmi'a",
+    "page": 47,
+    "pdf_page": 62
+  },
+  {
+    "title_ur": "جَامَكِیَّہ",
+    "title_ar": "جامكية",
+    "title_en": "Jamakiyya (Stipend/Salary)",
+    "title_roman_ur": "Jāmakiyya",
+    "page": 57,
+    "pdf_page": 72
+  },
+  {
+    "title_ur": "جامی",
+    "title_ar": "جامي",
+    "title_en": "Jami (Mawlana Nur al-Din Abd al-Rahman)",
+    "title_roman_ur": "Jāmī",
+    "page": 58,
+    "pdf_page": 73
+  },
+  {
+    "title_ur": "جانباز",
+    "title_ar": "جانباز",
+    "title_en": "Janbaz (Acrobat/Soldier/Horse dealer)",
+    "title_roman_ur": "Jānbāz",
+    "page": 62,
+    "pdf_page": 77
+  },
+  {
+    "title_ur": "جانبَازان",
+    "title_ar": "جانبازان",
+    "title_en": "Janbazan (Ottoman military corps)",
+    "title_roman_ur": "Jānbāzān",
+    "page": 63,
+    "pdf_page": 78
+  },
+  {
+    "title_ur": "جَانْبُلاط",
+    "title_ar": "جانبلات",
+    "title_en": "Janbulat (Jumblatt)",
+    "title_roman_ur": "Jānbulāṭ",
+    "page": 64,
+    "pdf_page": 79
+  },
+  {
+    "title_ur": "جان جاناں",
+    "title_ar": "جان جانان",
+    "title_en": "Jan-i Janan (Mirza Mazhar)",
+    "title_roman_ur": "Jān Jānān",
+    "page": 66,
+    "pdf_page": 81
+  },
+  {
+    "title_ur": "جانْدار",
+    "title_ar": "جاندار",
+    "title_en": "Jandar (Royal Guard)",
+    "title_roman_ur": "Jāndār",
+    "page": 66,
+    "pdf_page": 81
+  },
+  {
+    "title_ur": "جان فِدا خاتُون",
+    "title_ar": "جان فدا خاتون",
+    "title_en": "Janfeda Khatun",
+    "title_roman_ur": "Jān Fidā Khātūn",
+    "page": 67,
+    "pdf_page": 82
+  },
+  {
+    "title_ur": "جانِیک",
+    "title_ar": "جانيك",
+    "title_en": "Janik (Canik)",
+    "title_roman_ur": "Jānīk",
+    "page": 67,
+    "pdf_page": 82
+  },
+  {
+    "title_ur": "جانِیکْلی حاجی علی پاشا",
+    "title_ar": "جانيكلي حاجي علي باشا",
+    "title_en": "Janikli Hajji Ali Pasha",
+    "title_roman_ur": "Jānīklī Ḥājī 'Alī Pāshā",
+    "page": 68,
+    "pdf_page": 83
+  },
+  {
+    "title_ur": "جانیہ",
+    "title_ar": "جانية",
+    "title_en": "Janids (Ashtarkhanid Dynasty)",
+    "title_roman_ur": "Jāniyya",
+    "page": 69,
+    "pdf_page": 84
+  },
+  {
+    "title_ur": "جاوا",
+    "title_ar": "جاوة",
+    "title_en": "Java",
+    "title_roman_ur": "Jāwā",
+    "page": 70,
+    "pdf_page": 85
+  },
+  {
+    "title_ur": "جاوی",
+    "title_ar": "جاوي",
+    "title_en": "Jawi (Southeast Asian Muslims in Mecca)",
+    "title_roman_ur": "Jāwī",
+    "page": 77,
+    "pdf_page": 92
+  },
+  {
+    "title_ur": "جاوید",
+    "title_ar": "جاويد",
+    "title_en": "Javid Bey (Mehmed Cavid)",
+    "title_roman_ur": "Jāwīd",
+    "page": 78,
+    "pdf_page": 93
+  },
+  {
+    "title_ur": "جاوِیدان",
+    "title_ar": "جاويدان",
+    "title_en": "Jawidan",
+    "title_roman_ur": "Jāwīdān",
+    "page": 79,
+    "pdf_page": 94
+  },
+  {
+    "title_ur": "جاہِدیَّہ",
+    "title_ar": "جاهدية",
+    "title_en": "Jahidiyya (Khalwatiyya)",
+    "title_roman_ur": "Jāhidiyya",
+    "page": 79,
+    "pdf_page": 94
+  },
+  {
+    "title_ur": "جاہل و عاقِل",
+    "title_ar": "جاهل وعاقل",
+    "title_en": "Jahil wa 'Aqil (Druze)",
+    "title_roman_ur": "Jāhil wa 'Āqil",
+    "page": 79,
+    "pdf_page": 94
+  },
+  {
+    "title_ur": "جاہِلِیَّۃ",
+    "title_ar": "الجاهلية",
+    "title_en": "Jahiliyya (Pre-Islamic Period)",
+    "title_roman_ur": "Jāhiliyya",
+    "page": 79,
+    "pdf_page": 94
+  },
+  {
+    "title_ur": "جِبال",
+    "title_ar": "الجبال",
+    "title_en": "Jibal (Media / Iraq-i Ajam)",
+    "title_roman_ur": "Jibāl",
+    "page": 81,
+    "pdf_page": 96
+  },
+  {
+    "title_ur": "الجبال",
+    "title_ar": "الجبال",
+    "title_en": "Al-Jibal (Gebalene)",
+    "title_roman_ur": "Al-Jibāl",
+    "page": 82,
+    "pdf_page": 97
+  },
+  {
+    "title_ur": "جبایہ",
+    "title_ar": "جباية",
+    "title_en": "Jibaya (Tax Collection)",
+    "title_roman_ur": "Jibāya",
+    "page": 83,
+    "pdf_page": 98
+  },
+  {
+    "title_ur": "الجبار",
+    "title_ar": "الجبار",
+    "title_en": "Al-Jabbar (Orion / Astronomy)",
+    "title_roman_ur": "Al-Jabbār",
+    "page": 83,
+    "pdf_page": 98
+  },
+  {
+    "title_ur": "الجُبّائی",
+    "title_ar": "الجبائي",
+    "title_en": "Al-Jubba'i (Abu Ali Muhammad)",
+    "title_roman_ur": "Al-Jubbā'ī",
+    "page": 83,
+    "pdf_page": 98
+  },
+  {
+    "title_ur": "جَبُل",
+    "title_ar": "جبل",
+    "title_en": "Jabul",
+    "title_roman_ur": "Jabul",
+    "page": 86,
+    "pdf_page": 101
+  },
+  {
+    "title_ur": "الجَبُّول",
+    "title_ar": "الجبول",
+    "title_en": "Al-Jabbul",
+    "title_roman_ur": "Al-Jabbūl",
+    "page": 87,
+    "pdf_page": 102
+  },
+  {
+    "title_ur": "جُبَّہ",
+    "title_ar": "جبة",
+    "title_en": "Jubba (see Libas)",
+    "title_roman_ur": "Jubba",
+    "page": 87,
+    "pdf_page": 102
+  },
+  {
+    "title_ur": "جَبْر",
+    "title_ar": "جبر",
+    "title_en": "Jabr (see Jabriyya)",
+    "title_roman_ur": "Jabr",
+    "page": 87,
+    "pdf_page": 102
+  },
+  {
+    "title_ur": "جبر بن القاسم",
+    "title_ar": "جبر بن القاسم",
+    "title_en": "Jabr ibn al-Qasim",
+    "title_roman_ur": "Jabr bin al-Qāsim",
+    "page": 87,
+    "pdf_page": 102
+  },
+  {
+    "title_ur": "الجَبر والمُقابلہ، علم",
+    "title_ar": "علم الجبر والمقابلة",
+    "title_en": "Al-Jabr wa al-Muqabala (Algebra)",
+    "title_roman_ur": "Al-Jabr wa al-Muqābala, 'Ilm",
+    "page": 87,
+    "pdf_page": 102
+  }
+]
