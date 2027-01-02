@@ -1,0 +1,56 @@
+{
+  "batch_id": "ARABIC_BOOKS_BATCH_02_OF_02",
+  "generated_at": "2027-01-01T13:08:04.259660+00:00",
+  "volumes": [
+    {
+      "slug": "mj-4708-musnad-al-humaidi-vol-02",
+      "mjbz_id": "4708",
+      "pdf_hint": "MUSNAD_AL_HUMAIDI_VOL_02.pdf",
+      "source_url": "https://drive.google.com/file/d/1KSAThzzlCtGaNFAs3sC4SH-H2r1HLcG1/view",
+      "est_pages": 575,
+      "actual_pages": 575,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-4658-musnad-al-shafi-tarteeb-sanjar-vol-01",
+      "mjbz_id": "4658",
+      "pdf_hint": "MUSNAD_AL_SHAFI_TARTEEB_SANJAR_VOL_01.pdf",
+      "source_url": "https://drive.google.com/file/d/1Wy1662HqirlnNy9YjlCrzLaO06GzLqxz/view",
+      "est_pages": 356,
+      "actual_pages": 356,
+      "edition_mismatch": false,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-4661-musnad-al-shafi-tarteeb-sanjar-vol-04",
+      "mjbz_id": "4661",
+      "pdf_hint": "MUSNAD_AL_SHAFI_TARTEEB_SANJAR_VOL_04.pdf",
+      "source_url": "https://drive.google.com/file/d/1BZ6QHNDJsofMctTMMtrnfpVHhoyj7rAp/view",
+      "est_pages": 278,
+      "actual_pages": 278,
+      "edition_mismatch": false,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-4699-musannaf-abdul-razzaq-al-saneani-vol-11",
+      "mjbz_id": "4699",
+      "pdf_hint": "MUSANNAF_ABDUL_RAZZAQ_AL_SANEANI_VOL_11.pdf",
+      "source_url": "https://drive.google.com/file/d/1lhCFMh1k6S4sOcGGDtawfNvF7bDYiq4s/view",
+      "est_pages": 500,
+      "actual_pages": 500,
+      "edition_mismatch": false,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-4700-musannaf-abdul-razzaq-al-saneani-vol-12",
+      "mjbz_id": "4700",
+      "pdf_hint": "MUSANNAF_ABDUL_RAZZAQ_AL_SANEANI_VOL_12.pdf",
+      "source_url": "https://drive.google.com/file/d/1LHxjByoidvfTwXB5X_tYcFllgJSTqce9/view",
+      "est_pages": 692,
+      "actual_pages": 692,
+      "edition_mismatch": false,
+      "status": "complete"
+    }
+  ]
+}

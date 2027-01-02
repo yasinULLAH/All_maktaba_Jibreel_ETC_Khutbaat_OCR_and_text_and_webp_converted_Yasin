@@ -1,0 +1,32 @@
+{
+  "generated_at": "2027-01-02T04:31:58.344594+00:00",
+  "category_slug": "10_arabic_books",
+  "totals": {
+    "books": 15,
+    "pages": 9068,
+    "text_pages": 8924,
+    "blank_pages": 144,
+    "blocked_pages": 0,
+    "chars": 12576477,
+    "toc_entries": 805,
+    "webp_files": 9068,
+    "webp_bytes": 686318274
+  },
+  "issues": {
+    "missing_book_json": 3
+  },
+  "issue_samples": [
+    {
+      "slug": "mj-4658-musnad-al-shafi-tarteeb-sanjar-vol-01",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-4661-musnad-al-shafi-tarteeb-sanjar-vol-04",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-4699-musannaf-abdul-razzaq-al-saneani-vol-11",
+      "issue": "missing_book_json"
+    }
+  ]
+}

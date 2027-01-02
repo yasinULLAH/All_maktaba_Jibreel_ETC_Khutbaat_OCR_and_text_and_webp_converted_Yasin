@@ -1,0 +1,136 @@
+{
+  "batch_id": "ARABIC_BOOKS_BATCH_01_OF_02",
+  "generated_at": "2027-01-01T12:51:18.504631+00:00",
+  "volumes": [
+    {
+      "slug": "mj-5172-safhaat-min-sabril-ulamaa-ala-shadaeidil-elm-wattahseel",
+      "mjbz_id": "5172",
+      "pdf_hint": "SAFHAAT_MIN_SABRIL_ULAMAA_ALA_SHADAEIDIL_ELM_WATTAHSEEL.pdf",
+      "source_url": "https://drive.google.com/file/d/1siU6SDbgRrDFJL8L-z10aPArWyWnjCIP/view",
+      "est_pages": 549,
+      "actual_pages": 549,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-4885-tareekh-e-tabri-arabic-vol-10",
+      "mjbz_id": "4885",
+      "pdf_hint": "TAREEKH_E_TABRI_ARABIC_VOL_10.pdf",
+      "source_url": "https://drive.google.com/file/d/1rMsI5nfYJg61D7H33--tUTf2q52afNeT/view",
+      "est_pages": 640,
+      "actual_pages": 640,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-5178-adillatul-hanafiyyah-minal-ahaadisil-nabaviyyah",
+      "mjbz_id": "5178",
+      "pdf_hint": "ADILLATUL_HANAFIYYAH_MINAL_AHAADISIL_NABAVIYYAH.pdf",
+      "source_url": "https://drive.google.com/file/d/19C5QCb-JvLaVmxJXjtx0tpoIf2RwNSm3/view",
+      "est_pages": 520,
+      "actual_pages": 520,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-5076-bohoos-fi-qazaya-fiqhiyah-mueasirah-al-vol-01-02",
+      "mjbz_id": "5076",
+      "pdf_hint": "BOHOOS_FI_QAZAYA_FIQHIYAH_MUEASIRAH_AL_VOL_01_02.pdf",
+      "source_url": "https://drive.google.com/file/d/1cJ8rLl5wRKezAWSgteYC6Fcke5NG0Xsa/view",
+      "est_pages": 756,
+      "actual_pages": 756,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-4551-al-asl-lil-shaibani-tabeu-qatar-vol-13",
+      "mjbz_id": "4551",
+      "pdf_hint": "AL_ASL_LIL_SHAIBANI_TABEU_QATAR_VOL_13.pdf",
+      "source_url": "https://drive.google.com/file/d/1i8GdIBw-MFnCIjqoAp-M20aYUTWOwwHy/view",
+      "est_pages": 424,
+      "actual_pages": 424,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-4575-al-tambehu-ala-mushkilaatil-hidaya-vol-01",
+      "mjbz_id": "4575",
+      "pdf_hint": "AL_TAMBEHU_ALA_MUSHKILAATIL_HIDAYA_VOL_01.pdf",
+      "source_url": "https://drive.google.com/file/d/11tz-E5NgmhPDMeExrTGKFmJJ9gBlW1LD/view",
+      "est_pages": 511,
+      "actual_pages": 511,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-4746-fiqh-ul-boyu-vol-01",
+      "mjbz_id": "4746",
+      "pdf_hint": "FIQH_UL_BOYU_VOL_01.pdf",
+      "source_url": "https://drive.google.com/file/d/1U07cjT0CZxujD-gW60MmycIvtAu1gHba/view",
+      "est_pages": 625,
+      "actual_pages": 625,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-4747-fiqh-ul-boyu-vol-02",
+      "mjbz_id": "4747",
+      "pdf_hint": "FIQH_UL_BOYU_VOL_02.pdf",
+      "source_url": "https://drive.google.com/file/d/1PwWrUAKF7teE2uHfVe7o_sUq_xPyrXIb/view",
+      "est_pages": 641,
+      "actual_pages": 641,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-4652-al-jameu-li-ibn-e-wahab-taba-mustafa-abul-khair",
+      "mjbz_id": "4652",
+      "pdf_hint": "AL_JAMEU_LI_IBN_E_WAHAB_TABA_MUSTAFA_ABUL_KHAIR.pdf",
+      "source_url": "https://drive.google.com/file/d/1O3aj7AVO6lmZse83ezBw9lHghIvjUkd_/view",
+      "est_pages": 880,
+      "actual_pages": 880,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-4713-al-tahoor-lil-qasim-bin-salam",
+      "mjbz_id": "4713",
+      "pdf_hint": "AL_TAHOOR_LIL_QASIM_BIN_SALAM.pdf",
+      "source_url": "https://drive.google.com/file/d/13LAEWo5QFnHP2grE1OSHmJ7WmTI7rSFN/view",
+      "est_pages": 453,
+      "actual_pages": 453,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-4649-al-aasaar-li-muhammad-bin-al-hasan-vol-01",
+      "mjbz_id": "4649",
+      "pdf_hint": "AL_AASAAR_LI_MUHAMMAD_BIN_AL_HASAN_VOL_01.pdf",
+      "source_url": "https://drive.google.com/file/d/1nTurCsxUPyGg3jgjKvbC20UPIVoR5crg/view",
+      "est_pages": 713,
+      "actual_pages": 713,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-4650-al-aasaar-li-muhammad-bin-al-hasan-vol-02",
+      "mjbz_id": "4650",
+      "pdf_hint": "AL_AASAAR_LI_MUHAMMAD_BIN_AL_HASAN_VOL_02.pdf",
+      "source_url": "https://drive.google.com/file/d/1ULQ4ZcmobEfBeQKp4M5IolyKbCJ8Qdh3/view",
+      "est_pages": 348,
+      "actual_pages": 348,
+      "edition_mismatch": false,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-4656-musnad-abi-dawood-al-tayalasi-vol-04",
+      "mjbz_id": "4656",
+      "pdf_hint": "MUSNAD_ABI_DAWOOD_AL_TAYALASI_VOL_04.pdf",
+      "source_url": "https://drive.google.com/file/d/1QX31mqIB-3pE3gHQPRd7Cu6NDJz5uYHL/view",
+      "est_pages": 741,
+      "actual_pages": 741,
+      "edition_mismatch": false,
+      "status": "complete"
+    }
+  ]
+}
