@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "ADAB_LANGUAGE_BATCH_03_OF_04",
+  "category_code": "08_adab_language",
+  "category_label": "اردو/انسائیکلوپیڈیا",
+  "generated_at": "2027-01-01T11:54:07Z",
+  "google_drive": {
+    "root_folder_id": "1uVrkn8ZRGAoTtXalJwWy8nJuhSd3H8C1",
+    "root_folder_url": "https://drive.google.com/drive/folders/1uVrkn8ZRGAoTtXalJwWy8nJuhSd3H8C1",
+    "text_json_folder_id": "1pQKqBgISPwN4BVVYpRgayXTnf0_DJimq",
+    "text_json_folder_url": "https://drive.google.com/drive/folders/1pQKqBgISPwN4BVVYpRgayXTnf0_DJimq",
+    "webp_folder_id": "1jXpp_wAjTzW8xz0ZhuYMTVaiphMcP82j",
+    "webp_folder_url": "https://drive.google.com/drive/folders/1jXpp_wAjTzW8xz0ZhuYMTVaiphMcP82j"
+  },
+  "summary": {
+    "total_books": 8,
+    "total_pages": 7666,
+    "total_text_pages": 7657,
+    "total_blank_pages": 9,
+    "total_chars": 21678256,
+    "total_toc_entries": 1031,
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "webp_archive": {
+    "naming_pattern": "books_adab_language_batch_03_of_04_webps_partNNN.zip",
+    "total_parts": 163,
+    "part_range": "part001.zip - part163.zip",
+    "volume_ranges": {
+      "vols_3_4_5": "part001 - part060 (60 parts)",
+      "vol_6": "part061 - part083 (23 parts)",
+      "vol_7": "part084 - part106 (23 parts)",
+      "vol_8": "part107 - part129 (23 parts)",
+      "vol_9": "part130 - part143 (14 parts)",
+      "mukhtasar": "part144 - part163 (20 parts)"
+    }
+  },
+  "text_json_archive": {
+    "total_parts": 4,
+    "parts": [
+      {
+        "filename": "books_adab_language_batch_03_of_04_text_and_json_part01.zip",
+        "bytes": 6054670,
+        "mb": 5.77,
+        "sha256": "62a8735fea4f7ed6f59eb547c22d2462763ef894b9d9de6aa43b8bd814f81adc",
+        "books": [
+          "mj-3286-urdu-daira-maarif-e-islamiah-vol-03",
+          "mj-3287-urdu-daira-maarif-e-islamiah-vol-04"
+        ],
+        "includes_manifests": true,
+        "testzip_ok": true
+      },
+      {
+        "filename": "books_adab_language_batch_03_of_04_text_and_json_part02.zip",
+        "bytes": 5101261,
+        "mb": 4.86,
+        "sha256": "7599c452afe95723dea4239f6150840f5f3cf2247dde19262ad0d72f71951147",
+        "books": [
+          "mj-3291-urdu-daira-maarif-e-islamiah-vol-05",
+          "mj-3292-urdu-daira-maarif-e-islamiah-vol-06"
+        ],
+        "includes_manifests": false,
+        "testzip_ok": true
+      },
+      {
+        "filename": "books_adab_language_batch_03_of_04_text_and_json_part03.zip",
+        "bytes": 6086786,
+        "mb": 5.8,
+        "sha256": "7a68ef0d38661e3fdfd7def9399737f3c4c7fe0dfad9a2432fc05e2e5a6513f1",
+        "books": [
+          "mj-3293-urdu-daira-maarif-e-islamiah-vol-07",
+          "mj-3294-urdu-daira-maarif-e-islamiah-vol-08"
+        ],
+        "includes_manifests": false,
+        "testzip_ok": true
+      },
+      {
+        "filename": "books_adab_language_batch_03_of_04_text_and_json_part04.zip",
+        "bytes": 5119338,
+        "mb": 4.88,
+        "sha256": "9ac0f63def84cabdc41571c09ba66ab262b7327a5d04175e4ae35b0ad106f61a",
+        "books": [
+          "mj-3295-urdu-daira-maarif-e-islamiah-vol-09",
+          "mj-3288-urdu-daira-maarif-e-islamiah-mukhtasar"
+        ],
+        "includes_manifests": false,
+        "testzip_ok": true
+      }
+    ]
+  },
+  "standalone_manifests": [
+    "adab_language_batch_03_of_04_catalog.json",
+    "adab_language_batch_03_of_04_toc.json",
+    "cover_thumbs.json",
+    "account_manifest.json",
+    "audit_report.json"
+  ]
+}

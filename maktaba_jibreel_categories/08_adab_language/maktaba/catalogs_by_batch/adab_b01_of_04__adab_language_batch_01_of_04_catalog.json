@@ -1,0 +1,627 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "ADAB_LANGUAGE_BATCH_01_OF_04",
+  "category": "08_adab_language",
+  "category_urdu": "زبان و ادب",
+  "category_english": "Adab & Language",
+  "generated_at": "2027-01-01T10:17:03.327590+00:00",
+  "summary": {
+    "books_total": 10,
+    "books_complete": 8,
+    "books_partial_recovered": 2,
+    "pages_total": 8157,
+    "text_pages_total": 8105,
+    "blank_pages_total": 31,
+    "blocked_pages_total": 21,
+    "text_char_total": 23129235,
+    "toc_entries_total": 628,
+    "webp_parts_total": 206,
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "books": [
+    {
+      "slug": "mj-3284-urdu-daira-maarif-e-islamiah-vol-01",
+      "mjbz_id": "3284",
+      "series": "اردو دائرہ معارف اسلامیہ",
+      "vol_num": 1,
+      "title_urdu": "اردو دائرہ معارف اسلامیہ (جلد 1: آئین — اجوف)",
+      "title_english": "Urdu Encyclopaedia of Islam (Vol. 1: Ain - Ajwaf)",
+      "title_arabic": "دائرة المعارف الاسلامية الاردية (المجلد 1: آيين - أجوف)",
+      "title_roman_urdu": "Urdu Daira-e-Maarif-e-Islamia (Jild 1: Aain - Ajwaf)",
+      "author_urdu": "دانش گاہ پنجاب لاہور پاکستان",
+      "author_english": "University of the Punjab, Lahore, Pakistan",
+      "honorific_status": "unknown",
+      "publisher": "Danishgah-e-Punjab (University of the Punjab), Lahore",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-3284-urdu-daira-maarif-e-islamiah-vol-01",
+      "page_count": 1036,
+      "text_pages_count": 1035,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        1036
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2892540,
+      "toc_count": 52,
+      "page_offset": 13,
+      "total_webp_bytes": 133816502,
+      "webp_parts_count": 26,
+      "source_url": "https://drive.google.com/file/d/1wS36VabMJzIJ_V1Cq4UD-ZXmUN2oo81i/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 2,
+          "snippet": "اردو\nدائرۂ معارفِ اسلامِیّہ\nزیرِ اہتمامِ\nدانش گاہِ پنجاب، لاہور\nجلد ۱\n(آئین — اَجْوَف)\n۱۳۸۴ھ / ۱۹۶۴ء\nطبع اوّل\n(نقش ثانی)"
+        },
+        {
+          "page_number": 260,
+          "snippet": "آمو دریا ۲۴۹ آمو دریا\n\nکے زمانے میں (۸۴۰ء کے قریب) اُوست یورت Ust-Yurt (Usturt) کی گرمائی خیمہ گاہوں میں بھی آباد تھے۔ اس سے یہ نتیجہ نکالا جا سکتا ہے کہ سٹرابو Strabo (XI: ۵۱۱) نے جن قوموں کا نام Ἄσιοι اور Πασιάνοι یا Πασιάκαί کی شکل میں لکھا ہے وہ یہی آس اور پچنک لوگ تھے، جن کے نام ذرا سے بدلے ہوئ"
+        },
+        {
+          "page_number": 518,
+          "snippet": "ابن خلدون | ۵۰۵ | ابن خلدون\n\nاس کے لیے متعدّد عربی قبائل کی حمایت حاصل کر لی اور علاوہ ازیں تونس کے بادشاہ ابو اسحق اور اس کے بیٹے اور جانشین خالد کے ساتھ اس کا اتّحاد کرا دیا ۔ اس کے بعد وہ خود بھی تِلمسان چلا گیا اور تھوڑے ہی عرصے بعد جب بدقسمت ابو حَمُّو کو مرینی سلطان عبدالعزیز نے دارالسلطنت سے "
+        },
+        {
+          "page_number": 777,
+          "snippet": "ابو تمام    ۷۶۴    ابو تمام\n\nاستعمال کرنے کا شوق ہے، جنہیں سمجھنے میں عرب شرح نگاروں کو بڑی محنت کرنا پڑی۔ وہ مجرد تصورات کو بدذوقی سے مجسم صورت میں پیش کرتا ہے اور مصنوعی، دور از کار اور غیر دلنشین استعارے استعمال کرتا ہے، جو متعدّد اشعار میں اکثر مسلسل چلتے جاتے ہیں اور پڑھنے والے کو پریشان کرتے ہ"
+        },
+        {
+          "page_number": 1035,
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. I\n(Ā'in — Adjwaf)\n1384 / 1964\n(Reprinted : 1400/1980)"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3296-urdu-daira-maarif-e-islamiah-vol-10",
+      "mjbz_id": "3296",
+      "series": "اردو دائرہ معارف اسلامیہ",
+      "vol_num": 10,
+      "title_urdu": "اردو دائرہ معارف اسلامیہ (جلد دہم)",
+      "title_english": "Urdu Encyclopaedia of Islam (Vol. 10)",
+      "title_arabic": "دائرة المعارف الاسلامية الاردية (المجلد العاشر)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah (Jild 10)",
+      "author_urdu": "دانش گاہ پنجاب لاہور پاکستان",
+      "author_english": "University of the Punjab, Lahore, Pakistan",
+      "honorific_status": "unknown",
+      "publisher": "Danishgah Punjab, Lahore",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-3296-urdu-daira-maarif-e-islamiah-vol-10",
+      "page_count": 885,
+      "text_pages_count": 882,
+      "blank_pages_count": 3,
+      "blank_pages": [
+        147,
+        462,
+        742
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2380639,
+      "toc_count": 56,
+      "page_offset": 13,
+      "total_webp_bytes": 112504942,
+      "webp_parts_count": 22,
+      "source_url": "https://drive.google.com/file/d/1f-eiKcAWT08SOT5nizcaHYU6y-1E8liD/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 2,
+          "snippet": "اختصارات و رموز وغیرہ\nاختصارات\n(ا)\nکتب عربی و فارسی و ترکی وغیرہ اور ان کے تراجم اور بعض مخطوطات جن کے حوالے اس کتاب میں بکثرت آئے ہیں\n\nوو، لائڈن ۱ یا ۲ = انسائیکلوپیڈیا او اسلام، انگریزی، بار اول یا دوم، لائڈن۔\nوو، ت = انسائیکلوپیڈیا او اسلام، ترکی۔\nوو، ع = دائرة المعارف الاسلامية (= انسائیکلوپیڈیا"
+        },
+        {
+          "page_number": 223,
+          "snippet": "۲۰۹\nرجم\nقرآنِ مجید کی آیت الزَّانِیَۃُ وَ الزَّانِیْ فَاجْلِدُوْا کُلَّ وَاحِدٍ مِّنْھُمَا مِائَۃَ جَلْدَۃٍ (۲۴ [النور] : ۲؛ یعنی زنا کرنے والی عورت اور زنا کرنے والے مرد میں سے ہر ایک کو سو کوڑے لگاؤ) میں جو حکم مذکور ہے وہ مذکورہ احادیث متواترہ کی بنا پر باجماع صرف غیر شادی شدہ زانی کا حکم ہے اور "
+        },
+        {
+          "page_number": 443,
+          "snippet": "ریاست ۴۱۹ ریاست\nایک مثالی سلطان قرار دے کر اقتدار اور ریاست کو فرد واحد میں مرکوز کر دیتا ہے اور دور اکبری میں ابوالفضل کے الفاظ میں شاہنشاہ وقت ”گیہان خدیو“ قرار پاتا ہے .\nان درباری تصانیف کے پہلو بہ پہلو، دینی اور روحانی ادب میں ریاست کا پاکیزہ اور برتر تصور بھی ملتا ہے ۔ شاہ ولی اللہ دہلوی (حجۃ ا"
+        },
+        {
+          "page_number": 664,
+          "snippet": "سامری ادب ۶۴۰ سامری ادب\nجاتا ہے ۔ چونکہ بیٹا، صدقہ، ۱۲۲۳ء کے فوراً بعد فوت ہو گیا تھا، اس لیے باپ منجا کا زمانۂ عروج یقیناً ۱۱۵۰ء کے لگ بھگ ہو گا ۔ اس کی سب سے اہم کتاب ”سامریوں اور یہودیوں کے درمیان مسائل اختلاف، سوالات اور جوابات“ بھی ایک ضخیم کتاب پر مشتمل ہیں، جس کا قدیم ترین معلوم نسخہ چودہویں "
+        },
+        {
+          "page_number": 885,
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. X\n\nḌ—Sarūrī\n(1393/1973)"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3980-urdu-daira-maarif-e-islamiah-vol-11",
+      "mjbz_id": "3980",
+      "series": "اردو دائرہ معارف اسلامیہ",
+      "vol_num": 11,
+      "title_urdu": "اردو دائرہ معارف اسلامیہ جلد 11",
+      "title_english": "اردو دائرہ معارف اسلامیہ جلد 11",
+      "title_arabic": "اردو دائرہ معارف اسلامیہ جلد 11",
+      "title_roman_urdu": "mj-3980-urdu-daira-maarif-e-islamiah-vol-11",
+      "author_urdu": "دانش گاہ پنجاب لاہور پاکستان",
+      "author_english": "University of the Punjab, Lahore, Pakistan",
+      "honorific_status": "unknown",
+      "publisher": "دانش گاہ پنجاب لاہور پاکستان",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-3980-urdu-daira-maarif-e-islamiah-vol-11",
+      "page_count": 946,
+      "text_pages_count": 945,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        147
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2617515,
+      "toc_count": 74,
+      "page_offset": 15,
+      "total_webp_bytes": 125193662,
+      "webp_parts_count": 25,
+      "source_url": "https://drive.google.com/file/d/1l6B6sVZSrlxzEryGsmi_81BRi4FHFob3/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 2,
+          "snippet": "اردو\nدائرۂ معارفِ اسلامیہ\nزیرِ اہتمام\nدانش گاہِ پنجاب، لاہور\n\nجلد ۱۱\n(السری بن الحکم — شیاد حمزہ)\n۱۳۹۵ھ/۱۹۷۵ء\nطبع اول"
+        },
+        {
+          "page_number": 239,
+          "snippet": "سلیمان اول ۲۲۳ سلیمان اول\n\nنامہ و پیام، کروشیا (Croatia)، سلاوونیا اور دلماشیا (Dalmatia) میں گوریلا جنگ (بالخصوص بوسنیا کے پاشا کے کارہاے نمایاں گو وہ Jaice کے شہر کو مسخّر کرنے میں ناکام رہا) اور دارالخلافہ میں ینی چریوں کی بغاوت، یہ تمام باتیں بھی ایک عظیم فوجی مہم کا پیش خیمہ تھیں ۔ اپریل ۱۵۲۶ء "
+        },
+        {
+          "page_number": 475,
+          "snippet": "سوکارنو، احمد | ۴۵۹ | سوکارنو، احمد\n\nکا نعرہ بلند کیا۔ تھوڑے ہی عرصے میں وہ صف اول کے سیاسی رہنماؤں میں شمار ہونے لگے۔ چونکہ وہ انڈونیشیا کی کامل آزادی اور ولندیزیوں سے مکمل عدم تعاون کے حامی تھے، اس لیے ان کے اثر و رسوخ سے خائف ہو کر دسمبر ۱۹۲۹ء میں انہیں دو سال قید کی سزا دی گئی۔ اس اثنا میں محمد "
+        },
+        {
+          "page_number": 710,
+          "snippet": "۶۹۳\nشرک\n\nزندہ اور مرحوم بزرگانِ امت بھی اس میں شامل کر لیے گئے اور اس پر بڑی شدید اور سخت بحثیں ہوئیں، جو بعض اوقات پھیل کر تحریکیں بن جاتی رہیں۔ چنانچہ محمد بن عبدالوہاب نجدی کی تحریک عرب میں، سید احمد بریلوی اور شاہ اسمعیل شہید وغیرہ کی تحریک ہندوستان میں اسی نوعیت کی تھی . . .، اور چونکہ یہ اصولا"
+        },
+        {
+          "page_number": 946,
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. XI\n\n(AL-SARĪ B. AL-ḤAKAM—SHAYYĀD ḤAMZA)\n\n1395/1975"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3981-urdu-daira-maarif-e-islamiah-vol-12",
+      "mjbz_id": "3981",
+      "series": "اردو دائرہ معارف اسلامیہ",
+      "vol_num": 12,
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ، جلد ۱۲ (ص — العجلی)",
+      "title_english": "Urdu Encyclopaedia of Islam, Vol. XII (Sad - Al-Ijli)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية، المجلد الثاني عشر (ص - العجلي)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah, Jild 12 (Sad - Al-Ijli)",
+      "author_urdu": "دانش گاہ پنجاب لاہور پاکستان",
+      "author_english": "University of the Punjab, Lahore, Pakistan",
+      "honorific_status": "unknown",
+      "publisher": "University of the Panjab, Lahore (1393 AH / 1973 CE)",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-3981-urdu-daira-maarif-e-islamiah-vol-12",
+      "page_count": 1068,
+      "text_pages_count": 1065,
+      "blank_pages_count": 3,
+      "blank_pages": [
+        147,
+        376,
+        660
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2852579,
+      "toc_count": 76,
+      "page_offset": 15,
+      "total_webp_bytes": 136787992,
+      "webp_parts_count": 27,
+      "source_url": "https://drive.google.com/file/d/1JrK1Hk_crAfYR8vXnRyl4LggMkS_hwEQ/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 2,
+          "snippet": "اردو\nدائرۂ معارفِ اسلامیہ\n\nزیرِ اہتمامِ\nدانش گاہِ پنجاب، لاہور\n\nUNIVERSITY OF THE PUNJAB\n\nجلد ۱۲\n\n(ص — العِجْلی)\n۱۳۹۳ھ / ۱۹۷۳ء\nطبع اول"
+        },
+        {
+          "page_number": 269,
+          "snippet": "الصولی ۲۵۳ صوم\nکتاب الانساب، سلسلۂ یادگار گب، ورق ۳۵۷؛ (۳) ابن الانباری: نزهة الالباء، قاہرہ ۱۹۲۲ء، ص ۳۴۳ تا ۳۴۵؛ (۴) ابن خلکان: وفیات الاعیان، طبع وستنفلٹ، عدد ۶۵۹، ص ۵۱ تا ۵۵ = ترجمہ از ڈیسالان، ۳: ۶۸ تا ۷۳؛ (۵) العینی: عِقْد الجُمَان، ایشیاٹک میوزیم، عدد ۴۷۷، ۳: ورق ۱۴ تا ۱۵؛ (۶) حاجی خلیفہ: کشف "
+        },
+        {
+          "page_number": 536,
+          "snippet": "طلاق — ۵۱۲ — طلاق\n\nباقی کنایات میں حالت کے لحاظ سے تقسیم ھے؛ بعض حالات میں نیت کا اعتبار ھے اور بعض میں نہیں (تفصیل کے لیے دیکھیے کتاب الفقہ علی المذاھب الاربعۃ، مطبوعۂ قاہرہ، ۴ : ۳۲۱، مبحث کنایات الطلاق، حاشیہ ۱ ببعد)۔ اشارات و کنایاتِ خفیہ کی صورت میں متکلم کی نیت ہی فیصلہ کن امر سمجھا جاتا ھے۔ ما"
+        },
+        {
+          "page_number": 802,
+          "snippet": "عبداللہ بن خازم | ۷۸۰ | عبداللہ بن رواحہ\n\nبصرے میں ولایت کے دوسرے دور (۴۱ھ/۶۶۱ء) میں قیس بن الہَیْثَم السُّلَمی کو خراسان پر مأمور کیا گیا اور عبداللہ بن خازم اور عبدالرَّحْمٰن بن سَمُرہ کو بھیجا گیا کہ وہ بلخ اور سجستان کو از سر نو فتح کریں۔ جب قیس ہیاطلہ قوم (Ephthalite) کی بغاوت کو، جو اس کی صوبے"
+        },
+        {
+          "page_number": 1068,
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. XII\n\n(S — Al-ʻIdjlī)\n1393/1973"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3982-urdu-daira-maarif-e-islamiah-vol-13",
+      "mjbz_id": "3982",
+      "series": "اردو دائرہ معارف اسلامیہ",
+      "vol_num": 13,
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ، جلد ۱۳ (عجم — علم)",
+      "title_english": "Urdu Encyclopaedia of Islam, Vol. XIII ('Adjam - 'Ilm)",
+      "title_arabic": "دائرة المعارف الإسلامية بالأردية، المجلد الثالث عشر (عجم - علم)",
+      "title_roman_urdu": "Urdu Daira-i-Maarif-i-Islamiyah, Jild 13 (Ajam - Ilm)",
+      "author_urdu": "دانش گاہ پنجاب لاہور پاکستان",
+      "author_english": "University of the Punjab, Lahore, Pakistan",
+      "honorific_status": "unknown",
+      "publisher": "Danishgah-i-Panjab (University of the Panjab), Lahore, 1396 AH / 1976 CE (1st ed.)",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-3982-urdu-daira-maarif-e-islamiah-vol-13",
+      "page_count": 527,
+      "text_pages_count": 526,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        147
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1407252,
+      "toc_count": 55,
+      "page_offset": 7,
+      "total_webp_bytes": 66599602,
+      "webp_parts_count": 13,
+      "source_url": "https://drive.google.com/file/d/1YdAfgrofpYPvUpNelsZ_IVKBxm6kpWX4/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 2,
+          "snippet": "اردو\nدائرۂ معارفِ اسلامیہ\n\nزیرِ اہتمامِ\nدانش گاہِ پنجاب، لاہور\n\nجلد ۱۳\n(عجم — علم)\n۱۳۹۶ھ / ۱۹۷۶ء\nطبع اول"
+        },
+        {
+          "page_number": 133,
+          "snippet": "العرب | ۱۲۶ | العرب\nبنو ہلال [رك بہ ہلال] کا افریقیہ پر حملہ\nعربوں کی نقل مکانی کا پہلا مرحلہ تھا ۔ یہ نقل\nمکانی نووارد ہونے کے باعث اور بربرستان میں ان\nکے تاریخ ساز کردار کی بدولت، اسلامی فتح اور\nاس کے نتائج سے یکسر مختلف ہے ۔ اس حادثے کا\nابتدائی سبب یہ تھا کہ پانچویں صدی عیسوی میں\nبنو صنہاجہ کی بن"
+        },
+        {
+          "page_number": 265,
+          "snippet": "عرس ۲۵۷\n\nindigenes de la Berberie Orientale، پیرس ۱۹۱۳ء، ۱ : ۵۷۵ تا ۵۸۶؛ (۵) W. Marçais و عبدالرحمٰن گوئیگا : Textes arabes de Takrouna، پیرس ۱۹۲۵ء، ۱ : ۲۵۵ ببعد، ۳۸۱ ببعد؛ (۶) W. Reitz : Bei Berbern und Beduinen، Stuttgart ۱۹۲۶ء، ص ۱۳۲ ببعد ۔\n\n(۹) برائے الجزائر : (۱) Haëdo (سولہویں صدی عیسوی) : Top"
+        },
+        {
+          "page_number": 396,
+          "snippet": "عظمت اللہ خان — ۳۸۸ — عظمت اللہ خان\n\nنقوش اولین انہیں انگریز شعرا کے کلام اور ہندی عروض میں نظر آئے تھے۔ ان کی رائے میں اردو شاعروں کو انگریزوں کی طرح اپنے سانچے اپنے اپنے خیالات کی مناسبت سے تیار کرنے چاہئیں، اور اردو عروض کی بنیاد مطالعے اور تجربے کے بعد ہندی پنگل پر رکھنا چاہیے۔ عربی کی جو بحریں "
+        },
+        {
+          "page_number": 527,
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. XIII\n\n(‘Adjam — ‘Ilm)\n1396/1976"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3983-urdu-daira-maarif-e-islamiah-vol-14-1",
+      "mjbz_id": "3983",
+      "series": "اردو دائرہ معارف اسلامیہ",
+      "vol_num": 14,
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ (جلد ۱/۱۴: علم — علماء)",
+      "title_english": "Urdu Encyclopaedia of Islam (Vol. XIV/I: Ilm - Ulama)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية (المجلد ١٤/١: علم - علماء)",
+      "title_roman_urdu": "Urdu Daira-e-Maarif-e-Islamiah (Jild 14/1: Ilm - Ulama)",
+      "author_urdu": "دانش گاہ پنجاب لاہور پاکستان",
+      "author_english": "University of the Punjab, Lahore, Pakistan",
+      "honorific_status": "unknown",
+      "publisher": "University of the Punjab, Lahore",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-3983-urdu-daira-maarif-e-islamiah-vol-14-1",
+      "page_count": 533,
+      "text_pages_count": 532,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        147
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1451569,
+      "toc_count": 55,
+      "page_offset": 7,
+      "total_webp_bytes": 67869092,
+      "webp_parts_count": 14,
+      "source_url": "https://drive.google.com/file/d/1U4fxexed7IIpMMtbodZ7xH-7ulQn9qrZ/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 2,
+          "snippet": "اردو\nدائرۂ معارفِ اسلامیہ\nزیرِ اہتمامِ\nدانش گاہِ پنجاب، لاہور\nجلد ۱/۱۴\n(علم — علماء)\n۱۴۰۰ھ/۱۹۸۰ء\nطبع اوّل"
+        },
+        {
+          "page_number": 134,
+          "snippet": "علم (علم تصوف) | ۱۲۷ | علم (علم تصوف)\n\nقدیم کتابوں میں تاج الاسلام ابوبکر محمد الکلاباذی (م ۳۸۰ھ/۹۹۰ء) کی کتاب التعرّف لمذہب اہل التصوف بھی قابل توجہ ہے - اس کتاب میں ایجاز و اختصار سے کام لیا گیا ہے اور مختصر جملوں میں صوفیہ کے علوم اور ان کے آداب و مسائل کا تعارف کرایا گیا ہے - کتاب کے نام میں تعر"
+        },
+        {
+          "page_number": 268,
+          "snippet": "علم (منطق) ۲۶۰ علم (منطق)\nعلی بن عمر الکاتبی القزوینی (م ۶۷۵ھ / ۱۲۷۷ء؛ تلمیذ نصیر الدین الطوسی) : حکمة العین، (۱۰) جامع الدقائق فی کشف الحقائق اور (۱۱) الرسالة الشمسیة فی القواعد المنطقیة ۔ الرسالة الشمسیة پر شروح اور حواشی لکھنے والوں میں قطب الدین محمود بن الرازی التحتانی (م ۷۶۶ھ / ۱۳۶۴ء) اور سید "
+        },
+        {
+          "page_number": 401,
+          "snippet": "۳۹۳\nعلم (معاشیات) | علم (معاشیات)\n\nحلال و حرام کے منافی ہے ۔ حلال و حرام کا یہ تصور مغربی معاشیات میں سرے سے عنقا ہے ۔ وہاں پر انسان اپنے تمام معاملات میں خود مختار ہے اور کسی بالائی ضابطے کو اس کی آزادی سلب کرنے کا کوئی حق نہیں، الا یہ کہ وہ کسی دوسرے انسان کی آزادی پر تصرف کر رہا ہو ۔ مادی زندگی ک"
+        },
+        {
+          "page_number": 533,
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. XIV/I\n( 'Ilm — 'Ulamā )\n1400 / 1980"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3984-urdu-daira-maarif-e-islamiah-vol-14-2",
+      "mjbz_id": "3984",
+      "series": "اردو دائرہ معارف اسلامیہ",
+      "vol_num": 14,
+      "title_urdu": "اردو دائرہ معارف اسلامیہ، جلد ۱۴/۲ (علمدار — غیلان بن مسلم)",
+      "title_english": "Urdu Encyclopaedia of Islam, Vol. XIV/2 (Alamdar - Ghailan b. Muslim)",
+      "title_arabic": "دائرة المعارف الاسلامية الاردية، المجلد الرابع عشر / القسم الثاني",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah, Jild 14/2 (Alamdar - Ghaylan bin Muslim)",
+      "author_urdu": "دانش گاہ پنجاب لاہور پاکستان",
+      "author_english": "University of the Punjab, Lahore, Pakistan",
+      "honorific_status": "unknown",
+      "publisher": "The University of the Panjab, Lahore (1402 AH / 1982 CE)",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-3984-urdu-daira-maarif-e-islamiah-vol-14-2",
+      "page_count": 647,
+      "text_pages_count": 646,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        147
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1750383,
+      "toc_count": 72,
+      "page_offset": 7,
+      "total_webp_bytes": 81673166,
+      "webp_parts_count": 16,
+      "source_url": "https://drive.google.com/file/d/16b3-NQOwko_vN_UWK6MrBTjTQ7zbr5IU/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 2,
+          "snippet": "اردو\nدائرۂ معارفِ اسلامیہ\nزیرِ اہتمامِ\nدانش گاہِ پنجاب، لاہور\n\nجلد ۱۴/۲\n(علمدار — غیلان بن مسلم)\n۱۴۰۲ھ / ۱۹۸۲ء\nطبع اول"
+        },
+        {
+          "page_number": 164,
+          "snippet": "علی گڑھ\n۱۵۶\nعلی گڑھ تحریک\n\nانجینئرنگ کالج اور میڈیکل کالج قائم ہیں ۔ تقسیم بر صغیر کے بعد سے یونیورسٹی کے دستور میں جو تبدیلیاں ہوئی ہیں، ان کی وجہ سے یونیورسٹی کی آزاد اسلامی حیثیت متأثر ہوئی ہے اور حکومت کا عمل دخل بڑھ گیا ہے اور اس میں غیر مسلم طلبہ اور اساتذہ کی تعداد رفتہ رفتہ بڑھ گئی ہے ۔ علی "
+        },
+        {
+          "page_number": 325,
+          "snippet": "عنصری | ۳۱۷ | عنصری\n\nکو غیر یقینی بنا دیتی ھے، یہ ھے کہ مثنوی کے دونوں اہم کرداروں کے نام عربی میں ہیں، جس کا ادراک P. Horn کو پہلے ہی ھو گیا تھا (Gesch d Pers. Litt.، ص ۱۷۸) .\n(ب) دیوان : عنصری کے دیوان میں حسب توقع زیادہ تر (سلطان) محمود غزنوی، اس کے بھائی (ملک) نصر اور محمود کے فرزند (سلطان) مسعو"
+        },
+        {
+          "page_number": 486,
+          "snippet": "غزال\n۴۷۹\nالغزال\n\n۲۰ : ۵۶ : [الواقعہ] ۲۲) ۔\nغزال (آہو) کے خوبصورت بیان کے جوش میں یہ افسوس ناک امر بھی ملحوظ خاطر رھے کہ اسلحہ اور جدید گاڑیوں کے بے محابا استعمال سے ان خوبصورت حیوانات کی تعداد اسلامی ممالک میں روز بروز کم ہوتی جا رھی ھے ۔ اگر غزال کے تحفظ کے لئے مؤثر اقدامات نہ کیے گئے تو اس کی نسل "
+        },
+        {
+          "page_number": 647,
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. XIV/2\n('Alamdār — Ghailān b. Muslim)\n1402 / 1982"
+        }
+      ]
+    },
+    {
+      "slug": "mj-4063-urdu-daira-maarif-e-islamiah-vol-15",
+      "mjbz_id": "4063",
+      "series": "اردو دائرہ معارف اسلامیہ",
+      "vol_num": 15,
+      "title_urdu": "اردو دائرہ معارف اسلامیہ (جلد ۱۵)",
+      "title_english": "Urdu Daira Maarif-e-Islamiah (Vol. 15)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية (المجلد 15)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah (Jild 15)",
+      "author_urdu": "دانش گاہ پنجاب لاہور پاکستان",
+      "author_english": "University of the Punjab, Lahore, Pakistan",
+      "honorific_status": "unknown",
+      "publisher": "دانش گاہ پنجاب، لاہور",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "complete",
+      "archive_path": "books/mj-4063-urdu-daira-maarif-e-islamiah-vol-15",
+      "page_count": 1369,
+      "text_pages_count": 1367,
+      "blank_pages_count": 2,
+      "blank_pages": [
+        147,
+        959
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 3175714,
+      "toc_count": 80,
+      "page_offset": 1,
+      "total_webp_bytes": 169871092,
+      "webp_parts_count": 33,
+      "source_url": "https://drive.google.com/file/d/1_-yimD41NJmTdQg0VQHF04gC7xIDqT04/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 2,
+          "snippet": "۱\nف\n\n⊗ ف : (فاء)، عربی حروف ہجا کا بیسواں، [فارسی کا بائیسواں اور اردو کا چھتیسواں] حرف؛ ابجدی ترتیب میں یہ سترہواں حرف ھے اور حساب جمل میں اس کی عددی قیمت اسّی مقرر ھے [رُک بہ ابجد] ۔ علم قراءت و تجوید، صرف و نحو اور لغت کے ماہرین نے بالاتفاق اس کا تلفظ یا مخرج (ادا ہونے کی جگہ؛ جمع : مخارج) یوں بی"
+        },
+        {
+          "page_number": 338,
+          "snippet": "فرنگی  ۳۲۶  فرنگی\n\nکو زیادہ قریبی تعلقات، یورپی سیاحوں کی بڑی تعداد میں آمد اور یورپ کی قوت و ثروت کے بیش از پیش احساس سے مزید تقویت پہنچی ۔\n\nاس دلچسپی کا ایک مظہر تاریخ یورپ کا مطالعہ ہے، جس سے خواہ وہ وسعت و اثر میں کتنا ہی محدود کیوں نہ تھا، قدیم زمانے کی تقریباً مکمل بے اعتنائی سے انحراف کی نشان"
+        },
+        {
+          "page_number": 665,
+          "snippet": "۶۴۸\nفن، مصوری\n\nمیں یہ اسلوب کچھ زیادہ ہی تصنّع آمیز ہو گیا۔ اسی زمانے کے نہایت اہم اور یادگار کارناموں میں شاہ نامہ کے دو عظیم الشان نسخے شامل ہیں۔ ان میں سے ایک کتاب خانۂ شاہی، قصر ونڈسر (مخطوطہ ۶ - الف) اور دوسرا قریب قریب اسی زمانے کا لینن گراڈ کے کتاب خانۂ عمومی (عدد ۳۳۳) میں موجود ہے۔ رضائے عبا"
+        },
+        {
+          "page_number": 1038,
+          "snippet": "فن، تعمیر (پاک و ہند)\n۱۰۷۔ شاہی قلعہ لاہور؛ عالمگیری دروازہ\n۱۰۸۔ قلعہ لاہور، شیش محل؛ اندرونی منظر\n۱۰۹۔ بادشاہی مسجد، لاہور؛ اندرونی تزئین"
+        },
+        {
+          "page_number": 1369,
+          "snippet": "ل\n۴\nمتبادل حروف\n\nب = b\nبھ = bh\nپ = p\nپھ = ph\nت = t\nتھ = th\nٹ = ṭ\nٹھ = ṭh\nث = th\nج = dj\nجھ = djh\nچ = č\nچھ = čh\nح = ḥ\nخ = kh\nد = d\nدھ = dh\nڈ = ḍ\nڈھ = ḍh\nذ = dh\nر = r\nرھ = rh\nڑ = ṛ\nڑھ = ṛh\nز = z\nژ = ž, zh\nس = s\nش = sh, ch\nص = ṣ\nض = ḍ\nط = ṭ\nظ = ẓ\nع = '\nغ = gh\nف = f\nق = q\nک = k\nکھ = kh\nگ = g\nگھ = gh\nل = "
+        }
+      ]
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-3985-urdu-encyclopaedia-vol-1",
+      "mjbz_id": "3985",
+      "series": "اردو انسائیکلوپیڈیا",
+      "vol_num": 1,
+      "title_urdu": "اردو انسائیکلوپیڈیا جلد اول",
+      "title_english": "Urdu Encyclopaedia Vol. I",
+      "title_arabic": "الموسوعة الأردية المجلد الأول",
+      "title_roman_urdu": "Urdu Encyclopaedia Jild Awwal",
+      "author_urdu": "قومی کونسل برائے ترقی اردو نئی دہلی",
+      "author_english": "National Council for Promotion of Urdu Language, New Delhi",
+      "honorific_status": "unknown",
+      "publisher": "National Council for Promotion of Urdu Language, New Delhi",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "partial_recovered",
+      "archive_path": "partial_recovered/mj-3985-urdu-encyclopaedia-vol-1",
+      "page_count": 578,
+      "text_pages_count": 554,
+      "blank_pages_count": 8,
+      "blank_pages": [
+        1,
+        3,
+        7,
+        11,
+        19,
+        23,
+        337,
+        437
+      ],
+      "blocked_pages_count": 16,
+      "blocked_pages": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110
+      ],
+      "text_char_count": 2521357,
+      "toc_count": 57,
+      "page_offset": 1,
+      "total_webp_bytes": 123577968,
+      "webp_parts_count": 16,
+      "source_url": "https://drive.google.com/file/d/1-JVhrOx5NN9QZUCrWr3pEq4IimejBo1T/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 4,
+          "snippet": "اردو انسائیکلوپیڈیا\n\nجلد اول\n\nمُدیر اعلیٰ\nپروفیسر فضلُ الرّحمٰن\nسابق پرو وائس چانسلر، علی گڑھ مسلم یونیورسٹی\n\nقومی کونسل برائے ترقی اردو، نئی دہلی"
+        },
+        {
+          "page_number": 162,
+          "snippet": "161\nاس دور کے ادیب اپنے سیاسی عقائد کی بنا پر مختلف گروہوں میں بٹ گئے تھے چنانچہ راجہ جی کا لکی وغیرہ کانگریس سے وابستہ رہے تو انا دورائے اور دیگر ادیبوں نے ڈی۔ ایم۔ کے کی تائید کی اور کچھ ادیب جیسے رگھوناتھن وغیرہ کمیونسٹ پارٹی سے منسلک ہو گئے۔\nاس دور میں ایسے متعدد ناول لکھے گئے ہیں جن میں نئی تکن"
+        },
+        {
+          "page_number": 298,
+          "snippet": "297\nاخلاقیاتی (Diadactic) شاعری\nہومر کے بعد ہلینی یونانی شاعری میں ہیسیڈ (Hesiod) کا نام ملتا ہے جو وسطی یونان میں ضلع بوئشیا (Boetia) کا باشندہ تھا۔ غالباً ۸۰۰ ق م اس کا زمانہ ہے۔ اس کی دو تصنیفیں ہیں۔ ایک ایام و کار (Works & Days) اور دوسری تھیوگنی (Theogony)۔ پہلی نظم میں دہقانی زندگی اور کھیتی ب"
+        },
+        {
+          "page_number": 441,
+          "snippet": "440\nمیں صحرائے اعظم و بحیرہ روم، مشرق میں تھار کا ریگستان اور کوہ ہمالیہ، شمال میں یوریشیائی سلسلہ کوہ، البقان، قفقاز (Caucasus) البرز، ہندوکُش اور جنوب میں خط سرطان واقع ہے۔ چائلڈ نے یہ بھی کہا ہے کہ سولہویں صدی عیسوی سے قبل جو ایجادیں کی گئیں اور دریافتیں ہوئیں ان میں سے بیشتر کا تعلق ۴۰۰۰ ق م سے "
+        },
+        {
+          "page_number": 578,
+          "snippet": "577\nلیکن اس وقت تک مغرب میں جنگ کا پانسہ پلٹ چکا تھا اور یورپ میں ہٹلر کی شکست یقینی نظر آ رہی تھی۔ تاہم مشرق میں جنگ کے حالات ابھی کافی پیچیدہ اور پریشان کن تھے لارڈ ویول (۱۹۴۳ - ۱۹۴۷ء) نے بہ تقاضائے وقت گاندھی جی کو رہا کر دیا اور مرکز میں عارضی حکومت قائم کرنے کی غرض سے شملہ کانفرنس طلب کی۔ ویول "
+        }
+      ]
+    },
+    {
+      "slug": "mj-3986-urdu-encyclopaedia-vol-2",
+      "mjbz_id": "3986",
+      "series": "اردو انسائیکلوپیڈیا",
+      "vol_num": 2,
+      "title_urdu": "اردو انسائیکلوپیڈیا (جلد دوم)",
+      "title_english": "Urdu Encyclopaedia Vol. 2",
+      "title_arabic": "الموسوعة الاردية المجلد الثاني",
+      "title_roman_urdu": "Urdu Encyclopaedia (Jild Dom)",
+      "author_urdu": "قومی کونسل برائے ترقی اردو نئی دہلی",
+      "author_english": "National Council for Promotion of Urdu Language, New Delhi",
+      "honorific_status": "unknown",
+      "publisher": "National Council for Promotion of Urdu Language (NCPUL), New Delhi",
+      "category": "08_adab_language",
+      "language": "ur",
+      "direction": "rtl",
+      "status": "partial_recovered",
+      "archive_path": "partial_recovered/mj-3986-urdu-encyclopaedia-vol-2",
+      "page_count": 568,
+      "text_pages_count": 553,
+      "blank_pages_count": 10,
+      "blank_pages": [
+        1,
+        3,
+        7,
+        11,
+        19,
+        23,
+        53,
+        91,
+        155,
+        341
+      ],
+      "blocked_pages_count": 5,
+      "blocked_pages": [
+        135,
+        136,
+        137,
+        138,
+        170
+      ],
+      "text_char_count": 2079687,
+      "toc_count": 51,
+      "page_offset": 1,
+      "total_webp_bytes": 105457154,
+      "webp_parts_count": 14,
+      "source_url": "https://drive.google.com/file/d/1eQs8N-BqegOGYWSdqz3bonVyNm6bEgUX/view?usp=drivesdk",
+      "samples": [
+        {
+          "page_number": 4,
+          "snippet": "اردو انسائیکلوپیڈیا\nجلد دوم\nمُدیر اعلیٰ\nپروفیسر فضلُ الرحمٰن\nسابق پرو وائس چانسلر علی گڑھ مسلم یونیورسٹی\nقومی کونسل برائے فروغ اردو زبان\nوزارت ترقی انسانی وسائل، حکومت ہند\nویسٹ بلاک I، آر کے پورم، نئی دہلی 110066"
+        },
+        {
+          "page_number": 152,
+          "snippet": "151\n\nافراد میں غیر کار آمد خصوصیات کے وجود پر اعتراض کے جواب میں ماہرین رکازیات نے نظریہ آرتھو جے نے سس (Orthogenesis) پیش کیا۔ اس اصطلاح کو دراصل ہیکل (Haeckle) نے ۱۸۹۳ء میں استعمال کیا تھا اس نظریے کی رو سے ارتقا کا رہبرانہ جز، ایک غیر واضح (موروثی) انجانی طاقت ہے، جو افراد میں پائی جاتی ہے۔ آرتھو"
+        },
+        {
+          "page_number": 293,
+          "snippet": "سائنس\n\nسائنس — 293\nقدیم زمانے میں سائنس کی نشوونما — 294\nیورپ کا نشاط ثانیہ اور جدید سائنس کا عروج — 300\nبیسویں صدی اور سائنس کا مستقبل — 304\nفضائے بسیط کی تلاش کاری — 305"
+        },
+        {
+          "page_number": 432,
+          "snippet": "427\nنے یہ بتایا کہ اس دوا کا ایک حصہ سلفانیلا مائیڈ (Sulfanilamide) ہے اور دراصل یہی جز جراثیم کش ہے۔ انگلستان کے سائنسداں الیگزنڈر فلیمنگ (Alexander Fleming) (۱۸۸۱ - ۱۹۵۵ء) نے ۱۹۲۸ء میں یہ مشاہدہ کیا کہ پھپھوند میں ایک ایسا جزو ہے جس سے جراثیم ہلاک کیے جا سکتے ہیں، یہ جزو پنیسلین (Penicillin) ہے۔ ا"
+        },
+        {
+          "page_number": 568,
+          "snippet": "563\n\n(د) میں اشعاعی حیاتیات (Radio Biology) میں استعمال۔\n(ہ) ضخیم اشیا کی اندرونی بناوٹ میں خامیاں معلوم کرنے یعنی ریڈیو گرافی (Radio Graphy) میں استعمال۔\n(و) ایسے انسانی اعضاء جن کی براہِ راست اشعاع پذیری ممکن نہیں ان کے لیے اندرونی تابکار ہم جا علاج میں استعمال۔\n(ز) ربڑ اور پلاسٹک کے کارخانوں میں "
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

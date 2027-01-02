@@ -1,17 +1,105 @@
 {
-  "generated_at": "2027-01-01T10:09:44.106100+00:00",
+  "generated_at": "2027-01-02T04:31:50.491986+00:00",
   "category_slug": "08_adab_language",
   "totals": {
-    "books": 4,
-    "pages": 981,
-    "text_pages": 979,
-    "blank_pages": 2,
+    "books": 31,
+    "pages": 23125,
+    "text_pages": 23082,
+    "blank_pages": 15,
     "blocked_pages": 0,
-    "chars": 966007,
-    "toc_entries": 247,
-    "webp_files": 981,
-    "webp_bytes": 47591380
+    "chars": 60761503,
+    "toc_entries": 1968,
+    "webp_files": 23125,
+    "webp_bytes": 3255087914
   },
-  "issues": {},
-  "issue_samples": []
+  "issues": {
+    "empty_unmarked_pages_books": 19,
+    "missing_book_json": 2
+  },
+  "issue_samples": [
+    {
+      "slug": "mj-3285-urdu-daira-maarif-e-islamiah-vol-02",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-3286-urdu-daira-maarif-e-islamiah-vol-03",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-3287-urdu-daira-maarif-e-islamiah-vol-04",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-3288-urdu-daira-maarif-e-islamiah-mukhtasar",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-3291-urdu-daira-maarif-e-islamiah-vol-05",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-3292-urdu-daira-maarif-e-islamiah-vol-06",
+      "issue": "empty_unmarked_pages:2"
+    },
+    {
+      "slug": "mj-3293-urdu-daira-maarif-e-islamiah-vol-07",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-3294-urdu-daira-maarif-e-islamiah-vol-08",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-3295-urdu-daira-maarif-e-islamiah-vol-09",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-3985-urdu-encyclopaedia-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-3986-urdu-encyclopaedia-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01",
+      "issue": "empty_unmarked_pages:4"
+    },
+    {
+      "slug": "mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02",
+      "issue": "empty_unmarked_pages:3"
+    },
+    {
+      "slug": "mj-4066-urdu-daira-maarif-e-islamiah-vol-17",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-4067-urdu-daira-maarif-e-islamiah-vol-18",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-4068-urdu-daira-maarif-e-islamiah-vol-19",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-4255-urdu-daira-maarif-e-islamiah-vol-20",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-4719-urdu-daira-maarif-e-islamiah-vol-21",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-4720-urdu-daira-maarif-e-islamiah-vol-22",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-4721-urdu-daira-maarif-e-islamiah-vol-23",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-4722-urdu-daira-maarif-e-islamiah-vol-index",
+      "issue": "empty_unmarked_pages:4"
+    }
+  ]
 }

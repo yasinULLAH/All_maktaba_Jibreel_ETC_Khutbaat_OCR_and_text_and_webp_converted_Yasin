@@ -1,0 +1,16 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "ADAB_LANGUAGE_BATCH_02_OF_04",
+  "category": "08_adab_language",
+  "drive_folder_id": "1ujGagGA0CR-thITF9h01V7shAucJwGm4",
+  "drive_folder_url": "https://drive.google.com/drive/folders/1ujGagGA0CR-thITF9h01V7shAucJwGm4",
+  "archive_format": "ZIP_STORED",
+  "max_part_size_mb": 5.3,
+  "total_parts": 241,
+  "part_filename_pattern": "adab_b02_webps_part001.zip .. adab_b02_webps_part241.zip",
+  "total_books": 11,
+  "total_page_images": 7467,
+  "total_cover_images": 11,
+  "total_images": 7478,
+  "coverage_note": "All 241 split WebP ZIP parts (parts 001-196 covering 10 compact volumes mj-4064..mj-4722, parts 197-241 covering Volume 02 mj-3285) are uploaded and verified in WebP_Pages folder."
+}

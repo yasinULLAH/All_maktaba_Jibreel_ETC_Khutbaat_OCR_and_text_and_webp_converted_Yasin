@@ -1,0 +1,5977 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "ADAB_LANGUAGE_BATCH_01_OF_04",
+  "category": "08_adab_language",
+  "generated_at": "2027-01-01T10:17:03.327590+00:00",
+  "total_books": 10,
+  "total_toc_entries": 628,
+  "books": [
+    {
+      "slug": "mj-3985-urdu-encyclopaedia-vol-1",
+      "mjbz_id": "3985",
+      "title_urdu": "اردو انسائیکلوپیڈیا جلد اول",
+      "title_english": "Urdu Encyclopaedia Vol. I",
+      "title_arabic": "الموسوعة الأردية المجلد الأول",
+      "title_roman_urdu": "Urdu Encyclopaedia Jild Awwal",
+      "page_count": 578,
+      "page_offset": 1,
+      "toc_count": 57,
+      "toc": [
+        {
+          "title_urdu": "سرورق (نصف)",
+          "title_english": "Half Title Page",
+          "title_arabic": "صفحة العنوان المختصر",
+          "title_roman_urdu": "Sarwarq (Nisf)",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 2,
+          "image": "pages/page-0002.webp"
+        },
+        {
+          "title_urdu": "سرورق",
+          "title_english": "Title Page",
+          "title_arabic": "صفحة العنوان",
+          "title_roman_urdu": "Sarwarq",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 4,
+          "image": "pages/page-0004.webp"
+        },
+        {
+          "title_urdu": "حقوق و اشاعت",
+          "title_english": "Colophon and Copyright Page",
+          "title_arabic": "صفحة البيانات وحقوق النشر",
+          "title_roman_urdu": "Huquq o Ishaat",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 5,
+          "image": "pages/page-0005.webp"
+        },
+        {
+          "title_urdu": "ترتیب",
+          "title_english": "Arrangement of Subjects",
+          "title_arabic": "ترتيب الموضوعات",
+          "title_roman_urdu": "Tarteeb",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 6,
+          "image": "pages/page-0006.webp"
+        },
+        {
+          "title_urdu": "پیش لفظ",
+          "title_english": "Foreword",
+          "title_arabic": "تصدير",
+          "title_roman_urdu": "Pesh Lafz",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 8,
+          "image": "pages/page-0008.webp"
+        },
+        {
+          "title_urdu": "تمہید",
+          "title_english": "Preface",
+          "title_arabic": "تمهيد",
+          "title_roman_urdu": "Tamheed",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 12,
+          "image": "pages/page-0012.webp"
+        },
+        {
+          "title_urdu": "ادارتی بورڈ",
+          "title_english": "Editorial Board",
+          "title_arabic": "هيئة التحرير",
+          "title_roman_urdu": "Idarati Board",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 14,
+          "image": "pages/page-0014.webp"
+        },
+        {
+          "title_urdu": "نظر ثانی کنندگان",
+          "title_english": "Reviewers",
+          "title_arabic": "المراجعون",
+          "title_roman_urdu": "Nazar Sani Kunindagan",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 15,
+          "image": "pages/page-0015.webp"
+        },
+        {
+          "title_urdu": "فہرست مضمون مدیران",
+          "title_english": "List of Subject Editors",
+          "title_arabic": "قائمة محرري الموضوعات",
+          "title_roman_urdu": "Fehrist Mazmoon Mudeeran",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 16,
+          "image": "pages/page-0016.webp"
+        },
+        {
+          "title_urdu": "فہرست مضمون نگاران",
+          "title_english": "List of Contributors",
+          "title_arabic": "قائمة الكتاب والمساهمين",
+          "title_roman_urdu": "Fehrist Mazmoon Nigaran",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 20,
+          "image": "pages/page-0020.webp"
+        },
+        {
+          "title_urdu": "آثار قدیمہ",
+          "title_english": "Archaeology",
+          "title_arabic": "الآثار القديمة",
+          "title_roman_urdu": "Aasar-e-Qadeema",
+          "level": 1,
+          "type": "section",
+          "printed_page": null,
+          "pdf_page": 24,
+          "image": "pages/page-0024.webp"
+        },
+        {
+          "title_urdu": "فہرست آثار قدیمہ",
+          "title_english": "Table of Contents - Archaeology",
+          "title_arabic": "فهرس الآثار القديمة",
+          "title_roman_urdu": "Fehrist Aasar-e-Qadeema",
+          "level": 2,
+          "type": "toc",
+          "printed_page": null,
+          "pdf_page": 25,
+          "image": "pages/page-0025.webp"
+        },
+        {
+          "title_urdu": "تمہید",
+          "title_english": "Introduction",
+          "title_arabic": "تمهيد",
+          "title_roman_urdu": "Tamheed",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 25,
+          "pdf_page": 26,
+          "image": "pages/page-0026.webp"
+        },
+        {
+          "title_urdu": "ماقبل تاریخ دور کے آثار",
+          "title_english": "Prehistoric Archaeology",
+          "title_arabic": "آثار عصور ما قبل التاريخ",
+          "title_roman_urdu": "Maqabl Tareekh Daur ke Aasar",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 26,
+          "pdf_page": 27,
+          "image": "pages/page-0027.webp"
+        },
+        {
+          "title_urdu": "اصل تاریخ دور کے آثار",
+          "title_english": "Protohistoric Archaeology",
+          "title_arabic": "آثار العصور التاريخية الأصلية",
+          "title_roman_urdu": "Asl Tareekh Daur ke Aasar",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 30,
+          "pdf_page": 31,
+          "image": "pages/page-0031.webp"
+        },
+        {
+          "title_urdu": "ابتدائی وسطی دور کے آثار",
+          "title_english": "Early Medieval Archaeology",
+          "title_arabic": "آثار العصور الوسطى المبكرة",
+          "title_roman_urdu": "Ibtidai Wusta Daur ke Aasar",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 33,
+          "pdf_page": 34,
+          "image": "pages/page-0034.webp"
+        },
+        {
+          "title_urdu": "قرون وسطیٰ اور اس کا آخری زمانہ",
+          "title_english": "Medieval and Late Medieval Period",
+          "title_arabic": "العصور الوسطى وفترتها المتأخرة",
+          "title_roman_urdu": "Quroon-e-Wusta aur is ka Aakhri Zamana",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 35,
+          "pdf_page": 36,
+          "image": "pages/page-0036.webp"
+        },
+        {
+          "title_urdu": "ابتدائی تاریخ دور کے آثار",
+          "title_english": "Early Historic Archaeology",
+          "title_arabic": "آثار العصر التاريخي المبكر",
+          "title_roman_urdu": "Ibtidai Tareekh Daur ke Aasar",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 37,
+          "pdf_page": 38,
+          "image": "pages/page-0038.webp"
+        },
+        {
+          "title_urdu": "ادبیات",
+          "title_english": "Literature",
+          "title_arabic": "الآداب",
+          "title_roman_urdu": "Adabiyat",
+          "level": 1,
+          "type": "section",
+          "printed_page": null,
+          "pdf_page": 40,
+          "image": "pages/page-0040.webp"
+        },
+        {
+          "title_urdu": "فہرست ادبیات",
+          "title_english": "Table of Contents - Literature",
+          "title_arabic": "فهرس الآداب",
+          "title_roman_urdu": "Fehrist Adabiyat",
+          "level": 2,
+          "type": "toc",
+          "printed_page": null,
+          "pdf_page": 41,
+          "image": "pages/page-0041.webp"
+        },
+        {
+          "title_urdu": "آسامی زبان و ادب",
+          "title_english": "Assamese Language and Literature",
+          "title_arabic": "اللغة الآسامية وآدابها",
+          "title_roman_urdu": "Assami Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 41,
+          "pdf_page": 42,
+          "image": "pages/page-0042.webp"
+        },
+        {
+          "title_urdu": "اردو زبان و ادب",
+          "title_english": "Urdu Language and Literature",
+          "title_arabic": "اللغة الأردية وآدابها",
+          "title_roman_urdu": "Urdu Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 43,
+          "pdf_page": 44,
+          "image": "pages/page-0044.webp"
+        },
+        {
+          "title_urdu": "اردو ادب (دکن میں اردو ادب کا آغاز و ارتقا)",
+          "title_english": "Urdu Literature (Origin and Development in Deccan)",
+          "title_arabic": "الأدب الأردي (نشأة وتطور الأدب الأردي في الدكن)",
+          "title_roman_urdu": "Urdu Adab (Deccan mein Urdu Adab ka Aghaz o Irtiqa)",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 46,
+          "pdf_page": 47,
+          "image": "pages/page-0047.webp"
+        },
+        {
+          "title_urdu": "اردو ادب (سقوط دکن سے ۱۸۵۷ء تک)",
+          "title_english": "Urdu Literature (Fall of Deccan to 1857)",
+          "title_arabic": "الأدب الأردي (من سقوط الدكن إلى 1857)",
+          "title_roman_urdu": "Urdu Adab (Saqoot-e-Deccan se 1857 tak)",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 53,
+          "pdf_page": 54,
+          "image": "pages/page-0054.webp"
+        },
+        {
+          "title_urdu": "اردو ادب (۱۸۵۷ء - ۱۹۱۴ء)",
+          "title_english": "Urdu Literature (1857 - 1914)",
+          "title_arabic": "الأدب الأردي (1857 - 1914)",
+          "title_roman_urdu": "Urdu Adab (1857 - 1914)",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 59,
+          "pdf_page": 60,
+          "image": "pages/page-0060.webp"
+        },
+        {
+          "title_urdu": "اردو ادب (۱۹۱۴ء - ۱۹۳۵ء)",
+          "title_english": "Urdu Literature (1914 - 1935)",
+          "title_arabic": "الأدب الأردي (1914 - 1935)",
+          "title_roman_urdu": "Urdu Adab (1914 - 1935)",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 66,
+          "pdf_page": 67,
+          "image": "pages/page-0067.webp"
+        },
+        {
+          "title_urdu": "اردو ادب (۱۹۳۵ء تا ۱۹۷۶ء)",
+          "title_english": "Urdu Literature (1935 to 1976)",
+          "title_arabic": "الأدب الأردي (1935 إلى 1976)",
+          "title_roman_urdu": "Urdu Adab (1935 ta 1976)",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 73,
+          "pdf_page": 74,
+          "image": "pages/page-0074.webp"
+        },
+        {
+          "title_urdu": "اردو ادب (پاکستان میں)",
+          "title_english": "Urdu Literature (in Pakistan)",
+          "title_arabic": "الأدب الأردي (في باكستان)",
+          "title_roman_urdu": "Urdu Adab (Pakistan mein)",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 75,
+          "pdf_page": 76,
+          "image": "pages/page-0076.webp"
+        },
+        {
+          "title_urdu": "اڑیہ زبان و ادب",
+          "title_english": "Oriya Language and Literature",
+          "title_arabic": "لغة الأوريا وآدابها",
+          "title_roman_urdu": "Oriya Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 90,
+          "pdf_page": 91,
+          "image": "pages/page-0091.webp"
+        },
+        {
+          "title_urdu": "اطالوی زبان و ادب",
+          "title_english": "Italian Language and Literature",
+          "title_arabic": "اللغة الإيطالية وآدابها",
+          "title_roman_urdu": "Italwi Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 98,
+          "pdf_page": 99,
+          "image": "pages/page-0099.webp"
+        },
+        {
+          "title_urdu": "امریکی ادب",
+          "title_english": "American Literature",
+          "title_arabic": "الأدب الأمريكي",
+          "title_roman_urdu": "Amreeki Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 100,
+          "pdf_page": 101,
+          "image": "pages/page-0101.webp"
+        },
+        {
+          "title_urdu": "انگریزی زبان و ادب",
+          "title_english": "English Language and Literature",
+          "title_arabic": "اللغة الإنجليزية وآدابها",
+          "title_roman_urdu": "Angrezi Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 115,
+          "pdf_page": 116,
+          "image": "pages/page-0116.webp"
+        },
+        {
+          "title_urdu": "بنگالی زبان و ادب",
+          "title_english": "Bengali Language and Literature",
+          "title_arabic": "اللغة البنغالية وآدابها",
+          "title_roman_urdu": "Bangali Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 133,
+          "pdf_page": 134,
+          "image": "pages/page-0134.webp"
+        },
+        {
+          "title_urdu": "بنگالی زبان و ادب (بنگلہ دیش)",
+          "title_english": "Bengali Language and Literature (Bangladesh)",
+          "title_arabic": "اللغة البنغالية وآدابها (بنغلاديش)",
+          "title_roman_urdu": "Bangali Zaban o Adab (Bangladesh)",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 141,
+          "pdf_page": 142,
+          "image": "pages/page-0142.webp"
+        },
+        {
+          "title_urdu": "پراکرت اور سنسکرت زبان و ادب",
+          "title_english": "Prakrit and Sanskrit Language and Literature",
+          "title_arabic": "اللغة البراكريتية والسنسكريتية وآدابهما",
+          "title_roman_urdu": "Prakrit aur Sanskrit Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 144,
+          "pdf_page": 145,
+          "image": "pages/page-0145.webp"
+        },
+        {
+          "title_urdu": "پنجابی زبان و ادب",
+          "title_english": "Punjabi Language and Literature",
+          "title_arabic": "اللغة البنجابية وآدابها",
+          "title_roman_urdu": "Punjabi Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 154,
+          "pdf_page": 155,
+          "image": "pages/page-0155.webp"
+        },
+        {
+          "title_urdu": "تامل زبان و ادب",
+          "title_english": "Tamil Language and Literature",
+          "title_arabic": "اللغة التاميلية وآدابها",
+          "title_roman_urdu": "Tamil Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 157,
+          "pdf_page": 158,
+          "image": "pages/page-0158.webp"
+        },
+        {
+          "title_urdu": "ترکی زبان و ادب",
+          "title_english": "Turkish Language and Literature",
+          "title_arabic": "اللغة التركية وآدابها",
+          "title_roman_urdu": "Turki Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 162,
+          "pdf_page": 163,
+          "image": "pages/page-0163.webp"
+        },
+        {
+          "title_urdu": "تلگو زبان و ادب",
+          "title_english": "Telugu Language and Literature",
+          "title_arabic": "اللغة التيلوجوية وآدابها",
+          "title_roman_urdu": "Telugu Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 169,
+          "pdf_page": 170,
+          "image": "pages/page-0170.webp"
+        },
+        {
+          "title_urdu": "جاپانی زبان و ادب",
+          "title_english": "Japanese Language and Literature",
+          "title_arabic": "اللغة اليابانية وآدابها",
+          "title_roman_urdu": "Japani Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 177,
+          "pdf_page": 178,
+          "image": "pages/page-0178.webp"
+        },
+        {
+          "title_urdu": "جرمن زبان و ادب",
+          "title_english": "German Language and Literature",
+          "title_arabic": "اللغة الألمانية وآدابها",
+          "title_roman_urdu": "German Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 180,
+          "pdf_page": 181,
+          "image": "pages/page-0181.webp"
+        },
+        {
+          "title_urdu": "چینی زبان و ادب",
+          "title_english": "Chinese Language and Literature",
+          "title_arabic": "اللغة الصينية وآدابها",
+          "title_roman_urdu": "Cheeni Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 185,
+          "pdf_page": 186,
+          "image": "pages/page-0186.webp"
+        },
+        {
+          "title_urdu": "روسی زبان و ادب",
+          "title_english": "Russian Language and Literature",
+          "title_arabic": "اللغة الروسية وآدابها",
+          "title_roman_urdu": "Rusi Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 188,
+          "pdf_page": 189,
+          "image": "pages/page-0189.webp"
+        },
+        {
+          "title_urdu": "عربی زبان و ادب",
+          "title_english": "Arabic Language and Literature",
+          "title_arabic": "اللغة العربية وآدابها",
+          "title_roman_urdu": "Arabi Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 195,
+          "pdf_page": 196,
+          "image": "pages/page-0196.webp"
+        },
+        {
+          "title_urdu": "عہد قدیم کا ادب (مغرب و مشرق وسطیٰ میں)",
+          "title_english": "Ancient Literature (in West and Middle East)",
+          "title_arabic": "الأدب القديم (في الغرب والشرق الأوسط)",
+          "title_roman_urdu": "Ahd-e-Qadeem ka Adab (Maghrib o Mashriq-e-Wusta mein)",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 208,
+          "pdf_page": 209,
+          "image": "pages/page-0209.webp"
+        },
+        {
+          "title_urdu": "فارسی زبان و ادب",
+          "title_english": "Persian Language and Literature",
+          "title_arabic": "اللغة الفارسية وآدابها",
+          "title_roman_urdu": "Farsi Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 210,
+          "pdf_page": 211,
+          "image": "pages/page-0211.webp"
+        },
+        {
+          "title_urdu": "فرانسیسی زبان و ادب",
+          "title_english": "French Language and Literature",
+          "title_arabic": "اللغة الفرنسية وآدابها",
+          "title_roman_urdu": "Fransisi Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 229,
+          "pdf_page": 230,
+          "image": "pages/page-0230.webp"
+        },
+        {
+          "title_urdu": "فن ادب",
+          "title_english": "Art of Literature",
+          "title_arabic": "فن الأدب",
+          "title_roman_urdu": "Fan-e-Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 237,
+          "pdf_page": 238,
+          "image": "pages/page-0238.webp"
+        },
+        {
+          "title_urdu": "کشمیری زبان و ادب",
+          "title_english": "Kashmiri Language and Literature",
+          "title_arabic": "اللغة الكشميرية وآدابها",
+          "title_roman_urdu": "Kashmiri Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 241,
+          "pdf_page": 242,
+          "image": "pages/page-0242.webp"
+        },
+        {
+          "title_urdu": "کنڑی زبان و ادب",
+          "title_english": "Kannada Language and Literature",
+          "title_arabic": "لغة الكانادا وآدابها",
+          "title_roman_urdu": "Kanari Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 245,
+          "pdf_page": 246,
+          "image": "pages/page-0246.webp"
+        },
+        {
+          "title_urdu": "گجراتی زبان و ادب",
+          "title_english": "Gujarati Language and Literature",
+          "title_arabic": "اللغة الكجراتية وآدابها",
+          "title_roman_urdu": "Gujarati Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 251,
+          "pdf_page": 252,
+          "image": "pages/page-0252.webp"
+        },
+        {
+          "title_urdu": "لاطینی زبان و ادب",
+          "title_english": "Latin Language and Literature",
+          "title_arabic": "اللغة اللاتينية وآدابها",
+          "title_roman_urdu": "Latini Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 258,
+          "pdf_page": 259,
+          "image": "pages/page-0259.webp"
+        },
+        {
+          "title_urdu": "مراٹھی زبان و ادب",
+          "title_english": "Marathi Language and Literature",
+          "title_arabic": "اللغة الماراثية وآدابها",
+          "title_roman_urdu": "Marathi Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 261,
+          "pdf_page": 262,
+          "image": "pages/page-0262.webp"
+        },
+        {
+          "title_urdu": "ملیالم زبان و ادب",
+          "title_english": "Malayalam Language and Literature",
+          "title_arabic": "اللغة المالايالامية وآدابها",
+          "title_roman_urdu": "Malayalam Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 271,
+          "pdf_page": 272,
+          "image": "pages/page-0272.webp"
+        },
+        {
+          "title_urdu": "ہسپانوی زبان و ادب",
+          "title_english": "Spanish Language and Literature",
+          "title_arabic": "اللغة الإسبانية وآدابها",
+          "title_roman_urdu": "Hispani Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 282,
+          "pdf_page": 283,
+          "image": "pages/page-0283.webp"
+        },
+        {
+          "title_urdu": "ہندی زبان و ادب",
+          "title_english": "Hindi Language and Literature",
+          "title_arabic": "اللغة الهندية وآدابها",
+          "title_roman_urdu": "Hindi Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 285,
+          "pdf_page": 286,
+          "image": "pages/page-0286.webp"
+        },
+        {
+          "title_urdu": "یونانی زبان و ادب",
+          "title_english": "Greek Language and Literature",
+          "title_arabic": "اللغة اليونانية وآدابها",
+          "title_roman_urdu": "Yunani Zaban o Adab",
+          "level": 2,
+          "type": "chapter",
+          "printed_page": 293,
+          "pdf_page": 294,
+          "image": "pages/page-0294.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3986-urdu-encyclopaedia-vol-2",
+      "mjbz_id": "3986",
+      "title_urdu": "اردو انسائیکلوپیڈیا (جلد دوم)",
+      "title_english": "Urdu Encyclopaedia Vol. 2",
+      "title_arabic": "الموسوعة الاردية المجلد الثاني",
+      "title_roman_urdu": "Urdu Encyclopaedia (Jild Dom)",
+      "page_count": 568,
+      "page_offset": 1,
+      "toc_count": 51,
+      "toc": [
+        {
+          "title_urdu": "سرورق",
+          "title_english": "Title Page",
+          "title_arabic": "صفحة العنوان",
+          "title_roman_urdu": "Sar-e-Waraq",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 4,
+          "image": "pages/page-0004.webp"
+        },
+        {
+          "title_urdu": "اشاعتی تفصیلات",
+          "title_english": "Publication Details",
+          "title_arabic": "بيانات النشر",
+          "title_roman_urdu": "Ishaati Tafseelat",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 5,
+          "image": "pages/page-0005.webp"
+        },
+        {
+          "title_urdu": "ترتیب (مضامین کی فہرست)",
+          "title_english": "List of Subjects",
+          "title_arabic": "ترتيب الموضوعات",
+          "title_roman_urdu": "Tarteeb (Mazameen ki Fehrist)",
+          "level": 1,
+          "type": "toc",
+          "printed_page": null,
+          "pdf_page": 6,
+          "image": "pages/page-0006.webp"
+        },
+        {
+          "title_urdu": "پیش لفظ",
+          "title_english": "Foreword",
+          "title_arabic": "تقديم",
+          "title_roman_urdu": "Pesh Lafz",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 8,
+          "image": "pages/page-0008.webp"
+        },
+        {
+          "title_urdu": "تمہید",
+          "title_english": "Preface",
+          "title_arabic": "تمهيد",
+          "title_roman_urdu": "Tamheed",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 12,
+          "image": "pages/page-0012.webp"
+        },
+        {
+          "title_urdu": "ادارتی بورڈ",
+          "title_english": "Editorial Board",
+          "title_arabic": "هيئة التحرير",
+          "title_roman_urdu": "Idarati Board",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 14,
+          "image": "pages/page-0014.webp"
+        },
+        {
+          "title_urdu": "نظر ثانی کنندگان",
+          "title_english": "Reviewers",
+          "title_arabic": "المراجعون",
+          "title_roman_urdu": "Nazar Sani Kunindagan",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 15,
+          "image": "pages/page-0015.webp"
+        },
+        {
+          "title_urdu": "فہرست مضمون مدیران",
+          "title_english": "List of Subject Editors",
+          "title_arabic": "قائمة محرري الموضوعات",
+          "title_roman_urdu": "Fehrist-e-Mazmoon Mudeeran",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 16,
+          "image": "pages/page-0016.webp"
+        },
+        {
+          "title_urdu": "فہرست مضمون نگاران",
+          "title_english": "List of Contributors",
+          "title_arabic": "قائمة الكتاب",
+          "title_roman_urdu": "Fehrist-e-Mazmoon Nigaran",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 20,
+          "image": "pages/page-0020.webp"
+        },
+        {
+          "title_urdu": "تعلیم",
+          "title_english": "Education",
+          "title_arabic": "التعليم",
+          "title_roman_urdu": "Taleem",
+          "level": 1,
+          "type": "section",
+          "printed_page": 25,
+          "pdf_page": 25,
+          "image": "pages/page-0025.webp"
+        },
+        {
+          "title_urdu": "تعلیم کی تاریخ (مشرقی ابتدائی دور)",
+          "title_english": "History of Education (Eastern Early Period)",
+          "title_arabic": "تاريخ التعليم الشرقي المبكر",
+          "title_roman_urdu": "Taleem ki Tareekh (Mashriqi Ibtidai Daur)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 32,
+          "pdf_page": 33,
+          "image": "pages/page-0033.webp"
+        },
+        {
+          "title_urdu": "تعلیم کی تاریخ (مشرقی وسطیٰ دور)",
+          "title_english": "History of Education (Eastern Middle Period)",
+          "title_arabic": "تاريخ التعليم الشرقي الاوسط",
+          "title_roman_urdu": "Taleem ki Tareekh (Mashriqi Wusta Daur)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 35,
+          "pdf_page": 36,
+          "image": "pages/page-0036.webp"
+        },
+        {
+          "title_urdu": "تعلیم کی تاریخ (مغربی)",
+          "title_english": "History of Education (Western)",
+          "title_arabic": "تاريخ التعليم الغربي",
+          "title_roman_urdu": "Taleem ki Tareekh (Maghribi)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 37,
+          "pdf_page": 38,
+          "image": "pages/page-0038.webp"
+        },
+        {
+          "title_urdu": "نظام تعلیم",
+          "title_english": "System of Education",
+          "title_arabic": "نظام التعليم",
+          "title_roman_urdu": "Nizam-e-Taleem",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 39,
+          "pdf_page": 40,
+          "image": "pages/page-0040.webp"
+        },
+        {
+          "title_urdu": "نظام تعلیم (امریکہ)",
+          "title_english": "System of Education (USA)",
+          "title_arabic": "نظام التعليم في امريكا",
+          "title_roman_urdu": "Nizam-e-Taleem (America)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 40,
+          "pdf_page": 41,
+          "image": "pages/page-0041.webp"
+        },
+        {
+          "title_urdu": "نظام تعلیم (انگلستان)",
+          "title_english": "System of Education (England)",
+          "title_arabic": "نظام التعليم في انجلترا",
+          "title_roman_urdu": "Nizam-e-Taleem (Inglistan)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 41,
+          "pdf_page": 42,
+          "image": "pages/page-0042.webp"
+        },
+        {
+          "title_urdu": "نظام تعلیم (جاپان)",
+          "title_english": "System of Education (Japan)",
+          "title_arabic": "نظام التعليم في اليابان",
+          "title_roman_urdu": "Nizam-e-Taleem (Japan)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 42,
+          "pdf_page": 43,
+          "image": "pages/page-0043.webp"
+        },
+        {
+          "title_urdu": "نظام تعلیم (چین)",
+          "title_english": "System of Education (China)",
+          "title_arabic": "نظام التعليم في الصين",
+          "title_roman_urdu": "Nizam-e-Taleem (Cheen)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 43,
+          "pdf_page": 44,
+          "image": "pages/page-0044.webp"
+        },
+        {
+          "title_urdu": "نظام تعلیم (سوویت یونین)",
+          "title_english": "System of Education (Soviet Union)",
+          "title_arabic": "نظام التعليم في الاتحاد السوفيتي",
+          "title_roman_urdu": "Nizam-e-Taleem (Soviet Union)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 44,
+          "pdf_page": 45,
+          "image": "pages/page-0045.webp"
+        },
+        {
+          "title_urdu": "نظام تعلیم (فرانس)",
+          "title_english": "System of Education (France)",
+          "title_arabic": "نظام التعليم في فرنسا",
+          "title_roman_urdu": "Nizam-e-Taleem (France)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 45,
+          "pdf_page": 46,
+          "image": "pages/page-0046.webp"
+        },
+        {
+          "title_urdu": "نظام تعلیم (ہندوستان)",
+          "title_english": "System of Education (India)",
+          "title_arabic": "نظام التعليم في الهند",
+          "title_roman_urdu": "Nizam-e-Taleem (Hindustan)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 47,
+          "pdf_page": 48,
+          "image": "pages/page-0048.webp"
+        },
+        {
+          "title_urdu": "جغرافیہ",
+          "title_english": "Geography",
+          "title_arabic": "الجغرافيا",
+          "title_roman_urdu": "Jughrafiya",
+          "level": 1,
+          "type": "section",
+          "printed_page": 55,
+          "pdf_page": 56,
+          "image": "pages/page-0056.webp"
+        },
+        {
+          "title_urdu": "آبادی کا جغرافیہ",
+          "title_english": "Population Geography",
+          "title_arabic": "جغرافية السكان",
+          "title_roman_urdu": "Abadi ka Jughrafiya",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 58,
+          "pdf_page": 59,
+          "image": "pages/page-0059.webp"
+        },
+        {
+          "title_urdu": "انسانی جغرافیہ",
+          "title_english": "Human Geography",
+          "title_arabic": "الجغرافيا البشرية",
+          "title_roman_urdu": "Insani Jughrafiya",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 59,
+          "pdf_page": 60,
+          "image": "pages/page-0060.webp"
+        },
+        {
+          "title_urdu": "تاریخی جغرافیہ",
+          "title_english": "Historical Geography",
+          "title_arabic": "الجغرافيا التاريخية",
+          "title_roman_urdu": "Tareekhi Jughrafiya",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 60,
+          "pdf_page": 61,
+          "image": "pages/page-0061.webp"
+        },
+        {
+          "title_urdu": "حیاتیاتی جغرافیہ",
+          "title_english": "Biogeography",
+          "title_arabic": "الجغرافيا الحيوية",
+          "title_roman_urdu": "Hayatiyati Jughrafiya",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 62,
+          "pdf_page": 63,
+          "image": "pages/page-0063.webp"
+        },
+        {
+          "title_urdu": "زراعتی جغرافیہ",
+          "title_english": "Agricultural Geography",
+          "title_arabic": "الجغرافيا الزراعية",
+          "title_roman_urdu": "Zirati Jughrafiya",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 63,
+          "pdf_page": 64,
+          "image": "pages/page-0064.webp"
+        },
+        {
+          "title_urdu": "سیاسی جغرافیہ",
+          "title_english": "Political Geography",
+          "title_arabic": "الجغرافيا السياسية",
+          "title_roman_urdu": "Siyasi Jughrafiya",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 64,
+          "pdf_page": 65,
+          "image": "pages/page-0065.webp"
+        },
+        {
+          "title_urdu": "صنعتی جغرافیہ",
+          "title_english": "Industrial Geography",
+          "title_arabic": "الجغرافيا الصناعية",
+          "title_roman_urdu": "Sanati Jughrafiya",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 65,
+          "pdf_page": 66,
+          "image": "pages/page-0066.webp"
+        },
+        {
+          "title_urdu": "طبیعی جغرافیہ",
+          "title_english": "Physical Geography",
+          "title_arabic": "الجغرافيا الطبيعية",
+          "title_roman_urdu": "Tabai Jughrafiya",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 66,
+          "pdf_page": 67,
+          "image": "pages/page-0067.webp"
+        },
+        {
+          "title_urdu": "معاشی جغرافیہ",
+          "title_english": "Economic Geography",
+          "title_arabic": "الجغرافيا الاقتصادية",
+          "title_roman_urdu": "Maashi Jughrafiya",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 67,
+          "pdf_page": 68,
+          "image": "pages/page-0068.webp"
+        },
+        {
+          "title_urdu": "نقل و حمل کا جغرافیہ",
+          "title_english": "Transport Geography",
+          "title_arabic": "جغرافية النقل",
+          "title_roman_urdu": "Naql-o-Hamal ka Jughrafiya",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 69,
+          "pdf_page": 70,
+          "image": "pages/page-0070.webp"
+        },
+        {
+          "title_urdu": "ارضی شکلیات",
+          "title_english": "Geomorphology",
+          "title_arabic": "جيومورفولوجيا",
+          "title_roman_urdu": "Arzi Shakliyat",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 70,
+          "pdf_page": 71,
+          "image": "pages/page-0071.webp"
+        },
+        {
+          "title_urdu": "بحریات",
+          "title_english": "Oceanography",
+          "title_arabic": "علم المحيطات",
+          "title_roman_urdu": "Bahriyat",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 71,
+          "pdf_page": 72,
+          "image": "pages/page-0072.webp"
+        },
+        {
+          "title_urdu": "جدید جغرافیائی تصورات",
+          "title_english": "Modern Geographical Concepts",
+          "title_arabic": "المفاهيم الجغرافية الحديثة",
+          "title_roman_urdu": "Jadeed Jughrafiyai Tasawwurat",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 72,
+          "pdf_page": 73,
+          "image": "pages/page-0073.webp"
+        },
+        {
+          "title_urdu": "جغرافیائی کھوج",
+          "title_english": "Geographical Exploration",
+          "title_arabic": "الاستكشاف الجغرافي",
+          "title_roman_urdu": "Jughrafiyai Khoj",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 75,
+          "pdf_page": 76,
+          "image": "pages/page-0076.webp"
+        },
+        {
+          "title_urdu": "علاقائی منصوبہ بندی",
+          "title_english": "Regional Planning",
+          "title_arabic": "التخطيط الاقليمي",
+          "title_roman_urdu": "Ilaqai Mansooba Bandi",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 82,
+          "pdf_page": 83,
+          "image": "pages/page-0083.webp"
+        },
+        {
+          "title_urdu": "علم آب و ہوا",
+          "title_english": "Climatology",
+          "title_arabic": "علم المناخ",
+          "title_roman_urdu": "Ilm-e-Aab-o-Hawa",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 87,
+          "pdf_page": 88,
+          "image": "pages/page-0088.webp"
+        },
+        {
+          "title_urdu": "فنِ نقشہ کشی",
+          "title_english": "Cartography",
+          "title_arabic": "فن رسم الخرائط",
+          "title_roman_urdu": "Fan-e-Naqsha Kashi",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 88,
+          "pdf_page": 89,
+          "image": "pages/page-0089.webp"
+        },
+        {
+          "title_urdu": "جنگلات",
+          "title_english": "Forestry",
+          "title_arabic": "الغابات",
+          "title_roman_urdu": "Janglat",
+          "level": 1,
+          "type": "section",
+          "printed_page": 93,
+          "pdf_page": 94,
+          "image": "pages/page-0094.webp"
+        },
+        {
+          "title_urdu": "جنگلات کی قسمیں",
+          "title_english": "Types of Forests",
+          "title_arabic": "انواع الغابات",
+          "title_roman_urdu": "Janglat ki Qismein",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 95,
+          "pdf_page": 96,
+          "image": "pages/page-0096.webp"
+        },
+        {
+          "title_urdu": "معاشی اہمیت کے درخت",
+          "title_english": "Trees of Economic Importance",
+          "title_arabic": "الاشجار ذات الاهمية الاقتصادية",
+          "title_roman_urdu": "Maashi Ahmiyat ke Darakht",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 98,
+          "pdf_page": 99,
+          "image": "pages/page-0099.webp"
+        },
+        {
+          "title_urdu": "جنگلاتی درخت، بحیثیت حفاظتی حصار",
+          "title_english": "Forest Trees as Protective Shelterbelts",
+          "title_arabic": "اشجار الغابات كحواجز واقية",
+          "title_roman_urdu": "Janglati Darakht Bahaisiyat Hifazati Hisar",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 100,
+          "pdf_page": 101,
+          "image": "pages/page-0101.webp"
+        },
+        {
+          "title_urdu": "دنیا کے معتدل جنگلات میں لکڑی کی مقدار",
+          "title_english": "Timber Volume in Temperate Forests of the World",
+          "title_arabic": "كمية الاخشاب في الغابات المعتدلة في العالم",
+          "title_roman_urdu": "Dunya ke Motadil Janglat mein Lakri ki Miqdar",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 103,
+          "pdf_page": 104,
+          "image": "pages/page-0104.webp"
+        },
+        {
+          "title_urdu": "حیاتیات",
+          "title_english": "Biology",
+          "title_arabic": "علم الاحياء",
+          "title_roman_urdu": "Hayatiyat",
+          "level": 1,
+          "type": "section",
+          "printed_page": 107,
+          "pdf_page": 108,
+          "image": "pages/page-0108.webp"
+        },
+        {
+          "title_urdu": "بحری حیاتیات",
+          "title_english": "Marine Biology",
+          "title_arabic": "الاحياء البحرية",
+          "title_roman_urdu": "Bahri Hayatiyat",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 109,
+          "pdf_page": 110,
+          "image": "pages/page-0110.webp"
+        },
+        {
+          "title_urdu": "حیات",
+          "title_english": "Life",
+          "title_arabic": "الحياة",
+          "title_roman_urdu": "Hayat",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 115,
+          "pdf_page": 116,
+          "image": "pages/page-0116.webp"
+        },
+        {
+          "title_urdu": "حیات اور اشعاع ریزی",
+          "title_english": "Life and Radiation",
+          "title_arabic": "الحياة والاشعاع",
+          "title_roman_urdu": "Hayat aur Isha Rezi",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 134,
+          "pdf_page": 135,
+          "image": "pages/page-0135.webp"
+        },
+        {
+          "title_urdu": "سالماتی حیاتیات",
+          "title_english": "Molecular Biology",
+          "title_arabic": "الاحياء الجزيئية",
+          "title_roman_urdu": "Salimati Hayatiyat",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 140,
+          "pdf_page": 141,
+          "image": "pages/page-0141.webp"
+        },
+        {
+          "title_urdu": "ماحولی حیاتیات",
+          "title_english": "Ecology",
+          "title_arabic": "علم البيئة",
+          "title_roman_urdu": "Maholi Hayatiyat",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 142,
+          "pdf_page": 143,
+          "image": "pages/page-0143.webp"
+        },
+        {
+          "title_urdu": "نامیاتی ارتقا",
+          "title_english": "Organic Evolution",
+          "title_arabic": "التطور العضوي",
+          "title_roman_urdu": "Namiyati Irtiqa",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 147,
+          "pdf_page": 148,
+          "image": "pages/page-0148.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3284-urdu-daira-maarif-e-islamiah-vol-01",
+      "mjbz_id": "3284",
+      "title_urdu": "اردو دائرہ معارف اسلامیہ (جلد 1: آئین — اجوف)",
+      "title_english": "Urdu Encyclopaedia of Islam (Vol. 1: Ain - Ajwaf)",
+      "title_arabic": "دائرة المعارف الاسلامية الاردية (المجلد 1: آيين - أجوف)",
+      "title_roman_urdu": "Urdu Daira-e-Maarif-e-Islamia (Jild 1: Aain - Ajwaf)",
+      "page_count": 1036,
+      "page_offset": 13,
+      "toc_count": 52,
+      "toc": [
+        {
+          "title_urdu": "سرورق",
+          "title_english": "Cover Page",
+          "title_arabic": "الغلاف",
+          "title_roman_urdu": "Sar-e-Warq",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 1,
+          "image": "pages/page-0001.webp"
+        },
+        {
+          "title_urdu": "صفحۂ عنوان",
+          "title_english": "Title Page",
+          "title_arabic": "صفحة العنوان",
+          "title_roman_urdu": "Safha-e-Unwan",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 2,
+          "image": "pages/page-0002.webp"
+        },
+        {
+          "title_urdu": "ادارۂ تحریر و مجلسِ انتظامیہ",
+          "title_english": "Editorial Board and Managing Committee",
+          "title_arabic": "هيئة التحرير والمجلس الاداري",
+          "title_roman_urdu": "Idara-e-Tahrir o Majlis-e-Intizamiya",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 3,
+          "image": "pages/page-0003.webp"
+        },
+        {
+          "title_urdu": "رموز و اختصارات (الف): عربی، فارسی اور ترکی کتابیں",
+          "title_english": "Symbols and Abbreviations (A): Arabic, Persian and Turkish Books",
+          "title_arabic": "الرموز والاختصارات (أ): الكتب العربية والفارسية والتركية",
+          "title_roman_urdu": "Rumuz o Ikhtisarat (Alif): Arabi, Farsi aur Turki Kitabein",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 4,
+          "image": "pages/page-0004.webp"
+        },
+        {
+          "title_urdu": "رموز و اختصارات (ب): انگریزی، فرانسیسی، جرمن اور جدید ترکی کتابیں",
+          "title_english": "Symbols and Abbreviations (B): English, French, German and Modern Turkish Books",
+          "title_arabic": "الرموز والاختصارات (ب): الكتب الانجليزية والفرنسية والالمانية والتركية الحديثة",
+          "title_roman_urdu": "Rumuz o Ikhtisarat (Be): Angrezi, Fransisi, German aur Jadeed Turki Kitabein",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 8,
+          "image": "pages/page-0008.webp"
+        },
+        {
+          "title_urdu": "رموز و اختصارات (ج): جرائد و سلاسل",
+          "title_english": "Symbols and Abbreviations (C): Journals and Series",
+          "title_arabic": "الرموز والاختصارات (ج): المجلات والسلاسل",
+          "title_roman_urdu": "Rumuz o Ikhtisarat (Jeem): Jaraid o Salasil",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 10,
+          "image": "pages/page-0010.webp"
+        },
+        {
+          "title_urdu": "بعض علامات جو اکثر اس کتاب میں آئی ہیں (د)",
+          "title_english": "Symbols and Transliteration Marks Used Frequently (D)",
+          "title_arabic": "بعض العلامات المستخدمة كثيرا في هذا الكتاب (د)",
+          "title_roman_urdu": "Baaz Alamat jo Aksar is Kitab mein Aayi hain (Dal)",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 13,
+          "image": "pages/page-0013.webp"
+        },
+        {
+          "title_urdu": "آئین",
+          "title_english": "Aain (Law / Regulation)",
+          "title_arabic": "آيين",
+          "title_roman_urdu": "Aain",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 1,
+          "pdf_page": 14,
+          "image": "pages/page-0014.webp"
+        },
+        {
+          "title_urdu": "آب",
+          "title_english": "Ab (Water)",
+          "title_arabic": "آب",
+          "title_roman_urdu": "Ab",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 2,
+          "pdf_page": 15,
+          "image": "pages/page-0015.webp"
+        },
+        {
+          "title_urdu": "آبادان",
+          "title_english": "Abadan",
+          "title_arabic": "آبادان",
+          "title_roman_urdu": "Abadan",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 3,
+          "pdf_page": 16,
+          "image": "pages/page-0016.webp"
+        },
+        {
+          "title_urdu": "آبادہ",
+          "title_english": "Abadeh",
+          "title_arabic": "آباده",
+          "title_roman_urdu": "Abadah",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 3,
+          "pdf_page": 16,
+          "image": "pages/page-0016.webp"
+        },
+        {
+          "title_urdu": "آبازه / آبازه پاشا",
+          "title_english": "Abaza / Abaza Pasha",
+          "title_arabic": "أبازة / أبازة باشا",
+          "title_roman_urdu": "Abaza / Abaza Pasha",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 3,
+          "pdf_page": 16,
+          "image": "pages/page-0016.webp"
+        },
+        {
+          "title_urdu": "آبازه حسن پاشا",
+          "title_english": "Abaza Hasan Pasha",
+          "title_arabic": "أبازة حسن باشا",
+          "title_roman_urdu": "Abaza Hasan Pasha",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 4,
+          "pdf_page": 17,
+          "image": "pages/page-0017.webp"
+        },
+        {
+          "title_urdu": "آبازه محمد پاشا",
+          "title_english": "Abaza Muhammad Pasha",
+          "title_arabic": "أبازة محمد باشا",
+          "title_roman_urdu": "Abaza Muhammad Pasha",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 5,
+          "pdf_page": 18,
+          "image": "pages/page-0018.webp"
+        },
+        {
+          "title_urdu": "آبان",
+          "title_english": "Aban",
+          "title_arabic": "آبان",
+          "title_roman_urdu": "Aban",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 5,
+          "pdf_page": 18,
+          "image": "pages/page-0018.webp"
+        },
+        {
+          "title_urdu": "آبَسْکُون (یا ابسکون)",
+          "title_english": "Abaskun",
+          "title_arabic": "آبسكون",
+          "title_roman_urdu": "Abaskun",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 6,
+          "pdf_page": 19,
+          "image": "pages/page-0019.webp"
+        },
+        {
+          "title_urdu": "آبَنُوس",
+          "title_english": "Abanus (Ebony)",
+          "title_arabic": "آبنوس",
+          "title_roman_urdu": "Abanus",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 7,
+          "pdf_page": 20,
+          "image": "pages/page-0020.webp"
+        },
+        {
+          "title_urdu": "آت (آت بازار، آت میدان)",
+          "title_english": "At (At Bazaar, At Maydan)",
+          "title_arabic": "آت",
+          "title_roman_urdu": "At",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 9,
+          "pdf_page": 22,
+          "image": "pages/page-0022.webp"
+        },
+        {
+          "title_urdu": "آتش (خواجہ حیدر علی)",
+          "title_english": "Atish (Khwaja Haidar Ali)",
+          "title_arabic": "آتش (خواجة حيدر علي)",
+          "title_roman_urdu": "Atish (Khwaja Haidar Ali)",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 10,
+          "pdf_page": 23,
+          "image": "pages/page-0023.webp"
+        },
+        {
+          "title_urdu": "الآثار العَلَوِیَّة",
+          "title_english": "Al-Athar al-Alawiyya (Meteorology)",
+          "title_arabic": "الآثار العلوية",
+          "title_roman_urdu": "Al-Athar al-Alawiyya",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 14,
+          "pdf_page": 27,
+          "image": "pages/page-0027.webp"
+        },
+        {
+          "title_urdu": "آخال تِیکَہ",
+          "title_english": "Akhal-Teke",
+          "title_arabic": "آخال تيكة",
+          "title_roman_urdu": "Akhal-Tekah",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 17,
+          "pdf_page": 30,
+          "image": "pages/page-0030.webp"
+        },
+        {
+          "title_urdu": "آخِرَت",
+          "title_english": "Akhirat (The Hereafter)",
+          "title_arabic": "آخرة",
+          "title_roman_urdu": "Akhirat",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 17,
+          "pdf_page": 30,
+          "image": "pages/page-0030.webp"
+        },
+        {
+          "title_urdu": "آخری چہار شنبہ",
+          "title_english": "Akhiri Chahar Shanba",
+          "title_arabic": "آخري جهار شنبه",
+          "title_roman_urdu": "Akhiri Chahar Shanba",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 18,
+          "pdf_page": 31,
+          "image": "pages/page-0031.webp"
+        },
+        {
+          "title_urdu": "آخْسَخَہ",
+          "title_english": "Akhsakha (Akhalzikh)",
+          "title_arabic": "آخسخة",
+          "title_roman_urdu": "Akhsakha",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 21,
+          "pdf_page": 34,
+          "image": "pages/page-0034.webp"
+        },
+        {
+          "title_urdu": "آدم",
+          "title_english": "Adam",
+          "title_arabic": "آدم",
+          "title_roman_urdu": "Adam",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 22,
+          "pdf_page": 35,
+          "image": "pages/page-0035.webp"
+        },
+        {
+          "title_urdu": "آدم بنوڑی، شیخ",
+          "title_english": "Adam Banuri, Shaikh",
+          "title_arabic": "آدم بنوري، الشيخ",
+          "title_roman_urdu": "Adam Banuri, Shaikh",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 27,
+          "pdf_page": 40,
+          "image": "pages/page-0040.webp"
+        },
+        {
+          "title_urdu": "آدیامان",
+          "title_english": "Adiyaman",
+          "title_arabic": "آديامان",
+          "title_roman_urdu": "Adiyaman",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 29,
+          "pdf_page": 42,
+          "image": "pages/page-0042.webp"
+        },
+        {
+          "title_urdu": "آدینہ بیگ خان",
+          "title_english": "Adina Beg Khan",
+          "title_arabic": "آدينة بيك خان",
+          "title_roman_urdu": "Adina Beg Khan",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 30,
+          "pdf_page": 43,
+          "image": "pages/page-0043.webp"
+        },
+        {
+          "title_urdu": "آذر (لطف علی حاجی اصفہانی بیگدلی)",
+          "title_english": "Azar (Lutf Ali Begdili Isfahani)",
+          "title_arabic": "آذر (لطف علي حاجي أصفهاني بيكدلي)",
+          "title_roman_urdu": "Azar (Lutf Ali Haji Isfahani Begdili)",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 33,
+          "pdf_page": 46,
+          "image": "pages/page-0046.webp"
+        },
+        {
+          "title_urdu": "آذر (یا آذر ماہ)",
+          "title_english": "Azar (or Azar Mah)",
+          "title_arabic": "آذر (أو آذر ماه)",
+          "title_roman_urdu": "Azar (ya Azar Mah)",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 36,
+          "pdf_page": 49,
+          "image": "pages/page-0049.webp"
+        },
+        {
+          "title_urdu": "آذربایجان",
+          "title_english": "Azerbaijan",
+          "title_arabic": "أذربيجان",
+          "title_roman_urdu": "Azerbaijan",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 37,
+          "pdf_page": 50,
+          "image": "pages/page-0050.webp"
+        },
+        {
+          "title_urdu": "آذری (زبان و ادب)",
+          "title_english": "Azeri (Language and Literature)",
+          "title_arabic": "آذري (اللغة والأدب)",
+          "title_roman_urdu": "Azari (Zaban o Adab)",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 43,
+          "pdf_page": 56,
+          "image": "pages/page-0056.webp"
+        },
+        {
+          "title_urdu": "آذری (حمزہ بن علی ملک طوسی بیہقی)",
+          "title_english": "Azari (Hamza b. Ali Malik Tusi Baihaqi)",
+          "title_arabic": "آذري (حمزة بن علي ملك طوسي بيهقي)",
+          "title_roman_urdu": "Azari (Hamza bin Ali Malik Tusi Baihaqi)",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 49,
+          "pdf_page": 62,
+          "image": "pages/page-0062.webp"
+        },
+        {
+          "title_urdu": "آرال",
+          "title_english": "Aral Sea",
+          "title_arabic": "آرال",
+          "title_roman_urdu": "Aral",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 54,
+          "pdf_page": 67,
+          "image": "pages/page-0067.webp"
+        },
+        {
+          "title_urdu": "آرْتْوِیْن",
+          "title_english": "Artvin",
+          "title_arabic": "آرتوين",
+          "title_roman_urdu": "Artvin",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 58,
+          "pdf_page": 71,
+          "image": "pages/page-0071.webp"
+        },
+        {
+          "title_urdu": "آرٹ",
+          "title_english": "Art",
+          "title_arabic": "آرت (الفن)",
+          "title_roman_urdu": "Art",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 58,
+          "pdf_page": 71,
+          "image": "pages/page-0071.webp"
+        },
+        {
+          "title_urdu": "آرجیش",
+          "title_english": "Arjish (Ercis)",
+          "title_arabic": "أرجيش",
+          "title_roman_urdu": "Arjish",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 58,
+          "pdf_page": 71,
+          "image": "pages/page-0071.webp"
+        },
+        {
+          "title_urdu": "آرجیش طاغ",
+          "title_english": "Arjish Dagh (Mount Erciyes)",
+          "title_arabic": "أرجيش طاغ",
+          "title_roman_urdu": "Arjish Dagh",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 59,
+          "pdf_page": 72,
+          "image": "pages/page-0072.webp"
+        },
+        {
+          "title_urdu": "آرزاو",
+          "title_english": "Arzew",
+          "title_arabic": "أرزاو",
+          "title_roman_urdu": "Arzau",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 60,
+          "pdf_page": 73,
+          "image": "pages/page-0073.webp"
+        },
+        {
+          "title_urdu": "آرزو (سراج الدین علی خان آرزو)",
+          "title_english": "Arzu (Siraj-ud-Din Ali Khan Arzu)",
+          "title_arabic": "آرزو (سراج الدين علي خان آرزو)",
+          "title_roman_urdu": "Arzu (Siraj-ud-Din Ali Khan Arzu)",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 61,
+          "pdf_page": 74,
+          "image": "pages/page-0074.webp"
+        },
+        {
+          "title_urdu": "آرسلان",
+          "title_english": "Arslan",
+          "title_arabic": "أرسلان",
+          "title_roman_urdu": "Arslan",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 67,
+          "pdf_page": 80,
+          "image": "pages/page-0080.webp"
+        },
+        {
+          "title_urdu": "آرسلان بن سلجوق",
+          "title_english": "Arslan b. Saljuq",
+          "title_arabic": "أرسلان بن سلجوق",
+          "title_roman_urdu": "Arslan bin Saljuq",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 67,
+          "pdf_page": 80,
+          "image": "pages/page-0080.webp"
+        },
+        {
+          "title_urdu": "آرسلان بن طغرل",
+          "title_english": "Arslan b. Tughril",
+          "title_arabic": "أرسلان بن طغرل",
+          "title_roman_urdu": "Arslan bin Tughril",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 69,
+          "pdf_page": 82,
+          "image": "pages/page-0082.webp"
+        },
+        {
+          "title_urdu": "آرسلان ارغون",
+          "title_english": "Arslan Arghun",
+          "title_arabic": "أرسلان أرغون",
+          "title_roman_urdu": "Arslan Arghun",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 69,
+          "pdf_page": 82,
+          "image": "pages/page-0082.webp"
+        },
+        {
+          "title_urdu": "آرسلان خان",
+          "title_english": "Arslan Khan (Muhammad b. Sulaiman)",
+          "title_arabic": "أرسلان خان",
+          "title_roman_urdu": "Arslan Khan",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 70,
+          "pdf_page": 83,
+          "image": "pages/page-0083.webp"
+        },
+        {
+          "title_urdu": "آرسلان شاہ بن طغرل شاہ",
+          "title_english": "Arslan Shah b. Tughril Shah",
+          "title_arabic": "أرسلان شاه بن طغرل شاه",
+          "title_roman_urdu": "Arslan Shah bin Tughril Shah",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 71,
+          "pdf_page": 84,
+          "image": "pages/page-0084.webp"
+        },
+        {
+          "title_urdu": "آرسلان شاہ بن کرمان شاہ",
+          "title_english": "Arslan Shah b. Kirman Shah",
+          "title_arabic": "أرسلان شاه بن كرمان شاه",
+          "title_roman_urdu": "Arslan Shah bin Kirman Shah",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 72,
+          "pdf_page": 85,
+          "image": "pages/page-0085.webp"
+        },
+        {
+          "title_urdu": "آرسلان شاہ بن مسعود",
+          "title_english": "Arslan Shah b. Masud (Zangid)",
+          "title_arabic": "أرسلان شاه بن مسعود",
+          "title_roman_urdu": "Arslan Shah bin Masud",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 72,
+          "pdf_page": 85,
+          "image": "pages/page-0085.webp"
+        },
+        {
+          "title_urdu": "آرسلان شاہ بن مسعود بن ابراہیم غزنوی",
+          "title_english": "Arslan Shah b. Masud b. Ibrahim Ghaznawi",
+          "title_arabic": "أرسلان شاه بن مسعود بن إبراهيم الغزنوي",
+          "title_roman_urdu": "Arslan Shah bin Masud bin Ibrahim Ghaznawi",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 72,
+          "pdf_page": 85,
+          "image": "pages/page-0085.webp"
+        },
+        {
+          "title_urdu": "آرسلان لی",
+          "title_english": "Arslanli",
+          "title_arabic": "أرسلان لي",
+          "title_roman_urdu": "Arslanli",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 75,
+          "pdf_page": 88,
+          "image": "pages/page-0088.webp"
+        },
+        {
+          "title_urdu": "آرکاٹ",
+          "title_english": "Arcot",
+          "title_arabic": "آركات",
+          "title_roman_urdu": "Arcot",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 75,
+          "pdf_page": 88,
+          "image": "pages/page-0088.webp"
+        },
+        {
+          "title_urdu": "آرناودلق",
+          "title_english": "Arnawutluk (Albania)",
+          "title_arabic": "أرناؤدلق (ألبانيا)",
+          "title_roman_urdu": "Arnawudluq (Albania)",
+          "level": 1,
+          "type": "entry",
+          "printed_page": 76,
+          "pdf_page": 89,
+          "image": "pages/page-0089.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3296-urdu-daira-maarif-e-islamiah-vol-10",
+      "mjbz_id": "3296",
+      "title_urdu": "اردو دائرہ معارف اسلامیہ (جلد دہم)",
+      "title_english": "Urdu Encyclopaedia of Islam (Vol. 10)",
+      "title_arabic": "دائرة المعارف الاسلامية الاردية (المجلد العاشر)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah (Jild 10)",
+      "page_count": 885,
+      "page_offset": 13,
+      "toc_count": 56,
+      "toc": [
+        {
+          "title_urdu": "سرورق: اردو دائرہ معارف اسلامیہ (جلد دہم)",
+          "title_english": "Cover: Urdu Encyclopaedia of Islam (Vol. 10)",
+          "title_arabic": "الغلاف: دائرة المعارف الاسلامية الاردية (المجلد العاشر)",
+          "title_roman_urdu": "Sar-e-Waraq: Urdu Daira Maarif-e-Islamiah (Jild 10)",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 1,
+          "image": "pages/page-0001.webp"
+        },
+        {
+          "title_urdu": "اختصارات و رموز وغیرہ — اختصارات (ا)",
+          "title_english": "Abbreviations and Symbols - (a) Arabic, Persian, Turkish Books",
+          "title_arabic": "الاختصارات والرموز - (ا) الكتب العربية والفارسية والتركية",
+          "title_roman_urdu": "Ikhtisarat wa Rumuz waghaira - Ikhtisarat (Alif)",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 2,
+          "image": "pages/page-0002.webp"
+        },
+        {
+          "title_urdu": "(ب) کتب انگریزی، فرانسیسی، جرمن، جدید ترکی وغیرہ کے اختصارات",
+          "title_english": "(b) Abbreviations of English, French, German, Modern Turkish Books",
+          "title_arabic": "(ب) اختصارات الكتب الانجليزية والفرنسية والالمانية والتركية الحديثة",
+          "title_roman_urdu": "(Ba) Kutub Angrezi, Fransisi, Jarman, Jadeed Turki waghaira ke Ikhtisarat",
+          "level": 2,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 6,
+          "image": "pages/page-0006.webp"
+        },
+        {
+          "title_urdu": "(ج) مجلات، سلسلہ ہائے کتب (۱) وغیرہ",
+          "title_english": "(c) Journals, Book Series, etc.",
+          "title_arabic": "(ج) المجلات وسلاسل الكتب وغيرها",
+          "title_roman_urdu": "(Jim) Majallat, Silsila-haye Kutub waghaira",
+          "level": 2,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 9,
+          "image": "pages/page-0009.webp"
+        },
+        {
+          "title_urdu": "علامات و رموز و اعراب",
+          "title_english": "Signs, Symbols, and Diacritics",
+          "title_arabic": "العلامات والرموز والاعراب",
+          "title_roman_urdu": "Alamat wa Rumuz wa Aerab",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 12,
+          "image": "pages/page-0012.webp"
+        },
+        {
+          "title_urdu": "۴۔ متبادل حروف",
+          "title_english": "4. Equivalent / Alternative Letters",
+          "title_arabic": "4. الحروف البديلة",
+          "title_roman_urdu": "4. Mutabadil Huruf",
+          "level": 2,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 13,
+          "image": "pages/page-0013.webp"
+        },
+        {
+          "title_urdu": "حرف ڈ",
+          "title_english": "Letter D (Retroflex Dal)",
+          "title_arabic": "حرف الدال المثقلة",
+          "title_roman_urdu": "Harf-e-Dal (Musaqqila)",
+          "level": 1,
+          "type": "section",
+          "printed_page": 1,
+          "pdf_page": 14,
+          "image": "pages/page-0014.webp"
+        },
+        {
+          "title_urdu": "ڈاؤٹی",
+          "title_english": "Doughty",
+          "title_arabic": "داوتي",
+          "title_roman_urdu": "Doughty",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 1,
+          "pdf_page": 14,
+          "image": "pages/page-0014.webp"
+        },
+        {
+          "title_urdu": "ڈہومی",
+          "title_english": "Dahomey",
+          "title_arabic": "داهومي",
+          "title_roman_urdu": "Dahomey",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 2,
+          "pdf_page": 15,
+          "image": "pages/page-0015.webp"
+        },
+        {
+          "title_urdu": "ڈُخویہ",
+          "title_english": "de Goeje",
+          "title_arabic": "دي خويه",
+          "title_roman_urdu": "De Goeje",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 2,
+          "pdf_page": 15,
+          "image": "pages/page-0015.webp"
+        },
+        {
+          "title_urdu": "ڈراما",
+          "title_english": "Drama",
+          "title_arabic": "الدراما",
+          "title_roman_urdu": "Drama",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 3,
+          "pdf_page": 16,
+          "image": "pages/page-0016.webp"
+        },
+        {
+          "title_urdu": "ڈوزی",
+          "title_english": "Dozy (Reinhart Dozy)",
+          "title_arabic": "دوزي",
+          "title_roman_urdu": "Dozy",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 3,
+          "pdf_page": 16,
+          "image": "pages/page-0016.webp"
+        },
+        {
+          "title_urdu": "ڈوگر",
+          "title_english": "Dogar",
+          "title_arabic": "دوغر",
+          "title_roman_urdu": "Dogar",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 4,
+          "pdf_page": 17,
+          "image": "pages/page-0017.webp"
+        },
+        {
+          "title_urdu": "ڈَی ٹریسی",
+          "title_english": "De Tracy",
+          "title_arabic": "دي تريسي",
+          "title_roman_urdu": "De Tracy",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 4,
+          "pdf_page": 17,
+          "image": "pages/page-0017.webp"
+        },
+        {
+          "title_urdu": "ڈیرہ جات",
+          "title_english": "Derajat",
+          "title_arabic": "ديرا جات",
+          "title_roman_urdu": "Derajat",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 4,
+          "pdf_page": 17,
+          "image": "pages/page-0017.webp"
+        },
+        {
+          "title_urdu": "ڈھاکہ",
+          "title_english": "Dhaka",
+          "title_arabic": "داكا",
+          "title_roman_urdu": "Dhaka",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 5,
+          "pdf_page": 18,
+          "image": "pages/page-0018.webp"
+        },
+        {
+          "title_urdu": "حرف ذ",
+          "title_english": "Letter Dhal",
+          "title_arabic": "حرف الذال",
+          "title_roman_urdu": "Harf-e-Zhal",
+          "level": 1,
+          "type": "section",
+          "printed_page": 9,
+          "pdf_page": 22,
+          "image": "pages/page-0022.webp"
+        },
+        {
+          "title_urdu": "ذات",
+          "title_english": "Dhat (Essence)",
+          "title_arabic": "ذات",
+          "title_roman_urdu": "Zat",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 10,
+          "pdf_page": 23,
+          "image": "pages/page-0023.webp"
+        },
+        {
+          "title_urdu": "ذاتُ الْهِمَّة",
+          "title_english": "Dhat al-Himmah",
+          "title_arabic": "ذات الهمة",
+          "title_roman_urdu": "Zat-ul-Himmah",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 11,
+          "pdf_page": 24,
+          "image": "pages/page-0024.webp"
+        },
+        {
+          "title_urdu": "ذاتُ السَّوارِی",
+          "title_english": "Dhat al-Sawari",
+          "title_arabic": "ذات الصواري",
+          "title_roman_urdu": "Zat-us-Sawari",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 11,
+          "pdf_page": 24,
+          "image": "pages/page-0024.webp"
+        },
+        {
+          "title_urdu": "ذاتی",
+          "title_english": "Zati (Ottoman Poet)",
+          "title_arabic": "ذاتي",
+          "title_roman_urdu": "Zati",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 11,
+          "pdf_page": 24,
+          "image": "pages/page-0024.webp"
+        },
+        {
+          "title_urdu": "ذاتی (سلیمان)",
+          "title_english": "Zati (Sulayman)",
+          "title_arabic": "ذاتي (سليمان)",
+          "title_roman_urdu": "Zati (Sulaiman)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 13,
+          "pdf_page": 26,
+          "image": "pages/page-0026.webp"
+        },
+        {
+          "title_urdu": "الذّٰرِیٰت",
+          "title_english": "Adh-Dhariyat (Surah)",
+          "title_arabic": "الذاريات",
+          "title_roman_urdu": "Az-Zariyat",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 13,
+          "pdf_page": 26,
+          "image": "pages/page-0026.webp"
+        },
+        {
+          "title_urdu": "ذاکر",
+          "title_english": "Zakir (Qasim Bey Zakir)",
+          "title_arabic": "ذاكر",
+          "title_roman_urdu": "Zakir",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 15,
+          "pdf_page": 28,
+          "image": "pages/page-0028.webp"
+        },
+        {
+          "title_urdu": "ذُباب",
+          "title_english": "Dhubab (Fly)",
+          "title_arabic": "ذباب",
+          "title_roman_urdu": "Zubab",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 16,
+          "pdf_page": 29,
+          "image": "pages/page-0029.webp"
+        },
+        {
+          "title_urdu": "ذُبیان",
+          "title_english": "Dhubyan",
+          "title_arabic": "ذبيان",
+          "title_roman_urdu": "Zubyan",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 17,
+          "pdf_page": 30,
+          "image": "pages/page-0030.webp"
+        },
+        {
+          "title_urdu": "ذَبیحَة",
+          "title_english": "Dhabihah (Slaughter)",
+          "title_arabic": "ذبيحة",
+          "title_roman_urdu": "Zabihah",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 17,
+          "pdf_page": 30,
+          "image": "pages/page-0030.webp"
+        },
+        {
+          "title_urdu": "ذِراع",
+          "title_english": "Dhira (Cubit)",
+          "title_arabic": "ذراع",
+          "title_roman_urdu": "Zira",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 19,
+          "pdf_page": 32,
+          "image": "pages/page-0032.webp"
+        },
+        {
+          "title_urdu": "ذَرَّة",
+          "title_english": "Dharrah (Atom)",
+          "title_arabic": "ذرة",
+          "title_roman_urdu": "Zarrah",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 21,
+          "pdf_page": 34,
+          "image": "pages/page-0034.webp"
+        },
+        {
+          "title_urdu": "ذَکاۃ",
+          "title_english": "Dhakah (Ritual Slaughter)",
+          "title_arabic": "ذكاة",
+          "title_roman_urdu": "Zakat",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 22,
+          "pdf_page": 35,
+          "image": "pages/page-0035.webp"
+        },
+        {
+          "title_urdu": "ذِکر",
+          "title_english": "Dhikr (Remembrance)",
+          "title_arabic": "ذكر",
+          "title_roman_urdu": "Zikr",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 22,
+          "pdf_page": 35,
+          "image": "pages/page-0035.webp"
+        },
+        {
+          "title_urdu": "ذَمار",
+          "title_english": "Dhamar",
+          "title_arabic": "ذمار",
+          "title_roman_urdu": "Zamar",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 24,
+          "pdf_page": 37,
+          "image": "pages/page-0037.webp"
+        },
+        {
+          "title_urdu": "ذِمّہ",
+          "title_english": "Dhimmah (Protection / Covenant)",
+          "title_arabic": "ذمة",
+          "title_roman_urdu": "Zimmah",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 25,
+          "pdf_page": 38,
+          "image": "pages/page-0038.webp"
+        },
+        {
+          "title_urdu": "ذِمّی",
+          "title_english": "Dhimmi",
+          "title_arabic": "ذمي",
+          "title_roman_urdu": "Zimmi",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 38,
+          "pdf_page": 51,
+          "image": "pages/page-0051.webp"
+        },
+        {
+          "title_urdu": "ذَنَب",
+          "title_english": "Dhanab",
+          "title_arabic": "ذنب",
+          "title_roman_urdu": "Zanab",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 38,
+          "pdf_page": 51,
+          "image": "pages/page-0051.webp"
+        },
+        {
+          "title_urdu": "الذُّنُوْب، دفن",
+          "title_english": "Adh-Dhunub, Dafn",
+          "title_arabic": "الذنوب، دفن",
+          "title_roman_urdu": "Az-Zunub, Dafn",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 38,
+          "pdf_page": 51,
+          "image": "pages/page-0051.webp"
+        },
+        {
+          "title_urdu": "ذُو، ذِی، ذَا",
+          "title_english": "Dhu, Dhi, Dha",
+          "title_arabic": "ذو، ذي، ذا",
+          "title_roman_urdu": "Zu, Zi, Za",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 39,
+          "pdf_page": 52,
+          "image": "pages/page-0052.webp"
+        },
+        {
+          "title_urdu": "ذُوالحِجَّہ",
+          "title_english": "Dhu al-Hijjah",
+          "title_arabic": "ذو الحجة",
+          "title_roman_urdu": "Zul-Hijjah",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 40,
+          "pdf_page": 53,
+          "image": "pages/page-0053.webp"
+        },
+        {
+          "title_urdu": "ذُوالْخَلَصَہ",
+          "title_english": "Dhu al-Khalasah",
+          "title_arabic": "ذو الخلصة",
+          "title_roman_urdu": "Zul-Khalasah",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 40,
+          "pdf_page": 53,
+          "image": "pages/page-0053.webp"
+        },
+        {
+          "title_urdu": "ذُوالرُّمَّۃ",
+          "title_english": "Dhu al-Rummah",
+          "title_arabic": "ذو الرمة",
+          "title_roman_urdu": "Zur-Rummah",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 41,
+          "pdf_page": 54,
+          "image": "pages/page-0054.webp"
+        },
+        {
+          "title_urdu": "ذُوالشَّریٰ",
+          "title_english": "Dhu al-Shara (Dusares)",
+          "title_arabic": "ذو الشرى",
+          "title_roman_urdu": "Zush-Shara",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 44,
+          "pdf_page": 57,
+          "image": "pages/page-0057.webp"
+        },
+        {
+          "title_urdu": "ذُوالْفَقار",
+          "title_english": "Dhu al-Faqar",
+          "title_arabic": "ذو الفقار",
+          "title_roman_urdu": "Zul-Faqar",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 46,
+          "pdf_page": 59,
+          "image": "pages/page-0059.webp"
+        },
+        {
+          "title_urdu": "ذُوالْفَقَارِیَّہ",
+          "title_english": "Dhu al-Faqariyyah",
+          "title_arabic": "ذو الفقارية",
+          "title_roman_urdu": "Zul-Faqariyyah",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 47,
+          "pdf_page": 60,
+          "image": "pages/page-0060.webp"
+        },
+        {
+          "title_urdu": "ذَوْق",
+          "title_english": "Dhawq (Taste / Aesthetics / Sufism)",
+          "title_arabic": "ذوق",
+          "title_roman_urdu": "Zauq",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 48,
+          "pdf_page": 61,
+          "image": "pages/page-0061.webp"
+        },
+        {
+          "title_urdu": "ذوق",
+          "title_english": "Zauq (Shaikh Muhammad Ibrahim)",
+          "title_arabic": "ذوق (الشيخ محمد ابراهيم)",
+          "title_roman_urdu": "Zauq (Shaikh Muhammad Ibrahim)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 50,
+          "pdf_page": 63,
+          "image": "pages/page-0063.webp"
+        },
+        {
+          "title_urdu": "ذُوقار",
+          "title_english": "Dhu Qar",
+          "title_arabic": "ذو قار",
+          "title_roman_urdu": "Zu Qar",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 54,
+          "pdf_page": 67,
+          "image": "pages/page-0067.webp"
+        },
+        {
+          "title_urdu": "ذُوالْقَدْر",
+          "title_english": "Dhu al-Qadr (Dulkadir Dynasty)",
+          "title_arabic": "ذو القدر",
+          "title_roman_urdu": "Zul-Qadr",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 56,
+          "pdf_page": 69,
+          "image": "pages/page-0069.webp"
+        },
+        {
+          "title_urdu": "ذُوالْقَرْنَیْن",
+          "title_english": "Dhu al-Qarnayn",
+          "title_arabic": "ذو القرنين",
+          "title_roman_urdu": "Zul-Qarnain",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 61,
+          "pdf_page": 74,
+          "image": "pages/page-0074.webp"
+        },
+        {
+          "title_urdu": "ذُو الْقَعْدَہ",
+          "title_english": "Dhu al-Qa'dah",
+          "title_arabic": "ذو القعدة",
+          "title_roman_urdu": "Zul-Qaadah",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 62,
+          "pdf_page": 75,
+          "image": "pages/page-0075.webp"
+        },
+        {
+          "title_urdu": "ذُوالْکِفْل",
+          "title_english": "Dhu al-Kifl",
+          "title_arabic": "ذو الكفل",
+          "title_roman_urdu": "Zul-Kifl",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 62,
+          "pdf_page": 75,
+          "image": "pages/page-0075.webp"
+        },
+        {
+          "title_urdu": "ذُوالنُّون",
+          "title_english": "Dhu al-Nun al-Misri",
+          "title_arabic": "ذو النون المصري",
+          "title_roman_urdu": "Zun-Nun al-Misri",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 63,
+          "pdf_page": 76,
+          "image": "pages/page-0076.webp"
+        },
+        {
+          "title_urdu": "ذُوالنُّون (اَرْغُون)",
+          "title_english": "Dhu al-Nun (Arghun)",
+          "title_arabic": "ذو النون (ارغون)",
+          "title_roman_urdu": "Zun-Nun (Arghun)",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 65,
+          "pdf_page": 78,
+          "image": "pages/page-0078.webp"
+        },
+        {
+          "title_urdu": "ذُوالنُّون (بنو)",
+          "title_english": "Banu Dhi al-Nun (Toledo)",
+          "title_arabic": "بنو ذي النون",
+          "title_roman_urdu": "Banu Zin-Nun",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 65,
+          "pdf_page": 78,
+          "image": "pages/page-0078.webp"
+        },
+        {
+          "title_urdu": "ذُوْنَوَاس",
+          "title_english": "Dhu Nuwas",
+          "title_arabic": "ذو نواس",
+          "title_roman_urdu": "Zu Nuwas",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 67,
+          "pdf_page": 80,
+          "image": "pages/page-0080.webp"
+        },
+        {
+          "title_urdu": "ذَوّاق",
+          "title_english": "Dhawwaq",
+          "title_arabic": "ذواق",
+          "title_roman_urdu": "Zawwaq",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 69,
+          "pdf_page": 82,
+          "image": "pages/page-0082.webp"
+        },
+        {
+          "title_urdu": "ذُوالْہِمَّہ",
+          "title_english": "Dhu al-Himmah (Dhat al-Himmah)",
+          "title_arabic": "ذو الهمة",
+          "title_roman_urdu": "Zul-Himmah",
+          "level": 2,
+          "type": "entry",
+          "printed_page": 69,
+          "pdf_page": 82,
+          "image": "pages/page-0082.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3980-urdu-daira-maarif-e-islamiah-vol-11",
+      "mjbz_id": "3980",
+      "title_urdu": "اردو دائرہ معارف اسلامیہ جلد 11",
+      "title_english": "اردو دائرہ معارف اسلامیہ جلد 11",
+      "title_arabic": "اردو دائرہ معارف اسلامیہ جلد 11",
+      "title_roman_urdu": "mj-3980-urdu-daira-maarif-e-islamiah-vol-11",
+      "page_count": 946,
+      "page_offset": 15,
+      "toc_count": 74,
+      "toc": [
+        {
+          "pdf_page": 16,
+          "printed_page": 1,
+          "title_urdu": "السری بن الحکم",
+          "title_english": "Al-Sari ibn al-Hakam",
+          "title_arabic": "السري بن الحكم",
+          "title_roman_urdu": "Al-Sari bin al-Hakam"
+        },
+        {
+          "pdf_page": 16,
+          "printed_page": 1,
+          "title_urdu": "السری بن منصور",
+          "title_english": "Al-Sari ibn Mansur",
+          "title_arabic": "السري بن منصور",
+          "title_roman_urdu": "Al-Sari bin Mansur"
+        },
+        {
+          "pdf_page": 17,
+          "printed_page": 2,
+          "title_urdu": "سری السقطی",
+          "title_english": "Sari al-Saqati",
+          "title_arabic": "سري السقطي",
+          "title_roman_urdu": "Sari al-Saqati"
+        },
+        {
+          "pdf_page": 18,
+          "printed_page": 3,
+          "title_urdu": "سریجیہ (مسئلہ)",
+          "title_english": "Surayjiyya (Legal Issue)",
+          "title_arabic": "سريجية",
+          "title_roman_urdu": "Suraijiyyah"
+        },
+        {
+          "pdf_page": 18,
+          "printed_page": 3,
+          "title_urdu": "سریرة",
+          "title_english": "Sarira",
+          "title_arabic": "سريرة",
+          "title_roman_urdu": "Sarirah"
+        },
+        {
+          "pdf_page": 18,
+          "printed_page": 3,
+          "title_urdu": "سریع",
+          "title_english": "Sari (Meter)",
+          "title_arabic": "سريع",
+          "title_roman_urdu": "Sari"
+        },
+        {
+          "pdf_page": 19,
+          "printed_page": 4,
+          "title_urdu": "سریکَت اسلام",
+          "title_english": "Sarekat Islam",
+          "title_arabic": "سريكت اسلام",
+          "title_roman_urdu": "Sarekat Islam"
+        },
+        {
+          "pdf_page": 32,
+          "printed_page": 17,
+          "title_urdu": "سزا",
+          "title_english": "Saza (Punishment)",
+          "title_arabic": "جزاء",
+          "title_roman_urdu": "Saza"
+        },
+        {
+          "pdf_page": 32,
+          "printed_page": 17,
+          "title_urdu": "سزایی",
+          "title_english": "Sazayi",
+          "title_arabic": "سزائي",
+          "title_roman_urdu": "Sazayi"
+        },
+        {
+          "pdf_page": 33,
+          "printed_page": 18,
+          "title_urdu": "سسک",
+          "title_english": "Sasak",
+          "title_arabic": "سسك",
+          "title_roman_urdu": "Sasak"
+        },
+        {
+          "pdf_page": 33,
+          "printed_page": 18,
+          "title_urdu": "سسلی",
+          "title_english": "Sicily",
+          "title_arabic": "صقلية",
+          "title_roman_urdu": "Sicily"
+        },
+        {
+          "pdf_page": 33,
+          "printed_page": 18,
+          "title_urdu": "سطیح بن ربیعہ",
+          "title_english": "Satih ibn Rabia",
+          "title_arabic": "سطيح بن ربيعة",
+          "title_roman_urdu": "Satih bin Rabiah"
+        },
+        {
+          "pdf_page": 36,
+          "printed_page": 21,
+          "title_urdu": "سعادة",
+          "title_english": "Saada (Happiness)",
+          "title_arabic": "سعادة",
+          "title_roman_urdu": "Saadat"
+        },
+        {
+          "pdf_page": 37,
+          "printed_page": 22,
+          "title_urdu": "سعادت خان",
+          "title_english": "Saadat Khan",
+          "title_arabic": "سعادت خان",
+          "title_roman_urdu": "Saadat Khan"
+        },
+        {
+          "pdf_page": 37,
+          "printed_page": 22,
+          "title_urdu": "سعادت علی خان",
+          "title_english": "Saadat Ali Khan",
+          "title_arabic": "سعادت علي خان",
+          "title_roman_urdu": "Saadat Ali Khan"
+        },
+        {
+          "pdf_page": 38,
+          "printed_page": 23,
+          "title_urdu": "سعد (بنو)",
+          "title_english": "Banu Sad",
+          "title_arabic": "بنو سعد",
+          "title_roman_urdu": "Banu Sad"
+        },
+        {
+          "pdf_page": 43,
+          "printed_page": 28,
+          "title_urdu": "سعد بن ابی وقاص",
+          "title_english": "Sad ibn Abi Waqqas",
+          "title_arabic": "سعد بن ابي وقاص",
+          "title_roman_urdu": "Sad bin Abi Waqqas"
+        },
+        {
+          "pdf_page": 45,
+          "printed_page": 30,
+          "title_urdu": "سعد بن زنگی",
+          "title_english": "Sad ibn Zangi",
+          "title_arabic": "سعد بن زنكي",
+          "title_roman_urdu": "Sad bin Zangi"
+        },
+        {
+          "pdf_page": 46,
+          "printed_page": 31,
+          "title_urdu": "سعد بن عبادہ",
+          "title_english": "Sad ibn Ubada",
+          "title_arabic": "سعد بن عبادة",
+          "title_roman_urdu": "Sad bin Ubadah"
+        },
+        {
+          "pdf_page": 47,
+          "printed_page": 32,
+          "title_urdu": "سعد بن معاذ",
+          "title_english": "Sad ibn Muadh",
+          "title_arabic": "سعد بن معاذ",
+          "title_roman_urdu": "Sad bin Muaz"
+        },
+        {
+          "pdf_page": 48,
+          "printed_page": 33,
+          "title_urdu": "السعدان",
+          "title_english": "Al-Sadan",
+          "title_arabic": "السعدان",
+          "title_roman_urdu": "Al-Sadan"
+        },
+        {
+          "pdf_page": 49,
+          "printed_page": 34,
+          "title_urdu": "سعد الدولہ",
+          "title_english": "Sad al-Dawla",
+          "title_arabic": "سعد الدولة",
+          "title_roman_urdu": "Sad ud-Daulah"
+        },
+        {
+          "pdf_page": 50,
+          "printed_page": 35,
+          "title_urdu": "سعد الدین کوپک",
+          "title_english": "Sad al-Din Kopek",
+          "title_arabic": "سعد الدين كوبك",
+          "title_roman_urdu": "Sad ud-Din Kopak"
+        },
+        {
+          "pdf_page": 51,
+          "printed_page": 36,
+          "title_urdu": "سعد زغلول پاشا",
+          "title_english": "Sad Zaghlul Pasha",
+          "title_arabic": "سعد زغلول باشا",
+          "title_roman_urdu": "Sad Zaghlul Pasha"
+        },
+        {
+          "pdf_page": 56,
+          "printed_page": 41,
+          "title_urdu": "سعدی",
+          "title_english": "Sadi Shirazi",
+          "title_arabic": "سعدي",
+          "title_roman_urdu": "Sadi"
+        },
+        {
+          "pdf_page": 62,
+          "printed_page": 47,
+          "title_urdu": "السعدی",
+          "title_english": "Al-Sadi",
+          "title_arabic": "السعدي",
+          "title_roman_urdu": "Al-Sadi"
+        },
+        {
+          "pdf_page": 64,
+          "printed_page": 49,
+          "title_urdu": "سعدیہ",
+          "title_english": "Sadiyya (Order)",
+          "title_arabic": "سعدية",
+          "title_roman_urdu": "Sadiyyah"
+        },
+        {
+          "pdf_page": 66,
+          "printed_page": 51,
+          "title_urdu": "سعرد",
+          "title_english": "Siirt",
+          "title_arabic": "سعرد",
+          "title_roman_urdu": "Siird"
+        },
+        {
+          "pdf_page": 67,
+          "printed_page": 52,
+          "title_urdu": "سعودی",
+          "title_english": "Saudi",
+          "title_arabic": "سعودي",
+          "title_roman_urdu": "Saudi"
+        },
+        {
+          "pdf_page": 69,
+          "printed_page": 54,
+          "title_urdu": "سعی",
+          "title_english": "Say (Ritual)",
+          "title_arabic": "سعي",
+          "title_roman_urdu": "Sai"
+        },
+        {
+          "pdf_page": 70,
+          "printed_page": 55,
+          "title_urdu": "سعید بن البطریق",
+          "title_english": "Said ibn al-Bitriq (Eutychius)",
+          "title_arabic": "سعيد بن البطريق",
+          "title_roman_urdu": "Said bin al-Bitriq"
+        },
+        {
+          "pdf_page": 71,
+          "printed_page": 56,
+          "title_urdu": "سعید بن زید",
+          "title_english": "Said ibn Zayd",
+          "title_arabic": "سعيد بن زيد",
+          "title_roman_urdu": "Said bin Zaid"
+        },
+        {
+          "pdf_page": 74,
+          "printed_page": 59,
+          "title_urdu": "سعید بن العاص",
+          "title_english": "Said ibn al-As",
+          "title_arabic": "سعيد بن العاص",
+          "title_roman_urdu": "Said bin al-As"
+        },
+        {
+          "pdf_page": 76,
+          "printed_page": 61,
+          "title_urdu": "سعید پاشا (خدیو مصر)",
+          "title_english": "Said Pasha (Khedive of Egypt)",
+          "title_arabic": "سعيد باشا",
+          "title_roman_urdu": "Said Pasha"
+        },
+        {
+          "pdf_page": 77,
+          "printed_page": 62,
+          "title_urdu": "سعید پاشا (کوچک)",
+          "title_english": "Kucuk Said Pasha",
+          "title_arabic": "سعيد باشا الاصغر",
+          "title_roman_urdu": "Said Pasha Kuchuk"
+        },
+        {
+          "pdf_page": 80,
+          "printed_page": 65,
+          "title_urdu": "سغد",
+          "title_english": "Sogdiana",
+          "title_arabic": "السغد",
+          "title_roman_urdu": "Sughd"
+        },
+        {
+          "pdf_page": 82,
+          "printed_page": 67,
+          "title_urdu": "سغداق",
+          "title_english": "Sudak",
+          "title_arabic": "سغداق",
+          "title_roman_urdu": "Sughdaq"
+        },
+        {
+          "pdf_page": 84,
+          "printed_page": 69,
+          "title_urdu": "سفاقس",
+          "title_english": "Sfax",
+          "title_arabic": "سفاقس",
+          "title_roman_urdu": "Safaqus"
+        },
+        {
+          "pdf_page": 85,
+          "printed_page": 70,
+          "title_urdu": "سفالہ",
+          "title_english": "Sofala",
+          "title_arabic": "سفالة",
+          "title_roman_urdu": "Sufalah"
+        },
+        {
+          "pdf_page": 92,
+          "printed_page": 77,
+          "title_urdu": "سفی",
+          "title_english": "Safi (Morocco)",
+          "title_arabic": "اسفي",
+          "title_roman_urdu": "Safi"
+        },
+        {
+          "pdf_page": 93,
+          "printed_page": 78,
+          "title_urdu": "سفیان الثوری",
+          "title_english": "Sufyan al-Thawri",
+          "title_arabic": "سفيان الثوري",
+          "title_roman_urdu": "Sufyan al-Sauri"
+        },
+        {
+          "pdf_page": 120,
+          "printed_page": 105,
+          "title_urdu": "سوکوتو",
+          "title_english": "Sokoto",
+          "title_arabic": "سوكوتو",
+          "title_roman_urdu": "Sokoto"
+        },
+        {
+          "pdf_page": 120,
+          "printed_page": 105,
+          "title_urdu": "سکینہ",
+          "title_english": "Sakina",
+          "title_arabic": "سكينة",
+          "title_roman_urdu": "Sakinah"
+        },
+        {
+          "pdf_page": 150,
+          "printed_page": 134,
+          "title_urdu": "السلاوی",
+          "title_english": "Al-Salawi",
+          "title_arabic": "السلاوي",
+          "title_roman_urdu": "Al-Salawi"
+        },
+        {
+          "pdf_page": 180,
+          "printed_page": 164,
+          "title_urdu": "سلطان اسحق",
+          "title_english": "Sultan Ishaq (Sahak)",
+          "title_arabic": "سلطان اسحاق",
+          "title_roman_urdu": "Sultan Ishaq"
+        },
+        {
+          "pdf_page": 210,
+          "printed_page": 194,
+          "title_urdu": "سلول",
+          "title_english": "Salul",
+          "title_arabic": "سلول",
+          "title_roman_urdu": "Salul"
+        },
+        {
+          "pdf_page": 240,
+          "printed_page": 224,
+          "title_urdu": "سلیمان اول",
+          "title_english": "Suleiman I (the Magnificent)",
+          "title_arabic": "سليمان الاول",
+          "title_roman_urdu": "Sulaiman Awwal"
+        },
+        {
+          "pdf_page": 270,
+          "printed_page": 254,
+          "title_urdu": "سلیمان المہری",
+          "title_english": "Sulayman al-Mahri",
+          "title_arabic": "سليمان المهري",
+          "title_roman_urdu": "Sulaiman al-Mahri"
+        },
+        {
+          "pdf_page": 300,
+          "printed_page": 284,
+          "title_urdu": "سمت الراس",
+          "title_english": "Zenith (Samt al-Ras)",
+          "title_arabic": "سمت الراس",
+          "title_roman_urdu": "Samt ur-Ras"
+        },
+        {
+          "pdf_page": 330,
+          "printed_page": 314,
+          "title_urdu": "سنائی",
+          "title_english": "Sanai",
+          "title_arabic": "سنائي",
+          "title_roman_urdu": "Sanai"
+        },
+        {
+          "pdf_page": 360,
+          "printed_page": 344,
+          "title_urdu": "سندھ",
+          "title_english": "Sindh",
+          "title_arabic": "السند",
+          "title_roman_urdu": "Sindh"
+        },
+        {
+          "pdf_page": 390,
+          "printed_page": 374,
+          "title_urdu": "سنسکرت",
+          "title_english": "Sanskrit",
+          "title_arabic": "السنسكريتية",
+          "title_roman_urdu": "Sanskrit"
+        },
+        {
+          "pdf_page": 420,
+          "printed_page": 404,
+          "title_urdu": "سنة",
+          "title_english": "Sunna",
+          "title_arabic": "السنة",
+          "title_roman_urdu": "Sunnat"
+        },
+        {
+          "pdf_page": 450,
+          "printed_page": 434,
+          "title_urdu": "سودان",
+          "title_english": "Sudan",
+          "title_arabic": "السودان",
+          "title_roman_urdu": "Sudan"
+        },
+        {
+          "pdf_page": 480,
+          "printed_page": 464,
+          "title_urdu": "سویز",
+          "title_english": "Suez",
+          "title_arabic": "السويس",
+          "title_roman_urdu": "Suez"
+        },
+        {
+          "pdf_page": 510,
+          "printed_page": 494,
+          "title_urdu": "سیحان",
+          "title_english": "Seyhan (River)",
+          "title_arabic": "سيحان",
+          "title_roman_urdu": "Saihan"
+        },
+        {
+          "pdf_page": 540,
+          "printed_page": 524,
+          "title_urdu": "سیف الدولہ",
+          "title_english": "Sayf al-Dawla",
+          "title_arabic": "سيف الدولة",
+          "title_roman_urdu": "Saif ud-Daulah"
+        },
+        {
+          "pdf_page": 570,
+          "printed_page": 554,
+          "title_urdu": "شاپور",
+          "title_english": "Shapur",
+          "title_arabic": "سابور",
+          "title_roman_urdu": "Shapur"
+        },
+        {
+          "pdf_page": 600,
+          "printed_page": 584,
+          "title_urdu": "شالامار باغ",
+          "title_english": "Shalimar Garden",
+          "title_arabic": "حديقة شالامار",
+          "title_roman_urdu": "Shalamar Bagh"
+        },
+        {
+          "pdf_page": 630,
+          "printed_page": 613,
+          "title_urdu": "شاویہ",
+          "title_english": "Chaouia (Shawiya)",
+          "title_arabic": "الشاوية",
+          "title_roman_urdu": "Shawiyah"
+        },
+        {
+          "pdf_page": 660,
+          "printed_page": 643,
+          "title_urdu": "شب برات",
+          "title_english": "Shab-e-Barat",
+          "title_arabic": "ليلة البراءة",
+          "title_roman_urdu": "Shab-e-Barat"
+        },
+        {
+          "pdf_page": 660,
+          "printed_page": 643,
+          "title_urdu": "شبرغان",
+          "title_english": "Sheberghan",
+          "title_arabic": "شبرغان",
+          "title_roman_urdu": "Shibarghan"
+        },
+        {
+          "pdf_page": 690,
+          "printed_page": 673,
+          "title_urdu": "شرفاء",
+          "title_english": "Shurafa (Sharifs)",
+          "title_arabic": "الشرفاء",
+          "title_roman_urdu": "Shurafa"
+        },
+        {
+          "pdf_page": 720,
+          "printed_page": 703,
+          "title_urdu": "الشریشی",
+          "title_english": "Al-Sharishi",
+          "title_arabic": "الشريشي",
+          "title_roman_urdu": "Al-Sharishi"
+        },
+        {
+          "pdf_page": 720,
+          "printed_page": 703,
+          "title_urdu": "شریعت",
+          "title_english": "Sharia",
+          "title_arabic": "الشريعة",
+          "title_roman_urdu": "Shariat"
+        },
+        {
+          "pdf_page": 750,
+          "printed_page": 733,
+          "title_urdu": "شط العرب",
+          "title_english": "Shatt al-Arab",
+          "title_arabic": "شط العرب",
+          "title_roman_urdu": "Shatt al-Arab"
+        },
+        {
+          "pdf_page": 780,
+          "printed_page": 763,
+          "title_urdu": "شکاری",
+          "title_english": "Shikari",
+          "title_arabic": "شكاري",
+          "title_roman_urdu": "Shikari"
+        },
+        {
+          "pdf_page": 810,
+          "printed_page": 793,
+          "title_urdu": "شناسی",
+          "title_english": "Ibrahim Sinasi",
+          "title_arabic": "شناسي",
+          "title_roman_urdu": "Shinasi"
+        },
+        {
+          "pdf_page": 840,
+          "printed_page": 823,
+          "title_urdu": "شہر",
+          "title_english": "Shahr (City)",
+          "title_arabic": "شهر",
+          "title_roman_urdu": "Shahr"
+        },
+        {
+          "pdf_page": 870,
+          "printed_page": 853,
+          "title_urdu": "شیخ",
+          "title_english": "Shaykh",
+          "title_arabic": "الشيخ",
+          "title_roman_urdu": "Shaikh"
+        },
+        {
+          "pdf_page": 900,
+          "printed_page": 883,
+          "title_urdu": "شیر شاہ",
+          "title_english": "Sher Shah Suri",
+          "title_arabic": "شير شاه",
+          "title_roman_urdu": "Sher Shah"
+        },
+        {
+          "pdf_page": 915,
+          "printed_page": 898,
+          "title_urdu": "شیعہ",
+          "title_english": "Shia",
+          "title_arabic": "الشيعة",
+          "title_roman_urdu": "Shiah"
+        },
+        {
+          "pdf_page": 927,
+          "printed_page": 910,
+          "title_urdu": "شیاد حمزہ",
+          "title_english": "Seyyad Hamza",
+          "title_arabic": "شياد حمزة",
+          "title_roman_urdu": "Shayyad Hamzah"
+        },
+        {
+          "pdf_page": 930,
+          "printed_page": 913,
+          "title_urdu": "تصحیحات",
+          "title_english": "Corrigenda (Errata)",
+          "title_arabic": "تصحيحات",
+          "title_roman_urdu": "Tashhihat"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3981-urdu-daira-maarif-e-islamiah-vol-12",
+      "mjbz_id": "3981",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ، جلد ۱۲ (ص — العجلی)",
+      "title_english": "Urdu Encyclopaedia of Islam, Vol. XII (Sad - Al-Ijli)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية، المجلد الثاني عشر (ص - العجلي)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah, Jild 12 (Sad - Al-Ijli)",
+      "page_count": 1068,
+      "page_offset": 15,
+      "toc_count": 76,
+      "toc": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "title_urdu": "سرورق",
+          "title_english": "Cover",
+          "title_arabic": "الغلاف",
+          "title_roman_urdu": "Sarwarq"
+        },
+        {
+          "pdf_page": 2,
+          "printed_page": null,
+          "title_urdu": "صفحہ عنوان",
+          "title_english": "Title Page",
+          "title_arabic": "صفحة العنوان",
+          "title_roman_urdu": "Safha-e-Unwan"
+        },
+        {
+          "pdf_page": 3,
+          "printed_page": null,
+          "title_urdu": "ادارہ تحریر و مجلس انتظامیہ",
+          "title_english": "Editorial Board and Managing Committee",
+          "title_arabic": "هيئة التحرير والمجلس الإداري",
+          "title_roman_urdu": "Idara-e-Tahrir o Majlis-e-Intizamiya"
+        },
+        {
+          "pdf_page": 4,
+          "printed_page": null,
+          "title_urdu": "اختصارات و رموز: کتب عربی و فارسی و ترکی",
+          "title_english": "Abbreviations: Arabic, Persian and Turkish Books",
+          "title_arabic": "الاختصارات والرموز: الكتب العربية والفارسية والتركية",
+          "title_roman_urdu": "Ikhtisarat o Rumuz: Kutub Arabi o Farsi o Turki"
+        },
+        {
+          "pdf_page": 8,
+          "printed_page": null,
+          "title_urdu": "اختصارات و رموز: کتب انگریزی، فرانسیسی، جرمن",
+          "title_english": "Abbreviations: English, French and German Books",
+          "title_arabic": "الاختصارات والرموز: الكتب الإنجليزية والفرنسية والألمانية",
+          "title_roman_urdu": "Ikhtisarat o Rumuz: Kutub Angrezi, Fransisi, Jarman"
+        },
+        {
+          "pdf_page": 11,
+          "printed_page": null,
+          "title_urdu": "مجلات و سلسلہ ہائے کتب",
+          "title_english": "Periodicals and Book Series",
+          "title_arabic": "المجلات وسلاسل الكتب",
+          "title_roman_urdu": "Majallat o Silsila-haye Kutub"
+        },
+        {
+          "pdf_page": 14,
+          "printed_page": null,
+          "title_urdu": "علامات و رموز و اعراب",
+          "title_english": "Signs, Symbols and Diacritics",
+          "title_arabic": "العلامات والرموز والحركات",
+          "title_roman_urdu": "Alamat o Rumuz o Aerab"
+        },
+        {
+          "pdf_page": 15,
+          "printed_page": null,
+          "title_urdu": "متبادل حروف",
+          "title_english": "Alternative Characters",
+          "title_arabic": "الحروف البديلة",
+          "title_roman_urdu": "Mutabadil Huruf"
+        },
+        {
+          "pdf_page": 16,
+          "printed_page": 1,
+          "title_urdu": "ص",
+          "title_english": "Sad (Arabic Letter)",
+          "title_arabic": "ص",
+          "title_roman_urdu": "Sad"
+        },
+        {
+          "pdf_page": 16,
+          "printed_page": 1,
+          "title_urdu": "صٓ",
+          "title_english": "Surah Sad",
+          "title_arabic": "ص (سورة)",
+          "title_roman_urdu": "Surah Sad"
+        },
+        {
+          "pdf_page": 18,
+          "printed_page": 3,
+          "title_urdu": "صابون",
+          "title_english": "Sabun (Soap)",
+          "title_arabic": "صابون",
+          "title_roman_urdu": "Sabun"
+        },
+        {
+          "pdf_page": 18,
+          "printed_page": 3,
+          "title_urdu": "الصابئون",
+          "title_english": "The Sabians",
+          "title_arabic": "الصابئون",
+          "title_roman_urdu": "Al-Sabiun"
+        },
+        {
+          "pdf_page": 21,
+          "printed_page": 6,
+          "title_urdu": "الصابی (ابو اسحاق ابراہیم)",
+          "title_english": "Al-Sabi (Abu Ishaq Ibrahim)",
+          "title_arabic": "الصابي (أبو إسحاق إبراهيم)",
+          "title_roman_urdu": "Al-Sabi (Abu Ishaq Ibrahim)"
+        },
+        {
+          "pdf_page": 24,
+          "printed_page": 9,
+          "title_urdu": "الصابی (ہلال بن المحسن)",
+          "title_english": "Al-Sabi (Hilal ibn al-Muhassin)",
+          "title_arabic": "الصابي (هلال بن المحسن)",
+          "title_roman_urdu": "Al-Sabi (Hilal bin al-Muhassin)"
+        },
+        {
+          "pdf_page": 26,
+          "printed_page": 11,
+          "title_urdu": "صاحب",
+          "title_english": "Sahib",
+          "title_arabic": "صاحب",
+          "title_roman_urdu": "Sahib"
+        },
+        {
+          "pdf_page": 26,
+          "printed_page": 11,
+          "title_urdu": "صاحب قران",
+          "title_english": "Sahib-i-Qiran",
+          "title_arabic": "صاحب قران",
+          "title_roman_urdu": "Sahib-e-Qiran"
+        },
+        {
+          "pdf_page": 27,
+          "printed_page": 12,
+          "title_urdu": "صارلیہ",
+          "title_english": "Sarliyya",
+          "title_arabic": "صارلية",
+          "title_roman_urdu": "Sarliya"
+        },
+        {
+          "pdf_page": 28,
+          "printed_page": 13,
+          "title_urdu": "صاروخان",
+          "title_english": "Sarukhan",
+          "title_arabic": "صاروخان",
+          "title_roman_urdu": "Sarukhan"
+        },
+        {
+          "pdf_page": 31,
+          "printed_page": 16,
+          "title_urdu": "صاری صالتق ددہ",
+          "title_english": "Sari Saltuk Dede",
+          "title_arabic": "صاري صالتق دده",
+          "title_roman_urdu": "Sari Saltuq Dede"
+        },
+        {
+          "pdf_page": 33,
+          "printed_page": 18,
+          "title_urdu": "صاری عبداللہ افندی",
+          "title_english": "Sari Abdullah Efendi",
+          "title_arabic": "صاري عبد الله أفندي",
+          "title_roman_urdu": "Sari Abdullah Efendi"
+        },
+        {
+          "pdf_page": 34,
+          "printed_page": 19,
+          "title_urdu": "صاری کورز",
+          "title_english": "Sari Kurz (Gorez)",
+          "title_arabic": "صاري كورز",
+          "title_roman_urdu": "Sari Kurz"
+        },
+        {
+          "pdf_page": 35,
+          "printed_page": 20,
+          "title_urdu": "صاع",
+          "title_english": "Sa (Measure)",
+          "title_arabic": "صاع",
+          "title_roman_urdu": "Sa"
+        },
+        {
+          "pdf_page": 36,
+          "printed_page": 21,
+          "title_urdu": "الصافات",
+          "title_english": "Surah al-Saffat",
+          "title_arabic": "الصافات (سورة)",
+          "title_roman_urdu": "Al-Saffat"
+        },
+        {
+          "pdf_page": 37,
+          "printed_page": 22,
+          "title_urdu": "صالح (حضرت)",
+          "title_english": "Salih (Prophet)",
+          "title_arabic": "صالح (النبي)",
+          "title_roman_urdu": "Salih (Hazrat)"
+        },
+        {
+          "pdf_page": 38,
+          "printed_page": 23,
+          "title_urdu": "صالح بن طریف",
+          "title_english": "Salih ibn Tarif",
+          "title_arabic": "صالح بن طريف",
+          "title_roman_urdu": "Salih bin Tarif"
+        },
+        {
+          "pdf_page": 39,
+          "printed_page": 24,
+          "title_urdu": "صالح بن علی",
+          "title_english": "Salih ibn Ali",
+          "title_arabic": "صالح بن علي",
+          "title_roman_urdu": "Salih bin Ali"
+        },
+        {
+          "pdf_page": 40,
+          "printed_page": 25,
+          "title_urdu": "صالح بن مرداس",
+          "title_english": "Salih ibn Mirdas",
+          "title_arabic": "صالح بن مرداس",
+          "title_roman_urdu": "Salih bin Mirdas"
+        },
+        {
+          "pdf_page": 42,
+          "printed_page": 27,
+          "title_urdu": "الصالح (الملک، صلاح الدین حاجی)",
+          "title_english": "Al-Salih (Salah al-Din Hajji)",
+          "title_arabic": "الصالح (الملك صلاح الدين حاجي)",
+          "title_roman_urdu": "Al-Salih (Salahuddin Haji)"
+        },
+        {
+          "pdf_page": 43,
+          "printed_page": 28,
+          "title_urdu": "الصالح (الملک، عماد الدین اسماعیل)",
+          "title_english": "Al-Salih (Imad al-Din Ismail ibn al-Nasir)",
+          "title_arabic": "الصالح (الملك عماد الدين إسماعيل)",
+          "title_roman_urdu": "Al-Salih (Imaduddin Ismail)"
+        },
+        {
+          "pdf_page": 45,
+          "printed_page": 30,
+          "title_urdu": "الصالح (الملک، نجم الدین ایوب)",
+          "title_english": "Al-Salih (Najm al-Din Ayyub)",
+          "title_arabic": "الصالح (الملك نجم الدين أيوب)",
+          "title_roman_urdu": "Al-Salih (Najmuddin Ayyub)"
+        },
+        {
+          "pdf_page": 50,
+          "printed_page": 35,
+          "title_urdu": "الصالح (الملک، نور الدین اسماعیل)",
+          "title_english": "Al-Salih (Nur al-Din Ismail)",
+          "title_arabic": "الصالح (الملك نور الدين إسماعيل)",
+          "title_roman_urdu": "Al-Salih (Nuruddin Ismail)"
+        },
+        {
+          "pdf_page": 53,
+          "printed_page": 38,
+          "title_urdu": "صامسون",
+          "title_english": "Samsun",
+          "title_arabic": "صامسون",
+          "title_roman_urdu": "Samsun"
+        },
+        {
+          "pdf_page": 55,
+          "printed_page": 40,
+          "title_urdu": "صان",
+          "title_english": "San (Tanis)",
+          "title_arabic": "صان",
+          "title_roman_urdu": "San"
+        },
+        {
+          "pdf_page": 56,
+          "printed_page": 41,
+          "title_urdu": "صائب",
+          "title_english": "Saib Tabrizi (Mirza Muhammad Ali)",
+          "title_arabic": "صائب التبريزي",
+          "title_roman_urdu": "Saib"
+        },
+        {
+          "pdf_page": 59,
+          "printed_page": 44,
+          "title_urdu": "صبانجہ",
+          "title_english": "Sabandja (Sapanca)",
+          "title_arabic": "صبانجة",
+          "title_roman_urdu": "Sabanja"
+        },
+        {
+          "pdf_page": 61,
+          "printed_page": 46,
+          "title_urdu": "صبح ازل",
+          "title_english": "Subh-i-Azal",
+          "title_arabic": "صبح أزل",
+          "title_roman_urdu": "Subh-e-Azal"
+        },
+        {
+          "pdf_page": 62,
+          "printed_page": 47,
+          "title_urdu": "صبر",
+          "title_english": "Sabr (Patience)",
+          "title_arabic": "الصبر",
+          "title_roman_urdu": "Sabr"
+        },
+        {
+          "pdf_page": 67,
+          "printed_page": 52,
+          "title_urdu": "صبیا",
+          "title_english": "Sabya",
+          "title_arabic": "صبيا",
+          "title_roman_urdu": "Sabya"
+        },
+        {
+          "pdf_page": 67,
+          "printed_page": 52,
+          "title_urdu": "صبیطلہ",
+          "title_english": "Sbeitla",
+          "title_arabic": "سبيطلة",
+          "title_roman_urdu": "Subaytila"
+        },
+        {
+          "pdf_page": 69,
+          "printed_page": 54,
+          "title_urdu": "صحابہ",
+          "title_english": "Sahaba (Companions)",
+          "title_arabic": "الصحابة",
+          "title_roman_urdu": "Sahaba"
+        },
+        {
+          "pdf_page": 79,
+          "printed_page": 64,
+          "title_urdu": "صحار",
+          "title_english": "Suhar (Sohar)",
+          "title_arabic": "صحار",
+          "title_roman_urdu": "Suhar"
+        },
+        {
+          "pdf_page": 84,
+          "printed_page": 69,
+          "title_urdu": "صحافت",
+          "title_english": "Journalism",
+          "title_arabic": "الصحافة",
+          "title_roman_urdu": "Sahafat"
+        },
+        {
+          "pdf_page": 84,
+          "printed_page": 69,
+          "title_urdu": "الصحراء",
+          "title_english": "The Sahara",
+          "title_arabic": "الصحراء",
+          "title_roman_urdu": "Al-Sahra"
+        },
+        {
+          "pdf_page": 89,
+          "printed_page": 74,
+          "title_urdu": "صحف",
+          "title_english": "Suhuf (Scriptures)",
+          "title_arabic": "الصحف",
+          "title_roman_urdu": "Suhuf"
+        },
+        {
+          "pdf_page": 90,
+          "printed_page": 75,
+          "title_urdu": "صحیح",
+          "title_english": "Sahih",
+          "title_arabic": "الصحيح",
+          "title_roman_urdu": "Sahih"
+        },
+        {
+          "pdf_page": 91,
+          "printed_page": 76,
+          "title_urdu": "صحیفہ",
+          "title_english": "Sahifa",
+          "title_arabic": "الصحيفة",
+          "title_roman_urdu": "Sahifa"
+        },
+        {
+          "pdf_page": 94,
+          "printed_page": 79,
+          "title_urdu": "صدرا (ملا)",
+          "title_english": "Mulla Sadra",
+          "title_arabic": "صدر الدين الشيرازي (ملا صدرا)",
+          "title_roman_urdu": "Mulla Sadra"
+        },
+        {
+          "pdf_page": 98,
+          "printed_page": 83,
+          "title_urdu": "صدر اعظم",
+          "title_english": "Grand Vizier (Sadr-i-Azam)",
+          "title_arabic": "الصدر الأعظم",
+          "title_roman_urdu": "Sadr-e-Azam"
+        },
+        {
+          "pdf_page": 100,
+          "printed_page": 85,
+          "title_urdu": "صدر الدین، پیر",
+          "title_english": "Pir Sadr al-Din",
+          "title_arabic": "بير صدر الدين",
+          "title_roman_urdu": "Pir Sadruddin"
+        },
+        {
+          "pdf_page": 100,
+          "printed_page": 85,
+          "title_urdu": "صدر الصدور",
+          "title_english": "Sadr al-Sudur",
+          "title_arabic": "صدر الصدور",
+          "title_roman_urdu": "Sadr al-Sudur"
+        },
+        {
+          "pdf_page": 150,
+          "printed_page": 134,
+          "title_urdu": "صفین",
+          "title_english": "Siffin",
+          "title_arabic": "صفين",
+          "title_roman_urdu": "Siffin"
+        },
+        {
+          "pdf_page": 190,
+          "printed_page": 174,
+          "title_urdu": "صلاح الدین",
+          "title_english": "Salah al-Din (Saladin)",
+          "title_arabic": "صلاح الدين الأيوبي",
+          "title_roman_urdu": "Salahuddin"
+        },
+        {
+          "pdf_page": 230,
+          "printed_page": 214,
+          "title_urdu": "صلیبی جنگیں",
+          "title_english": "The Crusades",
+          "title_arabic": "الحروب الصليبية",
+          "title_roman_urdu": "Salibi Jangen"
+        },
+        {
+          "pdf_page": 270,
+          "printed_page": 254,
+          "title_urdu": "صوم",
+          "title_english": "Sawm (Fasting)",
+          "title_arabic": "الصوم",
+          "title_roman_urdu": "Sawm"
+        },
+        {
+          "pdf_page": 310,
+          "printed_page": 293,
+          "title_urdu": "ضبہ بن اد",
+          "title_english": "Dabba ibn Udd",
+          "title_arabic": "ضبة بن أد",
+          "title_roman_urdu": "Dabba bin Udd"
+        },
+        {
+          "pdf_page": 350,
+          "printed_page": 333,
+          "title_urdu": "ضریبہ",
+          "title_english": "Dariba (Taxation)",
+          "title_arabic": "الضريبة",
+          "title_roman_urdu": "Dariba"
+        },
+        {
+          "pdf_page": 390,
+          "printed_page": 374,
+          "title_urdu": "طاؤسی",
+          "title_english": "Tawusi",
+          "title_arabic": "الطاووسي",
+          "title_roman_urdu": "Tawusi"
+        },
+        {
+          "pdf_page": 430,
+          "printed_page": 414,
+          "title_urdu": "طبل خانہ",
+          "title_english": "Tabl Khana",
+          "title_arabic": "الطبل خانة",
+          "title_roman_urdu": "Tabl Khana"
+        },
+        {
+          "pdf_page": 470,
+          "printed_page": 454,
+          "title_urdu": "طرفہ بن عبد البکری",
+          "title_english": "Tarafa ibn al-Abd",
+          "title_arabic": "طرفة بن العبد البكري",
+          "title_roman_urdu": "Tarafa bin Abd al-Bakri"
+        },
+        {
+          "pdf_page": 510,
+          "printed_page": 486,
+          "title_urdu": "طغرا",
+          "title_english": "Tughra",
+          "title_arabic": "الطغراء",
+          "title_roman_urdu": "Tughra"
+        },
+        {
+          "pdf_page": 550,
+          "printed_page": 526,
+          "title_urdu": "الطلاق",
+          "title_english": "Surah al-Talaq (Divorce)",
+          "title_arabic": "الطلاق (سورة)",
+          "title_roman_urdu": "Al-Talaq"
+        },
+        {
+          "pdf_page": 590,
+          "printed_page": 566,
+          "title_urdu": "طورسون بیگ",
+          "title_english": "Tursun Beg",
+          "title_arabic": "طورسون بك",
+          "title_roman_urdu": "Tursun Beg"
+        },
+        {
+          "pdf_page": 630,
+          "printed_page": 606,
+          "title_urdu": "طہارت",
+          "title_english": "Taharat (Ritual Purity)",
+          "title_arabic": "الطهارة",
+          "title_roman_urdu": "Taharat"
+        },
+        {
+          "pdf_page": 670,
+          "printed_page": 646,
+          "title_urdu": "عاج",
+          "title_english": "Ivory (Aj)",
+          "title_arabic": "العاج",
+          "title_roman_urdu": "Aj"
+        },
+        {
+          "pdf_page": 710,
+          "printed_page": 688,
+          "title_urdu": "عالی پاشا محمد امین",
+          "title_english": "Ali Pasha, Mehmed Amin",
+          "title_arabic": "عالي باشا محمد أمين",
+          "title_roman_urdu": "Ali Pasha Muhammad Amin"
+        },
+        {
+          "pdf_page": 750,
+          "printed_page": 728,
+          "title_urdu": "عباس اول",
+          "title_english": "Abbas I (Shah Abbas)",
+          "title_arabic": "عباس الأول",
+          "title_roman_urdu": "Abbas Awwal"
+        },
+        {
+          "pdf_page": 790,
+          "printed_page": 768,
+          "title_urdu": "عبد",
+          "title_english": "Abd (Slave)",
+          "title_arabic": "عبد",
+          "title_roman_urdu": "Abd"
+        },
+        {
+          "pdf_page": 830,
+          "printed_page": 808,
+          "title_urdu": "عبداللہ بن موسیٰ",
+          "title_english": "Abd Allah ibn Musa",
+          "title_arabic": "عبد الله بن موسى",
+          "title_roman_urdu": "Abdullah bin Musa"
+        },
+        {
+          "pdf_page": 870,
+          "printed_page": 848,
+          "title_urdu": "عبدالحمید اول",
+          "title_english": "Abdul Hamid I",
+          "title_arabic": "عبد الحميد الأول",
+          "title_roman_urdu": "Abdul Hamid Awwal"
+        },
+        {
+          "pdf_page": 910,
+          "printed_page": 888,
+          "title_urdu": "عبدالرزاق (مولیٰ) بن علی",
+          "title_english": "Abd al-Razzaq Lahiji",
+          "title_arabic": "عبد الرزاق اللاهيجي",
+          "title_roman_urdu": "Abd al-Razzaq bin Ali"
+        },
+        {
+          "pdf_page": 950,
+          "printed_page": 928,
+          "title_urdu": "عبدالقادر الجیلانی",
+          "title_english": "Abd al-Qadir al-Jilani",
+          "title_arabic": "عبد القادر الجيلاني",
+          "title_roman_urdu": "Abdul Qadir al-Jilani"
+        },
+        {
+          "pdf_page": 990,
+          "printed_page": 968,
+          "title_urdu": "عبدالواد",
+          "title_english": "Abd al-Wad (Banu Abd al-Wad)",
+          "title_arabic": "بنو عبد الواد",
+          "title_roman_urdu": "Abd al-Wad"
+        },
+        {
+          "pdf_page": 1030,
+          "printed_page": 1008,
+          "title_urdu": "عثمان بن عفان",
+          "title_english": "Uthman ibn Affan",
+          "title_arabic": "عثمان بن عفان",
+          "title_roman_urdu": "Uthman bin Affan"
+        },
+        {
+          "pdf_page": 1046,
+          "printed_page": 1024,
+          "title_urdu": "العجلی",
+          "title_english": "Al-Ijli",
+          "title_arabic": "العجلي",
+          "title_roman_urdu": "Al-Ijli"
+        },
+        {
+          "pdf_page": 1060,
+          "printed_page": null,
+          "title_urdu": "فہرست عنوانات",
+          "title_english": "Index of Entries (Fehrist-e-Unwanat)",
+          "title_arabic": "فهرس العناوين",
+          "title_roman_urdu": "Fehrist-e-Unwanat"
+        },
+        {
+          "pdf_page": 1068,
+          "printed_page": null,
+          "title_urdu": "انگریزی صفحہ عنوان",
+          "title_english": "English Title Page",
+          "title_arabic": "صفحة العنوان الإنجليزية",
+          "title_roman_urdu": "Angrezi Safha-e-Unwan"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3982-urdu-daira-maarif-e-islamiah-vol-13",
+      "mjbz_id": "3982",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ، جلد ۱۳ (عجم — علم)",
+      "title_english": "Urdu Encyclopaedia of Islam, Vol. XIII ('Adjam - 'Ilm)",
+      "title_arabic": "دائرة المعارف الإسلامية بالأردية، المجلد الثالث عشر (عجم - علم)",
+      "title_roman_urdu": "Urdu Daira-i-Maarif-i-Islamiyah, Jild 13 (Ajam - Ilm)",
+      "page_count": 527,
+      "page_offset": 7,
+      "toc_count": 55,
+      "toc": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "title_urdu": "سرورق",
+          "title_english": "Cover",
+          "title_arabic": "الغلاف",
+          "title_roman_urdu": "Sarwaraq"
+        },
+        {
+          "pdf_page": 2,
+          "printed_page": null,
+          "title_urdu": "صفحۂ عنوان (اردو)",
+          "title_english": "Urdu Title Page",
+          "title_arabic": "صفحة العنوان (الأردية)",
+          "title_roman_urdu": "Safha-i-Unwan (Urdu)"
+        },
+        {
+          "pdf_page": 3,
+          "printed_page": null,
+          "title_urdu": "ادارۂ تحریر و مجلسِ انتظامیہ",
+          "title_english": "Editorial Board and Administrative Committee",
+          "title_arabic": "هيئة التحرير والمجلس الإداري",
+          "title_roman_urdu": "Idara-i-Tahrir o Majlis-i-Intizamiyah"
+        },
+        {
+          "pdf_page": 4,
+          "printed_page": null,
+          "title_urdu": "اختصارات و رموز وغیرہ",
+          "title_english": "Abbreviations and Symbols",
+          "title_arabic": "الاختصارات والرموز",
+          "title_roman_urdu": "Ikhtisarat o Rumuz waghairah"
+        },
+        {
+          "pdf_page": 8,
+          "printed_page": 1,
+          "title_urdu": "عجم",
+          "title_english": "Ajam (Non-Arab / Persian)",
+          "title_arabic": "عجم",
+          "title_roman_urdu": "Ajam"
+        },
+        {
+          "pdf_page": 9,
+          "printed_page": 2,
+          "title_urdu": "عدت",
+          "title_english": "Iddat (Waiting Period)",
+          "title_arabic": "عدة",
+          "title_roman_urdu": "Iddat"
+        },
+        {
+          "pdf_page": 10,
+          "printed_page": 3,
+          "title_urdu": "عدس",
+          "title_english": "Adas (Lentils)",
+          "title_arabic": "عدس",
+          "title_roman_urdu": "Adas"
+        },
+        {
+          "pdf_page": 11,
+          "printed_page": 4,
+          "title_urdu": "عدل",
+          "title_english": "Adl (Justice)",
+          "title_arabic": "عدل",
+          "title_roman_urdu": "Adl"
+        },
+        {
+          "pdf_page": 13,
+          "printed_page": 6,
+          "title_urdu": "عدلی",
+          "title_english": "Adli",
+          "title_arabic": "عدلي",
+          "title_roman_urdu": "Adli"
+        },
+        {
+          "pdf_page": 13,
+          "printed_page": 6,
+          "title_urdu": "عدم",
+          "title_english": "Adam (Non-existence)",
+          "title_arabic": "عدم",
+          "title_roman_urdu": "Adam"
+        },
+        {
+          "pdf_page": 15,
+          "printed_page": 8,
+          "title_urdu": "عدن",
+          "title_english": "Aden",
+          "title_arabic": "عدن",
+          "title_roman_urdu": "Adan"
+        },
+        {
+          "pdf_page": 19,
+          "printed_page": 12,
+          "title_urdu": "عدنان",
+          "title_english": "Adnan",
+          "title_arabic": "عدنان",
+          "title_roman_urdu": "Adnan"
+        },
+        {
+          "pdf_page": 20,
+          "printed_page": 13,
+          "title_urdu": "عدویہ",
+          "title_english": "Adawiyya",
+          "title_arabic": "عدوية",
+          "title_roman_urdu": "Adawiyah"
+        },
+        {
+          "pdf_page": 20,
+          "printed_page": 13,
+          "title_urdu": "عدی بن حاتم",
+          "title_english": "Adi ibn Hatim",
+          "title_arabic": "عدي بن حاتم",
+          "title_roman_urdu": "Adi bin Hatim"
+        },
+        {
+          "pdf_page": 21,
+          "printed_page": 14,
+          "title_urdu": "عدی بن زید",
+          "title_english": "Adi ibn Zayd",
+          "title_arabic": "عدي بن زيد",
+          "title_roman_urdu": "Adi bin Zaid"
+        },
+        {
+          "pdf_page": 22,
+          "printed_page": 15,
+          "title_urdu": "عدی بن مسافر",
+          "title_english": "Adi ibn Musafir",
+          "title_arabic": "عدي بن مسافر",
+          "title_roman_urdu": "Adi bin Musafir"
+        },
+        {
+          "pdf_page": 24,
+          "printed_page": 17,
+          "title_urdu": "عذرہ",
+          "title_english": "Udhra",
+          "title_arabic": "عذرة",
+          "title_roman_urdu": "Udhrah"
+        },
+        {
+          "pdf_page": 27,
+          "printed_page": 20,
+          "title_urdu": "عذری",
+          "title_english": "Udhri",
+          "title_arabic": "عذري",
+          "title_roman_urdu": "Udhri"
+        },
+        {
+          "pdf_page": 28,
+          "printed_page": 21,
+          "title_urdu": "عرابی پاشا",
+          "title_english": "Urabi Pasha",
+          "title_arabic": "عرابي باشا",
+          "title_roman_urdu": "Urabi Pasha"
+        },
+        {
+          "pdf_page": 34,
+          "printed_page": 27,
+          "title_urdu": "العراق",
+          "title_english": "Iraq",
+          "title_arabic": "العراق",
+          "title_roman_urdu": "Al-Iraq"
+        },
+        {
+          "pdf_page": 51,
+          "printed_page": 44,
+          "title_urdu": "عراقی",
+          "title_english": "Fakhr al-Din Iraqi",
+          "title_arabic": "عراقي",
+          "title_roman_urdu": "Iraqi"
+        },
+        {
+          "pdf_page": 54,
+          "printed_page": 47,
+          "title_urdu": "العرائش",
+          "title_english": "Larache (al-Araish)",
+          "title_arabic": "العرائش",
+          "title_roman_urdu": "Al-Araish"
+        },
+        {
+          "pdf_page": 57,
+          "printed_page": 50,
+          "title_urdu": "(جزیرة) العرب",
+          "title_english": "Arabian Peninsula (Jazirat al-Arab)",
+          "title_arabic": "جزيرة العرب",
+          "title_roman_urdu": "Jazirat al-Arab"
+        },
+        {
+          "pdf_page": 113,
+          "printed_page": 106,
+          "title_urdu": "العرب",
+          "title_english": "The Arabs",
+          "title_arabic": "العرب",
+          "title_roman_urdu": "Al-Arab"
+        },
+        {
+          "pdf_page": 135,
+          "printed_page": 128,
+          "title_urdu": "عربستان",
+          "title_english": "Arabistan",
+          "title_arabic": "عربستان",
+          "title_roman_urdu": "Arabistan"
+        },
+        {
+          "pdf_page": 138,
+          "printed_page": 131,
+          "title_urdu": "العربیہ",
+          "title_english": "Arabic Language and Literature",
+          "title_arabic": "العربية",
+          "title_roman_urdu": "Al-Arabiyah"
+        },
+        {
+          "pdf_page": 243,
+          "printed_page": 235,
+          "title_urdu": "العرجی",
+          "title_english": "Al-Arji",
+          "title_arabic": "العرجي",
+          "title_roman_urdu": "Al-Arji"
+        },
+        {
+          "pdf_page": 246,
+          "printed_page": 238,
+          "title_urdu": "عرس",
+          "title_english": "Urs (Marriage Ceremonies)",
+          "title_arabic": "عرس",
+          "title_roman_urdu": "Urs"
+        },
+        {
+          "pdf_page": 272,
+          "printed_page": 264,
+          "title_urdu": "عرف",
+          "title_english": "Urf (Custom)",
+          "title_arabic": "عرف",
+          "title_roman_urdu": "Urf"
+        },
+        {
+          "pdf_page": 273,
+          "printed_page": 265,
+          "title_urdu": "عرفات",
+          "title_english": "Arafat",
+          "title_arabic": "عرفات",
+          "title_roman_urdu": "Arafat"
+        },
+        {
+          "pdf_page": 274,
+          "printed_page": 266,
+          "title_urdu": "عرفی",
+          "title_english": "Urfi Shirazi",
+          "title_arabic": "عرفي",
+          "title_roman_urdu": "Urfi"
+        },
+        {
+          "pdf_page": 281,
+          "printed_page": 273,
+          "title_urdu": "عروہ بن الزبیر",
+          "title_english": "Urwa ibn al-Zubayr",
+          "title_arabic": "عروة بن الزبير",
+          "title_roman_urdu": "Urwah bin al-Zubair"
+        },
+        {
+          "pdf_page": 286,
+          "printed_page": 278,
+          "title_urdu": "عروض",
+          "title_english": "Arud (Prosody)",
+          "title_arabic": "عروض",
+          "title_roman_urdu": "Arud"
+        },
+        {
+          "pdf_page": 321,
+          "printed_page": 313,
+          "title_urdu": "عزرائیل",
+          "title_english": "Izrail (Azrael)",
+          "title_arabic": "عزرائيل",
+          "title_roman_urdu": "Izrail"
+        },
+        {
+          "pdf_page": 331,
+          "printed_page": 323,
+          "title_urdu": "العزی",
+          "title_english": "Al-Uzza",
+          "title_arabic": "العزى",
+          "title_roman_urdu": "Al-Uzza"
+        },
+        {
+          "pdf_page": 336,
+          "printed_page": 328,
+          "title_urdu": "عزیر",
+          "title_english": "Uzayr (Ezra)",
+          "title_arabic": "عزير",
+          "title_roman_urdu": "Uzair"
+        },
+        {
+          "pdf_page": 338,
+          "printed_page": 330,
+          "title_urdu": "العزیز باللہ",
+          "title_english": "Al-Aziz Billah",
+          "title_arabic": "العزيز بالله",
+          "title_roman_urdu": "Al-Aziz Billah"
+        },
+        {
+          "pdf_page": 347,
+          "printed_page": 339,
+          "title_urdu": "عسقلان",
+          "title_english": "Asqalan (Ascalon)",
+          "title_arabic": "عسقلان",
+          "title_roman_urdu": "Asqalan"
+        },
+        {
+          "pdf_page": 354,
+          "printed_page": 346,
+          "title_urdu": "عسیر",
+          "title_english": "Asir",
+          "title_arabic": "عسير",
+          "title_roman_urdu": "Asir"
+        },
+        {
+          "pdf_page": 356,
+          "printed_page": 348,
+          "title_urdu": "عشر",
+          "title_english": "Ushr (Tithe)",
+          "title_arabic": "عشر",
+          "title_roman_urdu": "Ushr"
+        },
+        {
+          "pdf_page": 358,
+          "printed_page": 350,
+          "title_urdu": "عشرہ مبشرہ",
+          "title_english": "Al-Ashara al-Mubashshara",
+          "title_arabic": "العشرة المبشرة",
+          "title_roman_urdu": "Ashrah Mubashsharah"
+        },
+        {
+          "pdf_page": 360,
+          "printed_page": 352,
+          "title_urdu": "عشق",
+          "title_english": "Ishq (Love)",
+          "title_arabic": "عشق",
+          "title_roman_urdu": "Ishq"
+        },
+        {
+          "pdf_page": 374,
+          "printed_page": 366,
+          "title_urdu": "عضد الدولہ",
+          "title_english": "Adud al-Dawla",
+          "title_arabic": "عضد الدولة",
+          "title_roman_urdu": "Adud al-Daulah"
+        },
+        {
+          "pdf_page": 379,
+          "printed_page": 371,
+          "title_urdu": "عطاء",
+          "title_english": "Ata (Pension / Stipend)",
+          "title_arabic": "عطاء",
+          "title_roman_urdu": "Ata"
+        },
+        {
+          "pdf_page": 387,
+          "printed_page": 379,
+          "title_urdu": "عطار، فرید الدین محمد بن ابراہیم",
+          "title_english": "Farid al-Din Attar",
+          "title_arabic": "عطار، فريد الدين محمد بن إبراهيم",
+          "title_roman_urdu": "Attar, Farid al-Din"
+        },
+        {
+          "pdf_page": 405,
+          "printed_page": 397,
+          "title_urdu": "عقبہ بن نافع",
+          "title_english": "Uqba ibn Nafi",
+          "title_arabic": "عقبة بن نافع",
+          "title_roman_urdu": "Uqbah bin Nafi"
+        },
+        {
+          "pdf_page": 416,
+          "printed_page": 408,
+          "title_urdu": "عقل",
+          "title_english": "Aql (Intellect)",
+          "title_arabic": "عقل",
+          "title_roman_urdu": "Aql"
+        },
+        {
+          "pdf_page": 419,
+          "printed_page": 411,
+          "title_urdu": "عقیدہ",
+          "title_english": "Aqida (Creed)",
+          "title_arabic": "عقيدة",
+          "title_roman_urdu": "Aqidah"
+        },
+        {
+          "pdf_page": 426,
+          "printed_page": 418,
+          "title_urdu": "عقیل بن ابی طالب",
+          "title_english": "Aqil ibn Abi Talib",
+          "title_arabic": "عقيل بن أبي طالب",
+          "title_roman_urdu": "Aqil bin Abi Talib"
+        },
+        {
+          "pdf_page": 436,
+          "printed_page": 428,
+          "title_urdu": "عکہ",
+          "title_english": "Akka (Acre)",
+          "title_arabic": "عكة",
+          "title_roman_urdu": "Akkah"
+        },
+        {
+          "pdf_page": 438,
+          "printed_page": 430,
+          "title_urdu": "علاء الدولہ السمنانی",
+          "title_english": "Ala al-Dawla al-Simnani",
+          "title_arabic": "علاء الدولة السمناني",
+          "title_roman_urdu": "Ala al-Daulah Simnani"
+        },
+        {
+          "pdf_page": 451,
+          "printed_page": 443,
+          "title_urdu": "علم",
+          "title_english": "Ilm (Knowledge and Sciences)",
+          "title_arabic": "علم",
+          "title_roman_urdu": "Ilm"
+        },
+        {
+          "pdf_page": 519,
+          "printed_page": null,
+          "title_urdu": "تصحیحات",
+          "title_english": "Errata / Corrections",
+          "title_arabic": "تصحيحات",
+          "title_roman_urdu": "Tashihat"
+        },
+        {
+          "pdf_page": 522,
+          "printed_page": null,
+          "title_urdu": "فہرست عنوانات (جلد ۱۳)",
+          "title_english": "Index of Entries (Vol. XIII)",
+          "title_arabic": "فهرس العناوين (المجلد الثالث عشر)",
+          "title_roman_urdu": "Fihrist-i-Unwanat (Jild 13)"
+        },
+        {
+          "pdf_page": 527,
+          "printed_page": null,
+          "title_urdu": "صفحۂ عنوان (انگریزی)",
+          "title_english": "English Title Page",
+          "title_arabic": "صفحة العنوان (الإنجليزية)",
+          "title_roman_urdu": "Safha-i-Unwan (Angrezi)"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3983-urdu-daira-maarif-e-islamiah-vol-14-1",
+      "mjbz_id": "3983",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ (جلد ۱/۱۴: علم — علماء)",
+      "title_english": "Urdu Encyclopaedia of Islam (Vol. XIV/I: Ilm - Ulama)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية (المجلد ١٤/١: علم - علماء)",
+      "title_roman_urdu": "Urdu Daira-e-Maarif-e-Islamiah (Jild 14/1: Ilm - Ulama)",
+      "page_count": 533,
+      "page_offset": 7,
+      "toc_count": 55,
+      "toc": [
+        {
+          "title_urdu": "فہرست عنوانات (جلد ۱/۱۴)",
+          "title_english": "Table of Contents (Vol. XIV/I)",
+          "title_arabic": "فهرست العنوانات (المجلد ١٤/١)",
+          "title_roman_urdu": "Fehrist-e-Unwanat (Jild 14/1)",
+          "level": 1,
+          "type": "front_matter",
+          "printed_page": null,
+          "pdf_page": 530,
+          "image": "pages/page-0530.webp"
+        },
+        {
+          "title_urdu": "علم: ۱ - علوم دینیہ",
+          "title_english": "Ilm: 1. Religious Sciences",
+          "title_arabic": "علم: ١ - العلوم الدينية",
+          "title_roman_urdu": "Ilm: 1. Uloom-e-Diniyah",
+          "level": 1,
+          "type": "section",
+          "printed_page": 1,
+          "pdf_page": 8,
+          "image": "pages/page-0008.webp"
+        },
+        {
+          "title_urdu": "علوم القرآن",
+          "title_english": "Quranic Sciences",
+          "title_arabic": "علوم القرآن",
+          "title_roman_urdu": "Uloom-ul-Quran",
+          "level": 2,
+          "type": "article",
+          "printed_page": 1,
+          "pdf_page": 8,
+          "image": "pages/page-0008.webp"
+        },
+        {
+          "title_urdu": "علوم الحدیث",
+          "title_english": "Hadith Sciences",
+          "title_arabic": "علوم الحديث",
+          "title_roman_urdu": "Uloom-ul-Hadith",
+          "level": 2,
+          "type": "article",
+          "printed_page": 2,
+          "pdf_page": 9,
+          "image": "pages/page-0009.webp"
+        },
+        {
+          "title_urdu": "علوم الفقہ",
+          "title_english": "Jurisprudence (Fiqh)",
+          "title_arabic": "علوم الفقه",
+          "title_roman_urdu": "Uloom-ul-Fiqh",
+          "level": 2,
+          "type": "article",
+          "printed_page": 11,
+          "pdf_page": 18,
+          "image": "pages/page-0018.webp"
+        },
+        {
+          "title_urdu": "علم المیراث",
+          "title_english": "Science of Inheritance",
+          "title_arabic": "علم الميراث",
+          "title_roman_urdu": "Ilm-ul-Miras",
+          "level": 2,
+          "type": "article",
+          "printed_page": 22,
+          "pdf_page": 29,
+          "image": "pages/page-0029.webp"
+        },
+        {
+          "title_urdu": "علم العقائد",
+          "title_english": "Science of Creed (Aqaid)",
+          "title_arabic": "علم العقائد",
+          "title_roman_urdu": "Ilm-ul-Aqaid",
+          "level": 2,
+          "type": "article",
+          "printed_page": 42,
+          "pdf_page": 49,
+          "image": "pages/page-0049.webp"
+        },
+        {
+          "title_urdu": "علم کلام",
+          "title_english": "Islamic Theology (Kalam)",
+          "title_arabic": "علم الكلام",
+          "title_roman_urdu": "Ilm-e-Kalam",
+          "level": 2,
+          "type": "article",
+          "printed_page": 61,
+          "pdf_page": 68,
+          "image": "pages/page-0068.webp"
+        },
+        {
+          "title_urdu": "علم تصوف",
+          "title_english": "Science of Mysticism (Tasawwuf)",
+          "title_arabic": "علم التصوف",
+          "title_roman_urdu": "Ilm-e-Tasawwuf",
+          "level": 2,
+          "type": "article",
+          "printed_page": 123,
+          "pdf_page": 130,
+          "image": "pages/page-0130.webp"
+        },
+        {
+          "title_urdu": "علم الاخلاق",
+          "title_english": "Ethics (Akhlaq)",
+          "title_arabic": "علم الأخلاق",
+          "title_roman_urdu": "Ilm-ul-Akhlaq",
+          "level": 2,
+          "type": "article",
+          "printed_page": 134,
+          "pdf_page": 141,
+          "image": "pages/page-0141.webp"
+        },
+        {
+          "title_urdu": "علم النفس",
+          "title_english": "Psychology",
+          "title_arabic": "علم النفس",
+          "title_roman_urdu": "Ilm-un-Nafs",
+          "level": 2,
+          "type": "article",
+          "printed_page": 142,
+          "pdf_page": 149,
+          "image": "pages/page-0149.webp"
+        },
+        {
+          "title_urdu": "۲ - دیگر علوم: سوانحی اور تاریخی ادب",
+          "title_english": "2. Other Sciences: Biographical and Historical Literature",
+          "title_arabic": "٢ - العلوم الأخرى: الأدب السير والتاريخي",
+          "title_roman_urdu": "2. Digar Uloom: Sawanihi aur Tarikhi Adab",
+          "level": 1,
+          "type": "section",
+          "printed_page": 173,
+          "pdf_page": 180,
+          "image": "pages/page-0180.webp"
+        },
+        {
+          "title_urdu": "سیرۃ",
+          "title_english": "Prophetic Biography (Sirah)",
+          "title_arabic": "السيرة",
+          "title_roman_urdu": "Sirah",
+          "level": 2,
+          "type": "article",
+          "printed_page": 173,
+          "pdf_page": 180,
+          "image": "pages/page-0180.webp"
+        },
+        {
+          "title_urdu": "رجال",
+          "title_english": "Biographical Dictionaries of Narrators (Rijal)",
+          "title_arabic": "الرجال",
+          "title_roman_urdu": "Rijal",
+          "level": 2,
+          "type": "article",
+          "printed_page": 185,
+          "pdf_page": 192,
+          "image": "pages/page-0192.webp"
+        },
+        {
+          "title_urdu": "طبقات",
+          "title_english": "Generational Biographies (Tabaqat)",
+          "title_arabic": "الطبقات",
+          "title_roman_urdu": "Tabaqat",
+          "level": 2,
+          "type": "article",
+          "printed_page": 185,
+          "pdf_page": 192,
+          "image": "pages/page-0192.webp"
+        },
+        {
+          "title_urdu": "عام (غیر دینی) سوانحی ادب",
+          "title_english": "General (Secular) Biographical Literature",
+          "title_arabic": "الأدب السيري العام",
+          "title_roman_urdu": "Aam (Ghair Dini) Sawanihi Adab",
+          "level": 2,
+          "type": "article",
+          "printed_page": 185,
+          "pdf_page": 192,
+          "image": "pages/page-0192.webp"
+        },
+        {
+          "title_urdu": "بدائع وقائع",
+          "title_english": "Remarkable Events and Chronicles",
+          "title_arabic": "بدائع الوقائع",
+          "title_roman_urdu": "Badai Waqai",
+          "level": 2,
+          "type": "article",
+          "printed_page": 187,
+          "pdf_page": 194,
+          "image": "pages/page-0194.webp"
+        },
+        {
+          "title_urdu": "تاریخی قصص و حکایت",
+          "title_english": "Historical Tales and Anecdotes",
+          "title_arabic": "القصص والحكايات التاريخية",
+          "title_roman_urdu": "Tarikhi Qisas o Hikayat",
+          "level": 2,
+          "type": "article",
+          "printed_page": 193,
+          "pdf_page": 200,
+          "image": "pages/page-0200.webp"
+        },
+        {
+          "title_urdu": "(۲) جغرافیہ و علم العجائب",
+          "title_english": "Geography and Science of Wonders",
+          "title_arabic": "الجغرافيا وعلم العجائب",
+          "title_roman_urdu": "Jughrafiya o Ilm-ul-Ajaib",
+          "level": 2,
+          "type": "section",
+          "printed_page": 195,
+          "pdf_page": 202,
+          "image": "pages/page-0202.webp"
+        },
+        {
+          "title_urdu": "(۳) علوم الادب واللسان",
+          "title_english": "3. Literary and Linguistic Sciences",
+          "title_arabic": "٣ - علوم الأدب واللسان",
+          "title_roman_urdu": "3. Uloom-ul-Adab wal-Lisan",
+          "level": 2,
+          "type": "section",
+          "printed_page": 198,
+          "pdf_page": 205,
+          "image": "pages/page-0205.webp"
+        },
+        {
+          "title_urdu": "علم الصرف",
+          "title_english": "Morphology (Sarf)",
+          "title_arabic": "علم الصرف",
+          "title_roman_urdu": "Ilm-us-Sarf",
+          "level": 3,
+          "type": "article",
+          "printed_page": 199,
+          "pdf_page": 206,
+          "image": "pages/page-0206.webp"
+        },
+        {
+          "title_urdu": "علم نحو",
+          "title_english": "Syntax (Nahw)",
+          "title_arabic": "علم النحو",
+          "title_roman_urdu": "Ilm-e-Nahw",
+          "level": 3,
+          "type": "article",
+          "printed_page": 203,
+          "pdf_page": 210,
+          "image": "pages/page-0210.webp"
+        },
+        {
+          "title_urdu": "علم الاشتقاق",
+          "title_english": "Etymology (Ishtiqaq)",
+          "title_arabic": "علم الاشتقاق",
+          "title_roman_urdu": "Ilm-ul-Ishtiqaq",
+          "level": 3,
+          "type": "article",
+          "printed_page": 206,
+          "pdf_page": 213,
+          "image": "pages/page-0213.webp"
+        },
+        {
+          "title_urdu": "علم اللغۃ",
+          "title_english": "Lexicography (Lughah)",
+          "title_arabic": "علم اللغة",
+          "title_roman_urdu": "Ilm-ul-Lughah",
+          "level": 3,
+          "type": "article",
+          "printed_page": 209,
+          "pdf_page": 216,
+          "image": "pages/page-0216.webp"
+        },
+        {
+          "title_urdu": "جدید نظم (عربی، فارسی، اردو، ترکی)",
+          "title_english": "Modern Poetry (Arabic, Persian, Urdu, Turkish)",
+          "title_arabic": "الشعر الحديث (العربي والفارسي والأردي والتركي)",
+          "title_roman_urdu": "Jadid Nazm (Arabi, Farsi, Urdu, Turki)",
+          "level": 3,
+          "type": "article",
+          "printed_page": 230,
+          "pdf_page": 237,
+          "image": "pages/page-0237.webp"
+        },
+        {
+          "title_urdu": "جدید نثر",
+          "title_english": "Modern Prose",
+          "title_arabic": "النثر الحديث",
+          "title_roman_urdu": "Jadid Nasr",
+          "level": 3,
+          "type": "cross_ref",
+          "printed_page": 236,
+          "pdf_page": 243,
+          "image": "pages/page-0243.webp"
+        },
+        {
+          "title_urdu": "۴ - علوم حکمیہ",
+          "title_english": "4. Philosophical and Rational Sciences",
+          "title_arabic": "٤ - العلوم الحكمية",
+          "title_roman_urdu": "4. Uloom-e-Hikmiyah",
+          "level": 1,
+          "type": "section",
+          "printed_page": 237,
+          "pdf_page": 244,
+          "image": "pages/page-0244.webp"
+        },
+        {
+          "title_urdu": "الٰہیات",
+          "title_english": "Metaphysics / Theology (Ilahiyat)",
+          "title_arabic": "الإلهيات",
+          "title_roman_urdu": "Ilahiyat",
+          "level": 2,
+          "type": "article",
+          "printed_page": 242,
+          "pdf_page": 249,
+          "image": "pages/page-0249.webp"
+        },
+        {
+          "title_urdu": "منطق",
+          "title_english": "Logic (Mantiq)",
+          "title_arabic": "المنطق",
+          "title_roman_urdu": "Mantiq",
+          "level": 2,
+          "type": "article",
+          "printed_page": 248,
+          "pdf_page": 255,
+          "image": "pages/page-0255.webp"
+        },
+        {
+          "title_urdu": "ریاضیات",
+          "title_english": "Mathematics (Riyaziyat)",
+          "title_arabic": "الرياضيات",
+          "title_roman_urdu": "Riyaziyat",
+          "level": 2,
+          "type": "article",
+          "printed_page": 261,
+          "pdf_page": 268,
+          "image": "pages/page-0268.webp"
+        },
+        {
+          "title_urdu": "علم الحساب",
+          "title_english": "Arithmetic (Hisab)",
+          "title_arabic": "علم الحساب",
+          "title_roman_urdu": "Ilm-ul-Hisab",
+          "level": 3,
+          "type": "article",
+          "printed_page": 275,
+          "pdf_page": 282,
+          "image": "pages/page-0282.webp"
+        },
+        {
+          "title_urdu": "علم الہندسہ",
+          "title_english": "Geometry (Handasah)",
+          "title_arabic": "علم الهندسة",
+          "title_roman_urdu": "Ilm-ul-Handasah",
+          "level": 3,
+          "type": "article",
+          "printed_page": 279,
+          "pdf_page": 286,
+          "image": "pages/page-0286.webp"
+        },
+        {
+          "title_urdu": "علم المساحہ",
+          "title_english": "Surveying / Mensuration (Masahah)",
+          "title_arabic": "علم المساحة",
+          "title_roman_urdu": "Ilm-ul-Masahah",
+          "level": 3,
+          "type": "article",
+          "printed_page": 281,
+          "pdf_page": 288,
+          "image": "pages/page-0288.webp"
+        },
+        {
+          "title_urdu": "علم ہیئت",
+          "title_english": "Astronomy (Hayat)",
+          "title_arabic": "علم الهيئة",
+          "title_roman_urdu": "Ilm-e-Hayat",
+          "level": 3,
+          "type": "article",
+          "printed_page": 287,
+          "pdf_page": 294,
+          "image": "pages/page-0294.webp"
+        },
+        {
+          "title_urdu": "علم المثلثات",
+          "title_english": "Trigonometry (Musallasat)",
+          "title_arabic": "علم المثلثات",
+          "title_roman_urdu": "Ilm-ul-Musallasat",
+          "level": 3,
+          "type": "article",
+          "printed_page": 302,
+          "pdf_page": 310,
+          "image": "pages/page-0310.webp"
+        },
+        {
+          "title_urdu": "علم نجوم",
+          "title_english": "Astrology (Nujum)",
+          "title_arabic": "علم النجوم",
+          "title_roman_urdu": "Ilm-e-Nujum",
+          "level": 3,
+          "type": "article",
+          "printed_page": 303,
+          "pdf_page": 311,
+          "image": "pages/page-0311.webp"
+        },
+        {
+          "title_urdu": "علم الحروف",
+          "title_english": "Science of Letters (Huruf)",
+          "title_arabic": "علم الحروف",
+          "title_roman_urdu": "Ilm-ul-Huruf",
+          "level": 3,
+          "type": "article",
+          "printed_page": 311,
+          "pdf_page": 319,
+          "image": "pages/page-0319.webp"
+        },
+        {
+          "title_urdu": "علم سیمیاء",
+          "title_english": "Natural Magic / Alchemy of Letters (Simiya)",
+          "title_arabic": "علم السيمياء",
+          "title_roman_urdu": "Ilm-e-Simiya",
+          "level": 3,
+          "type": "article",
+          "printed_page": 313,
+          "pdf_page": 321,
+          "image": "pages/page-0321.webp"
+        },
+        {
+          "title_urdu": "علم رمل",
+          "title_english": "Geomancy (Raml)",
+          "title_arabic": "علم الرمل",
+          "title_roman_urdu": "Ilm-e-Raml",
+          "level": 3,
+          "type": "article",
+          "printed_page": 317,
+          "pdf_page": 325,
+          "image": "pages/page-0325.webp"
+        },
+        {
+          "title_urdu": "طبیعیات",
+          "title_english": "Natural Sciences (Tabiiyat)",
+          "title_arabic": "الطبيعيات",
+          "title_roman_urdu": "Tabiiyat",
+          "level": 2,
+          "type": "section",
+          "printed_page": 321,
+          "pdf_page": 329,
+          "image": "pages/page-0329.webp"
+        },
+        {
+          "title_urdu": "علم طبیعیات",
+          "title_english": "Physics",
+          "title_arabic": "علم الطبيعيات",
+          "title_roman_urdu": "Ilm-e-Tabiiyat",
+          "level": 3,
+          "type": "article",
+          "printed_page": 323,
+          "pdf_page": 331,
+          "image": "pages/page-0331.webp"
+        },
+        {
+          "title_urdu": "علم الکیمیاء",
+          "title_english": "Chemistry and Alchemy (Kimiya)",
+          "title_arabic": "علم الكيمياء",
+          "title_roman_urdu": "Ilm-ul-Kimiya",
+          "level": 3,
+          "type": "article",
+          "printed_page": 329,
+          "pdf_page": 337,
+          "image": "pages/page-0337.webp"
+        },
+        {
+          "title_urdu": "علم المعادن",
+          "title_english": "Mineralogy (Maadin)",
+          "title_arabic": "علم المعادن",
+          "title_roman_urdu": "Ilm-ul-Maadin",
+          "level": 3,
+          "type": "article",
+          "printed_page": 337,
+          "pdf_page": 345,
+          "image": "pages/page-0345.webp"
+        },
+        {
+          "title_urdu": "علم طب",
+          "title_english": "Medicine (Tibb)",
+          "title_arabic": "علم الطب",
+          "title_roman_urdu": "Ilm-e-Tibb",
+          "level": 3,
+          "type": "article",
+          "printed_page": 350,
+          "pdf_page": 358,
+          "image": "pages/page-0358.webp"
+        },
+        {
+          "title_urdu": "علم فلاحت",
+          "title_english": "Agriculture (Falahat)",
+          "title_arabic": "علم الفلاحة",
+          "title_roman_urdu": "Ilm-e-Falahat",
+          "level": 3,
+          "type": "article",
+          "printed_page": 359,
+          "pdf_page": 367,
+          "image": "pages/page-0367.webp"
+        },
+        {
+          "title_urdu": "۵ - علوم حکمت عملی",
+          "title_english": "5. Practical Philosophy",
+          "title_arabic": "٥ - علوم الحكمة العملية",
+          "title_roman_urdu": "5. Uloom-e-Hikmat-e-Amali",
+          "level": 1,
+          "type": "section",
+          "printed_page": 386,
+          "pdf_page": 394,
+          "image": "pages/page-0394.webp"
+        },
+        {
+          "title_urdu": "علم معاشیات",
+          "title_english": "Economics (Maashiyat)",
+          "title_arabic": "علم المعاشيات",
+          "title_roman_urdu": "Ilm-e-Maashiyat",
+          "level": 2,
+          "type": "article",
+          "printed_page": 386,
+          "pdf_page": 394,
+          "image": "pages/page-0394.webp"
+        },
+        {
+          "title_urdu": "علم عمرانیات",
+          "title_english": "Sociology (Imraniyat)",
+          "title_arabic": "علم العمرانيات",
+          "title_roman_urdu": "Ilm-e-Imraniyat",
+          "level": 2,
+          "type": "article",
+          "printed_page": 486,
+          "pdf_page": 494,
+          "image": "pages/page-0494.webp"
+        },
+        {
+          "title_urdu": "۶ - طلسم و نیرنجات",
+          "title_english": "6. Talismans and Occult Arts",
+          "title_arabic": "٦ - الطلاسم والنيرنجات",
+          "title_roman_urdu": "6. Tilism o Niranjat",
+          "level": 1,
+          "type": "section",
+          "printed_page": 497,
+          "pdf_page": 505,
+          "image": "pages/page-0505.webp"
+        },
+        {
+          "title_urdu": "علم فال",
+          "title_english": "Divination / Omens (Fal)",
+          "title_arabic": "علم الفأل",
+          "title_roman_urdu": "Ilm-e-Fal",
+          "level": 2,
+          "type": "article",
+          "printed_page": 497,
+          "pdf_page": 505,
+          "image": "pages/page-0505.webp"
+        },
+        {
+          "title_urdu": "۷ - قصص و حکایۃ",
+          "title_english": "7. Stories and Anecdotes",
+          "title_arabic": "٧ - القصص والحكايات",
+          "title_roman_urdu": "7. Qisas o Hikayat",
+          "level": 1,
+          "type": "section",
+          "printed_page": 502,
+          "pdf_page": 510,
+          "image": "pages/page-0510.webp"
+        },
+        {
+          "title_urdu": "محاضرات",
+          "title_english": "Lectures / Literary Miscellanies (Muhazarat)",
+          "title_arabic": "المحاضرات",
+          "title_roman_urdu": "Muhazarat",
+          "level": 2,
+          "type": "article",
+          "printed_page": 509,
+          "pdf_page": 517,
+          "image": "pages/page-0517.webp"
+        },
+        {
+          "title_urdu": "۸ - صناعات: الفروسیہ",
+          "title_english": "8. Practical Arts: Horsemanship (Furusiyyah)",
+          "title_arabic": "٨ - الصناعات: الفروسية",
+          "title_roman_urdu": "8. Sanaat: Al-Furusiyyah",
+          "level": 1,
+          "type": "section",
+          "printed_page": 512,
+          "pdf_page": 520,
+          "image": "pages/page-0520.webp"
+        },
+        {
+          "title_urdu": "۹ - متفرقات: علم جمال",
+          "title_english": "9. Miscellaneous: Aesthetics (Ilm-e-Jamal)",
+          "title_arabic": "٩ - متفرقات: علم الجمال",
+          "title_roman_urdu": "9. Mutafarriqat: Ilm-e-Jamal",
+          "level": 1,
+          "type": "section",
+          "printed_page": 518,
+          "pdf_page": 526,
+          "image": "pages/page-0526.webp"
+        },
+        {
+          "title_urdu": "علماء (رک بہ المتعلم و المعلم)",
+          "title_english": "Ulama (See al-Mutaallim wa al-Muallim)",
+          "title_arabic": "علماء (انظر المتعلم والمعلم)",
+          "title_roman_urdu": "Ulama (Ruk ba al-Mutaallim wa al-Muallim)",
+          "level": 2,
+          "type": "cross_ref",
+          "printed_page": 521,
+          "pdf_page": 529,
+          "image": "pages/page-0529.webp"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3984-urdu-daira-maarif-e-islamiah-vol-14-2",
+      "mjbz_id": "3984",
+      "title_urdu": "اردو دائرہ معارف اسلامیہ، جلد ۱۴/۲ (علمدار — غیلان بن مسلم)",
+      "title_english": "Urdu Encyclopaedia of Islam, Vol. XIV/2 (Alamdar - Ghailan b. Muslim)",
+      "title_arabic": "دائرة المعارف الاسلامية الاردية، المجلد الرابع عشر / القسم الثاني",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah, Jild 14/2 (Alamdar - Ghaylan bin Muslim)",
+      "page_count": 647,
+      "page_offset": 7,
+      "toc_count": 72,
+      "toc": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "title_urdu": "سرورق",
+          "title_english": "Cover",
+          "title_arabic": "الغلاف",
+          "title_roman_urdu": "Sarwarq"
+        },
+        {
+          "pdf_page": 2,
+          "printed_page": null,
+          "title_urdu": "صفحہ عنوان (اردو)",
+          "title_english": "Title Page (Urdu)",
+          "title_arabic": "صفحة العنوان",
+          "title_roman_urdu": "Safha Unwan (Urdu)"
+        },
+        {
+          "pdf_page": 3,
+          "printed_page": null,
+          "title_urdu": "ادارہ تحریر و مجلس انتظامیہ",
+          "title_english": "Editorial Board and Managing Committee",
+          "title_arabic": "هيئة التحرير والمجلس الاداري",
+          "title_roman_urdu": "Idara Tahrir wa Majlis Intizamiya"
+        },
+        {
+          "pdf_page": 4,
+          "printed_page": null,
+          "title_urdu": "اختصارات و رموز وغیرہ",
+          "title_english": "Abbreviations and Symbols",
+          "title_arabic": "الاختصارات والرموز",
+          "title_roman_urdu": "Ikhtisarat wa Rumuz Waghaira"
+        },
+        {
+          "pdf_page": 8,
+          "printed_page": 1,
+          "title_urdu": "علمدار",
+          "title_english": "Alamdar (Standard-Bearer)",
+          "title_arabic": "علمدار",
+          "title_roman_urdu": "Alamdar"
+        },
+        {
+          "pdf_page": 11,
+          "printed_page": 4,
+          "title_urdu": "العلمی (خاندان)",
+          "title_english": "al-Alami (Family)",
+          "title_arabic": "العلمي (اسرة)",
+          "title_roman_urdu": "Al-Alami (Khandan)"
+        },
+        {
+          "pdf_page": 13,
+          "printed_page": 6,
+          "title_urdu": "علمیہ",
+          "title_english": "Ilmiye (Ottoman Learned Class)",
+          "title_arabic": "العلمية",
+          "title_roman_urdu": "Ilmiya"
+        },
+        {
+          "pdf_page": 17,
+          "printed_page": 10,
+          "title_urdu": "علوا (علوۃ)",
+          "title_english": "Alwa (Medieval Nubian Kingdom)",
+          "title_arabic": "علوا (علوة)",
+          "title_roman_urdu": "Alwa"
+        },
+        {
+          "pdf_page": 18,
+          "printed_page": 11,
+          "title_urdu": "علوی",
+          "title_english": "Alawi",
+          "title_arabic": "علوي",
+          "title_roman_urdu": "Alawi"
+        },
+        {
+          "pdf_page": 18,
+          "printed_page": 11,
+          "title_urdu": "علویون",
+          "title_english": "Alawiyyun (Alaouite Dynasty)",
+          "title_arabic": "علويون",
+          "title_roman_urdu": "Alawiyyun"
+        },
+        {
+          "pdf_page": 26,
+          "printed_page": 19,
+          "title_urdu": "علویہ",
+          "title_english": "Alawiyya (Alids)",
+          "title_arabic": "العلوية",
+          "title_roman_urdu": "Alawiyya"
+        },
+        {
+          "pdf_page": 30,
+          "printed_page": 23,
+          "title_urdu": "نسب نامہ علویہ (بنو علی)",
+          "title_english": "Genealogical Table of the Alids (Banu Ali)",
+          "title_arabic": "شجرة نسب العلويين (بنو علي)",
+          "title_roman_urdu": "Nasab Nama Alawiyya (Banu Ali)"
+        },
+        {
+          "pdf_page": 31,
+          "printed_page": 24,
+          "title_urdu": "علی بن ابی طالب",
+          "title_english": "Ali ibn Abi Talib",
+          "title_arabic": "علي بن ابي طالب",
+          "title_roman_urdu": "Ali ibn Abi Talib"
+        },
+        {
+          "pdf_page": 54,
+          "printed_page": 47,
+          "title_urdu": "تعلیقہ: علی بن ابی طالب (شیعی نقطہ نظر سے)",
+          "title_english": "Addendum: Ali ibn Abi Talib (Shia Perspective)",
+          "title_arabic": "تعليقة: علي بن ابي طالب (وجهة نظر شيعية)",
+          "title_roman_urdu": "Taliqa: Ali ibn Abi Talib (Shia Nuqta Nazar se)"
+        },
+        {
+          "pdf_page": 79,
+          "printed_page": 72,
+          "title_urdu": "علی بن الجہم",
+          "title_english": "Ali ibn al-Jahm",
+          "title_arabic": "علي بن الجهم",
+          "title_roman_urdu": "Ali ibn al-Jahm"
+        },
+        {
+          "pdf_page": 80,
+          "printed_page": 73,
+          "title_urdu": "علی بن الحسین زین العابدین",
+          "title_english": "Ali ibn al-Husayn Zayn al-Abidin",
+          "title_arabic": "علي بن الحسين زين العابدين",
+          "title_roman_urdu": "Ali ibn al-Husayn Zayn al-Abidin"
+        },
+        {
+          "pdf_page": 95,
+          "printed_page": 88,
+          "title_urdu": "علی بن رضوان",
+          "title_english": "Ali ibn Ridwan",
+          "title_arabic": "علي بن رضوان",
+          "title_roman_urdu": "Ali ibn Ridwan"
+        },
+        {
+          "pdf_page": 97,
+          "printed_page": 90,
+          "title_urdu": "علی بن العباس المجوسی",
+          "title_english": "Ali ibn al-Abbas al-Majusi",
+          "title_arabic": "علي بن العباس المجوسي",
+          "title_roman_urdu": "Ali ibn al-Abbas al-Majusi"
+        },
+        {
+          "pdf_page": 100,
+          "printed_page": 93,
+          "title_urdu": "علی بن محمد (امام علی نقی)",
+          "title_english": "Ali ibn Muhammad (Imam Ali Naqi)",
+          "title_arabic": "علي بن محمد (الامام علي النقي)",
+          "title_roman_urdu": "Ali ibn Muhammad (Imam Ali Naqi)"
+        },
+        {
+          "pdf_page": 105,
+          "printed_page": 98,
+          "title_urdu": "علی بن محمد الزنجی",
+          "title_english": "Ali ibn Muhammad al-Zanji (Leader of the Zanj)",
+          "title_arabic": "علي بن محمد الزنجي",
+          "title_roman_urdu": "Ali ibn Muhammad al-Zanji"
+        },
+        {
+          "pdf_page": 107,
+          "printed_page": 100,
+          "title_urdu": "علی بن موسی الرضا",
+          "title_english": "Ali ibn Musa al-Rida",
+          "title_arabic": "علي بن موسى الرضا",
+          "title_roman_urdu": "Ali ibn Musa al-Rida"
+        },
+        {
+          "pdf_page": 114,
+          "printed_page": 107,
+          "title_urdu": "علی بن یوسف بن تاشفین",
+          "title_english": "Ali ibn Yusuf ibn Tashfin",
+          "title_arabic": "علي بن يوسف بن تاشفين",
+          "title_roman_urdu": "Ali ibn Yusuf ibn Tashfin"
+        },
+        {
+          "pdf_page": 122,
+          "printed_page": 115,
+          "title_urdu": "علی الہی",
+          "title_english": "Ali Ilahi",
+          "title_arabic": "علي الهي",
+          "title_roman_urdu": "Ali Ilahi"
+        },
+        {
+          "pdf_page": 125,
+          "printed_page": 118,
+          "title_urdu": "علی بک عثمان العباسی",
+          "title_english": "Ali Bey Uthman al-Abbasi",
+          "title_arabic": "علي بك عثمان العباسي",
+          "title_roman_urdu": "Ali Bak Uthman al-Abbasi"
+        },
+        {
+          "pdf_page": 137,
+          "printed_page": 130,
+          "title_urdu": "علی تگین",
+          "title_english": "Ali Tigin",
+          "title_arabic": "علي تكين",
+          "title_roman_urdu": "Ali Tigin"
+        },
+        {
+          "pdf_page": 145,
+          "printed_page": 138,
+          "title_urdu": "علی شیر نوائی",
+          "title_english": "Ali Shir Nawai",
+          "title_arabic": "علي شير نوائي",
+          "title_roman_urdu": "Ali Shir Nawai"
+        },
+        {
+          "pdf_page": 163,
+          "printed_page": 155,
+          "title_urdu": "علی گڑھ",
+          "title_english": "Aligarh",
+          "title_arabic": "عليكرة",
+          "title_roman_urdu": "Aligarh"
+        },
+        {
+          "pdf_page": 164,
+          "printed_page": 156,
+          "title_urdu": "علی گڑھ تحریک",
+          "title_english": "Aligarh Movement",
+          "title_arabic": "حركة عليكرة",
+          "title_roman_urdu": "Aligarh Tahrik"
+        },
+        {
+          "pdf_page": 167,
+          "printed_page": 159,
+          "title_urdu": "علی مردان خان",
+          "title_english": "Ali Mardan Khan",
+          "title_arabic": "علي مردان خان",
+          "title_roman_urdu": "Ali Mardan Khan"
+        },
+        {
+          "pdf_page": 173,
+          "printed_page": 165,
+          "title_urdu": "عماد الدولہ",
+          "title_english": "Imad al-Dawla",
+          "title_arabic": "عماد الدولة",
+          "title_roman_urdu": "Imad al-Dawla"
+        },
+        {
+          "pdf_page": 175,
+          "printed_page": 167,
+          "title_urdu": "عماد شاہیہ",
+          "title_english": "Imad Shahi Dynasty",
+          "title_arabic": "العمادشاهية",
+          "title_roman_urdu": "Imad Shahiyya"
+        },
+        {
+          "pdf_page": 181,
+          "printed_page": 173,
+          "title_urdu": "عمارت",
+          "title_english": "Architecture (Imarat)",
+          "title_arabic": "عمارة",
+          "title_roman_urdu": "Imarat"
+        },
+        {
+          "pdf_page": 185,
+          "printed_page": 177,
+          "title_urdu": "عمامہ",
+          "title_english": "Turban (Imama)",
+          "title_arabic": "عمامة",
+          "title_roman_urdu": "Imama"
+        },
+        {
+          "pdf_page": 204,
+          "printed_page": 196,
+          "title_urdu": "عمان",
+          "title_english": "Oman",
+          "title_arabic": "عمان",
+          "title_roman_urdu": "Uman"
+        },
+        {
+          "pdf_page": 215,
+          "printed_page": 207,
+          "title_urdu": "عمر بن الخطاب",
+          "title_english": "Umar ibn al-Khattab",
+          "title_arabic": "عمر بن الخطاب",
+          "title_roman_urdu": "Umar ibn al-Khattab"
+        },
+        {
+          "pdf_page": 238,
+          "printed_page": 230,
+          "title_urdu": "عمر بن ابی ربیعہ",
+          "title_english": "Umar ibn Abi Rabia",
+          "title_arabic": "عمر بن ابي ربيعة",
+          "title_roman_urdu": "Umar ibn Abi Rabia"
+        },
+        {
+          "pdf_page": 240,
+          "printed_page": 232,
+          "title_urdu": "عمر بن عبدالعزیز",
+          "title_english": "Umar ibn Abd al-Aziz",
+          "title_arabic": "عمر بن عبد العزيز",
+          "title_roman_urdu": "Umar ibn Abd al-Aziz"
+        },
+        {
+          "pdf_page": 247,
+          "printed_page": 239,
+          "title_urdu": "عمر خیام",
+          "title_english": "Umar Khayyam",
+          "title_arabic": "عمر الخيام",
+          "title_roman_urdu": "Umar Khayyam"
+        },
+        {
+          "pdf_page": 265,
+          "printed_page": 257,
+          "title_urdu": "عمرو بن العاص",
+          "title_english": "Amr ibn al-As",
+          "title_arabic": "عمرو بن العاص",
+          "title_roman_urdu": "Amr ibn al-As"
+        },
+        {
+          "pdf_page": 270,
+          "printed_page": 262,
+          "title_urdu": "عمرو بن کلثوم",
+          "title_english": "Amr ibn Kulthum",
+          "title_arabic": "عمرو بن كلثوم",
+          "title_roman_urdu": "Amr ibn Kulthum"
+        },
+        {
+          "pdf_page": 273,
+          "printed_page": 265,
+          "title_urdu": "عمرو بن اللیث",
+          "title_english": "Amr ibn al-Layth",
+          "title_arabic": "عمرو بن الليث",
+          "title_roman_urdu": "Amr ibn al-Layth"
+        },
+        {
+          "pdf_page": 281,
+          "printed_page": 273,
+          "title_urdu": "عمرہ",
+          "title_english": "Umra (Lesser Pilgrimage)",
+          "title_arabic": "عمرة",
+          "title_roman_urdu": "Umra"
+        },
+        {
+          "pdf_page": 297,
+          "printed_page": 289,
+          "title_urdu": "عمار بن یاسر",
+          "title_english": "Ammar ibn Yasir",
+          "title_arabic": "عمار بن ياسر",
+          "title_roman_urdu": "Ammar ibn Yasir"
+        },
+        {
+          "pdf_page": 304,
+          "printed_page": 296,
+          "title_urdu": "عموریہ",
+          "title_english": "Amorium (Ammuriyya)",
+          "title_arabic": "عمورية",
+          "title_roman_urdu": "Ammuriyya"
+        },
+        {
+          "pdf_page": 314,
+          "printed_page": 306,
+          "title_urdu": "عنبر",
+          "title_english": "Ambergris (Anbar)",
+          "title_arabic": "عنبر",
+          "title_roman_urdu": "Anbar"
+        },
+        {
+          "pdf_page": 321,
+          "printed_page": 313,
+          "title_urdu": "عنصری",
+          "title_english": "Unsuri (Persian Poet)",
+          "title_arabic": "عنصري",
+          "title_roman_urdu": "Unsuri"
+        },
+        {
+          "pdf_page": 327,
+          "printed_page": 319,
+          "title_urdu": "عنکبوت",
+          "title_english": "Spider (Ankabut)",
+          "title_arabic": "عنكبوت",
+          "title_roman_urdu": "Ankabut"
+        },
+        {
+          "pdf_page": 342,
+          "printed_page": 334,
+          "title_urdu": "العود",
+          "title_english": "Oud / Lute (al-Ud)",
+          "title_arabic": "العود",
+          "title_roman_urdu": "Al-Ud"
+        },
+        {
+          "pdf_page": 360,
+          "printed_page": 352,
+          "title_urdu": "عید",
+          "title_english": "Eid (Festival)",
+          "title_arabic": "عيد",
+          "title_roman_urdu": "Id"
+        },
+        {
+          "pdf_page": 368,
+          "printed_page": 360,
+          "title_urdu": "عیسی",
+          "title_english": "Isa (Jesus)",
+          "title_arabic": "عيسى",
+          "title_roman_urdu": "Isa"
+        },
+        {
+          "pdf_page": 400,
+          "printed_page": 392,
+          "title_urdu": "عین (نظر بد)",
+          "title_english": "Evil Eye (Ayn)",
+          "title_arabic": "العين",
+          "title_roman_urdu": "Ayn (Nazar-e-Bad)"
+        },
+        {
+          "pdf_page": 404,
+          "printed_page": 396,
+          "title_urdu": "عین جالوت",
+          "title_english": "Ayn Jalut (Battle)",
+          "title_arabic": "عين جالوت",
+          "title_roman_urdu": "Ayn Jalut"
+        },
+        {
+          "pdf_page": 422,
+          "printed_page": 415,
+          "title_urdu": "غ (حرف)",
+          "title_english": "Ghayn (Letter)",
+          "title_arabic": "غ (حرف)",
+          "title_roman_urdu": "Ghayn (Harf)"
+        },
+        {
+          "pdf_page": 424,
+          "printed_page": 417,
+          "title_urdu": "غازان محمود (غازان خان)",
+          "title_english": "Ghazan Mahmud (Ghazan Khan)",
+          "title_arabic": "غازان محمود (غازان خان)",
+          "title_roman_urdu": "Ghazan Mahmud (Ghazan Khan)"
+        },
+        {
+          "pdf_page": 425,
+          "printed_page": 418,
+          "title_urdu": "غازی",
+          "title_english": "Ghazi",
+          "title_arabic": "غازي",
+          "title_roman_urdu": "Ghazi"
+        },
+        {
+          "pdf_page": 455,
+          "printed_page": 448,
+          "title_urdu": "غانہ",
+          "title_english": "Ghana",
+          "title_arabic": "غانة",
+          "title_roman_urdu": "Ghana"
+        },
+        {
+          "pdf_page": 467,
+          "printed_page": 460,
+          "title_urdu": "غدیر الخم",
+          "title_english": "Ghadir Khumm",
+          "title_arabic": "غدير الخم",
+          "title_roman_urdu": "Ghadir al-Khumm"
+        },
+        {
+          "pdf_page": 475,
+          "printed_page": 468,
+          "title_urdu": "غرناطہ",
+          "title_english": "Granada (Gharnata)",
+          "title_arabic": "غرناطة",
+          "title_roman_urdu": "Gharnata"
+        },
+        {
+          "pdf_page": 486,
+          "printed_page": 479,
+          "title_urdu": "الغزال",
+          "title_english": "al-Ghazal",
+          "title_arabic": "الغزال",
+          "title_roman_urdu": "Al-Ghazal"
+        },
+        {
+          "pdf_page": 489,
+          "printed_page": 482,
+          "title_urdu": "الغزالی (امام ابو حامد محمد ابن محمد)",
+          "title_english": "al-Ghazali (Imam Abu Hamid Muhammad)",
+          "title_arabic": "الغزالي (الامام ابو حامد محمد)",
+          "title_roman_urdu": "Al-Ghazali (Imam Abu Hamid Muhammad)"
+        },
+        {
+          "pdf_page": 498,
+          "printed_page": 491,
+          "title_urdu": "غزل",
+          "title_english": "Ghazal",
+          "title_arabic": "غزل",
+          "title_roman_urdu": "Ghazal"
+        },
+        {
+          "pdf_page": 518,
+          "printed_page": 511,
+          "title_urdu": "غزنہ (غزنی یا غزنین)",
+          "title_english": "Ghazna (Ghazni)",
+          "title_arabic": "غزنة",
+          "title_roman_urdu": "Ghazna"
+        },
+        {
+          "pdf_page": 528,
+          "printed_page": 521,
+          "title_urdu": "غزنویہ",
+          "title_english": "Ghaznavids",
+          "title_arabic": "الغزنوية",
+          "title_roman_urdu": "Ghaznawiyya"
+        },
+        {
+          "pdf_page": 539,
+          "printed_page": 532,
+          "title_urdu": "غسان",
+          "title_english": "Ghassan (Ghassanids)",
+          "title_arabic": "غسان",
+          "title_roman_urdu": "Ghassan"
+        },
+        {
+          "pdf_page": 544,
+          "printed_page": 537,
+          "title_urdu": "غسل",
+          "title_english": "Ghusl (Ritual Bath)",
+          "title_arabic": "غسل",
+          "title_roman_urdu": "Ghusl"
+        },
+        {
+          "pdf_page": 558,
+          "printed_page": 551,
+          "title_urdu": "غلام احمد، مرزا، قادیانی",
+          "title_english": "Mirza Ghulam Ahmad Qadiani",
+          "title_arabic": "غلام احمد ميرزا قادياني",
+          "title_roman_urdu": "Ghulam Ahmad, Mirza, Qadiani"
+        },
+        {
+          "pdf_page": 606,
+          "printed_page": 599,
+          "title_urdu": "غوری (ملوک غور)",
+          "title_english": "Ghurids (Kings of Ghur)",
+          "title_arabic": "الغوريون (ملوك غور)",
+          "title_roman_urdu": "Ghuri (Muluk-e-Ghur)"
+        },
+        {
+          "pdf_page": 619,
+          "printed_page": 612,
+          "title_urdu": "غیاث الدین تغلق اول",
+          "title_english": "Ghiyath al-Din Tughluq I",
+          "title_arabic": "غياث الدين تغلق الاول",
+          "title_roman_urdu": "Ghiyath al-Din Tughlaq Awwal"
+        },
+        {
+          "pdf_page": 626,
+          "printed_page": 619,
+          "title_urdu": "غیلان بن مسلم",
+          "title_english": "Ghaylan ibn Muslim",
+          "title_arabic": "غيلان بن مسلم",
+          "title_roman_urdu": "Ghaylan ibn Muslim"
+        },
+        {
+          "pdf_page": 635,
+          "printed_page": 628,
+          "title_urdu": "صحت نامہ (خطا و صواب)",
+          "title_english": "Errata",
+          "title_arabic": "تصحيح الاخطاء",
+          "title_roman_urdu": "Sihhat Nama"
+        },
+        {
+          "pdf_page": 639,
+          "printed_page": null,
+          "title_urdu": "فہرست عنوانات (جلد ۱۴/۲)",
+          "title_english": "Table of Contents (Vol. 14/2)",
+          "title_arabic": "فهرست العناوين (المجلد 14/2)",
+          "title_roman_urdu": "Fihrist Unwanat (Jild 14/2)"
+        },
+        {
+          "pdf_page": 647,
+          "printed_page": null,
+          "title_urdu": "صفحہ عنوان (انگریزی)",
+          "title_english": "Title Page (English)",
+          "title_arabic": "صفحة العنوان (انجليزي)",
+          "title_roman_urdu": "Safha Unwan (Angrezi)"
+        }
+      ]
+    },
+    {
+      "slug": "mj-4063-urdu-daira-maarif-e-islamiah-vol-15",
+      "mjbz_id": "4063",
+      "title_urdu": "اردو دائرہ معارف اسلامیہ (جلد ۱۵)",
+      "title_english": "Urdu Daira Maarif-e-Islamiah (Vol. 15)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية (المجلد 15)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah (Jild 15)",
+      "page_count": 1369,
+      "page_offset": 1,
+      "toc_count": 80,
+      "toc": [
+        {
+          "pdf_page": 1,
+          "printed_page": null,
+          "title_urdu": "سرورق",
+          "title_english": "Cover Page",
+          "title_arabic": "الغلاف",
+          "title_roman_urdu": "Sarwaraq"
+        },
+        {
+          "pdf_page": 2,
+          "printed_page": 1,
+          "title_urdu": "ف",
+          "title_english": "Fa (Letter)",
+          "title_arabic": "فاء",
+          "title_roman_urdu": "Fa"
+        },
+        {
+          "pdf_page": 3,
+          "printed_page": 2,
+          "title_urdu": "الفاتحۃ",
+          "title_english": "al-Fatiha",
+          "title_arabic": "الفاتحة",
+          "title_roman_urdu": "al-Fatiha"
+        },
+        {
+          "pdf_page": 8,
+          "printed_page": 7,
+          "title_urdu": "فاراب",
+          "title_english": "Farab",
+          "title_arabic": "فاراب",
+          "title_roman_urdu": "Farab"
+        },
+        {
+          "pdf_page": 8,
+          "printed_page": 7,
+          "title_urdu": "الفارابی",
+          "title_english": "al-Farabi",
+          "title_arabic": "الفارابي",
+          "title_roman_urdu": "al-Farabi"
+        },
+        {
+          "pdf_page": 39,
+          "printed_page": 38,
+          "title_urdu": "فارِس",
+          "title_english": "Fars",
+          "title_arabic": "فارس",
+          "title_roman_urdu": "Fars"
+        },
+        {
+          "pdf_page": 42,
+          "printed_page": 41,
+          "title_urdu": "فارِس (شہسواری)",
+          "title_english": "Faris (Horsemanship)",
+          "title_arabic": "فارس (الفروسية)",
+          "title_roman_urdu": "Faris (Shahsawari)"
+        },
+        {
+          "pdf_page": 44,
+          "printed_page": 43,
+          "title_urdu": "فارس بن محمد حُسام الدّولہ",
+          "title_english": "Faris ibn Muhammad Husam al-Dawla",
+          "title_arabic": "فارس بن محمد حسام الدولة",
+          "title_roman_urdu": "Faris bin Muhammad Husam al-Daula"
+        },
+        {
+          "pdf_page": 45,
+          "printed_page": 44,
+          "title_urdu": "فارس الشّدیاق",
+          "title_english": "Faris al-Shidyaq",
+          "title_arabic": "فارس الشدياق",
+          "title_roman_urdu": "Faris al-Shidyaq"
+        },
+        {
+          "pdf_page": 46,
+          "printed_page": 45,
+          "title_urdu": "الفارِسی",
+          "title_english": "al-Farisi (Abu Ali)",
+          "title_arabic": "الفارسي",
+          "title_roman_urdu": "al-Farisi"
+        },
+        {
+          "pdf_page": 47,
+          "printed_page": 46,
+          "title_urdu": "الفارُوقی، عبدالباقی",
+          "title_english": "al-Faruqi, Abd al-Baqi",
+          "title_arabic": "الفاروقي، عبد الباقي",
+          "title_roman_urdu": "al-Faruqi, Abdul Baqi"
+        },
+        {
+          "pdf_page": 47,
+          "printed_page": 46,
+          "title_urdu": "الفارُوقی، ملّا محمود",
+          "title_english": "al-Faruqi, Mulla Mahmud Jaunpuri",
+          "title_arabic": "الفاروقي، ملا محمود",
+          "title_roman_urdu": "al-Faruqi, Mulla Mahmud"
+        },
+        {
+          "pdf_page": 49,
+          "printed_page": 48,
+          "title_urdu": "فاروقیہ",
+          "title_english": "Faruqi Dynasty (Khandesh)",
+          "title_arabic": "الفاروقية",
+          "title_roman_urdu": "Faruqiyya"
+        },
+        {
+          "pdf_page": 56,
+          "printed_page": 55,
+          "title_urdu": "فازاز و فازوغلی",
+          "title_english": "Fazaz and Fazughli",
+          "title_arabic": "فازاز وفازوغلي",
+          "title_roman_urdu": "Fazaz wa Fazughli"
+        },
+        {
+          "pdf_page": 57,
+          "printed_page": 56,
+          "title_urdu": "فاس",
+          "title_english": "Fez (Fas)",
+          "title_arabic": "فاس",
+          "title_roman_urdu": "Fas"
+        },
+        {
+          "pdf_page": 84,
+          "printed_page": 75,
+          "title_urdu": "فاسِد و باطِل",
+          "title_english": "Fasid and Batil",
+          "title_arabic": "فاسد وباطل",
+          "title_roman_urdu": "Fasid wa Batil"
+        },
+        {
+          "pdf_page": 86,
+          "printed_page": 77,
+          "title_urdu": "فاسِق",
+          "title_english": "Fasiq",
+          "title_arabic": "فاسق",
+          "title_roman_urdu": "Fasiq"
+        },
+        {
+          "pdf_page": 89,
+          "printed_page": 80,
+          "title_urdu": "الفاسی",
+          "title_english": "al-Fasi (Taqi al-Din)",
+          "title_arabic": "الفاسي",
+          "title_roman_urdu": "al-Fasi"
+        },
+        {
+          "pdf_page": 91,
+          "printed_page": 82,
+          "title_urdu": "الفاسِیُّون",
+          "title_english": "al-Fasiyyun",
+          "title_arabic": "الفاسيون",
+          "title_roman_urdu": "al-Fasiyyun"
+        },
+        {
+          "pdf_page": 93,
+          "printed_page": 84,
+          "title_urdu": "الفاشر",
+          "title_english": "al-Fashir",
+          "title_arabic": "الفاشر",
+          "title_roman_urdu": "al-Fashir"
+        },
+        {
+          "pdf_page": 94,
+          "printed_page": 85,
+          "title_urdu": "فاشُودَہ و فاصِلَۃ",
+          "title_english": "Fashoda and Fasila",
+          "title_arabic": "فاشودة وفاصلة",
+          "title_roman_urdu": "Fashoda wa Fasila"
+        },
+        {
+          "pdf_page": 95,
+          "printed_page": 86,
+          "title_urdu": "فاضِل بے، حسین و فاضل پاشا",
+          "title_english": "Fazil Bey Husayn and Fazil Pasha",
+          "title_arabic": "فاضل بك حسين وفاضل باشا",
+          "title_roman_urdu": "Fazil Be Husain wa Fazil Pasha"
+        },
+        {
+          "pdf_page": 96,
+          "printed_page": 87,
+          "title_urdu": "فاضِلُ الدِّین قادری",
+          "title_english": "Fazil al-Din Qadiri",
+          "title_arabic": "فاضل الدين القادري",
+          "title_roman_urdu": "Fazil al-Din Qadiri"
+        },
+        {
+          "pdf_page": 97,
+          "printed_page": 88,
+          "title_urdu": "فاطِر",
+          "title_english": "Fatir",
+          "title_arabic": "فاطر",
+          "title_roman_urdu": "Fatir"
+        },
+        {
+          "pdf_page": 99,
+          "printed_page": 90,
+          "title_urdu": "فاطمہؓ",
+          "title_english": "Fatima al-Zahra",
+          "title_arabic": "فاطمة الزهراء",
+          "title_roman_urdu": "Fatima"
+        },
+        {
+          "pdf_page": 110,
+          "printed_page": 101,
+          "title_urdu": "فاطِمِیُّون",
+          "title_english": "Fatimids",
+          "title_arabic": "الفاطميون",
+          "title_roman_urdu": "Fatimiyyun"
+        },
+        {
+          "pdf_page": 139,
+          "printed_page": 130,
+          "title_urdu": "فاطمی فن",
+          "title_english": "Fatimid Art",
+          "title_arabic": "الفن الفاطمي",
+          "title_roman_urdu": "Fatimi Fan"
+        },
+        {
+          "pdf_page": 148,
+          "printed_page": 139,
+          "title_urdu": "الفتاویٰ",
+          "title_english": "al-Fatawa",
+          "title_arabic": "الفتاوى",
+          "title_roman_urdu": "al-Fatawa"
+        },
+        {
+          "pdf_page": 154,
+          "printed_page": 145,
+          "title_urdu": "فتاویٰ عالمگیری",
+          "title_english": "Fatawa Alamgiri",
+          "title_arabic": "الفتاوى العالمكيرية",
+          "title_roman_urdu": "Fatawa Alamgiri"
+        },
+        {
+          "pdf_page": 165,
+          "printed_page": 156,
+          "title_urdu": "الفتح (سورۃ)",
+          "title_english": "al-Fath (Surah)",
+          "title_arabic": "سورة الفتح",
+          "title_roman_urdu": "al-Fath (Surah)"
+        },
+        {
+          "pdf_page": 168,
+          "printed_page": 159,
+          "title_urdu": "فتح پور سیکری",
+          "title_english": "Fatehpur Sikri",
+          "title_arabic": "فتح بور سيكري",
+          "title_roman_urdu": "Fatehpur Sikri"
+        },
+        {
+          "pdf_page": 173,
+          "printed_page": 163,
+          "title_urdu": "فتنۃ",
+          "title_english": "Fitna",
+          "title_arabic": "فتنة",
+          "title_roman_urdu": "Fitna"
+        },
+        {
+          "pdf_page": 177,
+          "printed_page": 167,
+          "title_urdu": "فتوۃ",
+          "title_english": "Futuwwa",
+          "title_arabic": "فتوة",
+          "title_roman_urdu": "Futuwwa"
+        },
+        {
+          "pdf_page": 197,
+          "printed_page": 187,
+          "title_urdu": "الفجر",
+          "title_english": "al-Fajr",
+          "title_arabic": "الفجر",
+          "title_roman_urdu": "al-Fajr"
+        },
+        {
+          "pdf_page": 200,
+          "printed_page": 190,
+          "title_urdu": "فحل و فخ",
+          "title_english": "Fahl and Fakhkh",
+          "title_arabic": "فحل وفخ",
+          "title_roman_urdu": "Fahl wa Fakhkh"
+        },
+        {
+          "pdf_page": 203,
+          "printed_page": 193,
+          "title_urdu": "فخرالدین الرازی",
+          "title_english": "Fakhr al-Din al-Razi",
+          "title_arabic": "فخر الدين الرازي",
+          "title_roman_urdu": "Fakhruddin al-Razi"
+        },
+        {
+          "pdf_page": 221,
+          "printed_page": 210,
+          "title_urdu": "فدک",
+          "title_english": "Fadak",
+          "title_arabic": "فدك",
+          "title_roman_urdu": "Fadak"
+        },
+        {
+          "pdf_page": 228,
+          "printed_page": 217,
+          "title_urdu": "الفرات",
+          "title_english": "al-Furat (Euphrates)",
+          "title_arabic": "الفرات",
+          "title_roman_urdu": "al-Furat"
+        },
+        {
+          "pdf_page": 233,
+          "printed_page": 222,
+          "title_urdu": "فرائضی فرقہ",
+          "title_english": "Faraizi Movement",
+          "title_arabic": "الفرقة الفرائضية",
+          "title_roman_urdu": "Faraizi Firqa"
+        },
+        {
+          "pdf_page": 246,
+          "printed_page": 235,
+          "title_urdu": "فردوسی",
+          "title_english": "Firdawsi",
+          "title_arabic": "الفردوسي",
+          "title_roman_urdu": "Firdausi"
+        },
+        {
+          "pdf_page": 251,
+          "printed_page": 239,
+          "title_urdu": "فرخ سیر",
+          "title_english": "Farrukhsiyar",
+          "title_arabic": "فرخ سير",
+          "title_roman_urdu": "Farrukhsiyar"
+        },
+        {
+          "pdf_page": 268,
+          "printed_page": 256,
+          "title_urdu": "الفرزدق",
+          "title_english": "al-Farazdaq",
+          "title_arabic": "الفرزدق",
+          "title_roman_urdu": "al-Farazdaq"
+        },
+        {
+          "pdf_page": 277,
+          "printed_page": 265,
+          "title_urdu": "فرشتہ (مؤرخ)",
+          "title_english": "Firishta (Historian)",
+          "title_arabic": "فرشته (المؤرخ)",
+          "title_roman_urdu": "Firishta (Muarrikh)"
+        },
+        {
+          "pdf_page": 286,
+          "printed_page": 273,
+          "title_urdu": "فرعون",
+          "title_english": "Firawn (Pharaoh)",
+          "title_arabic": "فرعون",
+          "title_roman_urdu": "Firaun"
+        },
+        {
+          "pdf_page": 302,
+          "printed_page": 289,
+          "title_urdu": "الفرغانی (ہئیت دان)",
+          "title_english": "al-Farghani (Astronomer)",
+          "title_arabic": "الفرغاني",
+          "title_roman_urdu": "al-Farghani"
+        },
+        {
+          "pdf_page": 306,
+          "printed_page": 293,
+          "title_urdu": "الفرقان",
+          "title_english": "al-Furqan",
+          "title_arabic": "الفرقان",
+          "title_roman_urdu": "al-Furqan"
+        },
+        {
+          "pdf_page": 309,
+          "printed_page": 296,
+          "title_urdu": "فرقہ",
+          "title_english": "Firqa (Sect)",
+          "title_arabic": "فرقة",
+          "title_roman_urdu": "Firqa"
+        },
+        {
+          "pdf_page": 326,
+          "printed_page": 312,
+          "title_urdu": "فرمان",
+          "title_english": "Farman (Imperial Decree)",
+          "title_arabic": "فرمان",
+          "title_roman_urdu": "Farman"
+        },
+        {
+          "pdf_page": 336,
+          "printed_page": 322,
+          "title_urdu": "فرنگی",
+          "title_english": "Firangi (Frank)",
+          "title_arabic": "فرنجي",
+          "title_roman_urdu": "Firangi"
+        },
+        {
+          "pdf_page": 349,
+          "printed_page": 335,
+          "title_urdu": "فرید الدین گنج شکر",
+          "title_english": "Farid al-Din Ganj-i Shakar",
+          "title_arabic": "فريد الدين كنج شكر",
+          "title_roman_urdu": "Fariduddin Ganj Shakar"
+        },
+        {
+          "pdf_page": 371,
+          "printed_page": 356,
+          "title_urdu": "الفسطاط",
+          "title_english": "al-Fustat",
+          "title_arabic": "الفسطاط",
+          "title_roman_urdu": "al-Fustat"
+        },
+        {
+          "pdf_page": 380,
+          "printed_page": 365,
+          "title_urdu": "الفضل بن احمد",
+          "title_english": "al-Fadl ibn Ahmad",
+          "title_arabic": "الفضل بن أحمد",
+          "title_roman_urdu": "al-Fazl bin Ahmad"
+        },
+        {
+          "pdf_page": 391,
+          "printed_page": 375,
+          "title_urdu": "فضل حق خیرآبادی",
+          "title_english": "Fazl-i Haqq Khayrabadi",
+          "title_arabic": "فضل حق الخير آبادي",
+          "title_roman_urdu": "Fazl-e Haq Khairabadi"
+        },
+        {
+          "pdf_page": 395,
+          "printed_page": 379,
+          "title_urdu": "فضولی",
+          "title_english": "Fuzuli",
+          "title_arabic": "فضولي",
+          "title_roman_urdu": "Fuzuli"
+        },
+        {
+          "pdf_page": 400,
+          "printed_page": 384,
+          "title_urdu": "فطرۃ",
+          "title_english": "Fitra",
+          "title_arabic": "فطرة",
+          "title_roman_urdu": "Fitra"
+        },
+        {
+          "pdf_page": 411,
+          "printed_page": 395,
+          "title_urdu": "فقہ",
+          "title_english": "Fiqh (Islamic Jurisprudence)",
+          "title_arabic": "فقه",
+          "title_roman_urdu": "Fiqh"
+        },
+        {
+          "pdf_page": 479,
+          "printed_page": 463,
+          "title_urdu": "فلسطین",
+          "title_english": "Palestine (Filastin)",
+          "title_arabic": "فلسطين",
+          "title_roman_urdu": "Filastin"
+        },
+        {
+          "pdf_page": 482,
+          "printed_page": 466,
+          "title_urdu": "فلسفہ (اسلامی)",
+          "title_english": "Philosophy (Islamic)",
+          "title_arabic": "الفلسفة الإسلامية",
+          "title_roman_urdu": "Falsafa (Islami)"
+        },
+        {
+          "pdf_page": 496,
+          "printed_page": 480,
+          "title_urdu": "فلک (کرہ آسمانی)",
+          "title_english": "Falak (Celestial Sphere)",
+          "title_arabic": "فلك",
+          "title_roman_urdu": "Falak"
+        },
+        {
+          "pdf_page": 513,
+          "printed_page": 496,
+          "title_urdu": "فن (تعارف و اقسام)",
+          "title_english": "Art (General)",
+          "title_arabic": "الفن",
+          "title_roman_urdu": "Fan"
+        },
+        {
+          "pdf_page": 545,
+          "printed_page": 528,
+          "title_urdu": "فن، شعر و شاعری",
+          "title_english": "Art of Poetry",
+          "title_arabic": "فن الشعر",
+          "title_roman_urdu": "Fan, Sher o Shairi"
+        },
+        {
+          "pdf_page": 600,
+          "printed_page": 583,
+          "title_urdu": "فن، موسیقی",
+          "title_english": "Art of Music",
+          "title_arabic": "فن الموسيقى",
+          "title_roman_urdu": "Fan, Musiqi"
+        },
+        {
+          "pdf_page": 684,
+          "printed_page": 637,
+          "title_urdu": "فن، مصوری",
+          "title_english": "Art of Painting",
+          "title_arabic": "فن التصوير",
+          "title_roman_urdu": "Fan, Musawwiri"
+        },
+        {
+          "pdf_page": 800,
+          "printed_page": 711,
+          "title_urdu": "فن، تعمیر",
+          "title_english": "Art of Architecture",
+          "title_arabic": "فن العمارة",
+          "title_roman_urdu": "Fan, Tamir"
+        },
+        {
+          "pdf_page": 1000,
+          "printed_page": 830,
+          "title_urdu": "فن، تعمیر (ماخذ)",
+          "title_english": "Architecture (Bibliography)",
+          "title_arabic": "فن العمارة (المصادر)",
+          "title_roman_urdu": "Fan, Tamir (Maakhiz)"
+        },
+        {
+          "pdf_page": 1091,
+          "printed_page": 904,
+          "title_urdu": "فن، فلزکاری",
+          "title_english": "Art of Metalwork",
+          "title_arabic": "فن المعادن",
+          "title_roman_urdu": "Fan, Filizkari"
+        },
+        {
+          "pdf_page": 1111,
+          "printed_page": 920,
+          "title_urdu": "فن، پارچہ بافی و قالین بافی",
+          "title_english": "Art of Textiles and Carpets",
+          "title_arabic": "فن النسيج والسجاد",
+          "title_roman_urdu": "Fan, Parcha Bafi wa Qalin Bafi"
+        },
+        {
+          "pdf_page": 1200,
+          "printed_page": 992,
+          "title_urdu": "فن، خطاطی",
+          "title_english": "Art of Calligraphy",
+          "title_arabic": "فن الخط",
+          "title_roman_urdu": "Fan, Khattati"
+        },
+        {
+          "pdf_page": 1237,
+          "printed_page": 1021,
+          "title_urdu": "فنار و فناری زادہ",
+          "title_english": "Fanar and Fanari-Zada",
+          "title_arabic": "فنار وفناري زاده",
+          "title_roman_urdu": "Fanar wa Fanari Zada"
+        },
+        {
+          "pdf_page": 1250,
+          "printed_page": 1031,
+          "title_urdu": "الفواحش",
+          "title_english": "al-Fawahish",
+          "title_arabic": "الفواحش",
+          "title_roman_urdu": "al-Fawahish"
+        },
+        {
+          "pdf_page": 1284,
+          "printed_page": 1057,
+          "title_urdu": "فہرست",
+          "title_english": "Fihrist (Catalogue/Index)",
+          "title_arabic": "فهرست",
+          "title_roman_urdu": "Fihrist"
+        },
+        {
+          "pdf_page": 1304,
+          "printed_page": 1073,
+          "title_urdu": "فیروز شاہ تغلق و خلجی",
+          "title_english": "Firoz Shah Tughluq and Khalji",
+          "title_arabic": "فيروز شاه تغلق وخلجي",
+          "title_roman_urdu": "Firoz Shah Tughlaq wa Khalji"
+        },
+        {
+          "pdf_page": 1311,
+          "printed_page": 1078,
+          "title_urdu": "فیصل (شاہ و اول و ثانی)",
+          "title_english": "Faisal (King, I and II)",
+          "title_arabic": "فيصل",
+          "title_roman_urdu": "Faisal"
+        },
+        {
+          "pdf_page": 1324,
+          "printed_page": 1088,
+          "title_urdu": "فیضی، شیخ",
+          "title_english": "Faizi, Shaykh",
+          "title_arabic": "فيضي، الشيخ",
+          "title_roman_urdu": "Faizi, Shaikh"
+        },
+        {
+          "pdf_page": 1325,
+          "printed_page": 1089,
+          "title_urdu": "فیل",
+          "title_english": "Fil (Elephant)",
+          "title_arabic": "الفيل",
+          "title_roman_urdu": "Fil"
+        },
+        {
+          "pdf_page": 1338,
+          "printed_page": 1098,
+          "title_urdu": "فیلَسُوف",
+          "title_english": "Faylasuf (Philosopher)",
+          "title_arabic": "فيلسوف",
+          "title_roman_urdu": "Failasuf"
+        },
+        {
+          "pdf_page": 1339,
+          "printed_page": 1099,
+          "title_urdu": "الفیّوم",
+          "title_english": "al-Fayyum",
+          "title_arabic": "الفيوم",
+          "title_roman_urdu": "al-Fayyum"
+        },
+        {
+          "pdf_page": 1352,
+          "printed_page": null,
+          "title_urdu": "فہرست عنوانات",
+          "title_english": "Index of Entries",
+          "title_arabic": "فهرست الموضوعات",
+          "title_roman_urdu": "Fihrist-e Unwanat"
+        },
+        {
+          "pdf_page": 1364,
+          "printed_page": null,
+          "title_urdu": "اختصارات و رموز وغیرہ",
+          "title_english": "Abbreviations and Symbols",
+          "title_arabic": "الاختصارات والرموز",
+          "title_roman_urdu": "Ikhtisarat wa Rumuz"
+        },
+        {
+          "pdf_page": 1369,
+          "printed_page": null,
+          "title_urdu": "متبادل حروف",
+          "title_english": "Transliteration Table",
+          "title_arabic": "جدول الحروف المتبادلة",
+          "title_roman_urdu": "Mutabadil Huruf"
+        }
+      ]
+    }
+  ]
+}

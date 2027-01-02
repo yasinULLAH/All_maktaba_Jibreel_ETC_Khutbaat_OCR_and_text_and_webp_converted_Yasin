@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "ADAB_LANGUAGE_BATCH_01_OF_04",
+  "category": "08_adab_language",
+  "category_urdu": "زبان و ادب",
+  "category_english": "Adab & Language",
+  "generated_at": "2027-01-01T10:17:03.327590+00:00",
+  "drive_root_folder_id": "1zhXAW65XRA2seJJbTPmPYZVhzcrHLIOx",
+  "drive_root_folder_url": "https://drive.google.com/drive/folders/1zhXAW65XRA2seJJbTPmPYZVhzcrHLIOx",
+  "drive_webp_folder_id": "1I1Jlhp1FUC4SnDeEPTX1PdpTByMijYcS",
+  "drive_webp_folder_url": "https://drive.google.com/drive/folders/1I1Jlhp1FUC4SnDeEPTX1PdpTByMijYcS",
+  "totals": {
+    "books_total": 10,
+    "books_complete": 8,
+    "books_partial_recovered": 2,
+    "pages_total": 8157,
+    "text_pages_total": 8105,
+    "blank_pages_total": 31,
+    "blocked_pages_total": 21,
+    "text_char_total": 23129235,
+    "toc_entries_total": 628,
+    "webp_parts_total": 206,
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "top_level_files": [
+    "adab_language_batch_01_of_04_catalog.json",
+    "adab_language_batch_01_of_04_toc.json",
+    "cover_thumbs.json",
+    "account_manifest.json",
+    "audit_summary.json"
+  ],
+  "text_and_json_zip_parts": [
+    {
+      "filename": "books_adab_language_batch_01_of_04_text_and_json_part01.zip",
+      "size_bytes": 4226909,
+      "books": [
+        "mj-3985-urdu-encyclopaedia-vol-1",
+        "mj-3986-urdu-encyclopaedia-vol-2"
+      ],
+      "file_count": 10
+    },
+    {
+      "filename": "books_adab_language_batch_01_of_04_text_and_json_part02.zip",
+      "size_bytes": 3085654,
+      "books": [
+        "mj-3284-urdu-daira-maarif-e-islamiah-vol-01"
+      ],
+      "file_count": 5
+    },
+    {
+      "filename": "books_adab_language_batch_01_of_04_text_and_json_part03.zip",
+      "size_bytes": 2512629,
+      "books": [
+        "mj-3296-urdu-daira-maarif-e-islamiah-vol-10"
+      ],
+      "file_count": 5
+    },
+    {
+      "filename": "books_adab_language_batch_01_of_04_text_and_json_part04.zip",
+      "size_bytes": 2755322,
+      "books": [
+        "mj-3980-urdu-daira-maarif-e-islamiah-vol-11"
+      ],
+      "file_count": 5
+    },
+    {
+      "filename": "books_adab_language_batch_01_of_04_text_and_json_part05.zip",
+      "size_bytes": 4445407,
+      "books": [
+        "mj-3981-urdu-daira-maarif-e-islamiah-vol-12",
+        "mj-3982-urdu-daira-maarif-e-islamiah-vol-13"
+      ],
+      "file_count": 10
+    },
+    {
+      "filename": "books_adab_language_batch_01_of_04_text_and_json_part06.zip",
+      "size_bytes": 3222486,
+      "books": [
+        "mj-3983-urdu-daira-maarif-e-islamiah-vol-14-1",
+        "mj-3984-urdu-daira-maarif-e-islamiah-vol-14-2"
+      ],
+      "file_count": 10
+    },
+    {
+      "filename": "books_adab_language_batch_01_of_04_text_and_json_part07.zip",
+      "size_bytes": 3160063,
+      "books": [
+        "mj-4063-urdu-daira-maarif-e-islamiah-vol-15"
+      ],
+      "file_count": 5
+    }
+  ],
+  "webp_zip_parts_count": 206
+}

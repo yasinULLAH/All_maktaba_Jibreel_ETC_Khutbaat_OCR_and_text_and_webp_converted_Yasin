@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "ADAB_LANGUAGE_BATCH_02_OF_04",
+  "category": "08_adab_language",
+  "series_urdu": "اردو دائرۂ معارفِ اسلامیہ (دانش گاہِ پنجاب، لاہور)",
+  "series_english": "Urdu Encyclopaedia of Islam (University of the Punjab, Lahore)",
+  "generated_at": "2027-01-01T12:04:20.361100+00:00",
+  "status": "COMPLETE_11_OF_11_BOOKS",
+  "total_books": 11,
+  "total_pages": 7467,
+  "total_chars": 19589049,
+  "drive_folders": {
+    "root_delivery_folder": {
+      "id": "1lGISjnCjlT6n_FIZkQNyX4RG04bA-UiA",
+      "url": "https://drive.google.com/drive/folders/1lGISjnCjlT6n_FIZkQNyX4RG04bA-UiA"
+    },
+    "webp_pages_folder": {
+      "id": "1ujGagGA0CR-thITF9h01V7shAucJwGm4",
+      "url": "https://drive.google.com/drive/folders/1ujGagGA0CR-thITF9h01V7shAucJwGm4",
+      "total_parts": 241
+    },
+    "ocr_backups_folder": {
+      "id": "1O1QN7OBiaULGZbcs27jtccQfUl39WnG_",
+      "url": "https://drive.google.com/drive/folders/1O1QN7OBiaULGZbcs27jtccQfUl39WnG_",
+      "total_files": 11
+    }
+  },
+  "text_json_archives": [
+    {
+      "part": 1,
+      "filename": "adab_b02_text_json_part01.zip",
+      "size_bytes": 5483074,
+      "books": [
+        "mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01",
+        "mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02",
+        "mj-4066-urdu-daira-maarif-e-islamiah-vol-17"
+      ],
+      "includes_root_manifests": true
+    },
+    {
+      "part": 2,
+      "filename": "adab_b02_text_json_part02.zip",
+      "size_bytes": 3331377,
+      "books": [
+        "mj-4067-urdu-daira-maarif-e-islamiah-vol-18",
+        "mj-4068-urdu-daira-maarif-e-islamiah-vol-19"
+      ],
+      "includes_root_manifests": false
+    },
+    {
+      "part": 3,
+      "filename": "adab_b02_text_json_part03.zip",
+      "size_bytes": 5084866,
+      "books": [
+        "mj-3285-urdu-daira-maarif-e-islamiah-vol-02",
+        "mj-4255-urdu-daira-maarif-e-islamiah-vol-20"
+      ],
+      "includes_root_manifests": false
+    },
+    {
+      "part": 4,
+      "filename": "adab_b02_text_json_part04.zip",
+      "size_bytes": 4693637,
+      "books": [
+        "mj-4719-urdu-daira-maarif-e-islamiah-vol-21",
+        "mj-4720-urdu-daira-maarif-e-islamiah-vol-22"
+      ],
+      "includes_root_manifests": false
+    },
+    {
+      "part": 5,
+      "filename": "adab_b02_text_json_part05.zip",
+      "size_bytes": 2020729,
+      "books": [
+        "mj-4721-urdu-daira-maarif-e-islamiah-vol-23",
+        "mj-4722-urdu-daira-maarif-e-islamiah-vol-index"
+      ],
+      "includes_root_manifests": false
+    }
+  ],
+  "audit_summary": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  }
+}

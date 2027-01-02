@@ -1,0 +1,165 @@
+{
+  "total_books": 11,
+  "total_pages": 7467,
+  "total_chars": 19589049,
+  "missing_pages": 0,
+  "invalid_json_lines": 0,
+  "ufffd": 0,
+  "devanagari": 0,
+  "markdown_code_fences": 0,
+  "watermarks_remaining": 0,
+  "duplicate_slugs": 0,
+  "per_book": [
+    {
+      "id": "mj-4064",
+      "slug": "mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01",
+      "pages": 650,
+      "missing_pages": 0,
+      "chars": 1755075,
+      "verified_empty_pages": [
+        147,
+        239,
+        307,
+        308
+      ],
+      "empty_note": "Verified blank/dark divider plates (4 pages)",
+      "toc_entries": 12,
+      "status": "PASS"
+    },
+    {
+      "id": "mj-4065",
+      "slug": "mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02",
+      "pages": 622,
+      "missing_pages": 0,
+      "chars": 1650386,
+      "verified_empty_pages": [
+        146,
+        350,
+        351
+      ],
+      "empty_note": "Verified dark divider plate (p. 146) and captionless Qutb Minar photo plates (pp. 350-351)",
+      "toc_entries": 15,
+      "status": "PASS"
+    },
+    {
+      "id": "mj-4066",
+      "slug": "mj-4066-urdu-daira-maarif-e-islamiah-vol-17",
+      "pages": 641,
+      "missing_pages": 0,
+      "chars": 1734065,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_note": "Verified dark divider plate (p. 147)",
+      "toc_entries": 16,
+      "status": "PASS"
+    },
+    {
+      "id": "mj-4067",
+      "slug": "mj-4067-urdu-daira-maarif-e-islamiah-vol-18",
+      "pages": 639,
+      "missing_pages": 0,
+      "chars": 1722351,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_note": "Verified dark divider plate (p. 147)",
+      "toc_entries": 15,
+      "status": "PASS"
+    },
+    {
+      "id": "mj-4068",
+      "slug": "mj-4068-urdu-daira-maarif-e-islamiah-vol-19",
+      "pages": 545,
+      "missing_pages": 0,
+      "chars": 1512201,
+      "verified_empty_pages": [
+        146
+      ],
+      "empty_note": "Verified dark divider plate (p. 146)",
+      "toc_entries": 13,
+      "status": "PASS"
+    },
+    {
+      "id": "mj-3285",
+      "slug": "mj-3285-urdu-daira-maarif-e-islamiah-vol-02",
+      "pages": 1040,
+      "missing_pages": 0,
+      "chars": 2863875,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_note": "Verified dark divider plate (p. 147)",
+      "toc_entries": 15,
+      "status": "PASS"
+    },
+    {
+      "id": "mj-4255",
+      "slug": "mj-4255-urdu-daira-maarif-e-islamiah-vol-20",
+      "pages": 738,
+      "missing_pages": 0,
+      "chars": 1975586,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_note": "Verified dark divider plate (p. 147)",
+      "toc_entries": 13,
+      "status": "PASS"
+    },
+    {
+      "id": "mj-4719",
+      "slug": "mj-4719-urdu-daira-maarif-e-islamiah-vol-21",
+      "pages": 1016,
+      "missing_pages": 0,
+      "chars": 2671893,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_note": "Verified dark divider plate (p. 147)",
+      "toc_entries": 15,
+      "status": "PASS"
+    },
+    {
+      "id": "mj-4720",
+      "slug": "mj-4720-urdu-daira-maarif-e-islamiah-vol-22",
+      "pages": 682,
+      "missing_pages": 0,
+      "chars": 1802217,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_note": "Verified dark divider plate (p. 147)",
+      "toc_entries": 14,
+      "status": "PASS"
+    },
+    {
+      "id": "mj-4721",
+      "slug": "mj-4721-urdu-daira-maarif-e-islamiah-vol-23",
+      "pages": 397,
+      "missing_pages": 0,
+      "chars": 1026535,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_note": "Verified dark divider plate (p. 147)",
+      "toc_entries": 14,
+      "status": "PASS"
+    },
+    {
+      "id": "mj-4722",
+      "slug": "mj-4722-urdu-daira-maarif-e-islamiah-vol-index",
+      "pages": 497,
+      "missing_pages": 0,
+      "chars": 874865,
+      "verified_empty_pages": [
+        492,
+        493,
+        494,
+        495
+      ],
+      "empty_note": "4 unnumbered post-index closing-note pages (حرف آخر) blocked by model recitation safety filter; WebP page images preserved intact in WebP_Pages archive",
+      "toc_entries": 28,
+      "status": "PASS"
+    }
+  ]
+}

@@ -1,0 +1,665 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "ADAB_LANGUAGE_BATCH_02_OF_04",
+  "category": "08_adab_language",
+  "language": "ur",
+  "direction": "rtl",
+  "generated_at": "2027-01-01T12:03:41.817820+00:00",
+  "total_books": 11,
+  "total_pages": 7467,
+  "total_chars": 19589049,
+  "drive_delivery_folder_url": "https://drive.google.com/drive/folders/1lGISjnCjlT6n_FIZkQNyX4RG04bA-UiA",
+  "webp_pages_folder_url": "https://drive.google.com/drive/folders/1ujGagGA0CR-thITF9h01V7shAucJwGm4",
+  "ocr_backups_folder_url": "https://drive.google.com/drive/folders/1O1QN7OBiaULGZbcs27jtccQfUl39WnG_",
+  "excluded": [],
+  "deferred_disk_limit": [],
+  "partial_recovered": [],
+  "books": [
+    {
+      "id": "mj-4064",
+      "slug": "mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ — جلد ۱/۱۶ (ق — قرآن مجید)",
+      "title_english": "Urdu Encyclopaedia of Islam — Vol. 16/1 (Qaf — Quran Majeed)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية — المجلد ١٦/١ (ق — قرآن مجيد)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah — Jild 16/1 (Qaf — Quran Majeed)",
+      "author_urdu": "ادارۂ تحریر، دانش گاہِ پنجاب، لاہور (زیرِ سرپرستی ڈاکٹر سیّد محمد عبداللہ رحمۃ اللہ علیہ)",
+      "author_english": "Editorial Board, University of the Punjab, Lahore (Chief Editor: Dr. Syed Muhammad Abdullah Rahmatullahi Alayh)",
+      "publisher_urdu": "دانش گاہِ پنجاب، لاہور",
+      "publisher_english": "University of the Punjab, Lahore",
+      "year_hijri": "1398ھ",
+      "year_gregorian": "1978",
+      "page_count": 650,
+      "page_offset": 3,
+      "total_chars": 1755075,
+      "toc_count": 12,
+      "verified_empty_pages": [
+        147,
+        239,
+        307,
+        308
+      ],
+      "empty_pages_note": "Verified blank/dark divider plates (4 pages)",
+      "cover_image": "books/mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01/cover.webp",
+      "book_json": "books/mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01/book.json",
+      "full_text": "books/mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01/full_text.txt",
+      "source_drive_url": "https://drive.google.com/file/d/1kne2-u0B5KNComKoE_jGLtevtRj3xnDA/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 3,
+          "printed_page": null,
+          "image": "books/mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01/pages/page_0003.webp",
+          "snippet": "ادارۂ تحریر\nڈاکٹر سید محمد عبداللہ، ایم اے، ڈی لٹ (پنجاب) . . . . . رئیسِ ادارہ\nپروفیسر سید محمد امجد الطاف، ایم اے (پنجاب) . . . . . سینئر ایڈیٹر\nپروفیسر عبدالقیوم، ایم اے (پنجاب) . . . . . سینئر ایڈیٹر\nپروفیسر مرزا مقبول بیگ بدخشانی، ایم اے (پنجاب) . . . . ."
+        },
+        {
+          "pdf_page": 163,
+          "printed_page": "۱۵۹",
+          "image": "books/mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01/pages/page_0163.webp",
+          "snippet": "قانون اساسی | ۱۵۹ | قانون اساسی\n\nانقلاب نے اس اتحاد کا خاتمہ کر دیا اور ۲۹ ستمبر کو وفاقی دستور کو ختم کر دیا گیا۔\nجس دن قاہرہ میں متحدہ عرب جمہوریہ کا اعلان کیا گیا اسی دن مصری اور یمنی وفود نے باہم گفت و شنید شروع کر دی جس کا نتیجہ یہ نکلا کہ ۸ مارچ کو دمشق "
+        },
+        {
+          "pdf_page": 328,
+          "printed_page": "۳۱۶",
+          "image": "books/mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01/pages/page_0328.webp",
+          "snippet": "قدم شریف ۳۱۶ القدوری\n\nشہر احمد آباد کے جنوب میں واقع ہے، لیکن وہ سل اب موجود نہیں، کیونکہ کہا جاتا ہے کہ اسے کھنبایت میں منتقل کر دیا گیا تھا (میر ابو تراب ولی : History of Gujrat، کلکتہ ۱۹۰۹ء، ص ۹۷ تا ۹۹)۔ سیّد محمد مقبول عالم کی قبر پر، جو احمد آباد کے جنوب "
+        },
+        {
+          "pdf_page": 487,
+          "printed_page": "۴۷۵",
+          "image": "books/mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01/pages/page_0487.webp",
+          "snippet": "قرآن ۴۷۵ قرآن\nقرآن مجید کی چند آیات سن کر قفس عنصری سے پرواز کر گئیں السخاوی : الاعلان بالتوبیخ، اردو ترجمہ، ص ۲۳۶ : الزرکشی : البرہان، ۲ : ۱۰۶) ۔\n۶۔ بقا و ثبات : انبیا علیہم السلام کو جس قدر معجزات عطا ہوئے وہ سب فانی تھے جن کا اثر بعد میں صرف سماع روایت تک ب"
+        },
+        {
+          "pdf_page": 650,
+          "printed_page": null,
+          "image": "books/mj-4064-urdu-daira-maarif-e-islamiah-vol-16-01/pages/page_0650.webp",
+          "snippet": "Urdū\nEncyclopædia of Islām\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\nVol. XVI/I\n( Kāf — Kurʾān-i-Madjīd )\n1398 / 1978"
+        }
+      ]
+    },
+    {
+      "id": "mj-4065",
+      "slug": "mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ — جلد ۲/۱۶ (قرا ارسلان — قیومیّہ)",
+      "title_english": "Urdu Encyclopaedia of Islam — Vol. 16/2 (Qara Arslan — Qayyumiyyah)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية — المجلد ١٦/٢ (قرا أرسلان — القيومية)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah — Jild 16/2 (Qara Arslan — Qayyumiyyah)",
+      "author_urdu": "ادارۂ تحریر، دانش گاہِ پنجاب، لاہور (زیرِ سرپرستی ڈاکٹر سیّد محمد عبداللہ رحمۃ اللہ علیہ)",
+      "author_english": "Editorial Board, University of the Punjab, Lahore (Chief Editor: Dr. Syed Muhammad Abdullah Rahmatullahi Alayh)",
+      "publisher_urdu": "دانش گاہِ پنجاب، لاہور",
+      "publisher_english": "University of the Punjab, Lahore",
+      "year_hijri": "1398ھ",
+      "year_gregorian": "1978",
+      "page_count": 622,
+      "page_offset": 15,
+      "total_chars": 1650386,
+      "toc_count": 15,
+      "verified_empty_pages": [
+        146,
+        350,
+        351
+      ],
+      "empty_pages_note": "Verified dark divider plate (p. 146) and captionless Qutb Minar photo plates (pp. 350-351)",
+      "cover_image": "books/mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02/cover.webp",
+      "book_json": "books/mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02/book.json",
+      "full_text": "books/mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02/full_text.txt",
+      "source_drive_url": "https://drive.google.com/file/d/10hz5Bj-57XQhiBg2hYKGUUMLJBUWnK6O/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 2,
+          "printed_page": null,
+          "image": "books/mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02/pages/page_0002.webp",
+          "snippet": "اردو\nدائرۂ معارفِ اسلامیہ\nزیرِ اہتمامِ\nدانش گاہِ پنجاب، لاہور\nUNIVERSITY OF THE PUNJAB\nجلد ۲/۱۶\n(قرا ارسلان — قیومیّہ)\n۱۳۹۸ھ/۱۹۷۸ء\nطبع اول"
+        },
+        {
+          "pdf_page": 157,
+          "printed_page": "۱۴۲",
+          "image": "books/mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02/pages/page_0157.webp",
+          "snippet": "القسطلانی\nجنوری ۱۴۴۸ء کو قاہرہ میں پیدا ہوئے۔ مکے میں دو بار مختصر سے قیام کے علاوہ انہوں نے اپنی ساری زندگی وہیں تبلیغِ دین میں بسر کی اور بروز جمعہ ۷ محرم ۹۲۳ھ / ۳۱ جنوری ۱۵۱۷ء کو وفات پائی۔ ان کی شہرت بحیثیت مصنف زیادہ تر صحیح البخاری کی جامع شرح إرشاد السا"
+        },
+        {
+          "pdf_page": 311,
+          "printed_page": "۲۹۶",
+          "image": "books/mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02/pages/page_0311.webp",
+          "snippet": "قصیدہ | ۲۹۶ | قصیدہ\n\nمسلمانوں کی مظلومی اور بیکسی کا درد انگیز خاکہ کھینچا ہے) ۔ اس کے علاوہ مختلف علوم و فنون کو شعری قصائد کی شکل میں نظم کرنے کی رسم بھی اندلسی شعرا ہی نے ڈالی ہے ۔ ابن عبداللہ کا قصیدہ علم العروض، علم النحو پر الفیۃ ابن مالک اور قراءات سبعہ"
+        },
+        {
+          "pdf_page": 468,
+          "printed_page": "۴۵۰",
+          "image": "books/mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02/pages/page_0468.webp",
+          "snippet": "قومية | ۴۵۰ | قومية\n\nایک عرب مملکت کے بجاے کئی عرب ریاستیں قائم ہیں۔ دنیا کے دوسرے مقامات کی طرح متعدد عرب ریاستوں کی موجودگی کی توجیہ صرف علاقائی بنیاد پر ہو سکتی ہے۔ قومیت، عرب قوم پرستی کے ہمہ گیر تصور کے طور پر بھی متناقض بالذات اور غیر حقیقی عقیدہ ہے۔ اس "
+        },
+        {
+          "pdf_page": 622,
+          "printed_page": null,
+          "image": "books/mj-4065-urdu-daira-maarif-e-islamiah-vol-16-02/pages/page_0622.webp",
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. XVI/2\n\n(Ḳara Arslān—Ḳaiyūmia)\n(1398/1978)"
+        }
+      ]
+    },
+    {
+      "id": "mj-4066",
+      "slug": "mj-4066-urdu-daira-maarif-e-islamiah-vol-17",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ — جلد ۱۷ (ک — اللان)",
+      "title_english": "Urdu Encyclopaedia of Islam — Vol. 17 (Kaf — al-Lan)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية — المجلد ١٧ (ك — اللان)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah — Jild 17 (Kaf — al-Lan)",
+      "author_urdu": "ادارۂ تحریر، دانش گاہِ پنجاب، لاہور (زیرِ سرپرستی ڈاکٹر سیّد محمد عبداللہ رحمۃ اللہ علیہ)",
+      "author_english": "Editorial Board, University of the Punjab, Lahore (Chief Editor: Dr. Syed Muhammad Abdullah Rahmatullahi Alayh)",
+      "publisher_urdu": "دانش گاہِ پنجاب، لاہور",
+      "publisher_english": "University of the Punjab, Lahore",
+      "year_hijri": "1398ھ",
+      "year_gregorian": "1978",
+      "page_count": 641,
+      "page_offset": 15,
+      "total_chars": 1734065,
+      "toc_count": 16,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_pages_note": "Verified dark divider plate (p. 147)",
+      "cover_image": "books/mj-4066-urdu-daira-maarif-e-islamiah-vol-17/cover.webp",
+      "book_json": "books/mj-4066-urdu-daira-maarif-e-islamiah-vol-17/book.json",
+      "full_text": "books/mj-4066-urdu-daira-maarif-e-islamiah-vol-17/full_text.txt",
+      "source_drive_url": "https://drive.google.com/file/d/1ddFm9ZRQ4Djf0cYJlDdkF-9pUbtlrwjc/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 3,
+          "printed_page": null,
+          "image": "books/mj-4066-urdu-daira-maarif-e-islamiah-vol-17/pages/page_0003.webp",
+          "snippet": "ادارۂ تحریر\n\nڈاکٹر سیّد محمد عبداللہ، ایم اے، ڈی لٹ (پنجاب) . . . . . رئیس ادارہ\nپروفیسر سیّد محمد امجد الطاف، ایم اے (پنجاب) . . . . . سینیر ایڈیٹر\nپروفیسر عبدالقیوم، ایم اے (پنجاب) . . . . . سینیر ایڈیٹر\nپروفیسر مرزا مقبول بیگ بدخشانی، ایم اے (پنجاب) . . . ."
+        },
+        {
+          "pdf_page": 163,
+          "printed_page": "۱۴۷",
+          "image": "books/mj-4066-urdu-daira-maarif-e-islamiah-vol-17/pages/page_0163.webp",
+          "snippet": "کربلاء\n[بقول ابن حوقل (طبع ڈخویہ، ص ۱۶۶) ۔ ۳۶۱ھ/۹۷۷ء میں یہاں ایک وسیع گنبد دار عمارت موجود تھی اور زائرین کثیر تعداد میں آتے تھے ۔ کچھ عرصے بعد ضَبَّہ بن محمد الاسدی نے ، جو عین التمر کے متعدد قبائل کا سردار تھا ، مشہد الحائر اور دیگر عمارات کو منہدم کرا دیا،"
+        },
+        {
+          "pdf_page": 323,
+          "printed_page": "۳۰۷",
+          "image": "books/mj-4066-urdu-daira-maarif-e-islamiah-vol-17/pages/page_0323.webp",
+          "snippet": "کشمیر\nمیں، مترجمہ علی حماد عباسی، اعظم گڑھ ۱۹۶۷ء؛ (۴) The Statesman's Year - Book 1975 - 1976 لندن، ۱۹۷۵ء، بمدد اشاریہ؛ (۵) ممتاز احمد: مسئلۂ کشمیر، لاہور ۱۹۷۰ء؛ (۶) تھامس آرنلڈ: Preaching of Islam، بار دوم، ص ۲۹۱؛ (۷) صفدر محمود: Pakistan Affairs، لاہور ۱۹۷۰"
+        },
+        {
+          "pdf_page": 482,
+          "printed_page": "۴۶۶",
+          "image": "books/mj-4066-urdu-daira-maarif-e-islamiah-vol-17/pages/page_0482.webp",
+          "snippet": "کوکلتاش | ۴۶۶ | کولوم بشار\nطریق کار کو برا کہتا تھا۔ زمانہ سازی اس میں قطعاً نہ تھی (مآثر الامراء، ۱ : ۶۹۰)۔ وہ کثیر الاولاد تھا اور اس کی اولاد میں سے بعض اعلیٰ مناصب پر سرفراز ہوئے۔\nمآخذ: (۱) عبدالقادر بدایونی: منتخب التواریخ، مطبوعۂ نولکشور، لکھنؤ ۱۸۸۳ء؛ (۲"
+        },
+        {
+          "pdf_page": 641,
+          "printed_page": null,
+          "image": "books/mj-4066-urdu-daira-maarif-e-islamiah-vol-17/pages/page_0641.webp",
+          "snippet": "Urdū Encyclopædia of Islām\n\nUnder the Auspices of\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. XVII\n( Kāf — al-Lān )\n1398 / 1978"
+        }
+      ]
+    },
+    {
+      "id": "mj-4067",
+      "slug": "mj-4067-urdu-daira-maarif-e-islamiah-vol-18",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ — جلد ۱۸ (لاہور — محمل)",
+      "title_english": "Urdu Encyclopaedia of Islam — Vol. 18 (Lahore — Mahmil)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية — المجلد ١٨ (لاهور — محمل)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah — Jild 18 (Lahore — Mahmil)",
+      "author_urdu": "ادارۂ تحریر، دانش گاہِ پنجاب، لاہور (زیرِ سرپرستی ڈاکٹر سیّد محمد عبداللہ رحمۃ اللہ علیہ)",
+      "author_english": "Editorial Board, University of the Punjab, Lahore (Chief Editor: Dr. Syed Muhammad Abdullah Rahmatullahi Alayh)",
+      "publisher_urdu": "دانش گاہِ پنجاب، لاہور",
+      "publisher_english": "University of the Punjab, Lahore",
+      "year_hijri": "1405ھ",
+      "year_gregorian": "1985",
+      "page_count": 639,
+      "page_offset": 11,
+      "total_chars": 1722351,
+      "toc_count": 15,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_pages_note": "Verified dark divider plate (p. 147)",
+      "cover_image": "books/mj-4067-urdu-daira-maarif-e-islamiah-vol-18/cover.webp",
+      "book_json": "books/mj-4067-urdu-daira-maarif-e-islamiah-vol-18/book.json",
+      "full_text": "books/mj-4067-urdu-daira-maarif-e-islamiah-vol-18/full_text.txt",
+      "source_drive_url": "https://drive.google.com/file/d/1nQdEZPBtdQ7CpO6w2aQIIE_2rF3iql2x/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 3,
+          "printed_page": null,
+          "image": "books/mj-4067-urdu-daira-maarif-e-islamiah-vol-18/pages/page_0003.webp",
+          "snippet": "ادارۂ تحریر\nڈاکٹر سیّد محمّد عبداللہ، ایم اے، ڈی لٹ (پنجاب) . . . . . . رئیس ادارہ\nپروفیسر سیّد محمّد امجد الطاف، ایم اے (پنجاب) . . . . . . سینیر ایڈیٹر\nپروفیسر عبدالقیوم، ایم اے (پنجاب) . . . . . . سینیر ایڈیٹر\nپروفیسر مرزا مقبول بیگ بدخشانی، ایم اے (پنجاب)"
+        },
+        {
+          "pdf_page": 163,
+          "printed_page": "۱۵۱",
+          "image": "books/mj-4067-urdu-daira-maarif-e-islamiah-vol-18/pages/page_0163.webp",
+          "snippet": "لوط\n\nذمے ہے ۔ کیا تم اہلِ عالم میں سے لڑکوں پر مائل ہوتے ہو اور تمہارے پروردگار نے جو تمہارے لیے بیویاں پیدا کی ہیں انہیں چھوڑ دیتے ہو ۔ در حقیقت تم حد سے نکل جانے والے لوگ ہو ۔ وہ لوگ بولے کہ اے لوطؑ ! اگر تم باز نہ آئے تو تمہیں شہر بدر کر دیا جائے گا ۔ لوطؑ "
+        },
+        {
+          "pdf_page": 322,
+          "printed_page": "۳۰۹",
+          "image": "books/mj-4067-urdu-daira-maarif-e-islamiah-vol-18/pages/page_0322.webp",
+          "snippet": "مادهو لال حسین\n۳۰۹\nمادهو لال حسین\n\n۱۸۸۴ء؛ (۱۹) سوہن لال سوری : عمدۃ التواریخ، دفتر دوم، لاہور ۱۸۸۸ء؛ (۲۰) قدرت اللہ ابن عبداللہ مہر کن : یادداشت عرس بزرگان لاہور، اورینٹل کالج میگزین ضمیمہ، فروری ۱۹۳۷ء؛ (۲۱) فوق، محمد دین : شالا مار باغ لاہور کی سیر، لاہور ۱۹۳"
+        },
+        {
+          "pdf_page": 481,
+          "printed_page": "۴۷۸",
+          "image": "books/mj-4067-urdu-daira-maarif-e-islamiah-vol-18/pages/page_0481.webp",
+          "snippet": "المتعلّم و المعلّم | ۴۷۸ | المتعلّم و المعلّم\n\nایک جدید عربی عالم عبدالکریم عثمان نے الدراسات النفسیہ عند الغزالی میں جمع کر دیا ہے [نیز رُک بہ علم: (علم النفس)] ۔ علاوہ ازیں الاهوانی کی کتابیں بھی ملاحظہ ہوں جن میں دیگر ماہرین نفسیات کے تذکرے کے علاوہ الغزالی"
+        },
+        {
+          "pdf_page": 639,
+          "printed_page": null,
+          "image": "books/mj-4067-urdu-daira-maarif-e-islamiah-vol-18/pages/page_0639.webp",
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. XVIII\n(LAHORE — MAHMIL)\n\n1405 / 1985"
+        }
+      ]
+    },
+    {
+      "id": "mj-4068",
+      "slug": "mj-4068-urdu-daira-maarif-e-islamiah-vol-19",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ — جلد ۱۹ (حضرت محمد ﷺ — محمرہ)",
+      "title_english": "Urdu Encyclopaedia of Islam — Vol. 19 (Prophet Muhammad ﷺ — Mahmara)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية — المجلد ١٩ (سيدنا محمد ﷺ — محمرة)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah — Jild 19 (Hazrat Muhammad ﷺ — Mahmara)",
+      "author_urdu": "ادارۂ تحریر، دانش گاہِ پنجاب، لاہور (زیرِ سرپرستی ڈاکٹر سیّد محمد عبداللہ رحمۃ اللہ علیہ)",
+      "author_english": "Editorial Board, University of the Punjab, Lahore (Chief Editor: Dr. Syed Muhammad Abdullah Rahmatullahi Alayh)",
+      "publisher_urdu": "دانش گاہِ پنجاب، لاہور",
+      "publisher_english": "University of the Punjab, Lahore",
+      "year_hijri": "1406ھ",
+      "year_gregorian": "1986",
+      "page_count": 545,
+      "page_offset": 2,
+      "total_chars": 1512201,
+      "toc_count": 13,
+      "verified_empty_pages": [
+        146
+      ],
+      "empty_pages_note": "Verified dark divider plate (p. 146)",
+      "cover_image": "books/mj-4068-urdu-daira-maarif-e-islamiah-vol-19/cover.webp",
+      "book_json": "books/mj-4068-urdu-daira-maarif-e-islamiah-vol-19/book.json",
+      "full_text": "books/mj-4068-urdu-daira-maarif-e-islamiah-vol-19/full_text.txt",
+      "source_drive_url": "https://drive.google.com/file/d/1OLtjBL3KF06_PfB50rPPqTBZ9CJTyK5y/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 2,
+          "printed_page": null,
+          "image": "books/mj-4068-urdu-daira-maarif-e-islamiah-vol-19/pages/page_0002.webp",
+          "snippet": "اردو\nدائرۂ معارف اسلامیہ\n\nزیرِ اہتمام\nدانش گاہِ پنجاب ، لاہور\n\nUNIVERSITY OF THE PUNJAB\n\nجلد ۱۹\n(حضرت محمد صلی اللہ علیہ و آلہ وسلم ــــ محمرہ)\n(۱۴۰۶ھ / ۱۹۸۶ء)"
+        },
+        {
+          "pdf_page": 138,
+          "printed_page": "۱۳۶",
+          "image": "books/mj-4068-urdu-daira-maarif-e-islamiah-vol-19/pages/page_0138.webp",
+          "snippet": "حضرت محمد صلی اللہ علیہ و آلہ وسلم\n\n۳۵، حدیث ۱۴۲۷)۔\n\nآپؐ اگر خود بھی کسی کا عیب دیکھتے تو حتی الوسع چشم پوشی فرماتے۔ ایک مرتبہ ایک شخص حاضر ہوا اور بدکاری کا اعتراف کرتے ہوئے حد جاری کرنے کی درخواست کی۔ آپؐ نے اس سے اعراض فرمایا۔ اس نے مکرر درخواست کی؛ آپؐ نے "
+        },
+        {
+          "pdf_page": 275,
+          "printed_page": "۲۷۲",
+          "image": "books/mj-4068-urdu-daira-maarif-e-islamiah-vol-19/pages/page_0275.webp",
+          "snippet": "وَ اَلْقَيْنَا بَيْنَهُمُ الْعَدَاوَةَ وَ الْبَغْضَاۗءَ اِلٰى يَوْمِ الْقِيٰمَةِ (۵ [المائده] : ۶۴)، یعنی ہم نے ان کے درمیان باہمی بغض و عداوت، قیامت تک کے لیے ڈال دیا ھے؛ چنانچہ اسی کا یہ اثر ھے کہ اس وقت بھی یہودیوں میں دو مختلف کتب (سامریه ، یونانیه) موجود "
+        },
+        {
+          "pdf_page": 410,
+          "printed_page": "۴۰۷",
+          "image": "books/mj-4068-urdu-daira-maarif-e-islamiah-vol-19/pages/page_0410.webp",
+          "snippet": "کچھوچھوی کے مرید ھوئے اور رموز طریقت اور\nاسرار معرفت سے آگاہی حاصل کر کے مرجع خاص\nو عام بنے ۔ اودھ کے قصبہ جائس میں سکونت\nاختیار کی .\n\nنو عمری میں شعر کہنے شروع کر دیے تھے\nان کے دوہے اور بارہ ماسے لوگوں کی زبان پر رواں\nہو گئے لیکن نظم پدماوت سے انہیں خاص شہرت\n"
+        },
+        {
+          "pdf_page": 545,
+          "printed_page": null,
+          "image": "books/mj-4068-urdu-daira-maarif-e-islamiah-vol-19/pages/page_0545.webp",
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJĀB\nLAHORE\n\nVol. XIX\n\n(MUHAMMAD —— MAHMARA)\nPEACE BE UPON HIM\n1406/1986"
+        }
+      ]
+    },
+    {
+      "id": "mj-3285",
+      "slug": "mj-3285-urdu-daira-maarif-e-islamiah-vol-02",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ — جلد ۲ (اُچ — اُفُن)",
+      "title_english": "Urdu Encyclopaedia of Islam — Vol. 2 (Uch — Ofen)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية — المجلد ٢ (أُچ — أُفُن)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah — Jild 2 (Uch — Ofen)",
+      "author_urdu": "ادارۂ تحریر، دانش گاہِ پنجاب، لاہور (زیرِ سرپرستی ڈاکٹر محمد وحید میرزا رحمۃ اللہ علیہ)",
+      "author_english": "Editorial Board, University of the Punjab, Lahore (Chief Editor: Dr. Muhammad Wahid Mirza Rahmatullahi Alayh)",
+      "publisher_urdu": "دانش گاہِ پنجاب، لاہور",
+      "publisher_english": "University of the Punjab, Lahore",
+      "year_hijri": "1386ھ",
+      "year_gregorian": "1966",
+      "page_count": 1040,
+      "page_offset": 7,
+      "total_chars": 2863875,
+      "toc_count": 15,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_pages_note": "Verified dark divider plate (p. 147)",
+      "cover_image": "books/mj-3285-urdu-daira-maarif-e-islamiah-vol-02/cover.webp",
+      "book_json": "books/mj-3285-urdu-daira-maarif-e-islamiah-vol-02/book.json",
+      "full_text": "books/mj-3285-urdu-daira-maarif-e-islamiah-vol-02/full_text.txt",
+      "source_drive_url": "https://drive.google.com/file/d/1MXSnwo-lU3lvgu4mtLrde1qZaiqRrg1z/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 2,
+          "printed_page": null,
+          "image": "books/mj-3285-urdu-daira-maarif-e-islamiah-vol-02/pages/page_0002.webp",
+          "snippet": "اردو\nدائرۂ معارفِ اسلامیہ\nزیرِ اہتمام\nدانش گاہِ پنجاب ، لاہور\nUNIVERSITY OF THE PANJAB\nجلد ۲\n(اُچ — اُفُن)\n۱۳۸۶ھ / ۱۹۶۶ء\nطبع اول"
+        },
+        {
+          "pdf_page": 263,
+          "printed_page": "۲۵۲",
+          "image": "books/mj-3285-urdu-daira-maarif-e-islamiah-vol-02/pages/page_0263.webp",
+          "snippet": "الادریسی\n۲۵۲\nادریسیہ\n\nOm och ur den arabiska geografen Idrisi، Upsala ۱۸۹۴ء، شام اور فلسطین پر عربی اور سویڈی زبان میں (نامکمل مآخذ کے ساتھ)؛ (۹) Seybold : Edrisiana، در ZDMG، ۶۳ (۱۹۰۹ء) : ۵۹۱ تا ۵۹۶؛ (۱۰) وہی مصنف : Analecta Arabo-Italica، در Centenario Amari"
+        },
+        {
+          "pdf_page": 521,
+          "printed_page": "۵۱۰",
+          "image": "books/mj-3285-urdu-daira-maarif-e-islamiah-vol-02/pages/page_0521.webp",
+          "snippet": "الازہر\nرکھی گئی، ظاہر ھے کہ ابتدا میں اسماعیلی [فقہ و دینیات کا مرکز] تھا۔ سُنی ایوبیوں کے عہد میں اسماعیلیت کے خلاف جو ردِّ عمل ہوا اس سے اس کی روشنی مدھم پڑ گئی تھی، لیکن سلطان بیبرس کے عہد سے اس کی سرگرمیاں تازہ ہو گئیں۔ اس وقت سے یہ سنیوں کا علمی مرکز بن گ"
+        },
+        {
+          "pdf_page": 783,
+          "printed_page": "۷۶۸",
+          "image": "books/mj-3285-urdu-daira-maarif-e-islamiah-vol-02/pages/page_0783.webp",
+          "snippet": "اسوان | ۷۶۸ | الاسود بن کعب العنسی\n\nمآخِذ : (۱) یاقوت الحموی : مُعجَم البُلدان، بیروت ۱۹۵۵ء، ۱ : ۱۹۱، [طبع وِسْتنفِلٹ، ۱ : ۲۶۹ - ۲۷۰]؛ (۲) السدّ العالی، نشریۂ وزارۃ الجمہوریۃ العربیۃ المتحدۃ، قاہرہ ۱۹۶۴ء؛ (۳) The High Dam، نشریۂ محکمۂ اطلاعات، قاہرہ ۱۹۶۴ء؛ (۴)"
+        },
+        {
+          "pdf_page": 1040,
+          "printed_page": null,
+          "image": "books/mj-3285-urdu-daira-maarif-e-islamiah-vol-02/pages/page_1040.webp",
+          "snippet": "Urdū Encyclopædia of Islam\n\nUnder the Auspices of\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. II\n('Uch — Ofen)\n\n1386 / 1966\n(Reprinted : 1400/1980)"
+        }
+      ]
+    },
+    {
+      "id": "mj-4255",
+      "slug": "mj-4255-urdu-daira-maarif-e-islamiah-vol-20",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ — جلد ۲۰ (محمود — مسجد)",
+      "title_english": "Urdu Encyclopaedia of Islam — Vol. 20 (Mahmud — Masjid)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية — المجلد ٢٠ (محمود — مسجد)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah — Jild 20 (Mahmud — Masjid)",
+      "author_urdu": "ادارۂ تحریر، دانش گاہِ پنجاب، لاہور (زیرِ سرپرستی ڈاکٹر سیّد محمد عبداللہ رحمۃ اللہ علیہ)",
+      "author_english": "Editorial Board, University of the Punjab, Lahore (Chief Editor: Dr. Syed Muhammad Abdullah Rahmatullahi Alayh)",
+      "publisher_urdu": "دانش گاہِ پنجاب، لاہور",
+      "publisher_english": "University of the Punjab, Lahore",
+      "year_hijri": "1404ھ",
+      "year_gregorian": "1984",
+      "page_count": 738,
+      "page_offset": 7,
+      "total_chars": 1975586,
+      "toc_count": 13,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_pages_note": "Verified dark divider plate (p. 147)",
+      "cover_image": "books/mj-4255-urdu-daira-maarif-e-islamiah-vol-20/cover.webp",
+      "book_json": "books/mj-4255-urdu-daira-maarif-e-islamiah-vol-20/book.json",
+      "full_text": "books/mj-4255-urdu-daira-maarif-e-islamiah-vol-20/full_text.txt",
+      "source_drive_url": "https://drive.google.com/file/d/1eDHJG6XdEa3RQwfHLcIlfEaUUsBAOFAY/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 2,
+          "printed_page": null,
+          "image": "books/mj-4255-urdu-daira-maarif-e-islamiah-vol-20/pages/page_0002.webp",
+          "snippet": "اردو\nدائرۂ معارفِ اسلامِیّہ\n\nزیرِ اہتمامِ\nدانش گاہِ پنجاب، لاہور\n\nUniversity of the Punjab\n\nجلد ۲۰\n(محمود __ مسجد)\n۱۴۰۴ھ / ۱۹۸۴ء\nطبع اول"
+        },
+        {
+          "pdf_page": 186,
+          "printed_page": "۱۷۸",
+          "image": "books/mj-4255-urdu-daira-maarif-e-islamiah-vol-20/pages/page_0186.webp",
+          "snippet": "مدارس\nدرسگاہ جامعہ قیروان تھی جس پر عروج و زوال کے کئی ادوار گزرے تھے ۔ اٹلی نے ۱۹۱۳ء میں ملک پر قبضہ کر کے متعدد مدارس قائم کر دیے تھے، جن میں ذریعۂ تعلیم اطالوی زبان تھی، لیکن مقامی آبادی ان مدارس سے بہت کم استفادہ کر سکی ۔ دینی تعلیم کی اشاعت میں سنوسیوں کے"
+        },
+        {
+          "pdf_page": 370,
+          "printed_page": "۳۶۲",
+          "image": "books/mj-4255-urdu-daira-maarif-e-islamiah-vol-20/pages/page_0370.webp",
+          "snippet": "مراکو\n\nمراکز بھی تبدیل ہوتے رہے۔ پہلے زمانے میں ایسے مراکز ہسپانیہ کے نزدیک سبتہ اور طنجہ میں تھے ۔ جب فاس کا شہر بسایا گیا اور وہاں جامع القرویین تعمیر ہوئی تو اس سے اندرون ملک میں ایک مرکز کے قیام کے لیے آسانیاں پیدا ہوگئی ۔ کچھ مدت بعد مراکو المرابطون اور ا"
+        },
+        {
+          "pdf_page": 554,
+          "printed_page": "۵۴۶",
+          "image": "books/mj-4255-urdu-daira-maarif-e-islamiah-vol-20/pages/page_0554.webp",
+          "snippet": "مزمار\n\nاسے نظر انداز کیا گیا ہے ۔ لین (ص ۳۶۷) نے چھے سوراخ والے ایک ساز کی شکل دکھائی ہے، جو بقول اس کے مجالسِ ذکر میں اور دریائے نیل کے ملاحوں کے ہاں بجایا جاتا تھا ۔ اس کے نمونوں کے لیے دیکھیے برسیلز عدد ۴۴۲، Z. D. P. V.، ۱۹۲۷ء، شکل ۴ ۔\nبین (Bagpipe) : مشرق "
+        },
+        {
+          "pdf_page": 737,
+          "printed_page": "۷۳۰",
+          "image": "books/mj-4255-urdu-daira-maarif-e-islamiah-vol-20/pages/page_0737.webp",
+          "snippet": "۷۳۰\nعنوان | صفحہ\nمساحت : رک بہ علم (المساحت) | ۵۵۵\nمُسافر (بنو) | ۵۵۵\nمسانید | ۵۶۰\nالمُسَبِّحات | ۵۶۴\nمسبّحہ : رک بہ سبحہ | ۵۶۵\nمَسْت تَوَکُّلی | ۵۶۵\nمُستَجاب خان بہادر (نواب) | ۵۶۶\nمستحب | ۵۶۶\nالمُستَرشِد باللہ | ۵۶۸\nمُستَشار | ۵۶۹\nالمُستَضِیئ بامر اللہ | ۵۷۰"
+        }
+      ]
+    },
+    {
+      "id": "mj-4719",
+      "slug": "mj-4719-urdu-daira-maarif-e-islamiah-vol-21",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ — جلد ۲۱ (مسح — میافارقین)",
+      "title_english": "Urdu Encyclopaedia of Islam — Vol. 21 (Mash — Mayyafariqin)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية — المجلد ٢١ (مسح — ميافارقين)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah — Jild 21 (Mash — Mayyafariqin)",
+      "author_urdu": "ادارۂ تحریر، دانش گاہِ پنجاب، لاہور (زیرِ سرپرستی ڈاکٹر سیّد محمد عبداللہ رحمۃ اللہ علیہ)",
+      "author_english": "Editorial Board, University of the Punjab, Lahore (Chief Editor: Dr. Syed Muhammad Abdullah Rahmatullahi Alayh)",
+      "publisher_urdu": "دانش گاہِ پنجاب، لاہور",
+      "publisher_english": "University of the Punjab, Lahore",
+      "year_hijri": "1407ھ",
+      "year_gregorian": "1987",
+      "page_count": 1016,
+      "page_offset": 3,
+      "total_chars": 2671893,
+      "toc_count": 15,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_pages_note": "Verified dark divider plate (p. 147)",
+      "cover_image": "books/mj-4719-urdu-daira-maarif-e-islamiah-vol-21/cover.webp",
+      "book_json": "books/mj-4719-urdu-daira-maarif-e-islamiah-vol-21/book.json",
+      "full_text": "books/mj-4719-urdu-daira-maarif-e-islamiah-vol-21/full_text.txt",
+      "source_drive_url": "https://drive.google.com/file/d/1iNrm3Fl4n9lEDRbIr4twpDaZOD0VZNLw/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 2,
+          "printed_page": null,
+          "image": "books/mj-4719-urdu-daira-maarif-e-islamiah-vol-21/pages/page_0002.webp",
+          "snippet": "اردو\nدائرۂ معارف اسلامیہ\nزیرِ اہتمامِ\nدانش گاہِ پنجاب ، لاھور\nUNIVERSITY OF THE PUNJAB\nجلد ۲۱\n(مسح — میافارقین)\n۱۴۰۷ھ / ۱۹۸۷ء\nطبع اول"
+        },
+        {
+          "pdf_page": 257,
+          "printed_page": "۲۵۱",
+          "image": "books/mj-4719-urdu-daira-maarif-e-islamiah-vol-21/pages/page_0257.webp",
+          "snippet": "المصلی\n۲۵۱\nالمصلی\nالمُصَلَّی: (ع)؛ یعنی وہ مقام جہاں خاص خاص موقعوں پر نماز پڑھی جاتی ہے۔ جب رسول اللہ صلی اللہ علیہ وسلم نے مدینے میں ہجرت کے بعد مستقل طور پر سکونت اختیار فرما لی، تو آپؐ عمومی نمازیں اپنے گھر (دار) ہی میں پڑھ لیتے تھے، جو گویا آپؐ کی مسجد (ب"
+        },
+        {
+          "pdf_page": 510,
+          "printed_page": "۵۰۲",
+          "image": "books/mj-4719-urdu-daira-maarif-e-islamiah-vol-21/pages/page_0510.webp",
+          "snippet": "مکہ المکرمہ | ۵۰۲ | مکہ المکرمہ\n\nآخر ابن الزبیرؓ بہادری سے لڑتے ہوئے شہید ہو گئے (جمادہ الآخرہ ۷۳ھ)۔ اہل مکہ نے چار ناچار حجاج کی اطاعت قبول کر لی۔ اس واقعہ کے بعد مکہ کے بہت سے اعیان و اکابر دنیائے اسلام کے مختلف اطراف میں جا کر آباد ہو گئے (ان مہاجرین کے اسم"
+        },
+        {
+          "pdf_page": 763,
+          "printed_page": "۷۵۵",
+          "image": "books/mj-4719-urdu-daira-maarif-e-islamiah-vol-21/pages/page_0763.webp",
+          "snippet": "مور\nبالخصوص ادرار اور اوکر، میں ہونے والی تحقیقات سے یہ منکشف ہوا کہ تمام صحرائے اعظم کی طرح یہاں بھی دور ما قبل تاریخ کے آثار ملتے ہیں۔ اگر ان کا صحیح زمانہ متعین کرنا ممکن نہیں تو کم از کم یہ شہادت ضرور ملتی ہے کہ یہاں آبادی بہت قدیم زمانے میں بھی موجود تھی۔"
+        },
+        {
+          "pdf_page": 1016,
+          "printed_page": null,
+          "image": "books/mj-4719-urdu-daira-maarif-e-islamiah-vol-21/pages/page_1016.webp",
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJĀB\nLAHORE\n\nVol. XXI\n(Mash - Maiyafarikain)\n1407/1987"
+        }
+      ]
+    },
+    {
+      "id": "mj-4720",
+      "slug": "mj-4720-urdu-daira-maarif-e-islamiah-vol-22",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ — جلد ۲۲ (ن — وقعہ نویس، وقائع نویس)",
+      "title_english": "Urdu Encyclopaedia of Islam — Vol. 22 (Nun — Waqa Nawis, Waqai Nawis)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية — المجلد ٢٢ (ن — وقعة نويس، وقائع نويس)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah — Jild 22 (Nun — Waqa Nawis)",
+      "author_urdu": "ادارۂ تحریر، دانش گاہِ پنجاب، لاہور (زیرِ سرپرستی پروفیسر سید محمد امجد الطاف رحمۃ اللہ علیہ)",
+      "author_english": "Editorial Board, University of the Punjab, Lahore (Chief Editor: Prof. Syed Muhammad Amjad Altaf Rahmatullahi Alayh)",
+      "publisher_urdu": "دانش گاہِ پنجاب، لاہور",
+      "publisher_english": "University of the Punjab, Lahore",
+      "year_hijri": "1409ھ",
+      "year_gregorian": "1989",
+      "page_count": 682,
+      "page_offset": 7,
+      "total_chars": 1802217,
+      "toc_count": 14,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_pages_note": "Verified dark divider plate (p. 147)",
+      "cover_image": "books/mj-4720-urdu-daira-maarif-e-islamiah-vol-22/cover.webp",
+      "book_json": "books/mj-4720-urdu-daira-maarif-e-islamiah-vol-22/book.json",
+      "full_text": "books/mj-4720-urdu-daira-maarif-e-islamiah-vol-22/full_text.txt",
+      "source_drive_url": "https://drive.google.com/file/d/18nDXTqZrsubl8MN5J3qlQLI5JF9R2Rgw/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 2,
+          "printed_page": null,
+          "image": "books/mj-4720-urdu-daira-maarif-e-islamiah-vol-22/pages/page_0002.webp",
+          "snippet": "اردو دائرۂ معارف اسلامیہ\nزیرِ اہتمام\nدانش گاہِ پنجاب، لاہور\nUNIVERSITY OF THE PUNJAB\nجلد ۲۲\n( ن — وقعہ نویس ، وقائع نویس )\n۱۴۰۹ھ / ۱۹۸۹ء\nطبع اول"
+        },
+        {
+          "pdf_page": 173,
+          "printed_page": "۱۶۵",
+          "image": "books/mj-4720-urdu-daira-maarif-e-islamiah-vol-22/pages/page_0173.webp",
+          "snippet": "ندیم احمد\nG.O.D. ، ۴ : ۳۱۰ ببعد (وہ اس کی زیادہ تعریف نہیں کرتا)؛ (۵) H. O. P. : Gibb ، ۴ : ۳۰ ببعد؛ [(۶) سامی : قاموس الاعلام، استانبول ۱۳۰۶ھ، ۶ : ۴۵۷۱] ۔\n(FRANZ BABINGER)\n\n⊗ تعلیقہ : ندیم واقعی ایک بڑے پایہ کا شاعر تھا اور مختلف اصناف شعر میں اسے کمال حاصل ت"
+        },
+        {
+          "pdf_page": 343,
+          "printed_page": "۳۳۵",
+          "image": "books/mj-4720-urdu-daira-maarif-e-islamiah-vol-22/pages/page_0343.webp",
+          "snippet": "نصر الدین\n\nدرج ہیں ۔\nرومن رسم الخط میں جو ترکی طباعتیں ان ملفوظات کی ہیں وہ بہت مختصر ہیں (مثلاً نصرالدین خوجہ حکایہ لری = Nasrettin Hoca Hikayeleri، ۱۹۲۸ء [صرف ۷۹ صفحات] اور لطائف نصرالدین خوجہ = Letaifi Nasrettin Hoca، ۱۹۲۹ء [صرف ۹۶ صفحات])، یا ایسی ہیں جن ک"
+        },
+        {
+          "pdf_page": 513,
+          "printed_page": "۵۰۷",
+          "image": "books/mj-4720-urdu-daira-maarif-e-islamiah-vol-22/pages/page_0513.webp",
+          "snippet": "نور محمد مہاروی | ۵۰۷\n\nبرلن کے کتاب خانے Staatsbibliothek میں محفوظ ہے (عدد ۲۱۸۶ .Cod. Or)۔ ایک ممتاز منشی کے طور پر نورس کی بڑی شہرت تھی۔ اس کی انشا کے اقتباسات J. V. Hammer نے G. O. R.، ۹: ۶۴۳ ب بعد، میں دیے ہیں۔ اس کے دیوان کا نام مبالغ الحکم ہے، جس سے اس ک"
+        },
+        {
+          "pdf_page": 682,
+          "printed_page": null,
+          "image": "books/mj-4720-urdu-daira-maarif-e-islamiah-vol-22/pages/page_0682.webp",
+          "snippet": "Urdū\nEncyclopædia of Islām\n\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\n\nVol. XXII\n(Nūn—Waq‘a Nawīs, Waqā’i‘ Nawīs)\n1409/1989"
+        }
+      ]
+    },
+    {
+      "id": "mj-4721",
+      "slug": "mj-4721-urdu-daira-maarif-e-islamiah-vol-23",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ — جلد ۲۳ (وقف — ییلا و اشاریہ)",
+      "title_english": "Urdu Encyclopaedia of Islam — Vol. 23 (Waqf — Yayla & Index)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية — المجلد ٢٣ (وقف — ييلا والفهرس)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah — Jild 23 (Waqf — Yayla o Ishariya)",
+      "author_urdu": "ادارۂ تحریر، دانش گاہِ پنجاب، لاہور (زیرِ سرپرستی پروفیسر سید محمد امجد الطاف رحمۃ اللہ علیہ)",
+      "author_english": "Editorial Board, University of the Punjab, Lahore (Chief Editor: Prof. Syed Muhammad Amjad Altaf Rahmatullahi Alayh)",
+      "publisher_urdu": "دانش گاہِ پنجاب، لاہور",
+      "publisher_english": "University of the Punjab, Lahore",
+      "year_hijri": "1410ھ",
+      "year_gregorian": "1989",
+      "page_count": 397,
+      "page_offset": 11,
+      "total_chars": 1026535,
+      "toc_count": 14,
+      "verified_empty_pages": [
+        147
+      ],
+      "empty_pages_note": "Verified dark divider plate (p. 147)",
+      "cover_image": "books/mj-4721-urdu-daira-maarif-e-islamiah-vol-23/cover.webp",
+      "book_json": "books/mj-4721-urdu-daira-maarif-e-islamiah-vol-23/book.json",
+      "full_text": "books/mj-4721-urdu-daira-maarif-e-islamiah-vol-23/full_text.txt",
+      "source_drive_url": "https://drive.google.com/file/d/13YnA9NvSQCitwGZd1Om-ONO3a_3_M8gG/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 3,
+          "printed_page": null,
+          "image": "books/mj-4721-urdu-daira-maarif-e-islamiah-vol-23/pages/page_0003.webp",
+          "snippet": "ادارۂ تحریر\nپروفیسر سید محمد امجد الطاف ، ایم اے (پنجاب) ... رئیس ادارہ\nپروفیسر عبدالقیوم ، ایم اے (پنجاب) ... سینئر ایڈیٹر\nپروفیسر مرزا مقبول بیگ بدخشانی ، ایم اے (پنجاب) ... ایڈیٹر\nشیخ وزیر حسین ، ایم اے (پنجاب) ... ایڈیٹر\nڈاکٹر عبدالغنی ، ایم اے ، پی ایچ ڈی"
+        },
+        {
+          "pdf_page": 101,
+          "printed_page": "۹۰",
+          "image": "books/mj-4721-urdu-daira-maarif-e-islamiah-vol-23/pages/page_0101.webp",
+          "snippet": "هارون الرشيد\n(۲) سید ابو الحسن علی ندوی: تاریخ دعوت و عزیمت، ۱: ۵۸، مطبوعہ اعظم گڑھ۔\nنظامِ مملکت: خلیفہ، اسلام کا حامی، خلافت کا پاسبان اور اسلامی سرحدوں کا نگہبان ہوتا تھا۔ اسے لوگوں کی جان و مال پر تصرف کا پورا حق حاصل تھا۔ نظم مملکت کو قائم رکھنے کے لیے وزر"
+        },
+        {
+          "pdf_page": 201,
+          "printed_page": "۱۸۱",
+          "image": "books/mj-4721-urdu-daira-maarif-e-islamiah-vol-23/pages/page_0201.webp",
+          "snippet": "لیکن انگریزوں کی مالگزار بنا دی گئیں۔ آگے چل کر کچھ اور ریاستیں بھی ختم ہوئیں۔ سکم کا پہاڑی راج ڈلہوزی نے ۱۸۵۰ء میں ختم کیا۔ بھوٹان کی ریاست پر، جو تبت کے زیر سیادت تھی، انگریزوں نے حملہ کر کے اس کا ایک حصہ چھین لیا (۱۸۶۵ء)۔ میسور کی ریاست کو جان لارنس کی تحری"
+        },
+        {
+          "pdf_page": 299,
+          "printed_page": "۲۷۹",
+          "image": "books/mj-4721-urdu-daira-maarif-e-islamiah-vol-23/pages/page_0299.webp",
+          "snippet": "یحییٰ\nاکثر اوقاف کا ناظم بنا دیا، لیکن جب یحییٰ نے حسب معمول بڑی بے باکی سے شہزادہ مصطفیٰ کی جان بچانا چاھی، جو فوج اور عوام میں یکساں مقبول تھا اور وزیر اعظم اور سلطانہ خُرم کی سازشوں کا شکار ھوا تو اسے کامیابی نہ ھوئی۔ شہزادے کے سزائے موت پا جانے کے بعد اس ن"
+        },
+        {
+          "pdf_page": 397,
+          "printed_page": null,
+          "image": "books/mj-4721-urdu-daira-maarif-e-islamiah-vol-23/pages/page_0397.webp",
+          "snippet": "Urdū\nEncyclopædia of Islām\nUnder the Auspices\nof\nTHE UNIVERSITY OF THE PANJAB\nLAHORE\nUNIVERSITY OF THE PANJAB\nVol. XXIII\n(Waqf — Yeela)\n1410/1989"
+        }
+      ]
+    },
+    {
+      "id": "mj-4722",
+      "slug": "mj-4722-urdu-daira-maarif-e-islamiah-vol-index",
+      "title_urdu": "اردو دائرۂ معارفِ اسلامیہ — جلد ۲۴ (اشاریۂ مقالات)",
+      "title_english": "Urdu Encyclopaedia of Islam — Vol. 24 (Comprehensive Master Index)",
+      "title_arabic": "دائرة المعارف الإسلامية الأردية — المجلد ٢٤ (الفهرس العام للمقالات)",
+      "title_roman_urdu": "Urdu Daira Maarif-e-Islamiah — Jild 24 (Ishariya-e-Maqalat)",
+      "author_urdu": "ادارۂ تحریر، دانش گاہِ پنجاب، لاہور (زیرِ سرپرستی پروفیسر سید محمد امجد الطاف رحمۃ اللہ علیہ)",
+      "author_english": "Editorial Board, University of the Punjab, Lahore (Chief Editor: Prof. Syed Muhammad Amjad Altaf Rahmatullahi Alayh)",
+      "publisher_urdu": "دانش گاہِ پنجاب، لاہور",
+      "publisher_english": "University of the Punjab, Lahore",
+      "year_hijri": "1414ھ",
+      "year_gregorian": "1993",
+      "page_count": 497,
+      "page_offset": 2,
+      "total_chars": 874865,
+      "toc_count": 28,
+      "verified_empty_pages": [
+        492,
+        493,
+        494,
+        495
+      ],
+      "empty_pages_note": "4 unnumbered post-index closing-note pages (حرف آخر) blocked by model recitation safety filter; WebP page images preserved intact in WebP_Pages archive",
+      "cover_image": "books/mj-4722-urdu-daira-maarif-e-islamiah-vol-index/cover.webp",
+      "book_json": "books/mj-4722-urdu-daira-maarif-e-islamiah-vol-index/book.json",
+      "full_text": "books/mj-4722-urdu-daira-maarif-e-islamiah-vol-index/full_text.txt",
+      "source_drive_url": "https://drive.google.com/file/d/1LF823VOkkcB0W3f2Y9_JQ_V4D77pZMCv/view?usp=drivesdk",
+      "samples": [
+        {
+          "pdf_page": 2,
+          "printed_page": null,
+          "image": "books/mj-4722-urdu-daira-maarif-e-islamiah-vol-index/pages/page_0002.webp",
+          "snippet": "ادارۂ تحریر\nپروفیسر سید محمد امجد الطاف ، ایم اے (پنجاب) ... ... ... رئیس ادارہ\nپروفیسر مرزا مقبول بیگ بدخشانی ، ایم اے (پنجاب) ... ... ... ایڈیٹر ★\nشیخ نذیر حسین ، ایم اے (پنجاب) ... ... ... ... ... ایڈیٹر\nڈاکٹر حافظ محمود الحسن عارف ، ایم اے، پی ایچ ڈی (پنجا"
+        },
+        {
+          "pdf_page": 124,
+          "printed_page": null,
+          "image": "books/mj-4722-urdu-daira-maarif-e-islamiah-vol-index/pages/page_0124.webp",
+          "snippet": "عنوان | اشارات | صفحہ | عمود\nکا وزیر (م ۳۲۹ھ/۹۴۰ء) ؛ (۲) ابو علی محمد بن محمد البلغمی، اول الذکر کا بیٹا اور عبدالملک اول بن نوح کا وزیر (م ۳۶۳ھ/۹۷۴ء). | ۷۹۸ | ۲\n* بلعنبر : رک بہ عنبر (بنو). | ۸۰۰ | ۲\n* بلغار : اسلامی ادب میں دریائے والگا اور دریائے ڈینیوب کے "
+        },
+        {
+          "pdf_page": 247,
+          "printed_page": "۲۴۵",
+          "image": "books/mj-4722-urdu-daira-maarif-e-islamiah-vol-index/pages/page_0247.webp",
+          "snippet": "عنوان | اشارات | صفحہ | عمود\n* الزینبی : ابو القاسم علی بن طراد بن محمد، خلفاے عباسیہ کا ایک وزیر (م ۵۳۸ھ/۱۱۴۴ء)۔ | ۵۷۱ | ۲\n* زَین الدّین : ابو بکر محمد بن محمد الخوافی (۷۵۷ھ/۱۳۵۶ء تا ۸۳۸ھ/۱۴۳۴ء)، تصوف کے سلسلۂ زینیہ کے بانی۔ | ۵۷۲ | ۱\n* الزّیّانی : ابو القاس"
+        },
+        {
+          "pdf_page": 370,
+          "printed_page": "۳۶۸",
+          "image": "books/mj-4722-urdu-daira-maarif-e-islamiah-vol-index/pages/page_0370.webp",
+          "snippet": "۳۶۸\nعنوان | اشارات | صفحہ | عمود\nوالا منصف . | ۴۲ | ۲\n* قاضی خان : فخر الدین الحسن بن منصور الأوز جندی الفرغانی ، ایک مشہور حنفی عالم ، فقیہ ، مفتی اور متعدد فقہی کتب مثلاً فتاویٰ قاضی خان وغیرہ کا مصنف (م ۵۹۲ھ/۱۱۹۶ء) . | ۴۵ | ۲\n* قاضی عَسکَر : فوجی عدالت کا ح"
+        },
+        {
+          "pdf_page": 496,
+          "printed_page": null,
+          "image": "books/mj-4722-urdu-daira-maarif-e-islamiah-vol-index/pages/page_0496.webp",
+          "snippet": "جملہ حقوق بحق پنجاب یونیورسٹی محفوظ ھیں\nمقالہ نگار یا کسی اور شخص کو کلّی یا جزوی طور پر اس کا\nکوئی مقالہ یا تعلیقہ یا اس کے کسی حصے کا ترجمہ\nشائع کرنے کی اجازت نہیں\n\nبار اول اکتوبر ۱۹۹۳ء\n\nسال طباعت : ۱۴۱۴ھ/۱۹۹۳ء\nمقام اشاعت : لاہور\nناشر : محمد سعد الدین ، رجسٹ"
+        }
+      ]
+    }
+  ]
+}
