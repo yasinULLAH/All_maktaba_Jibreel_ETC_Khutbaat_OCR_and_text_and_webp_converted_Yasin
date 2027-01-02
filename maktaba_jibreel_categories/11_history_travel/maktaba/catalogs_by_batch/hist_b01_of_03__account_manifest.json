@@ -1,0 +1,143 @@
+{
+  "schema_version": "2.0",
+  "pipeline_version": "2.1",
+  "batch_id": "HISTORY_TRAVEL_BATCH_01_OF_03",
+  "category_id": "11_history_travel",
+  "category_urdu": "تاریخ جغرافیہ و ممالک",
+  "generated_at": "2027-01-01T12:08:15.949065+00:00",
+  "total_books": 14,
+  "complete_books": 14,
+  "partial_books": 0,
+  "total_pages": 7621,
+  "total_text_pages": 7603,
+  "total_blank_pages": 18,
+  "total_blocked_pages": 0,
+  "total_chars": 23864862,
+  "total_words": 5375727,
+  "total_toc_entries": 923,
+  "total_webp_mb": 899.83,
+  "total_webp_parts": 203,
+  "hard_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "books": [
+    {
+      "slug": "mj-363-tareekh-ul-khulafa",
+      "mjbz_id": "363",
+      "bucket": "books",
+      "pages": 695,
+      "toc_entries": 109,
+      "webp_parts": 13
+    },
+    {
+      "slug": "mj-5319-madina-k-tareekhi-maqamaat-ka-tasweeri-album",
+      "mjbz_id": "5319",
+      "bucket": "books",
+      "pages": 366,
+      "toc_entries": 24,
+      "webp_parts": 10
+    },
+    {
+      "slug": "mj-362-haspahaniyah-se-amrica-tk",
+      "mjbz_id": "362",
+      "bucket": "books",
+      "pages": 269,
+      "toc_entries": 32,
+      "webp_parts": 4
+    },
+    {
+      "slug": "mj-364-tareekh-e-ibn-e-khallidoon-vol-1",
+      "mjbz_id": "364",
+      "bucket": "books",
+      "pages": 537,
+      "toc_entries": 23,
+      "webp_parts": 14
+    },
+    {
+      "slug": "mj-365-tareekh-e-ibn-e-khallidoon-vol-2",
+      "mjbz_id": "365",
+      "bucket": "books",
+      "pages": 357,
+      "toc_entries": 31,
+      "webp_parts": 9
+    },
+    {
+      "slug": "mj-366-tareekh-e-ibn-e-khallidoon-vol-3",
+      "mjbz_id": "366",
+      "bucket": "books",
+      "pages": 597,
+      "toc_entries": 35,
+      "webp_parts": 16
+    },
+    {
+      "slug": "mj-367-tareekh-e-ibn-e-khallidoon-vol-4",
+      "mjbz_id": "367",
+      "bucket": "books",
+      "pages": 505,
+      "toc_entries": 93,
+      "webp_parts": 14
+    },
+    {
+      "slug": "mj-368-tareekh-e-ibn-e-khallidoon-vol-5",
+      "mjbz_id": "368",
+      "bucket": "books",
+      "pages": 709,
+      "toc_entries": 46,
+      "webp_parts": 21
+    },
+    {
+      "slug": "mj-369-tareekh-e-ibn-e-khallidoon-vol-6",
+      "mjbz_id": "369",
+      "bucket": "books",
+      "pages": 421,
+      "toc_entries": 40,
+      "webp_parts": 12
+    },
+    {
+      "slug": "mj-370-tareekh-e-ibn-e-khallidoon-vol-7",
+      "mjbz_id": "370",
+      "bucket": "books",
+      "pages": 513,
+      "toc_entries": 100,
+      "webp_parts": 15
+    },
+    {
+      "slug": "mj-371-tareekh-e-ibn-e-khallidoon-vol-8",
+      "mjbz_id": "371",
+      "bucket": "books",
+      "pages": 409,
+      "toc_entries": 63,
+      "webp_parts": 11
+    },
+    {
+      "slug": "mj-372-tareekh-e-ibn-e-kaseer-vol-1",
+      "mjbz_id": "372",
+      "bucket": "books",
+      "pages": 805,
+      "toc_entries": 119,
+      "webp_parts": 23
+    },
+    {
+      "slug": "mj-373-tareekh-e-ibn-e-kaseer-vol-2",
+      "mjbz_id": "373",
+      "bucket": "books",
+      "pages": 805,
+      "toc_entries": 104,
+      "webp_parts": 22
+    },
+    {
+      "slug": "mj-374-tareekh-e-ibn-e-kaseer-vol-3",
+      "mjbz_id": "374",
+      "bucket": "books",
+      "pages": 633,
+      "toc_entries": 104,
+      "webp_parts": 19
+    }
+  ]
+}

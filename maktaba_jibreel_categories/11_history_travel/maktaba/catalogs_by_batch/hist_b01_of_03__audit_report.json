@@ -1,0 +1,276 @@
+{
+  "generated_at": "2027-01-01T12:08:15.949065+00:00",
+  "hard_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "totals": {
+    "books": 14,
+    "pages": 7621,
+    "text_pages": 7603,
+    "blank_pages": 18,
+    "blocked_pages": 0,
+    "chars": 23864862,
+    "words": 5375727,
+    "toc_entries": 923,
+    "webp_mb": 899.83
+  },
+  "books": [
+    {
+      "slug": "mj-363-tareekh-ul-khulafa",
+      "mjbz_id": "363",
+      "expected_pages": 695,
+      "rendered_pages": 695,
+      "text_pages": 695,
+      "blank_pages": [],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 1146494,
+      "words": 249039,
+      "toc_entries": 109,
+      "webp_mb": 57.79,
+      "webp_parts": 13,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-5319-madina-k-tareekhi-maqamaat-ka-tasweeri-album",
+      "mjbz_id": "5319",
+      "expected_pages": 366,
+      "rendered_pages": 366,
+      "text_pages": 364,
+      "blank_pages": [
+        37,
+        40
+      ],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 570943,
+      "words": 124153,
+      "toc_entries": 24,
+      "webp_mb": 43.22,
+      "webp_parts": 10,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-362-haspahaniyah-se-amrica-tk",
+      "mjbz_id": "362",
+      "expected_pages": 269,
+      "rendered_pages": 269,
+      "text_pages": 269,
+      "blank_pages": [],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 337005,
+      "words": 72677,
+      "toc_entries": 32,
+      "webp_mb": 15.22,
+      "webp_parts": 4,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-364-tareekh-e-ibn-e-khallidoon-vol-1",
+      "mjbz_id": "364",
+      "expected_pages": 537,
+      "rendered_pages": 537,
+      "text_pages": 533,
+      "blank_pages": [
+        3,
+        7,
+        49,
+        345
+      ],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 1768126,
+      "words": 398363,
+      "toc_entries": 23,
+      "webp_mb": 61.8,
+      "webp_parts": 14,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-365-tareekh-e-ibn-e-khallidoon-vol-2",
+      "mjbz_id": "365",
+      "expected_pages": 357,
+      "rendered_pages": 357,
+      "text_pages": 356,
+      "blank_pages": [
+        3
+      ],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 1220506,
+      "words": 274718,
+      "toc_entries": 31,
+      "webp_mb": 38.62,
+      "webp_parts": 9,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-366-tareekh-e-ibn-e-khallidoon-vol-3",
+      "mjbz_id": "366",
+      "expected_pages": 597,
+      "rendered_pages": 597,
+      "text_pages": 596,
+      "blank_pages": [
+        3
+      ],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 2279031,
+      "words": 522622,
+      "toc_entries": 35,
+      "webp_mb": 70.42,
+      "webp_parts": 16,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-367-tareekh-e-ibn-e-khallidoon-vol-4",
+      "mjbz_id": "367",
+      "expected_pages": 505,
+      "rendered_pages": 505,
+      "text_pages": 504,
+      "blank_pages": [
+        273
+      ],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 1888425,
+      "words": 427026,
+      "toc_entries": 93,
+      "webp_mb": 63.78,
+      "webp_parts": 14,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-368-tareekh-e-ibn-e-khallidoon-vol-5",
+      "mjbz_id": "368",
+      "expected_pages": 709,
+      "rendered_pages": 709,
+      "text_pages": 706,
+      "blank_pages": [
+        3,
+        415,
+        417
+      ],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 2647010,
+      "words": 588427,
+      "toc_entries": 46,
+      "webp_mb": 92.55,
+      "webp_parts": 21,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-369-tareekh-e-ibn-e-khallidoon-vol-6",
+      "mjbz_id": "369",
+      "expected_pages": 421,
+      "rendered_pages": 421,
+      "text_pages": 418,
+      "blank_pages": [
+        3,
+        31,
+        217
+      ],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 1495181,
+      "words": 333073,
+      "toc_entries": 40,
+      "webp_mb": 52.75,
+      "webp_parts": 12,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-370-tareekh-e-ibn-e-khallidoon-vol-7",
+      "mjbz_id": "370",
+      "expected_pages": 513,
+      "rendered_pages": 513,
+      "text_pages": 512,
+      "blank_pages": [
+        3
+      ],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 1854986,
+      "words": 421409,
+      "toc_entries": 100,
+      "webp_mb": 65.78,
+      "webp_parts": 15,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-371-tareekh-e-ibn-e-khallidoon-vol-8",
+      "mjbz_id": "371",
+      "expected_pages": 409,
+      "rendered_pages": 409,
+      "text_pages": 407,
+      "blank_pages": [
+        3,
+        31
+      ],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 1364850,
+      "words": 310146,
+      "toc_entries": 63,
+      "webp_mb": 48.75,
+      "webp_parts": 11,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-372-tareekh-e-ibn-e-kaseer-vol-1",
+      "mjbz_id": "372",
+      "expected_pages": 805,
+      "rendered_pages": 805,
+      "text_pages": 805,
+      "blank_pages": [],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 2631272,
+      "words": 599926,
+      "toc_entries": 119,
+      "webp_mb": 102.55,
+      "webp_parts": 23,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-373-tareekh-e-ibn-e-kaseer-vol-2",
+      "mjbz_id": "373",
+      "expected_pages": 805,
+      "rendered_pages": 805,
+      "text_pages": 805,
+      "blank_pages": [],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 2475691,
+      "words": 563942,
+      "toc_entries": 104,
+      "webp_mb": 100.23,
+      "webp_parts": 22,
+      "bucket": "books"
+    },
+    {
+      "slug": "mj-374-tareekh-e-ibn-e-kaseer-vol-3",
+      "mjbz_id": "374",
+      "expected_pages": 633,
+      "rendered_pages": 633,
+      "text_pages": 633,
+      "blank_pages": [],
+      "blocked_pages": [],
+      "missing_pages": [],
+      "chars": 2185342,
+      "words": 490206,
+      "toc_entries": 104,
+      "webp_mb": 86.38,
+      "webp_parts": 19,
+      "bucket": "books"
+    }
+  ]
+}

@@ -1,0 +1,708 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "HISTORY_TRAVEL_BATCH_02_OF_03",
+  "category": "11_history_travel",
+  "generated_at": "2027-01-01T14:56:11.621424+00:00",
+  "book_count": 11,
+  "total_pages": 7423,
+  "total_text_pages": 7398,
+  "total_blank_pages": 10,
+  "total_blocked_pages": 15,
+  "total_chars": 20763961,
+  "total_toc_entries": 7152,
+  "books": [
+    {
+      "schema_version": "2.0",
+      "slug": "mj-375-tareekh-e-ibn-e-kaseer-vol-4",
+      "mjbz_id": "375",
+      "series": "تاریخ ابن کثیر",
+      "vol_num": 4,
+      "title_urdu": "تاریخ ابن کثیر جلد چہارم (حصہ ہفتم و ہشتم)",
+      "title_english": "Tareekh-e-Ibn-e-Kaseer Vol. 4 (Parts 7 & 8) — Urdu Translation of Al-Bidayah wan-Nihayah",
+      "title_arabic": "تاريخ ابن كثير (البداية والنهاية) المجلد الرابع",
+      "title_roman_urdu": "Tareekh-e-Ibn-e-Kaseer Jild 4 (Hissa 7 o 8)",
+      "author_urdu": "حافظ عماد الدین ابو الفداء اسماعیل ابن کثیر رحمۃ اللہ علیہ (مترجم: مولانا ابو طلحہ محمد اصغر مغل)",
+      "author_english": "Hafiz Imad-ud-Din Abu al-Fida Ismail Ibn Kathir Rahmatullahi Alayh (Translator: Maulana Abu Talha Muhammad Asghar Mughal)",
+      "honorific_status": "deceased",
+      "publisher": "دارالاشاعت، کراچی، پاکستان",
+      "category": "11_history_travel",
+      "subcategory": "تاریخ ابن کثیر",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 633,
+      "text_pages_count": 633,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2386855,
+      "toc_count": 571,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/13xhqAR9is32XbhEKYok9COEr5QIQhhhn/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 103971318,
+      "generated_at": "2027-01-01T11:51:52.360505+00:00",
+      "sample_pages": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "تکمیل و اصلاح اور مکمل نظر ثانی شدہ ایڈیشن\nتَارِیخِ اِبنِ کَثِیر\nاللہ\nرسول\nمحمد\nحافظ عماد الدین ابو الفدا اسماعیل ابنِ کثیر متوفی ۷۷۴ھ\nاردو ترجمه\nالبدایة والنهایة\nدارُ الاشاعت کراچی"
+        },
+        {
+          "page_number": 127,
+          "printed_page": 126,
+          "excerpt": "تاریخ ابن کثیر حصہ ہفتم (۱۲۶) ۱۳ سے ۲۰ ہجری کے واقعات\n\nباب کی فتح ...... ابن جریر کہتے ہیں کہ سیف بن عمر کا خیال ہے کہ یہ فتح اسی سال ہوئی ہے، حضرت عمر رضی اللہ عنہ نے اس مہم کی امارت پر سراقہ بن عمرو کو مقرر کیا جو ذوالنور کے لقب سے معروف ہیں اور ان کے مقدمہ "
+        },
+        {
+          "page_number": 317,
+          "printed_page": 316,
+          "excerpt": "تاریخ ابن کثیر حصہ ہفتم   (۳۱۶)   ۱۳ سے ۴۰ ہجری کے واقعات\nحبیب بن ابی ثابت عن ثعلبہ حمانی روایت کیا ہے کہ میں نے حضرت علی کو منبر پر کہتے سنا خدا کی قسم نبی آخر الزمان نے مجھ سے عہد کیا ہے کہ عنقریب میری امت آپ سے دھوکہ کرے گی امام بخاری نے فرمایا ثعلبہ بن زید"
+        },
+        {
+          "page_number": 475,
+          "printed_page": 474,
+          "excerpt": "تاریخ ابن کثیر حصہ ہشتم (۴۷۴) ۴۱ سے ۷۳ ہجری کے واقعات\nپاس آئے تو حضرت معاویہ نے ان کو مال دیا اور ان کی ضروریات پوری کی ان میں سے ایک ضرورت رہ گئی اسی اثناء میں وہ ان کے پاس تھے کہ سجستان کا اصبہبذ ہند حضرت معاویہ رضی اللہ عنہ کے پاس آیا کہ اسے ان علاقوں کا با"
+        },
+        {
+          "page_number": 633,
+          "printed_page": 632,
+          "excerpt": "سیرۃ اور سوانح پر دار الاشاعت کراچی کی مطبوعہ مستند کتب\n\nسیرۃ حلبیہ اُردو اعلیٰ ۶ جلد (کمپیوٹر) | سیرۃ النبی پر نہایت مفصل و مستند تصنیف | امام برہان الدین حلبی\nسیرۃ النبی صلی اللہ علیہ وسلم ۶ حصص در ۳ جلد | اپنے موضوع پر ایک شاندار علمی تصنیف مستشرقین کے جواب"
+        }
+      ]
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-376-tareekh-e-ibn-e-kaseer-vol-5",
+      "mjbz_id": "376",
+      "series": "تاریخ ابن کثیر",
+      "vol_num": 5,
+      "title_urdu": "تاریخ ابن کثیر جلد پنجم (حصہ نہم و دہم)",
+      "title_english": "Tareekh-e-Ibn-e-Kaseer Vol. 5 (Parts 9 & 10) — Urdu Translation of Al-Bidayah wan-Nihayah",
+      "title_arabic": "تاريخ ابن كثير (البداية والنهاية) المجلد الخامس",
+      "title_roman_urdu": "Tareekh-e-Ibn-e-Kaseer Jild 5 (Hissa 9 o 10)",
+      "author_urdu": "حافظ عماد الدین ابو الفداء اسماعیل ابن کثیر رحمۃ اللہ علیہ (مترجمین: مولانا ابو طلحہ محمد اصغر مغل، مولانا محمد اسلم بن قاری رحمۃ اللہ شہدادپوری)",
+      "author_english": "Hafiz Imad-ud-Din Abu al-Fida Ismail Ibn Kathir Rahmatullahi Alayh (Translators: Maulana Abu Talha Muhammad Asghar Mughal, Maulana Muhammad Aslam bin Qari Rahmatullah Shahdadpuri)",
+      "honorific_status": "deceased",
+      "publisher": "دارالاشاعت، کراچی، پاکستان",
+      "category": "11_history_travel",
+      "subcategory": "تاریخ ابن کثیر",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 505,
+      "text_pages_count": 505,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1754013,
+      "toc_count": 664,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1PpU8XtiX_c6XWOw8oIJsvpIrfHFCQyGO/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 62970982,
+      "generated_at": "2027-01-01T12:13:11.500177+00:00",
+      "sample_pages": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "تکمیل و اصلاح اور مکمل نظر ثانی شدہ ایڈیشن\nتَارِیْخِ اِبْنِ کَثِیْر\nحافظ عماد الدین ابو الفداء اسماعیل ابن کثیر متوفی ۷۷۴ھ\nاردو ترجمہ\nالبدایة والنهایة\nدار الاشاعت کراچی"
+        },
+        {
+          "page_number": 102,
+          "printed_page": 101,
+          "excerpt": "تاریخ ابن کثیر حصہ نہم\n۱۰۱\n۷۴ تا ۱۲۵ ہجری کے واقعات\nمیں سے ایک میں بھی تھا اگر مجھے موقعہ مل جاتا تو میں سواری پر سوار ہو کر وہاں سے نکل جاتا اور میں یہ عہدہ قبول نہ کرتا۔ ابوالشعثاء کو قول ہے کہ میں نے بدن کے اعمال میں غور کیا نماز ایسی عبادت ہے جس کا تعلق صر"
+        },
+        {
+          "page_number": 253,
+          "printed_page": 252,
+          "excerpt": "تاریخ ابن کثیر حصہ دہم | ۲۵۲ | ۱۲۶ تا ۲۳۷ ہجری کے واقعات\nواقعات ۱۳۱ ہجری\nاسی سال محرم میں قحطبہ بن شبیب نے اپنے لڑکے حسن کو نصر بن سیار سے قتال کرنے کے لئے قومیس کی طرف بھیجا۔ اس کے پیچھے فوج بھی روانہ کی ان میں سے بعض نصر کے ساتھ مل گئے نصر نے کوچ کی تیاری می"
+        },
+        {
+          "page_number": 379,
+          "printed_page": 378,
+          "excerpt": "تاریخ ابن کثیر حصہ دہم | ۳۷۸ | ۱۲۶ تا ۲۳۷ ہجری کے واقعات\nمیں منفرد ہو۔ چنانچہ اس نے تلاش کی تو اسے ان صفات کی حاملہ ایک باندی مل گئی۔ اس باندی کے مالک نے جعفر کے دیکھنے کی شرط پر اس کی قیمت بہت زیادہ لگائی۔ چنانچہ جعفر نے اس کے گھر جا کر اسے دیکھا تو وہ باندی "
+        },
+        {
+          "page_number": 505,
+          "printed_page": 504,
+          "excerpt": "تفاسیر و علومِ قرآنی اور حدیث نبوی صلی اللہ علیہ وسلم پر\nدارالاشاعت کی مطبوعہ مستند کتب\n\nتفاسیر و علوم قرآنی\nتفسیر عثمانی مع تفسیر عنوانات جدیدہ کتابت ۲ جلد —— علامہ شبیر احمد عثمانی، اضاف عنوانات جناب محمد ولی رازی\nتفسیر مظہری اردو ۱۲ جلدیں —— قاضی محمد ثناء "
+        }
+      ]
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-377-tareekh-e-ibn-e-kaseer-vol-6",
+      "mjbz_id": "377",
+      "series": "تاریخ ابن کثیر",
+      "vol_num": 6,
+      "title_urdu": "تاریخ ابن کثیر جلد ششم (حصہ یازدہم و دوازدہم)",
+      "title_english": "Tareekh-e-Ibn-e-Kaseer Vol. 6 (Parts 11 & 12) — Urdu Translation of Al-Bidayah wan-Nihayah",
+      "title_arabic": "تاريخ ابن كثير (البداية والنهاية) المجلد السادس",
+      "title_roman_urdu": "Tareekh-e-Ibn-e-Kaseer Jild 6 (Hissa 11 o 12)",
+      "author_urdu": "حافظ عماد الدین ابو الفداء اسماعیل ابن کثیر رحمۃ اللہ علیہ (مترجمین: مولانا ابو طلحہ محمد اصغر مغل، مولانا محمد اسلم بن قاری رحمۃ اللہ شہدادپوری)",
+      "author_english": "Hafiz Imad-ud-Din Abu al-Fida Ismail Ibn Kathir Rahmatullahi Alayh (Translators: Maulana Abu Talha Muhammad Asghar Mughal, Maulana Muhammad Aslam bin Qari Rahmatullah Shahdadpuri)",
+      "honorific_status": "deceased",
+      "publisher": "دارالاشاعت، کراچی، پاکستان",
+      "category": "11_history_travel",
+      "subcategory": "تاریخ ابن کثیر",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 709,
+      "text_pages_count": 709,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2223360,
+      "toc_count": 2038,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1D6b8PfWbUpVKsO69OksYV-dkMPe602TI/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 88423038,
+      "generated_at": "2027-01-01T12:21:04.581092+00:00",
+      "sample_pages": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "تکمیل و اصلاح اور مکمل نظر ثانی شدہ ایڈیشن\nتَارِیْخِ اِبْنِ کَثِیْر\nاللہ رسول محمد\nحافظ عماد الدین ابو الفداء اسماعیل ابن کثیر متوفی ۷۷۴ھ\nاردو ترجمہ\nالبدایة والنہایة\nدَارُ الْاِشَاعَت کراچی"
+        },
+        {
+          "page_number": 142,
+          "printed_page": 141,
+          "excerpt": "تاریخ ابن کثیر حصہ یازدهم\n(۱۴۱)\n۲۳۸ تا ۳۰۵ ہجری کے واقعات\n\nمیں سے ہیں بعد میں بغداد آئے احمد بن یونس الیربوعی، یحییٰ بن عبدالحمید جندل بن واثق سے انہوں نے احادیث بیان کی ہیں ان سے ابن صاعد، نجاد، محاملی وغیرہ نے روایت کی ہے۔\nامام دارقطنی کا ان کے بارے میں قول "
+        },
+        {
+          "page_number": 355,
+          "printed_page": 354,
+          "excerpt": "تاریخ ابن کثیر حصہ یازدہم | ۳۵۴ | ۲۳۸ تا ۴۰۵ ہجری کے واقعات\n\nمصحف نکال کر دکھایا اور دعویٰ کیا کہ یہ مصحف عبداللہ بن مسعود ہے جو تمام مصاحف سے مختلف تھا اس پر تحقیق اور غور و فکر کرنے کے لئے انتیس رجب کو اشراف قضاۃ، فقہاء جمع ہوئے وہ مصحف سب کے سامنے پیش کیا گ"
+        },
+        {
+          "page_number": 532,
+          "printed_page": 531,
+          "excerpt": "تاریخ ابن کثیر حصہ دوازدہم | ۵۳۱ | ۴۰۶ تا ۵۸۸ ہجری کے واقعات\n\n(۷) ۔۔۔۔۔ وہی لوگ تختوں اور منبروں پر آسودہ جنت کے مصالحہ ہیں۔\n(۸) ۔۔۔۔۔ یہ سب احمد کے رفقاء ہیں آپ کے حوض کوثر سے سیراب ہو کر واپس لوٹیں گے۔\nابن خلکان نے جعفر بن محمد کے عمدہ اشعار میں سے دو شعر نق"
+        },
+        {
+          "page_number": 709,
+          "printed_page": 708,
+          "excerpt": "سیرۃ اور سوانح پر دارالاشاعت کراچی کی مطبوعہ مستند کتب\n\nسیرت حلبیہ اردو اعلیٰ ۶ جلد (کمپیوٹر) | سیرۃ النبی پر نہایت مفصل و مستند تصنیف | امام برہان الدین حلبی\nسیرۃ النبی صلی اللہ علیہ وسلم ۶ حصص در ۲ جلد | اپنے موضوع پر ایک شاندار علمی تصنیف مستشرقین کے جوابات"
+        }
+      ]
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-378-tareekh-e-ibn-e-kaseer-vol-7-8",
+      "mjbz_id": "378",
+      "series": "تاریخ ابن کثیر",
+      "vol_num": 7,
+      "title_urdu": "تاریخ ابن کثیر جلد ہفتم و ہشتم (حصہ سیزدہم تا شانزدہم)",
+      "title_english": "Tareekh-e-Ibn-e-Kaseer Vol. 7-8 (Parts 13-16) — Urdu Translation of Al-Bidayah wan-Nihayah",
+      "title_arabic": "تاريخ ابن كثير (البداية والنهاية) المجلد السابع والثامن",
+      "title_roman_urdu": "Tareekh-e-Ibn-e-Kaseer Jild 7-8 (Hissa 13 ta 16)",
+      "author_urdu": "حافظ عماد الدین ابو الفداء اسماعیل ابن کثیر رحمۃ اللہ علیہ (مترجمین: مولانا ابو طلحہ محمد اصغر مغل، مولانا ثناء اللہ محمود صاحب، مولانا عامر شہزاد)",
+      "author_english": "Hafiz Imad-ud-Din Abu al-Fida Ismail Ibn Kathir Rahmatullahi Alayh (Translators: Maulana Abu Talha Muhammad Asghar Mughal, Maulana Sanaullah Mahmood, Maulana Aamir Shahzad)",
+      "honorific_status": "deceased",
+      "publisher": "دارالاشاعت، کراچی، پاکستان",
+      "category": "11_history_travel",
+      "subcategory": "تاریخ ابن کثیر",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 921,
+      "text_pages_count": 921,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 3147354,
+      "toc_count": 2074,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1g24-M980cN8Y0sgW3_SHYQK7eFXc8VVC/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 120869590,
+      "generated_at": "2027-01-01T12:52:46.126341+00:00",
+      "sample_pages": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "تکمیل و اصلاح اور مکمل نظر ثانی شدہ ایڈیشن\nتَارِیْخِ اِبْنِ کَثِیْر\nحافظ عماد الدین ابوالفداء اسماعیل ابن کثیر متوفی ۷۷۴ھ\nاردو ترجمہ\nالبدایة والنہایة\nدَارُ الْاِشَاعَت کراچی"
+        },
+        {
+          "page_number": 185,
+          "printed_page": 184,
+          "excerpt": "تاریخ ابن کثیر حصہ سیزدہم | ۱۸۴ | ۵۸۹ تا ۶۹۷ ہجری کے واقعات\n\nباشندوں میں کئی اموال تقسیم کئے اور اس کی فصیلوں کو اسی طرح دوبارہ تعمیر کرنے کا حکم دیا جس طرح اس کے باپ ملک ناصر فاتح قدس کے زمانہ میں تھیں، فرنگیوں کا محاصرہ کرنے کے لئے فوجیں اتر آئیں اور ۱۰ صفر "
+        },
+        {
+          "page_number": 461,
+          "printed_page": 460,
+          "excerpt": "تاریخ ابن کثیر حصہ چہاردم | ۴۶۰ | ۶۹۸ تا ۷۶۷ ہجری کے واقعات\n\nاور عبادت گزار تھے، نابلس میں حنابلہ کے شیخ تھے اور عرصہ دراز سے ان کے فقیہ تھے، ربیع الاول میں ان کی وفات ہوئی۔\n\nالشیخ الامام العابد الناسک...... شیخ امام عابد ناسک محب الدین عبداللہ بن احمد بن المح"
+        },
+        {
+          "page_number": 691,
+          "printed_page": 690,
+          "excerpt": "تاریخ ابن کثیر حصہ پانزدہم ۶۹۰ قرب قیامت کے قریب فتنے اور جنگیں\nسے بھی روایت کیا ہے۔\nاس کے علاوہ امام احمد نے حضرت ابو سعید رضی اللہ عنہ کی ایک روایت نقل کی ہے فرماتے ہیں کہ نبی کریم ﷺ نے ارشاد فرمایا کہ \"مٹی انسان (کے جسم کی ہر چیز) کو کھا جائے گی علاوہ عجب ذ"
+        },
+        {
+          "page_number": 921,
+          "printed_page": 920,
+          "excerpt": "تاریخ ابن کثیر حصہ شانزدہم ۹۲۰ قیامت کے بعد کے مفصل احوال\n\nاور کہا ہم نے اے آدم تو اور تیری بیوی جنت میں رہو اور اس میں جہاں چاہو کھاؤ اور اس درخت کے قریب نہ جاؤ۔ (سورۃ البقرۃ ۳۵)\nجمہور کا مذہب یہ ہے کہ یہ جنت الماویٰ کا ذکر ہے اور ایک جماعت کا مذہب یہ ہے کہ و"
+        }
+      ]
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-379-tareekh-e-islaam-vol-1",
+      "mjbz_id": "379",
+      "series": "تاریخ اسلام",
+      "vol_num": 1,
+      "title_urdu": "تاریخ اسلام جلد اول",
+      "title_english": "Tareekh-e-Islaam Vol. 1",
+      "title_arabic": "تاريخ الإسلام المجلد الأول",
+      "title_roman_urdu": "Tareekh-e-Islaam Jild 1",
+      "author_urdu": "مولانا اکبر شاہ نجیب آبادی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Akbar Shah Najeebabadi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ خلیل، یوسف مارکیٹ، غزنی سٹریٹ، اردو بازار، لاہور",
+      "category": "11_history_travel",
+      "subcategory": "تاریخ اسلام",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 505,
+      "text_pages_count": 504,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        5
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1197227,
+      "toc_count": 450,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1uLAllcPpNnmGZDnfzr93VcKG8jjikBex/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 53941576,
+      "generated_at": "2027-01-01T12:57:12.685898+00:00",
+      "sample_pages": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "تاریخِ اسلام\nمولانا اکبر شاہ نجیب آبادی"
+        },
+        {
+          "page_number": 102,
+          "printed_page": 101,
+          "excerpt": "تاریخ اسلام (جلد اول) ۱۰۱ مولانا اکبر شاہ نجیب آبادی\nکے پاس لے چلو۔ چنانچہ وہ اسی وقت حضرت عمرؓ کو دار ارقم کی طرف لے چلے۔ اس وقت بھی ننگی تلوار حضرت عمرؓ کے ہاتھ میں تھی۔ مگر اب یہ تلوار حضرت عمرؓ کے ہاتھ میں اس ارادے سے نہ تھی جو بہن کے گھر تک ان کے دل میں ت"
+        },
+        {
+          "page_number": 253,
+          "printed_page": 252,
+          "excerpt": "تاریخ اسلام (جلد اول) ۲۵۲ مولانا اکبر شاہ نجیب آبادی\nآوروں کو حضرت علی و زبیر و طلحہ و ابن مسعود رضوان اللہ علیہم اجمعین نے مدینے سے باہر ہی روکا اور مدینہ میں صدیق اکبرؓ کے پاس خبر بھیجی۔ ادھر سے بلا توقف کمک روانہ ہوئی، مسلمانوں نے ذی خشب تک ان کو پسپا کر دی"
+        },
+        {
+          "page_number": 379,
+          "printed_page": 378,
+          "excerpt": "تاریخ اسلام (جلد اول) ۳۷۸ مولانا اکبر شاہ نجیب آبادی\n\nاور کوفہ سے مصر والوں کے پاس اور بصرہ و مصر و دمشق سے کوفہ والوں کے پاس خطوط پہنچنے لگے۔ چونکہ کسی جگہ بھی عاملوں اور گورنروں کے ہاتھ سے رعایا پر ظلم نہ ہوتا تھا۔ لہٰذا ہر جگہ کے آدمیوں نے یہ سمجھا کہ ہم سے"
+        },
+        {
+          "page_number": 505,
+          "printed_page": 504,
+          "excerpt": "تاریخ اسلام (جلد اول) ۵۰۴ مولانا اکبر شاہ نجیب آبادی\n\nمناجات بدرگاہ قاضی الحاجات\n\nاللهم صل علی سیدنا و مولنا محمد بعدد کل معلوم لک۔ اللهم انت ربی لا اله الا انت خلقتنی وانا عبدک وأنا علیٰ عهدک ووعدک ما استطعت واعوذبک من شر ما صنعت وابوالک بنعمتک علی وابوا بذنب"
+        }
+      ]
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-380-tareekh-e-islaam-vol-2",
+      "mjbz_id": "380",
+      "series": "تاریخ اسلام",
+      "vol_num": 2,
+      "title_urdu": "تاریخ اسلام جلد دوم",
+      "title_english": "Tareekh-e-Islaam Vol. 2",
+      "title_arabic": "تاريخ الإسلام المجلد الثاني",
+      "title_roman_urdu": "Tareekh-e-Islaam Jild 2",
+      "author_urdu": "مولانا اکبر شاہ نجیب آبادی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Akbar Shah Najeebabadi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ خلیل، یوسف مارکیٹ، غزنی سٹریٹ، اردو بازار، لاہور",
+      "category": "11_history_travel",
+      "subcategory": "تاریخ اسلام",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 551,
+      "text_pages_count": 535,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        5
+      ],
+      "blocked_pages_count": 15,
+      "blocked_pages": [
+        161,
+        162,
+        163,
+        164,
+        165,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395
+      ],
+      "text_char_count": 1268418,
+      "toc_count": 421,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1X85ijbdYSiupCD3a4LLG4MLLtNtmmFGe/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 55501298,
+      "generated_at": "2027-01-01T13:12:13.641958+00:00",
+      "sample_pages": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "تاریخ اسلام\nمولانا اکبر شاہ نجیب آبادی"
+        },
+        {
+          "page_number": 111,
+          "printed_page": 110,
+          "excerpt": "تاریخ اسلام (جلد دوم) ـــــــــــــــ ۱۱۰ ـــــــــــــــ مولانا اکبر شاہ نجیب آبادی\nفارس جانے سے خوش ہوں مگر فی الحال مجھ کو موصل سے جدا کرنا آپ کے لیے بے حد مضر ثابت ہوگا۔ اس لیے کہ عبدالملک بن مروان نے خفیہ سازشوں کا ایک جال عراق میں پھیلانا شروع کیا ہے۔ می"
+        },
+        {
+          "page_number": 276,
+          "printed_page": 275,
+          "excerpt": "تاریخ اسلام (جلد دوم) ۲۷۵ مولانا اکبر شاہ نجیب آبادی\nلکھ رہا ہوں۔ میں تم کو سلام کہتا ہوں اور اللہ تعالیٰ سے التجا کرتا ہوں کہ وہ تم کو فتنہ میں نہ ڈالے اور نہ میرے بعد تم کو کئی فرقوں میں متفرق کرے اور نہ تم کو خانہ جنگی کا مزہ چکھائے۔ میرے بیٹے مہدی کی اطاعت"
+        },
+        {
+          "page_number": 414,
+          "printed_page": 413,
+          "excerpt": "تاریخ اسلام (جلد دوم) ــــــــــ ۴۱۳ ــــــــــ مولانا اکبر شاہ نجیب آبادی\nاسی سال خلیفہ معتز نے حسین بن ابی شوارب کو قاضی القضاۃ کا عہدہ عطا کیا۔ چونکہ رعب خلافت اب اٹھ چکا تھا۔ اس لیے جابجا صوبہ داروں نے اپنے آپ کو خود مختار سمجھنا شروع کر دیا اور خارجیوں او"
+        },
+        {
+          "page_number": 551,
+          "printed_page": 550,
+          "excerpt": "تاریخ اسلام (جلد دوم) ۵۵۰ مولانا اکبر شاہ نجیب آبادی\nشاہ ایرانی نے اس خاندان کا خاتمہ کر کے اپنی حکومت قائم کی۔ اس کے بعد ایران و افغانستان پر پٹھانوں کی حکومت قائم ہوئی پھر ایران میں سلطنت قاچار شروع ہوئی۔ افغانستان اب تک پٹھانوں کے قبضہ میں ہے۔\nاجمالی نظر : "
+        }
+      ]
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-381-tareekh-e-islaam-vol-3",
+      "mjbz_id": "381",
+      "series": "تاریخ اسلام",
+      "vol_num": 3,
+      "title_urdu": "تاریخ اسلام جلد سوم",
+      "title_english": "Tareekh-e-Islaam Vol. 3",
+      "title_arabic": "تاريخ الإسلام المجلد الثالث",
+      "title_roman_urdu": "Tareekh-e-Islaam Jild 3",
+      "author_urdu": "مولانا اکبر شاہ نجیب آبادی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Akbar Shah Najeebabadi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ خلیل، یوسف مارکیٹ، غزنی سٹریٹ، اردو بازار، لاہور",
+      "category": "11_history_travel",
+      "subcategory": "تاریخ اسلام",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 527,
+      "text_pages_count": 526,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        5
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1199297,
+      "toc_count": 522,
+      "page_offset": 17,
+      "source_url": "https://drive.google.com/file/d/1lPcJ0wKd8eQrPEhDwS0Rw2FgRMd5bdxF/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 54161426,
+      "generated_at": "2027-01-01T13:18:41.514808+00:00",
+      "sample_pages": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "تاریخِ اسلام\nمولانا اکبر شاہ نجیب آبادی"
+        },
+        {
+          "page_number": 106,
+          "printed_page": 89,
+          "excerpt": "تاریخ اسلام (جلد سوم) ۸۹ مولانا اکبر شاہ نجیب آبادی\nقرطبہ کا زور کم کرنے اور حکومت مراقش کے ساتھ تعلقات پیدا کرنے سے فارغ ہو کر کسی قدر اطمینان حاصل کیا اور شمالی صوبوں کی جانب متوجہ ہو کر اس کے تدارک میں مصروف ہوا۔\n\nطلیطلہ کے باغیوں کا استیصال:\n۱۹۱ھ میں حکم ن"
+        },
+        {
+          "page_number": 264,
+          "printed_page": 247,
+          "excerpt": "تاریخ اسلام (جلد سوم) ۲۴۷ مولانا اکبر شاہ نجیب آبادی\n\nاندلسی بیڑہ کے قریب پہنچنے پر کسی نہ کسی طرح اسلامی لشکر کی حالت سقیم سے مطلع کیا۔ اس بیڑہ سے فوراً تین سو کشتیاں ساحل پر صقلیہ پر بھیج دی گئیں اور اندلس کے اسلامی لشکر نے ساحل پر اتر کر عیسائیوں کو مارنا ا"
+        },
+        {
+          "page_number": 396,
+          "printed_page": 379,
+          "excerpt": "تاریخ اسلام (جلد سوم) ــــــــــــــــــ ۳۷۹ ــــــــــــــــــ مولانا اکبر شاہ نجیب آبادی\n(انیسواں باب)\nسلطنت عثمانیہ\n\nاوپر کے باب میں ہم پھر دسویں صدی ہجری کے شروع تک پہنچ گئے تھے۔ سلسلہ مضامین کو مکمل رکھنے کی غرض سے ہم کو لوٹ کر پھر ساتویں صدی ہجری کے ابتد"
+        },
+        {
+          "page_number": 527,
+          "printed_page": 510,
+          "excerpt": "تاریخ اسلام (جلد سوم) ۵۱۰ مولانا اکبر شاہ نجیب آبادی\nکا کام شروع کیا جو در حقیقت عثمانیوں کے یورپ میں داخل ہونے کا نتیجہ تھا۔ اسی زمانے میں ہندوستان کے اندر کبیر داس نے اپنا ایک پنتھ جاری کر دیا تھا۔ کبیر گورکھ پور کے قریب بمقام مگھر سنہ ۹۲۴ھ میں فوت ہوا تھا ج"
+        }
+      ]
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-388-tareekh-e-tibri-vol-1",
+      "mjbz_id": "388",
+      "series": "تاریخ طبری مترجم اردو",
+      "vol_num": 1,
+      "title_urdu": "تاریخ طبری جلد اول (حصہ اول و دوم — ماقبل اسلام)",
+      "title_english": "Tareekh-e-Tibri Vol. 1 (Parts 1 & 2 — Pre-Islamic History) — Urdu Translation of Tarikh al-Umam wal-Muluk",
+      "title_arabic": "تاريخ الطبري (تاريخ الأمم والملوك) المجلد الأول",
+      "title_roman_urdu": "Tareekh-e-Tibri Jild 1 (Hissa 1 o 2)",
+      "author_urdu": "علامہ ابی جعفر محمد بن جریر طبری رحمۃ اللہ علیہ (مترجمین: مولانا محمد اصغر مغل، مولانا اعجاز احمد صمدانی)",
+      "author_english": "Allama Abu Ja'far Muhammad ibn Jarir al-Tabari Rahmatullahi Alayh (Translators: Maulana Muhammad Asghar Mughal, Maulana Ijaz Ahmad Samdani)",
+      "honorific_status": "deceased",
+      "publisher": "دارالاشاعت، اردو بازار، ایم اے جناح روڈ، کراچی، پاکستان",
+      "category": "11_history_travel",
+      "subcategory": "تاریخ طبری مترجم اردو",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 665,
+      "text_pages_count": 663,
+      "blank_pages_count": 2,
+      "blank_pages": [
+        3,
+        341
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1616245,
+      "toc_count": 185,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1KtYjx53l1P2MAumhYqImP-HAqYg-dU6L/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 66779818,
+      "generated_at": "2027-01-01T13:33:30.445563+00:00",
+      "sample_pages": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "سلیس با محاورہ جدید ترجمہ\nاردو تاریخ طبری\nاردو ترجمہ\nتَارِیْخُ الْأُمَمِ وَالْمُلُوْک\nعَلّامَہ اَبِیْ جَعْفَر مَحَمَّد بِنْ جَرِیْر طَبَرِیْ\nدارالاشاعت\nاردو بازار ایم اے جناح روڈ کراچی پاکستان 2213768"
+        },
+        {
+          "page_number": 134,
+          "printed_page": 133,
+          "excerpt": "تاریخ طبری جلد اول، حصہ اول ۱۳۳ آدم علیہ السلام کا ذکر\nہے۔\nابن عباسؓ سے مروی ہے کہ جب نوح علیہ السلام کشتی سے نکلے تو انھوں نے آدم علیہ السلام کو بیت المقدس میں دفن فرمایا۔\nعلامہ طبری فرماتے ہیں کہ وفات جمعہ کے دن ہوئی اس کے متعلق ما قبل میں روایات گزر چکی ہیں"
+        },
+        {
+          "page_number": 333,
+          "printed_page": 332,
+          "excerpt": "تاریخ طبری جلد اول، حصہ اول  ۳۳۲  موسیٰ کا ذکر\n\nپھر سامری نے لوگوں کے لیے ایک بچھڑا نکالا جو محض ایک مجسمہ تھا اور اس میں اس بچھڑے کی سی آواز تھی۔\nپھر موسیٰ علیہ السلام سامری کی طرف متوجہ ہوئے اور اس سے کہا سامری تیرا کیا معاملہ ہے؟ اس نے جواب دیا کہ میں نے ای"
+        },
+        {
+          "page_number": 499,
+          "printed_page": 498,
+          "excerpt": "تاریخ طبری جلد اول حصہ دوم\n۴۹۸\nشمسون بزرگ کا ذکر\n\nبھی قوم پر نازل نہیں ہوا انھوں نے حبیب کی ایذا رسانی اور قتل کو جائز سمجھا تو فورا انھیں اس کی سزا مل گئی۔ اللہ تعالیٰ نے فرمایا:\nوما انزلنا على قومه من بعده من جند من السماء وما كنا منزلين،\nاور ہم نے اس قوم پر"
+        },
+        {
+          "page_number": 665,
+          "printed_page": 664,
+          "excerpt": "تاریخ طبری جلد اول حصہ دوم ۶۶۴ فارس، روم اور عرب بادشاہوں کا ذکر\n\nکی پیدائش تک (۳۶۹) بنتے ہیں اور عیسیٰ علیہ السلام کی پیدائش سے نبی اکرم ﷺ کی بعثت تک (۵۵۱) سال کا عرصہ ہے اور آپ ﷺ نے بعثت کے تیرہ سال بعد مدینے کی طرف ہجرت کی۔\nاس مدت کو ذیل کے طریقے سے سمجھنا "
+        }
+      ]
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-389-tareekh-e-tibri-vol-2",
+      "mjbz_id": "389",
+      "series": "تاریخ طبری مترجم اردو",
+      "vol_num": 2,
+      "title_urdu": "تاریخ طبری جلد دوم (حصہ اول و دوم — ولادت نبوی ﷺ تا ۲۰ھ)",
+      "title_english": "Tareekh-e-Tibri Vol. 2 (Parts 1 & 2 — Birth of the Prophet PBUH to 20 AH) — Urdu Translation of Tarikh al-Umam wal-Muluk",
+      "title_arabic": "تاريخ الطبري (تاريخ الأمم والملوك) المجلد الثاني",
+      "title_roman_urdu": "Tareekh-e-Tibri Jild 2 (Hissa 1 o 2)",
+      "author_urdu": "علامہ ابی جعفر محمد بن جریر طبری رحمۃ اللہ علیہ (مترجم: سید محمد ابراہیم ایم اے ندوی؛ تسہیل و عنوانات: مولانا محمد اصغر مغل)",
+      "author_english": "Allama Abu Ja'far Muhammad ibn Jarir al-Tabari Rahmatullahi Alayh (Translator: Syed Muhammad Ibrahim M.A. Nadwi; Editor: Maulana Muhammad Asghar Mughal)",
+      "honorific_status": "deceased",
+      "publisher": "دارالاشاعت، اردو بازار، ایم اے جناح روڈ، کراچی، پاکستان",
+      "category": "11_history_travel",
+      "subcategory": "تاریخ طبری مترجم اردو",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 841,
+      "text_pages_count": 839,
+      "blank_pages_count": 2,
+      "blank_pages": [
+        3,
+        453
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2149886,
+      "toc_count": 114,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1vEOWm_5yu06deWL3Lxrd6zVHg4XoGbYP/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 87734102,
+      "generated_at": "2027-01-01T14:01:40.614036+00:00",
+      "sample_pages": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "سلیس با محاورہ جدید ترجمہ\nاردو\nتاریخ طبری\nاردو ترجمہ\nتَارِيْخُ الْأُمَمِ وَالْمُلُوْكِ\nعَلَّامَه ابی جَعْفَر مَحَمَّد بْنِ جَرِيْر طَبَرِیْ\nدار الاشاعت\nاردو بازار، ایم اے جناح روڈ کراچی پاکستان 2213768"
+        },
+        {
+          "page_number": 169,
+          "printed_page": 168,
+          "excerpt": "تاریخ طبری جلد دوم، حصہ اول ۱۶۸ عہد رسالت ۲ھ، جنگ بدر\nسکے جبکہ رسول ﷺ اپنے مقام سے چلے چنانچہ رسول ﷺ دشمن سے پہلے پانی پر پہنچ جانے کے لئے جھپٹے اور قریب تر کنویں کے پاس آ کر ٹھہر گئے۔\n\nحباب بن المنذر کا رسول کریم ﷺ کو مشورہ\nحباب بن المنذر بن الجموح نے رسول ﷺ "
+        },
+        {
+          "page_number": 421,
+          "printed_page": 420,
+          "excerpt": "تاریخ طبری جلد دوم، حصہ اول ۴۲۰ عہدِ رسالت سیرت و صورت نبوی، اجمالی معلومات\nسے نکاح کر لیا ہے انھوں نے کہا تم نے یہ بری بات کی تو بہت غیور واقع ہوئی ہو اور رسولؐ اللہ کی متعدد بیویاں پہلے سے موجود ہیں۔ تم نباہ نہیں کر سکتیں جاؤ اور آپ سے معافی مانگ لو اس نے رس"
+        },
+        {
+          "page_number": 631,
+          "printed_page": 630,
+          "excerpt": "تاریخ طبری، جلد دوم، حصہ دوم ۶۳۰ عہدِ فاروقی ۱۳ھ ابو عبیدہ کی امارت میں دمشق پر حملہ\n\nاہلِ طبریہ\n\nجب اہل طبریہ کو اطلاع پہنچی تو انھوں نے ابوالاعور سے اس شرط پر صلح کر لی کہ ان کو شرحبیلؓ کی خدمت میں پہنچا دیا جائے۔ ابوالاعور نے ان کی درخواست کو منظور کر لیا۔ "
+        },
+        {
+          "page_number": 841,
+          "printed_page": 840,
+          "excerpt": "تاریخ طبری، جلد دوم، حصہ دوم ۸۴۰\nخدا کی قسم: یہ لشکر اسلام ایسا ایماندار ہے کہ اگر اہل بدر کی فضیلت پہلے سے متعین نہ ہوتی تو میں یہ کہتا کہ یہ لوگ اہل بدر کی سی فضیلت رکھتے ہیں۔ میں نے بہت سی اقوام کو دیکھا ان کے اندر حصول مال میں ضرور کچھ نہ کچھ خامیاں رہ گئی"
+        }
+      ]
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-390-tareekh-e-tibri-vol-3",
+      "mjbz_id": "390",
+      "series": "تاریخ طبری مترجم اردو",
+      "vol_num": 3,
+      "title_urdu": "تاریخ طبری جلد سوم (حصہ اول و دوم)",
+      "title_english": "Tarikh al-Tabari (Vol. 3, Parts 1-2)",
+      "title_arabic": "تاريخ الأمم والملوك (المجلد الثالث)",
+      "title_roman_urdu": "Tareekh-e-Tabari Jild Suwam",
+      "author_urdu": "علامہ ابی جعفر محمد بن جریر طبری رحمۃ اللہ علیہ",
+      "author_english": "Imam Abu Ja'far Muhammad ibn Jarir al-Tabari (RH)",
+      "honorific_status": "deceased",
+      "publisher": "",
+      "category": "11_history_travel",
+      "subcategory": "تاریخ طبری مترجم اردو",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 745,
+      "text_pages_count": 743,
+      "blank_pages_count": 2,
+      "blank_pages": [
+        3,
+        431
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1788837,
+      "toc_count": 73,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1DFHGs1fz4njJeKSeu0QU6bXH3j8D2UNz/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 70643252,
+      "generated_at": "2027-01-01T14:28:39.838189+00:00",
+      "sample_pages": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "سلیس با محاورہ جدید ترجمہ\nاردو تاریخ طبری\nاردو ترجمہ\nتَارِيْخُ الْاُمَمِ وَالْمُلُوْكِ\nعَلّامہ ابی جعفر محمد بن جریر طبری\nدارالاشاعت\nاردو بازار، ایم اے جناح روڈ، کراچی پاکستان 2213768"
+        },
+        {
+          "page_number": 150,
+          "printed_page": 149,
+          "excerpt": "تاریخ طبری جلد سوم، حصہ اول | ۱۴۹ | عہد فاروقی، ۲۱ھ، جنگ نہاوند\nنعمانؓ کا سنتِ نبوی ﷺ سے عشق\nدراصل حضرت نعمانؓ بن مقرنؓ جنگ کرنے میں اس مبارک گھڑی کا انتظار کر رہے تھے جو نبی اکرم ﷺ کو جہاد کا آغاز کرنے میں زیادہ پسند تھی اور یہ وقت زوال کے بعد کا تھا جبکہ سای"
+        },
+        {
+          "page_number": 373,
+          "printed_page": 372,
+          "excerpt": "تاریخ طبری جلد سوم، حصہ اول    ۳۷۲    عہدِ عثمانیؓ، ۳۵ھ، شر پسندوں کا آغاز\nاللہ عنہ کے پاس آئے اور کہا کیا آپ مروان سے مطمئن ہیں؟ وہ آپ کی عزت اور دین کو خراب کر کے ہی چھوڑے گا اس کے سامنے آپ ایک سواری کے اونٹ کی طرح ہیں کہ وہ جس طرف چاہتا ہے آپ کو ہنکاتا ہے۔ "
+        },
+        {
+          "page_number": 559,
+          "printed_page": 558,
+          "excerpt": "تاریخ طبری جلد سوم حصہ دوم | ۵۵۸ | ۳۵ھ، خلافتِ علیؓ، مصر کی امارت\n\nصرف ایک گاؤں خربتہ پر قیس بن سعد کا تسلط قائم نہ ہو سکا، دراصل انہوں نے حضرت عثمانؓ کی شہادت کو بہت اہم سمجھا اس گاؤں کا امیر خدلج کا ایک شخص تھا جس کا نام یزید بن الحارث تھا ان لوگوں نے قیس بن"
+        },
+        {
+          "page_number": 745,
+          "printed_page": 744,
+          "excerpt": "تاریخ طبری جلد سوم حصہ دوم\n۷۴۴\nامیر المؤمنین علیؓ کی شہادت\n\nآپ کو دیکھ کر ان میں سے ایک شخص نے کہا اے امیر المؤمنین میں نے یہ کپڑا اسے نو درہم میں فروخت کیا تھا اور یہ شرط لگائی تھی کہ یہ مجھے بے کار اور کٹے ہوئے درہم نہ دے، اب میں اس کے پاس یہ درہم لیکر آیا ک"
+        }
+      ]
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-391-tareekh-e-tibri-vol-4",
+      "mjbz_id": "391",
+      "series": "تاریخ طبری مترجم اردو",
+      "vol_num": 4,
+      "title_urdu": "تاریخ طبری جلد چہارم (حصہ اول و دوم)",
+      "title_english": "Tarikh al-Tabari (Vol. 4, Parts 1-2)",
+      "title_arabic": "تاريخ الأمم والملوك (المجلد الرابع)",
+      "title_roman_urdu": "Tareekh-e-Tabari Jild Chaharum",
+      "author_urdu": "علامہ ابی جعفر محمد بن جریر طبری رحمۃ اللہ علیہ",
+      "author_english": "Imam Abu Ja'far Muhammad ibn Jarir al-Tabari (RH)",
+      "honorific_status": "deceased",
+      "publisher": "",
+      "category": "11_history_travel",
+      "subcategory": "تاریخ طبری مترجم اردو",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 821,
+      "text_pages_count": 820,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        3
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 2032469,
+      "toc_count": 40,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1_-86JM6I7G8gd22dEq_MaSMIBqh5ZgfM/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 83900770,
+      "generated_at": "2027-01-01T14:54:39.290937+00:00",
+      "sample_pages": [
+        {
+          "page_number": 1,
+          "printed_page": null,
+          "excerpt": "سلیس بامحاورہ جدید ترجمہ\nاردو\nتاریخ طبری\nاردو ترجمہ\nتَارِیْخُ الْاُمَمِ وَالْمُلُوْکِ\nعَلَّامَہ اَبِی جَعْفَر مُحَمَّدِ بْنُ جَرِیْر طَبَرِی\nدارُ الاشَاعت\nاردو بازار ایم اے جناح روڈ کراچی پاکستان 2213768"
+        },
+        {
+          "page_number": 165,
+          "printed_page": 164,
+          "excerpt": "تاریخ طبری جلد چہارم، حصہ اول | ۱۶۴ | ۶۰ھ، وفات امیر معاویہؓ\nنے دنیا کی خواہش نہ کی۔ اور عثمانؓ نے دینا سے نفع اٹھایا اور دنیا نے ان سے۔ ہماری یہ حالت ہے کہ دنیا میں لتھڑ گئے۔ یہ کہہ کے کچھ پشیمان ہوئے پھر کہنے لگے واللہ یہ تو بادشاہی ہے کہ خدا نے ہم کو عطا کی"
+        },
+        {
+          "page_number": 411,
+          "printed_page": 410,
+          "excerpt": "تاریخ طبری جلد چہارم، حصہ اول | ۴۱۰ | ۶۶ھ، خلافت عبدالملک، قاتلین حسینؓ کا انجام\n\nجب بنی شیام سبیع کے احاطے میں پہنچے تو راستے کے منہ پر اعین الشاکری نے ان کا مقابلہ کیا۔ اور ابو الزبیری بن کریب نے اس پر حملہ کر کے زمین پر گرا دیا اور یہ دونوں احاطے میں داخل ہ"
+        },
+        {
+          "page_number": 616,
+          "printed_page": 615,
+          "excerpt": "تاریخ طبری جلد چہارم، حصہ دوم ۶۱۵ ۷۷ھ، خلافت عبدالملک، حجاج کے واقعات\n(ترجمہ) جو شہادت کو چھپائے گا تو ضرور اس کا دل گناہگار ہوگا۔\nصارم عدی کا بکیر کے مقابلے کے لئے نکلنا\nصارم عدی بن وتاد کا آزاد غلام جو اس روز اس کا علم بردار بھی تھا بکیر کے مقابلہ پر نکلا او"
+        },
+        {
+          "page_number": 821,
+          "printed_page": 820,
+          "excerpt": "تاریخ طبری جلد چہارم، حصہ دوم | ۸۲۰ | ۹۹ھ، سلیمان بن عبدالملک کی وفات\nولیس فیما علمتہ فیک عیب\nکان فی الناس غیر انک فان\n() تو بہترین دولت ہے، کاش تجھے بقا ہوتی۔ مگر مجبوری ہے کسی انسان کے لیے بقا دوام نہیں، جہاں تک مجھے علم ہے تجھ میں تو کوئی عیب نہیں جو اور لو"
+        }
+      ]
+    }
+  ]
+}

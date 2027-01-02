@@ -1,0 +1,56 @@
+{
+  "generated_at": "2027-01-02T04:32:29.412597+00:00",
+  "category_slug": "11_history_travel",
+  "totals": {
+    "books": 25,
+    "pages": 15044,
+    "text_pages": 15001,
+    "blank_pages": 10,
+    "blocked_pages": 15,
+    "chars": 44628823,
+    "toc_entries": 8075,
+    "webp_files": 15044,
+    "webp_bytes": 1792433060
+  },
+  "issues": {
+    "empty_unmarked_pages_books": 9
+  },
+  "issue_samples": [
+    {
+      "slug": "mj-364-tareekh-e-ibn-e-khallidoon-vol-1",
+      "issue": "empty_unmarked_pages:4"
+    },
+    {
+      "slug": "mj-365-tareekh-e-ibn-e-khallidoon-vol-2",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-366-tareekh-e-ibn-e-khallidoon-vol-3",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-367-tareekh-e-ibn-e-khallidoon-vol-4",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-368-tareekh-e-ibn-e-khallidoon-vol-5",
+      "issue": "empty_unmarked_pages:3"
+    },
+    {
+      "slug": "mj-369-tareekh-e-ibn-e-khallidoon-vol-6",
+      "issue": "empty_unmarked_pages:3"
+    },
+    {
+      "slug": "mj-370-tareekh-e-ibn-e-khallidoon-vol-7",
+      "issue": "empty_unmarked_pages:1"
+    },
+    {
+      "slug": "mj-371-tareekh-e-ibn-e-khallidoon-vol-8",
+      "issue": "empty_unmarked_pages:2"
+    },
+    {
+      "slug": "mj-5319-madina-k-tareekhi-maqamaat-ka-tasweeri-album",
+      "issue": "empty_unmarked_pages:2"
+    }
+  ]
+}
