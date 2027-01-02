@@ -1,0 +1,255 @@
+{
+  "batch_id": "KHATM_NUBUWWAT_BATCH_03_OF_03",
+  "hard_errors": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "hard_assert_pass": true,
+  "summary": {
+    "total_books": 12,
+    "complete_books": 9,
+    "partial_books": 3,
+    "total_pages": 6902,
+    "text_pages": 6858,
+    "blank_pages": 26,
+    "blocked_pages": 18,
+    "total_chars": 10802160,
+    "total_toc_entries": 997
+  },
+  "books": [
+    {
+      "slug": "mj-1448-tahreek-kn-1974-3",
+      "pages": 966,
+      "text_pages": 962,
+      "blank_pages": 4,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 1524335,
+      "toc_entries": 100,
+      "status": "complete",
+      "non_blank_empty_candidates": [
+        [
+          906,
+          -1.0
+        ],
+        [
+          950,
+          -1.0
+        ],
+        [
+          954,
+          -1.0
+        ],
+        [
+          956,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1398-tuhfa-e-qadyaniat-vol-1",
+      "pages": 720,
+      "text_pages": 704,
+      "blank_pages": 16,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 982349,
+      "toc_entries": 25,
+      "status": "complete",
+      "non_blank_empty_candidates": [
+        [
+          8,
+          -1.0
+        ],
+        [
+          50,
+          -1.0
+        ],
+        [
+          72,
+          -1.0
+        ],
+        [
+          120,
+          -1.0
+        ],
+        [
+          227,
+          -1.0
+        ],
+        [
+          285,
+          -1.0
+        ],
+        [
+          434,
+          -1.0
+        ],
+        [
+          456,
+          -1.0
+        ],
+        [
+          494,
+          -1.0
+        ],
+        [
+          504,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1399-tuhfa-e-qadyaniat-vol-2",
+      "pages": 468,
+      "text_pages": 463,
+      "blank_pages": 3,
+      "blocked_pages": 2,
+      "missing_pages": [],
+      "chars": 631017,
+      "toc_entries": 10,
+      "status": "partial_recovered",
+      "non_blank_empty_candidates": [
+        [
+          106,
+          -1.0
+        ],
+        [
+          132,
+          -1.0
+        ],
+        [
+          342,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1400-tuhfa-e-qadyaniat-vol-3",
+      "pages": 672,
+      "text_pages": 670,
+      "blank_pages": 2,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 826511,
+      "toc_entries": 200,
+      "status": "complete",
+      "non_blank_empty_candidates": [
+        [
+          354,
+          -1.0
+        ],
+        [
+          356,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1401-tuhfa-e-qadyaniat-vol-4",
+      "pages": 584,
+      "text_pages": 584,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 675174,
+      "toc_entries": 23,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1402-tuhfa-e-qadyaniat-vol-5",
+      "pages": 528,
+      "text_pages": 522,
+      "blank_pages": 0,
+      "blocked_pages": 6,
+      "missing_pages": [],
+      "chars": 642451,
+      "toc_entries": 49,
+      "status": "partial_recovered",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1403-tuhfa-e-qadyaniat-vol-6",
+      "pages": 455,
+      "text_pages": 455,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 598072,
+      "toc_entries": 35,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1479-qad-shubhat-1",
+      "pages": 208,
+      "text_pages": 208,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 361524,
+      "toc_entries": 183,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1480-qad-shubhat-2",
+      "pages": 416,
+      "text_pages": 405,
+      "blank_pages": 1,
+      "blocked_pages": 10,
+      "missing_pages": [],
+      "chars": 769891,
+      "toc_entries": 198,
+      "status": "partial_recovered",
+      "non_blank_empty_candidates": [
+        [
+          22,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1481-muqadma-bahawalpur-1",
+      "pages": 790,
+      "text_pages": 790,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 1558302,
+      "toc_entries": 42,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1482-muqadma-bahawalpur-2",
+      "pages": 494,
+      "text_pages": 494,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 1039149,
+      "toc_entries": 49,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1483-muqadma-bahawalpur-3",
+      "pages": 601,
+      "text_pages": 601,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 1193385,
+      "toc_entries": 83,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    }
+  ]
+}

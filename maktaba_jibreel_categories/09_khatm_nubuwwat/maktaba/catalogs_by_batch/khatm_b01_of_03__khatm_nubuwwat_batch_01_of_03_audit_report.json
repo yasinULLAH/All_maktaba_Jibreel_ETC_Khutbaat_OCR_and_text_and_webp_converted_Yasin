@@ -1,0 +1,432 @@
+{
+  "batch_id": "KHATM_NUBUWWAT_BATCH_01_OF_03",
+  "hard_errors": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "hard_assert_pass": true,
+  "summary": {
+    "total_books": 18,
+    "complete_books": 11,
+    "partial_books": 7,
+    "total_pages": 7332,
+    "text_pages": 7005,
+    "blank_pages": 66,
+    "blocked_pages": 261,
+    "total_chars": 12085104,
+    "total_toc_entries": 813
+  },
+  "books": [
+    {
+      "slug": "mj-1468-ahmedi-doston-tumhe-islam-bulata-hy",
+      "pages": 382,
+      "text_pages": 251,
+      "blank_pages": 5,
+      "blocked_pages": 126,
+      "missing_pages": [],
+      "chars": 401783,
+      "toc_entries": 9,
+      "status": "partial_recovered",
+      "non_blank_empty_candidates": [
+        [
+          6,
+          -1.0
+        ],
+        [
+          10,
+          -1.0
+        ],
+        [
+          12,
+          -1.0
+        ],
+        [
+          18,
+          -1.0
+        ],
+        [
+          94,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1472-iqbal-aur-qadiyaniat",
+      "pages": 344,
+      "text_pages": 331,
+      "blank_pages": 0,
+      "blocked_pages": 13,
+      "missing_pages": [],
+      "chars": 511415,
+      "toc_entries": 143,
+      "status": "partial_recovered",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1416-tahreek-kn-1953",
+      "pages": 911,
+      "text_pages": 891,
+      "blank_pages": 2,
+      "blocked_pages": 18,
+      "missing_pages": [],
+      "chars": 1790984,
+      "toc_entries": 41,
+      "status": "partial_recovered",
+      "non_blank_empty_candidates": [
+        [
+          14,
+          -1.0
+        ],
+        [
+          910,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1475-tafasaeer-quran-aur-marzai-shubhaat",
+      "pages": 328,
+      "text_pages": 300,
+      "blank_pages": 2,
+      "blocked_pages": 26,
+      "missing_pages": [],
+      "chars": 467361,
+      "toc_entries": 21,
+      "status": "partial_recovered",
+      "non_blank_empty_candidates": [
+        [
+          78,
+          -1.0
+        ],
+        [
+          197,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-2844-tauzih-ul-maraam-fi-nuzool-e-maseeh-a-s",
+      "pages": 96,
+      "text_pages": 96,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 130824,
+      "toc_entries": 16,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1473-jhootay-nabi",
+      "pages": 600,
+      "text_pages": 598,
+      "blank_pages": 2,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 1255780,
+      "toc_entries": 70,
+      "status": "complete",
+      "non_blank_empty_candidates": [
+        [
+          3,
+          -1.0
+        ],
+        [
+          8,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1500-khatm-e-nabowat",
+      "pages": 497,
+      "text_pages": 496,
+      "blank_pages": 1,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 734937,
+      "toc_entries": 44,
+      "status": "complete",
+      "non_blank_empty_candidates": [
+        [
+          41,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-2862-khatm-e-nubuwwat",
+      "pages": 46,
+      "text_pages": 46,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 85828,
+      "toc_entries": 25,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1446-amir-abdur-rahman-cheema",
+      "pages": 359,
+      "text_pages": 348,
+      "blank_pages": 1,
+      "blocked_pages": 10,
+      "missing_pages": [],
+      "chars": 553451,
+      "toc_entries": 77,
+      "status": "partial_recovered",
+      "non_blank_empty_candidates": [
+        [
+          10,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1414-adalti-faslay",
+      "pages": 533,
+      "text_pages": 522,
+      "blank_pages": 11,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 930894,
+      "toc_entries": 25,
+      "status": "complete",
+      "non_blank_empty_candidates": [
+        [
+          10,
+          -1.0
+        ],
+        [
+          60,
+          -1.0
+        ],
+        [
+          62,
+          -1.0
+        ],
+        [
+          77,
+          -1.0
+        ],
+        [
+          229,
+          -1.0
+        ],
+        [
+          271,
+          -1.0
+        ],
+        [
+          295,
+          -1.0
+        ],
+        [
+          369,
+          -1.0
+        ],
+        [
+          401,
+          -1.0
+        ],
+        [
+          526,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1445-allama-iqbal-aur-fitna-e-qadyaniat",
+      "pages": 701,
+      "text_pages": 643,
+      "blank_pages": 0,
+      "blocked_pages": 58,
+      "missing_pages": [],
+      "chars": 1183169,
+      "toc_entries": 85,
+      "status": "partial_recovered",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1470-fitna-qad-ko-pahchaniay",
+      "pages": 480,
+      "text_pages": 452,
+      "blank_pages": 28,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 618124,
+      "toc_entries": 25,
+      "status": "complete",
+      "non_blank_empty_candidates": [
+        [
+          14,
+          -1.0
+        ],
+        [
+          24,
+          -1.0
+        ],
+        [
+          64,
+          -1.0
+        ],
+        [
+          66,
+          -1.0
+        ],
+        [
+          88,
+          -1.0
+        ],
+        [
+          98,
+          -1.0
+        ],
+        [
+          109,
+          -1.0
+        ],
+        [
+          111,
+          -1.0
+        ],
+        [
+          199,
+          -1.0
+        ],
+        [
+          200,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1469-firaq-e-yaran",
+      "pages": 305,
+      "text_pages": 305,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 543430,
+      "toc_entries": 101,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-2910-quaid-e-qadiyan",
+      "pages": 60,
+      "text_pages": 60,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 81905,
+      "toc_entries": 4,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1474-qad-hamari-nazar-main",
+      "pages": 748,
+      "text_pages": 726,
+      "blank_pages": 12,
+      "blocked_pages": 10,
+      "missing_pages": [],
+      "chars": 1193189,
+      "toc_entries": 40,
+      "status": "partial_recovered",
+      "non_blank_empty_candidates": [
+        [
+          56,
+          -1.0
+        ],
+        [
+          78,
+          -1.0
+        ],
+        [
+          202,
+          -1.0
+        ],
+        [
+          222,
+          -1.0
+        ],
+        [
+          242,
+          -1.0
+        ],
+        [
+          318,
+          -1.0
+        ],
+        [
+          335,
+          -1.0
+        ],
+        [
+          440,
+          -1.0
+        ],
+        [
+          500,
+          -1.0
+        ],
+        [
+          544,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1415-qadiyaniat-sy-islam-tak",
+      "pages": 423,
+      "text_pages": 423,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 866267,
+      "toc_entries": 40,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    },
+    {
+      "slug": "mj-1471-hum-ny-qad-main-kya-daikha",
+      "pages": 207,
+      "text_pages": 205,
+      "blank_pages": 2,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 315858,
+      "toc_entries": 29,
+      "status": "complete",
+      "non_blank_empty_candidates": [
+        [
+          3,
+          -1.0
+        ],
+        [
+          4,
+          -1.0
+        ]
+      ]
+    },
+    {
+      "slug": "mj-1417-ahtesab-e-qadiyaninat-vol-01",
+      "pages": 312,
+      "text_pages": 312,
+      "blank_pages": 0,
+      "blocked_pages": 0,
+      "missing_pages": [],
+      "chars": 419905,
+      "toc_entries": 18,
+      "status": "complete",
+      "non_blank_empty_candidates": []
+    }
+  ]
+}
