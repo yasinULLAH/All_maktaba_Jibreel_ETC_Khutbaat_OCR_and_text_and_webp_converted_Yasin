@@ -1,0 +1,584 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "DUAS_WAZAIF_BATCH_01_OF_01",
+  "category_id": "13_duas_wazaif",
+  "category_urdu": "دعائیں وظائف و عملیات",
+  "category_english": "Duas, Adhkar & Wazaif",
+  "generated_at": "2027-01-01T10:51:26Z",
+  "summary": {
+    "total_books": 8,
+    "complete_books": 6,
+    "partial_recovered_books": 2,
+    "excluded_books": 0,
+    "deferred_disk_limit_books": 0,
+    "total_pages": 2838,
+    "transcribed_text_pages": 2710,
+    "verified_blank_pages": 1,
+    "blocked_copyright_filter_pages": 127,
+    "overall_recovery_rate_pct": 95.53,
+    "total_characters": 5145979,
+    "total_toc_entries": 4237
+  },
+  "books": [
+    {
+      "slug": "mj-400-al-hisn-ul-hasin",
+      "mjbz_id": "400",
+      "title_urdu": "الحصن الحصین مترجم انگلش",
+      "title_english": "Al-Hisnul Hasin (A Comprehensive Collection of Masnoon Duas Based on Al-Hisnul Hasin)",
+      "author_urdu": "علامہ امام محمد بن محمد الجزری رحمۃ اللہ علیہ (اردو ترجمہ: حضرت مولانا محمد ادریس میرٹھی رحمۃ اللہ علیہ؛ انگریزی ترجمہ: محمد رفیق ابن مولانا احمد ہتھورانی)",
+      "author_english": "Allamah Muhammad Al-Jazri Rahmatullahi Alayh (Urdu: Hadhrat Moulana Idris Mairathi Rahmatullahi Alayh; English: Muhammad Rafeeq Ibne Moulana Ahmed Hathurani)",
+      "honorific_status": "deceased",
+      "publisher": "Darul-Ishaat, Urdu Bazar Karachi-1 (First Edition 1993)",
+      "language": "en",
+      "direction": "ltr",
+      "page_count": 320,
+      "catalog_estimated_pages": 320,
+      "edition_mismatch": false,
+      "page_offset": 12,
+      "toc_count": 272,
+      "transcribed_pages": 320,
+      "blank_pages": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "recovery_rate_pct": 100.0,
+      "total_characters": 472067,
+      "webp_size_mb": 24.34,
+      "source_url": "https://drive.google.com/file/d/15sfybxIK3cbDrGp2n4j25V9MsBQOsrG4/view?usp=drivesdk",
+      "archive_path": "books/mj-400-al-hisn-ul-hasin",
+      "samples": [
+        {
+          "page_number": 1,
+          "image": "pages/page-0001.webp",
+          "excerpt": "الحصن الحصين  A COMPREHENSIVE COLLECTION OF MASNOON DUAS BASED ON AL-HISNUL HASIN By Allamah Muhammad Al-Jazri (RA)  URDO RENDERING BY: Hadhrat Moulana Idris Mairathi (RA) Former Lecturer in Hadeeth, Jamiatul Uloomil Islamiah, Allamah Binno"
+        },
+        {
+          "page_number": 81,
+          "image": "pages/page-0081.webp",
+          "excerpt": "ferred great favours upon me and gave me abundantly. All praises are due to Allah for all times. O Allah __ Sustainer of everything, Master of all things, Deity of all things! I seek protection against The Fire.  (12) Or recite this Dua:  ا"
+        },
+        {
+          "page_number": 161,
+          "image": "pages/page-0161.webp",
+          "excerpt": "Glory be to Him (Allah) who has brought this (vehicle etc) under our control though we were unable to control it. Surely, we are to return to our Lord.  (2) Thereafter, say thrice Alhamdulillah, thrice Allahu-Akbar and once La-ilaha Illalla"
+        },
+        {
+          "page_number": 240,
+          "image": "pages/page-0240.webp",
+          "excerpt": "CONDOLENCE OF THE ANGELS  When Rasoolullah (Sallallaahu-alayhi-wasallam) passed away, (then according to the Hadeeth), the angels expressed their sympathy to the Ahle Bait and Sahabah (RA) in the following words:  اَلسَّلَامُ عَلَيْكُمْ وَر"
+        },
+        {
+          "page_number": 320,
+          "image": "pages/page-0320.webp",
+          "excerpt": "PERMISSION TO RECITE AL-HISNUL HASIN  I hereby give permission to my children, Aboo Fath Muhammad, Aboo Bakr Ahmad, Abul Qaasim Alee, Abul Khair Muhammad, Faatimah, Aa’ishah, Salmaa and Khadeejah to recite Al-Hisnul Hasin and to relate from"
+        }
+      ]
+    },
+    {
+      "slug": "mj-401-hisn-e-haseen",
+      "mjbz_id": "401",
+      "title_urdu": "حصن حصین بترتیب جدید",
+      "title_english": "Hisn-e-Haseen Ba-Tarteeb-e-Jadeed",
+      "author_urdu": "امام محمد بن الجزری شافعی رحمۃ اللہ علیہ (باضافہ حواشی و فوائد: مولانا محمد ادریس رحمۃ اللہ علیہ)",
+      "author_english": "Imam Muhammad bin Al-Jazri Shafi'i Rahmatullahi Alayh (with marginal notes by Maulana Muhammad Idris Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "گابا سنز، اردو بازار ایم اے جناح روڈ کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 364,
+      "catalog_estimated_pages": 364,
+      "edition_mismatch": false,
+      "page_offset": 8,
+      "toc_count": 59,
+      "transcribed_pages": 364,
+      "blank_pages": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "recovery_rate_pct": 100.0,
+      "total_characters": 557152,
+      "webp_size_mb": 25.6,
+      "source_url": "https://drive.google.com/file/d/1QdzUlOEJKkJcRoz-AIrOXfk_Q_BSVIqJ/view?usp=drivesdk",
+      "archive_path": "books/mj-401-hisn-e-haseen",
+      "samples": [
+        {
+          "page_number": 1,
+          "image": "pages/page-0001.webp",
+          "excerpt": "حِصْنِ حَصِین بترتیب جدید سو کر اُٹھنے کے وقت سے لیکر سونے کے وقت تک تمام معمولاتِ زندگی اور پیدا ہونے سے پہلے سے لیکر مرنے کے بعد تک کے تمام حالات سے متعلّق رَسُولِ اللہ صلّی اللہ علیہِ وسَلّم سے منقول اَدعیہ و اَذکار اور ہدایات کا مُستند "
+        },
+        {
+          "page_number": 92,
+          "image": "pages/page-0092.webp",
+          "excerpt": "لے، میں دن کے آخر حصّہ تک تیرے لیے کفایت کروں گا تیری ساری مشکلیں آسان کر دونگا۔  دِن کی دُعائیں دن میں جب بھی موقعہ ہو یا فرصت ملے یہ دُعائیں پڑھے۔ ① سو مرتبہ یہ دُعا پڑھے:۔ لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهٗ لَا شَرِيْكَ لَهٗ، لَهُ الْمُل"
+        },
+        {
+          "page_number": 183,
+          "image": "pages/page-0183.webp",
+          "excerpt": "اَللّٰهُمَّ بَارِكْ لِيْ فِيْهِ وَاجْعَلْهُ طَوِيْلَ الْعُمْرِ كَثِيْرَ الرِّزْقِ ط (ابن ابی شیبہ موقوفاً علی ابن مسعود رض) ترجمہ : اے اللہ ! تو اس میں میرے لیے برکت عطا فرما اور اسکی عمر دراز اور رزق زیادہ فرمائے۔ ف ! حضرت عبداللہ بن مسعود"
+        },
+        {
+          "page_number": 273,
+          "image": "pages/page-0273.webp",
+          "excerpt": "(موجود) اور غائب (غیر موجود) آدمیوں کو بخش دے اسکو ایمان پر وفات دیجیو، اے اللہ تو ہمیں اس (پر صبر کرنے) کے اجر سے محروم نہ کیجیو اور اس (کی وفات) کے بعد ہمیں گمراہ نہ ہونے دیجیو۔ ۴ یا یہ دُعا پڑھے :- اَللّٰہُمَّ اَنْتَ رَبُّہَا وَاَنْتَ خَ"
+        },
+        {
+          "page_number": 364,
+          "image": "pages/page-0364.webp",
+          "excerpt": "شہریوں کے ہاتھ (بارگاہِ الٰہی میں) اُٹھے ہوئے ہیں۔ شہر کے گرد و نواح اور مضافات میں آگ لگا دی گئی ہے اور اکثر و بیشتر نواحی بستیوں کو تاخت و تاراج کر دیا گیا ہے۔ ہر شخص اپنے جان و مال اور اہل و عیال کی طرف سے خوف زدہ ہے، اپنے گناہوں اور شام"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2904-munajat-e-maqbool",
+      "mjbz_id": "2904",
+      "title_urdu": "مناجات مقبول",
+      "title_english": "Munajat-e-Maqbool",
+      "author_urdu": "حکیم الامت حضرت مولانا محمد اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Hakeem-ul-Ummat Hazrat Maulana Muhammad Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "Deeneislam.com digital edition",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 87,
+      "catalog_estimated_pages": 88,
+      "edition_mismatch": false,
+      "page_offset": -1,
+      "toc_count": 9,
+      "transcribed_pages": 87,
+      "blank_pages": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "recovery_rate_pct": 100.0,
+      "total_characters": 108572,
+      "webp_size_mb": 6.53,
+      "source_url": "https://drive.google.com/file/d/1g7Mw8oWkOJfMQfWDEDB31V-YFOqaRY3Y/view?usp=drivesdk",
+      "archive_path": "books/mj-2904-munajat-e-maqbool",
+      "samples": [
+        {
+          "page_number": 2,
+          "image": "pages/page-0002.webp",
+          "excerpt": "مناجاتِ مقبول  خطبہ  بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ ۝  نَحْمَدُكَ يَا خَيْرَ مَأْمُوْلٍ ۝ وَاَكْرَمَ مَسْئُوْلٍ ۝ عَلٰى مَا عَلَّمْتَنَا مِنَ الْمُنَاجَاةِ الْمَقْبُوْلِ ۝ مِنْ قُرُبَاتٍ عِنْدَ اللهِ وَصَلَوَاتِ الرَّسُوْلِ ۝ فَصَلِّ "
+        },
+        {
+          "page_number": 23,
+          "image": "pages/page-0023.webp",
+          "excerpt": "مناجاتِ مقبول | دوسری منزل بروز اتوار  زَيِّنَّا بِزِيْنَةِ الْاِيْمَانِ وَاجْعَلْنَا هُدَاةً مُّهْتَدِيْنَ ۝ (مستدرک عن عامر بن یاسرؓ) یا اللہ! بوسیلہ اپنے عالم الغیب ہونے کے اور مخلوق پر قادر ہونے کے، مجھے زندہ رکھ جب تک تیرے علم میں زندگ"
+        },
+        {
+          "page_number": 44,
+          "image": "pages/page-0044.webp",
+          "excerpt": "مناجاتِ مقبول | چوتھی منزل بروز منگل  التَّوْفِيْقَ لِمَحَابِّكَ مِنَ الْاَعْمَالِ وَصِدْقَ التَّوَكُّلِ عَلَيْكَ وَحُسْنَ الظَّنِّ بِكَ ۝ (کنز العمال۔ عن کعب بن عجرۃؓ و ابی ہریرہؓ) یا اللہ! تیرے ہی لئے ہر تعریف ہے شکر کے ساتھ، اور تیرا ہی "
+        },
+        {
+          "page_number": 66,
+          "image": "pages/page-0066.webp",
+          "excerpt": "مناجاتِ مقبول | چھٹی منزل بروز جمعرات  الْمَنْزِلُ السَّادِسُ يَوْمَ الْخَمِيْسِ چھٹی منزل بروز جُمعرات  بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ ۝  اَللّٰهُمَّ اِنِّيْ اَسْئَلُكَ بِمُحَمَّدٍ نَّبِيِّكَ وَاِبْرَاهِيْمَ خَلِيْلِكَ وَمُوْسٰى نَجِ"
+        },
+        {
+          "page_number": 87,
+          "image": "pages/page-0087.webp",
+          "excerpt": "مناجاتِ مقبول | ساتویں منزل بروز جمعہ  پھر اِن دُعاؤں کے ختم کے بعد کہے:۔ اِن دُعاؤں کو قبول فرما حضرت مولانا محمد اشرف علیؒ (مؤلفِ کتاب) اور مولوی عبدالواسع مرحوم (ناظمِ ترجمہ) اور مولوی حکیم محمد مصطفیٰ مرحوم (مترجمِ اوّل) اور محمد علی مر"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2903-munajat-e-maqbool-version-3",
+      "mjbz_id": "2903",
+      "title_urdu": "مناجات مقبول - ادارۃ الرشید",
+      "title_english": "Munajat-e-Maqbool (Idarat-ul-Rasheed Edition)",
+      "author_urdu": "حکیم الامت حضرت مولانا محمد اشرف علی تھانوی رحمۃ اللہ علیہ",
+      "author_english": "Hakeem-ul-Ummat Hazrat Maulana Muhammad Ashraf Ali Thanvi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ الرشید",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 159,
+      "catalog_estimated_pages": 160,
+      "edition_mismatch": false,
+      "page_offset": 0,
+      "toc_count": 60,
+      "transcribed_pages": 159,
+      "blank_pages": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "recovery_rate_pct": 100.0,
+      "total_characters": 143692,
+      "webp_size_mb": 13.9,
+      "source_url": "https://drive.google.com/file/d/1hE9zWrhWlCawb135ZZNjIPOtAJE4oDEw/view?usp=drivesdk",
+      "archive_path": "books/mj-2903-munajat-e-maqbool-version-3",
+      "samples": [
+        {
+          "page_number": 1,
+          "image": "pages/page-0001.webp",
+          "excerpt": "مُنَاجَاتِ مَقْبُول  تالیف حکیم الامت حضرت مولانا محمد اشرف علی تھانوی صاحب رحمۃ اللہ علیہ  ادارۃُ الرشید"
+        },
+        {
+          "page_number": 41,
+          "image": "pages/page-0041.webp",
+          "excerpt": "۱۲۸  جب میّت کو قبر میں اُتارے  بِسْمِ اللّٰهِ وَعَلٰى مِلَّةِ رَسُوْلِ اللّٰهِ ۝ خدائے تعالیٰ کے نام کے ساتھ اور رسول اللہ (صلی اللہ علیہ وسلم) کے طریق پر ۔  جب قبرستان میں جائے  اَلسَّلَامُ عَلَيْكُمْ يَا أَهْلَ الْقُبُوْرِ يَغْفِرُ اللّٰ"
+        },
+        {
+          "page_number": 80,
+          "image": "pages/page-0080.webp",
+          "excerpt": "المنزل الثانی | ۲۰ | یوم الاحد (اتوار)  مُّنِيْبًا ۝ رَبِّ تَقَبَّلْ تَوْبَتِيْ وَاغْسِلْ رجوع رہنے والا ۔   اے رب قبول کر میری توبہ اور دھو دے  حَوْبَتِيْ وَأَجِبْ دَعْوَتِيْ وَثَبِّتْ حُجَّتِيْ وَ میرے گناہ اور قبول کر میری دعا اور قائم ر"
+        },
+        {
+          "page_number": 119,
+          "image": "pages/page-0119.webp",
+          "excerpt": "الْمَنْزِلُ الرَّابِعُ ۵۹ يَوْمُ الثُّلَاثَاءِ (منگل)  رَحِيْمٌ وَّدُوْدٌ وَّاِنَّكَ تَفْعَلُ مَا تُرِيْدُ ܀ تو مہربان اور شفقت والا ہے اور تو کرسکتا ہے جو کچھ چاہے۔ اَللّٰهُمَّ اجْعَلْنَا هَادِيْنَ مُهْتَدِيْنَ غَيْرَ یا اللہ کردے ہمیں راہ"
+        },
+        {
+          "page_number": 159,
+          "image": "pages/page-0159.webp",
+          "excerpt": "الْمَنْزِلُ السَّابِعُ ۹۹ يَوْمُ الْجُمُعَةِ (جمعہ)  بِمَا رَزَقْتَنِیْ وَلَا تُذْهِبْ طَلَبِیْ اِلٰی شَیْءٍ اُس چیز پر جو تو نے مجھے دی اور نہ لے جا طلب میری کسی ایسی چیز کی طرف صَرَفْتَهُ عَنِّیْ ܀ اَللّٰهُمَّ اِنِّیْ اَسْتَجِيْرُكَ مِنْ "
+        }
+      ],
+      "notes": "Physical PDF pages are ordered lexicographically by printed page number (e.g., 10, 100..109, 11, 110..); TOC pdf_page entries map accurately to physical PDF indices."
+    },
+    {
+      "slug": "mj-2813-zikrullah-k-fazail",
+      "mjbz_id": "2813",
+      "title_urdu": "ذکر اللہ کے فضائل (اللہ کے ذکر کی اہمیت اور اصلاح نفس میں اس کی حیثیت)",
+      "title_english": "Zikrullah ke Fazail (The Virtues of Remembering Allah and Its Role in Self-Reformation)",
+      "author_urdu": "حضرت مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Hazrat Maulana Mufti Muhammad Taqi Usmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "بیت العلوم، لاہور",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 34,
+      "catalog_estimated_pages": 35,
+      "edition_mismatch": false,
+      "page_offset": 1,
+      "toc_count": 22,
+      "transcribed_pages": 34,
+      "blank_pages": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "recovery_rate_pct": 100.0,
+      "total_characters": 25598,
+      "webp_size_mb": 1.35,
+      "source_url": "https://deobandi-books.aislam.org/pdf/ZIKRULLAH_K_FAZAIL.PDF",
+      "archive_path": "books/mj-2813-zikrullah-k-fazail",
+      "samples": [
+        {
+          "page_number": 1,
+          "image": "pages/page-0001.webp",
+          "excerpt": "اصلاحی مواعظ ۱۶  ذِکْرُ اللہ کے فَضَائِل  اللہ کے ذکر کی اہمیت اور اصلاح نفس میں اس کی حیثیت  فقیہ العصر حضرت مولانا محمد تقی عثمانی صاحب مدظلہ  بیت العلوم ۲۰۔ نابھہ روڈ، پرانی انارکلی لاہور، فون: ۷۳۵۲۳۸۳"
+        },
+        {
+          "page_number": 9,
+          "image": "pages/page-0009.webp",
+          "excerpt": "۸  گزارنا بُری بات ہے، کیونکہ یہ راتیں ان کاموں کے لئے نہیں بلکہ عمل کرنے کے لئے ہیں، لہٰذا عشرہ اخیرہ کو ان مواقع میں استعمال کرنا ان اوقات کا صحیح استعمال نہیں ہے۔ یہ راتیں تو اس لئے ہیں کہ انسان گوشۂ تنہائی میں ہو اور اس کا رابطہ اپنے ما"
+        },
+        {
+          "page_number": 17,
+          "image": "pages/page-0017.webp",
+          "excerpt": "۱۶  شیخ کون بن سکتا ہے؟  ہمارے یہاں ایک صاحب شیخ طریقت کے نام سے مشہور ہیں، جن کے پیچھے اچھے خاصے لوگ ہوتے ہیں، انہوں نے لکھا ہے کہ جو شیخ اپنے مرید کو مسجد حرام میں نماز نہ پڑھوا سکے، وہ شیخ بننے کے لائق ہی نہیں یعنی اس کو کوئی ایسا مراقبہ"
+        },
+        {
+          "page_number": 26,
+          "image": "pages/page-0026.webp",
+          "excerpt": "۲۵  ہے جنہوں نے ہم کو اعتدال کے راستے کی تعلیم دی اور طریقوں میں جو چیزیں محض جائز تھیں ان چیزوں کو صرف جائز کے درجے میں رکھا۔ اصل مقصود یا مسنون قرار نہیں دیا اور جائز چیزوں کو بدعت بھی نہیں سمجھا۔ ہر بات کو اس کی حد پر رکھا۔  فکر سے انس ہ"
+        },
+        {
+          "page_number": 34,
+          "image": "pages/page-0034.webp",
+          "excerpt": "بیت العلوم کی خوبصورت اور معیاری مطبوعات  (ناشر کے ۹ کتابوں کے سرورق کی تصاویر) - خطباتِ بیت العلوم / ... - اتباع سنت کی برکت - طارق بن زیاد ... - قربانی اور ذوالحجہ کے فضائل و مسائل - طلبائے دین سے فکر انگیز خطاب - دینی مدارس ... - ... - م"
+        }
+      ]
+    },
+    {
+      "slug": "mj-403-zikrullah-k-fazail-o-masail",
+      "mjbz_id": "403",
+      "title_urdu": "ذکر اللہ کے فضائل و مسائل",
+      "title_english": "Zikrullah ke Fazail-o-Masail",
+      "author_urdu": "حضرت مولانا مفتی سید مختار الدین شاہ رحمۃ اللہ علیہ",
+      "author_english": "Hazrat Maulana Mufti Syed Mukhtaruddin Shah Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "دار الایمان، کربوغہ شریف",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 412,
+      "catalog_estimated_pages": 413,
+      "edition_mismatch": false,
+      "page_offset": 0,
+      "toc_count": 53,
+      "transcribed_pages": 412,
+      "blank_pages": 0,
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "recovery_rate_pct": 100.0,
+      "total_characters": 827654,
+      "webp_size_mb": 41.05,
+      "source_url": "https://deobandi-books.aislam.org/pdf/ZIKRULLAH_K_FAZAIL_O_MASAIL.pdf",
+      "archive_path": "books/mj-403-zikrullah-k-fazail-o-masail",
+      "samples": [
+        {
+          "page_number": 1,
+          "image": "pages/page-0001.webp",
+          "excerpt": "ذِکر اللہ جَلَّ جَلَالُہٗ کے فَضَائِل و مَسَائِل  تالیف حضرت مولانا سید مفتی مختار الدین صاحب مدظلہ کربوغہ شریف خلیفہ مجاز برکت العصر شیخ الحدیث حضرت اقدس مولانا محمد زکریا مہاجر مدنی نَوَّرَ اللہُ مَرْقَدَہٗ  دارالایمان DARUL-IMAAN"
+        },
+        {
+          "page_number": 104,
+          "image": "pages/page-0104.webp",
+          "excerpt": "ذکر اللہ کے فضائل و مسائل ذکرِ الٰہی کا بیان  حضرت عکرمہؓ جب کلام پاک پڑھنے کیلئے کھولا کرتے تھے تو بے ہوش ہو کر گر جاتے تھے اور زبان پر جاری ہو جاتا تھا هٰذَا کَلَامُ رَبِّیْ، هٰذَا کَلَامُ رَبِّیْ (یہ میرے رب کا کلام ہے۔ یہ میرے رب کا کلا"
+        },
+        {
+          "page_number": 207,
+          "image": "pages/page-0207.webp",
+          "excerpt": "ذکر اللہ کے فضائل و مسائل | ذکر کے اقسام اور ان کے احکام  خیر الفتاویٰ میں حضرت مفتی عبدالستار صاحب زید مجدھم کا ایک فتویٰ موجود ہے وہ یہ کہ جب مستفتی نے مساجد میں اجتماعی اور انفرادی طور پر معتدل جہر کے متعلق سوال کیا تو حضرت نے یوں جواب د"
+        },
+        {
+          "page_number": 309,
+          "image": "pages/page-0309.webp",
+          "excerpt": "ذکر اللہ کے فضائل و مسائل | ذکر کے اقسام اور ان کے احکام بیماروں، مسافروں اور دوسرے لوگوں کیلئے ان کے سامنے دُعائیں کیں، اگر صرف ان دُعاؤں کو جمع کیا جائے تو وہ بھی سینکڑوں کی تعداد کو پہنچ جائیں گی اور آپ ﷺ کی یہ ساری دُعائیں جہراً تھیں۔  "
+        },
+        {
+          "page_number": 412,
+          "image": "pages/page-0412.webp",
+          "excerpt": "ذکر اللہ کے فضائل و مسائل | باب مجالسِ ذکر اور ان کے فوائد دوسرے طریقے پر ذکر کرے تو وہ اس کو غلط قرار دیتے ہیں تو ایسی صورت میں کسی ایک طریقہ و صورت پر زور دے کر دوسرے طریقے و صورت کی تردید کرنا بدعت ہے کیونکہ شریعت نے جب کسی صورت کی نہ نف"
+        }
+      ],
+      "notes": "Author verified passed away 29 Dec 2025; honorific normalized from cover مدظلہ to رحمۃ اللہ علیہ / Rahmatullahi Alayh."
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-4811-tateerul-anaam-fi-tabeeril-manaam-khawab-aur-tabeer",
+      "mjbz_id": "4811",
+      "title_urdu": "تعطیر الانام فی تعبیر المنام ۔ خواب اور تعبیر",
+      "title_english": "Tateer-ul-Anaam fi Tabeer-il-Manaam (Khwab aur Tabeer)",
+      "author_urdu": "شیخ عبد الغنی ابن اسماعیل نابلسی رحمۃ اللہ علیہ",
+      "author_english": "Shaykh Abdul Ghani bin Ismail Al-Nabulsi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "ادارہ اسلامیات، لاہور۔کراچی",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 841,
+      "catalog_estimated_pages": 841,
+      "edition_mismatch": false,
+      "page_offset": 1,
+      "toc_count": 2366,
+      "transcribed_pages": 754,
+      "blank_pages": 1,
+      "blocked_pages_count": 86,
+      "blocked_pages": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        67,
+        68,
+        71,
+        72,
+        79,
+        80,
+        89,
+        90,
+        91,
+        92,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        107,
+        108,
+        138,
+        139,
+        142,
+        143,
+        144,
+        147,
+        183,
+        184,
+        185,
+        192,
+        193,
+        194,
+        196,
+        197,
+        213,
+        214,
+        215,
+        216,
+        239,
+        245,
+        246,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        402,
+        403,
+        404,
+        458,
+        461,
+        463,
+        500,
+        687,
+        742
+      ],
+      "recovery_rate_pct": 89.77,
+      "total_characters": 1813826,
+      "webp_size_mb": 100.89,
+      "source_url": "https://drive.google.com/file/d/1lkvJm4e6Ht46RFMrjInU4BKAC_lhaYCT/view?usp=drivesdk",
+      "archive_path": "partial_recovered/mj-4811-tateerul-anaam-fi-tabeeril-manaam-khawab-aur-tabeer",
+      "samples": [
+        {
+          "page_number": 1,
+          "image": "pages/page-0001.webp",
+          "excerpt": "خوابوں اور ان کی تعبیرات پر اردو زبان میں جامع ترین کتاب جسے ایک نامور معبّر نے تحریر کیا ہے متفرق خواب، ان میں پیش آنے والی متفرق صورتیں اور ان کا ہماری جیتی جاگتی زندگی سے ربط و تعلق۔ ایک نادر و نایاب عربی کتاب کا پہلی بار مکمل اردو ترجمہ"
+        },
+        {
+          "page_number": 247,
+          "image": "pages/page-0247.webp",
+          "excerpt": "تعطیر الانام   ۲۴۶   باب الخاء  باسی حرام کام میں مبتلا ہوں گے مثلاً زکوٰۃ ادا نہ کرنا، مال ضائع کرنا، لشکر کا شراب نوش ہونا اور علم سے دور ہونا، دشمنوں کا اجتماع کرنا یا برائیوں کا حکم دینا اور اچھائیوں سے روکنا۔  خمس الغنیمہ (مالِ غنیمت ک"
+        },
+        {
+          "page_number": 459,
+          "image": "pages/page-0459.webp",
+          "excerpt": "تعطیر الانام | ۴۵۸ | باب الشین بڑھاپے میں ذلت اُٹھائے گا۔ (۲۱) اگر دائیں حصے کے بال جھڑے ہیں تو دلیل ہے کہ اس کے اقرباء میں سے مرد اس کو تکلیف پہنچائے گا۔ (۲۲) اگر بائیں جانب کے بال گرے ہیں تو دلیل ہے کہ اپنے اقرباء میں سے کسی عورت سے تکلیف"
+        },
+        {
+          "page_number": 651,
+          "image": "pages/page-0651.webp",
+          "excerpt": "تعطیر الانام | ۶۵۰ | باب القاف قنفذ (چوہا) اس کی تعبیر تنگ دل اور غصیلا، ڈانٹ ڈپٹ کرنے والا اور کم رحم، جلدی غصہ ہونے والا آدمی ہے۔ خواب میں چوہا دیکھنا، ساز، دھوکا بازی، جاسوسی چھپانے اور شر اور اسلحہ کی صفائی پر دلالت کرتا ہے۔ قمل (جوں) ("
+        },
+        {
+          "page_number": 841,
+          "image": "pages/page-0841.webp",
+          "excerpt": "تعطیر الانام | ۸۴۰ | خاتمہ بطلانِ عبادت کی علامت ہے اور ان کے علاوہ کے لئے فتنے کی دلیل ہے۔ اسی طرح لوگوں کی عادات و اعتقاد کے اختلاف سے بھی تعبیریں بدل جاتی ہیں چنانچہ سبز لوبیا صابئین کے لئے مالِ حرام و تکلیف کی دلیل ہے اس لئے کہ ان کے نز"
+        }
+      ]
+    },
+    {
+      "slug": "mj-3157-tabeerur-roya-urdu",
+      "mjbz_id": "3157",
+      "title_urdu": "تعبیر الرؤیا کلاں (خواب نامہ کبیر اردو ترجمہ کامل التعبیر)",
+      "title_english": "Tabeer-ur-Roya Kalan (Khwabnama Kabeer Urdu Translation of Kamil-ut-Tabeer)",
+      "author_urdu": "علامہ ابن سیرین رحمۃ اللہ علیہ (مترجم: مولانا ابو القاسم رفیق دلاوری رحمۃ اللہ علیہ)",
+      "author_english": "Allamah Ibn Sirin Rahmatullahi Alayh (Translator: Maulana Abul Qasim Rafeeq Dilawari Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "مشتاق بک کارنر، اردو بازار لاہور (ستمبر 1995ء)",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 621,
+      "catalog_estimated_pages": 1918,
+      "edition_mismatch": true,
+      "page_offset": 1,
+      "toc_count": 1396,
+      "transcribed_pages": 580,
+      "blank_pages": 0,
+      "blocked_pages_count": 41,
+      "blocked_pages": [
+        107,
+        115,
+        159,
+        175,
+        180,
+        181,
+        186,
+        198,
+        199,
+        202,
+        203,
+        219,
+        224,
+        228,
+        282,
+        285,
+        298,
+        310,
+        350,
+        366,
+        408,
+        410,
+        463,
+        490,
+        504,
+        514,
+        525,
+        529,
+        530,
+        532,
+        537,
+        543,
+        547,
+        548,
+        563,
+        577,
+        580,
+        598,
+        601,
+        602,
+        618
+      ],
+      "recovery_rate_pct": 93.4,
+      "total_characters": 1197418,
+      "webp_size_mb": 62.0,
+      "source_url": "https://drive.google.com/file/d/1G2kdA0aHONlUsWtb11zQMqtOyOurbRHU/view?usp=drivesdk",
+      "archive_path": "partial_recovered/mj-3157-tabeerur-roya-urdu",
+      "samples": [
+        {
+          "page_number": 1,
+          "image": "pages/page-0001.webp",
+          "excerpt": "خواب نامہ کبیر اُردو ترجمہ کامل التعبیر  تَعْبِیْرُ الرُّؤْیَا کلاں  خواب اور اُس کی تعبیر کے متعلق جامع کتاب  مشہور معبّر علّامہ ابنِ سِیرِین مترجم مولانا ابوالقاسم دلاوری  مشتاق بُک کارنر اُردو بازار لاہور"
+        },
+        {
+          "page_number": 148,
+          "image": "pages/page-0148.webp",
+          "excerpt": "147 اور اگر دیکھے کہ وہ چاندی کا بت ہے تو کسی خواہش مند عورت کے ساتھ خواہش نفسانی سے تقرب کرے گا۔ اور اگر دیکھے کہ سونے کا بت ہے تو دلیل ہے کہ اس کا میلان مکروہ کام اور مال جمع کرنے کی طرف ہوگا۔ اور اگر دیکھے کہ وہ بت لوہے یا تانبے یا رانگ "
+        },
+        {
+          "page_number": 308,
+          "image": "pages/page-0308.webp",
+          "excerpt": "307  رُباب (ایک ساز ہے)  رُباب ایک مشہور ساز کا نام ہے۔ حضرت ابن سیرین رحمۃ اللہ علیہ نے فرمایا ہے کہ خواب میں رباب کا دیکھنا بے ہودہ بات، کھیل اور جھوٹ بولنے پر دلیل ہے۔ اگر خواب میں دیکھے کہ باجا بجاتا ہے۔ دلیل ہے کہ جھوٹ بولے گا اور کسی "
+        },
+        {
+          "page_number": 458,
+          "image": "pages/page-0458.webp",
+          "excerpt": "457 دیا ہے۔ دلیل ہے کہ جس کام میں ہے قائم رہے گا۔ اور اگر کوئی کہے کہ دیگ کو پھرا تاکہ نہ جلے۔ مطلب یہ ہے کہ احتیاط رکھ۔ اور اگر اس کو کہیں کہ روٹی توڑ۔ یعنی بھائیوں کو خوش رکھ۔ اور اگر کوئی گیہوں بیچنے کو کہے۔ یعنی روٹی مانگتا ہے اور اگر ک"
+        },
+        {
+          "page_number": 621,
+          "image": "pages/page-0621.webp",
+          "excerpt": "620 کے ساتھ صحبت و ملاقات کرے۔ اور اگر دیکھے کہ چیتا اس سے بھاگ گیا تو دلیل یہ ہے کہ دشمن اس سے بھاگ جائے۔ اور اگر دیکھے کہ چیتے بہت سے اس کے مطیع تھے۔ تو دلیل یہ ہے کہ دشمن اس کے خراب اور ذلیل ہوں۔ حضرت جابر مغربی رحمۃ اللہ کہتے ہیں کہ اگر"
+        }
+      ],
+      "notes": "Verified complete single-volume 621-page edition ending at printed page 620 with colophon (catalog estimate 1,918 pages reflects a different edition)."
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

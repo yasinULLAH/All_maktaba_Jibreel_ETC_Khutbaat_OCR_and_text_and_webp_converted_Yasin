@@ -1,0 +1,45 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "DUAS_WAZAIF_BATCH_01_OF_01",
+  "category_id": "13_duas_wazaif",
+  "category_urdu": "دعائیں وظائف و عملیات",
+  "category_english": "Duas, Adhkar & Wazaif",
+  "generated_at": "2027-01-01T10:51:26Z",
+  "complete_slugs": [
+    "mj-400-al-hisn-ul-hasin",
+    "mj-401-hisn-e-haseen",
+    "mj-2904-munajat-e-maqbool",
+    "mj-2903-munajat-e-maqbool-version-3",
+    "mj-2813-zikrullah-k-fazail",
+    "mj-403-zikrullah-k-fazail-o-masail"
+  ],
+  "partial_recovered_slugs": [
+    "mj-4811-tateerul-anaam-fi-tabeeril-manaam-khawab-aur-tabeer",
+    "mj-3157-tabeerur-roya-urdu"
+  ],
+  "excluded_slugs": [],
+  "deferred_disk_limit_slugs": [],
+  "totals": {
+    "total_books": 8,
+    "complete_books": 6,
+    "partial_recovered_books": 2,
+    "excluded_books": 0,
+    "deferred_disk_limit_books": 0,
+    "total_pages": 2838,
+    "transcribed_text_pages": 2710,
+    "verified_blank_pages": 1,
+    "blocked_copyright_filter_pages": 127,
+    "overall_recovery_rate_pct": 95.53,
+    "total_characters": 5145979,
+    "total_toc_entries": 4237
+  },
+  "deliverables": [
+    "books_duas_wazaif_batch_01_of_01_text_and_json.zip",
+    "books_duas_wazaif_batch_01_of_01_webps_part1.zip",
+    "duas_wazaif_batch_01_of_01_catalog.json",
+    "duas_wazaif_batch_01_of_01_toc.json",
+    "cover_thumbs.json",
+    "account_manifest.json",
+    "audit_report.json"
+  ]
+}
