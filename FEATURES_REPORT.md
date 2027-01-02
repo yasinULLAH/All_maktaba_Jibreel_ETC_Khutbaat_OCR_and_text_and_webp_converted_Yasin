@@ -97,7 +97,7 @@
 | | OCR track books / pages | 2,266 / 794,823 |
 | | OCR prompt files | 119 |
 | | Categories | 16 |
-| | Prompts clean / extracted | 57/119 clean (59/119 extracted) across 14 categories |
+| | Prompts clean / extracted | 74/119 clean (76/119 extracted) across 15/16 categories |
 
 ---
 
@@ -105,8 +105,8 @@
 
 - **`results/` is 100% empty** (all 14 clean + 5 partially corrupt ZIPs deleted after extracting every CRC-clean entry); exact remaining gaps are tracked in `reports/missing_and_corrupt_gaps.json` for the final gap-fill pass.
 - 24 books missing some/all page scans (10 in `wave03_account_4`, 9 in `wave03_account_3`, 4 `kaleed-e-masnavi`, 1 `malfoozat-e-hakeem-ul-ummat-vol-30`).
-- Maktaba Jibreel completed/near-complete: **P1** `03_fiqh_usul` (11/11), `04_fatawa` (10/10), `07_hadith` (4/4), `02_quran_tafsir` (8/9 clean), `05_seerah` (6/7 clean); **P2** `08_adab_language` (4/4), `09_khatm_nubuwwat` (3/3), `10_arabic_books` (2/2), `11_history_travel` (2/3), `12_islahi_remaining` (3/3), `13_duas_wazaif` (1/1), `14_contemporary` (1/1), `15_aqeedah_kalam` (1/1), `16_lughat_dictionaries` (Track 1 + 3).
-- Remaining: P2 `11_history_travel` (B03), P3 (`06_periodicals` 10, `01_dars_nizami` 49), 15 categories' Track 1 Unicode extraction, and all Track 1 PDF WebP rendering (`1,292` books with PDFs).
+- Maktaba Jibreel completed/near-complete: **P1** `03_fiqh_usul` (11/11), `04_fatawa` (10/10), `07_hadith` (4/4), `02_quran_tafsir` (8/9 clean), `05_seerah` (6/7 clean); **P2 — ALL 19/19 COMPLETE** (`08_adab_language` 4/4, `09_khatm_nubuwwat` 3/3, `10_arabic_books` 2/2, `11_history_travel` 3/3, `12_islahi_remaining` 3/3, `13_duas_wazaif` 1/1, `14_contemporary` 1/1, `15_aqeedah_kalam` 1/1, `16_lughat_dictionaries` Track 1 + 3); **P3** `01_dars_nizami` (16/49).
+- Remaining: P3 (`01_dars_nizami` 33 left, `06_periodicals` 10), 2 P1 corrupt-chunk fixes, 15 categories' Track 1 Unicode extraction, and all Track 1 PDF WebP rendering (`1,292` books with PDFs).
 - Per-category SQLite+FTS5 databases and a unified category switcher in `app.py`.
 - Synonym-driven query expansion in live search.
 - Further metadata polish (author dedup, series titles, TOC completeness).

@@ -61,12 +61,12 @@ Execute **P1 → P2 → P3** for Track 3 Gemini prompts (Track 1 local Unicode e
 | **P2** | `13_duas_wazaif` | دعائیں وظائف و عملیات | 21 | 13 (9 / 4) | 1,609 | 8 (8) | 4,139 | **1** | [ ] | [ ] | [x] 1/1 |
 | **P2** | `10_arabic_books` | الكتب العربية | 329 | 311 (216 / 95) | 169,870 | 18 (18) | 10,202 | **2** | [ ] | [ ] | [x] 2/2 |
 | **P2** | `12_islahi_remaining` | اصلاحی کتب (non-Khutbat) | 127 | 50 (50 / 0) | 8,657 | 77 (77) | 15,748 | **3** | [ ] | [ ] | [x] 3/3 |
-| **P2** | `11_history_travel` | تاریخ جغرافیہ و ممالک | 57 | 22 (19 / 3) | 7,406 | 35 (35) | 20,310 | **3** | [ ] | [ ] | [~] 2/3 (B01, B02) |
+| **P2** | `11_history_travel` | تاریخ جغرافیہ و ممالک | 57 | 22 (19 / 3) | 7,406 | 35 (35) | 20,310 | **3** | [ ] | [ ] | [x] 3/3 |
 | **P2** | `09_khatm_nubuwwat` | ختم نبوت | 134 | 90 (58 / 32) | 41,533 | 44 (44) | 22,659 | **3** | [ ] | [ ] | [x] 3/3 |
 | **P2** | `08_adab_language` | زبان و ادب | 53 | 20 (15 / 5) | 5,434 | 33 (33) | 24,271 | **4** | [ ] | [ ] | [x] 4/4 |
 | **P3** | `06_periodicals` | رسائل جرائد مجلات اخبارات | 1,234 | 758 (293 / 465) | 41,444 | 476 (475) | 32,880 | **10** | [ ] | [ ] | [ ] 0/10 |
-| **P3** | `01_dars_nizami` | درس نظامی | 1,075 | 156 (143 / 13) | 154,552 | 919 (919) | 361,737 | **49** | [ ] | [ ] | [ ] 0/49 |
-| **ALL** | **16 categories** | **Total Non-Khutbat** | **4,430** | **2,164 (1,292 / 872)** | **921,242** | **2,266 (2,265)** | **794,823** | **119** | **1/16** | **0/16** | **57/119 clean (59 extracted)** |
+| **P3** | `01_dars_nizami` | درس نظامی | 1,075 | 156 (143 / 13) | 154,552 | 919 (919) | 361,737 | **49** | [ ] | [ ] | [~] 16/49 |
+| **ALL** | **16 categories** | **Total Non-Khutbat** | **4,430** | **2,164 (1,292 / 872)** | **921,242** | **2,266 (2,265)** | **794,823** | **119** | **1/16** | **0/16** | **74/119 clean (76 extracted)** |
 
 **Wave Totals:**
 - **P1 (Core Islamic):** **41 prompts** (`02_quran_tafsir` + `07_hadith` + `05_seerah` + `04_fatawa` + `03_fiqh_usul`)
@@ -233,7 +233,8 @@ When categories are completed (either individually or all together):
 - [x] Extract & audit `08_adab_language` (ALL 4/4 batches; `31` books + `2` `partial_recovered`, `23,125p`, `60.76M` chars, `1,968` TOC, `24,271` WebPs / `3.25 GiB`)
 - [x] Extract & audit `09_khatm_nubuwwat` (ALL 3/3 batches; `30` books + `14` `partial_recovered`, `15,004p`, `24.60M` chars, `1,551` TOC, `22,617` WebPs / `1.89 GiB`)
 - [x] Extract & audit `10_arabic_books` (ALL 2/2 batches; `15` books + `3` `partial_recovered`, `9,068p`, `12.58M` chars, `805` TOC, `10,202` WebPs / `0.72 GiB`)
-- [x] Extract & audit `11_history_travel` Batches 01 & 02 (`25` books, `15,044p`, `44.63M` chars, `8,075` TOC, `15,044` WebPs / `1.67 GiB`; B03 remaining)
+- [x] Extract & audit `11_history_travel` (ALL 3/3 batches — **ALL 19/19 P2 DONE!**; `35` books, `20,308p`, `55.68M` chars, `8,348` TOC, `20,308` WebPs / `2.08 GiB`)
+- [x] Extract & audit `01_dars_nizami` Batches `01`–`16` of `49` (`188` books + `50` `partial_recovered`, `87,373p`, `180.93M` chars, `34,388` TOC, `3,399` blocked, `117,414` WebPs in `books/` / `14.74 GiB` + `3,658` partial)
 - [x] Extract & audit `13_duas_wazaif` (ALL 1/1 batch; `6` books + `2` `partial_recovered`, `1,376p` complete, `2.13M` chars, `475` TOC, `issues={}`, `2,838` total WebPs)
 - [x] Extract & audit `14_contemporary` (ALL 1/1 batch; `7` books, `3,485p`, `6.04M` chars, `325` TOC, `issues={}`, `3,485` WebPs / `0.28 GiB`)
 - [x] Extract & audit `12_islahi_remaining` (ALL 3/3 batches; `72` books, `14,158p`, `22.02M` chars, `4,871` TOC; `missing_some_webps: 2`)
@@ -243,8 +244,8 @@ When categories are completed (either individually or all together):
 - [ ] Run `extract_local_unicode.py --all` for the remaining 15 categories (**2,159** books)
 - [ ] Download Google Drive PDFs locally & run `download_and_render_webps.py` for Track 1 (**1,292** PDFs)
 - [ ] Fix remaining P1 corrupt chunks (`02_quran_tafsir` B05, `05_seerah` B04) → extract → audit → clean `results/`
-- [ ] Execute remaining P2 Gemini OCR prompt (`11_history_travel` B03) → extract → audit → clean `results/`
-- [ ] Execute P3 Gemini OCR prompts (**59** prompts: `06_periodicals` 10, `01_dars_nizami` 49) → extract → audit → clean `results/`
+- [x] Execute ALL **19/19 P2** Gemini OCR prompts (complete 2027-01-02)
+- [ ] Execute remaining P3 Gemini OCR prompts (`01_dars_nizami` 33 left, `06_periodicals` 10) → extract → audit → clean `results/`
 - [ ] Build unified SQLite+FTS5 DB & hook into `app.py`
 - [ ] Publish big artifacts (`db/maktaba.sqlite`, ZIPs, page WebP archives) via GitHub Releases (`curl.exe` for `>150 MB` assets)
 

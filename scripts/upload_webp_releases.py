@@ -138,6 +138,15 @@ RELEASES = [
         "held_batches": {},
     },
     {
+        "tag": "mj-11-history-travel-webps",
+        "title": "Maktaba Jibreel WebPs — 11_history_travel (3/3 Complete, 35 Books)",
+        "notes": "Complete page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/11_history_travel/maktaba/books/<slug>/pages/page-XXXX.webp) for all 3/3 batches of 11_history_travel (35 books, 20,308 WebPs, ~2.08 GiB, ~426 MiB timeout-safe parts).",
+        "source_type": "maktaba_jibreel_category",
+        "category_slug": "11_history_travel",
+        "batches": [("mj_11_history_travel", 5)],
+        "held_batches": {},
+    },
+    {
         "tag": "mj-13-duas-wazaif-webps",
         "title": "Maktaba Jibreel WebPs — 13_duas_wazaif (1/1 Complete, 6 Books + 2 Partial Recovered)",
         "notes": "Complete page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/13_duas_wazaif/maktaba/books|partial_recovered/<slug>/pages/page-XXXX.webp) for 13_duas_wazaif (8 dirs, 2,838 WebPs).",

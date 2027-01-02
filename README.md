@@ -451,7 +451,8 @@ Source (read-only): `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books
 
 **Execution:** P1 (41 prompts) → P2 (19 prompts) → P3 (59 prompts). Track 1 local extraction can be run for all categories anytime.
 
-**Completed / Extracted so far (2027-01-02 — 57/119 prompts clean, 59/119 extracted):**
+**Completed / Extracted so far (2027-01-02 — 74/119 prompts clean, 76/119 extracted):**
+- **`01_dars_nizami` (16/49 — B01..B16):** 188 books + 50 `partial_recovered`, 87,373p, 180.93M chars, 34,388 TOC, 3,399 blocked (`117,414` WebPs in `books/` / `14.74 GiB` + `3,658` partial).
 - **`02_quran_tafsir` (8/9 clean; B05 2 bad chunks):** 103 books, 54,069p, 120.06M chars, 12,673 TOC, 0 text errors.
 - **`03_fiqh_usul` (11/11 COMPLETE):** 196 books, 67,178p, 120.12M chars, 34,055 TOC, 0 text errors, 0 missing WebPs/TOC, 0 blocked (`mj-03-fiqh-usul-webps` released).
 - **`04_fatawa` (10/10 COMPLETE):** 113 books, 62,875p, 113.92M chars, 18,135 TOC, 0 text errors, 0 missing WebPs/TOC (`mj-04-fatawa-webps` released).
@@ -460,7 +461,7 @@ Source (read-only): `C:\phpserver\www\Maktaba Jibreel Andriod Version With Books
 - **`08_adab_language` (4/4 COMPLETE):** 31 books + 2 `partial_recovered`, 23,125p, 60.76M chars, 1,968 TOC (`mj-08-adab-language-webps` released).
 - **`09_khatm_nubuwwat` (3/3 COMPLETE):** 30 books + 14 `partial_recovered`, 15,004p, 24.60M chars, 1,551 TOC (`mj-09-khatm-nubuwwat-webps` released).
 - **`10_arabic_books` (2/2 COMPLETE):** 15 books + 3 `partial_recovered`, 9,068p, 12.58M chars, 805 TOC (`mj-10-arabic-books-webps` released).
-- **`11_history_travel` (2/3 — B01 & B02 complete):** 25 books, 15,044p, 44.63M chars, 8,075 TOC, 15,044 WebPs (`1.67 GiB`).
+- **`11_history_travel` (3/3 COMPLETE — ALL 19/19 P2 DONE!):** 35 books, 20,308p, 55.68M chars, 8,348 TOC, 20,308 WebPs (`2.08 GiB`).
 - **`12_islahi_remaining` (3/3 COMPLETE):** 72 books, 14,158p, 22.02M chars, 4,871 TOC, 0 text errors (`missing_some_webps: 2`).
 - **`13_duas_wazaif` (1/1 COMPLETE):** 6 books + 2 `partial_recovered`, 1,376p complete, 2.13M chars, 475 TOC, `issues={}` (`mj-13-duas-wazaif-webps` released).
 - **`14_contemporary` (1/1 COMPLETE):** 7 books, 3,485p, 6.04M chars, 325 TOC, `issues={}` (`mj-14-contemporary-webps` released).
@@ -533,7 +534,7 @@ Never modify or delete these read-only external sources: `C:\phpserver\www\PeerZ
 
 - **Work in progress:** more books arrive in batches; numbers will grow.
 - **Pending:** 24 books missing some/all page scans (all caused by the 4 corrupt main-Maktaba download chunks in `results/`); `remain_acc5c` has 3 books missing TOC.
-- **Maktaba Jibreel:** 57/119 prompts clean (59/119 extracted) across 14 categories; P1 is 39/41 clean (only 2 corrupt-chunk fixes), P2 is 18/19 complete (only `11_history_travel` B03 left), P3 (`06_periodicals` 10, `01_dars_nizami` 49), 15 categories' Track 1 Unicode extraction, and all Track 1 PDF WebP rendering still pending.
+- **Maktaba Jibreel:** 74/119 prompts clean (76/119 extracted) across 15/16 categories; **P2 is 19/19 COMPLETE**, P1 is 39/41 clean (only 2 corrupt-chunk fixes), P3 is 16/59 (`01_dars_nizami` 16/49, `06_periodicals` 0/10); 15 categories' Track 1 Unicode extraction and all Track 1 PDF WebP rendering still pending.
 - **Single-user local app:** no login, no user roles, no write operations from the UI, no cloud sync, no mobile app.
 - **Search synonyms** (`synonym_groups`/`synonym_terms`) are stored in DB but not yet applied at query time.
 - **No unified category switcher** in `app.py` yet (planned).
@@ -982,7 +983,8 @@ python app.py
 
 **ترتیبِ عمل:** P1 (41 پرامپٹ) → P2 (19) → P3 (59)۔ ٹریک 1 لوکل نکاسی کسی بھی وقت تمام موضوعات کے لیے چلائی جا سکتی ہے۔
 
-**اب تک مکمل / نکلے ہوئے (2 جنوری 2027 — 57/119 صاف، 59/119 نکلے ہوئے):**
+**اب تک مکمل / نکلے ہوئے (2 جنوری 2027 — 74/119 صاف، 76/119 نکلے ہوئے):**
+- **`01_dars_nizami` (16/49 — B01..B16):** 188 کتابیں + 50 جزوی، 87,373 صفحات، 180.93M حروف، 34,388 فہرست اندراجات (`117,414` تصاویر / `14.74 GiB`)۔
 - **`02_quran_tafsir` (8/9 صاف؛ B05 2 خراب حصے):** 103 کتابیں، 54,069 صفحات، 120.06M حروف، 12,673 فہرست اندراجات، 0 متن خامیاں۔
 - **`03_fiqh_usul` (11/11 مکمل):** 196 کتابیں، 67,178 صفحات، 120.12M حروف، 34,055 فہرست اندراجات، 0 خامیاں۔
 - **`04_fatawa` (10/10 مکمل):** 113 کتابیں، 62,875 صفحات، 113.92M حروف، 18,135 فہرست اندراجات، 0 خامیاں۔
@@ -991,7 +993,7 @@ python app.py
 - **`08_adab_language` (4/4 مکمل):** 31 کتابیں + 2 جزوی، 23,125 صفحات، 60.76M حروف، 1,968 فہرست اندراجات (`24,271` تصاویر / `3.25 GiB`)۔
 - **`09_khatm_nubuwwat` (3/3 مکمل):** 30 کتابیں + 14 جزوی، 15,004 صفحات، 24.60M حروف، 1,551 فہرست اندراجات (`22,617` تصاویر / `1.89 GiB`)۔
 - **`10_arabic_books` (2/2 مکمل):** 15 کتابیں + 3 جزوی، 9,068 صفحات، 12.58M حروف، 805 فہرست اندراجات (`10,202` تصاویر / `0.72 GiB`)۔
-- **`11_history_travel` (2/3 — B01/B02 مکمل):** 25 کتابیں، 15,044 صفحات، 44.63M حروف، 8,075 فہرست اندراجات (`15,044` تصاویر / `1.67 GiB`)۔
+- **`11_history_travel` (3/3 مکمل — تمام 19/19 P2 مکمل!):** 35 کتابیں، 20,308 صفحات، 55.68M حروف، 8,348 فہرست اندراجات (`20,308` تصاویر / `2.08 GiB`)۔
 - **`12_islahi_remaining` (3/3 مکمل):** 72 کتابیں، 14,158 صفحات، 22.02M حروف، 4,871 فہرست اندراجات، 0 متن خامیاں۔
 - **`13_duas_wazaif` (1/1 مکمل):** 6 کتابیں + 2 جزوی، 1,376 صفحات، 2.13M حروف، 475 فہرست اندراجات (`issues={}`)۔
 - **`14_contemporary` (1/1 مکمل):** 7 کتابیں، 3,485 صفحات، 6.04M حروف، 325 فہرست اندراجات (`issues={}`)۔
@@ -1064,7 +1066,7 @@ python app.py
 
 - **زیرِ تعمیر:** مزید کتابیں بیچ در بیچ آ رہی ہیں؛ اعداد بڑھیں گے۔
 - **باقی:** 24 کتابوں کے اسکین ادھورے یا کم ہیں (سب `results/` میں موجود 4 خراب ڈاؤن لوڈ حصوں کی وجہ سے)؛ `remain_acc5c` میں 3 کتابوں کی فہرست نہیں۔
-- **مکتبہ جبرئیل:** 14 موضوعات میں 57/119 پرامپٹ صاف (59/119 نکلے ہوئے)؛ P1 39/41 صاف، P2 18/19 مکمل (صرف `11_history_travel` B03 باقی)، P3 (`06_periodicals` 10، `01_dars_nizami` 49)، 15 موضوعات کا ٹریک 1 متن، اور تمام PDF تصاویر باقی ہیں۔
+- **مکتبہ جبرئیل:** 15/16 موضوعات میں 74/119 پرامپٹ صاف (76/119 نکلے ہوئے)؛ **P2 تمام 19/19 مکمل**، P1 39/41 صاف، P3 16/59 (`01_dars_nizami` 16/49، `06_periodicals` 0/10)، 15 موضوعات کا ٹریک 1 متن، اور تمام PDF تصاویر باقی ہیں۔
 - **واحد صارف کی لوکل ایپ:** لاگ اِن نہیں، کردار نہیں، ایپ سے کوئی تبدیلی نہیں، کلاؤڈ سنک نہیں، موبائل ایپ نہیں۔
 - **مترادف الفاظ** ڈیٹابیس میں محفوظ ہیں مگر تلاش میں ابھی استعمال نہیں ہوتے۔
 - **`app.py` میں موضوع تبدیل کرنے کا بٹن** ابھی نہیں (منصوبہ)۔

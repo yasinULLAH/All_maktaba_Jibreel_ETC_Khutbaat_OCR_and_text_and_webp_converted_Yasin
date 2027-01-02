@@ -927,16 +927,22 @@
       "note": "Both Track 3 OCR books complete; 5 Track 1 local Unicode books await PDF->WebP rendering"
     },
     "11_history_travel": {
-      "status": "partial_batch_03_pending",
-      "dirs_with_webps": 25,
-      "webps": 15044,
-      "gib": 1.67,
-      "note": "Batches 01 & 02 complete (25 books, 15,044 WebPs); awaiting Batch 03/03"
+      "status": "ready_to_release",
+      "dirs_with_webps": 35,
+      "webps": 20308,
+      "gib": 2.08,
+      "note": "ALL 3/3 batches complete (35 books, 20,308 WebPs; ALL 19/19 P2 DONE); 5 parts @ ~426 MiB (mj-11-history-travel-webps)"
     },
-    "remaining_2_p3_categories": {
+    "01_dars_nizami": {
+      "status": "in_progress_16_of_49",
+      "dirs_with_webps": 232,
+      "webps": 121072,
+      "gib": 14.74,
+      "note": "Batches 01-16/49 extracted (188 complete books + 50 partial_recovered); 33 batches remaining before release"
+    },
+    "remaining_1_p3_category": {
       "status": "pending_ocr_and_track1",
       "categories": [
-        "01_dars_nizami",
         "06_periodicals"
       ]
     }
