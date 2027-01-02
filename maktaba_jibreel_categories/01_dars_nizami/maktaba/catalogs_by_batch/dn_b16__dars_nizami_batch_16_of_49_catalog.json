@@ -1,0 +1,551 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "DARS_NIZAMI_BATCH_16_OF_49",
+  "generated_at": "2027-01-02T09:16:05Z",
+  "books_count": 2,
+  "partial_recovered_count": 9,
+  "excluded_count": 0,
+  "books": [
+    {
+      "slug": "mj-1984-naf-ul-muslim",
+      "mjbz_id": "1984",
+      "series": null,
+      "vol_num": null,
+      "title_urdu": "نفع المسلم فی شرح صحیح مسلم",
+      "title_english": "Naf' al-Muslim fi Sharh Sahih Muslim",
+      "title_arabic": "نفع المسلم في شرح صحيح مسلم",
+      "title_roman_urdu": "Naf-ul-Muslim fi Sharh Sahih Muslim",
+      "author_urdu": "حضرت مولانا اکرام علی صاحب بھاگلپوری (مرتب: حضرت مولانا محمد انعام الحق قاسمی سیتامڑھی حفظہ اللہ)",
+      "author_english": "Maulana Ikram Ali Bhagalpuri (Compiled by Maulana Muhammad Inam-ul-Haq Qasmi Sitamarhi Hafizahullah)",
+      "honorific_status": "living",
+      "publisher": "زم زم پبلشرز، کراچی (مئی ۲۰۱۲ء)",
+      "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 545,
+      "text_pages_count": 545,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1423401,
+      "toc_count": 128,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1w6bhBVJNhCl72szlYKFl2Tjm-x1j-E0u/view",
+      "total_webp_bytes": 85763392,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "نفع المُسلم\nشرح\nصَحِیح مُسلِم\nافادات\nحضرت مولانا اِکرام علی صاحب بھاگلپوری\nشیخ الحدیث جامعہ تعلیم الدین ڈابھیل، گجرات\nمرتب\nحضرت مولانا محمد انعام الحق قاسمی سیتا مڑھی\nاستاذ دارالعلوم عالی پور گجرات\nزم"
+        },
+        {
+          "page": 110,
+          "excerpt": "نفع المُسلم | ۱۰۹ | شرح صحیح المسلم جلد اوّل\n{حدیث} حدثنا ابوبکر بنُ ابی شیبۃَ وَ زُہَیرُ بنُ حَربٍ ۔۔۔۔۔۔ عن ابی ہُریرةَ قال: کان رسولُ اللّٰہ صلّی اللّٰہ علیہ وسلّم یوماً بارزاً لِلنّاسِ فأتاہُ رجلٌ"
+        },
+        {
+          "page": 219,
+          "excerpt": "نفع المسلم\t۲۱۸\tشرح صحیح المسلم جلد اول\nکی تصریح ہے اور حقیقت ایمان سے مراد کمال ایمان ہے، لا نفی کمال کے لئے کلامِ عرب میں بکثرت استعمال ہوتا ہے، جیسے لا شجاع إلا زید، اسی طرح لا صلوٰۃ لجار المسجد الا"
+        },
+        {
+          "page": 328,
+          "excerpt": "نفع المُسلم\t۳۲۷\tشرح صحیح المسلم جلد اوّل\nکرو، ارشاد ہے، وحآجّه قومہ، حضرت ابراہیمؑ کی قوم نے ان سے حجت کی، قال اتحآجونی فی الله وقد ہدان، الله\nکے معاملہ میں جھگڑتے ہو، حالانکہ اس نے مجھے ہدایت دی ہے، "
+        },
+        {
+          "page": 437,
+          "excerpt": "نفع المُسلم | ۴۳۶ | شرح صحیح المسلم جلد اوّل\nنمودار ہوئے، ان کے بارے میں حضرت جبرئیل علیہ السلام نے قسم کھا کر فرمایا، کہ یہ وہ فرشتہ ہیں جن کو میں نے زندگی میں پہلی بار دیکھا، حالانکہ مخلوق میں میرا "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1332-musnad-imam-ahmad-bin-hambal-vol-13",
+      "mjbz_id": "1332",
+      "series": "musnad-imam-ahmad-bin-hambal",
+      "vol_num": 13,
+      "title_urdu": "مسند امام احمد بن حنبل رحمۃ اللہ علیہ (مترجم) جلد سیزدہم (فہرست)",
+      "title_english": "Musnad Imam Ahmad ibn Hanbal (Urdu Translation) Vol. 13 (Index)",
+      "title_arabic": "مسند الإمام أحمد بن حنبل (المجلد الثالث عشر - الفهارس)",
+      "title_roman_urdu": "Musnad Imam Ahmad bin Hanbal (Mutarjam) Jild 13 (Fihrist)",
+      "author_urdu": "امام احمد بن حنبل رحمۃ اللہ علیہ (مترجم: مولانا محمد ظفر اقبال)",
+      "author_english": "Imam Ahmad ibn Hanbal Rahmatullahi Alayh (Trans. Maulana Muhammad Zafar Iqbal)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ رحمانیہ، لاہور",
+      "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 590,
+      "text_pages_count": 589,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 996722,
+      "toc_count": 22,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1dTiBWr2lgIjiac3TwZ1_UfkXjenMoOzD/view",
+      "total_webp_bytes": 36263926,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "فہرست\nمُسند امام احمد بن حنبل (مترجم)\nرحمۃ اللہ علیہ\nجلد سیزدہم\nمؤلف: حَضْرَتْ اِمَامْ اَحْمَدْ بِنْ حَنْبَلْ رحمۃ اللہ علیہ (المتوفی ۲۴۱ھ)\nمُتَرْجِم: مولانا محمد ظفر اقبال\nمکتبہ رحمانیہ\nاقرأ سنٹر، غز"
+        },
+        {
+          "page": 119,
+          "excerpt": "فهرس الأطراف | ١١٨ | حرف الكاف\n\nكان رسول الله ﷺ يصلي العصر | عائشة | ٢٥٠٦١ - ٢٦١٥٤ - ٢٦٢٠٤\nكان رسول الله ﷺ يصلي على الخمرة | عبد الله بن عمر | ٥٧٣٣\nكان رسول الله ﷺ يصلي على الخمرة | ابن عباس | ٢٩٤٢\nكا"
+        },
+        {
+          "page": 236,
+          "excerpt": "فهرس الأطراف\t٢٣٥\tحرف اللام\nلقد رأيتني بين يدي رسول اللّٰه ﷺ\tعائشة\t٢٥١٧١ - ٢٥٤٦٠\nلقد رأيتني سابع سبعة مع إخوتي\tسويد\t١٥٧٩٤\nلقد رأيتني سابع سبعة مع رسول اللّٰه ﷺ\tعتبة بن غزوان\t١٧٧١٧ - ١٧٧١٨ - ٢٠٨٨٥ - ٢٠٨"
+        },
+        {
+          "page": 353,
+          "excerpt": "فهرس الأطراف ٣٥٢ حرف الميم\nمن قام إذا استقلت الشمس | عقبة بن عامر | ١٢١\nمن قام بخطبة لا يلتمس | بشير بن عقربة | ١٦١٧٠\nمن قام برجل مسلم مِقام | المستورد | ١٨١٧٤\nمن قام رمضان إيماناً واحتساباً | أبو هري"
+        },
+        {
+          "page": 470,
+          "excerpt": "فهرس شيوخ الإمام أحمد | ٤٦٩\n\nـ حُجَين بن المُثنى اليماميُّ، أبو عُمر، نزيل بغداد، خراسانيُّ الأصل:\n٦٩٤ - ٧٠٠ - ٨٠٤ - ٨٠٥ - ١٦٢٢ - ١٧٩٦ - ١٨٢٣ - ٢١٨٧ - ٢٦٦٥ - ٢٧٣٤ - ٣٥٣١ - ٣٧٩٦ -\n٣٧٩٧ - ٥٦٩٩ - ٥٧٢٩ - "
+        }
+      ]
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-1982-muatta-imam-malik",
+      "mjbz_id": "1982",
+      "series": null,
+      "vol_num": null,
+      "title_urdu": "مؤطا امام مالک رحمۃ اللہ علیہ (مترجم)",
+      "title_english": "Muwatta Imam Malik (Urdu Translation)",
+      "title_arabic": "الموطأ للإمام مالك بن أنس",
+      "title_roman_urdu": "Muwatta Imam Malik (Mutarjam)",
+      "author_urdu": "امام مالک بن انس رحمۃ اللہ علیہ (مترجم: علامہ وحید الزماں رحمۃ اللہ علیہ)",
+      "author_english": "Imam Malik ibn Anas Rahmatullahi Alayh (Trans. Allama Waheed-uz-Zaman Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ رحمانیہ، لاہور",
+      "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 669,
+      "text_pages_count": 659,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 10,
+      "text_char_count": 1948583,
+      "toc_count": 310,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1J5Inxg78WbP-gxox7J_43InIzwlNi_L_/view",
+      "total_webp_bytes": 96259176,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "حضرت امام مالک کا مرتب کردہ احادیث نبوی کا سب سے قدیم و بیش بہا مجموعہ\nمؤطا امام مالک علیہ الرحمۃ\nتالیف\nالشیخ الجلیل مالک بن انس\nالمتوفی (۱۷۹ھ)\nمترجم\nحضرت علامہ وحید الزمان رحمۃ اللہ تعالیٰ\nمکتبہ رحما"
+        },
+        {
+          "page": 132,
+          "excerpt": "مؤطا امام مالک مترجم | 131 | كِتَابُ قَصْرِ الصَّلٰوةِ فِي السَّفَرِ\n\nبِالسَّحُورِ. (اخرجه البخاري)\nکھانا)۔\n\nف : زرقانی نے کہا کہ یہ امر اتفاقی ہے مگر اس کے مقام میں اختلاف ہے کوئی موضع معروف نہیں ہے "
+        },
+        {
+          "page": 263,
+          "excerpt": "مؤطا امام مالک مترجم   262   كِتَابُ الْحَجّ\n(۵۸) عَنْ عُرْوَۃَ بْنِ الزُّبَیْرِ اَنَّ رَسُوْلَ اللّٰہِ ﷺ لَمْ يَعْتَمِرْ اِلَّا ثَلٰثًا اِحْدٰھُنَّ فِیْ شَوَّالٍ وَّاثْنَتَیْنِ فِیْ ذِی الْقَعْدَۃِ.\n"
+        },
+        {
+          "page": 394,
+          "excerpt": "مؤطا امام مالک مترجم | 393 | کِتَابُ الطَّلَاقِ\nیَقُوْلُ فِیْ وَلَدِ الْمُلَاعِنَةِ وَوَلَدِ الزِّنَا اَنَّهُ اِذَا مَاتَ وَرِثَتْ اُمُّهُ حَقَّهَا فِیْ کِتَابِ اللّٰهِ وَاِخْوَتُهُ لِاُمِّهِ حُقُوْقَ"
+        },
+        {
+          "page": 535,
+          "excerpt": "مؤطا امام مالک مترجم | 534 | کِتَابُ الرَّهْنِ\nلِعُمَرَ بْنِ الْخَطَّابِ فَقِيلَ لَهُ إِنَّ فُلَانًا يَمُوتُ أَفَيُوصِي فَقَالَ فَلْيُوصِ قَالَ يَحْيَى بْنُ سَعِيدٍ قَالَ أَبُو بَكْرٍ وَكَانَ الْغُلَا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2079-tuhfa-tul-munim-vol-1",
+      "mjbz_id": "2079",
+      "series": "tuhfa-tul-munim",
+      "vol_num": 1,
+      "title_urdu": "تحفۃ المنعم شرح صحیح مسلم (جلد اول)",
+      "title_english": "Tuhfat al-Mun'im Sharh Sahih Muslim (Vol. 1)",
+      "title_arabic": "تحفة المنعم شرح صحيح مسلم (المجلد الأول)",
+      "title_roman_urdu": "Tuhfat-ul-Mun'im Sharh Sahih Muslim (Jild 1)",
+      "author_urdu": "حضرت مولانا فضل محمد صاحب یوسف زئی حفظہ اللہ",
+      "author_english": "Maulana Fazl Muhammad Yusufzai Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "مکتبہ اویس القرنی، کراچی (ستمبر ۲۰۱۲ء)",
+      "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 721,
+      "text_pages_count": 661,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 60,
+      "text_char_count": 1563679,
+      "toc_count": 152,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1_UHCQ6o558TJmyHAiG5F2yd5ItpwPXBt/view",
+      "total_webp_bytes": 89009354,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "تُحْفَةُ الْمُنْعِمِ\nاُردُو شَرح\nصَحِیحِ مُسْلِم\nتالیف\nحضرت مولانا فضل محمد صاحب یوسف زئی دامت برکاتہم\nاُسْتَاذُ الْحَدِیْث جَامِعَۃُ الْعُلُوْمِ الْاِسْلَامِیَّہ عَلَّامَہ بَنُوْرِی ٹَاؤُنْ کَرَاچِی\n"
+        },
+        {
+          "page": 133,
+          "excerpt": "تحفۃ المنعم شرح صحیح مسلم جلد ۱ | ۱۳۲ | حدیث گھڑنے پر وعید\nبَابُ تَغْلِيْظِ الْكَذِبِ عَلٰى رَسُوْلِ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ\nحدیث گھڑنے کی وعید شدید\n۲۔ وَحَدَّثَنَا اَبُوْ بَكْرِ بْن"
+        },
+        {
+          "page": 265,
+          "excerpt": "تحفة المنعم شرح صحیح مسلم جلد ۱ | ۲۶۴ | شرح حدیثِ جبرئیل\nایک جگہ ایسی بھی ہونی چاہئے جہاں صفتِ قہر وغضب کا ظہور ہو اور وہ جگہ دوزخ ہے۔ تو جنت اور دوزخ کا وجود، ابرار و اشرار کا وجود، خیر اور شر کا وجو"
+        },
+        {
+          "page": 427,
+          "excerpt": "تحفۃ المنعم شرح صحیح مسلم جلد۱ | ۴۲۶ | گناہ کبیرہ پر کفر کا اطلاق\n۳۔ یہ حکم زجراً وتوبیخاً تغلیظاً وتشدیداً وتہدیداً ہے۔\n”وانا سمعته“ سائل نے جو سوال کیا تھا اس کو معلوم نہیں تھا کہ حضرت ابو بکرہؓ کو "
+        },
+        {
+          "page": 569,
+          "excerpt": "تحفة المنعم شرح صحیح مسلم جلد 1\n۵۶۸\nدو اجر کے مستحق لوگ\nنماز دس کے قائم مقام ہے تو اسکی نماز بیس کے قائم مقام ہوگی۔\nتیسرا جواب\nیہ ہے کہ یہ ثواب صرف ان اعمال پر ملتا ہے کہ جس میں عمل کا ٹکراؤ ہو مثلاً "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1999-sahih-muslim-shareef-mutarjim-vol-3-4",
+      "mjbz_id": "1999",
+      "series": "sahih-muslim-shareef-mutarjim-waheed-uz-zaman",
+      "vol_num": 3,
+      "title_urdu": "صحیح مسلم شریف مترجم (جلد سوم و چہارم)",
+      "title_english": "Sahih Muslim Shareef Urdu Translation (Vol. 3-4)",
+      "title_arabic": "صحيح مسلم مترجم (المجلد الثالث والرابع)",
+      "title_roman_urdu": "Sahih Muslim Shareef Mutarjam (Jild 3-4)",
+      "author_urdu": "امام مسلم بن حجاج قشیری رحمۃ اللہ علیہ (مترجم: علامہ وحید الزماں رحمۃ اللہ علیہ)",
+      "author_english": "Imam Muslim ibn al-Hajjaj al-Qushayri Rahmatullahi Alayh (Trans. Allama Waheed-uz-Zaman Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "اسلامی کتب خانہ",
+      "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 721,
+      "text_pages_count": 633,
+      "blank_pages_count": 3,
+      "blocked_pages_count": 85,
+      "text_char_count": 1940951,
+      "toc_count": 384,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1WsxNgueaYd382RoWk7bHOmf9Cc3MJO1f/view",
+      "total_webp_bytes": 106819538,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "وَمَا آتَاكُمُ الرَّسُوْلُ فَخُذُوْهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوْا\nرسول اللہ جو کچھ تم کو دیں اس کو لے لو اور جس سے منع فرمائیں اس سے باز آجاؤ\nصحیح مسلم شریف مترجم\nمَعَ شرح نووی (مختصر)\nسوم، چہ"
+        },
+        {
+          "page": 149,
+          "excerpt": "صحیح مسلم مع شرح نووی ﴿٣﴾ ١٤٨ كِتَابُ الصِّیَامِ\nوَيُفْطِرُ حَتّٰى يُقَالَ قَدْ أَفْطَرَ قَدْ أَفْطَرَ.\nتھے کہ لوگ کہتے خوب افطار کیا، خوب افطار کیا، خوب افطار کیا۔\nتشریح: ان حدیثوں سے کئی باتیں معلوم"
+        },
+        {
+          "page": 299,
+          "excerpt": "صحیح مسلم مع شرح نووی ﴿۳﴾ | ۲۹۸ | كِتَابُ الْحَجِّ\nعَنْهُمَا قَالَ كُنَّا مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي غَدَاةِ عَرَفَةَ فَمِنَّا الْمُكَبِّرُ وَمِنَّا الْمُهَلِّلُ فَأَمَ"
+        },
+        {
+          "page": 446,
+          "excerpt": "صحیح مسلم مع شرح نووی ﴿۴﴾ | ۶۱ | کِتَابُ الرَّضَاعِ\n\n۳۵۷۴: عَنِ الزُّهْرِيِّ بِهٰذَا الْإِسْنَادِ جَاءَ أَفْلَحُ أَخُوْ أَبِي الْقُعَيْسِ يَسْتَأْذِنُ عَلَيْهَا بِنَحْوِ حَدِيْثِهِمْ وَفِيْهِ فَإِنَّه"
+        },
+        {
+          "page": 592,
+          "excerpt": "صحیح مسلم مع شرح نووی ۴ | ۲۰۷ | کِتَابُ الْمُسَاقَاةِ......\n۴۰۹۰: عَنِ ابْنِ عَبَّاسٍ رَضِيَ اللهُ تَعَالَى عَنْهُمَا عَنْ أُسَامَةَ بْنِ زَيْدٍ أَنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2000-sahih-muslim-shareef-mutarjim-vol-5-6",
+      "mjbz_id": "2000",
+      "series": "sahih-muslim-shareef-mutarjim-waheed-uz-zaman",
+      "vol_num": 5,
+      "title_urdu": "صحیح مسلم شریف مترجم (جلد پنجم و ششم)",
+      "title_english": "Sahih Muslim Shareef Urdu Translation (Vol. 5-6)",
+      "title_arabic": "صحيح مسلم مترجم (المجلد الخامس والسادس)",
+      "title_roman_urdu": "Sahih Muslim Shareef Mutarjam (Jild 5-6)",
+      "author_urdu": "امام مسلم بن حجاج قشیری رحمۃ اللہ علیہ (مترجم: علامہ وحید الزماں رحمۃ اللہ علیہ)",
+      "author_english": "Imam Muslim ibn al-Hajjaj al-Qushayri Rahmatullahi Alayh (Trans. Allama Waheed-uz-Zaman Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "اسلامی کتب خانہ",
+      "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 905,
+      "text_pages_count": 684,
+      "blank_pages_count": 3,
+      "blocked_pages_count": 218,
+      "text_char_count": 2042645,
+      "toc_count": 497,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/16kMORQ1vrtq-Lov9WK0Qnmz6EsQ8B-VJ/view",
+      "total_webp_bytes": 130794566,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا\nرسول اللہ جو کچھ تم کو دیں اس کو لے لو اور جس سے منع فرمائیں اس سے باز آ جاؤ\nصحیح مسلم شریف مترجم\nمع شرح نووی (مختصر)\nپنجم، ششم\nل"
+        },
+        {
+          "page": 168,
+          "excerpt": "صحیح مسلم مع شرح نووی ﴿۵﴾ | ۱۶۷ | كِتَابُ الْإِمَارَةِ\n\nلِتَكُوْنَ كَلِمَةُ اللّٰهِ هِيَ الْعُلْيَا فَهُوَ فِيْ سَبِيْلِ اللّٰهِ۔\nلڑے اس لئے کہ اللہ تعالیٰ کا کلمہ غالب ہو (یعنی توحید غالب ہو شرک پر ا"
+        },
+        {
+          "page": 314,
+          "excerpt": "صحیح مسلم مع شرح نووی ﴿۵﴾ | ۳۱۳ | كِتَابُ اللِّبَاسِ وَالزِّيْنَةِ\n\n۵۵۵۹: عَنِ ابْنِ عُمَرَ رَضِیَ اللهُ تَعَالٰى عَنْهُ اَنَّ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَهٰى عَنِ الْقَزَعِ قَالَ"
+        },
+        {
+          "page": 452,
+          "excerpt": "صحیح مسلم مع شرح نووی ﴿۶﴾ | ۴۳ | کِتَابُ الْفَضَائِلِ\nبَابُ: فِيْ سَدْلِ النَّبِيِّ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ شَعْرَهُ وَفَرْقِهِ\nباب : آپ صلی اللہ علیہ وآلہ وسلم کے بالوں کی تعریف اور آپ صلی "
+        },
+        {
+          "page": 696,
+          "excerpt": "صحیح مسلم مع شرح نووی ﴿۶﴾ | ۲۸۷ | كِتَابُ الذِّكْرِ وَالدُّعَاءِ\nحَدِيْثِ مُعَاذٍ عَنْ اَبِيْهِ وَزَادَ مَعَهُنَّ لَا اِلٰهَ اِلَّا اللهُ رَبُّ الْعَرْشِ الْكَرِيْمِ -\nرَبُّ الْعَرْشِ الْكَرِيْمِ۔\nبَا"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2001-sahih-muslim-shareef-vol-1",
+      "mjbz_id": "2001",
+      "series": "sahih-muslim-shareef-aziz-ur-rahman",
+      "vol_num": 1,
+      "title_urdu": "صحیح مسلم شریف مترجم (جلد اول)",
+      "title_english": "Sahih Muslim Shareef Urdu Translation (Vol. 1)",
+      "title_arabic": "صحيح مسلم مترجم (المجلد الأول)",
+      "title_roman_urdu": "Sahih Muslim Shareef Mutarjam (Jild 1)",
+      "author_urdu": "امام مسلم بن حجاج قشیری رحمۃ اللہ علیہ (مترجم: مولانا عزیز الرحمن، فاضل جامعہ اشرفیہ لاہور)",
+      "author_english": "Imam Muslim ibn al-Hajjaj al-Qushayri Rahmatullahi Alayh (Trans. Maulana Aziz-ur-Rahman)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ رحمانیہ، لاہور",
+      "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 833,
+      "text_pages_count": 819,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 13,
+      "text_char_count": 2629956,
+      "toc_count": 474,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1futIfEXgRAa3kBmbSbhTuUyBl0VF9XEu/view",
+      "total_webp_bytes": 126326016,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "صَحِيح مُسْلِم شَرِيْف\nمع مختصر شرح و ترجمہ\n۵۷۶۳ احادیث نبوی کا روح پرور اور ایمان افروز ذخیرہ\nمُتَرْجِم\nمولانا عزیز الرحمن\nفاضل جامعہ اشرفیہ لاہور\nمکتبہ رحمانیہ\nاقراء سنٹر غزنی سٹریٹ اردو بازار لاہور"
+        },
+        {
+          "page": 165,
+          "excerpt": "صحیح مسلم جلد اول\t۱۶۴\tكتاب الإيمان\n\nوَالسَّيِّئَاتِ ثُمَّ بَيَّنَ ذٰلِكَ فَمَنْ هَمَّ بِحَسَنَةٍ فَلَمْ يَعْمَلْهَا كَتَبَهَا اللَّهُ عِنْدَهُ حَسَنَةً كَامِلَةً فَاِنْ هَمَّ بِهَا فَعَمِلَهَا كَتَبَه"
+        },
+        {
+          "page": 328,
+          "excerpt": "صحیح مسلم جلد اول | ۳۲۷ | کتاب الحيض\nأَخْبَرَهُ أَنَّ زَيْدَ بْنَ خَالِدٍ الْجُهَنِيَّ أَخْبَرَهُ أَنَّهُ سَأَلَ عُثْمَانَ ابْنَ عَفَّانَ قَالَ قُلْتُ أَرَأَيْتَ إِذَا جَامَعَ الرَّجُلُ امْرَأَتَهُ وَ"
+        },
+        {
+          "page": 504,
+          "excerpt": "صحیح مسلم جلد اوّل | ۵۰۳ | کتاب المساجد ومواضع الصلاة\n\nبِالظُّھْرِ فَقَالَ رَسُوْلُ اللہِ صَلَّی اللہُ عَلَیْہِ وَسَلَّمَ اَبْرِدْ اَبْرِدْ اَوْ قَالَ انْتَظِرْ انْتَظِرْ وَقَالَ اِنَّ شِدَّۃَ الْحَرّ"
+        },
+        {
+          "page": 667,
+          "excerpt": "صحیح مسلم جلد اوّل\n۶۶۶\nكتاب الجمعة\n\nالْجُمُعَةِ\nجس میں دُعا قبول ہوتی ہے)\n\n(۱۹۶۹) وَحَدَّثَنَا يَحْيَى بْنُ يَحْيَى قَالَ قَرَاْتُ عَلَى مَالِكٍ ح وَحَدَّثَنَاهُ قُتَيْبَةُ بْنُ سَعِيْدٍ عَنْ مَالِكِ "
+        }
+      ]
+    },
+    {
+      "slug": "mj-2002-sahih-muslim-shareef-vol-2",
+      "mjbz_id": "2002",
+      "series": "sahih-muslim-shareef-aziz-ur-rahman",
+      "vol_num": 2,
+      "title_urdu": "صحیح مسلم شریف مترجم (جلد دوم)",
+      "title_english": "Sahih Muslim Shareef Urdu Translation (Vol. 2)",
+      "title_arabic": "صحيح مسلم مترجم (المجلد الثاني)",
+      "title_roman_urdu": "Sahih Muslim Shareef Mutarjam (Jild 2)",
+      "author_urdu": "امام مسلم بن حجاج قشیری رحمۃ اللہ علیہ (مترجم: مولانا عزیز الرحمن، فاضل جامعہ اشرفیہ لاہور)",
+      "author_english": "Imam Muslim ibn al-Hajjaj al-Qushayri Rahmatullahi Alayh (Trans. Maulana Aziz-ur-Rahman)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ رحمانیہ، لاہور",
+      "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 817,
+      "text_pages_count": 667,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 150,
+      "text_char_count": 2145681,
+      "toc_count": 367,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1qcQGsaM-KMgXu6RH_pHKg43LcC1Mt6t2/view",
+      "total_webp_bytes": 126503124,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "صَحِيح\nمُسلِم شَرِيف\nمع مختصر شرح و ترجمہ\n۷۵۶۳ احادیثِ نبوی کا روح پرور اور ایمان افروز ذخیرہ\nمُتَرْجِم\nمولانا عزیز الرحمٰن\nفاضل جامعہ اشرفیہ لاہور\nمکتبہ رحمانیہ\nاقرأ سنٹر، غزنی سٹریٹ، اردو بازار لاہو"
+        },
+        {
+          "page": 209,
+          "excerpt": "صحیح مسلم جلد دوم | ۲۰۸ | کتاب الحج\n\nعَنْ عُبَیْدِ اللهِ بْنِ یَزِیْدَ قَالَ سَمِعْتُ ابْنَ عَبَّاسٍ یَقُوْلُ بَعَثَنِیْ رَسُوْلُ اللهِ ﷺ فِی الثَّقَلِ أَوْ قَالَ فِی الضَّعَفَةِ مِنْ جَمْعٍ بِلَیْلٍ۔"
+        },
+        {
+          "page": 352,
+          "excerpt": "صحیح مسلم جلد دوم\t۳۵۱\tکتاب الرضاع\nوَإِذَا تَزَوَّجَ الثَّيِّبَ عَلَى الْبِكْرِ أَقَامَ عِنْدَهَا ثَلَاثًا قَالَ خَالِدٌ وَلَوْ قُلْتُ إِنَّهُ رَفَعَهُ لَصَدَقْتُ وَلَكِنَّهُ قَالَ السُّنَّةُ كَذَلِكَ۔"
+        },
+        {
+          "page": 495,
+          "excerpt": "صحیح مسلم جلد دوم | ۴۹۴ | کتاب المساقاة\nفَبِعْتُهُ بِوَقِيَّةٍ وَاسْتَثْنَيْتُ عَلَيْهِ حُمْلَانَهُ إِلَى أَهْلِي فَلَمَّا بَلَغْتُ أَتَيْتُهُ بِالْجَمَلِ فَنَقَدَنِي ثَمَنَهُ ثُمَّ رَجَعْتُ فَأَرْسَل"
+        },
+        {
+          "page": 663,
+          "excerpt": "صحیح مسلم جلد دوم ٦٦٢ كتاب الجهاد\n\nلِابْنِ رَافِعٍ قَالَ ابْنُ رَافِعٍ وَابْنُ أَبِي عُمَرَ حَدَّثَنَا وَقَالَ الْآخَرَانِ أَخْبَرَنَا عَبْدُ الرَّزَّاقِ أَخْبَرَنَا مَعْمَرٌ عَنِ الزُّهْرِيِّ عَنْ عُ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2003-sahih-muslim-shareef-vol-3",
+      "mjbz_id": "2003",
+      "series": "sahih-muslim-shareef-aziz-ur-rahman",
+      "vol_num": 3,
+      "title_urdu": "صحیح مسلم شریف مترجم (جلد سوم)",
+      "title_english": "Sahih Muslim Shareef Urdu Translation (Vol. 3)",
+      "title_arabic": "صحيح مسلم مترجم (المجلد الثالث)",
+      "title_roman_urdu": "Sahih Muslim Shareef Mutarjam (Jild 3)",
+      "author_urdu": "امام مسلم بن حجاج قشیری رحمۃ اللہ علیہ (مترجم: مولانا عزیز الرحمن، فاضل جامعہ اشرفیہ لاہور)",
+      "author_english": "Imam Muslim ibn al-Hajjaj al-Qushayri Rahmatullahi Alayh (Trans. Maulana Aziz-ur-Rahman)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ رحمانیہ، لاہور",
+      "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 831,
+      "text_pages_count": 737,
+      "blank_pages_count": 9,
+      "blocked_pages_count": 85,
+      "text_char_count": 2382262,
+      "toc_count": 300,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1irFGI_iQufTtSO6cBznePKABhUgrQ-BF/view",
+      "total_webp_bytes": 124470854,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "صحیح مسلم شریف\nمع مختصر شرح و ترجمہ\n۷۵۶۳ احادیثِ نبوی کا روح پرور اور ایمان افروز ذخیرہ\nمترجم: مولانا عزیز الرحمن\nفاضل جامعہ اشرفیہ لاہور\nمکتبہ رحمانیہ\nاقراء سنٹر، غزنی سٹریٹ، اردو بازار لاہور\nفون: 73"
+        },
+        {
+          "page": 177,
+          "excerpt": "صحیح مسلم جلد سوم | ۱۷۶ | كتاب الاداب\nصَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِشَيْءٍ بَيْنَ يَدَيْهِ فَأَمَرَ أَبُو أُسَيْدٍ بِابْنِهِ فَاحْتُمِلَ مِنْ عَلَى فَخِذِ رَسُولِ اللَّهِ ﷺ فَأَقْلَبُوهُ فَاسْتَ"
+        },
+        {
+          "page": 329,
+          "excerpt": "صحیح مسلم جلد سوم\n۳۲۸\nکتاب الفضائل\nشَقِيقٍ قَالَ أَنْبَأَنَا أَبُو هُرَيْرَةَ رَضِيَ اللَّهُ تَعَالَى عَنْهُ قَالَ كَانَ مُوسَى عَلَيْهِ السَّلَامُ رَجُلًا حَيِيًّا قَالَ فَكَانَ لَا يُرَى مُتَجَرِّدً"
+        },
+        {
+          "page": 496,
+          "excerpt": "صحیح مسلم جلد سوم\n۴۹۵\nکتاب البر والصلة والادب\n\n۱۱۶۳: بَابُ تَحْرِيمِ الظُّلْمِ\n(۶۵۷۲) حَدَّثَنَا عَبْدُ اللَّهِ بْنُ عَبْدِ الرَّحْمَنِ بْنِ بَهْرَامَ الدَّارِمِيُّ حَدَّثَنَا مَرْوَانُ يَعْنِي ابْنَ "
+        },
+        {
+          "page": 673,
+          "excerpt": "صحیح مسلم جلد سوم | ۶۷۲ | کتاب صفات المنافقین\n\nخُلَاصَةُ الْبَابِ: اس باب کی احادیث مبارکہ میں مسلمان کی مثال کھجور کے درخت کے ساتھ دینے کی وجہ یہ ہے کہ کھجور کا درخت ہمیشہ تروتازہ اور ہرا بھرا رہتا ہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1909-amani-ul-ahbar-vol-1",
+      "mjbz_id": "1909",
+      "series": "amani-ul-ahbar",
+      "vol_num": 1,
+      "title_urdu": "امانی الاحبار فی شرح معانی الآثار (جلد اول)",
+      "title_english": "Amani al-Ahbar fi Sharh Ma'ani al-Athar (Vol. 1)",
+      "title_arabic": "أماني الأحبار في شرح معاني الآثار (المجلد الأول)",
+      "title_roman_urdu": "Amani-ul-Ahbar fi Sharh Ma'ani-ul-Athar (Jild 1)",
+      "author_urdu": "حضرت مولانا محمد یوسف کاندھلوی رحمۃ اللہ علیہ (مقدمہ: حضرت شیخ الحدیث مولانا محمد زکریا کاندھلوی رحمۃ اللہ علیہ)",
+      "author_english": "Maulana Muhammad Yusuf Kandhlawi Rahmatullahi Alayh (Foreword: Shaykh al-Hadith Maulana Muhammad Zakariyya Kandhlawi Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "ادارہ تالیفات اشرفیہ، چوک فوارہ، ملتان، پاکستان",
+      "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+      "language": "ar",
+      "direction": "rtl",
+      "page_count": 445,
+      "text_pages_count": 440,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 5,
+      "text_char_count": 1786706,
+      "toc_count": 188,
+      "page_offset": 69,
+      "source_url": "https://drive.google.com/file/d/1WpdwTcqRVIyPuObLuvOAIxYoLY08cWQz/view",
+      "total_webp_bytes": 99185206,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "أَمَانِي الْأَحْبَارِ\nفِي شَرْحِ مَعَانِي الْآثَارِ\n\nتصنیف لطیف\nحضرت مولانا محمد یوسف الکاندھلوی رحمہ اللہ تعالیٰ\n\nکلمات تحسین\nحضرت شیخ الحدیث مولانا محمد زکریا کاندھلوی علیہ الرحمہ\n\nادارہ تالیفات اشر"
+        },
+        {
+          "page": 89,
+          "excerpt": "أماني الأحبار | ۲۰ | جلد أول\n\nفلم يكن معنى قوله المسلم لا ينجس يريد بذلك أن بدنه لا ينجس إن أصابته النجاسة إنما أراد أن لا ينجس لمعنى غير ذلك وكذلك قوله الأرض لا تنجس ليس يعني بذلك أنها لا تنجس إن أصا"
+        },
+        {
+          "page": 177,
+          "excerpt": "امانی الاحبار\n۱۰۸\nجلد اول\n\nعن ابراهیم عن الاسود عن عائشة قالت کنت اغتسل انا ورسول الله صلی الله علیه وسلم من اناء واحد حدثنا یزید بن سنان البصری قال ثنا ابو عامر العقدی قال ثنا رباح بن ابی معروف عن عط"
+        },
+        {
+          "page": 270,
+          "excerpt": "امانی الاحبار\t٢٠١\tجلداول\nاَسْبِغِ الْوُضُوْءَ فَاِنِّيْ سَمِعْتُ رَسُوْلَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقُوْلُ وَيْلٌ لِلْاَعْقَابِ مِنَ النَّارِ حَدَّثَنَا اَبُوْ بَكْرَةَ قَالَ ثَنَا اَبُو"
+        },
+        {
+          "page": 358,
+          "excerpt": "امانی الاحبار | ۲۸۹ | جلد اول\n\nثم قد كشف ذلك عمر بن الخطاب رضى الله عنه بحضرة اصحاب رسول الله صلى الله عليه وسلم من المهاجرين والانصار فلم يثبت ذلك عنده فحمل الناس على غيره وامرهم بالغسل ولم يعترض علي"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1910-amani-ul-ahbar-vol-2",
+      "mjbz_id": "1910",
+      "series": "amani-ul-ahbar",
+      "vol_num": 2,
+      "title_urdu": "امانی الاحبار فی شرح معانی الآثار (جلد دوم)",
+      "title_english": "Amani al-Ahbar fi Sharh Ma'ani al-Athar (Vol. 2)",
+      "title_arabic": "أماني الأحبار في شرح معاني الآثار (المجلد الثاني)",
+      "title_roman_urdu": "Amani-ul-Ahbar fi Sharh Ma'ani-ul-Athar (Jild 2)",
+      "author_urdu": "حضرت مولانا محمد یوسف کاندھلوی رحمۃ اللہ علیہ (مقدمہ: حضرت شیخ الحدیث مولانا محمد زکریا کاندھلوی رحمۃ اللہ علیہ)",
+      "author_english": "Maulana Muhammad Yusuf Kandhlawi Rahmatullahi Alayh (Foreword: Shaykh al-Hadith Maulana Muhammad Zakariyya Kandhlawi Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "ادارہ تالیفات اشرفیہ، چوک فوارہ، ملتان، پاکستان",
+      "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+      "language": "ar",
+      "direction": "rtl",
+      "page_count": 459,
+      "text_pages_count": 449,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 10,
+      "text_char_count": 1947840,
+      "toc_count": 108,
+      "page_offset": 17,
+      "source_url": "https://drive.google.com/file/d/1n8Mm08BPTtnrl-yqcU-68RTk2d2mGBkK/view",
+      "total_webp_bytes": 105972924,
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "أَمَانِيُّ الْأَحْبَارِ\nفِي شَرْحِ\nمَعَانِي الْآثَارِ\n\nتصنيف لطيف\nحضرت مولانا محمد يوسف الكاندهلوي رحمه الله تعالى\nكلمات تحسين\nحضرت شيخ الحديث مولانا محمد زكريا كاندهلوي عليه الرحمة\n\nإدارة تأليفات أشر"
+        },
+        {
+          "page": 90,
+          "excerpt": "۷۳\nامانی الاحبار\nقد قال ذلك ابو يوسف ومحمد واما ابو حنيفة رحمه الله فانه كان لا يرى ذلك حتى يكونا صفيقين ويكونا مجلدين فيكونان كالخفين وان كان كما قال ابن عمر فان في ذلك اثبات المسح على القدمين فقد ثب"
+        },
+        {
+          "page": 189,
+          "excerpt": "المجلد الثاني من أماني الأحبار ١٧٢\n\nوهو قول ابي حنيفة وابي يوسف ومحمد بن الحسن رحمهم الله تعالى\n\nبَابُ الْاِسْتِجْمَارِ بِالْعِظَامِ\n\nحدثنا يونس قال انا ابن وهب قال اخبرني يونس بن يزيد عن ابن شهاب عن "
+        },
+        {
+          "page": 278,
+          "excerpt": "المجلد الثاني من اماني الاحبار\n٢٦١\nالتامة والصلوة القائمة اعط سيدنا محمدا الوسيلة وابعثه المقام المحمود الذي وعدته\nحدثنا فهد قال ثنا ابو نعيم الطحان قال ثنا محمد بن فضيل عن عبد الرحمن بن اسحق\n\nبفتح ال"
+        },
+        {
+          "page": 367,
+          "excerpt": "المجلد الثاني من | ٣٥٠ | اماني الاحبار\n\nوقد يحتمل ايضا ان يكون قول الله عز وجل وقوموا لله قانتين اراد به في صلوة الصبح فيكون ذلك القنوت هو طول القيام كما قال النبي صلى الله عليه وسلم لما سئل اي الصلوة"
+        }
+      ]
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": [],
+  "audit_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  }
+}

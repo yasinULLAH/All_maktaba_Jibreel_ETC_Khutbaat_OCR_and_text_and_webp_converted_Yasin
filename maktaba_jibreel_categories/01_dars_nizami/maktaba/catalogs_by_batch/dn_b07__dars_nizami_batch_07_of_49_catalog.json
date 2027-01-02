@@ -1,0 +1,919 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "DARS_NIZAMI_BATCH_07_OF_49",
+  "generated_at": "2027-01-02T05:19:22Z",
+  "summary": {
+    "total_volumes": 13,
+    "complete_volumes": 7,
+    "partial_recovered_volumes": 6,
+    "excluded_volumes": 0,
+    "deferred_disk_limit_volumes": 0,
+    "total_pages": 7674,
+    "text_pages": 7526,
+    "blank_pages": 18,
+    "blocked_pages": 130,
+    "total_chars": 17290445,
+    "total_toc_entries": 6427
+  },
+  "books": [
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1899-al-kaukab-ul-durri-vol-2",
+      "mjbz_id": "1899",
+      "series": "Al-Kaukab al-Durri Sharh Jami' al-Tirmidhi",
+      "vol_num": 2,
+      "title_urdu": "الکوکب الدری شرح جامع الترمذی جلد دوم (ابواب الصلاۃ)",
+      "title_english": "Al-Kaukab al-Durri Sharh Jami' al-Tirmidhi Vol. 2 (Abwab al-Salah)",
+      "title_arabic": "الكوكب الدري شرح جامع الترمذي (الجزء الثاني - أبواب الصلاة)",
+      "title_roman_urdu": "Al-Kaukab ul-Durri Sharh Jami' al-Tirmidhi Jild 2",
+      "author_urdu": "حضرت مولانا رشید احمد گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Rashid Ahmad Gangohi Rahmatullahi Alayh",
+      "honorific_status": "deceased",
+      "publisher": "مکتبۃ الشیخ، بہادر آباد، کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 787,
+      "text_pages_count": 786,
+      "blank_pages_count": 1,
+      "blank_pages": [
+        53
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1636321,
+      "toc_count": 328,
+      "page_offset": 3,
+      "source_url": "https://drive.google.com/file/d/1R0mZE_07olJQOqvDmMpkal6_CenBipyg/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 92183326,
+      "generated_at": "2027-01-02T04:11:53Z",
+      "webp_archive_part": "",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "الکوکب الدری\nشرح جامع الترمذی\nجلد دوم\nابواب الصلوٰۃ\nافادات\nابو حنیفہ عصر، بخاری دہر، جنید و شبلی دوراں، رئیس الطائفہ، قطب الاقطاب\nحضرت اقدس مولانا رشید احمد گنگوہی رحمۃ اللہ علیہ\nناقل و جامع افادات\nالشیخ الادیب الاریب بحر العلوم حضرت مولانا یحییٰ کاندھلوی رحمۃ اللہ علیہ\nمحشی\nبرکۃ العصر حضرت شیخ مولا"
+        },
+        {
+          "page": 198,
+          "excerpt": "الكوكب الدرى شرح جامع الترمذى | ۱۹۵ | ابواب الصلاة\n﴿ترجمه﴾\nحضرت ابو ہریرہ رضی اللہ عنہ سے روایت ہے وہ فرماتے ہیں کہ رسول اللہ صلی اللہ علیہ وسلم نے ارشاد فرمایا مردوں کی صفوں میں سب سے بہتر پہلی صف ہے اور مردوں کی صف میں آخری صف سب سے بُری ہے۔ عورتوں کی صفوں میں سب سے بہتر آخری صف ہے اور سب سے پہلی "
+        },
+        {
+          "page": 394,
+          "excerpt": "الکوكب الدری شرح جامع الترمذی    ۳۹۱    ابواب الصلاة\n\nاغفر له اللهم ارحمه ما لم يحدث\" سے اس شخص کا حکم بھی بیان فرما دیا کہ ایسے شخص کیلئے ملائکہ دعائیں کرتے ہیں۔\nمالم یحدث کے معنی میں تردد کی وضاحت: مالم یحدث کا معنی میں بعض حاضرین مجلس کو تردد ہوا کہ اس کے کیا معنی ہیں کیا اس سے مراد دین میں کوئی "
+        },
+        {
+          "page": 590,
+          "excerpt": "الكوكب الدرى شرح جامع الترمذى ۵۸۷ ابواب الصلاة\nباب ماجاء فى الوتر بركعةٍ\nباب ایک رکعت وتر پڑھنے کا بیان\nحَدَّثَنَا قتيبة حَدَّثَنَا حمّاد بن زيدٍ عن انس بن سيرينَ قال: سالتُ ابنَ عمر، فقلتُ: أُطِيلُ فى ركعتى الفجر؟ فقال: كان النبىُّ صلى الله عليه وسلم يصلّى من الليل مَثْنَى مَثْنَى، ويوتر بركعةٍ، وك"
+        },
+        {
+          "page": 787,
+          "excerpt": "الكوكب الدرى شرح جامع الترمذى ۷۸۴ ابواب الصلاة\nحَجَّةِ الوَدَاعِ فقال: اتَّقُو اللهَ رَبَّكُمْ وَصَلُّوا خَمْسَكُمْ، وَصُومُوا شَهْرَكُمْ، وَأَدُّوا زَكَاةَ أَمْوَالِكُمْ، وَأَطِيعُوا ذَا أَمْرِكُمْ، تَدْخُلُوا جَنَّةَ رَبِّكُمْ۔ قال: فقلتُ لابى امامةَ مُنْذُكَمْ سَمِعْتَ من رسول الله صلى الله عليه "
+        }
+      ],
+      "archive_location": "books/mj-1899-al-kaukab-ul-durri-vol-2/"
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-2075-tshrihaat-e-tirmezi-vol-6",
+      "mjbz_id": "2075",
+      "series": "Tashrihaat-e-Tirmidhi",
+      "vol_num": 6,
+      "title_urdu": "تشریحات ترمذی جلد ششم",
+      "title_english": "Tashrihaat-e-Tirmidhi Vol. 6",
+      "title_arabic": "تشريحات ترمذي المجلد السادس",
+      "title_roman_urdu": "Tashrihaat-e-Tirmidhi Jild 6",
+      "author_urdu": "حضرت مولانا کمال الدین المسترشد حفظہ اللہ",
+      "author_english": "Maulana Kamaluddin al-Mustarshid Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "قدیمی کتب خانہ، مقابل آرام باغ، کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 593,
+      "text_pages_count": 593,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1133760,
+      "toc_count": 333,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1tC3XkPSypg8_XpXgtdQ9ZJC_Y2z7KkQs/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 67306188,
+      "generated_at": "2027-01-02T04:11:53Z",
+      "webp_archive_part": "",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "تَشْرِيْحَاتِ تِرْمِذِی\nتَالِیْفُ\nحضرت مولانا کمال الدین المسترشد\nخادم الاحادیث النبویہ\nجامعہ اسلامیہ مخزن العلوم\nجلد ششم\nقَدِیْمِیْ کُتُبْ خَانَہ\nمُقَابِلَ آرام باغ - کراچی"
+        },
+        {
+          "page": 149,
+          "excerpt": "تشریحاتِ ترمذی، جلد ششم\t۱۴۸\tابواب البر والصلة\nاِیْمَاناً“۔ ۲ (۳) موصولہ جیسے ”ثُمَّ لَنَنْزِعَنَّ مِنْ کُلِّ شِیْعَةٍ اَیُّهُمْ اَشَدُّ عَلَی الرَّحْمٰنِ عِتِیّاً“۔ ۳ (۴) برائے بیانِ کمال جیسے ”مُحَمَّدٌ رَجُلٌ اَیُّ رَجُلٍ“۔ اس حدیث میں بمعنی ثانی برائے استفہام ہے۔\nقوله ”ثم ماذا“ ثم یہاں تراخی زمان"
+        },
+        {
+          "page": 297,
+          "excerpt": "تشریحاتِ ترمذی، جلد ششم | ۲۹۶ | ابواب البر والصلة\n\nاللہ علیہ وسلم بُرائی کا بدلہ بُرائی سے نہ دیتے بلکہ معاف فرماتے اور درگذر فرماتے تھے۔\nلغات:۔ ”فاحش اور متفحش“ کے معنی ”باب ماجاء فی الفحش“ میں گذرے ہیں۔ جبکہ ”صخّاب“ خاء کی تشدید کے ساتھ صیاح اور چیخنے چلانے والے کو کہتے ہیں۔ بظاہر یہ صیغہ مبالغے ک"
+        },
+        {
+          "page": 445,
+          "excerpt": "تشریحاتِ ترمذی، جلد ششم | ۴۴۴ | ابواب الوصایا\n\nکو حجۃ الوداع کے سال فرماتے ہوئے سنا ہے کہ بے شک اللہ تبارک وتعالیٰ نے ہر صاحب حق کو اس کا حق دے دیا پس اب کسی وارث کے لئے وصیت نہیں، اور بچہ صاحب فراش (خاوند) کا ہے اور زانی کے لئے پتھر ہے اور ان کا حساب اللہ کے پاس ہے اور جو شخص اپنی نسبت غیر باپ کی ط"
+        },
+        {
+          "page": 593,
+          "excerpt": "الجزء الاول\nتُحْفَةُ الْأَحْوَذِيِّ\nلِلْإِمَامِ الْحَافِظِ مُحَمَّدِ عَبْدِ الرَّحْمَنِ الْمُبَارَكْفُورِيِّ\nالمتوفی ۱۳۵۳ھ\nبِشَرْحِ\nجَامِعِ التِّرْمِذِيِّ\nوَمَعَهُ\nشِفَاءُ الْغَلَلِ فِي شَرْحِ كِتَابِ الْعِلَلِ\nوَالشَّمَائِلِ الْمُحَمَّدِيَّةِ وَالْخَصَائِصِ الْمُصْطَفَوِيَّةِ\nلِلْإِمَامِ أَبِي عِيس"
+        }
+      ],
+      "archive_location": "books/mj-2075-tshrihaat-e-tirmezi-vol-6/"
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-2057-taqreer-e-tirmezi-vol-1",
+      "mjbz_id": "2057",
+      "series": "Taqreer-e-Tirmidhi (Hissa Mu'amalat)",
+      "vol_num": 1,
+      "title_urdu": "تقریر ترمذی (حصہ معاملات) جلد اول",
+      "title_english": "Taqreer-e-Tirmidhi (Hissa Mu'amalat) Vol. 1",
+      "title_arabic": "تقرير ترمذي (قسم المعاملات) المجلد الأول",
+      "title_roman_urdu": "Taqreer-e-Tirmidhi (Hissa Muamalat) Jild 1",
+      "author_urdu": "حضرت مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Taqi Usmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "میمن اسلامک پبلشرز، کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 373,
+      "text_pages_count": 370,
+      "blank_pages_count": 3,
+      "blank_pages": [
+        5,
+        9,
+        257
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 613972,
+      "toc_count": 583,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/19Tjkk1p0kQZiA89T3Z-Ce9IgkRYNvULC/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 39305404,
+      "generated_at": "2027-01-02T04:25:39Z",
+      "webp_archive_part": "",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "تقریرِ ترمِذی\nحصّۂ معاملات\nجلد اوّل\nشیخ الاسلام مولانا محمد تقی عثمانی مدظلہم العالی\nضبط و ترتیب\nمحمد عبداللہ میمن\nمیمن اسلامک بُکس"
+        },
+        {
+          "page": 95,
+          "excerpt": "تقریر ترمذی\t۹۴\tجلد اول\nفقہاءِ عصر کی رائے\nلیکن اس مسئلے کا ایک دوسرا پہلو وہ ہے جس کی طرف بعض فقہاءِ عصر نے توجہ دی ہے۔ وہ یہ کہ جو شرط مقتضائے عقد کے خلاف ہو، اگر اس کا رواج عام ہو جائے تو پھر وہ شرط مفسدِ عقد نہیں ہوتی۔ فقہاء اس کی مثال یہ دیتے ہیں کہ جیسے ایک شخص نے بائع سے کہا کہ میں یہ جوتا اس "
+        },
+        {
+          "page": 187,
+          "excerpt": "تقریر ترمذی | ۱۸۶ | جلد اول\nنہیں لگائی، بلکہ ابھی وہ رقم کمپنی کے پاس نقود کی شکل میں موجود ہے، اس وقت میں اس کمپنی کے ”شیئرز“ کی اسٹاک مارکیٹ میں خرید و فروخت شروع ہو جاتی ہے تو اب سوال یہ ہے کہ اس وقت ان ”شیئرز“ کو خریدنا جائز ہے یا نہیں؟\nجواب یہ ہے کہ اس وقت اس کمپنی کے ”شیئرز“ کو اس کی اصل قیمت "
+        },
+        {
+          "page": 280,
+          "excerpt": "تقریر ترمذی | ۲۷۹ | جلد اول\n\nمحل مملوک ہے، لیکن انتفاع حلال نہیں۔ لہٰذا حنفیہ جب یہ کہتے ہیں کہ قضاءِ قاضی باطناً نافذ ہوگی، تو اس کے معنی یہ ہیں کہ \"محل\" مملوک ہو گیا۔ اور محل مملوک ہونے کا نتیجہ یہ ہے کہ اگر بچہ ہو جائے، تو وہ بچہ ثابت النّسب ہوگا اور اس شخص پر \"حد زنا\" جاری نہیں ہوگی۔ لیکن اس شخص"
+        },
+        {
+          "page": 373,
+          "excerpt": "تقریر ترمذی    ۳۷۲    جلد اول\n\nسنن الدارقطنی | مطبعة الفجالة الجدیدة |\nردالمختار | ایچ ایم سعید کمپنی | کراتشی\nروضة الطالبین | المکتب الاسلامی | بیروت\nفتح الباری | دار نشر الکتب الاسلامیة | لاہور\nکتاب الموضوعات | المکتبة السلفیة | المدینة المنورة\nکتاب الفقه علی المذاھب الاربعة | المکتبة التجاریة | م"
+        }
+      ],
+      "archive_location": "books/mj-2057-taqreer-e-tirmezi-vol-1/"
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-2058-taqreer-e-tirmezi-vol-2",
+      "mjbz_id": "2058",
+      "series": "Taqreer-e-Tirmidhi (Hissa Mu'amalat)",
+      "vol_num": 2,
+      "title_urdu": "تقریر ترمذی (حصہ معاملات) جلد دوم",
+      "title_english": "Taqreer-e-Tirmidhi (Hissa Mu'amalat) Vol. 2",
+      "title_arabic": "تقرير ترمذي (قسم المعاملات) المجلد الثاني",
+      "title_roman_urdu": "Taqreer-e-Tirmidhi (Hissa Muamalat) Jild 2",
+      "author_urdu": "حضرت مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Taqi Usmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "میمن اسلامک پبلشرز، کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 403,
+      "text_pages_count": 400,
+      "blank_pages_count": 3,
+      "blank_pages": [
+        33,
+        299,
+        329
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 628402,
+      "toc_count": 570,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/11e6Z2Veh-K-MVIG2tHKpTOaDQesjvVCJ/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 40722386,
+      "generated_at": "2027-01-02T04:25:39Z",
+      "webp_archive_part": "",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "تقریرِ ترمذی\nحصۂ معاملات\nجلد دوم\nشیخ الاسلام مولانا محمد تقی عثمانی مدظلہم العالی\nضبط و ترتیب\nمحمد عبداللہ میمن\nمیمن اسلامک بکس"
+        },
+        {
+          "page": 101,
+          "excerpt": "تقریر ترمذی\t۱۰۰\tجلد دوم\nجب دینار کی قیمت زیادہ ہوگئی تو اب دینار کے نصاب کو لینا ”اَدرء للحد“ ہے، اس لئے دینار کی قیمت لینا بہتر ہوگا۔ چنانچہ جب پاکستان میں ”حدِ سرقہ“ کا قانون بنا تو اس میں بھی دینار کی قیمت کا اعتبار کیا گیا ہے۔ اور آج کل کے حساب سے تقریباً آٹھ سو روپے اس کی قیمت بنتی ہے۔ لہٰذا اس"
+        },
+        {
+          "page": 201,
+          "excerpt": "تقریر ترمذی | ۲۰۰ | جلد دوم\n\nعیسائیوں کو شکست فاش\n\nآپ کو معلوم ہے کہ ایک عرصہ دراز تک عیسائی دنیا مسلمانوں سے برسرِ پیکار رہی ہے۔ جب مسلمان عرب سے باہر نکلے تو ان کا سب سے پہلا مقابلہ قیصرِ روم سے ہوا، اور روم کی سلطنت کو مسلمانوں کے ہاتھوں بڑا نقصان پہنچا، جس کے نتیجے میں یہ عیسائی مسلمانوں کے دشمن"
+        },
+        {
+          "page": 302,
+          "excerpt": "تقریر ترمذی | ۳۰۱ | جلد دوم\n\nعلیہ وسلم علی سریة\nحضرت ابن جریج قرآن کریم کی اس آیت ”واطیعوا اللہ واطیعوا الرسول واولی الامر منکم“(۱) کی تفسیر میں فرماتے ہیں کہ حضرت عبداللہ بن حذافہ رضی اللہ عنہ فرماتے ہیں کہ حضور اقدس صلی اللہ علیہ وسلم نے انہیں بطور لشکر کے بھیجا۔ (منہ)\n\nباب ما جاء فی کراهیة ان یسا"
+        },
+        {
+          "page": 403,
+          "excerpt": "تقریر ترمذی | ۴۰۲ | جلد دوم\n\n(۴۱۸) جامع الاصول ۶۳۳/۱۰۔\n(۴۱۹) سنن ابن ماجة کتاب اللباس: باب موضع الازار این هو۔ سنن نسائی: کتاب الزینة: باب موضع الازار۔\n(۴۲۰) سنن ابی داود: کتاب اللباس: باب العمائم۔ المسند الجامع ۴۴۰/۵۔\n(۴۲۱) سنن ابی داود: کتاب الخاتم: باب ماجاء فی خاتم الحدید۔ سنن نسائی: کتاب الزینة"
+        }
+      ],
+      "archive_location": "books/mj-2058-taqreer-e-tirmezi-vol-2/"
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1928-dars-e-tirmezi-vol-1",
+      "mjbz_id": "1928",
+      "series": "Dars-e-Tirmidhi",
+      "vol_num": 1,
+      "title_urdu": "درس ترمذی جلد اول",
+      "title_english": "Dars-e-Tirmidhi Vol. 1",
+      "title_arabic": "درس ترمذي المجلد الأول",
+      "title_roman_urdu": "Dars-e-Tirmidhi Jild 1",
+      "author_urdu": "حضرت مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Taqi Usmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "مکتبہ دارالعلوم کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 533,
+      "text_pages_count": 533,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1039222,
+      "toc_count": 235,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/19PqmBgu47_8CPpmLrL4r3cJqgUSgibdp/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 55789288,
+      "generated_at": "2027-01-02T04:37:31Z",
+      "webp_archive_part": "books_dars_nizami_batch_07_of_49_webps_part2.zip",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "درسِ ترمذی\nشیخُ الاسلام\nحضرت مولانا محمد تقی عثمانی صاحب دامت برکاتہم\nشَیخُ الْحَدِیث جَامِعَہ دَارُالْعُلُوم کراچی\nکی تقریر ”جامع ترمذی“\nترتیب و تحقیق\nمولانا رشید اشرف سیفی\nمکتبہ دارالعلوم کراچی"
+        },
+        {
+          "page": 134,
+          "excerpt": "۱۳۳\nاور دیگر رفقاء کو بھی ایسا کرنے کی ہدایت دی، رفقاء نے حیران ہو کر اس کی وجہ پوچھی تو امام ترمذی رحمۃ اللہ علیہ نے فرمایا کہ کیا یہاں کوئی درخت نہیں ہے؟ ساتھیوں نے انکار کیا، تو امام ترمذی رحمۃ اللہ علیہ نے گھبرا کر قافلہ کو روکنے کا حکم دیا، اور فرمایا کہ اس کی تحقیق کرو، مجھے یاد ہے کہ عرصۂ درا"
+        },
+        {
+          "page": 267,
+          "excerpt": "۲۶۶\nاس لئے اس کے فضلِ طہور کے استعمال سے شوہر کو تکلیف ہو سکتی ہے، اور یہ چیز زوجین کے درمیان سوءِ معاشرت کی طرف مفضی ہو سکتی ہے، اس لئے اس سے منع کیا گیا،\nعلامہ خطابیؒ نے ”معالم السنن“ میں ایک جواب یہ بھی دیا ہے کہ یہاں فضلِ طہور سے مراد ماءِ مستعمل ہے، لیکن جمہور نے اس جواب کو ردّ کیا ہے، کیونکہ ح"
+        },
+        {
+          "page": 400,
+          "excerpt": "۳۹۹\nاور حضرت جبرئیلؑ نے دوسرے دن کی نماز اصفرارِ شمس سے پہلے اس لئے پڑھی کہ اس کے بعد وقتِ مکروہ شروع ہو جاتا ہے، اور حضرت ابو ہریرہؓ کی روایت میں آخر وقت سے مراد آخر وقتِ مستحب ہے،\nثم صلّى العشاء الآخرة حين ذهب ثلث الليل، اس حدیث کی بناء پر بعض علماء یہ کہتے ہیں کہ وقتِ عشاء ثلثِ لیل پر ختم ہو جاتا"
+        },
+        {
+          "page": 533,
+          "excerpt": "أَحْکَامُ التَّرْفِیْہِ وَالْاَلْعَابِ\nفِیْ\nضَوْءِ الشَّرِیْعَۃِ الْاِسْلَامِیَّۃِ\n\nتألیف\nفضیلۃ الشیخ محمود اشرف العثمانی\nاستاذ الحدیث والخادم بدار الافتاء بجامعة دار العلوم کراتشی\n\nنقلہُ إلی العربیۃ\nالأستاذ لقمان حکیم\nالمدرّس بجامعة دار العلوم کراتشی\n\nناشر\nمکتبہ دار العلوم کراچی"
+        }
+      ],
+      "archive_location": "books/mj-1928-dars-e-tirmezi-vol-1/"
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1929-dars-e-tirmezi-vol-2",
+      "mjbz_id": "1929",
+      "series": "Dars-e-Tirmidhi",
+      "vol_num": 2,
+      "title_urdu": "درس ترمذی جلد دوم",
+      "title_english": "Dars-e-Tirmidhi Vol. 2",
+      "title_arabic": "درس الترمذي المجلد الثاني",
+      "title_roman_urdu": "Dars-e-Tirmezi Jild 2",
+      "author_urdu": "حضرت مولانا مفتی محمد تقی عثمانی حفظہ اللہ",
+      "author_english": "Mufti Muhammad Taqi Usmani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "مکتبہ دارالعلوم کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 671,
+      "text_pages_count": 668,
+      "blank_pages_count": 3,
+      "blank_pages": [
+        207,
+        259,
+        305
+      ],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1257506,
+      "toc_count": 418,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1pBhvySrTtMdaF3sa6Tg8T8pdi3WbrkTy/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 63770626,
+      "generated_at": "2027-01-02T04:54:59Z",
+      "webp_archive_part": "books_dars_nizami_batch_07_of_49_webps_part2.zip",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "درسِ ترمذی\nشیخ الاسلام\nحضرت مولانا محمد تقی عثمانی صاحب دامت برکاتہم\nشیخ الحدیث جامعہ دار العلوم کراچی\nکی تقریر \"جامع ترمذی\"\n\nترتیب و تحقیق\nمولانا رشید اشرف سیفی\n\nمکتبہ دار العلوم کراچی"
+        },
+        {
+          "page": 167,
+          "excerpt": "۱۶۶\nکے تحت ایک حدیث نقل کی ہے : \"عَنْ أَبِي هُرَيْرَةَؓ قَالَ قَالَ رَسُولُ اللهِ صَلَّی اللهُ عَلَيْهِ وَسَلَّمَ خُذُوا زِينَةَ الصَّلٰوةِ، قَالُوا وَمَا زِينَةُ الصَّلٰوةِ؟ قَالَ الْبَسُوا نِعَالَكُمْ فَصَلُّوا فِيهَا\" جس سے معلوم ہوتا ہے کہ صلٰوۃ فی النعال کا حکم بغرضِ زینت ہے نہ کہ مخالفتِ یہود "
+        },
+        {
+          "page": 337,
+          "excerpt": "۳۳۶\nاوابین اور تہجد وغیرہ مسافر کیلئے سفر میں پڑھنا سب کے نزدیک بالاتفاق جائز ہے البتہ سنن مؤکدہ جن کو رواتب بھی کہتے ہیں ان کے بارے میں اختلاف ہے ایک جماعت جن میں حضرت ابن عمرؓ بھی شامل ہیں ان کے ترک کی قائل ہے جبکہ امام شافعیؒ اور جمہور ائمہ و علماء ان کے پڑھنے اور استحباب کے قائل ہیں، حنفیہ کے نز"
+        },
+        {
+          "page": 504,
+          "excerpt": "۵۰۳\nاپنے اس قولِ باطل پر پہلے تو وہ یہ دلیل پیش کرتے ہیں کہ اگر زکوٰۃ کی شرح غیر متبدل ہوتی تو قرآن کریم میں اس کا ذکر ہوتا۔\nلیکن یہ بات محض جہالت پر مبنی ہے اس لئے کہ قرآن کریم میں تمام غیر متبدل احکام کا استیعاب نہیں، مثلاً قرآن میں تعدادِ رکعات کا بھی ذکر نہیں حالانکہ وہ غیر متبدل ہیں۔\nدوسری دلیل"
+        },
+        {
+          "page": 671,
+          "excerpt": "دارالعلوم کے شعبۂ تصنیف کی تازہ ترین علمی پیشکش\n\nمفتی اعظم پاکستان کی گرانقدر عربی تصنیف کا اُردو ترجمہ جو پہلی بار شائع ہو رہا ہے۔\n\nاسلام اور موسیقی\n\nتالیف: مفتی اعظم حضرت مولانا مفتی محمد شفیع صاحب\nترجمہ و شرح و تحقیق: مولانا محمد عبد المعز صاحب رفیق شعبۂ تصنیف دارالعلوم کراچی\n\nقرآن و سنّت کی روشن"
+        }
+      ],
+      "archive_location": "books/mj-1929-dars-e-tirmezi-vol-2/"
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1979-maarif-e-tirmezi-vol-1",
+      "mjbz_id": "1979",
+      "series": "Ma'arif-e-Tirmidhi",
+      "vol_num": 1,
+      "title_urdu": "معارفِ ترمذی جلد اول (اردو شرح جامع ترمذی جلد ثانی)",
+      "title_english": "Ma'arif-e-Tirmidhi Vol. 1 (Urdu Commentary on Jami' al-Tirmidhi Vol. 2)",
+      "title_arabic": "معارف الترمذي المجلد الأول",
+      "title_roman_urdu": "Maarif-e-Tirmezi Jild 1",
+      "author_urdu": "حضرت مولانا مفتی محمد طارق حفظہ اللہ (استاذ حدیث جامعہ فریدیہ اسلام آباد)",
+      "author_english": "Mufti Muhammad Tariq Hafizahullah (Hadith Instructor, Jamia Faridia Islamabad)",
+      "honorific_status": "living",
+      "publisher": "مکتبہ شیخ الہند، راولپنڈی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 637,
+      "text_pages_count": 637,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 0,
+      "blocked_pages": [],
+      "text_char_count": 1084893,
+      "toc_count": 864,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1jF4_HiWmoJl8S1Av7XmJWJetwaNM9OqT/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 65449154,
+      "generated_at": "2027-01-02T04:47:01Z",
+      "webp_archive_part": "books_dars_nizami_batch_07_of_49_webps_part2.zip",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "معارفِ ترمذی\nجلد اول\nاردو شرح\nجامع ترمذی\nجلد ثانی\nمُفتی مُحَمَّد طَارِق\nاستاذ حدیث جامعہ فریدیہ اسلام آباد\nمکتبہ شیخ الہند\nخان پلازہ کوہاٹی بازار نزد جامعہ فرقانیہ راولپنڈی\n0333-5375336"
+        },
+        {
+          "page": 160,
+          "excerpt": "معارف ترمذی جلد اول\t۱۵۹\tأبواب الأطعمة\nہاتھ ادھر ادھر گھمانے کو کیسے ناگوار سمجھ سکتے ہیں۔ فتح الباری، کتاب الاطعمة، باب من تتبع حوالی القصعة مع صاحبه اذا لم یعرف منه کراهیة، ۶۵۵/۹، شرح نووی علی صحیح مسلم، کتاب الاطعمة، باب جواز اکل المرق واستحباب الیقطین، ۱۸۰/۲\n۲۔ بعض حضرات فرماتے ہیں کہ اس تعارض کا"
+        },
+        {
+          "page": 319,
+          "excerpt": "معارف ترمذی جلد اوّل | ۳۱۸ | أبواب البرّ والصّلة\nاور بخیل اللہ کے ہاں مبغوض اور ناپسندیدہ اس وجہ سے ہوتا ہے کہ یہ شخص اپنے ذمے کے واجب اور فرض مالی حقوق ادا نہیں کرتا اور نفلی عبادت میں مصروف رہتا ہے، اور فرائض ادا نہیں کرتا، تو جو شخص فرائض و واجبات کو ادا کرتا ہو، زیادہ نفلی عبادات نہ کرتا ہو وہ ا"
+        },
+        {
+          "page": 478,
+          "excerpt": "معارف ترمذی جلد اوّل | ۴۷۷ | أبواب الطب\nمیں سے کسی کا کوئی ذکر نہیں، تو پھر امام ترمذی رحمہ اللہ نے یہ روایت اس باب میں کس وجہ سے ذکر کی ہے؟ الکوکب الدری ۹۲/۳۔\nیہ درست ہے کہ بظاہر اس حدیث کو باب سے مناسبت نہیں ہے، البتہ یوں تاویل کی جا سکتی ہے کہ امام ترمذی نے حضرت قتادہ سے کھمبی کے استعمال کے بارے "
+        },
+        {
+          "page": 637,
+          "excerpt": "اسلامی عبادات\n\nمُفتی مُحمَّد طارِق\nاستاذ حدیث جامعہ فریدیہ اسلام آباد\n\nمکتبہ شیخُ الْہِنْد\nخان پلازہ کوہاٹی بازار نزد جامعہ فرقانیہ راولپنڈی\n0333-5375336"
+        }
+      ],
+      "archive_location": "books/mj-1979-maarif-e-tirmezi-vol-1/"
+    }
+  ],
+  "partial_recovered": [
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1377-jame-tirmizi-fazal-ahmed-01",
+      "mjbz_id": "1377",
+      "series": "Jami' al-Tirmidhi Mutarjam ma' Mukhtasar Sharh",
+      "vol_num": 1,
+      "title_urdu": "جامع ترمذی مترجم مع مختصر شرح جلد اول",
+      "title_english": "Jami' al-Tirmidhi (Urdu Translation & Brief Commentary) Vol. 1",
+      "title_arabic": "جامع الترمذي مترجم مع مختصر شرح المجلد الأول",
+      "title_roman_urdu": "Jame Tirmizi Mutarjam ma' Mukhtasar Sharh Jild 1",
+      "author_urdu": "امام محمد بن عیسیٰ ترمذی رحمۃ اللہ علیہ (مترجم: مولانا فضل احمد رحمۃ اللہ علیہ)",
+      "author_english": "Imam Muhammad ibn Isa al-Tirmidhi Rahmatullahi Alayh (Trans. Maulana Fazal Ahmad Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت، اردو بازار، کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 809,
+      "text_pages_count": 783,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 26,
+      "blocked_pages": [
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        578,
+        579,
+        580,
+        581,
+        582,
+        583,
+        584,
+        585,
+        586,
+        587
+      ],
+      "text_char_count": 2185708,
+      "toc_count": 1693,
+      "page_offset": 0,
+      "source_url": "https://drive.google.com/file/d/1a6mA6Ne1zCcyjNrys9GHW-3t5FqH7LmJ/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 94393108,
+      "generated_at": "2027-01-02T04:25:58Z",
+      "webp_archive_part": "",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید نظر ثانی شدہ کمپیوٹر ایڈیشن\n\nمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا\nرسول خدا جو کچھ تم کو دیں اس کو لے لو اور جس سے منع فرمائیں اس سے باز آجاؤ\n\nجَامِعُ تِرْمِذِیْ\nمترجم مع مختصر شرح\n(جلد اول)\n\nاز تالیف\nامام محمد بن عیسیٰ ترمذی\nرحمۃ اللہ علیہ\n\nمترجم: مولانا فضل احمد"
+        },
+        {
+          "page": 196,
+          "excerpt": "ترمذی شریف / جلد اول | ۲۱۲ | ابواب الصلوٰة\n\nذَكَرُوا اللَّهَ إِلَى آخِرِ الْآيَةِ\n\nاپنے آپ پر ظلم کر لیتے ہیں تو اللہ کو یاد کرتے ہیں۔\n\nاس باب میں ابو مسعود اور ابو درداء، انس، ابو امامہ، معاذ، واثلہ اور ابو الیسر (جن کا نام کعب بن عمرو ہے) سے بھی روایت ہے۔ امام ترمذی کہتے ہیں حضرت علیؓ کی حدیث کو ہ"
+        },
+        {
+          "page": 392,
+          "excerpt": "ترمذی شریف / جلد اول\t۴۱۴\tابواب الجنائز\nرباح عَنْ أَبِيهِ عَنْ عُقْبَةَ بْنِ عَامِرٍ الْجُهَنِيِّ قَالَ ثَلُثُ سَاعَاتٍ كَانَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَنْهَانَا أَنْ نُصَلِّيَ فِيهِنَّ أَوْ نَقْبُرَ فِيهِنَّ مَوْتَانَا حِينَ تَطْلُعُ الشَّمْسُ بَازِغَةً حَتَّى تَرْتَفِعَ وَح"
+        },
+        {
+          "page": 613,
+          "excerpt": "ترمذی شریف/ جلد اول | ۶۴۹ | ابواب فضائل الجہاد\n\nرَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُمْنُ الْخَيْلِ فِي الشُّقْرِ\nیہ حدیث حسن غریب ہے ہم اسے صرف شیبان کی روایت سے جانتے ہیں۔\n\n۱۵۴۶- حدثنا احمد بن محمد ثنا عبدالله بن المبارك ثنا ابن لهيعة عن يزيد بن ابي حبيب عَنْ عَلِيِّ بْنِ رَبَاحٍ عَ"
+        },
+        {
+          "page": 809,
+          "excerpt": "تفاسیر و علوم قرآنی اور حدیث نبوی صلی اللہ علیہ وسلم پر\nدارالاشاعت کی مطبوعہ مستند کتب\n\nتفاسیر و علوم قرآنی\nتفسیر عثمانی مع تفسیر عنوانات جدیدہ نکات ۱ جلد | علامہ شبیر احمد عثمانی، ناظمہ: جناب محمد تقی رازی\nتفسیر مظہری اُردو ۱۲ جلدیں | قاضی محمد ثناء اللہ پانی پتی\nقصص القرآن ۴ حصے در ۲ جلد کامل | مو"
+        }
+      ],
+      "recovery_pct": 96.79,
+      "archive_location": "partial_recovered/mj-1377-jame-tirmizi-fazal-ahmed-01/"
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-1378-jame-tirmizi-fazal-ahmed-02",
+      "mjbz_id": "1378",
+      "series": "Jami' al-Tirmidhi Mutarjam ma' Mukhtasar Sharh",
+      "vol_num": 2,
+      "title_urdu": "جامع ترمذی مترجم مع مختصر شرح جلد دوم",
+      "title_english": "Jami' al-Tirmidhi (Urdu Translation & Brief Commentary) Vol. 2",
+      "title_arabic": "جامع الترمذي مترجم مع مختصر شرح المجلد الثاني",
+      "title_roman_urdu": "Jame Tirmizi Mutarjam ma' Mukhtasar Sharh Jild 2",
+      "author_urdu": "امام محمد بن عیسیٰ ترمذی رحمۃ اللہ علیہ (مترجم: مولانا فضل احمد رحمۃ اللہ علیہ)",
+      "author_english": "Imam Muhammad ibn Isa al-Tirmidhi Rahmatullahi Alayh (Trans. Maulana Fazal Ahmad Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت، اردو بازار، کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 628,
+      "text_pages_count": 603,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 25,
+      "blocked_pages": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437,
+        438,
+        439,
+        440,
+        531,
+        532,
+        533,
+        534,
+        535
+      ],
+      "text_char_count": 1750015,
+      "toc_count": 448,
+      "page_offset": 0,
+      "source_url": "https://drive.google.com/file/d/1waBJ5Q8p_yaKAZoIz-OiBENqM_5vskCU/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 73754564,
+      "generated_at": "2027-01-02T04:54:59Z",
+      "webp_archive_part": "books_dars_nizami_batch_07_of_49_webps_part2.zip",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "جدید نظر ثانی شدہ کمپیوٹر ایڈیشن\n\nمَاۤ اٰتٰكُمُ الرَّسُوْلُ فَخُذُوْهُ وَمَا نَهٰىكُمْ عَنْهُ فَانْتَهُوْا\nرسول خدا جو کچھ تم کو دیں اس کو لے لو اور جس سے منع فرمائیں اس سے باز آ جاؤ\n\nجَامِعُ تِرْمِذِیْ\nمترجم مع مختصر شرح\n\n(جلد دوم)\n\nاز تالیف\nامام محمد بن عیسیٰ ترمذی\nرحمۃ اللہ علیہ\n\nمترجم: مولانا فض"
+        },
+        {
+          "page": 161,
+          "excerpt": "ترمذی شریف/ جلد دوم\t۱۶۴\tابواب الاستیذان\nباب ۱۴۲۶ ۔ مَاجَاءَ فِیْ كَرَاهِيَةِ التَّسْلِيْمِ عَلٰى مَنْ يَبُوْلُ\n(۲۵۲۶) حدثنا بندار ونصر بن على قالانا ابواحمد الزبيرى عن سفيان عن الضحاك بن عثمان عَنْ نَافِعٍ عَنِ ابْنِ عُمَرَ أَنَّ رَجُلًا سَلَّمَ عَلَى النَّبِیِّ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ وَه"
+        },
+        {
+          "page": 312,
+          "excerpt": "ترمذی شریف/ جلد دوم | ۳۱۷ | ابواب تفسیر القرآن\n\nاَبِيْ هُرَيْرَةَ قَالَ قَالَ النَّبِيُّ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ حِيْنَ اُسْرِيَ بِيْ لَقِيْتُ مُوْسٰى قَالَ فَنَعَتَهُ فَإِذَا رَجُلٌ قَالَ حَسِبْتُهُ قَالَ مُضْطَرِبُ الرَّأْسِ كَاَنَّهُ مِنْ رِجَالِ شَنُوْءَةَ قَالَ وَلَقِيْتُ عِيْسٰى قَال"
+        },
+        {
+          "page": 472,
+          "excerpt": "ترمذی شریف/جلد دوم | ۴۷۸ | ابواب الدعوات\n\nعَلَيْنَا مُصِيْبَاتِ الدُّنْيَا وَمَتِّعْنَا بِاَسْمَاعِنَا وَاَبْصَارِنَا وَقُوَّتِنَا مَا اَحْيَيْتَنَا وَاجْعَلْهُ الْوَارِثَ مِنَّا وَاجْعَلْ ثَأْرَنَا عَلَى مَنْ ظَلَمَنَا وَانْصُرْنَا عَلَى مَنْ عَادَانَا وَلَا تَجْعَلْ مُصِيْبَتَنَا فِیْ دِيْنِنَا وَ"
+        },
+        {
+          "page": 628,
+          "excerpt": "تفاسیر و علوم قرآنی اور حدیث نبوی صلی اللہ علیہ وسلم پر\nدارالاشاعت کی مطبوعہ مستند کتب\n\nتفاسیر و علوم قرآنی\nتفسیر عثمانی، بترقیع عنوانات جدید، کتابت، 4 جلد ... علامہ شبیر احمد عثمانی، اہتمام مولانا جناب محمد تقی عثمانی\nتفسیر مظہری اُردو، 12 جلدیں ... قاضی محمد ثناء اللہ پانی پتی\nقصص القرآن، 4 حصے در"
+        }
+      ],
+      "recovery_pct": 96.02,
+      "archive_location": "partial_recovered/mj-1378-jame-tirmizi-fazal-ahmed-02/"
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-2032-sunan-e-ibn-e-majah-shareef-vol-1",
+      "mjbz_id": "2032",
+      "series": "Sunan Ibn Majah Mutarjam Urdu",
+      "vol_num": 1,
+      "title_urdu": "سنن ابن ماجہ شریف مترجم اردو مع مختصر شرح جلد اول",
+      "title_english": "Sunan Ibn Majah (Urdu Translation & Brief Commentary) Vol. 1",
+      "title_arabic": "سنن ابن ماجه مترجم أردو المجلد الأول",
+      "title_roman_urdu": "Sunan-e-Ibn-e-Majah Shareef Mutarjam Urdu Jild 1",
+      "author_urdu": "حافظ ابو عبد اللہ محمد بن یزید ابن ماجہ القزوینی رحمۃ اللہ علیہ (مترجم: مولانا محمد قاسم امین حفظہ اللہ)",
+      "author_english": "Imam Muhammad ibn Yazid Ibn Majah al-Qazwini Rahmatullahi Alayh (Trans. Maulana Muhammad Qasim Amin Hafizahullah)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبۃ العلم، اردو بازار، لاہور",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 625,
+      "text_pages_count": 592,
+      "blank_pages_count": 3,
+      "blank_pages": [
+        3,
+        7,
+        15
+      ],
+      "blocked_pages_count": 30,
+      "blocked_pages": [
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256
+      ],
+      "text_char_count": 1766371,
+      "toc_count": 30,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1aIUBZCK9r1qDzUddiskgangSkDIw7pnN/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 76896002,
+      "generated_at": "2027-01-02T05:01:30Z",
+      "webp_archive_part": "books_dars_nizami_batch_07_of_49_webps_part3.zip",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "مَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا\nرسول اللہ صلی اللہ علیہ وسلم جو کچھ تم کو دیں اس کو لے لو اور جس سے منع کریں اس سے باز آ جاؤ\n\nسُنَنِ اِبْنِ مَاجَہ شَرِیْف\nمُتَرْجَم اُرْدُو مَع مُخْتَصَر شَرْح\nجلد اول\n\nتألیف\nحافظ ابی عبد اللہ محمد بن یزید بن ماجہ القزوینی رحمۃ ال"
+        },
+        {
+          "page": 171,
+          "excerpt": "سنن ابن ماجہ (جلد: اوّل) | ۱۷۰ | کتاب الطهارة وسننها\n۴۴۰: حَدَّثَنَا أَبُوْ بَکْرِ بْنُ أَبِیْ شَیْبَةَ وَعَلِیُّ بْنُ مُحَمَّدٍ قَالَا ثَنَا وَکِیْعٌ عَنِ الْحَسَنِ بْنِ صَالِحٍ عَنْ عَبْدِ اللّٰهِ بْنِ مُحَمَّدِ بْنِ عَقِیْلٍ عَنِ الرُّبَیِّعِ بِنْتِ مُعَوِّذِ بْنِ عَفْرَاءَ قَالَتْ تَوَضَّأَ النَ"
+        },
+        {
+          "page": 329,
+          "excerpt": "سنن ابن ماجہ (جلد اوّل) | ۳۲۸ | کتاب اقامة الصلوٰة والسنة فيها\nوَالنَّائِمِ.\n۴۱ : بَابُ النَّهْيِ أَنْ يُسْبَقَ الْإِمَامُ بِالرُّكُوْعِ وَالسُّجُوْدِ\n۹۶۰ : حَدَّثَنَا أَبُوْ بَكْرِ بْنُ أَبِيْ شَيْبَةَ ثَنَا مُحَمَّدُ بْنُ عُبَيْدٍ عَنِ الْأَعْمَشِ عَنْ أَبِيْ صَالِحٍ عَنْ أَبِيْ هُرَيْرَةَ قَالَ ك"
+        },
+        {
+          "page": 477,
+          "excerpt": "سنن ابن ماجہ (جلد اول) | ۴۷۶ | کتاب اقامة الصلوٰۃ والسنۃ فیھا\n\nعَنْ سُلَیْمَانَ التَّیْمِیِّ عَنْ اَبِیْ عُثْمَانَ النَّھْدِیِّ عَنْ عَبْدِ اللّٰہِ بْنِ مَسْعُوْدٍ رَضِیَ اللّٰہُ تَعَالٰی عَنْہُ اَنَّ رَجُلًا اَصَابَ مِنِ امْرَاَۃٍ یَعْنِیْ مَا دُوْنَ الْفَاحِشَۃِ فَلَا اَدْرِیْ مَا بَلَغَ غَیْرَ اَ"
+        },
+        {
+          "page": 625,
+          "excerpt": "سنن ابن ماجہ (جلد: اول) | ۶۲۴ | کتاب الزکوٰۃ\nإِلَّا أَخَذَهَا الرَّحْمَنُ بِيَمِينِهِ وَإِنْ كَانَتْ تَمْرَةً فَتَرْبُوا فِي كَفِّ الرَّحْمَنِ حَتَّى تَكُونَ أَعْظَمَ مِنَ الْجَبَلِ وَيُرَبِّيهَا لَهُ كَمَا يُرَبِّي أَحَدُكُمْ فَلُوَّهُ أَوْ فَصِيلَهُ.\n\nمیں بڑھتے بڑھتے پہاڑ سے بھی بڑی ہو جاتی ہے اور"
+        }
+      ],
+      "recovery_pct": 95.2,
+      "archive_location": "partial_recovered/mj-2032-sunan-e-ibn-e-majah-shareef-vol-1/"
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-2033-sunan-e-ibn-e-majah-shareef-vol-2",
+      "mjbz_id": "2033",
+      "series": "Sunan Ibn Majah Mutarjam Urdu",
+      "vol_num": 2,
+      "title_urdu": "سنن ابن ماجہ شریف مترجم اردو مع مختصر شرح جلد دوم",
+      "title_english": "Sunan Ibn Majah (Urdu Translation & Brief Commentary) Vol. 2",
+      "title_arabic": "سنن ابن ماجه مترجم أردو المجلد الثاني",
+      "title_roman_urdu": "Sunan-e-Ibn-e-Majah Shareef Mutarjam Urdu Jild 2",
+      "author_urdu": "حافظ ابو عبد اللہ محمد بن یزید ابن ماجہ القزوینی رحمۃ اللہ علیہ (مترجم: مولانا محمد قاسم امین حفظہ اللہ)",
+      "author_english": "Imam Muhammad ibn Yazid Ibn Majah al-Qazwini Rahmatullahi Alayh (Trans. Maulana Muhammad Qasim Amin Hafizahullah)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبۃ العلم، اردو بازار، لاہور",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 473,
+      "text_pages_count": 458,
+      "blank_pages_count": 0,
+      "blank_pages": [],
+      "blocked_pages_count": 15,
+      "blocked_pages": [
+        145,
+        146,
+        147,
+        148,
+        149,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248
+      ],
+      "text_char_count": 1257396,
+      "toc_count": 473,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1zPzW9W8TljBsB1VitvtSnVpQwYCTjPav/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 53226006,
+      "generated_at": "2027-01-02T05:09:05Z",
+      "webp_archive_part": "books_dars_nizami_batch_07_of_49_webps_part3.zip",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا\nرسول اللہ صلی اللہ علیہ وسلم تم کو جو دیں اس کو لے لو اور جس چیز سے منع کریں اس سے باز آ جاؤ۔\nسُنَنِ اِبْنِ مَاجَہ شَرِیْف\nمُترجم اُردو مع مختصر شرح\nجلد دوم\nتالیف\nحَافِظُ أَبِی عَبْدِ اللهِ مُحَمَّدِ بْنِ يَزِيْدَ ابْنِ مَاجَةَ ا"
+        },
+        {
+          "page": 115,
+          "excerpt": "سنن ابن ماجہ (جلد دوم) | ۱۱۴ | کتاب الکفارات\n\nعِيسَى، جَمِيعًا عَنْ مُحَمَّدِ بْنِ هِلَالٍ، عَنْ أَبِيهِ، عَنْ أَبِي هُرَيْرَةَ قَالَ كَانَتْ يَمِينُ رَسُولِ اللَّهِ ﷺ لَا وَأَسْتَغْفِرُ اللَّهَ.\nہوتی: یہ بات ہے اور میں اللہ جل جلالہ سے استغفار کرتا ہوں۔\n\nخلاصۃ الباب ☆ ان احادیث مبارکہ سے قسم کا جائ"
+        },
+        {
+          "page": 234,
+          "excerpt": "سنن ابن ماجہ (جلد : دوم) | ۲۳۳ | کتاب الرھون\n\nالرَّزَّاقِ أَنَا مَعْمَرٌ عَنِ ابْنِ طَاوُسٍ عَنْ أَبِيهِ عَنِ ابْنِ عَبَّاسٍ قَالَ قَالَ رَسُولُ اللَّهِ ﷺ (لَأَنْ يَمْنَحَ أَحَدُكُمْ أَخَاهُ أَرْضَهُ خَيْرٌ لَهُ مِنْ أَنْ يَأْخُذَ عَلَيْهَا كَذَا وَكَذَا) لِشَيْءٍ مَعْلُومٍ .\nفَقَالَ ابْنُ عَبَّاسٍ "
+        },
+        {
+          "page": 358,
+          "excerpt": "سنن ابن ماجہ (جلد: دوم) | ۳۵۷ | کتاب الجہاد\n\nاللّٰهُ عَلَيْهِ وَسَلَّمَ إِنِّيْ كُنْتُ أَرَدْتُ الْجِهَادَ مَعَكَ أَبْتَغِيْ بِذٰلِكَ وَجْهَ اللّٰهِ وَالدَّارَ الْآخِرَةَ قَالَ وَيْحَكَ أَحَيَّةٌ أُمُّكَ قُلْتُ نَعَمْ يَا رَسُوْلَ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ قَالَ فَارْجِعْ إِلَيْهَا ف"
+        },
+        {
+          "page": 473,
+          "excerpt": "سنن ابن ماجہ (جلد: دوم) | ۴۷۲ | کتاب المناسک\n\n۱۰۸ : بَابُ الْحَجِّ مَاشِيًا\nباب: پیدل حج کرنا\n\n۳۱۱۹ : حَدَّثَنَا إِسْمَاعِيْلُ بْنُ حَفْصٍ الْأَيْلِيُّ ثَنَا يَحْيٰی بْنُ يَمَانٍ عَنْ حَمْزَةَ بْنِ حَبِيْبٍ الزَّيَّاتِ عَنْ حُمْرَانَ بْنِ أَعْيَنَ عَنْ أَبِي الطُّفَيْلِ عَنْ أَبِيْ سَعِيْدٍ قَالَ قَ"
+        }
+      ],
+      "recovery_pct": 96.83,
+      "archive_location": "partial_recovered/mj-2033-sunan-e-ibn-e-majah-shareef-vol-2/"
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-2034-sunan-e-ibn-e-majah-shareef-vol-3",
+      "mjbz_id": "2034",
+      "series": "Sunan Ibn Majah Mutarjam Urdu",
+      "vol_num": 3,
+      "title_urdu": "سنن ابن ماجہ شریف مترجم اردو مع مختصر شرح جلد سوم",
+      "title_english": "Sunan Ibn Majah (Urdu Translation & Brief Commentary) Vol. 3",
+      "title_arabic": "سنن ابن ماجه مترجم أردو المجلد الثالث",
+      "title_roman_urdu": "Sunan-e-Ibn-e-Majah Shareef Mutarjam Urdu Jild 3",
+      "author_urdu": "حافظ ابو عبد اللہ محمد بن یزید ابن ماجہ القزوینی رحمۃ اللہ علیہ (مترجم: مولانا محمد قاسم امین حفظہ اللہ)",
+      "author_english": "Imam Muhammad ibn Yazid Ibn Majah al-Qazwini Rahmatullahi Alayh (Trans. Maulana Muhammad Qasim Amin Hafizahullah)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبۃ العلم، اردو بازار، لاہور",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 421,
+      "text_pages_count": 389,
+      "blank_pages_count": 3,
+      "blank_pages": [
+        3,
+        15,
+        17
+      ],
+      "blocked_pages_count": 29,
+      "blocked_pages": [
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        317,
+        318,
+        319,
+        320,
+        321,
+        327,
+        328,
+        329,
+        330,
+        331,
+        378,
+        379,
+        380,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410
+      ],
+      "text_char_count": 1070717,
+      "toc_count": 402,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1vEyhItkhgfa1LZa4jV1_KYkN9B6d90Ss/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 47243312,
+      "generated_at": "2027-01-02T05:18:20Z",
+      "webp_archive_part": "books_dars_nizami_batch_07_of_49_webps_part3.zip",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "مَا اٰتٰکُمُ الرَّسُوْلُ فَخُذُوْہُ وَمَا نَہٰکُمْ عَنْہُ فَانْتَہُوْا\nرسول اللہ صلی اللہ علیہ وسلم جو کچھ تم کو دیں اس کو لے لو اور جس سے منع کریں اس سے باز آ جاؤ\n\nسُنَنِ اِبْنِ مَاجَہْ شَرِیْف\nمُتَرْجَم اُردو مع مختصر شرح\nجلد سوم\n\nتالیف\nحَافِظ اَبِیْ عَبْدِ اللّٰہِ مُحَمَّدِ بْنِ یَزِیْدِ ابْنِ مَ"
+        },
+        {
+          "page": 101,
+          "excerpt": "سنن ابن ماجہ (جلد: سوم) | ۱۰۰ | کتاب الاشربہ\n\nوَالْعِنَبَةِ.\"\n۳۳۷۹: حَدَّثَنَا مُحَمَّدُ بْنُ رُمْحٍ أَنْبَأَنَا اللَّيْثُ بْنُ سَعْدٍ عَنْ يَزِيْدَ بْنِ أَبِيْ حَبِيْبٍ أَنَّ خَالِدَ بْنَ كَثِيْرٍ الْهَمْدَانِيَّ حَدَّثَهُ أَنَّ السَّرِيَّ بْنَ إِسْمَاعِيْلَ حَدَّثَهُ أَنَّ الشَّعْبِيَّ حَدَّثَهُ أ"
+        },
+        {
+          "page": 198,
+          "excerpt": "سنن ابن ماجہ (جلد: سوم) | ۱۹۷ | کتاب الادب\nعَنِ الزُّهْرِيِّ ثَنَا ثَابِتٌ الزُّرَقِيُّ عَنْ أَبِيْ هُرَيْرَةَ قَالَ قَالَ رَسُوْلُ اللهِ ﷺ لَا تَسُبُّوا الرِّيْحَ فَإِنَّهَا مِنْ رُوْحِ اللهِ يَأْتِيْ بِالرَّحْمَةِ وَالْعَذَابِ وَلَكِنْ سَلُوا اللهَ مِنْ خَيْرِهَا : وَتَعَوَّذُوْا بِاللهِ مِنْ شَرِ"
+        },
+        {
+          "page": 305,
+          "excerpt": "سنن ابن ماجہ (جلد : سوم) | ۳۰۴ | کتاب الفتن\n\n[عربی]\nبِالْمَعْرُوفِ وَالنَّهْيِ عَنِ الْمُنْكَرِ قَالَ إِذَا ظَهَرَ فِيكُمْ مَا ظَهَرَ فِي الْأُمَمِ قَبْلَكُمْ قُلْنَا يَا رَسُولَ اللَّهِ فِي صِغَارِكُمْ وَالْفَاحِشَةُ فِي كِبَارِكُمْ وَالْعِلْمُ فِي رُذَالَتِكُمْ.\nقَالَ زَيْدٌ تَفْسِيرُ مَعْنَى قَوْ"
+        },
+        {
+          "page": 421,
+          "excerpt": "سنن ابن ماجہ (جلد : سوم) | ۴۲۰ | کتاب الزہد\n[عربی]\nمَنْ سَأَلَ الْجَنَّةَ ثَلَاثَ مَرَّاتٍ قَالَتِ الْجَنَّةُ اللَّهُمَّ أَدْخِلْهُ الْجَنَّةَ وَ مَنِ اسْتَجَارَ مِنَ النَّارِ ثَلَاثَ مَرَّاتٍ قَالَتِ النَّارُ اللَّهُمَّ أَجِرْهُ مِنَ النَّارِ.\n۴۳۴۱ : حَدَّثَنَا أَبُو بَكْرِ بْنُ أَبِي شَيْبَةَ وَ أ"
+        }
+      ],
+      "recovery_pct": 93.11,
+      "archive_location": "partial_recovered/mj-2034-sunan-e-ibn-e-majah-shareef-vol-3/"
+    },
+    {
+      "schema_version": "2.0",
+      "slug": "mj-2059-tarjama-sunan-abi-dawood-shareef-vol-1",
+      "mjbz_id": "2059",
+      "series": "Fadl al-Ma'bud Sharh Urdu Sunan Abi Dawud",
+      "vol_num": 1,
+      "title_urdu": "فضل المعبود شرح اردو سنن ابی داؤد شریف جلد اول",
+      "title_english": "Fadl al-Ma'bud (Urdu Translation & Commentary on Sunan Abi Dawud) Vol. 1",
+      "title_arabic": "فضل المعبود شرح أردو سنن أبي داود المجلد الأول",
+      "title_roman_urdu": "Fadl al-Ma'bud Tarjama Sunan Abi Dawood Shareef Jild 1",
+      "author_urdu": "امام ابو داؤد سلیمان بن الاشعث السجستانی رحمۃ اللہ علیہ (مترجم و شارح: شیخ الحدیث مولانا منظور احمد حفظہ اللہ)",
+      "author_english": "Imam Abu Dawud Sulayman ibn al-Ash'ath al-Sijistani Rahmatullahi Alayh (Trans. Maulana Manzoor Ahmad Hafizahullah)",
+      "honorific_status": "deceased",
+      "publisher": "المصباح، ۱۶۔ اردو بازار، لاہور",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 721,
+      "text_pages_count": 714,
+      "blank_pages_count": 2,
+      "blank_pages": [
+        37,
+        721
+      ],
+      "blocked_pages_count": 5,
+      "blocked_pages": [
+        271,
+        272,
+        273,
+        274,
+        275
+      ],
+      "text_char_count": 1866162,
+      "toc_count": 50,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1L5wUY8JIdw7ynyH4yxQFw4qocMfC7ZYg/view",
+      "cover_image": "cover.webp",
+      "full_text_file": "full_text.txt",
+      "total_webp_bytes": 147308982,
+      "generated_at": "2027-01-02T05:18:20Z",
+      "webp_archive_part": "books_dars_nizami_batch_07_of_49_webps_part3.zip",
+      "samples": [
+        {
+          "page": 1,
+          "excerpt": "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا\nرسول اللہؐ جو کچھ تم کو دیں اُس کو لے لو اور جس سے منع کریں اس سے باز آ جاؤ\n\nفضل المعبود\nفِي شَرْحِهِ\nسُنَنِ أَبِي دَاوُدَ شَرِيفْ\nدُرست متن مع اُردو ترجمہ و شرح\nجلد اوّل\n\nشیخ الحدیث مولانا منظور احمد دامت فیوضہم\nفاضل دارالعلوم د"
+        },
+        {
+          "page": 180,
+          "excerpt": "سنن ابی داؤد جلد اول | ۱۷۹ | کتاب الطہارة\n\n(شرح) اس باب کے عنوان کا مطلب یہ ہے کہ آدمی جماع تو کرے مگر انزال نہ ہو ۔ ابنِ شہاب زہری نے اپنے کسی پسندیدہ شخص سے روایت کی ہے جو مجہول ہے ۔ ابن خزیمہ نے بڑی محنت سے اسے ڈھونڈ نکالا تو وہ ابو حازم سلمہ بن دینار نکلا ۔ ویسے ترمذی میں یہ حدیث ابن شہاب نے بلا"
+        },
+        {
+          "page": 363,
+          "excerpt": "سنن ابی داؤد جلد اول | ۳۶۲ | کتاب الصلوٰة\nمشوش کرے یا فخر و مباہات اور ریاکاری و شہرت طلبی کے لئے ہو جیسا کہ یہود و نصاریٰ کرتے ہیں ۔ یہ تشبیہ ہی اس قول کی وضاحت کے لئے کافی ہے کہ اس میں ایک خاص قسم کی تزئین و آرائش مراد ہے ۔ خود انہی عبداللہؓ بن عباس سے سورہ نور کی آیت : فِي بُيُوتٍ أَذِنَ اللهُ أَ"
+        },
+        {
+          "page": 541,
+          "excerpt": "سنن ابی داؤد جلد اول | ۵۴۰ | کتاب الصلوٰة\n\nإِلٰى غَيْرِ سُتْرَةٍ فَإِنَّهُ يَقْطَعُ صَلَوٰتَهُ الْكَلْبُ وَالْحِمَارُ وَالْخِنْزِيرُ وَالْيَهُودِيُّ وَالْمَجُوسِيُّ وَالْمَرْأَةُ وَيُجْزِئُ عَنْهُ إِذَا مَرُّوا بَيْنَ يَدَيْهِ عَلٰى قَذْفَةٍ بِحَجَرٍ۔ قَالَ أَبُو دَاوُدَ فِي نَفْسِي مِنْ هٰذَا الْحَ"
+        },
+        {
+          "page": 720,
+          "excerpt": "سنن ابو داؤد جلد اول | ۷۱۹ | کتاب الصلوٰۃ\nعَنْ أَبِیْ صَالِحٍ عَنْ أَبِیْ هُرَیْرَةَ أَنَّ النَّبِیَّ صَلَّی اللّٰهُ عَلَیْهِ وَسَلَّمَ کَانَ یَقُوْلُ فِیْ سُجُوْدِهِ اَللّٰهُمَّ اغْفِرْ لِیْ ذَنْبِیْ کُلَّهُ دِقَّهُ وَجُلَّهُ وَأَوَّلَهُ وَآخِرَهُ زَادَ ابْنُ السَّرْحِ عَلَانِیَتَهُ وَسِرَّهُ۔\nابوہ"
+        }
+      ],
+      "recovery_pct": 99.31,
+      "archive_location": "partial_recovered/mj-2059-tarjama-sunan-abi-dawood-shareef-vol-1/"
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

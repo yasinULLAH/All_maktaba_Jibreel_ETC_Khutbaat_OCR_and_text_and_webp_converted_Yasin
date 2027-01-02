@@ -1,0 +1,1048 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "DARS_NIZAMI_BATCH_09_OF_49",
+  "generated_at": "2027-01-02T08:12:59Z",
+  "total_books": 15,
+  "complete_books": 10,
+  "partial_recovered_books": 5,
+  "total_pages": 7370,
+  "total_text_pages": 7113,
+  "total_blank_pages": 2,
+  "total_blocked_pages": 255,
+  "recovery_rate_pct": 96.54,
+  "total_chars": 15621628,
+  "total_toc_entries": 7593,
+  "total_webp_bytes": 869210940,
+  "audit_errors": 0,
+  "books": [
+    {
+      "slug": "mj-2036-sunan-e-nasai-shareef-vol-2",
+      "mjbz_id": "2036",
+      "series": "Sunan-e-Nasai Shareef (Qasmi)",
+      "vol_num": 2,
+      "title_urdu": "سُننِ نسائی شریف مترجم جلد دوم",
+      "title_english": "Sunan-e-Nasai Shareef Mutarjam Vol. 2",
+      "title_arabic": "سنن النسائي الشريف (مترجم) - المجلد الثاني",
+      "title_roman_urdu": "Sunan-e-Nasai Shareef Mutarjam Jild 2",
+      "author_urdu": "امام ابو عبدالرحمن احمد بن شعیب النسائی رحمۃ اللہ علیہ (مترجم: مولانا خورشید حسن قاسمی)",
+      "author_english": "Imam Abu Abdur Rahman Ahmad ibn Shu'ayb al-Nasa'i Rahmatullahi Alayh (Translator: Maulana Khursheed Hasan Qasmi)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبۃ العلم، ۱۸- اردو بازار، لاہور، پاکستان",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 577,
+      "text_pages_count": 511,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 66,
+      "text_char_count": 1509234,
+      "toc_count": 413,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1WZv77EttBTq0OM--OR7YiCplUDicUZr5/view",
+      "archive_path": "partial_recovered/mj-2036-sunan-e-nasai-shareef-vol-2",
+      "status": "partial_recovered",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "سُننِ نسائی شریف مترجم\n\nتالیف\nامام ابو عبدالرحمن احمد بن شعیب النسائی\n\nمترجم: مولانا خورشید حسن قاسمی\n\nجلد دوم\n\nمکتبۃ العلم\n۱۸- اردو بازار، لاہور، پاکستان"
+        },
+        {
+          "page": null,
+          "excerpt": "سنن نسائی شریف جلد دوم | ۱۱۴ | روزوں کی کتاب\n\nقَالَ قَالَ لِيْ رَسُولُ اللهِ ﷺ إِذَا صُمْتَ شَيْئًا مِّنَ الشَّهْرِ فَصُمْ ثَلٰثَ عَشْرَةَ وَأَرْبَعَ عَشْرَةَ وَخَمْسَ عَشْرَةَ.\n۲۴۲۹: أَخْبَرَنَا مُحَمَّدُ بْنُ مَنْصُوْرٍ عَنْ سُفْيَانَ عَن"
+        },
+        {
+          "page": null,
+          "excerpt": "سنن نسائی شریف جلد دوم | ۲۱۶ | حج کی کتاب\n\nالْمَدِينَةِ هَدْيًا وَإِذَا فَاطِمَةُ رَضِيَ اللَّهُ تَعَالَى عَنْهَا قَدْ لَبِسَتْ ثِيَابًا صَبِيغًا وَاكْتَحَلَتْ قَالَ فَانْطَلَقْتُ مُحَرِّشًا أَسْتَفْتِي رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْ"
+        },
+        {
+          "page": null,
+          "excerpt": "سنن نسائی شریف جلد دوم | ۳۴۶ | جہاد کی کتاب\n\nاور زندگی کے ہر شعبہ میں اسلام کے طریقہ رائج اور نافذ کرے۔ واضح رہے کہ رسول کریم صلی اللہ علیہ وسلم کی نبوت پر وہی شخص رضامند ہوگا جو کہ حکم خداوندی کو تمام امور پر مقدم رکھے۔\n\n۳۱۳۷ : أَخْبَرَنَا"
+        },
+        {
+          "page": null,
+          "excerpt": "سنن نسائی شریف جلد دوم | ۴۴۸ | نکاح کی کتاب\n\nتُسَامِيْنِيْ مِنْ أَزْوَاجِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فَقَالَتْ أَزْوَاجُكَ أَرْسَلْنَنِيْ وَهُنَّ يَنْشُدْنَكَ الْعَدْلَ فِي ابْنَةِ أَبِيْ قُحَافَةَ ثُمَّ أَقْبَلَتْ عَلَيَّ ت"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2039-sunan-ul-nasai-shareef-vol-2",
+      "mjbz_id": "2039",
+      "series": "Sunan-ul-Nasai Shareef (Qutbi)",
+      "vol_num": 2,
+      "title_urdu": "سنن النسائی شریف مع شرح النسائی اُردو جلد دوم",
+      "title_english": "Sunan-ul-Nasai Shareef Ma'a Sharh-ul-Nasai Urdu Vol. 2",
+      "title_arabic": "سنن النسائي الشريف مع شرح النسائي بالأردية - المجلد الثاني",
+      "title_roman_urdu": "Sunan-ul-Nasai Shareef Ma'a Sharh-ul-Nasai Urdu Jild 2",
+      "author_urdu": "امام ابو عبدالرحمن احمد بن شعیب النسائی رحمۃ اللہ علیہ (ترجمہ و تشریح: مولانا خلیل الرحمن قطبی)",
+      "author_english": "Imam Abu Abdur Rahman Ahmad ibn Shu'ayb al-Nasa'i Rahmatullahi Alayh (Translation & Commentary: Maulana Khalil-ur-Rahman Qutbi)",
+      "honorific_status": "deceased",
+      "publisher": "زمزم پبلشرز، اردو بازار، کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 633,
+      "text_pages_count": 633,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1442897,
+      "toc_count": 544,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1cjeQ61758-wARnojmiaOLYcwCQY14GRw/view",
+      "archive_path": "books/mj-2039-sunan-ul-nasai-shareef-vol-2",
+      "status": "complete",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "رسول اللہ صلی اللہ علیہ وسلم جو تم کو دیں اُس کو لے لو اور جس سے منع کریں اُس سے باز رہو۔ (سورۃ الحشر)\n\nسُنَنَ النَّسَائِی شَرِیْف\n\nتصنیف\nامام ابو عبدالرحمن احمد بن شعیب النسائی\n\nمعہ\nشَرْحُ النَّسَائِی\nاُردو جلد دوم\n\nترجمہ و تشریح\nمولانا خل"
+        },
+        {
+          "page": null,
+          "excerpt": "۱۲۶  شرح النسائی جلد دوم\n\nيخاف منى قد غفرت لعبدى وأدخلته الجنة.\nعقبہ بن عامر رضی اللہ عنہ کی روایت ہے انہوں نے کہا کہ میں نے رسول اللہ ﷺ کو فرماتے سنا تیرا رب راضی ہوتا ہے بکریوں کے چرواہے سے جو پہاڑ کی چوٹی پر نماز کے واسطے اذان دیتا ہے او"
+        },
+        {
+          "page": null,
+          "excerpt": "۲۵۲\nشرح النسائی جلد دوم\nسہیل اپنے والد ابو صالح ذکوان سے وہ حضرت ابو ہریرہ رضی اللہ عنہ سے وہ رسول اللہ ﷺ سے روایت کرتے ہیں کہ آپ ﷺ نے فرمایا بہترین صفوں مردوں کی پہلی صف ہے اور بدترین صفوں ان کی پچھلی صف اور بہترین صفوں عورتوں کی پچھلی صف "
+        },
+        {
+          "page": null,
+          "excerpt": "فانصتوا“ کی زیادہ کو نہ صرف صحیح قرار دیا ہے بلکہ اس کو اپنی صحیح میں حضرت ابوموسیٰ اشعریؓ کی حدیث میں سلیمان تیمیؒ سے قتادہ سے روایت کی ہے اور اس پر ابوداؤد وغیرہ نے جو کلام کیا ہے اس کے جواب کی پوری تفصیل عنوان سابق کے تحت گزر چکی ہے اور "
+        },
+        {
+          "page": null,
+          "excerpt": "۵۰۴\nشرح النسائی جلد دوم\nہیں اور سکون کے ساتھ بھی کیا اس کے ساتھ اس کے غیر کی بھی درخواست کرتے ہو یا فقط اسی کا سوال کرتے ہو سکون کے ساتھ پڑھنے کی صورت میں یہ مطلب ہوگا کہ رفاقت کا سوال کرتے ہو یا علاوہ اس کے کسی اور چیز کا سبحان اللہ خود ان"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2037-sunan-e-nasai-shareef-vol-3",
+      "mjbz_id": "2037",
+      "series": "Sunan-e-Nasai Shareef (Qasmi)",
+      "vol_num": 3,
+      "title_urdu": "سُنَن نَسَائِی شَرِیْف مترجم — جلد سوم",
+      "title_english": "Sunan-e-Nasai Shareef Mutarjam Vol. 3",
+      "title_arabic": "سنن النسائي الشريف (مترجم) - المجلد الثالث",
+      "title_roman_urdu": "Sunan-e-Nasai Shareef Mutarjam Jild 3",
+      "author_urdu": "امام ابو عبد الرحمن احمد بن شعیب النسائی رحمۃ اللہ علیہ (مترجم: مولانا خورشید حسن قاسمی)",
+      "author_english": "Imam Abu Abdur Rahman Ahmad ibn Shu'ayb al-Nasa'i Rahmatullahi Alayh (Translator: Maulana Khursheed Hasan Qasmi)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبۃ العلم، ۱۸ - اردو بازار، لاہور، پاکستان",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 689,
+      "text_pages_count": 613,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 76,
+      "text_char_count": 1699744,
+      "toc_count": 760,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1eYP_d58xOWlwZYuZx1P6n3W1fkMWw-9f/view",
+      "archive_path": "partial_recovered/mj-2037-sunan-e-nasai-shareef-vol-3",
+      "status": "partial_recovered",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "سُنَن نَسَائِی شَرِیْف مترجم\nتالیف\nامام ابو عبد الرحمن احمد بن شعیب النسائی\nمترجم: مولانا خورشید حسن قاسمی\nجلد سوم\nمکتبۃ العلم\n۱۸ - اردو بازار، لاہور پاکستان"
+        },
+        {
+          "page": null,
+          "excerpt": "سنن نسائی شریف جلد سوم\n۱۳۲\nجنگ سے متعلق احادیث\n\nوَالَّذِيْنَ لَا يَدْعُوْنَ مَعَ اللهِ اِلٰهًا اٰخَرَ قَالَ اَبُوْ عَبْدِ الرَّحْمٰنِ هٰذَا خَطَاٌ وَالصَّوَابُ الَّذِيْ قَبْلَهُ وَحَدِيْثُ يَزِيْدَ هٰذَا خَطَاٌ اِنَّمَا هُوَ وَاصِلٌ وَاللهُ"
+        },
+        {
+          "page": null,
+          "excerpt": "سنن نسائی شریف جلد سوم | ۲۷۴ | قربانی کی کتاب\n\n۲۰۲۹: بَابُ تَسْمِيَةِ اللَّهِ عَزَّ وَجَلَّ عَلَى الضَّحِيَّةِ\nباب: قربانی ذبح کرتے وقت بسم اللہ پڑھنے کا بیان\n\n۴۴۲۳: أَخْبَرَنَا أَحْمَدُ بْنُ نَاصِحٍ قَالَ حَدَّثَنَا هُشَيْمٌ عَنْ شُعْبَةَ "
+        },
+        {
+          "page": null,
+          "excerpt": "سنن نسائی شریف جلد سوم | ۴۰۴ | قسامت کی احادیث\n\n۴۸۲۱: أَخْبَرَنَا أَحْمَدُ بْنُ يَحْيٰى قَالَ حَدَّثَنَا أَبُو نُعَيْمٍ قَالَ حَدَّثَنَا يُوسُفُ بْنُ صُهَيْبٍ قَالَ حَدَّثَنِي عَبْدُ اللهِ ابْنُ بُرَيْدَةَ أَنَّ امْرَأَةً حَذَفَتِ امْرَأَةً"
+        },
+        {
+          "page": null,
+          "excerpt": "سنن نسائی شریف جلد سوم | ۵۴۹ | آرائش و زیبائش کی احادیث\n\nبِهَا النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ اشْتَرِ هٰذِهٖ وَسَاقَ الْحَدِيْثَ۔\nصلی اللہ علیہ وسلم کی خدمت میں لے کر حاضر ہوئے اور عرض کیا: آپ اس کو خرید لیں۔ آخر حدیث "
+        }
+      ]
+    },
+    {
+      "slug": "mj-2040-sunan-ul-nasai-shareef-vol-3",
+      "mjbz_id": "2040",
+      "series": "Sunan-ul-Nasai Shareef (Qutbi)",
+      "vol_num": 3,
+      "title_urdu": "سُنَنِ النَّسَائِی شَرِیْف معہ شَرْحُ النَّسَائِی (اُردو جلد سوم)",
+      "title_english": "Sunan-ul-Nasai Shareef Ma'a Sharh-ul-Nasai Urdu Vol. 3",
+      "title_arabic": "سنن النسائي الشريف مع شرح النسائي بالأردية - المجلد الثالث",
+      "title_roman_urdu": "Sunan-ul-Nasai Shareef Ma'a Sharh-ul-Nasai Urdu Jild 3",
+      "author_urdu": "امام ابو عبدالرحمن احمد بن شعیب النسائی رحمۃ اللہ علیہ (ترجمہ و تشریح: مولانا خلیل الرحمن صاحب)",
+      "author_english": "Imam Abu Abdur Rahman Ahmad ibn Shu'ayb al-Nasa'i Rahmatullahi Alayh (Translation & Commentary: Maulana Khalil-ur-Rahman)",
+      "honorific_status": "deceased",
+      "publisher": "زمزم پبلشرز کراچی، شاہ زیب سنٹر نزد مقدس مسجد، اُردو بازار کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 577,
+      "text_pages_count": 577,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1345367,
+      "toc_count": 517,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/10mcapugtbB8zbAQqAgD7j3fIRi2HY3Xz/view",
+      "archive_path": "books/mj-2040-sunan-ul-nasai-shareef-vol-3",
+      "status": "complete",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "رسول اللہ صلی اللہ علیہ وسلم جو تم کو دیں اُس کو لے لو اور جس سے منع کریں اُس سے باز رہو۔ (سورۃ الحشر)\nسُنَنِ النَّسَائِی شَرِیْف\nتصنیف\nاِمَامِ اَبُو عَبْدُ الرَّحْمٰن اَحْمَد بِن شُعَیْب النَّسَائِی\nمعہ\nشَرْحُ النَّسَائِی\nاُردو جلد سوم\nترج"
+        },
+        {
+          "page": null,
+          "excerpt": "شرح النسائی جلد سوم\n۱۱۵\nتشریح: حضرت انس رضی اللہ تعالیٰ عنہ کے قول ”كان رسول الله صلى الله عليه وسلم لا يرفع يديه الخ“ سے بظاہر معلوم ہوتا ہے کہ حضور صلی اللہ علیہ وسلم استسقاء کے علاوہ کسی اور دعاء میں ہاتھ نہ اٹھاتے تھے حالانکہ استسقاء کے"
+        },
+        {
+          "page": null,
+          "excerpt": "۲۳۰ شرح النسائی جلد سوم\nکی ہے اور صحت وتندرستی عطا فرما ان بندوں کے ساتھ جن کو تو نے صحت وعافیت عطا فرمائی اور مدد کر میری ان لوگوں کے ساتھ جن کی تو نے مدد کی ہے اور جو کچھ تو نے عطا فرمایا اس میں برکت دیجئے اور مجھے قضاء وقدر کی برائی سے م"
+        },
+        {
+          "page": null,
+          "excerpt": "۳۴۵\nشرح النسائی جلد سوم\nآہستہ سے اپنی چادر لی پھر آہستہ سے دروازہ کھولا اور آہستہ سے نکلے اور میں اپنی قمیص اوڑھنی کی طرح سر پر ڈالی اور اپنا تہ بند اوڑھا اور آپ کے نشان قدم پر چلنے لگی یہاں تک کہ آپ بقیع میں پہنچے پھر دونوں ہاتھ اٹھا کر تی"
+        },
+        {
+          "page": null,
+          "excerpt": "شرح النسائی جلد سوم | ۴۶۰\nحضرت عبداللہ بن عمرو بن العاص رضی اللہ تعالیٰ عنہ کہتے ہیں کہ رسول اللہ صلی اللہ علیہ وسلم نے فرمایا جو شخص ہمیشہ روزہ رکھے اس نے روزہ نہیں رکھا اور نہ افطار کیا۔\n\nاخبرنا ابراهيم بن الحسن قال حدثنا حجاج بن محمد قال"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2015-shamail-e-tirmezi",
+      "mjbz_id": "2015",
+      "series": "Shamail-e-Tirmezi",
+      "vol_num": 1,
+      "title_urdu": "شمائل ترمذی مع اردو شرح خصائل نبوی صلی اللہ علیہ وسلم",
+      "title_english": "Shamail-e-Tirmezi Ma'a Urdu Sharh Khasail-e-Nabawi",
+      "title_arabic": "الشمائل المحمدية للترمذي مع شرحها بالأردية خصائل نبوي",
+      "title_roman_urdu": "Shamail-e-Tirmezi Ma'a Urdu Sharh Khasail-e-Nabawi",
+      "author_urdu": "امام المحدثین حافظ محمد بن عیسیٰ بن سورہ ترمذی رحمۃ اللہ علیہ (شارح: حضرت مولانا محمد زکریا کاندھلوی رحمۃ اللہ علیہ)",
+      "author_english": "Imam Muhammad ibn Isa al-Tirmidhi Rahmatullahi Alayh (Commentator: Maulana Muhammad Zakariyya Kandhlawi Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "اسلامی کتب خانہ، الحمد مارکیٹ، غزنی سٹریٹ، اردو بازار لاہور",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 369,
+      "text_pages_count": 341,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 28,
+      "text_char_count": 666196,
+      "toc_count": 122,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1YdRDPnbzEy1DkyeocbGXbGMRVogub_92/view",
+      "archive_path": "partial_recovered/mj-2015-shamail-e-tirmezi",
+      "status": "partial_recovered",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "اِنَّكَ لَعَلٰى خُلُقٍ عَظِيْمٍ\n\nشمائل ترمذی\nمع اردو شرح\nخصائل نبوی صلی اللہ علیہ وسلم\n\nمؤلفہ\nامام المحدثین حافظ محمد بن عیسیٰ بن سورہ ترمذی\n\nاز:\nحضرت مولانا محمد زکریا صاحب شیخ الحدیث مدرسہ مظاہر علوم سہارنپور\n\nاسلامی کتب خانہ"
+        },
+        {
+          "page": null,
+          "excerpt": "۶۸\nشمائل ترمذی\nکہ عرب کے جوتے میں چونکہ پنجہ نہیں ہوتا نیچے چپٹی اور پر تسمہ اس لیے جوتہ پہنے ہوئے بھی وضو ہو سکتا ہے اور بے تکلف پاؤں دھل سکتا ہے اس لیے حضور ﷺ کبھی کبھی تعلیم و جواز کے واسطے ایسا بھی کر لیتے تھے۔ بعض علماء نے اس میں وضو ک"
+        },
+        {
+          "page": null,
+          "excerpt": "شمائل ترمذی | ۱۵۶\n\nکبھی کھجور کے ساتھ کہ رغبت کسی وقت میٹھے کی ہوتی ہے کسی وقت نمکین کی۔\n\n(۷) حدثنا علي بن حجر انبانا شريك عن عبدالله بن محمد بن عقيل عن الربيع بنت معوذ بن عفراء قالت أَتَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ بِق"
+        },
+        {
+          "page": null,
+          "excerpt": "شمائل ترمذی | ۲۲۴\n\nاور تین، آٹھ اور تین، دس اور تین رکعتیں ذکر فرمائی اس تفصیل کے ساتھ ذکر کرنا اور تین رکعت کو ہر جگہ بلا کم و زیادہ علیحدہ ذکر کرنا اس پر صاف دلیل ہے کہ یہ کوئی ایسی نماز ہے جس میں کمی زیادتی نہیں ہوتی تھی یہ تین ہی رکعتیں"
+        },
+        {
+          "page": null,
+          "excerpt": "يَشْتَهِي وَلَا يُؤْيِسُ مِنْهُ وَلَا يُجِيبُ فِيهِ قَدْ تَرَكَ نَفْسَهُ مِنْ ثَلَاثٍ الْمِرَاءِ وَالْأَكْبَارِ وَمَا لَا يَعْنِيهِ وَتَرَكَ النَّاسَ مِنْ ثَلَاثٍ كَانَ لَا يَذُمُّ أَحَدًا وَلَا يَعِيبُهُ وَلَا يَطْلُبُ عَوْرَتَهُ وَلَا يَت"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2020-sharh-shamail-e-tirmezi-vol-1",
+      "mjbz_id": "2020",
+      "series": "Sharh Shamail-e-Tirmezi (Haqqani)",
+      "vol_num": 1,
+      "title_urdu": "شَرْح شَمَائِلِ تِرْمِذِی (جلد اول)",
+      "title_english": "Sharh Shamail-e-Tirmezi Vol. 1",
+      "title_arabic": "شرح الشمائل المحمدية للترمذي - المجلد الأول",
+      "title_roman_urdu": "Sharh Shamail-e-Tirmezi Jild 1",
+      "author_urdu": "مولانا عبدالقیوم حقانی حفظہ اللہ (متن: امام ابو عیسیٰ محمد بن عیسیٰ الترمذی رحمۃ اللہ علیہ)",
+      "author_english": "Maulana Abdul Qayyum Haqqani Hafizahullah (Original Text: Imam Abu Isa Muhammad ibn Isa al-Tirmidhi Rahmatullahi Alayh)",
+      "honorific_status": "living",
+      "publisher": "القاسم اکیڈمی جامعہ ابو ہریرہ، خالق آباد نوشہرہ",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 745,
+      "text_pages_count": 745,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1232522,
+      "toc_count": 801,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/11MKSxC49CBF0KkS2tz2FnW7g-JSQ2n3f/view",
+      "archive_path": "books/mj-2020-sharh-shamail-e-tirmezi-vol-1",
+      "status": "complete",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "وَإِنَّكَ لَعَلَى خُلُقٍ عَظِيمٍ\nشَرْح شَمَائِلِ تِرْمِذِی\nجلد اول\nمولانا عبدالقیوم حقانی\nالقاسم اکیڈمی • جامعہ ابو ہریرہ"
+        },
+        {
+          "page": null,
+          "excerpt": "شرح شمائل ترمذی { ۱۴۹ } جلد اوّل\nبحث اس سے قبل عرض کی جاچکی ہے یہاں لفظِ مشذب نیا آیا ہے باب تفعیل سے ہے مجرد میں باب نصر سے آتا ہے دونوں کا معنی ایک ہے جب کسی درخت کی شاخیں کاٹ دی جائیں تو لمبا نظر آتا ہے کھجور کی زائد اور خشک شاخوں کے کاٹ"
+        },
+        {
+          "page": null,
+          "excerpt": "شرح شمائل ترمذی  { ۲۹۸ }  جلد اول\nمہندی کا خضاب استعمال کیا ہو اور بال سرخ ہو گئے ہوں۔ شیخ ابراہیم البیجوریؒ فرماتے ہیں۔\nوالشعر الابيض منه مصبوغ بالحمرة بناء على ثبوت الخضب منه صلى الله عليه وسلم ويحتمل ان المراد شعره الأبيض يخالطه حمرة في "
+        },
+        {
+          "page": null,
+          "excerpt": "شرح شمائل ترمذی { ۴۴۷ } جلد اول\n\nروایت کے مطابق وہ آپؐ کے بدری صحابی حضرت معیقیبؓ کی تحویل میں رہتی تھی اور آپؐ نے ان کو اس کا ذمہ دار قرار دیا تھا۔ حضور اقدس صلی اللہ علیہ وسلم کے بعد حضرت ابو بکر صدیقؓ کے زمانہ خلافت (تقریباً دو سال تین م"
+        },
+        {
+          "page": null,
+          "excerpt": "شرح شمائل ترمذی { ۵۹۶ } جلد اول\n\nسالن تھا)۔\n(۴) وفی حديث لم يقفر بيت فيه خل . (اور ایک حدیث میں ہے کہ جس گھر میں سرکہ ہو وہ خالی نہیں یعنی سالن سے)\n\nکیا سرکہ افضل الادام بھی ہے ؟\nاس میں شک نہیں کہ سرکہ اچھی، عمدہ اور حضور اقدس صلی اللہ علیہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2021-sharh-shamail-e-tirmezi-vol-2",
+      "mjbz_id": "2021",
+      "series": "Sharh Shamail-e-Tirmezi (Haqqani)",
+      "vol_num": 2,
+      "title_urdu": "شرح شمائل ترمذی (جلد دوم)",
+      "title_english": "Sharh Shamail-e-Tirmezi Vol. 2",
+      "title_arabic": "شرح الشمائل المحمدية للترمذي - المجلد الثاني",
+      "title_roman_urdu": "Sharh Shamail-e-Tirmezi Jild 2",
+      "author_urdu": "مولانا عبدالقیوم حقانی حفظہ اللہ (متن: امام ابو عیسیٰ محمد بن عیسیٰ الترمذی رحمۃ اللہ علیہ)",
+      "author_english": "Maulana Abdul Qayyum Haqqani Hafizahullah (Original Text: Imam Abu Isa Muhammad ibn Isa al-Tirmidhi Rahmatullahi Alayh)",
+      "honorific_status": "living",
+      "publisher": "القاسم اکیڈمی، جامعہ ابوہریرہ خالق آباد نوشہرہ",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 641,
+      "text_pages_count": 636,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 5,
+      "text_char_count": 1077575,
+      "toc_count": 751,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1TIq09df9-c741CqMaAwewhN1iJFTpOtF/view",
+      "archive_path": "partial_recovered/mj-2021-sharh-shamail-e-tirmezi-vol-2",
+      "status": "partial_recovered",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "وَإِنَّكَ لَعَلَى خُلُقٍ عَظِيمٍ\nشرح شمائل ترمذی\nجلد دوم\nمولانا عبد القیوم حقانی\nالقاسم اکیڈمی • جامعہ ابوہریرہ"
+        },
+        {
+          "page": null,
+          "excerpt": "شرح شمائل ترمذی { ۱۲۷ } جلد دوم\nنے ان کے قول کو بطور تمثیل کے کہا ہے)\n(۲۳۷/۴) حَدَّثَنَا مُحَمَّدُ بْنُ بَشَّارٍ حَدَّثَنَا يَحْيٰى بْنُ سَعِيْدٍ حَدَّثَنَا سُفْيَانُ الثَّوْرِيُّ حَدَّثَنَا اَبُوْ اِسْحَقَ عَنِ الْبَرَاءِ بْنِ عَازِبٍ قَال"
+        },
+        {
+          "page": null,
+          "excerpt": "شرح شمائل ترمذی ـــــــــــ { ۲۵۴ } ـــــــــــ جلد دوم\n\nوسلم عن صلوة البتيرأ (کہ نبی کریم صلی اللہ علیہ وسلم نے بتیراء (نفل میں طاق رکعتوں) سے منع فرمایا ہے) موجود ہے، تو احناف کا مسلک مسئلہ وتر میں احوط اور اقرب الی الصواب ہے۔\n-----------"
+        },
+        {
+          "page": null,
+          "excerpt": "اور وجوہ مختلف ہیں۔ اس وجہ سے احادیث میں بھی مختلف احکام ملتے ہیں۔\n\nکھڑے ہونے کی چار قسمیں :\nشیخ الحدیث حضرت مولانا محمد زکریاؒ نقل فرماتے ہیں ”ابوالولید بن رشید کہتے ہیں کہ کسی شخص کے لئے کھڑا ہونا چار طرح ہوتا ہے۔\n\n(۱) ناجائز! ایسے شخص کے"
+        },
+        {
+          "page": null,
+          "excerpt": "شرح شمائل ترمذی { ۵۱۳ } جلد دوم\n\nبَابُ مَا جَاءَ فِیْ عَیْشِ النَّبِیِّ صَلَّی اللّٰهُ عَلَيْهِ وَسَلَّمَ\nباب ! حضورِ اقدس صلی اللہ علیہ وسلم کے گزرِ اوقات کے بیان میں\n\nعیش ، زندگی، کھانے، طعام اور گزرِ اوقات کو کہتے ہیں، ای باب بيان ما ورد"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2022-sharh-shamail-e-tirmezi-vol-3",
+      "mjbz_id": "2022",
+      "series": "Sharh Shamail-e-Tirmezi (Haqqani)",
+      "vol_num": 3,
+      "title_urdu": "شرح شمائل ترمذی — تذکرہ راویانِ شمائل ترمذی (جلد سوم)",
+      "title_english": "Sharh Shamail-e-Tirmezi Vol. 3 (Tazkirah Rawiyan-e-Shamail-e-Tirmezi)",
+      "title_arabic": "شرح الشمائل المحمدية للترمذي - تذكرة رواة الشمائل - المجلد الثالث",
+      "title_roman_urdu": "Sharh Shamail-e-Tirmezi Jild 3 (Tazkirah Rawiyan-e-Shamail-e-Tirmezi)",
+      "author_urdu": "مولانا عبدالقیوم حقانی حفظہ اللہ",
+      "author_english": "Maulana Abdul Qayyum Haqqani Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "القاسم اکیڈمی، جامعہ ابو ہریرہ خالق آباد نوشہرہ",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 217,
+      "text_pages_count": 217,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 295825,
+      "toc_count": 687,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/157Cd5XAlAklGuzbPyEX0FCyaYjbj5nLW/view",
+      "archive_path": "books/mj-2022-sharh-shamail-e-tirmezi-vol-3",
+      "status": "complete",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "وَإِنَّكَ لَعَلَى خُلُقٍ عَظِيمٍ\nشرح شمائل ترمذی\nجلد سوم\nمولانا عبدالقیوم حقانی\nالقاسم اکیڈمی • جامعہ ابو ہریرہ"
+        },
+        {
+          "page": null,
+          "excerpt": "تذکرہ راویان { ۴۳ } شمائل ترمذی\nنصیب تھا کہ اس نے نبوت کے دامن میں پرورش پائی۔\nآپؐ کی تمام اولاد حضرت خدیجہؓ کے بطن سے ہوئی صرف حضرت ابراہیم ماریہ قبطیہ کے بطن سے ہوا۔ وصارت خدیجۃ ام اولادہ الذکور والاناث سوی ابراہیم (جمع ۳۹)\nسب سے پہلے حضر"
+        },
+        {
+          "page": null,
+          "excerpt": "تذکرہ راویان { ۸۶ } شمائل ترمذی\n(۱۷۳) عبیداللہ بن موسیٰؒ\nالسید الجلیل ابومحمد العبسی، مشاہیر حفاظِ حدیث میں ہیں تمام قراءتوں پر مکمل عبور تھا انہیں کبھی ہنستے ہوئے نہیں دیکھا گیا۔ قال الذہبی احد الاعلام علی تشیعہ وبدعتہ قال ابن حجر ثقۃ خرج "
+        },
+        {
+          "page": null,
+          "excerpt": "تذکرہ راویان { ۱۲۹ } شمائل ترمذی\n\n(۳۳۰) الحسن بن علی الخلالؒ\nنسبة الى الخل لصنع او غيره الهمدانى الحلوانى نسبة الى الحلوان ثقة حافظ صاحب تاليف خرج له الجماعة الا النسائى (مناوى ص ۲۳۲) روى عن عبد الله بن نمير وابى اسامة ويحيى بن آدم قال يعقو"
+        },
+        {
+          "page": null,
+          "excerpt": "تذکرہ راویان { ۱۷۲ } شمائل ترمذی\n۳۸) روى عن الحسن البصرى و هشام بن عروة و حميد الطويل و عنه شيبان بن فروخ و على بن الجعد و آخرون قال ابو طالب عن احمد كان مبارك بن فضالة يرفع حديثا كثيرا و قال العجلى كتبت حديثه و ليس بقوى جائز الحديث ذكره اب"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1922-basheer-ul-qari",
+      "mjbz_id": "1922",
+      "series": "Basheer-ul-Qari",
+      "vol_num": 1,
+      "title_urdu": "بَشِيْرُ الْقَارِىْ بِشَرْحِ صَحِيْحِ الْبُخَارِىْ",
+      "title_english": "Basheer-ul-Qari Bi-Sharh Sahih al-Bukhari",
+      "title_arabic": "بشير القاري بشرح صحيح البخاري",
+      "title_roman_urdu": "Basheer-ul-Qari Bi-Sharh Sahih al-Bukhari",
+      "author_urdu": "علّامہ سیّد غلام جیلانی رحمۃ اللہ علیہ (متن: امام محمد بن اسماعیل البخاری رحمۃ اللہ علیہ)",
+      "author_english": "Allama Syed Ghulam Jilani Rahmatullahi Alayh (Original Text: Imam Muhammad ibn Ismail al-Bukhari Rahmatullahi Alayh)",
+      "honorific_status": "deceased",
+      "publisher": "میر محمد کتب خانہ، آرام باغ، کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 297,
+      "text_pages_count": 297,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1086040,
+      "toc_count": 444,
+      "page_offset": 49,
+      "source_url": "https://drive.google.com/file/d/11fXcpRRVNtWi4r4T2VZQeyWi5yRSuc26/view",
+      "archive_path": "books/mj-1922-basheer-ul-qari",
+      "status": "complete",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ\nبَشِيْرُ الْقَارِىْ\nبشرح\nصَحِيْحِ الْبُخَارِىْ\nتالیف\nعلّامہ سیّد غلام جیلانی رحمۃُ اللہ علیہ\nصدرالمدرسین مدرسہ اسلامی عربی اندرکوٹ میرٹھ (انڈیا)\nمیر محمد کتب خانہ\nآرام باغ، کراچی"
+        },
+        {
+          "page": null,
+          "excerpt": "بشیر القاری | ۱۱ | بشرح صحیح البخاری\n\nعَشْرًا وَمَنْ صَلّٰى عَلَیَّ عَشْرًا صَلَّى اللهُ تَعَالٰى عَلَیْهِ وَمَلٰئِکَتُهُ مِائَۃً وَمَنْ صَلّٰى عَلَیَّ مِائَۃً صَلَّى اللهُ عَلَیْهِ وَمَلٰئِکَتُهُ اَلْفَ صَلٰوۃٍ وَلَمْ یَمَسَّ جَسَدَهُ النّ"
+        },
+        {
+          "page": null,
+          "excerpt": "بشیر القاری ۷۰ بشرح صحیح البخاری\nایک مسجد میں دیکھا کہ ایک فقیر نماز سنت کے مطابق ادا کر رہا ہے۔ بعد فراغت اس سے دریافت کیا تمہاری بیوی ہے؟ جواب دیا۔ نہیں، فرمایا۔ کیسی ایسی بیوی کرنا چاہتے ہو جو حسنِ ظاہری کے ساتھ ساتھ دینی واقفیت بھی رکھت"
+        },
+        {
+          "page": null,
+          "excerpt": "بشیر القاری ۱۲۹ بشرح صحیح البخاری\nمقصود ہے جن کے متعلق یہ معلوم ہو گیا کہ ان کا انتقال ایمان پر نہیں ہوا جیسے مذکورہ بالا ہر دو اشخاص۔ پس یہ تعریف ایک مخصوص زمانہ کے اعتبار سے ہوئی۔ اسی واسطے حالت حیات میں صادق نہیں۔ اور جن حضرات نے کسی مخص"
+        },
+        {
+          "page": null,
+          "excerpt": "بشیر القاری    ۱۸۸    بشرح صحیح البخاری\n\nتفاوت افراد کا نافی نہیں یوں ہی اصناف اقوام کے تفاوت کا منافی نہیں۔ قریش کی جرات، شجاعت، سماحت، فتوت، قوت، شہامت اسلام و جاہلیت دونوں میں شہرۂ آفاق رہی ہے۔ اور ان میں بالخصوص بنی ہاشم کی۔ یوں ہی جاہل"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2053-tajreed-e-bukhari",
+      "mjbz_id": "2053",
+      "series": "Tajreed-e-Bukhari",
+      "vol_num": 1,
+      "title_urdu": "مختصر صحیح بخاری یعنی تجرید بخاری (مترجم مع شرح)",
+      "title_english": "Tajreed-e-Bukhari (Mukhtasar Sahih Bukhari Mutarjam Ma'a Sharh)",
+      "title_arabic": "التجريد الصريح لأحاديث الجامع الصحيح (مترجم مع شرح)",
+      "title_roman_urdu": "Mukhtasar Sahih Bukhari Yani Tajreed-e-Bukhari",
+      "author_urdu": "امام زین الدین احمد بن عبد اللطیف الزبیدی رحمۃ اللہ علیہ (مترجم و شارح: مولانا ظہور الباری)",
+      "author_english": "Imam Zayn al-Din Ahmad ibn Abd al-Latif al-Zabidi Rahmatullahi Alayh (Translator & Commentator: Maulana Zuhoor-ul-Bari)",
+      "honorific_status": "deceased",
+      "publisher": "دار الاشاعت، اردو بازار، ایم اے جناح روڈ، کراچی، پاکستان",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 805,
+      "text_pages_count": 724,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 80,
+      "text_char_count": 2489949,
+      "toc_count": 1665,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/18QMfQQtN5WWfso22ZZ1ekHB4t2cy_91w/view",
+      "archive_path": "partial_recovered/mj-2053-tajreed-e-bukhari",
+      "status": "partial_recovered",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "التَّجْرِيْدُ الصَّرِيْحُ لِأَحْكَامِ الْجَامِعِ الصَّحِيْحِ\nمترجم مع شرح\nمُخْتَصَر صحیح بخاری\nیعنی تجرید بخاری\nتصنیف: امام محمد بن اسماعیل بخاریؒ\nتجرید: امام زین الدین احمد بن عبد اللطیف الزبیدیؒ\nترجمہ و شرح: مولانا ظہور الباری صاحب، فاضل "
+        },
+        {
+          "page": null,
+          "excerpt": "تجرید یعنی مختصر صحیح بخاری | ۱۴۹ | کتاب الصلوة\n\nبَاب ۱۷۸. كَرَاهِيَةُ التَّعَرِّي فِي الصَّلٰوةِ وَغَيْرِهَا\n(۲۳۸) عَنْ جَابِرِ بْنِ عَبْدِ اللهِ (رَضِيَ اللهُ تَعَالٰى عَنْهُ) يُحَدِّثُ أَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ "
+        },
+        {
+          "page": null,
+          "excerpt": "تجرید یعنی مختصر صحیح بخاری { ۳۰۹ } کتاب الزکوٰۃ\n\nفائدہ:۔ مطلب یہ ہے کہ جب آپ ﷺ کی خدمت میں ضرورت پیش کی جاتی تو آپ ﷺ صحابہ سے فرماتے کہ تم بھی اس کی سفارش کرو اور کچھ کہا کرو کہ تمہاری اس سفارش پر تمہیں اجر ملے گا، اگر چہ یہ ضروری نہیں کہ "
+        },
+        {
+          "page": null,
+          "excerpt": "تجرید یعنی مختصر صحیح بخاری | ۴۷۱ | کتاب الشروط\n\nعَلَيْكَ وَعَلَى ابْنِكَ جَلْدُ مِائَةٍ وَتَغْرِيبُ عَامٍ اغْدُ يَا أُنَيْسُ إِلَى امْرَأَةِ هَذَا فَإِنِ اعْتَرَفَتْ فَارْجُمْهَا قَالَ فَغَدَا عَلَيْهَا فَاعْتَرَفَتْ فَأَمَرَ بِهَا رَسُولُ"
+        },
+        {
+          "page": null,
+          "excerpt": "تجرید یعنی مختصر صحیح بخاری | ۶۴۷ | کتاب المغازی\n\nیَقُوْلُ بَعَثَ عَلِیُّ بْنُ أَبِیْ طَالِبٍ رَضِیَ اللّٰهُ عَنْهُ إِلٰى رَسُوْلِ اللّٰهِ صَلَّى اللّٰهُ عَلَیْهِ وَسَلَّمَ مِنَ الْیَمَنِ بِذُهَیْبَةٍ فِیْ أَدِیْمٍ مَقْرُوْظٍ لَمْ تُحَصَّلْ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2007-sameen-ud-darari",
+      "mjbz_id": "2007",
+      "series": "Sameen-ud-Darari",
+      "vol_num": 1,
+      "title_urdu": "ثمین الدراری مقدمہ صحیح البخاری",
+      "title_english": "Sameen-ud-Darari Muqaddama Sahih al-Bukhari",
+      "title_arabic": "ثمين الدراري مقدمة صحيح البخاري",
+      "title_roman_urdu": "Sameen-ud-Darari Muqaddama Sahih al-Bukhari",
+      "author_urdu": "شیخ الحدیث ابو محمد حضرت مولانا عبدالباقی حفظہ اللہ",
+      "author_english": "Shaykh-ul-Hadith Maulana Abdul Baqi Hafizahullah",
+      "honorific_status": "living",
+      "publisher": "شعبۂ اشاعت جامعہ اسلامیہ مفتاح العلوم، کوئٹہ",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 80,
+      "text_pages_count": 80,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 62489,
+      "toc_count": 91,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1otUqgZYtNXY2h02_pX1mbMmPQ0Q54wlR/view",
+      "archive_path": "books/mj-2007-sameen-ud-darari",
+      "status": "complete",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "قال النبی صلی اللہ علیہ وسلم ثمرة نضیجة (رواہ ابن ماجہ)\nثمین الدراری مقدمہ صحیح البخاری\nمؤلف\nشیخ الحدیث ابو محمد حضرت مولانا عبدالباقی صاحب مدظلہ العالی\nرئیس جامعہ اسلامیہ مفتاح العلوم کوئٹہ\nشعبۂ اشاعت جامعہ اسلامیہ مفتاح العلوم\nنیو اڈہ مدر"
+        },
+        {
+          "page": null,
+          "excerpt": "وجۂ تکمیل: وجمیع ما تقوله السّنة شرح للقرآن۔\nعن ابن عباس رضی اللہ عنہ قال قال رسول الله صلی اللہ علیہ وسلم اللهم ارحم خلفائی۔ قلنا ومن خلفائک یا رسول الله؟ قال الذین یحفظون احادیثی ویبلّغونها الى الناس۔ وقال صلی اللہ علیہ وسلم انّ اولى الن"
+        },
+        {
+          "page": null,
+          "excerpt": "میں ہے کہ والدہ اور بہن کے ساتھ حج کیا۔ یہ دونوں قول کاتب کی غلطی سے لکھے گئے۔ جنکی کوئی صداقت نہیں ہے۔\nامام بخاری کی تاریخ پیدائش اور تاریخ وفات اور عمر\nتاریخ پیدائش پر علما کا اتفاق ہے۔ ۱۳ شوال بعد از نماز جمعہ، سنہ ۱۹۴ھ میں اپنے آبائی شہ"
+        },
+        {
+          "page": null,
+          "excerpt": "اس وجہ سے مسلم میں حدیث کی تلاش آسان ہے۔ بخلاف بخاری کے۔ اس میں ایک حدیث تکرار کے ساتھ مختلف مقامات میں ذکر ہوئی ہے۔ بخاری، مسلم کے احادیث کی صحت پر تمام علمائے امت کا اتفاق ہے اور ان پر عمل کرنا واجب ہے۔\nالجامع\nمحدثین کی اصطلاح میں جامع اس"
+        },
+        {
+          "page": null,
+          "excerpt": "جامعہ کا کتب خانہ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1926-dars-e-bukhari",
+      "mjbz_id": "1926",
+      "series": "Dars-e-Bukhari (Mufti Shamzai)",
+      "vol_num": 1,
+      "title_urdu": "درسِ بخاری",
+      "title_english": "Dars-e-Bukhari (Sharh Sahih al-Bukhari)",
+      "title_arabic": "درس البخاري (شرح صحيح البخاري)",
+      "title_roman_urdu": "Dars-e-Bukhari",
+      "author_urdu": "حضرت مولانا مفتی نظام الدین شامزئی شہید رحمۃ اللہ علیہ (مرتب: قطب الدین عابد)",
+      "author_english": "Mufti Nizamuddin Shamzai Shaheed Rahmatullahi Alayh (Compiled by: Qutbuddin Abid)",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ الانور، بنوری ٹاؤن، کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 385,
+      "text_pages_count": 385,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 530344,
+      "toc_count": 146,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/15Foz-hphsZ3qCIfmrBrnwrY-b32ht8bY/view",
+      "archive_path": "books/mj-1926-dars-e-bukhari",
+      "status": "complete",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "درسِ بخاری\nاز افادات\nمولانا مفتی نظام الدین شامزئی شہید رحمۃ اللہ علیہ\nالنبراس"
+        },
+        {
+          "page": null,
+          "excerpt": "درسِ بخاری ۷۷\nہے۔\nجراحات السنان لہا التیام\nولا یلتام ما جرح اللسان\nوالمہاجر من ہجر ما نہی اللہ عنہ ......\nیہاں بھی الف لام میں وہی گذشتہ دو باتیں ہیں۔ مطلب یہ ہے کہ وطن چھوڑنا ہجرت کامل نہیں بلکہ ساتھ منہیات سے رکنا اصل ہجرت ہے اور یہی ہجرت"
+        },
+        {
+          "page": null,
+          "excerpt": "درسِ بخاری\n۱۵۴\nذکر کرتے ہیں لیکن ان کا ایمان متفق علیہ نہیں ہے۔\n(۲) حافظ ابن حجرؒ فرماتے ہیں کہ مجھے علم نہیں کہ تحویل سے قبل کونسا مؤمن شہید ہوا ہے؟ ممکن ہے کہ یہ راوی کی غلطی ہو کہ مات او قتلوا دونوں لایا ہے۔\nعلامہ عینیؒ فرماتے ہیں کہ قتل"
+        },
+        {
+          "page": null,
+          "excerpt": "درسِ بخاری\n۲۳۱\nعنه كتب النبى صلى الله عليه وسلم او اراد ان يكتب فقيل له انهم لا يقرؤن الا كتاباً مختصوماً فاتخذ خاتماً فضة نقشه: محمد رسول الله.\nترجمۃ الباب کا مقصد:\nتحمل حدیث کے طرق میں سے ایک طریق کا بیان ہے۔ یہ صورت ہے ”مناولہ“ کی صورت ی"
+        },
+        {
+          "page": null,
+          "excerpt": "درسِ بخاری\n۳۰۸\n(۲) اس صورت پر محمول ہے کہ قریب الموت اسلام لایا اور گناہ کا موقع نہ ملا تو سابقہ گناہ الاسلام یہدم ماکان قبلہ سے ختم ہو جائیں گے۔ (۳) تحریم النار سے مراد تحریم الخلود ہے تحریم الدخول نہیں ہے۔ (۴) یہ قول خرج مخرج الغالب کے قب"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1927-dars-e-bukhari-shamzai",
+      "mjbz_id": "1927",
+      "series": "Dars-e-Bukhari (Mufti Shamzai)",
+      "vol_num": 1,
+      "title_urdu": "درسِ بخاری (شامزئی)",
+      "title_english": "Dars-e-Bukhari (Mufti Nizamuddin Shamzai)",
+      "title_arabic": "درس البخاري (مفتي نظام الدين شامزئي)",
+      "title_roman_urdu": "Dars-e-Bukhari (Shamzai)",
+      "author_urdu": "حضرت مولانا مفتی نظام الدین شامزئی شہید رحمۃ اللہ علیہ (مرتب: قطب الدین عابد)",
+      "author_english": "Mufti Nizamuddin Shamzai Shaheed Rahmatullahi Alayh (Compiled by: Qutbuddin Abid)",
+      "honorific_status": "deceased",
+      "publisher": "ادارۃ الانور، بنوری ٹاؤن، کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 385,
+      "text_pages_count": 385,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 530356,
+      "toc_count": 146,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1cakB53fDP92d_ScXQdO5UTCNMOgC6Ml_/view",
+      "archive_path": "books/mj-1927-dars-e-bukhari-shamzai",
+      "status": "complete",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "درسِ بخاری\n\nاز افادات\nمولانا مفتی نظام الدین شامزئی شہید رحمۃ اللہ علیہ\n\nالنبراس"
+        },
+        {
+          "page": null,
+          "excerpt": "درسِ بخاری\n۷۷\nہے۔\nجراحات السنان لھا التیام\nولا یلتام ماجرح اللسان\nوالمہاجر من ہجر مانہی اللہ عنہ۔۔۔۔۔۔\nیہاں بھی الف لام میں وہی گذشتہ دو باتیں ہیں۔ مطلب یہ ہے کہ وطن چھوڑنا ہجرت کامل نہیں بلکہ ساتھ منہیات سے رکنا اصل ہجرت ہے اور یہی ہجرت کا"
+        },
+        {
+          "page": null,
+          "excerpt": "درسِ بخاری\n۱۵۴\nذکر کرتے ہیں لیکن ان کا ایمان متفق علیہ نہیں ہے۔\n(۲) حافظ ابن حجرؒ فرماتے ہیں کہ مجھے علم نہیں کہ تحویل سے قبل کونسا مؤمن شہید ہوا ہے؟ ممکن ہے کہ یہ راوی کی غلطی ہو کہ مات او قتلوا دونوں لایا ہے۔\nعلامہ دینیؒ فرماتے ہیں کہ قتل"
+        },
+        {
+          "page": null,
+          "excerpt": "درسِ بخاری\n۲۳۱\nعنه کتب النبی صلی الله علیه وسلم او اراد ان یکتب فقیل له انهم لایقرؤن الا کتاباً مختصوماً فاتخذ خاتماً فضة نقشه: محمد رسول الله.\nترجمۃ الباب کا مقصد:\nتحمل حدیث کے طرق میں سے ایک طریق کا بیان ہے۔ یہ صورت ہے \"مناولہ\" کی صورت یہ"
+        },
+        {
+          "page": null,
+          "excerpt": "درسِ بخاری\n۳۰۸\n(۲) اس صورت پر محمول ہے کہ قریب الموت اسلام لایا اور گناہ کا موقع نہ ملا تو سابقہ گناہ الاسلام يهدم ما كان قبله سے ختم ہو جائیں گے۔ (۳) تحریم النار سے مراد تحریم الخلود ہے تحریم الدخول نہیں ہے۔ (۴) یہ قول خرج مخرج الغالب کے ق"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1902-al-khair-ul-sari-vol-1",
+      "mjbz_id": "1902",
+      "series": "Al-Khair-ul-Sari Fi Tashreehat-il-Bukhari",
+      "vol_num": 1,
+      "title_urdu": "الخیر الساری فی تشریحات البخاری (جلد اول)",
+      "title_english": "Al-Khair-ul-Sari Fi Tashreehat-il-Bukhari Vol. 1",
+      "title_arabic": "الخير الساري في تشريحات البخاري - المجلد الأول",
+      "title_roman_urdu": "Al-Khair-ul-Sari Fi Tashreehat-il-Bukhari Jild 1",
+      "author_urdu": "حضرت مولانا محمد صدیق جالندھری رحمۃ اللہ علیہ (ترتیب و تخریج: مولانا خورشید احمد تونسوی)",
+      "author_english": "Maulana Muhammad Siddiq Jalandhari Rahmatullahi Alayh (Compiled by: Maulana Khursheed Ahmad Taunsvi)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ امدادیہ، ٹی بی ہسپتال روڈ، ملتان، پاکستان",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 497,
+      "text_pages_count": 496,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "text_char_count": 965694,
+      "toc_count": 317,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/1MFWxViTKGNtTdhgimqhzDcMs27T2ke66/view",
+      "archive_path": "books/mj-1902-al-khair-ul-sari-vol-1",
+      "status": "complete",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "اَلْخَيْرُ السَّارِي\nفِيْ تَشْرِيْحَاتِ الْبُخَارِيْ\nجلد اول\nباب بدء الوحی۔ کتاب الایمان۔ کتاب العلم\nإفادات\nأستاذ العلماء حضرت مولانا محمد صدیق صاحب دامت برکاتہم\nناشر\nمکتبہ امدادیہ\nملتان، پاکستان۔"
+        },
+        {
+          "page": null,
+          "excerpt": "الخیر الساری ۱۰۰ مبادیات\nبالعقد الفريد من جواهر الأسانيد، ونذكر منها سندًا واحدًا عاليًا بالرجال المعمرين إلى أمير المؤمنين فى الحديث الإمام الشيخ أبى عبدالله محمد بن اسمعيل البخارى.\nقال أرويه عاليًا عن المعمر الداعى إلى الله السيد على بن ع"
+        },
+        {
+          "page": null,
+          "excerpt": "الخير الساری ۱۹۹ كتاب الايمان\nجواب : ...... علامہ ابن حجر عسقلانیؒ نے جواب دیا۔ (۱) ایاہ کی ضمیر حضرت نوح علیہ السلام کی طرف لوٹتی ہے اس لیے کہ حضرت نوح علیہ السلام اس سلسلہ میں اصل ہیں تو اصل کا ذکر کافی سمجھا گیا تو ایاہ کی ضمیر سے مراد خ"
+        },
+        {
+          "page": null,
+          "excerpt": "الخير الساري | ۲۹۸ | کتاب الایمان\nواهل الكتاب : ...... اس کا عطف الیہود پر ہے۔ اس سے مراد نصاریٰ ہیں ۱\nسوال : ...... نصاریٰ کا قبلہ بیت المقدس تو نہیں ہے وہ تو بیت اللحم ہے پھر ان کے بیت المقدس کو پسند کرنے کی کیا وجہ ہے؟ جب کہ حدیث میں قد "
+        },
+        {
+          "page": null,
+          "excerpt": "الخير الساری | ۳۹۷ | كتاب العلم\n\nپاس پہنچا، پیسہ دے کر پانی کا گلاس لیا جب پینے لگا تو کہا کہ یہ پھیکا ہے اور دو! صاحبِ خدمت نے کہا ایک پیسہ دے کر دوسرا گلاس مانگتا ہے طمانچہ رسید کیا ساتھ کہا تو نے خربوزے والا سمجھ رکھا ہے؟\nمولانا شاہ عبد "
+        }
+      ]
+    },
+    {
+      "slug": "mj-1903-al-khair-ul-sari-vol-2",
+      "mjbz_id": "1903",
+      "series": "Al-Khair-ul-Sari Fi Tashreehat-il-Bukhari",
+      "vol_num": 2,
+      "title_urdu": "الخیر الساری فی تشریحات البخاری (جلد ثانی)",
+      "title_english": "Al-Khair-ul-Sari Fi Tashreehat-il-Bukhari Vol. 2",
+      "title_arabic": "الخير الساري في تشريحات البخاري - المجلد الثاني",
+      "title_roman_urdu": "Al-Khair-ul-Sari Fi Tashreehat-il-Bukhari Jild 2",
+      "author_urdu": "حضرت مولانا محمد صدیق جالندھری رحمۃ اللہ علیہ (ترتیب و تخریج: مولانا خورشید احمد تونسوی)",
+      "author_english": "Maulana Muhammad Siddiq Jalandhari Rahmatullahi Alayh (Compiled by: Maulana Khursheed Ahmad Taunsvi)",
+      "honorific_status": "deceased",
+      "publisher": "مکتبہ امدادیہ، ٹی بی ہسپتال روڈ، ملتان، پاکستان",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "direction": "rtl",
+      "page_count": 473,
+      "text_pages_count": 473,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 687396,
+      "toc_count": 189,
+      "page_offset": 1,
+      "source_url": "https://drive.google.com/file/d/139sdS-Aatq9rB56eG8uJpKU9ylQ6DvwY/view",
+      "archive_path": "books/mj-1903-al-khair-ul-sari-vol-2",
+      "status": "complete",
+      "samples": [
+        {
+          "page": null,
+          "excerpt": "الْخَيْرُ السَّارِیْ\nفِیْ تَشْرِيْحَاتِ الْبُخَارِیْ\nکتاب الوضوء، کتاب الغسل، کتاب الحیض، کتاب التیمم\nافادات\nاُستاذ العلماء حضرت مولانا محمد صدیق صاحب دامت برکاتہم\nمکتبہ امدادیہ\nٹی بی ہسپتال روڈ ملتان پاکستان"
+        },
+        {
+          "page": null,
+          "excerpt": "الخیر الساری ج ۲ | ۹۴ | کتاب الوضوء\n(۱۵۰) حدثنا یعقوب بن ابراهیم قال ثنا یزید بن هارون قال انا یحییٰ عن\nہم سے یعقوب بن ابراہیم نے بیان کیا ان سے یزید بن ہارون نے انہیں یحییٰ نے\nمحمد بن یحییٰ بن حبان ان عمه واسع بن حبان اخبره ان عبد الله بن "
+        },
+        {
+          "page": null,
+          "excerpt": "الخیر الساری ج ۲ | ۱۸۸ | کتاب الوضوء\nجواب : ...... ان دونوں دلیلوں کا جواب یہ ہے کہ ان دلائل سے ثبوت استیعاب ہے نہ کہ فرضیت استیعاب كما في لامع الدراری ص ۸۵ وقد ثبت مسحه والجواب معلوم ولا يضر مسحه كله اى كل الراس على سبيل السنة الخ، اگر است"
+        },
+        {
+          "page": null,
+          "excerpt": "الخير السارى ج ۲ ۲۸۲ كتاب الوضوء\nاس ذات کی قسم جس کے قبضہ میں میری جان ہے کہ جن لوگوں کا (بد دعا دیتے وقت) رسول اللہ صلی اللہ علیہ وسلم نے نام لیا تھا\nالقليب قليب بدر.\nمیں نے ان (کی لاشوں) کو بدر کے کنویں پڑا ہوا دیکھا۔\nانظر: ۳۹۶۰،۳۸۵۴،۳۱۸۵"
+        },
+        {
+          "page": null,
+          "excerpt": "الخیر الساری ج ۲ | ۳۷۶ | کتاب الحیض\n\n(۲۰۴)\nباب غسل الحائض رأس زوجها وترجیله\nحائضہ عورت کا اپنے شوہر کے سر کو دھونا اور اس میں کنگھا کرنا\n\n(۲۸۹) حدثنا عبد الله بن یوسف قال اخبرنا مالک عن هشام بن عروة\nہم سے عبداللہ بن یوسف نے بیان کیا کہا، ہم"
+        }
+      ]
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-2036-sunan-e-nasai-shareef-vol-2",
+      "blocked_pages_count": 66,
+      "blocked_pages": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        527,
+        528,
+        529,
+        530,
+        531,
+        532,
+        567,
+        568,
+        569,
+        570,
+        571,
+        572,
+        573,
+        574,
+        575,
+        576,
+        577
+      ],
+      "page_count": 577
+    },
+    {
+      "slug": "mj-2037-sunan-e-nasai-shareef-vol-3",
+      "blocked_pages_count": 76,
+      "blocked_pages": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        139,
+        140,
+        141,
+        142,
+        143,
+        149,
+        150,
+        151,
+        152,
+        153,
+        214,
+        215,
+        216,
+        217,
+        218,
+        269,
+        270,
+        271,
+        272,
+        273,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        443,
+        444,
+        445,
+        446,
+        447,
+        488,
+        489,
+        490,
+        491,
+        492,
+        493,
+        494,
+        495,
+        496,
+        497,
+        631,
+        632,
+        633,
+        638,
+        639,
+        640,
+        641,
+        664,
+        665,
+        666,
+        667,
+        676,
+        677,
+        678,
+        679
+      ],
+      "page_count": 689
+    },
+    {
+      "slug": "mj-2015-shamail-e-tirmezi",
+      "blocked_pages_count": 28,
+      "blocked_pages": [
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        243,
+        244,
+        245,
+        246,
+        358,
+        359,
+        360,
+        361
+      ],
+      "page_count": 369
+    },
+    {
+      "slug": "mj-2021-sharh-shamail-e-tirmezi-vol-2",
+      "blocked_pages_count": 5,
+      "blocked_pages": [
+        343,
+        344,
+        345,
+        346,
+        347
+      ],
+      "page_count": 641
+    },
+    {
+      "slug": "mj-2053-tajreed-e-bukhari",
+      "blocked_pages_count": 80,
+      "blocked_pages": [
+        57,
+        58,
+        59,
+        60,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530,
+        531,
+        532,
+        753,
+        754,
+        755,
+        756,
+        757,
+        768,
+        769,
+        770,
+        771,
+        772
+      ],
+      "page_count": 805
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

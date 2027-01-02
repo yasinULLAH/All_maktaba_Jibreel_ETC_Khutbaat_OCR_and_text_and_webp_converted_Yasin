@@ -1,0 +1,108 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "dars_nizami_batch_11_of_49",
+  "generated_at": "2027-01-02T07:58:35.356690Z",
+  "total_assigned": 12,
+  "total_processed": 12,
+  "total_complete": 3,
+  "total_partial_recovered": 9,
+  "total_excluded": 0,
+  "books": [
+    {
+      "slug": "mj-1934-ezah-ul-bukhari-vol-3",
+      "mjbz_id": "1934",
+      "drive_id": "1hCm1j9GohPQsE2qa8eTw-9bVCg-cpCQM",
+      "pdf_hint": "EZAH_UL_BUKHARI_VOL_3.pdf",
+      "page_count": 481,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-1923-bukhari-shareef-mutarjim-vol-1",
+      "mjbz_id": "1923",
+      "drive_id": "1g5cqsgT_dTiJQ_ihddM8gIoMDMO3VFNC",
+      "pdf_hint": "BUKHARI_SHAREEF_MUTARJIM_VOL_1.pdf",
+      "page_count": 1153,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-1924-bukhari-shareef-mutarjim-vol-2",
+      "mjbz_id": "1924",
+      "drive_id": "1okQw5ffTyd_-OJpaIo-YBuTc9FpInx5e",
+      "pdf_hint": "BUKHARI_SHAREEF_MUTARJIM_VOL_2.pdf",
+      "page_count": 1069,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-1925-bukhari-shareef-mutarjim-vol-3",
+      "mjbz_id": "1925",
+      "drive_id": "15qbhvJanmJdP9e3R7-XB6Vb_BR1x5eSH",
+      "pdf_hint": "BUKHARI_SHAREEF_MUTARJIM_VOL_3.pdf",
+      "page_count": 1017,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2082-tuhfa-tul-qari-fi-halle-mushkilaat-e-bukhari-vol-1",
+      "mjbz_id": "2082",
+      "drive_id": "1ou4k320SZhBQNdA1AO-hUu3DumX4kzDz",
+      "pdf_hint": "TUHFA_TUL_QARI_FI_HALLE_MUSHKILAAT_E_BUKHARI_VOL_1.pdf",
+      "page_count": 221,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-2083-tuhfa-tul-qari-fi-halle-mushkilaat-e-bukhari-vol-2",
+      "mjbz_id": "2083",
+      "drive_id": "1AZNHiqoxlzBOhbXFWKrcHRAZo6bt4WYi",
+      "pdf_hint": "TUHFA_TUL_QARI_FI_HALLE_MUSHKILAAT_E_BUKHARI_VOL_2.pdf",
+      "page_count": 213,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2084-tuhfa-tul-qari-fi-halle-mushkilaat-e-bukhari-vol-3",
+      "mjbz_id": "2084",
+      "drive_id": "1kb9ld-i7Kl3tj44kIkR5UQTCpn1jHWc3",
+      "pdf_hint": "TUHFA_TUL_QARI_FI_HALLE_MUSHKILAAT_E_BUKHARI_VOL_3.pdf",
+      "page_count": 209,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-2085-tuhfa-tul-qari-vol-1",
+      "mjbz_id": "2085",
+      "drive_id": "1IAOvsiAYKit0lAe6_ajyFULsFXOl_rHm",
+      "pdf_hint": "TUHFA_TUL_QARI_VOL_1.pdf",
+      "page_count": 593,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2064-tashrihaat-e-bukhari-vol-1",
+      "mjbz_id": "2064",
+      "drive_id": "1-6YLvPCKmZcCGwLPd2kakiLCEEsN3qRe",
+      "pdf_hint": "TASHRIHAAT_E_BUKHARI_VOL_1.pdf",
+      "page_count": 807,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2065-tashrihaat-e-bukhari-vol-2",
+      "mjbz_id": "2065",
+      "drive_id": "13pW8RQDTG8WmY3kCIi-MQ00LXXwUrs_E",
+      "pdf_hint": "TASHRIHAAT_E_BUKHARI_VOL_2.pdf",
+      "page_count": 633,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2066-tashrihaat-e-bukhari-vol-3",
+      "mjbz_id": "2066",
+      "drive_id": "1SU4kqS-6FuYO8ojkT3jVWDDGCmciqFzD",
+      "pdf_hint": "TASHRIHAAT_E_BUKHARI_VOL_3.pdf",
+      "page_count": 801,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2067-tashrihaat-e-bukhari-vol-4",
+      "mjbz_id": "2067",
+      "drive_id": "1I1tN49YDVtSlDW8b26m1VFOAfOznTUrP",
+      "pdf_hint": "TASHRIHAAT_E_BUKHARI_VOL_4.pdf",
+      "page_count": 625,
+      "status": "complete"
+    }
+  ]
+}

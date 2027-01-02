@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "DARS_NIZAMI_BATCH_14_OF_49",
+  "total_parts": 190,
+  "drive_folder_id": "12cXnn7D_7H8z8UxiJJA-dxU_LWJQSnFv",
+  "book_part_ranges": [
+    {
+      "slug": "mj-1941-faiz-ul-bari-vol-22-23-24",
+      "parts": "part001..part025",
+      "count": 25
+    },
+    {
+      "slug": "mj-1942-faiz-ul-bari-vol-25-26-27",
+      "parts": "part026..part049",
+      "count": 24
+    },
+    {
+      "slug": "mj-1943-faiz-ul-bari-vol-28-29-30",
+      "parts": "part050..part072",
+      "count": 23
+    },
+    {
+      "slug": "mj-1985-nasr-ul-bari-vol-01",
+      "parts": "part073..part091",
+      "count": 19
+    },
+    {
+      "slug": "mj-1987-nasr-ul-bari-vol-03",
+      "parts": "part092..part107",
+      "count": 16
+    },
+    {
+      "slug": "mj-1973-kashf-ul-bari-kitab-ul-salam-to-masaqat",
+      "parts": "part108..part118",
+      "count": 11
+    },
+    {
+      "slug": "mj-1986-nasr-ul-bari-vol-02",
+      "parts": "part119..part136",
+      "count": 18
+    },
+    {
+      "slug": "mj-1974-kashf-ul-bari-kitab-ul-tafseer",
+      "parts": "part137..part153",
+      "count": 17
+    },
+    {
+      "slug": "mj-1968-kashf-ul-bari-kitab-ul-jihad-vol-1",
+      "parts": "part154..part165",
+      "count": 12
+    },
+    {
+      "slug": "mj-1975-kashf-ul-bari-kitab-ul-tebb-lebas-adab",
+      "parts": "part166..part177",
+      "count": 12
+    },
+    {
+      "slug": "mj-1962-kashf-ul-bari-fazail-e-sahabah",
+      "parts": "part178..part190",
+      "count": 13
+    }
+  ]
+}

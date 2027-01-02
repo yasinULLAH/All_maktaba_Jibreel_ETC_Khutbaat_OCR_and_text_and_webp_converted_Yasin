@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "DARS_NIZAMI_BATCH_14_OF_49",
+  "generated_at": "2027-01-02T08:31:24.493856+00:00",
+  "drive_root_folder_id": "1_Ns0lElagw8I16KVO-PkMKJITy6xQHM0",
+  "drive_webp_folder_id": "12cXnn7D_7H8z8UxiJJA-dxU_LWJQSnFv",
+  "totals": {
+    "books": 11,
+    "pages": 7905,
+    "text_pages": 7474,
+    "blank_pages": 18,
+    "blocked_pages": 413,
+    "chars": 14858213,
+    "toc_entries": 2373
+  },
+  "qa": {
+    "missing_pages": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "code_fences": 0,
+    "watermarks": 0,
+    "duplicate_slugs": 0
+  },
+  "text_and_json_parts": [
+    {
+      "filename": "books_dars_nizami_batch_14_of_49_text_and_json_part001.zip",
+      "size_bytes": 5291849,
+      "file_count": 10
+    },
+    {
+      "filename": "books_dars_nizami_batch_14_of_49_text_and_json_part002.zip",
+      "size_bytes": 4919717,
+      "file_count": 15
+    },
+    {
+      "filename": "books_dars_nizami_batch_14_of_49_text_and_json_part003.zip",
+      "size_bytes": 2590740,
+      "file_count": 8
+    }
+  ],
+  "webp_parts_count": 190,
+  "cover_thumbs_count": 11
+}

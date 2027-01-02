@@ -1,0 +1,157 @@
+{
+  "schema_version": "2.1",
+  "batch_slug": "dars_nizami_batch_04_of_49",
+  "generated_at": "2027-01-02T05:23:07.276173+00:00",
+  "book_count": 17,
+  "total_pages": 7676,
+  "total_text_pages": 6717,
+  "total_blank_pages": 4,
+  "total_blocked_pages": 955,
+  "total_text_chars": 14978793,
+  "total_toc_entries": 1693,
+  "duplicate_slugs": 0,
+  "text_and_json_zips": [
+    "books_dars_nizami_batch_04_of_49_text_and_json_p01_of_04.zip",
+    "books_dars_nizami_batch_04_of_49_text_and_json_p02_of_04.zip",
+    "books_dars_nizami_batch_04_of_49_text_and_json_p03_of_04.zip",
+    "books_dars_nizami_batch_04_of_49_text_and_json_p04_of_04.zip"
+  ],
+  "books": [
+    {
+      "slug": "mj-1613-al-duroos-ul-waziha",
+      "title_urdu": "الدروس الواضحہ فی شرح الکافیہ",
+      "title_english": "Al-Duroos-ul-Waziha fi Sharh-il-Kafiyah",
+      "page_count": 553,
+      "text_char_count": 936573,
+      "toc_count": 607
+    },
+    {
+      "slug": "mj-1614-al-taqreeb",
+      "title_urdu": "التقریب لحل شرح التہذیب",
+      "title_english": "Al-Taqreeb li-Hall Sharh-ul-Tahzeeb",
+      "page_count": 313,
+      "text_char_count": 656925,
+      "toc_count": 11
+    },
+    {
+      "slug": "mj-1615-al-tasheel-ul-tarteeb",
+      "title_urdu": "التسہیل الترتیب فی حل شرح التہذیب",
+      "title_english": "Al-Tasheel-ul-Tarteeb fi Hall Sharh-ul-Tahzeeb",
+      "page_count": 201,
+      "text_char_count": 532785,
+      "toc_count": 22
+    },
+    {
+      "slug": "mj-1616-anwaar-ul-tahzeeb",
+      "title_urdu": "انوار التہذیب شرح شرح تہذیب",
+      "title_english": "Anwaar-ul-Tahzeeb Sharh Sharh Tahzeeb",
+      "page_count": 345,
+      "text_char_count": 547273,
+      "toc_count": 35
+    },
+    {
+      "slug": "mj-1619-dalil-ul-faliheen-vol-1",
+      "title_urdu": "دلیل الفالحین شرح اردو ریاض الصالحین جلد اول",
+      "title_english": "Dalil-ul-Faliheen Urdu Sharh Riaz-ul-Saliheen Vol. 1",
+      "page_count": 473,
+      "text_char_count": 1201245,
+      "toc_count": 26
+    },
+    {
+      "slug": "mj-1620-dalil-ul-faliheen-vol-2",
+      "title_urdu": "دلیل الفالحین شرح اردو ریاض الصالحین جلد دوم",
+      "title_english": "Dalil-ul-Faliheen Urdu Sharh Riaz-ul-Saliheen Vol. 2",
+      "page_count": 585,
+      "text_char_count": 1487847,
+      "toc_count": 42
+    },
+    {
+      "slug": "mj-1632-khair-ul-saliheen-vol-2",
+      "title_urdu": "خیر الصالحین اردو شرح ریاض الصالحین جلد دوم",
+      "title_english": "Khair-ul-Saliheen Urdu Sharh Riaz-ul-Saliheen Vol. 2",
+      "page_count": 641,
+      "text_char_count": 975131,
+      "toc_count": 94
+    },
+    {
+      "slug": "mj-1636-miftah-ul-tahzeeb",
+      "title_urdu": "مفتاح التہذیب شرح اردو تہذیب",
+      "title_english": "Miftah-ul-Tahzeeb Sharh Urdu Tahzeeb",
+      "page_count": 153,
+      "text_char_count": 299095,
+      "toc_count": 81
+    },
+    {
+      "slug": "mj-1640-nuzha-tul-muttaqeen-vol-1",
+      "title_urdu": "نزہۃ المتقین اردو شرح ریاض الصالحین جلد اول",
+      "title_english": "Nuzha-tul-Muttaqeen Urdu Sharh Riaz-ul-Saliheen Vol. 1",
+      "page_count": 665,
+      "text_char_count": 1764134,
+      "toc_count": 150
+    },
+    {
+      "slug": "mj-1641-nuzha-tul-muttaqeen-vol-2",
+      "title_urdu": "نزہۃ المتقین اردو شرح ریاض الصالحین جلد دوم",
+      "title_english": "Nuzha-tul-Muttaqeen Urdu Sharh Riaz-ul-Saliheen Vol. 2",
+      "page_count": 609,
+      "text_char_count": 1624371,
+      "toc_count": 215
+    },
+    {
+      "slug": "mj-1642-raoza-tul-saliheen-vol-1",
+      "title_urdu": "روضۃ الصالحین شرح ریاض الصالحین جلد اول",
+      "title_english": "Raoza-tul-Saliheen Sharh Riaz-ul-Saliheen Vol. 1",
+      "page_count": 577,
+      "text_char_count": 660103,
+      "toc_count": 40
+    },
+    {
+      "slug": "mj-1643-raoza-tul-saliheen-vol-2",
+      "title_urdu": "روضۃ الصالحین شرح ریاض الصالحین جلد دوم",
+      "title_english": "Raoza-tul-Saliheen Sharh Riaz-ul-Saliheen Vol. 2",
+      "page_count": 601,
+      "text_char_count": 435809,
+      "toc_count": 40
+    },
+    {
+      "slug": "mj-1647-riaz-ul-saliheen-vol-1-urdu",
+      "title_urdu": "ریاض الصالحین مترجم جلد اول",
+      "title_english": "Riaz-ul-Saliheen (Urdu Translation) Vol. 1",
+      "page_count": 401,
+      "text_char_count": 794230,
+      "toc_count": 135
+    },
+    {
+      "slug": "mj-1648-riaz-ul-saliheen-vol-2-urdu",
+      "title_urdu": "ریاض الصالحین مترجم جلد دوم",
+      "title_english": "Riaz-ul-Saliheen (Urdu Translation) Vol. 2",
+      "page_count": 369,
+      "text_char_count": 951647,
+      "toc_count": 15
+    },
+    {
+      "slug": "mj-1650-sarh-ul-labeeb",
+      "title_urdu": "صرح اللبیب فی اغراض شرح التہذیب",
+      "title_english": "Sarh-ul-Labeeb fi Aghraz Sharh-ul-Tahzeeb",
+      "page_count": 500,
+      "text_char_count": 763780,
+      "toc_count": 30
+    },
+    {
+      "slug": "mj-1651-siraj-ul-tahzeeb",
+      "title_urdu": "سراج التہذیب فی حل شرح التہذیب",
+      "title_english": "Siraj-ul-Tahzeeb fi Hall Sharh-ul-Tahzeeb",
+      "page_count": 377,
+      "text_char_count": 689946,
+      "toc_count": 106
+    },
+    {
+      "slug": "mj-2188-al-taqreeb-meer-muhammad",
+      "title_urdu": "التقریب لحل شرح التہذیب طبع میر محمد کتب خانہ",
+      "title_english": "Al-Taqreeb li-Hall Sharh-ul-Tahzeeb (Mir Muhammad Edition)",
+      "page_count": 313,
+      "text_char_count": 657899,
+      "toc_count": 44
+    }
+  ]
+}

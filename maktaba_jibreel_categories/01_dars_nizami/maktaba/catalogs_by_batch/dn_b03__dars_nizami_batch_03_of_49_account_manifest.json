@@ -1,0 +1,169 @@
+{
+  "books": {
+    "mj-1540-noor-ul-isbah": {
+      "num": 1,
+      "mjbz_id": "1540",
+      "pdf_hint": "NOOR_UL_ISBAH.pdf",
+      "source_url": "https://drive.google.com/file/d/1uf4oWZ9xgXJRsxtqsdffymocWI6HQ0_m/view",
+      "est_pages": 241,
+      "actual_pages": 241,
+      "edition_mismatch": false,
+      "total_webp_bytes": 37254080,
+      "status": "rendered"
+    },
+    "mj-1664-usool-ul-shashi-urdu": {
+      "num": 2,
+      "mjbz_id": "1664",
+      "pdf_hint": "USOOL_UL_SHASHI_URDU.pdf",
+      "source_url": "https://drive.google.com/file/d/1UMxMdcPiTfAzaM8Wa06eupwHLlIec9WV/view",
+      "est_pages": 137,
+      "actual_pages": 137,
+      "edition_mismatch": false,
+      "total_webp_bytes": 13857776,
+      "status": "rendered"
+    },
+    "mj-1649-safwa-tul-hawashi": {
+      "num": 3,
+      "mjbz_id": "1649",
+      "pdf_hint": "SAFWA_TUL_HAWASHI.pdf",
+      "source_url": "https://drive.google.com/file/d/1Q26PzXToHKES_I4_czuLO_tXSQnLGnSB/view",
+      "est_pages": 643,
+      "actual_pages": 643,
+      "edition_mismatch": false,
+      "total_webp_bytes": 64403732,
+      "status": "rendered"
+    },
+    "mj-2192-fusool-ul-hawashi-al-haram": {
+      "num": 4,
+      "mjbz_id": "2192",
+      "pdf_hint": "FUSOOL_UL_HAWASHI_AL_HARAM.pdf",
+      "source_url": "https://drive.google.com/file/d/14eSFRzYmnCXFsTmy59PN8jcNNmTiJKz0/view",
+      "est_pages": 465,
+      "actual_pages": 465,
+      "edition_mismatch": false,
+      "total_webp_bytes": 92036202,
+      "status": "rendered"
+    },
+    "mj-1635-mahboob-ul-hawashi": {
+      "num": 5,
+      "mjbz_id": "1635",
+      "pdf_hint": "MAHBOOB_UL_HAWASHI.pdf",
+      "source_url": "https://drive.google.com/file/d/1-lJaC3LpTFrnrOBm10RkiupgeSvZYUN0/view",
+      "est_pages": 425,
+      "actual_pages": 425,
+      "edition_mismatch": false,
+      "total_webp_bytes": 60709322,
+      "status": "rendered"
+    },
+    "mj-1637-muallim-ul-usool": {
+      "num": 6,
+      "mjbz_id": "1637",
+      "pdf_hint": "MUALLIM_UL_USOOL.pdf",
+      "source_url": "https://drive.google.com/file/d/1Dsg0ZgYtB0cSv-QpbNzmaferNBihvzSh/view",
+      "est_pages": 321,
+      "actual_pages": 321,
+      "edition_mismatch": false,
+      "total_webp_bytes": 61469908,
+      "status": "rendered"
+    },
+    "mj-1639-nujoom-ul-hawashi": {
+      "num": 7,
+      "mjbz_id": "1639",
+      "pdf_hint": "NUJOOM_UL_HAWASHI.pdf",
+      "source_url": "https://drive.google.com/file/d/10jQoOs2RDrxxmrzPJyEX-WzVcq3cBB22/view",
+      "est_pages": 583,
+      "actual_pages": 583,
+      "edition_mismatch": false,
+      "total_webp_bytes": 88347106,
+      "status": "rendered"
+    },
+    "mj-1617-ashraf-ul-adab": {
+      "num": 8,
+      "mjbz_id": "1617",
+      "pdf_hint": "ASHRAF_UL_ADAB.pdf",
+      "source_url": "https://drive.google.com/file/d/1r49ouU6j90cEXmK5QmR06n1XbmMK1tBY/view",
+      "est_pages": 369,
+      "actual_pages": 369,
+      "edition_mismatch": false,
+      "total_webp_bytes": 71030862,
+      "status": "rendered"
+    },
+    "mj-1663-tuhfa-tul-adab": {
+      "num": 9,
+      "mjbz_id": "1663",
+      "pdf_hint": "TUHFA_TUL_ADAB.pdf",
+      "source_url": "https://drive.google.com/file/d/1EXWwB9FpSR4TUVpRn3TPERh5RnxNX528/view",
+      "est_pages": 345,
+      "actual_pages": 345,
+      "edition_mismatch": false,
+      "total_webp_bytes": 71049668,
+      "status": "rendered"
+    },
+    "mj-1653-takmeel-ul-adab": {
+      "num": 10,
+      "mjbz_id": "1653",
+      "pdf_hint": "TAKMEEL_UL_ADAB.pdf",
+      "source_url": "https://drive.google.com/file/d/14W0g6ruQbA3DyCj98vBGAT50tTxxrOhZ/view",
+      "est_pages": 625,
+      "actual_pages": 625,
+      "edition_mismatch": false,
+      "total_webp_bytes": 84652536,
+      "status": "rendered"
+    },
+    "mj-2257-riaz-ul-saliheen-al-bushra": {
+      "num": 11,
+      "mjbz_id": "2257",
+      "pdf_hint": "RIAZ_UL_SALIHEEN_AL_BUSHRA.pdf",
+      "source_url": "https://drive.google.com/file/d/11IRCq1w0lPFuxAsSqUsfSYwYIf7gX6ij/view",
+      "est_pages": 707,
+      "actual_pages": 707,
+      "edition_mismatch": false,
+      "total_webp_bytes": 70587926,
+      "status": "rendered"
+    },
+    "mj-1657-tareeq-ul-salikeen-vol-1": {
+      "num": 12,
+      "mjbz_id": "1657",
+      "pdf_hint": "TAREEQ_UL_SALIKEEN_VOL_1.pdf",
+      "source_url": "https://drive.google.com/file/d/1TIP7jjalM2BbAqbzw7cr50ekeFolOKDD/view",
+      "est_pages": 777,
+      "actual_pages": 777,
+      "edition_mismatch": false,
+      "total_webp_bytes": 91076480,
+      "status": "rendered"
+    },
+    "mj-1658-tareeq-ul-salikeen-vol-2": {
+      "num": 13,
+      "mjbz_id": "1658",
+      "pdf_hint": "TAREEQ_UL_SALIKEEN_VOL_2.pdf",
+      "source_url": "https://drive.google.com/file/d/12rTFKPGpYqS_lhGTFqUwE_AqXPL4EZAE/view",
+      "est_pages": 713,
+      "actual_pages": 713,
+      "edition_mismatch": false,
+      "total_webp_bytes": 76872896,
+      "status": "rendered"
+    },
+    "mj-1659-tareeq-ul-salikeen-vol-3": {
+      "num": 14,
+      "mjbz_id": "1659",
+      "pdf_hint": "TAREEQ_UL_SALIKEEN_VOL_3.pdf",
+      "source_url": "https://drive.google.com/file/d/10hYO0pRQkfIC9LcwH-m5Jyl3KTOuK7V3/view",
+      "est_pages": 681,
+      "actual_pages": 681,
+      "edition_mismatch": false,
+      "total_webp_bytes": 75395804,
+      "status": "rendered"
+    },
+    "mj-1631-khair-ul-saliheen-vol-1": {
+      "num": 15,
+      "mjbz_id": "1631",
+      "pdf_hint": "KHAIR_UL_SALIHEEN_VOL_1.pdf",
+      "source_url": "https://drive.google.com/file/d/12oXJiil9oNLBGHylnX9VIURZdHTWWPG1/view",
+      "est_pages": 569,
+      "actual_pages": 569,
+      "edition_mismatch": false,
+      "total_webp_bytes": 76447086,
+      "status": "rendered"
+    }
+  }
+}

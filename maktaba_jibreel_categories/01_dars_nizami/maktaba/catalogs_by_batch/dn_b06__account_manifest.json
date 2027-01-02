@@ -1,0 +1,125 @@
+{
+  "schema_version": "2.1",
+  "batch_slug": "dars_nizami_batch_06_of_49",
+  "generated_at": "2027-01-02T07:29:30.985843+00:00",
+  "book_count": 13,
+  "total_pages": 6984,
+  "total_text_pages": 6913,
+  "total_blank_pages": 13,
+  "total_blocked_pages": 58,
+  "total_text_chars": 17228312,
+  "total_toc_entries": 1996,
+  "duplicate_slugs": 0,
+  "text_and_json_zips": [
+    "books_dars_nizami_batch_06_of_49_text_and_json_p01_of_04.zip",
+    "books_dars_nizami_batch_06_of_49_text_and_json_p02_of_04.zip",
+    "books_dars_nizami_batch_06_of_49_text_and_json_p03_of_04.zip",
+    "books_dars_nizami_batch_06_of_49_text_and_json_p04_of_04.zip"
+  ],
+  "books": [
+    {
+      "slug": "mj-b06-01-tasheel-ul-haqaiq-vol-2",
+      "title_urdu": "تسہیل الحقائق شرح اردو کنز الدقائق جلد 2",
+      "title_english": "Tasheel-ul-Haqaiq: Urdu Commentary on Kanz-ul-Daqaiq (Vol. 2)",
+      "page_count": 707,
+      "text_char_count": 1858354,
+      "toc_count": 194
+    },
+    {
+      "slug": "mj-b06-02-madin-ul-haqaiq-vol-1",
+      "title_urdu": "معدن الحقائق شرح اردو کنز الدقائق جلد 1",
+      "title_english": "Madin-ul-Haqaiq: Urdu Commentary on Kanz-ul-Daqaiq (Vol. 1)",
+      "page_count": 469,
+      "text_char_count": 1407904,
+      "toc_count": 87
+    },
+    {
+      "slug": "mj-b06-03-al-kahir-ul-jari",
+      "title_urdu": "الخیر الجاری شرح جامع الترمذی (التقریر الترمذی)",
+      "title_english": "Al-Khair-ul-Jari Sharh Jami al-Tirmidhi (Al-Taqreer al-Tirmidhi)",
+      "page_count": 345,
+      "text_char_count": 691143,
+      "toc_count": 131
+    },
+    {
+      "slug": "mj-b06-04-al-ward-ul-tari",
+      "title_urdu": "الورد الطری علی جامع الترمذی",
+      "title_english": "Al-Ward-ul-Tari ala Jami al-Tirmidhi",
+      "page_count": 633,
+      "text_char_count": 1350455,
+      "toc_count": 97
+    },
+    {
+      "slug": "mj-b06-05-inamaat-e-rabbani",
+      "title_urdu": "انعامات ربانی",
+      "title_english": "Inamaat-e-Rabbani (Malfuzat of Maulana Shah Hakeem Muhammad Akhtar)",
+      "page_count": 173,
+      "text_char_count": 182403,
+      "toc_count": 110
+    },
+    {
+      "slug": "mj-b06-06-inamaat-e-rahmani",
+      "title_urdu": "انعامات رحمانی شرح ترمذی ثانی",
+      "title_english": "Inamaat-e-Rahmani: Commentary on Jami al-Tirmidhi Vol. 2",
+      "page_count": 907,
+      "text_char_count": 2388988,
+      "toc_count": 32
+    },
+    {
+      "slug": "mj-b06-07-taqreer-e-tirmezi",
+      "title_urdu": "المسک الذکی یعنی تقریر ترمذی",
+      "title_english": "Al-Misk-ul-Zaki (Taqreer-e-Tirmidhi)",
+      "page_count": 565,
+      "text_char_count": 1299518,
+      "toc_count": 88
+    },
+    {
+      "slug": "mj-b06-08-haqaeq-ul-sunan",
+      "title_urdu": "حقائق السنن شرح جامع السنن للامام الترمذی (جلد اول)",
+      "title_english": "Haqaiq-ul-Sunan Sharh Jami al-Sunan lil-Imam al-Tirmidhi (Vol. 1)",
+      "page_count": 572,
+      "text_char_count": 1668827,
+      "toc_count": 143
+    },
+    {
+      "slug": "mj-b06-09-duroos-e-tirmezi-vol-1-4",
+      "title_urdu": "دروس ترمذی (اول تا چہارم)",
+      "title_english": "Duroos-e-Tirmidhi (Parts 1-4)",
+      "page_count": 705,
+      "text_char_count": 1797344,
+      "toc_count": 74
+    },
+    {
+      "slug": "mj-b06-10-duroos-e-madaniyah-vol-1",
+      "title_urdu": "تقریر ترمذی شریف المسمیٰ بہ دروس مدنیہ (جلد اول)",
+      "title_english": "Taqreer-e-Tirmidhi Shareef: Duroos-e-Madaniyah (Vol. 1)",
+      "page_count": 321,
+      "text_char_count": 616237,
+      "toc_count": 183
+    },
+    {
+      "slug": "mj-b06-11-ruza-tul-ahwazi-vol-3",
+      "title_urdu": "روضۃ الاحوذی اردو شرح سنن ترمذی ثانی (جلد سوم)",
+      "title_english": "Rauzat-ul-Ahwazi Urdu Sharh Sunan Tirmidhi Sani (Vol. 3)",
+      "page_count": 729,
+      "text_char_count": 1681859,
+      "toc_count": 189
+    },
+    {
+      "slug": "mj-b06-12-mjma-ul-bahrain",
+      "title_urdu": "مجمع البحرین فی جمع الافادات عن الاستاذین",
+      "title_english": "Majma-ul-Bahrain fi Jam-il-Ifadat an-il-Ustadhayn",
+      "page_count": 505,
+      "text_char_count": 1412851,
+      "toc_count": 564
+    },
+    {
+      "slug": "mj-b06-13-al-kaukab-ul-durri-vol-1",
+      "title_urdu": "الکوکب الدری شرح جامع الترمذی (جلد اول)",
+      "title_english": "Al-Kaukab-ul-Durri Sharh Jami al-Tirmidhi (Vol. 1)",
+      "page_count": 353,
+      "text_char_count": 872429,
+      "toc_count": 104
+    }
+  ]
+}

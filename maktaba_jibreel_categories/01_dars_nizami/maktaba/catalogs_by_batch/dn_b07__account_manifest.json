@@ -1,0 +1,24 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "DARS_NIZAMI_BATCH_07_OF_49",
+  "generated_at": "2027-01-02T05:19:22Z",
+  "summary": {
+    "total_volumes": 13,
+    "complete_volumes": 7,
+    "partial_recovered_volumes": 6,
+    "excluded_volumes": 0,
+    "deferred_disk_limit_volumes": 0,
+    "total_pages": 7674,
+    "text_pages": 7526,
+    "blank_pages": 18,
+    "blocked_pages": 130,
+    "total_chars": 17290445,
+    "total_toc_entries": 6427
+  },
+  "archives": [
+    "books_dars_nizami_batch_07_of_49_text_and_json.zip",
+    "books_dars_nizami_batch_07_of_49_webps_part1.zip",
+    "books_dars_nizami_batch_07_of_49_webps_part2.zip",
+    "books_dars_nizami_batch_07_of_49_webps_part3.zip"
+  ]
+}

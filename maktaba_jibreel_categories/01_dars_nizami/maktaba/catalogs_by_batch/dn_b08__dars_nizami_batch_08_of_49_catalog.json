@@ -1,0 +1,562 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "dars_nizami_batch_08_of_49",
+  "batch_name": "DARS_NIZAMI_BATCH_08_OF_49",
+  "category": "01_dars_nizami",
+  "total_books": 11,
+  "complete_books": 3,
+  "partial_recovered_books": 8,
+  "total_pages": 7647,
+  "total_text_pages": 6739,
+  "total_blank_pages": 7,
+  "total_blocked_pages": 901,
+  "recovery_pct": 88.22,
+  "total_chars": 17104556,
+  "total_toc_entries": 2767,
+  "books": [
+    {
+      "slug": "mj-2060-tarjama-sunan-abi-dawood-shareef-vol-2",
+      "mjbz_id": "2060",
+      "title_urdu": "فضل المعبود شرح اردو سنن ابی داؤد شریف جلد دوم",
+      "title_english": "Fadl al-Ma'bud (Urdu Translation & Commentary on Sunan Abi Dawud) Vol. 2",
+      "title_arabic": "فضل المعبود شرح أردو سنن أبي داود المجلد الثاني",
+      "title_roman_urdu": "Fadl al-Ma'bud Tarjama Sunan Abi Dawood Shareef Jild 2",
+      "author_urdu": "امام ابو داؤد سلیمان بن الاشعث السجستانی رحمۃ اللہ علیہ (مترجم و شارح: شیخ الحدیث مولانا منظور احمد حفظہ اللہ)",
+      "author_english": "Imam Abu Dawud Sulayman ibn al-Ash'ath al-Sijistani Rahmatullahi Alayh (Trans. Maulana Manzoor Ahmad Hafizahullah)",
+      "publisher": "المصباح، ۱۹۔ اردو بازار، لاہور",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "page_count": 689,
+      "text_pages_count": 611,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 77,
+      "text_char_count": 1522704,
+      "toc_count": 18,
+      "page_offset": 1,
+      "status": "partial_recovered",
+      "source_url": "https://drive.google.com/file/d/1iOltWqKM6C-Vgo5qoPBocV1eeOEEdYDP/view",
+      "samples": [
+        {
+          "page": null,
+          "snippet": "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا\nرسول اللہ جو کچھ تم کو دیں اُس کو لے لو اور جس سے منع کریں اُس سے باز آ جاؤ\n\nفضل المعبود\nفی شرحہ\nسُنَنِ اَبِی دَاؤدَ شَرِیف\nجلد دوم\nدُرُست متن مع اُر"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد دوم | ۱۲۲ | کتاب الصلٰوۃ\nکو نماز پڑھائی۔ حافظ ابن حجر نے فتح الباری میں کہا ہے کہ جس مجاز کا دعویٰ طحاوی نے کیا ہے اس کا رد مسلم اور احمد وغیرہ کی روایت کرتی ہے جس میں: بَیْنَمَا اَنَا اُصَلِّی کا لفظ ہے"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد دوم | ۲۵۳ | کتاب الصلوٰۃ\nكَانَ يُكَبِّرُ فِي الْفِطْرِ فِي الْأُولَى سَبْعًا ثُمَّ يَقْرَأُ ثُمَّ يُكَبِّرُ ثُمَّ يَقُومُ فَيُكَبِّرُ أَرْبَعًا ثُمَّ يَقْرَأُ ثُمَّ يَرْكَعُ قَالَ أَبُو دَاوُدَ رَوَاهُ و"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد دوم | ۳۷۵ | کتاب الصلوٰۃ\n\nابن ابی لیلیٰ نے کہا کہ ہمیں ام ہانیؓ کے سوا کسی نے نہیں بتایا کہ اُس نے رسول اللہ صلی اللہ علیہ وسلم کو صلاۃ الضحیٰ پڑھتے دیکھا تھا، ام ہانیؓ نے ذکر کیا کہ نبی صلی اللہ علیہ وس"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد دوم | ۵۴۵ | کتاب الصلوٰۃ\n\nالنَّاسُ ارْبَعُوا عَلَى أَنْفُسِكُمْ ۔\n\nوہی حدیث ایک اور سند سے۔ اس میں ہے کہ: پس نبی صلی اللہ علیہ وسلم نے فرمایا اے لوگو! اپنے جانوں پر آسانی کرو۔ (بخاری میں یہ حدیث چار بار "
+        }
+      ]
+    },
+    {
+      "slug": "mj-2061-tarjama-sunan-abi-dawood-shareef-vol-3",
+      "mjbz_id": "2061",
+      "title_urdu": "فضل المعبود شرح اردو سنن ابی داؤد شریف جلد سوم",
+      "title_english": "Fadl al-Ma'bud (Urdu Translation & Commentary on Sunan Abi Dawud) Vol. 3",
+      "title_arabic": "فضل المعبود شرح أردو سنن أبي داود المجلد الثالث",
+      "title_roman_urdu": "Fadl al-Ma'bud Tarjama Sunan Abi Dawood Shareef Jild 3",
+      "author_urdu": "امام ابو داؤد سلیمان بن الاشعث السجستانی رحمۃ اللہ علیہ (مترجم و شارح: شیخ الحدیث مولانا منظور احمد حفظہ اللہ)",
+      "author_english": "Imam Abu Dawud Sulayman ibn al-Ash'ath al-Sijistani Rahmatullahi Alayh (Trans. Maulana Manzoor Ahmad Hafizahullah)",
+      "publisher": "المصباح، ۱۶۔ اردو بازار، لاہور",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "page_count": 643,
+      "text_pages_count": 633,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 10,
+      "text_char_count": 1513648,
+      "toc_count": 271,
+      "page_offset": 9,
+      "status": "partial_recovered",
+      "source_url": "https://drive.google.com/file/d/1f3U9SDneKcS4x_3vVAKMq1rN6khB9kpM/view",
+      "samples": [
+        {
+          "page": null,
+          "snippet": "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا\nرسول اللہ جو کچھ تم کو دیں اُس کو لے لو اور جس سے منع کریں اس سے باز آ جاؤ\n\nفضل المعبود\nفي شرح\nسُنَنِ أَبِي دَاوُدَ شَرِيف\nدرست متن مع اُردو ترجمہ و "
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد سوم | ۱۱۸ | کتاب المناسک\nرہی ہے ان کا تذکرہ ان افعال کے ساتھ وابستہ ہے۔ ویسے تو تمام عبادات کا مقصد ذکر اللہ کا قیام ہے مگر ان تین چیزوں کا خصوصی ذکر اس لیے فرمایا گیا کہ بظاہر ان افعال میں عبادت کا معنی"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد سوم | ۲۴۴ | کتاب النکاح\n\nشرح: الباءۃ کا معنیٰ نکاح ہے اور وجاء خصیتین کو کچل دینے کو کہتے ہیں۔ جانور کو یا تو اس طرح سے خصی کرتے ہیں اور یا خصیتین نکال کر جسے خصاء کہتے ہیں۔ بخاری کی روایت کے الفاظ یہ ہی"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد سوم | ۳۷۰ | کتاب الطلاق\n\nروایت جو زہری نے کی ہے اس میں دو طہروں کا ذکر ہے ، نافع کی روایت میں دو طہروں کا ذکر ہے ، عطا الخراسانی کی روایت میں بھی دو طہروں کا ذکر ہے ۔ گویا ابو داؤد نے دو طہر والی احادیث "
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد سوم | ۵۰۶ | کتاب الصیام\n\nاختلافِ مطالع کا حنفی فقہاء نے اعتبار نہیں کیا جبکہ الدر المختار میں ہے اور یہی ظاہر مذہب ہے اور اسی پر اکثر مشائخ ہیں اور اسی پر فتویٰ ہے، پس اگر کسی مُوجِب طریقے سے اہلِ مشرق پ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2062-tarjama-sunan-abi-dawood-shareef-vol-4",
+      "mjbz_id": "2062",
+      "title_urdu": "فضل المعبود شرح اردو سنن ابی داؤد شریف جلد چہارم",
+      "title_english": "Fadl al-Ma'bud (Urdu Translation & Commentary on Sunan Abi Dawud) Vol. 4",
+      "title_arabic": "فضل المعبود شرح أردو سنن أبي داود المجلد الرابع",
+      "title_roman_urdu": "Fadl al-Ma'bud Tarjama Sunan Abi Dawood Shareef Jild 4",
+      "author_urdu": "امام ابو داؤد سلیمان بن الاشعث السجستانی رحمۃ اللہ علیہ (مترجم و شارح: شیخ الحدیث مولانا منظور احمد حفظہ اللہ)",
+      "author_english": "Imam Abu Dawud Sulayman ibn al-Ash'ath al-Sijistani Rahmatullahi Alayh (Trans. Maulana Manzoor Ahmad Hafizahullah)",
+      "publisher": "المصباح، ۱۶۔ اردو بازار، لاہور",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "page_count": 929,
+      "text_pages_count": 786,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 142,
+      "text_char_count": 1833772,
+      "toc_count": 542,
+      "page_offset": 11,
+      "status": "partial_recovered",
+      "source_url": "https://drive.google.com/file/d/1JU_MuVgmbVLUy11AGyiUUCeEHSUvqGwu/view",
+      "samples": [
+        {
+          "page": null,
+          "snippet": "وَمَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا\nرسول اللہ جو کچھ تم کو دیں اُس کو لے لو اور جس سے منع کریں اس سے باز آ جاؤ\n\nفضل المعبود\nفِی شَرْحِہِ\nسُنَنِ أَبِی دَاوُد شَرِیف\nدُرست متن مع اُردو تر"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد چہارم | ۱۶۳ | کتاب الجہاد\nوفات پا گیا تو لوگوں نے اس کا ذکر رسول اللہ صلی اللہ علیہ وسلم سے کیا تو حضورؐ نے فرمایا: اپنے ساتھی کی نماز جنازہ پڑھ لو۔ پس اس سبب سے لوگوں کے چہروں کا رنگ بدل گیا تو حضورؐ نے"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد چہارم | ۳۳۲ | کتاب الفرائض\n\nبَابُ مِيرَاثِ ابْنِ الْمُلَاعِنَةِ\nملاعنہ کے بیٹے کی میراث کا باب\n۲۹۰۶- حَدَّثَنَا إِبْرَاهِيمُ بْنُ مُوسَى الرَّازِيُّ نَا مُحَمَّدُ بْنُ حَرْبٍ حَدَّثَنِي عَمْرُو بْنُ رُوب"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد چہارم | ۵۴۸ | کتاب الجنائز\nسَمِعْتُ الْبَهِيَّ قَالَ لَمَّا مَاتَ إِبْرَاهِيمُ بْنُ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ صَلَّى عَلَيْهِ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي الْم"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد چہارم | ۷۴۵ | کتاب البیوع\n\nعَنْ عَائِشَةَ عَنِ النَّبِيِّ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ أَنَّهُ قَالَ وَلَدُ الرَّجُلِ مِنْ كَسْبِهِ وَمِنْ أَطْيَبِ كَسْبِهِ فَكُلُوا مِنْ أَمْوَالِهِمْ قَالَ أَبُو د"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2063-tarjama-sunan-abi-dawood-shareef-vol-5",
+      "mjbz_id": "2063",
+      "title_urdu": "فضل المعبود شرح اردو سنن ابی داؤد شریف جلد پنجم",
+      "title_english": "Fadl al-Ma'bud (Urdu Translation & Commentary on Sunan Abi Dawud) Vol. 5",
+      "title_arabic": "فضل المعبود شرح أردو سنن أبي داود المجلد الخامس",
+      "title_roman_urdu": "Fadl al-Ma'bud Tarjama Sunan Abi Dawood Shareef Jild 5",
+      "author_urdu": "امام ابو داؤد سلیمان بن الاشعث السجستانی رحمۃ اللہ علیہ (مترجم و شارح: شیخ الحدیث مولانا منظور احمد حفظہ اللہ)",
+      "author_english": "Imam Abu Dawud Sulayman ibn al-Ash'ath al-Sijistani Rahmatullahi Alayh (Trans. Maulana Manzoor Ahmad Hafizahullah)",
+      "publisher": "المصباح، ۱۶۔ اردو بازار، لاہور",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "page_count": 851,
+      "text_pages_count": 741,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 109,
+      "text_char_count": 1592690,
+      "toc_count": 409,
+      "page_offset": 1,
+      "status": "partial_recovered",
+      "source_url": "https://drive.google.com/file/d/1gRMuyEFWCcK4EZRYtn8Gk7Y-_u78MGxx/view",
+      "samples": [
+        {
+          "page": null,
+          "snippet": "وَمَا اٰتٰکُمُ الرَّسُوْلُ فَخُذُوْہُ وَمَا نَھٰکُمْ عَنْہُ فَانْتَھُوْا\nرسول اللہ جو کچھ تم کو دیں اُس کو لے لو اور جس سے منع کریں اس سے باز آ جاؤ\n\nفضل المعبود\nفی شرحہ\nسُنَنِ اَبِی دَاوٗدَ شَرِیْف\nجلد پنجم\nدرست متن مع ا"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد پنجم | ۱۴۹ | کتاب اللباس\nترجمہ: ابن عباسؓ نے کہا کہ میں نے رسول اللہ صلی اللہ علیہ وسلم کو فرماتے سنا: جب چمڑا رنگا (کھایا) گیا تو پاک ہو گیا۔ (مسلم، نسائی، ترمذی، ابن ماجہ)\nشرح: معالم السنن میں ابو سلیم"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد پنجم | ۳۱۷ | کتاب الحدود\nاور نسائی۔ بخاری اور مسلم نے یہ حدیث ابن مسعودؓ سے بھی روایت کی ہے۔\nتشریح:۔ مرقات الصعود میں ہے کہ اس شخص نے یہ نہیں بتایا کہ اس نے کون سا فعل کیا تھا۔ آیا اس پر حد واجب بھی تھی "
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد پنجم\n۴۸۵\nکتاب السنت\nحضرت علیؓ کو گھر بار کی نگرانی کے لیے مدینہ میں چھوڑا تھا۔ معلوم کہ حجاج کی یہ دلیل غلط تھی۔ تفضیل عثمانؓ اہل سنت کے نزدیک بھی ثابت ہے مگر تنقیص علیؓ کسی حال میں روا نہیں، حجاج دراصل "
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابی داؤد جلد پنجم | ۶۸۵ | کتاب الادب\nخُزَاعَةَ لَيْتَنِي صَلَّيْتُ فَاسْتَرَحْتُ فَكَأَنَّهُمْ عَابُوا ذَلِكَ عَلَيْهِ فَقَالَ سَمِعْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَقُولُ يَا بِلَالُ أَقِمِ الص"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2029-sunan-e-abi-dawud-urdu-vol-1",
+      "mjbz_id": "2029",
+      "title_urdu": "سنن ابو داؤد شریف مترجم اردو مع مختصر شرح جلد اول",
+      "title_english": "Sunan Abi Dawud Sharif (Urdu Translation & Brief Commentary) Vol. 1",
+      "title_arabic": "سنن أبي داود الشريف مترجم أردو المجلد الأول",
+      "title_roman_urdu": "Sunan-e-Abi Dawud Urdu Jild 1",
+      "author_urdu": "امام ابو داؤد سلیمان بن اشعث سجستانی رحمۃ اللہ علیہ (مترجم: مولانا خورشید حسن قاسمی)",
+      "author_english": "Imam Abu Dawud Sulayman ibn al-Ash'ath al-Sijistani Rahmatullahi Alayh (Trans. Maulana Khurshid Hasan Qasmi)",
+      "publisher": "مکتبۃ العلم، ۱۸- اردو بازار، لاہور، پاکستان",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "page_count": 809,
+      "text_pages_count": 678,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 131,
+      "text_char_count": 1918699,
+      "toc_count": 601,
+      "page_offset": 1,
+      "status": "partial_recovered",
+      "source_url": "https://drive.google.com/file/d/1tenu7T_ZrGNNrZ4ezt5rMXgxB-oS4muV/view",
+      "samples": [
+        {
+          "page": null,
+          "snippet": "مَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا\nرسول اللہ (صلی اللہ علیہ وسلم) جو کچھ تم کو دیں اُس کو لے لو، اور جس سے منع کریں اس سے باز آجاؤ۔\n\nسُنَنِ اَبُوْ دَاوٗد شَرِیف\nمُتَرْجَم اُردو مع مختصر "
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابوداؤد جلد اول | ۱۴۰ | کتاب الطهارة\n\nأَكَلَ رَسُولُ اللهِ ﷺ كَتِفًا ثُمَّ مَسَحَ يَدَهُ بِمِسْحٍ كَانَ تَحْتَهُ ثُمَّ قَامَ فَصَلَّى.\nفرمایا پھر آپ نے اپنا ہاتھ فرش سے صاف کیا وہ فرش آپ کے نیچے بچھا ہوا تھا اس کے بع"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابوداؤد جلد اول | ۲۹۰ | کتاب الصلاة\n\nبَابُ الْأَذَانِ فَوْقَ الْمَنَارَةِ\n۵۱۶ : حَدَّثَنَا أَحْمَدُ بْنُ مُحَمَّدِ بْنِ أَيُّوبَ حَدَّثَنَا إِبْرَاهِيمُ بْنُ سَعْدٍ عَنْ مُحَمَّدِ بْنِ إِسْحَاقَ عَنْ مُحَمَّدِ بْنِ ج"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابو داؤد جلد اول | ۴۴۵ | کتاب الصلاۃ\n\nنے ساٹھ حج کئے ہیں اور جو حج میں نے جس اُونٹ پر سوار ہو کر کیا تھا اس کو میں (اچھی طرح) پہچانتا ہوں (یعنی میرے حافظہ کا یہ عالم ہے تو بھلا میں حدیث رسول بیان کرنے میں کیسے بھول ی"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابوداؤد جلد اول | ۵۹۸ | کتاب الصلاة\n\nالْعِشَاءِ رَکْعَتَیْنِ وَکَانَ لَا یُصَلِّی بَعْدَ الْجُمُعَةِ حَتّٰی یَنْصَرِفَ فَیُصَلِّیَ رَکْعَتَیْنِ۔\nرکعات پڑھتے تھے۔\n\n۱۲۳۹: حَدَّثَنَا مُسَدَّدٌ حَدَّثَنَا یَحْیٰی عَنْ شُ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2030-sunan-e-abi-dawud-urdu-vol-2",
+      "mjbz_id": "2030",
+      "title_urdu": "سنن ابو داؤد شریف مترجم اردو مع مختصر شرح جلد دوم",
+      "title_english": "Sunan Abi Dawud Sharif (Urdu Translation & Brief Commentary) Vol. 2",
+      "title_arabic": "سنن أبي داود الشريف مترجم أردو المجلد الثاني",
+      "title_roman_urdu": "Sunan-e-Abi Dawud Urdu Jild 2",
+      "author_urdu": "امام ابو داؤد سلیمان بن اشعث سجستانی رحمۃ اللہ علیہ (مترجم: مولانا خورشید حسن قاسمی)",
+      "author_english": "Imam Abu Dawud Sulayman ibn al-Ash'ath al-Sijistani Rahmatullahi Alayh (Trans. Maulana Khurshid Hasan Qasmi)",
+      "publisher": "مکتبۃ العلم، ۱۸- اردو بازار، لاہور، پاکستان",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "page_count": 721,
+      "text_pages_count": 544,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 177,
+      "text_char_count": 1591332,
+      "toc_count": 77,
+      "page_offset": 1,
+      "status": "partial_recovered",
+      "source_url": "https://drive.google.com/file/d/15TmkesccFTkc5u4i6B4fDBeTrtrd4jbE/view",
+      "samples": [
+        {
+          "page": null,
+          "snippet": "مَا اٰتٰىكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهٰىكُمْ عَنْهُ فَانْتَهُوا\nرسول اللہ (صلی اللہ علیہ وسلم) \"جو کچھ تم کو دیں اس کو لے لو، اور جس سے منع کریں اس سے باز آ جاؤ\"\nسنن ابو داؤد شریف\nمترجم اُردو مع مختصر شرح\nجلد دوم\nت"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابوداؤد جلد دوم | ۱۴۸ | کتاب النکاح\nطَلَّقْتُمُ النِّسَاءَ فَبَلَغْنَ أَجَلَهُنَّ فَلَا تَعْضُلُوهُنَّ أَنْ يَنْكِحْنَ أَزْوَاجَهُنَّ [البقرة : ۲۳۲] اس آیت سے دو طرح سے حنفیہ کے مسلک پر استدلال ہو سکتا ہے ایک یہ کہ ا"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابوداؤد جلد دوم | ۳۰۸ | کتاب الصیام\nبَابٌ فِي صَوْمِ يَوْمِ عَاشُورَاءَ\n۶۷۰: حَدَّثَنَا عَبْدُ اللَّهِ بْنُ مَسْلَمَةَ عَنْ مَالِكٍ عَنْ هِشَامِ بْنِ عُرْوَةَ عَنْ أَبِيهِ عَنْ عَائِشَةَ قَالَتْ كَانَ يَوْمُ عَاشُورَ"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابوداؤد جلد دوم | ۴۴۰ | کتاب الجهاد\nتَتَكَافَأُ دِمَاؤُهُمْ يَسْعَى بِذِمَّتِهِمْ أَدْنَاهُمْ وَيُجِيرُ عَلَيْهِمْ أَقْصَاهُمْ وَهُمْ يَدٌ عَلَى مَنْ سِوَاهُمْ يَرُدُّ مُشِدُّهُمْ عَلَى مُضْعِفِهِمْ وَمُتَسَرِّيهِمْ "
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابوداؤد جلد دوم | ۵۷۰ | کتاب الخراج....\n\nبُشَيْرِ بْنِ يَسَارٍ أَنَّ رَسُولَ اللَّهِ ﷺ لَمَّا أَفَاءَ اللَّهُ عَلَيْهِ خَيْبَرَ قَسَّمَهَا سِتَّةً وَثَلَاثِينَ سَهْمًا جُمَعَ فَعَزَلَ لِلْمُسْلِمِينَ الشَّطْرَ ثَمَان"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2031-sunan-e-abi-dawud-urdu-vol-3",
+      "mjbz_id": "2031",
+      "title_urdu": "سنن ابو داؤد شریف مترجم اردو مع مختصر شرح جلد سوم",
+      "title_english": "Sunan Abi Dawud Sharif (Urdu Translation & Brief Commentary) Vol. 3",
+      "title_arabic": "سنن أبي داود الشريف مترجم أردو المجلد الثالث",
+      "title_roman_urdu": "Sunan-e-Abi Dawud Urdu Jild 3",
+      "author_urdu": "امام ابو داؤد سلیمان بن اشعث سجستانی رحمۃ اللہ علیہ (مترجم: مولانا خورشید حسن قاسمی)",
+      "author_english": "Imam Abu Dawud Sulayman ibn al-Ash'ath al-Sijistani Rahmatullahi Alayh (Trans. Maulana Khurshid Hasan Qasmi)",
+      "publisher": "مکتبۃ العلم، ۱۸- اردو بازار، لاہور، پاکستان",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "page_count": 721,
+      "text_pages_count": 551,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 170,
+      "text_char_count": 1637902,
+      "toc_count": 121,
+      "page_offset": 1,
+      "status": "partial_recovered",
+      "source_url": "https://drive.google.com/file/d/1IyfWfXc2Bd_M0mDfN3JSl2vTnngh4-nk/view",
+      "samples": [
+        {
+          "page": null,
+          "snippet": "مَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا\nرسول اللہ (صلی اللہ علیہ وسلم) جو کچھ تم کو دیں اس کو لے لو، اور جس سے منع کریں اس سے باز آ جاؤ“\n\nسُنَن ابو داؤد شریف\nمُترجم اُردو مع مختصر شرح\nجلد سوم"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابوداؤد جلد سوم | ۱۳۰ | کتاب الأشربة\n۲۸۷: حَدَّثَنَا مُوسَى بْنُ إِسْمَعِيلَ حَدَّثَنَا حَمَّادٌ عَنْ مُحَمَّدِ بْنِ إِسْحَقَ عَنْ يَزِيدَ بْنِ أَبِي حَبِيبٍ عَنِ الْوَلِيدِ بْنِ عَبْدَةَ عَنْ عَبْدِ اللَّهِ بْنِ عَم"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابوداؤد جلد سوم ۲۶۰ كتاب اللباس\n\nکچھ سفید ہوں، بلکہ ان لوگوں کے لئے ہے جن کے بال سفید ہو گئے ہوں اور سیاہ بالوں کا نام و نشان بھی باقی نہ رہ گیا ہو، جیسا کہ حضرت ابوقحافہ کے بال تھے جن کے متعلق اگلی حدیث میں ذکر آ رہ"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابوداؤد جلد سوم | ۳۹۴ | کتاب الحدود\n\nرَسُولَ اللَّهِ أَنَا صَاحِبُهَا فَقَالَ لَهَا اذْهَبِي فَقَدْ غَفَرَ اللَّهُ لَكِ وَقَالَ لِلرَّجُلِ قَوْلًا حَسَنًا قَالَ أَبُو دَاوُدَ يَعْنِي الرَّجُلَ الْمَأْخُوذَ وَقَالَ لِ"
+        },
+        {
+          "page": null,
+          "snippet": "سنن ابوداؤد جلد سوم | ۵۷۸ | کتاب الادب\n\nبَابٌ إِذَا قَامَ الرَّجُلُ مِنْ مَجْلِسٍ ثُمَّ رَجَعَ\nباب: کوئی شخص اپنی جگہ سے اُٹھ کر گیا اور دوبارہ آ گیا\n\n۱۲۲۶: حَدَّثَنَا مُوسَى بْنُ إِسْمَعِيلَ حَدَّثَنَا حَمَّادٌ عَنْ سُه"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1944-falah-wa-bahbood-vol-1",
+      "mjbz_id": "1944",
+      "title_urdu": "فلاح و بہبود شرح اُردو ابوداؤد جلد اوّل",
+      "title_english": "Falah wa Bahbood (Urdu Commentary on Sunan Abi Dawud) Vol. 1",
+      "title_arabic": "فلاح وبهبود شرح أردو سنن أبي داود المجلد الأول",
+      "title_roman_urdu": "Falah wa Bahbood Sharh Urdu Abu Dawud Jild 1",
+      "author_urdu": "حضرت مولانا محمد حنیف گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Hanif Gangohi Rahmatullahi Alayh",
+      "publisher": "مکتبہ امدادیہ، ملتان، پاکستان",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "page_count": 469,
+      "text_pages_count": 469,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1116032,
+      "toc_count": 187,
+      "page_offset": 1,
+      "status": "complete",
+      "source_url": "https://drive.google.com/file/d/1VHMdH0VJwOd27soqS0WRQLngLivY35ka/view",
+      "samples": [
+        {
+          "page": null,
+          "snippet": "مَا آتَاكُمُ الرَّسُوْلُ فَخُذُوْهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوْا\n\nفلاح و بہبود\nشرح اُردو\nابوداؤد\n\nاز: حضرت مولانا محمد حنیف گنگوہی مدظلہ العالی\n\nجس میں متن حدیث، اس کا ترجمہ، حلّ لغات، فقہی مسائل پر مدلل بحث اور ”"
+        },
+        {
+          "page": null,
+          "snippet": "فلاح و بہبود جلد اول\n۹۳\nحضرت زید بن ارقم کی حدیث کے متعلق کہا ہے کہ میں نے اس کی بابت محمد بن اسمعیل سے سوال کیا آپ نے فرمایا یحتمل ان یکون قتادہ روی عنہما جمیعاً۔ اس کے باوجود امام ترمذی حدیث مذکور پر مضطرب ہونے کا حکم "
+        },
+        {
+          "page": null,
+          "snippet": "فلاح و بہبود جلد اول\n۱۸۶\n\nرہا ائمہ ثلاثہ کا مستدل سو حدیث ابو بکرہ کا جواب تو ہم اگلے اقوال کے ذیل میں پیش کریں گے، حدیث براء بن عازب کا جواب یہ ہے کہ یہ روایت بالکل ضعیف ہے۔ کیونکہ اس کے رواۃ میں ایک تو جویبر ہے جو مترو"
+        },
+        {
+          "page": null,
+          "snippet": "فلاح و بہبود | جلد اول | ۲۷۹\n\nقولہ باب الخ۔ اس باب میں اذان کی کیفیت بیان کر رہے ہیں۔ اذان کے سلسلہ میں کئی اعتبار سے کلام ہے۔ اول یہ کہ اس کی مشروعیت کب ہوئی ہجرت سے قبل یا ہجرت کے بعد؟ دوم یہ کہ سنہ مشروعیت کیا ہے؟ سوم"
+        },
+        {
+          "page": null,
+          "snippet": "فلاح و بہبود جلد اول\n۳۷۲\nکو قبلہ کی طرف کیا اور اپنی داہنی ہتھیلی کو داہنے گھٹنے پر اور بائیں ہتھیلی کو بائیں گھٹنے پر رکھا اور انگلی سے اشارہ کیا۔\nابو داؤد کہتے ہیں کہ اس حدیث کو عتبہ بن ابی حکیم نے بواسطہ عبد اللہ بن ع"
+        }
+      ]
+    },
+    {
+      "slug": "mj-1945-falah-wa-bahbood-vol-2",
+      "mjbz_id": "1945",
+      "title_urdu": "فلاح و بہبود شرح اُردو ابو داؤد جلد دوم",
+      "title_english": "Falah wa Bahbood (Urdu Commentary on Sunan Abi Dawud) Vol. 2",
+      "title_arabic": "فلاح وبهبود شرح أردو سنن أبي داود المجلد الثاني",
+      "title_roman_urdu": "Falah wa Bahbood Sharh Urdu Abu Dawud Jild 2",
+      "author_urdu": "حضرت مولانا محمد حنیف گنگوہی رحمۃ اللہ علیہ",
+      "author_english": "Maulana Muhammad Hanif Gangohi Rahmatullahi Alayh",
+      "publisher": "مکتبہ امدادیہ، ملتان، پاکستان",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "page_count": 509,
+      "text_pages_count": 507,
+      "blank_pages_count": 2,
+      "blocked_pages_count": 0,
+      "text_char_count": 1086641,
+      "toc_count": 142,
+      "page_offset": 1,
+      "status": "complete",
+      "source_url": "https://drive.google.com/file/d/1ayCBZ-AbuqJKybuw9tyVssPfnK0IP7my/view",
+      "samples": [
+        {
+          "page": null,
+          "snippet": "مَا آتَاكُمُ الرَّسُولُ فَخُذُوهُ وَمَا نَهَاكُمْ عَنْهُ فَانْتَهُوا\n\nفلاح و بہبود\nشرح اُردو\nابو داؤد\n\nاز: حضرت مولانا محمد حنیف گنگوہی مدظلہ العالی\n\nجس میں متن حدیث، اس کا ترجمہ، حل لغات، فقہی مسائل پر مدلل بحث اور \"قال"
+        },
+        {
+          "page": null,
+          "snippet": "فلاح و بہبود جلد دوم\n۱۰۳\nجماع بضم جیم و تشدید میم یقال جماع الناس ای و خلطہم۔ الاستسقاء طلب باراں۔ تفریعہا جماع پر معطوف ہونے کی وجہ سے مرفوع ہے ای تفریع ابواب صلوٰۃ الاستسقاء۔ فرع وہ شئی جو اصل سے نکلی ہو۔ یقال فرعت من "
+        },
+        {
+          "page": null,
+          "snippet": "فلاح و بہبود\nجلد دوم\n۲۰۴\nدہم یہ کہ کلمات قنوت وتر کیا ہیں؟ یازدہم یہ کہ دعاء قنوت صرف وتر کے ساتھ خاص ہے یا دیگر نمازوں میں بھی پڑھی جا سکتی ہے؟\nبحث امر اول: لغت میں لفظ وتر کے معنی فرد اور طاق یعنی بے جوڑ کے ہیں اس میں "
+        },
+        {
+          "page": null,
+          "snippet": "فلاح و بہبود | جلد دوم | ۳۰۵\n\n(۴۴۵) قولہ قال ابوداؤد الخ\nروایت ابن ابی لیلیٰ کی تخریج امام طحاوی نے شرح معانی الآثار میں کی ہے۔ حافظ بیہقی نے سنن میں کہا ہے کہ حدیث ابوسعید کا اصح طریق عطاء بن یسار ہے اور اس میں ابن السب"
+        },
+        {
+          "page": null,
+          "snippet": "فلاح و بہبود | جلد دوم | ۴۰۶\n\nحج اور عمرہ کا پورا پورا ادا کرنا یہ ہے کہ اپنے گھر سے حج یا عمرہ کا احرام باندھ کر چلے۔ ظاہر ہے کہ اپنے گھر سے احرام باندھ کر چلنا افضل ہے نہ کہ واجب۔\nسوال۔ امر بالاتمام مطلق ہے اور مطلق ام"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2035-sunan-e-nasai-shareef-vol-1",
+      "mjbz_id": "2035",
+      "title_urdu": "سُنن نسائی شریف مترجم جلد اوّل",
+      "title_english": "Sunan al-Nasa'i Sharif (Urdu Translation) Vol. 1",
+      "title_arabic": "سنن النسائي الشريف مترجم أردو المجلد الأول",
+      "title_roman_urdu": "Sunan-e-Nasai Shareef Jild 1",
+      "author_urdu": "امام ابو عبدالرحمٰن احمد بن شعیب النسائی رحمۃ اللہ علیہ (مترجم: مولانا خورشید حسن قاسمی رحمۃ اللہ علیہ)",
+      "author_english": "Imam Abu Abd al-Rahman Ahmad ibn Shu'ayb al-Nasa'i Rahmatullahi Alayh (Trans. Maulana Khurshid Hasan Qasmi Rahmatullahi Alayh)",
+      "publisher": "مکتبۃ العلم، ۱۸-۱ اردو بازار، لاہور، پاکستان",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "page_count": 753,
+      "text_pages_count": 666,
+      "blank_pages_count": 2,
+      "blocked_pages_count": 85,
+      "text_char_count": 1931778,
+      "toc_count": 24,
+      "page_offset": 1,
+      "status": "partial_recovered",
+      "source_url": "https://drive.google.com/file/d/1ErVZ_5IhBeh7wdKQc8kAM0ehg5XFqLgT/view",
+      "samples": [
+        {
+          "page": null,
+          "snippet": "سُنن نسائی شریف مترجم\nتالیف\nامام ابو عبدالرحمٰن احمد بن شعیب النسائی\nمترجم: مولانا خورشید حسن قاسمی\nجلد اوّل\nمکتبۃ العلم\n۱۸-۱ اردو بازار لاہور پاکستان"
+        },
+        {
+          "page": null,
+          "snippet": "سنن نسائی شریف جلد اول | ۱۷۵ | حیض کی کتاب\n\nبَابُ ٢٣١ نَوْمِ الرَّجُلِ مَعَ حَلِيلَتِهِ فِي الشِّعَارِ الْوَاحِدِ وَهِيَ حَائِضٌ\n٣٧٤: أَخْبَرَنَا مُحَمَّدُ بْنُ الْمُثَنّٰى قَالَ حَدَّثَنَا يَحْيٰى عَنْ جَابِرِ بْنِ صُبْ"
+        },
+        {
+          "page": null,
+          "snippet": "سنن نسائی شریف جلد اول | ۳۱۶ | قبلہ کی کتاب\n۷۷۱: أَخْبَرَنَا إِسْحٰقُ بْنُ إِبْرَاهِيمَ قَالَ أَنْبَأَنَا وَكِيعٌ قَالَ حَدَّثَنَا طَلْحَةُ بْنُ يَحْيٰی عَنْ عُبَيْدِاللّٰہِ بْنِ عَبْدِاللّٰہِ عَنْ عَائِشَةَ قَالَتْ كَان"
+        },
+        {
+          "page": null,
+          "snippet": "سنن نسائی شریف جلد اول | ۴۵۸ | سہو کی کتاب\n\nفِي الْقِيَامِ إِلَى الرَّكْعَتَيْنِ الْأُخْرَيَيْنِ\nدونوں ہاتھ اُٹھائے\n\n۱۱۸۴: أَخْبَرَنَا يَعْقُوبُ بْنُ إِبْرَاهِيمَ الدَّوْرَقِيُّ وَمُحَمَّدُ بْنُ بَشَّارٍ وَاللَّفْظُ لَهُ"
+        },
+        {
+          "page": null,
+          "snippet": "سنن نسائی شریف جلد اول | ۵۹۹ | عیدین سے متعلقہ احادیث\n\nأَبِي كَاهِلٍ الْأَحْمَسِيِّ قَالَ رَأَيْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يَخْطُبُ عَلَى نَاقَةٍ وَحَبَشِيٌّ آخِذٌ بِخِطَامِ النَّاقَةِ۔\n\nبَابُ ۹۴۴ قِ"
+        }
+      ]
+    },
+    {
+      "slug": "mj-2038-sunan-ul-nasai-shareef-vol-1",
+      "mjbz_id": "2038",
+      "title_urdu": "سُنَنِ النَّسَائِی شَرِیْف معہ شرح النسائی اُردو جلد اوّل",
+      "title_english": "Sunan al-Nasa'i Sharif with Urdu Commentary (Sharh al-Nasa'i) Vol. 1",
+      "title_arabic": "سنن النسائي الشريف مع شرح النسائي أردو المجلد الأول",
+      "title_roman_urdu": "Sunan-ul-Nasai Shareef ma'a Sharh-ul-Nasai Jild 1",
+      "author_urdu": "امام ابو عبدالرحمن احمد بن شعیب النسائی رحمۃ اللہ علیہ (ترجمہ و تشریح: مولانا ابو سالم خلیل الرحمن حفظہ اللہ)",
+      "author_english": "Imam Abu Abd al-Rahman Ahmad ibn Shu'ayb al-Nasa'i Rahmatullahi Alayh (Trans. Maulana Abu Salim Khalil-ur-Rahman Hafizahullah)",
+      "publisher": "زمزم پبلشرز، اردو بازار، کراچی",
+      "category": "01_dars_nizami",
+      "language": "ur",
+      "page_count": 553,
+      "text_pages_count": 553,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "text_char_count": 1359358,
+      "toc_count": 375,
+      "page_offset": 1,
+      "status": "complete",
+      "source_url": "https://drive.google.com/file/d/1J6zZxlr82GJ9RDe63QhWkWq-90RnSedT/view",
+      "samples": [
+        {
+          "page": null,
+          "snippet": "رسول اللہ صلی اللہ علیہ وسلم جو تم کو دیں اُس کو لے لو اور جس سے منع کریں اُس سے باز رہو۔ (سورۃ الحشر)\n\nسُنَنِ النَّسَائِی شَرِیْف\n\nتصنیف\nاِمَامِ اَبُو عَبْدُ الرَّحْمٰن اَحْمَد بِنْ شُعَیْب النَّسَائِی\nمعہ\nشَرْحُ النَّس"
+        },
+        {
+          "page": null,
+          "snippet": "شرح النسائی جلد اول\n۱۱۰\nسے کم کے ساتھ استنجاء کی ممانعت آئی ہے وہ نہی تنزیہی پر محمول ہے یہی مسلک احناف کا ہے، لیکن تعجب ہے کہ امام بیہقیؒ حضرت ابو ہریرہ رضی اللہ عنہ کی روایت مذکورہ کی تاویل اپنے مطلب کے مطابق کرتے ہیں "
+        },
+        {
+          "page": null,
+          "snippet": "فتخلفت معه فلما قضى حاجته قال أمعك ماء فاتيته بمطهرة فغسل يديه وغسل وجهه ثم ذهب يحسر عن ذراعيه فضاق كم الجبة فالقاه على منكبيه فغسل ذراعيه ومسح بناصيته وعلى العمامة وعلى خفيه.\nحمزہ اپنے والد مغیرہ بن شعبہ رضی اللہ عنہ سے"
+        },
+        {
+          "page": null,
+          "snippet": "۳۳۰\nشرح النسائی جلد اول\nخدمت میں حاضر ہوئے پھر حضرت عائشہ رضی اللہ عنہا کے رضاعی بھائی نے حضرت عائشہ رضی اللہ عنہا سے جناب نبی کریم ﷺ کے غسل کے بارے میں پوچھا تو انہوں نے ایک برتن منگایا اس میں ایک صاع کی مقدار پانی تھا "
+        },
+        {
+          "page": null,
+          "snippet": "۴۴۰\nشرح النسائی جلد اول\nالله صلى الله عليه وسلم الا قالت بأبا فقلت اسمعت رسول الله صلى الله عليه وسلم يقول كذا وكذا قالت نعم بأبا قال لتخرج العواتق وذوات الخدور والحيض فيشهدن الخير ودعوة المسلمين وتعتزل الحيض المصلى.\nحضر"
+        }
+      ]
+    }
+  ],
+  "partial_recovered": [
+    {
+      "slug": "mj-2060-tarjama-sunan-abi-dawood-shareef-vol-2",
+      "page_count": 689,
+      "text_pages_count": 611,
+      "blocked_pages_count": 77,
+      "recovery_pct": 88.82
+    },
+    {
+      "slug": "mj-2061-tarjama-sunan-abi-dawood-shareef-vol-3",
+      "page_count": 643,
+      "text_pages_count": 633,
+      "blocked_pages_count": 10,
+      "recovery_pct": 98.44
+    },
+    {
+      "slug": "mj-2062-tarjama-sunan-abi-dawood-shareef-vol-4",
+      "page_count": 929,
+      "text_pages_count": 786,
+      "blocked_pages_count": 142,
+      "recovery_pct": 84.71
+    },
+    {
+      "slug": "mj-2063-tarjama-sunan-abi-dawood-shareef-vol-5",
+      "page_count": 851,
+      "text_pages_count": 741,
+      "blocked_pages_count": 109,
+      "recovery_pct": 87.19
+    },
+    {
+      "slug": "mj-2029-sunan-e-abi-dawud-urdu-vol-1",
+      "page_count": 809,
+      "text_pages_count": 678,
+      "blocked_pages_count": 131,
+      "recovery_pct": 83.81
+    },
+    {
+      "slug": "mj-2030-sunan-e-abi-dawud-urdu-vol-2",
+      "page_count": 721,
+      "text_pages_count": 544,
+      "blocked_pages_count": 177,
+      "recovery_pct": 75.45
+    },
+    {
+      "slug": "mj-2031-sunan-e-abi-dawud-urdu-vol-3",
+      "page_count": 721,
+      "text_pages_count": 551,
+      "blocked_pages_count": 170,
+      "recovery_pct": 76.42
+    },
+    {
+      "slug": "mj-2035-sunan-e-nasai-shareef-vol-1",
+      "page_count": 753,
+      "text_pages_count": 666,
+      "blocked_pages_count": 85,
+      "recovery_pct": 88.71
+    }
+  ],
+  "excluded": [],
+  "deferred_disk_limit": []
+}

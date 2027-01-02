@@ -1,0 +1,22 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "dars_nizami_batch_08_of_49",
+  "batch_name": "DARS_NIZAMI_BATCH_08_OF_49",
+  "total_books": 11,
+  "total_pages": 7647,
+  "total_text_pages": 6739,
+  "total_blank_pages": 7,
+  "total_blocked_pages": 901,
+  "recovery_pct": 88.22,
+  "total_chars": 17104556,
+  "total_toc_entries": 2767,
+  "audit_errors": 0,
+  "archives": [
+    "books_dars_nizami_batch_08_of_49_text_and_json.zip",
+    "books_dars_nizami_batch_08_of_49_webps_part1.zip",
+    "books_dars_nizami_batch_08_of_49_webps_part2.zip",
+    "books_dars_nizami_batch_08_of_49_webps_part3.zip",
+    "books_dars_nizami_batch_08_of_49_webps_part4.zip",
+    "books_dars_nizami_batch_08_of_49_webps_part5.zip"
+  ]
+}

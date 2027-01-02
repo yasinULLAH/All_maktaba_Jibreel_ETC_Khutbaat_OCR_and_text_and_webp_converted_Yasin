@@ -1,0 +1,197 @@
+{
+  "batch_id": "DARS_NIZAMI_BATCH_16_OF_49",
+  "generated_at": "2027-01-02T09:16:05Z",
+  "hard_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "totals": {
+    "books": 11,
+    "clean_books": 2,
+    "partial_recovered_books": 9,
+    "pages": 7536,
+    "text_pages": 6883,
+    "blank_pages": 17,
+    "blocked_pages": 636,
+    "chars": 20808426,
+    "toc_entries": 2930,
+    "webp_zip_parts": 183,
+    "text_zip_parts": 4
+  },
+  "summary_rows": [
+    {
+      "slug": "mj-1982-muatta-imam-malik",
+      "mjbz_id": "1982",
+      "lang": "ur",
+      "pages": 669,
+      "text": 659,
+      "blank": 0,
+      "blocked": 10,
+      "chars": 1948583,
+      "toc": 310,
+      "offset": 1,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-1984-naf-ul-muslim",
+      "mjbz_id": "1984",
+      "lang": "ur",
+      "pages": 545,
+      "text": 545,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 1423401,
+      "toc": 128,
+      "offset": 1,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-2079-tuhfa-tul-munim-vol-1",
+      "mjbz_id": "2079",
+      "lang": "ur",
+      "pages": 721,
+      "text": 661,
+      "blank": 0,
+      "blocked": 60,
+      "chars": 1563679,
+      "toc": 152,
+      "offset": 1,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-1999-sahih-muslim-shareef-mutarjim-vol-3-4",
+      "mjbz_id": "1999",
+      "lang": "ur",
+      "pages": 721,
+      "text": 633,
+      "blank": 3,
+      "blocked": 85,
+      "chars": 1940951,
+      "toc": 384,
+      "offset": 1,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-2000-sahih-muslim-shareef-mutarjim-vol-5-6",
+      "mjbz_id": "2000",
+      "lang": "ur",
+      "pages": 905,
+      "text": 684,
+      "blank": 3,
+      "blocked": 218,
+      "chars": 2042645,
+      "toc": 497,
+      "offset": 1,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-2001-sahih-muslim-shareef-vol-1",
+      "mjbz_id": "2001",
+      "lang": "ur",
+      "pages": 833,
+      "text": 819,
+      "blank": 1,
+      "blocked": 13,
+      "chars": 2629956,
+      "toc": 474,
+      "offset": 1,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-2002-sahih-muslim-shareef-vol-2",
+      "mjbz_id": "2002",
+      "lang": "ur",
+      "pages": 817,
+      "text": 667,
+      "blank": 0,
+      "blocked": 150,
+      "chars": 2145681,
+      "toc": 367,
+      "offset": 1,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-2003-sahih-muslim-shareef-vol-3",
+      "mjbz_id": "2003",
+      "lang": "ur",
+      "pages": 831,
+      "text": 737,
+      "blank": 9,
+      "blocked": 85,
+      "chars": 2382262,
+      "toc": 300,
+      "offset": 1,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-1332-musnad-imam-ahmad-bin-hambal-vol-13",
+      "mjbz_id": "1332",
+      "lang": "ur",
+      "pages": 590,
+      "text": 589,
+      "blank": 1,
+      "blocked": 0,
+      "chars": 996722,
+      "toc": 22,
+      "offset": 1,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-1909-amani-ul-ahbar-vol-1",
+      "mjbz_id": "1909",
+      "lang": "ar",
+      "pages": 445,
+      "text": 440,
+      "blank": 0,
+      "blocked": 5,
+      "chars": 1786706,
+      "toc": 188,
+      "offset": 69,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-1910-amani-ul-ahbar-vol-2",
+      "mjbz_id": "1910",
+      "lang": "ar",
+      "pages": 459,
+      "text": 449,
+      "blank": 0,
+      "blocked": 10,
+      "chars": 1947840,
+      "toc": 108,
+      "offset": 17,
+      "is_partial": true
+    }
+  ],
+  "text_parts": [
+    {
+      "file": "books_dars_nizami_batch_16_of_49_text_and_json_part001.zip",
+      "path": "/tmp/maktaba_b16/out/books_dars_nizami_batch_16_of_49_text_and_json_part001.zip",
+      "size_bytes": 4763614,
+      "entries": 13
+    },
+    {
+      "file": "books_dars_nizami_batch_16_of_49_text_and_json_part002.zip",
+      "path": "/tmp/maktaba_b16/out/books_dars_nizami_batch_16_of_49_text_and_json_part002.zip",
+      "size_bytes": 4171223,
+      "entries": 7
+    },
+    {
+      "file": "books_dars_nizami_batch_16_of_49_text_and_json_part003.zip",
+      "path": "/tmp/maktaba_b16/out/books_dars_nizami_batch_16_of_49_text_and_json_part003.zip",
+      "size_bytes": 4268598,
+      "entries": 7
+    },
+    {
+      "file": "books_dars_nizami_batch_16_of_49_text_and_json_part004.zip",
+      "path": "/tmp/maktaba_b16/out/books_dars_nizami_batch_16_of_49_text_and_json_part004.zip",
+      "size_bytes": 4141941,
+      "entries": 10
+    }
+  ]
+}

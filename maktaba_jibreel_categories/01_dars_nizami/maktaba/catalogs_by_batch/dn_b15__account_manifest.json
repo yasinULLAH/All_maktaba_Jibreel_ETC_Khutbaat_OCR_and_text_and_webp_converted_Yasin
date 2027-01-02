@@ -1,0 +1,71 @@
+{
+  "batch_id": "DARS_NIZAMI_BATCH_15_OF_49",
+  "category": "01_dars_nizami/شروحات/درجہ ثامنہ",
+  "pipeline_version": "Maktaba v2.1",
+  "generated_at": "2027-01-02T09:30:50Z",
+  "drive_root_folder_id": "1JQZfi7dlqTN2kf_BhHiOTxmjHax6YqUC",
+  "drive_webp_folder_id": "1P3zq02iCQg8L0d-9B3kYGDBmEmk94Xvq",
+  "totals": {
+    "books": 11,
+    "total_pages": 7819,
+    "text_pages": 7660,
+    "blank_pages": 24,
+    "blocked_pages": 135,
+    "text_char_count": 13032153,
+    "full_text_file_chars": 13179526,
+    "total_toc_entries": 1451,
+    "total_webp_bytes": 711983220
+  },
+  "qa_audit": {
+    "missing_pages": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "code_fences": 0,
+    "watermarks": 0,
+    "duplicate_slugs": 0,
+    "invalid_lines": 0,
+    "missing_cover_thumbs": 0
+  },
+  "text_and_json_parts": [
+    {
+      "filename": "books_dars_nizami_batch_15_of_49_text_and_json_part001.zip",
+      "size_bytes": 4795537,
+      "books": [
+        "mj-1343-kashf-ul-bari-vol-07",
+        "mj-1961-kashf-ul-bari-fazail-e-quran-nikah-talaaq",
+        "mj-1963-kashf-ul-bari-kitab-bad-ul-wahi-eeman",
+        "mj-1964-kashf-ul-bari-kitab-ul-eeman"
+      ]
+    },
+    {
+      "filename": "books_dars_nizami_batch_15_of_49_text_and_json_part002.zip",
+      "size_bytes": 4769247,
+      "books": [
+        "mj-1965-kashf-ul-bari-kitab-ul-ilam",
+        "mj-1966-kashf-ul-bari-kitab-ul-ilam-vol-3",
+        "mj-1967-kashf-ul-bari-kitab-ul-isteezan-dagwaat-reqaq",
+        "mj-1969-kashf-ul-bari-kitab-ul-jihad-vol-2",
+        "mj-1970-kashf-ul-bari-kitab-ul-jihad-vol-3"
+      ]
+    },
+    {
+      "filename": "books_dars_nizami_batch_15_of_49_text_and_json_part003.zip",
+      "size_bytes": 2232138,
+      "books": [
+        "mj-1971-kashf-ul-bari-kitab-ul-maghazi",
+        "mj-1972-kashf-ul-bari-kitab-ul-nafaqat-to-al-tebb"
+      ]
+    }
+  ],
+  "webp_parts_total": 140,
+  "root_files": [
+    "dars_nizami_batch_15_of_49_catalog.json",
+    "dars_nizami_batch_15_of_49_toc.json",
+    "cover_thumbs.json",
+    "account_manifest.json",
+    "webp_parts_manifest.json",
+    "books_dars_nizami_batch_15_of_49_text_and_json_part001.zip",
+    "books_dars_nizami_batch_15_of_49_text_and_json_part002.zip",
+    "books_dars_nizami_batch_15_of_49_text_and_json_part003.zip"
+  ]
+}

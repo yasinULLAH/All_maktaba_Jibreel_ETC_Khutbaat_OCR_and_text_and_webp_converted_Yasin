@@ -1,0 +1,156 @@
+{
+  "schema_version": "2.1",
+  "batch_slug": "dars_nizami_batch_05_of_49",
+  "generated_at": "2027-01-02T06:26:38.407118+00:00",
+  "book_count": 17,
+  "total_pages": 7547,
+  "total_text_pages": 7323,
+  "total_blank_pages": 29,
+  "total_blocked_pages": 195,
+  "total_text_chars": 14230755,
+  "total_toc_entries": 1301,
+  "duplicate_slugs": 0,
+  "text_and_json_zips": [
+    "books_dars_nizami_batch_05_of_49_text_and_json_p01_of_03.zip",
+    "books_dars_nizami_batch_05_of_49_text_and_json_p02_of_03.zip",
+    "books_dars_nizami_batch_05_of_49_text_and_json_p03_of_03.zip"
+  ],
+  "books": [
+    {
+      "slug": "mj-b05-01-al-duroos-ul-wafiah",
+      "title_urdu": "الدروس الوافیہ اردو فی حل الکافیہ",
+      "title_english": "Al-Duroos-ul-Wafiah Urdu fi Hall-il-Kafiyah",
+      "page_count": 357,
+      "text_char_count": 882313,
+      "toc_count": 83
+    },
+    {
+      "slug": "mj-b05-02-ezah-ul-matalib",
+      "title_urdu": "ایضاح المطالب شرح اردو کافیہ",
+      "title_english": "Ezah-ul-Matalib Urdu Sharh Kafiyah",
+      "page_count": 177,
+      "text_char_count": 651178,
+      "toc_count": 83
+    },
+    {
+      "slug": "mj-b05-03-be-khadima-til-kafia-rashedia",
+      "title_urdu": "بخادمۃ الکافیہ",
+      "title_english": "Be-Khadima-til-Kafiyah (Rashedia)",
+      "page_count": 513,
+      "text_char_count": 1002004,
+      "toc_count": 41
+    },
+    {
+      "slug": "mj-b05-04-tahzeeb-ul-kafiah",
+      "title_urdu": "تہذیب الکافیہ اردو شرح کافیہ",
+      "title_english": "Tahzeeb-ul-Kafiyah Urdu Sharh Kafiyah",
+      "page_count": 347,
+      "text_char_count": 649437,
+      "toc_count": 101
+    },
+    {
+      "slug": "mj-b05-05-ghayat-ul-tahqeeq-rashedia",
+      "title_urdu": "غایۃ التحقیق شرح کافیہ",
+      "title_english": "Ghayat-ul-Tahqeeq Sharh Kafiyah",
+      "page_count": 457,
+      "text_char_count": 852649,
+      "toc_count": 79
+    },
+    {
+      "slug": "mj-b05-06-kashifah",
+      "title_urdu": "کاشفہ شرح کافیہ",
+      "title_english": "Kashifah Sharh Kafiyah",
+      "page_count": 385,
+      "text_char_count": 728584,
+      "toc_count": 36
+    },
+    {
+      "slug": "mj-b05-07-kashf-ul-matalib",
+      "title_urdu": "کشف المطالب شرح اردو کافیہ ابن حاجب",
+      "title_english": "Kashf-ul-Matalib Sharh Urdu Kafiyah Ibn Hajib",
+      "page_count": 337,
+      "text_char_count": 729461,
+      "toc_count": 43
+    },
+    {
+      "slug": "mj-b05-08-taqreer-e-kafiah-vol-1",
+      "title_urdu": "تقریرِ کافیہ (جلد اول)",
+      "title_english": "Taqreer-e-Kafiyah (Vol. 1)",
+      "page_count": 277,
+      "text_char_count": 343529,
+      "toc_count": 113
+    },
+    {
+      "slug": "mj-b05-09-taqreer-e-kafiah-vol-2",
+      "title_urdu": "تقریرِ کافیہ (جلد دوم)",
+      "title_english": "Taqreer-e-Kafiyah (Vol. 2)",
+      "page_count": 218,
+      "text_char_count": 45832,
+      "toc_count": 72
+    },
+    {
+      "slug": "mj-b05-10-dars-e-kafiah-vol-1",
+      "title_urdu": "درسِ کافیہ (جلد اول)",
+      "title_english": "Dars-e-Kafiyah (Vol. 1)",
+      "page_count": 513,
+      "text_char_count": 671892,
+      "toc_count": 55
+    },
+    {
+      "slug": "mj-b05-11-dars-e-kafiah-vol-2",
+      "title_urdu": "درسِ کافیہ (جلد دوم)",
+      "title_english": "Dars-e-Kafiyah (Vol. 2)",
+      "page_count": 433,
+      "text_char_count": 475957,
+      "toc_count": 51
+    },
+    {
+      "slug": "mj-b05-12-sharh-ul-muqaddama-til-kafiah-vol-1",
+      "title_urdu": "شرح المقدمۃ الکافیہ فی علم الاعراب (المجلد الاول)",
+      "title_english": "Sharh al-Muqaddimah al-Kafiyah fi Ilm al-Irab (Vol. 1)",
+      "page_count": 573,
+      "text_char_count": 831905,
+      "toc_count": 97
+    },
+    {
+      "slug": "mj-b05-13-sharh-ul-muqaddama-til-kafiah-vol-2",
+      "title_urdu": "شرح المقدمۃ الکافیہ فی علم الاعراب (المجلد الثانی)",
+      "title_english": "Sharh al-Muqaddimah al-Kafiyah fi Ilm al-Irab (Vol. 2)",
+      "page_count": 521,
+      "text_char_count": 866664,
+      "toc_count": 81
+    },
+    {
+      "slug": "mj-b05-14-ahsan-ul-masail",
+      "title_urdu": "احسن المسائل اردو ترجمہ کنز الدقائق",
+      "title_english": "Ahsan-ul-Masail: Urdu Translation of Kanz-ul-Daqaiq",
+      "page_count": 457,
+      "text_char_count": 874097,
+      "toc_count": 57
+    },
+    {
+      "slug": "mj-b05-15-mustakhlis-ul-haqaiq-rashedia",
+      "title_urdu": "مستخلص الحقائق شرح کنز الدقائق",
+      "title_english": "Mustakhlis-ul-Haqaiq Sharh Kanz-ul-Daqaiq",
+      "page_count": 477,
+      "text_char_count": 631857,
+      "toc_count": 63
+    },
+    {
+      "slug": "mj-b05-16-nawadir-ul-haqaiq",
+      "title_urdu": "نوادر الحقائق شرح کنز الدقائق",
+      "title_english": "Nawadir-ul-Haqaiq Sharh Kanz-ul-Daqaiq",
+      "page_count": 673,
+      "text_char_count": 1756924,
+      "toc_count": 132
+    },
+    {
+      "slug": "mj-b05-17-tasheel-ul-haqaiq-vol-1",
+      "title_urdu": "تسہیل الحقائق شرح اردو کنز الدقائق جلد 1",
+      "title_english": "Tasheel-ul-Haqaiq: Urdu Commentary on Kanz-ul-Daqaiq (Vol. 1)",
+      "page_count": 832,
+      "text_char_count": 2236472,
+      "toc_count": 114
+    }
+  ]
+}

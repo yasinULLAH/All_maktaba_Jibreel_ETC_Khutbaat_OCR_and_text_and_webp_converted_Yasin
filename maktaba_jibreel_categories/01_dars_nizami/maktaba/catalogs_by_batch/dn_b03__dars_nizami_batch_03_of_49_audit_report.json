@@ -1,0 +1,238 @@
+{
+  "batch_id": "DARS_NIZAMI_BATCH_03_OF_49",
+  "generated_at": "2027-01-02T07:01:39Z",
+  "hard_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "summary_rows": [
+    {
+      "slug": "mj-1540-noor-ul-isbah",
+      "mjbz_id": "1540",
+      "lang": "ur",
+      "pages": 241,
+      "text": 241,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 654883,
+      "toc": 84,
+      "offset": 0,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-1664-usool-ul-shashi-urdu",
+      "mjbz_id": "1664",
+      "lang": "ur",
+      "pages": 137,
+      "text": 135,
+      "blank": 2,
+      "blocked": 0,
+      "chars": 211787,
+      "toc": 162,
+      "offset": 0,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-1649-safwa-tul-hawashi",
+      "mjbz_id": "1649",
+      "lang": "ur",
+      "pages": 643,
+      "text": 643,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 1263392,
+      "toc": 116,
+      "offset": 0,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-2192-fusool-ul-hawashi-al-haram",
+      "mjbz_id": "2192",
+      "lang": "ur",
+      "pages": 465,
+      "text": 463,
+      "blank": 0,
+      "blocked": 2,
+      "chars": 494238,
+      "toc": 0,
+      "offset": 0,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-1635-mahboob-ul-hawashi",
+      "mjbz_id": "1635",
+      "lang": "ur",
+      "pages": 425,
+      "text": 425,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 1088890,
+      "toc": 110,
+      "offset": 0,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-1637-muallim-ul-usool",
+      "mjbz_id": "1637",
+      "lang": "ur",
+      "pages": 321,
+      "text": 321,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 938300,
+      "toc": 0,
+      "offset": 0,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-1639-nujoom-ul-hawashi",
+      "mjbz_id": "1639",
+      "lang": "ur",
+      "pages": 583,
+      "text": 583,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 1564536,
+      "toc": 83,
+      "offset": 0,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-1617-ashraf-ul-adab",
+      "mjbz_id": "1617",
+      "lang": "ur",
+      "pages": 369,
+      "text": 368,
+      "blank": 1,
+      "blocked": 0,
+      "chars": 878068,
+      "toc": 146,
+      "offset": 0,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-1663-tuhfa-tul-adab",
+      "mjbz_id": "1663",
+      "lang": "ur",
+      "pages": 345,
+      "text": 345,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 946978,
+      "toc": 71,
+      "offset": 0,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-1653-takmeel-ul-adab",
+      "mjbz_id": "1653",
+      "lang": "ur",
+      "pages": 625,
+      "text": 625,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 1422516,
+      "toc": 279,
+      "offset": 0,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-2257-riaz-ul-saliheen-al-bushra",
+      "mjbz_id": "2257",
+      "lang": "ur",
+      "pages": 707,
+      "text": 686,
+      "blank": 1,
+      "blocked": 20,
+      "chars": 1470536,
+      "toc": 78,
+      "offset": 0,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-1657-tareeq-ul-salikeen-vol-1",
+      "mjbz_id": "1657",
+      "lang": "ur",
+      "pages": 777,
+      "text": 742,
+      "blank": 1,
+      "blocked": 34,
+      "chars": 1777318,
+      "toc": 38,
+      "offset": 0,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-1658-tareeq-ul-salikeen-vol-2",
+      "mjbz_id": "1658",
+      "lang": "ur",
+      "pages": 713,
+      "text": 712,
+      "blank": 1,
+      "blocked": 0,
+      "chars": 1490453,
+      "toc": 54,
+      "offset": 0,
+      "is_partial": false
+    },
+    {
+      "slug": "mj-1659-tareeq-ul-salikeen-vol-3",
+      "mjbz_id": "1659",
+      "lang": "ur",
+      "pages": 681,
+      "text": 677,
+      "blank": 1,
+      "blocked": 3,
+      "chars": 1436031,
+      "toc": 42,
+      "offset": 0,
+      "is_partial": true
+    },
+    {
+      "slug": "mj-1631-khair-ul-saliheen-vol-1",
+      "mjbz_id": "1631",
+      "lang": "ur",
+      "pages": 569,
+      "text": 569,
+      "blank": 0,
+      "blocked": 0,
+      "chars": 1245544,
+      "toc": 22,
+      "offset": 0,
+      "is_partial": false
+    }
+  ],
+  "text_parts": [
+    {
+      "file": "books_dars_nizami_batch_03_of_49_text_and_json_part001.zip",
+      "path": "/tmp/maktaba/b3/out/books_dars_nizami_batch_03_of_49_text_and_json_part001.zip",
+      "size_bytes": 4546977,
+      "entries": 22
+    },
+    {
+      "file": "books_dars_nizami_batch_03_of_49_text_and_json_part002.zip",
+      "path": "/tmp/maktaba/b3/out/books_dars_nizami_batch_03_of_49_text_and_json_part002.zip",
+      "size_bytes": 4922740,
+      "entries": 12
+    },
+    {
+      "file": "books_dars_nizami_batch_03_of_49_text_and_json_part003.zip",
+      "path": "/tmp/maktaba/b3/out/books_dars_nizami_batch_03_of_49_text_and_json_part003.zip",
+      "size_bytes": 4391222,
+      "entries": 9
+    },
+    {
+      "file": "books_dars_nizami_batch_03_of_49_text_and_json_part004.zip",
+      "path": "/tmp/maktaba/b3/out/books_dars_nizami_batch_03_of_49_text_and_json_part004.zip",
+      "size_bytes": 2479705,
+      "entries": 6
+    }
+  ],
+  "webp_parts_count": 159,
+  "webp_total_bytes": 1036676818
+}

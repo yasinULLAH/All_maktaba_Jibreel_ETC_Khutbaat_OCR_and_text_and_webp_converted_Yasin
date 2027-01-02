@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "dars_nizami_batch_12_of_49",
+  "generated_at": "2027-01-02T09:27:05.313162Z",
+  "total_assigned": 11,
+  "total_processed": 11,
+  "total_complete": 2,
+  "total_partial_recovered": 9,
+  "total_excluded": 0,
+  "books": [
+    {
+      "slug": "mj-2068-tashrihaat-e-bukhari-vol-5",
+      "mjbz_id": "2068",
+      "drive_id": "1xUCzQCsGLoOzjIVJIJZ4-WgzLKHUqmQN",
+      "pdf_hint": "TASHRIHAAT_E_BUKHARI_VOL_5.pdf",
+      "page_count": 625,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2069-tashrihaat-e-bukhari-vol-6",
+      "mjbz_id": "2069",
+      "drive_id": "1T0O254jLsvVlgMEJ-ssem0nbG4h8WCVf",
+      "pdf_hint": "TASHRIHAAT_E_BUKHARI_VOL_6.pdf",
+      "page_count": 809,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2070-tashrihaat-e-bukhari-vol-7",
+      "mjbz_id": "2070",
+      "drive_id": "1e0rRcjVpm1UmDqh6McMaGmNJQ_BBhvEJ",
+      "pdf_hint": "TASHRIHAAT_E_BUKHARI_VOL_7.pdf",
+      "page_count": 693,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2054-taqreer-e-bukhari-shareef-1-2-3",
+      "mjbz_id": "2054",
+      "drive_id": "1qMoSog4d8CNBMO7i74NWm4CSKYO5zDX-",
+      "pdf_hint": "TAQREER_E_BUKHARI_SHAREEF_1_2_3.pdf",
+      "page_count": 577,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-2055-taqreer-e-bukhari-shareef-4-5",
+      "mjbz_id": "2055",
+      "drive_id": "13zhp6Nc2gVQepnjlhve44zEJNEPIvW13",
+      "pdf_hint": "TAQREER_E_BUKHARI_SHAREEF_4_5.pdf",
+      "page_count": 419,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-2047-taiseer-ul-bari-vol-1",
+      "mjbz_id": "2047",
+      "drive_id": "1S66ym5DW2O_wdTwaRgPJ5USmkr_T5_Vt",
+      "pdf_hint": "TAISEER_UL_BARI_VOL_1.pdf",
+      "page_count": 823,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2048-taiseer-ul-bari-vol-2",
+      "mjbz_id": "2048",
+      "drive_id": "1vZ-zWalZg-Nkmw-Vk_QbfL6a8AeEFzBy",
+      "pdf_hint": "TAISEER_UL_BARI_VOL_2.pdf",
+      "page_count": 741,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2049-taiseer-ul-bari-vol-3",
+      "mjbz_id": "2049",
+      "drive_id": "13_yUa6Y3_ZxUdnV1m1-Obdpgh7wePrqG",
+      "pdf_hint": "TAISEER_UL_BARI_VOL_3.pdf",
+      "page_count": 689,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2050-taiseer-ul-bari-vol-4",
+      "mjbz_id": "2050",
+      "drive_id": "16r8vAQeeq3qod5jqwvTJlo-D2GeFDO62",
+      "pdf_hint": "TAISEER_UL_BARI_VOL_4.pdf",
+      "page_count": 793,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2051-taiseer-ul-bari-vol-5",
+      "mjbz_id": "2051",
+      "drive_id": "1qum9Wl5Hl7MZh8dSOzQteQtNR9LGxPwX",
+      "pdf_hint": "TAISEER_UL_BARI_VOL_5.pdf",
+      "page_count": 703,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-2052-taiseer-ul-bari-vol-6",
+      "mjbz_id": "2052",
+      "drive_id": "1AZEPlDV-x3jBR1QlhIRujEXWgs-EXWML",
+      "pdf_hint": "TAISEER_UL_BARI_VOL_6.pdf",
+      "page_count": 835,
+      "status": "partial_recovered"
+    }
+  ]
+}

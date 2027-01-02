@@ -1,0 +1,143 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "DARS_NIZAMI_BATCH_16_OF_49",
+  "generated_at": "2027-01-02T09:16:05Z",
+  "drive_folder_id": "18Fs-8b8gCeTFDNJA0hRvtbQbzc_21kbt",
+  "text_folder_id": "1uZW341-GOx_MRMN1NzN5T6paWVbFx4Ne",
+  "webp_folder_id": "1vcUS8gmpcOMgXPpVgJk13iEPVUUhk01s",
+  "webp_zip_parts": 183,
+  "books": {
+    "mj-1982-muatta-imam-malik": {
+      "mjbz_id": "1982",
+      "pdf_filename": "MUATTA_IMAM_MALIK.pdf",
+      "drive_id": "1J5Inxg78WbP-gxox7J_43InIzwlNi_L_",
+      "source_url": "https://drive.google.com/file/d/1J5Inxg78WbP-gxox7J_43InIzwlNi_L_/view",
+      "page_count": 669,
+      "text_pages_count": 659,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 10,
+      "toc_count": 310,
+      "storage_prefix": "partial_recovered/mj-1982-muatta-imam-malik"
+    },
+    "mj-1984-naf-ul-muslim": {
+      "mjbz_id": "1984",
+      "pdf_filename": "NAF_UL_MUSLIM.pdf",
+      "drive_id": "1w6bhBVJNhCl72szlYKFl2Tjm-x1j-E0u",
+      "source_url": "https://drive.google.com/file/d/1w6bhBVJNhCl72szlYKFl2Tjm-x1j-E0u/view",
+      "page_count": 545,
+      "text_pages_count": 545,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 0,
+      "toc_count": 128,
+      "storage_prefix": "books/mj-1984-naf-ul-muslim"
+    },
+    "mj-2079-tuhfa-tul-munim-vol-1": {
+      "mjbz_id": "2079",
+      "pdf_filename": "TUHFA_TUL_MUNIM_VOL_1.pdf",
+      "drive_id": "1_UHCQ6o558TJmyHAiG5F2yd5ItpwPXBt",
+      "source_url": "https://drive.google.com/file/d/1_UHCQ6o558TJmyHAiG5F2yd5ItpwPXBt/view",
+      "page_count": 721,
+      "text_pages_count": 661,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 60,
+      "toc_count": 152,
+      "storage_prefix": "partial_recovered/mj-2079-tuhfa-tul-munim-vol-1"
+    },
+    "mj-1999-sahih-muslim-shareef-mutarjim-vol-3-4": {
+      "mjbz_id": "1999",
+      "pdf_filename": "SAHIH_MUSLIM_SHAREEF_MUTARJIM_VOL_3_4.pdf",
+      "drive_id": "1WsxNgueaYd382RoWk7bHOmf9Cc3MJO1f",
+      "source_url": "https://drive.google.com/file/d/1WsxNgueaYd382RoWk7bHOmf9Cc3MJO1f/view",
+      "page_count": 721,
+      "text_pages_count": 633,
+      "blank_pages_count": 3,
+      "blocked_pages_count": 85,
+      "toc_count": 384,
+      "storage_prefix": "partial_recovered/mj-1999-sahih-muslim-shareef-mutarjim-vol-3-4"
+    },
+    "mj-2000-sahih-muslim-shareef-mutarjim-vol-5-6": {
+      "mjbz_id": "2000",
+      "pdf_filename": "SAHIH_MUSLIM_SHAREEF_MUTARJIM_VOL_5_6.pdf",
+      "drive_id": "16kMORQ1vrtq-Lov9WK0Qnmz6EsQ8B-VJ",
+      "source_url": "https://drive.google.com/file/d/16kMORQ1vrtq-Lov9WK0Qnmz6EsQ8B-VJ/view",
+      "page_count": 905,
+      "text_pages_count": 684,
+      "blank_pages_count": 3,
+      "blocked_pages_count": 218,
+      "toc_count": 497,
+      "storage_prefix": "partial_recovered/mj-2000-sahih-muslim-shareef-mutarjim-vol-5-6"
+    },
+    "mj-2001-sahih-muslim-shareef-vol-1": {
+      "mjbz_id": "2001",
+      "pdf_filename": "SAHIH_MUSLIM_SHAREEF_VOL_1.pdf",
+      "drive_id": "1futIfEXgRAa3kBmbSbhTuUyBl0VF9XEu",
+      "source_url": "https://drive.google.com/file/d/1futIfEXgRAa3kBmbSbhTuUyBl0VF9XEu/view",
+      "page_count": 833,
+      "text_pages_count": 819,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 13,
+      "toc_count": 474,
+      "storage_prefix": "partial_recovered/mj-2001-sahih-muslim-shareef-vol-1"
+    },
+    "mj-2002-sahih-muslim-shareef-vol-2": {
+      "mjbz_id": "2002",
+      "pdf_filename": "SAHIH_MUSLIM_SHAREEF_VOL_2.pdf",
+      "drive_id": "1qcQGsaM-KMgXu6RH_pHKg43LcC1Mt6t2",
+      "source_url": "https://drive.google.com/file/d/1qcQGsaM-KMgXu6RH_pHKg43LcC1Mt6t2/view",
+      "page_count": 817,
+      "text_pages_count": 667,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 150,
+      "toc_count": 367,
+      "storage_prefix": "partial_recovered/mj-2002-sahih-muslim-shareef-vol-2"
+    },
+    "mj-2003-sahih-muslim-shareef-vol-3": {
+      "mjbz_id": "2003",
+      "pdf_filename": "SAHIH_MUSLIM_SHAREEF_VOL_3.pdf",
+      "drive_id": "1irFGI_iQufTtSO6cBznePKABhUgrQ-BF",
+      "source_url": "https://drive.google.com/file/d/1irFGI_iQufTtSO6cBznePKABhUgrQ-BF/view",
+      "page_count": 831,
+      "text_pages_count": 737,
+      "blank_pages_count": 9,
+      "blocked_pages_count": 85,
+      "toc_count": 300,
+      "storage_prefix": "partial_recovered/mj-2003-sahih-muslim-shareef-vol-3"
+    },
+    "mj-1332-musnad-imam-ahmad-bin-hambal-vol-13": {
+      "mjbz_id": "1332",
+      "pdf_filename": "MUSNAD_IMAM_AHMAD_BIN_HAMBAL_VOL_13.pdf",
+      "drive_id": "1dTiBWr2lgIjiac3TwZ1_UfkXjenMoOzD",
+      "source_url": "https://drive.google.com/file/d/1dTiBWr2lgIjiac3TwZ1_UfkXjenMoOzD/view",
+      "page_count": 590,
+      "text_pages_count": 589,
+      "blank_pages_count": 1,
+      "blocked_pages_count": 0,
+      "toc_count": 22,
+      "storage_prefix": "books/mj-1332-musnad-imam-ahmad-bin-hambal-vol-13"
+    },
+    "mj-1909-amani-ul-ahbar-vol-1": {
+      "mjbz_id": "1909",
+      "pdf_filename": "AMANI_UL_AHBAR_VOL_1.pdf",
+      "drive_id": "1WpdwTcqRVIyPuObLuvOAIxYoLY08cWQz",
+      "source_url": "https://drive.google.com/file/d/1WpdwTcqRVIyPuObLuvOAIxYoLY08cWQz/view",
+      "page_count": 445,
+      "text_pages_count": 440,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 5,
+      "toc_count": 188,
+      "storage_prefix": "partial_recovered/mj-1909-amani-ul-ahbar-vol-1"
+    },
+    "mj-1910-amani-ul-ahbar-vol-2": {
+      "mjbz_id": "1910",
+      "pdf_filename": "AMANI_UL_AHBAR_VOL_2.pdf",
+      "drive_id": "1n8Mm08BPTtnrl-yqcU-68RTk2d2mGBkK",
+      "source_url": "https://drive.google.com/file/d/1n8Mm08BPTtnrl-yqcU-68RTk2d2mGBkK/view",
+      "page_count": 459,
+      "text_pages_count": 449,
+      "blank_pages_count": 0,
+      "blocked_pages_count": 10,
+      "toc_count": 108,
+      "storage_prefix": "partial_recovered/mj-1910-amani-ul-ahbar-vol-2"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "dars_nizami_batch_10_of_49",
+  "generated_at": "2027-01-02T06:27:00.715072Z",
+  "total_assigned": 14,
+  "total_processed": 14,
+  "total_complete": 7,
+  "total_partial_recovered": 7,
+  "total_excluded": 0,
+  "books": [
+    {
+      "slug": "mj-1948-inaam-ul-bari-vol-1",
+      "mjbz_id": "1948",
+      "drive_id": "1CUeb6ATE0SgfjKlVgaAhYzO1-xLk97Vq",
+      "pdf_hint": "INAAM_UL_BARI_VOL_1.pdf",
+      "page_count": 601,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-1949-inaam-ul-bari-vol-2",
+      "mjbz_id": "1949",
+      "drive_id": "10ROwCMkmmhiNMrmmXtCFGVPqcEO9gERS",
+      "pdf_hint": "INAAM_UL_BARI_VOL_2.pdf",
+      "page_count": 601,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1950-inaam-ul-bari-vol-3",
+      "mjbz_id": "1950",
+      "drive_id": "1F4Z0kPudcFPVNZ5N8P1w4byt59FQrYPx",
+      "pdf_hint": "INAAM_UL_BARI_VOL_3.pdf",
+      "page_count": 601,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-1951-inaam-ul-bari-vol-4",
+      "mjbz_id": "1951",
+      "drive_id": "1p87v55Ka5dsmYKmPg7AARUuwqMJ5sWzP",
+      "pdf_hint": "INAAM_UL_BARI_VOL_4.pdf",
+      "page_count": 577,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-1953-inaam-ul-bari-vol-6",
+      "mjbz_id": "1953",
+      "drive_id": "1sbcs3PdfjdYdMqJIYb18AwW81cP2EaY_",
+      "pdf_hint": "INAAM_UL_BARI_VOL_6.pdf",
+      "page_count": 609,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1288-anwaar-ul-bari-vol-01-02",
+      "mjbz_id": "1288",
+      "drive_id": "1UQgimunsPqIQO5H6-higf6S97fZ91Mit",
+      "pdf_hint": "ANWAAR_UL_BARI_VOL_01_02.pdf",
+      "page_count": 489,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1289-anwaar-ul-bari-vol-03-04",
+      "mjbz_id": "1289",
+      "drive_id": "1jJpf_G6V-olRB7HLdL1NWJgWNiRbX8SA",
+      "pdf_hint": "ANWAAR_UL_BARI_VOL_03_04.pdf",
+      "page_count": 329,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1290-anwaar-ul-bari-vol-05-06-07",
+      "mjbz_id": "1290",
+      "drive_id": "1jU0K2OAnxtDw-ZbQchxLI--J-uKMEOny",
+      "pdf_hint": "ANWAAR_UL_BARI_VOL_05_06_07.pdf",
+      "page_count": 561,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-1291-anwaar-ul-bari-vol-08-09-10",
+      "mjbz_id": "1291",
+      "drive_id": "1zFPWqeprCLkcZ4SGJ-ZZpqcf5R039iTM",
+      "pdf_hint": "ANWAAR_UL_BARI_VOL_08_09_10.pdf",
+      "page_count": 541,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-1292-anwaar-ul-bari-vol-11-12-13",
+      "mjbz_id": "1292",
+      "drive_id": "1BAAHWDdMGUDz4t0EvismKv4m442dP6dg",
+      "pdf_hint": "ANWAAR_UL_BARI_VOL_11_12_13.pdf",
+      "page_count": 514,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1918-anwar-ul-bari-vol-14-15-16",
+      "mjbz_id": "1918",
+      "drive_id": "1oFjLwY-aQ6PdHCT3Mg41TpvPDQrGBSXN",
+      "pdf_hint": "ANWAR_UL_BARI_VOL_14_15_16.pdf",
+      "page_count": 521,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1293-anwaar-ul-bari-vol-17-18-19",
+      "mjbz_id": "1293",
+      "drive_id": "1_twLuv6wvx7ebJQna_GlwKrMfLCxklUI",
+      "pdf_hint": "ANWAAR_UL_BARI_VOL_17_18_19.pdf",
+      "page_count": 491,
+      "status": "complete"
+    },
+    {
+      "slug": "mj-1932-ezah-ul-bukhari-vol-1",
+      "mjbz_id": "1932",
+      "drive_id": "1td6sFk4ul01kKlKddj-qRhQ7fAVw2ff8",
+      "pdf_hint": "EZAH_UL_BUKHARI_VOL_1.pdf",
+      "page_count": 633,
+      "status": "partial_recovered"
+    },
+    {
+      "slug": "mj-1933-ezah-ul-bukhari-vol-2",
+      "mjbz_id": "1933",
+      "drive_id": "1AetXxJWODdKajrXXdCZ_XKksdi5IVr0W",
+      "pdf_hint": "EZAH_UL_BUKHARI_VOL_2.pdf",
+      "page_count": 541,
+      "status": "partial_recovered"
+    }
+  ]
+}

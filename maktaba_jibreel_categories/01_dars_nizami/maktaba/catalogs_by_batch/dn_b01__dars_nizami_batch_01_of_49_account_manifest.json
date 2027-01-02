@@ -1,0 +1,312 @@
+{
+  "books": {
+    "mj-1512-halaat-e-musannifeen-e-dars-e-nizami": {
+      "num": 1,
+      "mjbz_id": "1512",
+      "pdf_hint": "HALAAT_E_MUSANNIFEEN_E_DARS_E_NIZAMI.pdf",
+      "source_url": "https://drive.google.com/file/d/1C54OEwgU3ef6fG0p9-ufYd-cj-zXEiP6/view",
+      "est_pages": 391,
+      "actual_pages": 391,
+      "edition_mismatch": false,
+      "total_webp_bytes": 43664160,
+      "status": "rendered"
+    },
+    "mj-2091-ashraf-ul-marzi": {
+      "num": 2,
+      "mjbz_id": "2091",
+      "pdf_hint": "ASHRAF_UL_MARZI.pdf",
+      "source_url": "https://drive.google.com/file/d/1D5gcvvpus_jMPg6zWVkCfHigcFX3oRJw/view",
+      "est_pages": 345,
+      "actual_pages": 345,
+      "edition_mismatch": false,
+      "total_webp_bytes": 57251090,
+      "status": "rendered"
+    },
+    "mj-2090-al-masail-wal-dalail": {
+      "num": 3,
+      "mjbz_id": "2090",
+      "pdf_hint": "AL_MASAIL_WAL_DALAIL.pdf",
+      "source_url": "https://drive.google.com/file/d/1_qlasbyjVa27bKDaaIBfEDfeSMrce-SK/view",
+      "est_pages": 589,
+      "actual_pages": 589,
+      "edition_mismatch": false,
+      "total_webp_bytes": 73124494,
+      "status": "rendered"
+    },
+    "mj-2093-bit-tuhfa-til-numaniah": {
+      "num": 4,
+      "mjbz_id": "2093",
+      "pdf_hint": "BIT_TUHFA_TIL_NUMANIAH.pdf",
+      "source_url": "https://drive.google.com/file/d/1mD9ZWeoP7cR5bHNZli4nb0bcw1rybC2T/view",
+      "est_pages": 297,
+      "actual_pages": 297,
+      "edition_mismatch": false,
+      "total_webp_bytes": 51824058,
+      "status": "rendered"
+    },
+    "mj-2092-badr-ul-nujoom": {
+      "num": 5,
+      "mjbz_id": "2092",
+      "pdf_hint": "BADR_UL_NUJOOM.pdf",
+      "source_url": "https://drive.google.com/file/d/1EIjRU8lbRcdG1k7f4P9Rc99h6Kefh1_H/view",
+      "est_pages": 433,
+      "actual_pages": 433,
+      "edition_mismatch": false,
+      "total_webp_bytes": 55938874,
+      "status": "rendered"
+    },
+    "mj-2489-sharh-sullam-ul-uloom-li-mulla-hasan-qademi": {
+      "num": 6,
+      "mjbz_id": "2489",
+      "pdf_hint": "SHARH_SULLAM_UL_ULOOM_LI_MULLA_HASAN_QADEMI.pdf",
+      "source_url": "https://drive.google.com/file/d/1UAx_-j9rG3INdkjL_88kh-PC8-3EeA9w/view",
+      "est_pages": 125,
+      "actual_pages": 125,
+      "edition_mismatch": false,
+      "total_webp_bytes": 29585578,
+      "status": "rendered"
+    },
+    "mj-2099-meezan-ul-uloom": {
+      "num": 7,
+      "mjbz_id": "2099",
+      "pdf_hint": "MEEZAN_UL_ULOOM.pdf",
+      "source_url": "https://drive.google.com/file/d/1T3WWTlMQLAH0k27nmtKBPyuYYpts-C9c/view",
+      "est_pages": 141,
+      "actual_pages": 141,
+      "edition_mismatch": false,
+      "total_webp_bytes": 24965676,
+      "status": "rendered"
+    },
+    "mj-2096-kashf-ul-uloom": {
+      "num": 8,
+      "mjbz_id": "2096",
+      "pdf_hint": "KASHF_UL_ULOOM.pdf",
+      "source_url": "https://drive.google.com/file/d/1ghQzXrnHwWOR2UGTg7kNpmpewW4V1SS8/view",
+      "est_pages": 383,
+      "actual_pages": 383,
+      "edition_mismatch": false,
+      "total_webp_bytes": 27282202,
+      "status": "rendered"
+    },
+    "mj-2094-isaad-ul-fuhoom-vol-1": {
+      "num": 9,
+      "mjbz_id": "2094",
+      "pdf_hint": "ISAAD_UL_FUHOOM_VOL_1.pdf",
+      "source_url": "https://drive.google.com/file/d/14Z2Awu1cdcP-20V0y3H6IRM4JIVKcu0r/view",
+      "est_pages": 129,
+      "actual_pages": 129,
+      "edition_mismatch": false,
+      "total_webp_bytes": 20430788,
+      "status": "rendered"
+    },
+    "mj-2095-isaad-ul-fuhoom-vol-2": {
+      "num": 10,
+      "mjbz_id": "2095",
+      "pdf_hint": "ISAAD_UL_FUHOOM_VOL_2.pdf",
+      "source_url": "https://drive.google.com/file/d/1IXc7COJgQwMARrHJ5Ss1_o1ufB2n2OwV/view",
+      "est_pages": 193,
+      "actual_pages": 193,
+      "edition_mismatch": false,
+      "total_webp_bytes": 29744234,
+      "status": "rendered"
+    },
+    "mj-2492-tasheel-ul-mebzi-qademi": {
+      "num": 11,
+      "mjbz_id": "2492",
+      "pdf_hint": "TASHEEL_UL_MEBZI_QADEMI.pdf",
+      "source_url": "https://drive.google.com/file/d/1jWz9Lq2FtjiDRk5rJhe2kgrCxzCax943/view",
+      "est_pages": 97,
+      "actual_pages": 97,
+      "edition_mismatch": false,
+      "total_webp_bytes": 11064966,
+      "status": "rendered"
+    },
+    "mj-2493-tawzeeh-ul-mebzi-imdadia": {
+      "num": 12,
+      "mjbz_id": "2493",
+      "pdf_hint": "TAWZEEH_UL_MEBZI_IMDADIA.pdf",
+      "source_url": "https://drive.google.com/file/d/1LzbwGT6rNZ-T3q6trUYaDxNC1N-KH_-S/view",
+      "est_pages": 253,
+      "actual_pages": 253,
+      "edition_mismatch": false,
+      "total_webp_bytes": 41974744,
+      "status": "rendered"
+    },
+    "mj-1515-abwab-ul-sarf": {
+      "num": 13,
+      "mjbz_id": "1515",
+      "pdf_hint": "ABWAB_UL_SARF.pdf",
+      "source_url": "https://drive.google.com/file/d/1u8e-npS8pEehFV7z_mZwjrUGC5yv_5A3/view",
+      "est_pages": 545,
+      "actual_pages": 545,
+      "edition_mismatch": false,
+      "total_webp_bytes": 37158114,
+      "status": "rendered"
+    },
+    "mj-1516-abwab-ul-sarf-jadeed": {
+      "num": 14,
+      "mjbz_id": "1516",
+      "pdf_hint": "ABWAB_UL_SARF_JADEED.pdf",
+      "source_url": "https://drive.google.com/file/d/1vV_7lmE-RpfpZn88aAuYeeFYPPb4pJ9d/view",
+      "est_pages": 207,
+      "actual_pages": 207,
+      "edition_mismatch": false,
+      "total_webp_bytes": 44625660,
+      "status": "rendered"
+    },
+    "mj-1532-irshad-ul-sarf-arabic": {
+      "num": 15,
+      "mjbz_id": "1532",
+      "pdf_hint": "IRSHAD_UL_SARF_ARABIC.pdf",
+      "source_url": "https://drive.google.com/file/d/18SikiqBRVhZHJRGIeyw-5Qs1u5Vt_wNj/view",
+      "est_pages": 146,
+      "actual_pages": 146,
+      "edition_mismatch": false,
+      "total_webp_bytes": 10356462,
+      "status": "rendered"
+    },
+    "mj-1520-al-tuhfa-tul-marziyah": {
+      "num": 16,
+      "mjbz_id": "1520",
+      "pdf_hint": "AL_TUHFA_TUL_MARZIYAH.pdf",
+      "source_url": "https://drive.google.com/file/d/1Q6XL_Kyg-M5eMCBc2yn7NFmPI8Xxtu_u/view",
+      "est_pages": 193,
+      "actual_pages": 193,
+      "edition_mismatch": false,
+      "total_webp_bytes": 15143870,
+      "status": "rendered"
+    },
+    "mj-1517-al-hadaiq-ul-arabiyah": {
+      "num": 17,
+      "mjbz_id": "1517",
+      "pdf_hint": "AL_HADAIQ_UL_ARABIYAH.pdf",
+      "source_url": "https://drive.google.com/file/d/17Yn8G2fl4MOXREyvBcdyE4wAnsUHdVJ0/view",
+      "est_pages": 209,
+      "actual_pages": 209,
+      "edition_mismatch": false,
+      "total_webp_bytes": 16276066,
+      "status": "rendered"
+    },
+    "mj-1544-tadreeb-ul-sarf": {
+      "num": 18,
+      "mjbz_id": "1544",
+      "pdf_hint": "TADREEB_UL_SARF.pdf",
+      "source_url": "https://drive.google.com/file/d/1pkmoObuDCtwUN9mXg3gaUw8tAdo6pYsy/view",
+      "est_pages": 85,
+      "actual_pages": 85,
+      "edition_mismatch": false,
+      "total_webp_bytes": 4360706,
+      "status": "rendered"
+    },
+    "mj-1547-taleem-ul-sarf": {
+      "num": 19,
+      "mjbz_id": "1547",
+      "pdf_hint": "TALEEM_UL_SARF.pdf",
+      "source_url": "https://drive.google.com/file/d/1uoQa_gPENwyHhMqBfu7Oq49UXK6S5vOK/view",
+      "est_pages": 228,
+      "actual_pages": 228,
+      "edition_mismatch": false,
+      "total_webp_bytes": 18089954,
+      "status": "rendered"
+    },
+    "mj-1546-taleem-ul-nahw": {
+      "num": 20,
+      "mjbz_id": "1546",
+      "pdf_hint": "TALEEM_UL_NAHW.pdf",
+      "source_url": "https://drive.google.com/file/d/15-ECOXzPMPsUORYyiw11A61fIbcnzV8n/view",
+      "est_pages": 105,
+      "actual_pages": 105,
+      "edition_mismatch": false,
+      "total_webp_bytes": 6552452,
+      "status": "rendered"
+    },
+    "mj-1533-jamal-ul-quran": {
+      "num": 21,
+      "mjbz_id": "1533",
+      "pdf_hint": "JAMAL_UL_QURAN.pdf",
+      "source_url": "https://drive.google.com/file/d/1obLxal4cc7AjIFiVlVzrhDJLDd7qxq1K/view",
+      "est_pages": 65,
+      "actual_pages": 65,
+      "edition_mismatch": false,
+      "total_webp_bytes": 7401994,
+      "status": "rendered"
+    },
+    "mj-1534-jawame-ul-kalim": {
+      "num": 22,
+      "mjbz_id": "1534",
+      "pdf_hint": "JAWAME_UL_KALIM.pdf",
+      "source_url": "https://drive.google.com/file/d/16_F8Lg9WgOx7XG5DaS7iGEMq1SGyU2sn/view",
+      "est_pages": 9,
+      "actual_pages": 9,
+      "edition_mismatch": false,
+      "total_webp_bytes": 808670,
+      "status": "rendered"
+    },
+    "mj-1530-hashiya-tul-tahtavi-ala-maraqiyil-falah": {
+      "num": 23,
+      "mjbz_id": "1530",
+      "pdf_hint": "HASHIYA_TUL_TAHTAVI_ALA_MARAQIYIL_FALAH.pdf",
+      "source_url": "https://drive.google.com/file/d/173P8yU7YoouqTTSNmSyNQhdg-WatH2-8/view",
+      "est_pages": 761,
+      "actual_pages": 761,
+      "edition_mismatch": false,
+      "total_webp_bytes": 94197044,
+      "status": "rendered"
+    },
+    "mj-1541-riaz-ul-nahw": {
+      "num": 24,
+      "mjbz_id": "1541",
+      "pdf_hint": "RIAZ_UL_NAHW.pdf",
+      "source_url": "https://drive.google.com/file/d/1Z5fKMwJjY5aqFJyK5Hn2OvFEHxUaLheg/view",
+      "est_pages": 251,
+      "actual_pages": 251,
+      "edition_mismatch": false,
+      "total_webp_bytes": 20325234,
+      "status": "rendered"
+    },
+    "mj-1531-imla-ul-sarf": {
+      "num": 25,
+      "mjbz_id": "1531",
+      "pdf_hint": "IMLA_UL_SARF.pdf",
+      "source_url": "https://drive.google.com/file/d/1kWLtm0oo_4m9Z9Tz2XRndRUTjjNIIRXQ/view",
+      "est_pages": 417,
+      "actual_pages": 417,
+      "edition_mismatch": false,
+      "total_webp_bytes": 36031530,
+      "status": "rendered"
+    },
+    "mj-2098-mala-budda-minhon-urdu": {
+      "num": 26,
+      "mjbz_id": "2098",
+      "pdf_hint": "MALA_BUDDA_MINHON_URDU.pdf",
+      "source_url": "https://drive.google.com/file/d/1QEA__jKzpdnGv5CCXNjXfaC6n5Y1wuDR/view",
+      "est_pages": 113,
+      "actual_pages": 113,
+      "edition_mismatch": false,
+      "total_webp_bytes": 15751658,
+      "status": "rendered"
+    },
+    "mj-2097-mala-budda-minhon-farsi": {
+      "num": 27,
+      "mjbz_id": "2097",
+      "pdf_hint": "MALA_BUDDA_MINHON_FARSI.pdf",
+      "source_url": "https://drive.google.com/file/d/1wTZmA6zjNE7wlCKRrEdl9LrTNe5pTf_L/view",
+      "est_pages": 193,
+      "actual_pages": 193,
+      "edition_mismatch": false,
+      "total_webp_bytes": 31633466,
+      "status": "rendered"
+    },
+    "mj-1523-anwaar-ul-sarf": {
+      "num": 28,
+      "mjbz_id": "1523",
+      "pdf_hint": "ANWAAR_UL_SARF.pdf",
+      "source_url": "https://drive.google.com/file/d/1h5a5FGTB4wplkzArimT4gMiZ7c4cCaFN/view",
+      "est_pages": 401,
+      "actual_pages": 401,
+      "edition_mismatch": false,
+      "total_webp_bytes": 32214564,
+      "status": "rendered"
+    }
+  }
+}

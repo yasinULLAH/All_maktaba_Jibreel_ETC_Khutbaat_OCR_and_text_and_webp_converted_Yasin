@@ -1,0 +1,52 @@
+{
+  "batch_id": "DARS_NIZAMI_BATCH_13_OF_49",
+  "drive_webp_folder_id": "17ynEW5qQENOHbWqMfCUNN23q1Pmm2R59",
+  "total_parts": 263,
+  "part_ranges": [
+    {
+      "slug": "mj-2023-sheeh-bukhari-shareef-vol-1",
+      "parts": "part001..part038",
+      "count": 38
+    },
+    {
+      "slug": "mj-2024-sheeh-bukhari-shareef-vol-2",
+      "parts": "part039..part077",
+      "count": 39
+    },
+    {
+      "slug": "mj-2025-sheeh-bukhari-shareef-vol-3",
+      "parts": "part078..part115",
+      "count": 38
+    },
+    {
+      "slug": "mj-2026-sheeh-bukhari-shareef-vol-4",
+      "parts": "part116..part155",
+      "count": 40
+    },
+    {
+      "slug": "mj-2027-sheeh-bukhari-shareef-vol-5",
+      "parts": "part156..part181",
+      "count": 26
+    },
+    {
+      "slug": "mj-2028-sheeh-bukhari-shareef-vol-6",
+      "parts": "part182..part203",
+      "count": 22
+    },
+    {
+      "slug": "mj-1938-faiz-ul-bari-vol-13-14-15",
+      "parts": "part204..part221",
+      "count": 18
+    },
+    {
+      "slug": "mj-1939-faiz-ul-bari-vol-16-17-18",
+      "parts": "part222..part240",
+      "count": 19
+    },
+    {
+      "slug": "mj-1940-faiz-ul-bari-vol-19-20-21",
+      "parts": "part241..part263",
+      "count": 23
+    }
+  ]
+}
