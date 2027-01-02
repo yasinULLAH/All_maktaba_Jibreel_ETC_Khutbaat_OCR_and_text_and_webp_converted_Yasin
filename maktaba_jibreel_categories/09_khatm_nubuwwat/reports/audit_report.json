@@ -1,0 +1,76 @@
+{
+  "generated_at": "2027-01-02T04:31:55.309630+00:00",
+  "category_slug": "09_khatm_nubuwwat",
+  "totals": {
+    "books": 30,
+    "pages": 15004,
+    "text_pages": 14922,
+    "blank_pages": 82,
+    "blocked_pages": 0,
+    "chars": 24602883,
+    "toc_entries": 1551,
+    "webp_files": 15004,
+    "webp_bytes": 1350626372
+  },
+  "issues": {
+    "missing_book_json": 14
+  },
+  "issue_samples": [
+    {
+      "slug": "mj-1399-tuhfa-e-qadyaniat-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1402-tuhfa-e-qadyaniat-vol-5",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1416-tahreek-kn-1953",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1420-ahtesab-e-qadiyaninat-vol-04",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1423-ahtesab-e-qadiyaninat-vol-07",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1425-ahtesab-e-qadiyaninat-vol-09",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1431-ahtesab-e-qadiyaninat-vol-15",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1445-allama-iqbal-aur-fitna-e-qadyaniat",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1446-amir-abdur-rahman-cheema",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1468-ahmedi-doston-tumhe-islam-bulata-hy",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1472-iqbal-aur-qadiyaniat",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1474-qad-hamari-nazar-main",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1475-tafasaeer-quran-aur-marzai-shubhaat",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1480-qad-shubhat-2",
+      "issue": "missing_book_json"
+    }
+  ]
+}
