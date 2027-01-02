@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.0",
+  "batch_id": "HISTORY_TRAVEL_BATCH_03_OF_03",
+  "category": "11_history_travel",
+  "generated_at": "2027-01-02T05:32:16.713435+00:00",
+  "drive_folders": {
+    "batch_root_id": "1B2KLfPVy-uIME5eavZiiK2yQfrI4bbw_",
+    "webp_pages_folder_id": "1gkGU8iWT6MOBGnK5Syri_mAiNAiUQVk0",
+    "text_backups_folder_id": "1rdJNVRwF8uFlUZWYx4ZiO8YVJez3HtX5"
+  },
+  "totals": {
+    "books": 10,
+    "pages": 5264,
+    "text_pages": 5225,
+    "blank_pages": 39,
+    "blocked_pages": 0,
+    "text_char_count": 11050012,
+    "toc_entries": 273,
+    "total_webp_bytes": 413754962
+  },
+  "all_hard_gates_zero": true,
+  "webp_archives": {
+    "total_parts": 85,
+    "pattern": "ht_b03_webps_part001.zip .. ht_b03_webps_part085.zip",
+    "folder_id": "1gkGU8iWT6MOBGnK5Syri_mAiNAiUQVk0"
+  },
+  "text_archives": [
+    {
+      "filename": "ht_b03_text_part001.zip",
+      "size_bytes": 4073496,
+      "books": [
+        "mj-392-tareekh-e-tibri-vol-5",
+        "mj-393-tareekh-e-tibri-vol-6",
+        "mj-394-tareekh-e-tibri-vol-7"
+      ]
+    },
+    {
+      "filename": "ht_b03_text_part002.zip",
+      "size_bytes": 4242275,
+      "books": [
+        "mj-395-tabaqaat-e-ibn-e-saad-vol-1",
+        "mj-396-tabaqaat-e-ibn-e-saad-vol-2",
+        "mj-397-tabaqaat-e-ibn-e-saad-vol-3",
+        "mj-398-dunya-mery-aagy"
+      ]
+    },
+    {
+      "filename": "ht_b03_text_part003.zip",
+      "size_bytes": 1481328,
+      "books": [
+        "mj-1490-jahan-e-dedah",
+        "mj-2822-undalas-mein-chand-roz",
+        "mj-5023-ambiya-ki-sarzameen-main"
+      ]
+    }
+  ],
+  "manifests": [
+    "history_travel_batch_03_of_03_catalog.json",
+    "history_travel_batch_03_of_03_toc.json",
+    "cover_thumbs.json",
+    "account_manifest.json",
+    "audit_report.json"
+  ]
+}
