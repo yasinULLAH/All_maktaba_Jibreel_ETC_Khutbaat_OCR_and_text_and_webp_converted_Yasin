@@ -1,0 +1,15 @@
+{
+  "batch_id": "CONTEMPORARY_BATCH_01_OF_01",
+  "generated_at": "2027-01-01T10:25:55Z",
+  "hard_metrics": {
+    "missing_pages": 0,
+    "invalid_json_lines": 0,
+    "ufffd": 0,
+    "devanagari": 0,
+    "markdown_code_fences": 0,
+    "watermarks_remaining": 0,
+    "duplicate_slugs": 0
+  },
+  "non_blank_empty_pages": [],
+  "all_hard_metrics_zero": true
+}

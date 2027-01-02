@@ -1,0 +1,83 @@
+{
+  "batch_id": "CONTEMPORARY_BATCH_01_OF_01",
+  "generated_at": "2027-01-01T10:25:55Z",
+  "books": [
+    {
+      "slug": "mj-4350-dil-ka-neya-hesaab",
+      "mjbz_id": "4350",
+      "pdf_hint": "DIL_KA_NEYA_HESAAB.pdf",
+      "drive_id": "14H_C_yN2HbLjUTzpcC68unzXuf1ZHb_O",
+      "source_url": "https://drive.google.com/file/d/14H_C_yN2HbLjUTzpcC68unzXuf1ZHb_O/view?usp=drivesdk",
+      "expected_pages": 527,
+      "verified_pages": 527,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-4349-dil-ka-neya-hendsa",
+      "mjbz_id": "4349",
+      "pdf_hint": "DIL_KA_NEYA_HENDSA.pdf",
+      "drive_id": "1VU1wGM2-s_PF6wUaFf8fqqtw1lsF-QJQ",
+      "source_url": "https://drive.google.com/file/d/1VU1wGM2-s_PF6wUaFf8fqqtw1lsF-QJQ/view?usp=drivesdk",
+      "expected_pages": 442,
+      "verified_pages": 442,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-1165-hayaat-ul-haiwaan-vol-1",
+      "mjbz_id": "1165",
+      "pdf_hint": "HAYAAT_UL_HAIWAAN_VOL_1.pdf",
+      "drive_id": "1CEp9OiOmnp3qnnyDuRrvky3F4-L9lnvC",
+      "source_url": "https://drive.google.com/file/d/1CEp9OiOmnp3qnnyDuRrvky3F4-L9lnvC/view?usp=drivesdk",
+      "expected_pages": 657,
+      "verified_pages": 657,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-1166-hayaat-ul-haiwaan-vol-2",
+      "mjbz_id": "1166",
+      "pdf_hint": "HAYAAT_UL_HAIWAAN_VOL_2.pdf",
+      "drive_id": "12HEyNrVfl17uxmeY62xoM9R2tDVKWMza",
+      "source_url": "https://drive.google.com/file/d/12HEyNrVfl17uxmeY62xoM9R2tDVKWMza/view?usp=drivesdk",
+      "expected_pages": 733,
+      "verified_pages": 733,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-3278-elaj-bil-ghiza-or-aasan-chutkulay",
+      "mjbz_id": "3278",
+      "pdf_hint": "ELAJ_BIL_GHIZA_OR_AASAN_CHUTKULAY.pdf",
+      "drive_id": "12CCYTQjuLQVk4LnGQFudSngPpwhz8ecr",
+      "source_url": "https://drive.google.com/file/d/12CCYTQjuLQVk4LnGQFudSngPpwhz8ecr/view?usp=drivesdk",
+      "expected_pages": 794,
+      "verified_pages": 794,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-1164-computer-book",
+      "mjbz_id": "1164",
+      "pdf_hint": "COMPUTER_BOOK.pdf",
+      "drive_id": "1NPXlrfWlL8O-qjv0ZvYAXz_exCc3DgIn",
+      "source_url": "https://drive.google.com/file/d/1NPXlrfWlL8O-qjv0ZvYAXz_exCc3DgIn/view?usp=drivesdk",
+      "expected_pages": 72,
+      "verified_pages": 72,
+      "edition_mismatch": false,
+      "status": "completed"
+    },
+    {
+      "slug": "mj-5311-learn-maktaba-jibreel-and-maktaba-shamela-with-infographics",
+      "mjbz_id": "5311",
+      "pdf_hint": "LEARN_MAKTABA_JIBREEL_AND_MAKTABA_SHAMELA_WITH_INFOGRAPHICS.pdf",
+      "drive_id": "1mRJJPjrUFQRVBAaUSOxzmlix1GN82HVN",
+      "source_url": "https://drive.google.com/file/d/1mRJJPjrUFQRVBAaUSOxzmlix1GN82HVN/view?usp=drivesdk",
+      "expected_pages": 260,
+      "verified_pages": 260,
+      "edition_mismatch": false,
+      "status": "completed"
+    }
+  ]
+}
