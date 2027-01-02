@@ -110,6 +110,52 @@ RELEASES = [
         "batches": [("mj_07_hadith", 6)],
         "held_batches": {},
     },
+    {
+        "tag": "mj-08-adab-language-webps",
+        "title": "Maktaba Jibreel WebPs — 08_adab_language (4/4 Complete, 31 Books + 2 Partial Dirs)",
+        "notes": "Complete page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/08_adab_language/maktaba/books/<slug>/pages/page-XXXX.webp) for all 4/4 batches of 08_adab_language (33 dirs, 24,271 WebPs, ~3.25 GiB, ~475 MiB timeout-safe parts).",
+        "source_type": "maktaba_jibreel_category",
+        "category_slug": "08_adab_language",
+        "batches": [("mj_08_adab_language", 7)],
+        "held_batches": {},
+    },
+    {
+        "tag": "mj-09-khatm-nubuwwat-webps",
+        "title": "Maktaba Jibreel WebPs — 09_khatm_nubuwwat (3/3 Complete, 30 Books + 14 Partial Dirs)",
+        "notes": "Complete page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/09_khatm_nubuwwat/maktaba/books/<slug>/pages/page-XXXX.webp) for all 3/3 batches of 09_khatm_nubuwwat (44 dirs, 22,617 WebPs, ~1.89 GiB, ~485 MiB timeout-safe parts).",
+        "source_type": "maktaba_jibreel_category",
+        "category_slug": "09_khatm_nubuwwat",
+        "batches": [("mj_09_khatm_nubuwwat", 4)],
+        "held_batches": {},
+    },
+    {
+        "tag": "mj-10-arabic-books-webps",
+        "title": "Maktaba Jibreel WebPs — 10_arabic_books (2/2 Complete, 15 Books + 3 Partial Dirs)",
+        "notes": "Complete page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/10_arabic_books/maktaba/books/<slug>/pages/page-XXXX.webp) for all 2/2 batches of 10_arabic_books (18 dirs, 10,202 WebPs, ~0.72 GiB, ~370 MiB timeout-safe parts).",
+        "source_type": "maktaba_jibreel_category",
+        "category_slug": "10_arabic_books",
+        "batches": [("mj_10_arabic_books", 2)],
+        "held_batches": {},
+    },
+    {
+        "tag": "mj-13-duas-wazaif-webps",
+        "title": "Maktaba Jibreel WebPs — 13_duas_wazaif (1/1 Complete, 6 Books + 2 Partial Recovered)",
+        "notes": "Complete page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/13_duas_wazaif/maktaba/books|partial_recovered/<slug>/pages/page-XXXX.webp) for 13_duas_wazaif (8 dirs, 2,838 WebPs).",
+        "source_type": "maktaba_jibreel_category",
+        "category_slug": "13_duas_wazaif",
+        "include_partial_recovered": True,
+        "batches": [("mj_13_duas_wazaif", 1)],
+        "held_batches": {},
+    },
+    {
+        "tag": "mj-14-contemporary-webps",
+        "title": "Maktaba Jibreel WebPs — 14_contemporary (1/1 Complete, 7 Books)",
+        "notes": "Complete page WebP scans (ZIP_STORED, paths: maktaba_jibreel_categories/14_contemporary/maktaba/books/<slug>/pages/page-XXXX.webp) for 14_contemporary (7 books, 3,485 WebPs, ~0.28 GiB).",
+        "source_type": "maktaba_jibreel_category",
+        "category_slug": "14_contemporary",
+        "batches": [("mj_14_contemporary", 1)],
+        "held_batches": {},
+    },
 ]
 
 def now_iso():
@@ -167,21 +213,34 @@ def ensure_release(tag, title, notes):
     return d["id"], d.get("html_url", ""), {a["name"]: a for a in d.get("assets", [])}
 
 def split_books_for_spec(reg, spec, batch_id, nparts):
+    book_items = []
     if spec.get("source_type") == "maktaba_jibreel_category":
         cat_slug = spec["category_slug"]
-        root = BASE / "maktaba_jibreel_categories" / cat_slug / "maktaba" / "books"
-        slugs = sorted(d.name for d in root.iterdir() if d.is_dir()) if root.exists() else []
+        mj_root = BASE / "maktaba_jibreel_categories" / cat_slug / "maktaba"
+        roots = [("books", mj_root / "books")]
+        if spec.get("include_partial_recovered"):
+            roots.append(("partial_recovered", mj_root / "partial_recovered"))
+        for sub, root in roots:
+            if not root.exists():
+                continue
+            for d in sorted(p for p in root.iterdir() if p.is_dir()):
+                pd = d / "pages"
+                files = sorted(pd.glob("*.webp")) if pd.exists() else []
+                if not files:
+                    continue
+                sz = sum(f.stat().st_size for f in files)
+                key = f"{sub}/{d.name}" if spec.get("include_partial_recovered") else d.name
+                book_items.append((key, files, sz))
     else:
         root = BOOKS_DIR
         slugs = sorted(s for s, b in reg.items() if b == batch_id and (root / s).is_dir())
-    book_items = []
-    for s in slugs:
-        pd = root / s / "pages"
-        files = sorted(pd.glob("*.webp")) if pd.exists() else []
-        if not files:
-            continue
-        sz = sum(f.stat().st_size for f in files)
-        book_items.append((s, files, sz))
+        for s in slugs:
+            pd = root / s / "pages"
+            files = sorted(pd.glob("*.webp")) if pd.exists() else []
+            if not files:
+                continue
+            sz = sum(f.stat().st_size for f in files)
+            book_items.append((s, files, sz))
     if nparts == 1:
         return [book_items]
     total = sum(x[2] for x in book_items)
@@ -361,7 +420,7 @@ def process_release(spec, reg, prog, token):
     rel_entry["url"] = html_url
     rel_entry["held_batches"] = spec["held_batches"]
 
-    arc_prefix = f"maktaba_jibreel_categories/{spec['category_slug']}/maktaba/books" if spec.get("source_type") == "maktaba_jibreel_category" else "books"
+    arc_prefix = f"maktaba_jibreel_categories/{spec['category_slug']}/maktaba" if spec.get("include_partial_recovered") else (f"maktaba_jibreel_categories/{spec['category_slug']}/maktaba/books" if spec.get("source_type") == "maktaba_jibreel_category" else "books")
     rel_entry["source_type"] = spec.get("source_type", "main_maktaba")
     rel_entry["archive_prefix"] = arc_prefix
     if spec.get("category_slug"):

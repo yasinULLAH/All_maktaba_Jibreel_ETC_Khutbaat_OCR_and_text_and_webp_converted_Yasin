@@ -57,16 +57,16 @@ Execute **P1 → P2 → P3** for Track 3 Gemini prompts (Track 1 local Unicode e
 | **P1** | `03_fiqh_usul` | فقہ اور اصول فقہ | 404 | 189 (158 / 31) | 31,810 | 215 (215) | 76,417 | **11** | [ ] | [ ] | [x] 11/11 |
 | **P2** | `16_lughat_dictionaries` | لغات | 7 | 5 (5 / 0) | 5,170 | 2 (2) | 2,641 | **1** | [x] | [ ] | [x] 1/1 |
 | **P2** | `15_aqeedah_kalam` | عقائد و علم الکلام | 34 | 25 (23 / 2) | 3,993 | 9 (9) | 3,102 | **1** | [ ] | [ ] | [x] 1/1 |
-| **P2** | `14_contemporary` | فنون عصریہ | 11 | 4 (3 / 1) | 950 | 7 (7) | 3,485 | **1** | [ ] | [ ] | [ ] 0/1 |
-| **P2** | `13_duas_wazaif` | دعائیں وظائف و عملیات | 21 | 13 (9 / 4) | 1,609 | 8 (8) | 4,139 | **1** | [ ] | [ ] | [ ] 0/1 |
-| **P2** | `10_arabic_books` | الكتب العربية | 329 | 311 (216 / 95) | 169,870 | 18 (18) | 10,202 | **2** | [ ] | [ ] | [ ] 0/2 |
+| **P2** | `14_contemporary` | فنون عصریہ | 11 | 4 (3 / 1) | 950 | 7 (7) | 3,485 | **1** | [ ] | [ ] | [x] 1/1 |
+| **P2** | `13_duas_wazaif` | دعائیں وظائف و عملیات | 21 | 13 (9 / 4) | 1,609 | 8 (8) | 4,139 | **1** | [ ] | [ ] | [x] 1/1 |
+| **P2** | `10_arabic_books` | الكتب العربية | 329 | 311 (216 / 95) | 169,870 | 18 (18) | 10,202 | **2** | [ ] | [ ] | [x] 2/2 |
 | **P2** | `12_islahi_remaining` | اصلاحی کتب (non-Khutbat) | 127 | 50 (50 / 0) | 8,657 | 77 (77) | 15,748 | **3** | [ ] | [ ] | [x] 3/3 |
-| **P2** | `11_history_travel` | تاریخ جغرافیہ و ممالک | 57 | 22 (19 / 3) | 7,406 | 35 (35) | 20,310 | **3** | [ ] | [ ] | [ ] 0/3 |
-| **P2** | `09_khatm_nubuwwat` | ختم نبوت | 134 | 90 (58 / 32) | 41,533 | 44 (44) | 22,659 | **3** | [ ] | [ ] | [ ] 0/3 |
-| **P2** | `08_adab_language` | زبان و ادب | 53 | 20 (15 / 5) | 5,434 | 33 (33) | 24,271 | **4** | [ ] | [ ] | [~] 1/4 (B04) |
+| **P2** | `11_history_travel` | تاریخ جغرافیہ و ممالک | 57 | 22 (19 / 3) | 7,406 | 35 (35) | 20,310 | **3** | [ ] | [ ] | [~] 2/3 (B01, B02) |
+| **P2** | `09_khatm_nubuwwat` | ختم نبوت | 134 | 90 (58 / 32) | 41,533 | 44 (44) | 22,659 | **3** | [ ] | [ ] | [x] 3/3 |
+| **P2** | `08_adab_language` | زبان و ادب | 53 | 20 (15 / 5) | 5,434 | 33 (33) | 24,271 | **4** | [ ] | [ ] | [x] 4/4 |
 | **P3** | `06_periodicals` | رسائل جرائد مجلات اخبارات | 1,234 | 758 (293 / 465) | 41,444 | 476 (475) | 32,880 | **10** | [ ] | [ ] | [ ] 0/10 |
 | **P3** | `01_dars_nizami` | درس نظامی | 1,075 | 156 (143 / 13) | 154,552 | 919 (919) | 361,737 | **49** | [ ] | [ ] | [ ] 0/49 |
-| **ALL** | **16 categories** | **Total Non-Khutbat** | **4,430** | **2,164 (1,292 / 872)** | **921,242** | **2,266 (2,265)** | **794,823** | **119** | **1/16** | **0/16** | **45/119 clean (47 extracted)** |
+| **ALL** | **16 categories** | **Total Non-Khutbat** | **4,430** | **2,164 (1,292 / 872)** | **921,242** | **2,266 (2,265)** | **794,823** | **119** | **1/16** | **0/16** | **57/119 clean (59 extracted)** |
 
 **Wave Totals:**
 - **P1 (Core Islamic):** **41 prompts** (`02_quran_tafsir` + `07_hadith` + `05_seerah` + `04_fatawa` + `03_fiqh_usul`)
@@ -230,7 +230,12 @@ When categories are completed (either individually or all together):
 - [x] Extract & audit `04_fatawa` (ALL 10/10 batches; `113` books, `62,875p`, `113.92M` chars, `18,135` TOC; `0` missing WebPs, `0` missing TOC, `0` encoding errors; `mj-04-fatawa-webps` released)
 - [x] Extract & audit `05_seerah` (Batches 01–07; `89` books, `42,856p`, `74.78M` chars, `20,608` TOC; 1 corrupt chunk `webps_part053.zip` in B04 awaiting re-download)
 - [x] Extract & audit `07_hadith` (ALL 4/4 batches; `68` books, `29,028p`, `63.24M` chars, `17,723` TOC, `issues={}`, `29,028` WebPs / `2.72 GiB`; `749` blocked)
-- [x] Extract & audit `08_adab_language` Batch 04/04 (`4` books, `981p`, `0.97M` chars, `247` TOC, `issues={}`, `981` WebPs / `0.04 GiB`)
+- [x] Extract & audit `08_adab_language` (ALL 4/4 batches; `31` books + `2` `partial_recovered`, `23,125p`, `60.76M` chars, `1,968` TOC, `24,271` WebPs / `3.25 GiB`)
+- [x] Extract & audit `09_khatm_nubuwwat` (ALL 3/3 batches; `30` books + `14` `partial_recovered`, `15,004p`, `24.60M` chars, `1,551` TOC, `22,617` WebPs / `1.89 GiB`)
+- [x] Extract & audit `10_arabic_books` (ALL 2/2 batches; `15` books + `3` `partial_recovered`, `9,068p`, `12.58M` chars, `805` TOC, `10,202` WebPs / `0.72 GiB`)
+- [x] Extract & audit `11_history_travel` Batches 01 & 02 (`25` books, `15,044p`, `44.63M` chars, `8,075` TOC, `15,044` WebPs / `1.67 GiB`; B03 remaining)
+- [x] Extract & audit `13_duas_wazaif` (ALL 1/1 batch; `6` books + `2` `partial_recovered`, `1,376p` complete, `2.13M` chars, `475` TOC, `issues={}`, `2,838` total WebPs)
+- [x] Extract & audit `14_contemporary` (ALL 1/1 batch; `7` books, `3,485p`, `6.04M` chars, `325` TOC, `issues={}`, `3,485` WebPs / `0.28 GiB`)
 - [x] Extract & audit `12_islahi_remaining` (ALL 3/3 batches; `72` books, `14,158p`, `22.02M` chars, `4,871` TOC; `missing_some_webps: 2`)
 - [x] Extract & audit `15_aqeedah_kalam` (ALL 1/1 batch; `7` books, `2,414p`, `3.59M` chars, `923` TOC; `issues={}`)
 - [x] Extract & audit `16_lughat_dictionaries` (Track 1 + Track 3 complete; `7` books, `7,811p`, `22.65M` chars, `21,337` TOC; 5 Track 1 await WebPs)
@@ -238,7 +243,7 @@ When categories are completed (either individually or all together):
 - [ ] Run `extract_local_unicode.py --all` for the remaining 15 categories (**2,159** books)
 - [ ] Download Google Drive PDFs locally & run `download_and_render_webps.py` for Track 1 (**1,292** PDFs)
 - [ ] Fix remaining P1 corrupt chunks (`02_quran_tafsir` B05, `05_seerah` B04) → extract → audit → clean `results/`
-- [ ] Execute remaining P2 Gemini OCR prompts (`08_adab_language` 3, `09_khatm_nubuwwat` 3, `10_arabic_books` 2, `11_history_travel` 3, `13_duas_wazaif` 1, `14_contemporary` 1) → extract → audit → clean `results/`
+- [ ] Execute remaining P2 Gemini OCR prompt (`11_history_travel` B03) → extract → audit → clean `results/`
 - [ ] Execute P3 Gemini OCR prompts (**59** prompts: `06_periodicals` 10, `01_dars_nizami` 49) → extract → audit → clean `results/`
 - [ ] Build unified SQLite+FTS5 DB & hook into `app.py`
 - [ ] Publish big artifacts (`db/maktaba.sqlite`, ZIPs, page WebP archives) via GitHub Releases (`curl.exe` for `>150 MB` assets)

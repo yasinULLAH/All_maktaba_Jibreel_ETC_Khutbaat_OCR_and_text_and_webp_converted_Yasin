@@ -707,22 +707,52 @@
       "note": "Both Track 3 OCR books complete; 5 Track 1 local Unicode books await PDF->WebP rendering"
     },
     "08_adab_language": {
-      "status": "partial_batches_01_to_03_pending",
-      "dirs_with_webps": 4,
-      "webps": 981,
-      "gib": 0.04,
-      "note": "Batch 04/04 complete (4 books, 981 WebPs, issues={}); awaiting Batches 01-03"
+      "status": "ready_to_release",
+      "dirs_with_webps": 33,
+      "webps": 24271,
+      "gib": 3.25,
+      "note": "ALL 4/4 batches complete (31 books + 2 partial_recovered WebP dirs, 24,271 WebPs); 7 parts @ ~475 MiB (mj-08-adab-language-webps)"
     },
-    "remaining_7_categories": {
+    "09_khatm_nubuwwat": {
+      "status": "ready_to_release",
+      "dirs_with_webps": 44,
+      "webps": 22617,
+      "gib": 1.89,
+      "note": "ALL 3/3 batches complete (30 books + 14 partial_recovered WebP dirs, 22,617 WebPs); 4 parts @ ~485 MiB (mj-09-khatm-nubuwwat-webps)"
+    },
+    "10_arabic_books": {
+      "status": "ready_to_release",
+      "dirs_with_webps": 18,
+      "webps": 10202,
+      "gib": 0.72,
+      "note": "ALL 2/2 batches complete (15 books + 3 partial_recovered WebP dirs, 10,202 WebPs); 2 parts @ ~370 MiB (mj-10-arabic-books-webps)"
+    },
+    "11_history_travel": {
+      "status": "partial_batch_03_pending",
+      "dirs_with_webps": 25,
+      "webps": 15044,
+      "gib": 1.67,
+      "note": "Batches 01 & 02 complete (25 books, 15,044 WebPs); awaiting Batch 03/03"
+    },
+    "13_duas_wazaif": {
+      "status": "ready_to_release",
+      "dirs_with_webps": 8,
+      "webps": 2838,
+      "gib": 0.27,
+      "note": "ALL 1/1 batch complete (6 books + 2 partial_recovered w/ 1,462 WebPs); 1 part (mj-13-duas-wazaif-webps)"
+    },
+    "14_contemporary": {
+      "status": "ready_to_release",
+      "dirs_with_webps": 7,
+      "webps": 3485,
+      "gib": 0.28,
+      "note": "ALL 1/1 batch complete (7 books, 3,485 WebPs, issues={}); 1 part (mj-14-contemporary-webps)"
+    },
+    "remaining_2_p3_categories": {
       "status": "pending_ocr_and_track1",
       "categories": [
         "01_dars_nizami",
-        "06_periodicals",
-        "09_khatm_nubuwwat",
-        "10_arabic_books",
-        "11_history_travel",
-        "13_duas_wazaif",
-        "14_contemporary"
+        "06_periodicals"
       ]
     }
   }

@@ -81,19 +81,24 @@ All_maktaba_Jibreel_ETC_Khutbaat_OCR_and_text_and_webp_converted_Yasin/
 
 **Remediation archive:** Recovered partial patches (`section_a_recovered/`), mismatched-edition WebPs (`webps_edition_mismatch/`), and manifests are stored in `maktaba/remediation_archive/`. Supplemental issues from `wave03_account_2`/`wave04_account_3`/`wave04_account_4` are tracked in `reports/new_batches_issues_2026-12-30.txt`.
 
-**Maktaba Jibreel progress (2027-01-01 — 45/119 prompts clean, 47/119 extracted):**
+**Maktaba Jibreel progress (2027-01-02 — 57/119 prompts clean, 59/119 extracted):**
 - **`02_quran_tafsir` (`8/9` clean, B05 2 bad chunks):** **103 books** (`54,069`p, `120.06M` chars, `12,673` TOC, `0` text/encoding errors) + `10` `partial_recovered` WebP dirs. 2 corrupt chunks in B05 (`mj-1210`, `mj-1211`); 11 B01 vols lack WebPs on disk.
 - **`03_fiqh_usul` (`11/11` COMPLETE):** **196 books** (`67,178`p, `120.12M` chars, `34,055` TOC, `0` text/encoding errors, `0` missing WebPs, `0` missing TOC, `0` blocked) + `16` `partial_recovered` WebP dirs (`75,235` WebPs / `5.85 GiB`; `mj-03-fiqh-usul-webps` released).
 - **`04_fatawa` (`10/10` COMPLETE):** **113 books** (`62,875`p, `113.92M` chars, `18,135` TOC, `0` text/encoding errors, `0` missing WebPs, `0` missing TOC) + `10` `partial_recovered` WebP dirs (`mj-04-fatawa-webps` released).
 - **`05_seerah` (`6/7` clean, B04 1 bad chunk):** **89 books** (`42,856`p, `74.78M` chars, `20,608` TOC, `0` text/encoding errors, `missing_some_webps: 1` from corrupt `webps_part053.zip` in B04) + `1` `partial_recovered` WebP dir.
 - **`07_hadith` (`4/4` COMPLETE):** **68 books** (`29,028`p, `63.24M` chars, `17,723` TOC, `issues={}`, `29,028` WebPs / `2.72 GiB`; `749` blocked pages honestly logged; `mj-07-hadith-webps` released).
-- **`08_adab_language` (`1/4` — B04 complete):** **4 books** (`981`p, `0.97M` chars, `247` TOC, `issues={}`, `981` WebPs / `0.04 GiB`).
+- **`08_adab_language` (`4/4` COMPLETE):** **31 books** + `2` `partial_recovered` (`23,125`p, `60.76M` chars, `1,968` TOC, `24,271` WebPs / `3.25 GiB`, `0` text/encoding errors).
+- **`09_khatm_nubuwwat` (`3/3` COMPLETE):** **30 books** + `14` `partial_recovered` (`15,004`p, `24.60M` chars, `1,551` TOC, `22,617` WebPs / `1.89 GiB`, `0` text/encoding errors).
+- **`10_arabic_books` (`2/2` COMPLETE):** **15 books** + `3` `partial_recovered` (`9,068`p, `12.58M` chars, `805` TOC, `10,202` WebPs / `0.72 GiB`, `0` text/encoding errors).
+- **`11_history_travel` (`2/3` — B01 & B02 complete):** **25 books** (`15,044`p, `44.63M` chars, `8,075` TOC, `15,044` WebPs / `1.67 GiB`, `15` blocked, `0` text/encoding errors; only B03 left in all of P2).
 - **`12_islahi_remaining` (`3/3` COMPLETE):** **72 books** (`14,158`p, `22.02M` chars, `4,871` TOC, `0` text/encoding errors, `missing_some_webps: 2`, `empty_unmarked_pages_books: 2`; `mj-12-islahi-remaining-webps` released).
+- **`13_duas_wazaif` (`1/1` COMPLETE):** **6 books** + `2` `partial_recovered` (`1,376`p complete, `2.13M` chars, `475` TOC, `issues={}`, `2,838` total WebPs across `books/` + `partial_recovered/`).
+- **`14_contemporary` (`1/1` COMPLETE):** **7 books** (`3,485`p, `6.04M` chars, `325` TOC, `issues={}`, `3,485` WebPs / `0.28 GiB`).
 - **`15_aqeedah_kalam` (`1/1` COMPLETE):** **7 books** (`2,414`p, `3.59M` chars, `923` TOC, `issues={}`; `mj-15-aqeedah-kalam-webps` released).
 - **`16_lughat_dictionaries` (Track 1 + Track 3 COMPLETE):** **7 books** (`7,811`p, `22.65M` chars, `21,337` TOC, `0` text/encoding errors; 5 Track 1 await WebPs, both Track 3 OCR complete).
 
-**`results/` status & gap tracker (2027-01-01):**
-- All **14** verified-clean earlier ZIPs (`6.66 GB`), all **11** `03_fiqh_usul` ZIPs (`6.12 GB`), all **5** `07_hadith`+`08_adab_language` ZIPs (`2.83 GiB`), and all **5** partially corrupt ZIPs (`5.22 GB`, after extracting every CRC-clean entry) have been deleted so **`results/` is 100% empty**.
+**`results/` status & gap tracker (2027-01-02):**
+- All verified-clean ZIPs deleted after audit (`14` earlier + `11` `03_fiqh_usul` + `5` `07_hadith`/`08_adab` B04 + `13` P2 ZIPs on `2027-01-02`, plus `5` partially corrupt ZIPs after extracting every CRC-clean entry). Only 1 leftover `.fdmdownload` (`ADAB_LANGUAGE_BATCH_03_OF_04` duplicate) remains untouched.
 - Exact missing WebPs & corrupt chunks (`REMAIN_ACC1_W03A3_P1`, `Wave 03 Account 3 Part 2`, `REMAIN_ACC4_Missing_WebPs_20_Books`, `02_quran_tafsir` B05, `05_seerah` B04) are permanently tracked in **`reports/missing_and_corrupt_gaps.json`** for the final gap-fill pass.
 
 ## 4. Workflow When New Waves or Remediation ZIPs Arrive
