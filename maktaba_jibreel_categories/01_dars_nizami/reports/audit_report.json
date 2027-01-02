@@ -1,0 +1,197 @@
+{
+  "generated_at": "2027-01-02T10:52:25.538874+00:00",
+  "category_slug": "01_dars_nizami",
+  "totals": {
+    "books": 188,
+    "pages": 87373,
+    "text_pages": 83800,
+    "blank_pages": 174,
+    "blocked_pages": 3399,
+    "chars": 180928696,
+    "toc_entries": 34388,
+    "webp_files": 87373,
+    "webp_bytes": 11226608038
+  },
+  "issues": {
+    "missing_book_json": 44,
+    "books_missing_toc": 31
+  },
+  "issue_samples": [
+    {
+      "slug": "mj-1290-anwaar-ul-bari-vol-05-06-07",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1291-anwaar-ul-bari-vol-08-09-10",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1377-jame-tirmizi-fazal-ahmed-01",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1378-jame-tirmizi-fazal-ahmed-02",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1909-amani-ul-ahbar-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1910-amani-ul-ahbar-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1932-ezah-ul-bukhari-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1933-ezah-ul-bukhari-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1948-inaam-ul-bari-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1950-inaam-ul-bari-vol-3",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1951-inaam-ul-bari-vol-4",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1982-muatta-imam-malik",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-1999-sahih-muslim-shareef-mutarjim-vol-3-4",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2000-sahih-muslim-shareef-mutarjim-vol-5-6",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2001-sahih-muslim-shareef-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2002-sahih-muslim-shareef-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2003-sahih-muslim-shareef-vol-3",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2015-shamail-e-tirmezi",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2021-sharh-shamail-e-tirmezi-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2029-sunan-e-abi-dawud-urdu-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2030-sunan-e-abi-dawud-urdu-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2031-sunan-e-abi-dawud-urdu-vol-3",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2032-sunan-e-ibn-e-majah-shareef-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2033-sunan-e-ibn-e-majah-shareef-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2034-sunan-e-ibn-e-majah-shareef-vol-3",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2035-sunan-e-nasai-shareef-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2036-sunan-e-nasai-shareef-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2037-sunan-e-nasai-shareef-vol-3",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2047-taiseer-ul-bari-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2048-taiseer-ul-bari-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2049-taiseer-ul-bari-vol-3",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2050-taiseer-ul-bari-vol-4",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2051-taiseer-ul-bari-vol-5",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2052-taiseer-ul-bari-vol-6",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2053-tajreed-e-bukhari",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2059-tarjama-sunan-abi-dawood-shareef-vol-1",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2060-tarjama-sunan-abi-dawood-shareef-vol-2",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2061-tarjama-sunan-abi-dawood-shareef-vol-3",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2062-tarjama-sunan-abi-dawood-shareef-vol-4",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2063-tarjama-sunan-abi-dawood-shareef-vol-5",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2068-tashrihaat-e-bukhari-vol-5",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2069-tashrihaat-e-bukhari-vol-6",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2070-tashrihaat-e-bukhari-vol-7",
+      "issue": "missing_book_json"
+    },
+    {
+      "slug": "mj-2079-tuhfa-tul-munim-vol-1",
+      "issue": "missing_book_json"
+    }
+  ]
+}
